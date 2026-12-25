@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-25T23:14:43+01:00",
-  "updated_time_pl": "23:14",
-  "updated_label": "Aktualizacja: 23:14 (czas PL)",
+  "updated_at": "2026-12-25T23:48:20+01:00",
+  "updated_time_pl": "23:48",
+  "updated_label": "Aktualizacja: 23:48 (czas PL)",
   "market": {
     "symbol": "NQ=F",
     "label": "US100 (NQ=F · nie XTB)",
@@ -45,6 +45,20 @@
       "summary_pl": "Istotna wiadomość rynkowa (Google News Big Tech / The Jerusalem Post) – warto obserwować reakcję US100.",
       "category": "WAŻNE",
       "impact": 5,
+      "direction": "NEUTRALNY",
+      "ai": "fallback"
+    },
+    {
+      "id": "96bc7b048b06f7fe",
+      "source": "Google News Nasdaq / Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdG9CRHNrdFl3OWJCT3laa3pGTUpsa2hIZk5vWmtJOFlDNlpxSWNUQmxQRkdOTzZ3SlV3Z2FKV2hoS0NPSlZmVG1vc0E5WmFLWTRIY0JNZ2tvRDV3aHcxNnB6dVUzNTRBNHVyTUdYY1V0U2k0Q2xnYTF6ZjkxbmVWa3NZVnNPY0xUeDlvZ1pkLUtCMC1YYlNiY2dBc2hBd2pFcVNBby1mTGtXdWU3ZDdYNHZQQ25GamZtYU9pOTlvRQ?oc=5",
+      "title_original": "Does Greg Abel Know Something That Wall Street Doesn't? The Berkshire Hathaway CEO Is Piling Into a Classically Cycical Stock As Investors Begin to Worry About the Economy",
+      "published_at": "2026-12-25T23:05+01:00",
+      "time_pl": "23:05",
+      "title_pl": "Does Greg Abel Know Something That Wall Street Doesn't? The Berkshire Hathaway CEO Is Piling Into a Classically Cycical Stock As Investors Begin to Worry About the Economy",
+      "summary_pl": "Informacja makroekonomiczna (Google News Nasdaq / Nasdaq), która może wpłynąć na nastroje na Nasdaq 100.",
+      "category": "MAKRO",
+      "impact": 3,
       "direction": "NEUTRALNY",
       "ai": "fallback"
     },
@@ -190,13 +204,13 @@
     },
     {
       "id": "ef9ea7984583c75c",
-      "source": "Google News Fed / Investing.com",
+      "source": "Google News Nasdaq / Investing.com",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVmU1V21JNG05S2kzNVJZcFFEUnAyTFRRYzlqNm4zRkhHMTZNZHpnbUNQZWdBaU5OY3Jwdnp3QV9NVGcwc0thM3pVcENKVWgzWnk1N2NaRHhxZk1icFJDc21RNnl0aVkxT2Q0VG1ENlNiU3l4Qk1rM25IZE5hY3EwRU9CMjhMaFFXYkdDT29zRktpWC15aFpIbkFyc3k0aXVtU25Ca3hIeWctaGdvY1IySm1RWmh6WlQt?oc=5",
       "title_original": "Dow Crosses 50,000 as Wall Street Shrugs Off Inflation and Fed Rate Fears",
       "published_at": "2026-12-25T15:12+01:00",
       "time_pl": "15:12",
       "title_pl": "Dow Crosses 50,000 as Wall Street Shrugs Off Inflation and Fed Rate Fears",
-      "summary_pl": "Informacja makroekonomiczna (Google News Fed / Investing.com), która może wpłynąć na nastroje na Nasdaq 100.",
+      "summary_pl": "Informacja makroekonomiczna (Google News Nasdaq / Investing.com), która może wpłynąć na nastroje na Nasdaq 100.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -299,20 +313,6 @@
       "impact": 3,
       "direction": "NEUTRALNY",
       "ai": "fallback"
-    },
-    {
-      "id": "bb7a1b2dfd145de6",
-      "source": "Google News Big Tech / Houston Style Magazine",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbnI0WWZkdDNOOXFQcVFHRUVDVUtiVHpKdkFSajhmNWxwc0NncEE4cm9hMFdPUUYtbEQ3UVRydDJlOTJlendBT0V4Y084Ri1ZWDZjZnJKT2JQUVZnNENkRkotZUt4WkVBc2k0Wkh6NmpGM2R3RVhRdzJTLTltNVVaejRGSEtBX2hnXzhXNw?oc=5",
-      "title_original": "FL: TRUMP NVIDIA CHIPS IN IRAN DRONES NYT",
-      "published_at": "2026-12-25T08:19+01:00",
-      "time_pl": "08:19",
-      "title_pl": "FL: TRUMP NVIDIA CHIPS IN IRAN DRONES NYT",
-      "summary_pl": "Wiadomość rynkowa (Google News Big Tech / Houston Style Magazine) dotycząca spółek lub nastrojów na giełdzie USA.",
-      "category": "RYNEK",
-      "impact": 3,
-      "direction": "NEUTRALNY",
-      "ai": "fallback"
     }
   ],
   "analysis": {
@@ -333,7 +333,7 @@
       "MarketWatch Bulletins: 10",
       "Yahoo Finance NDX: 20",
       "Yahoo Finance QQQ: 20",
-      "Yahoo Finance NVDA: 10",
+      "Yahoo Finance NVDA: 12",
       "Yahoo Finance AAPL: 18",
       "Yahoo Finance MSFT: 19",
       "Google News Nasdaq: 100",
