@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">US100 Market Radar</string>
+    <string name="widget_name">US100 Market Radar</string>
+    <string name="widget_description">Tendencja, cena NQ=F i najważniejsze informacje o US100 po polsku.</string>
+</resources>

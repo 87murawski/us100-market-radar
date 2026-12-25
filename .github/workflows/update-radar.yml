@@ -1,0 +1,54 @@
+name: Aktualizacja US100 Market Radar
+
+on:
+  schedule:
+    # Co 10 minut, poniedziałek-piątek (czas UTC). GitHub może czasem opóźnić start o kilka minut.
+    - cron: "*/10 * * * 1-5"
+    # Niedziela wieczorem (otwarcie kontraktów CME o 18:00 czasu Nowy Jork)
+    - cron: "*/30 22-23 * * 0"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-radar
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Pobierz repozytorium
+        uses: actions/checkout@v4
+
+      - name: Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: backend/requirements.txt
+
+      - name: Instalacja bibliotek
+        run: pip install -r backend/requirements.txt
+
+      - name: Aktualizacja radar.json
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: python backend/update_radar.py
+
+      - name: Zapis zmian w repozytorium
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/radar.json docs/seen_ids.json docs/index.html docs/.nojekyll
+          if git diff --cached --quiet; then
+            echo "Brak zmian."
+          else
+            git commit -m "Aktualizacja US100 Market Radar [skip ci]"
+            git pull --rebase origin "${GITHUB_REF_NAME}"
+            git push
+          fi

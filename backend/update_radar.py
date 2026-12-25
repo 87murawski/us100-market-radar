@@ -1,0 +1,1105 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""
+US100 MARKET RADAR - backend (GitHub Actions, darmowy).
+
+1. Pobiera dane NQ=F (kontrakt futures na Nasdaq 100, NIE cena XTB) - świece 15m i dzienne.
+2. Liczy tendencję na 15m: EMA20, EMA50, RSI14, ATR14 -> WZROSTOWY / SPADKOWY / KONSOLIDACJA.
+3. Pobiera newsy z darmowych kanałów RSS i usuwa duplikaty.
+4. Tłumaczy i ocenia newsy przez Google AI Studio (Gemini). Brak klucza lub błąd -> tryb zapasowy (reguły).
+5. Zapisuje docs/radar.json, docs/seen_ids.json i docs/index.html (podgląd WWW).
+6. Wysyła push przez ntfy.sh dla nowych newsów z wpływem >= 4/5.
+
+Zmienne środowiskowe:
+  GEMINI_API_KEY  - darmowy klucz z Google AI Studio (opcjonalny)
+  GEMINI_MODEL    - np. gemini-2.5-flash (opcjonalny; są też modele zapasowe)
+  NTFY_TOPIC      - nazwa tematu ntfy (opcjonalna)
+  NTFY_SERVER     - domyślnie https://ntfy.sh
+  NTFY_TOKEN      - opcjonalny token ntfy (dla chronionych tematów)
+  RADAR_DRY_RUN   - "1" = nie wysyłaj push i nie zapisuj seen_ids (testy)
+"""
+from __future__ import annotations
+
+import base64
+import hashlib
+import html
+import json
+import math
+import os
+import re
+import sys
+import time
+import urllib.error
+import urllib.parse
+import urllib.request
+import xml.etree.ElementTree as ET
+from datetime import datetime, timedelta, timezone
+from email.utils import parsedate_to_datetime
+from pathlib import Path
+from zoneinfo import ZoneInfo
+
+ROOT = Path(__file__).resolve().parent.parent
+DOCS = ROOT / "docs"
+RADAR_PATH = DOCS / "radar.json"
+SEEN_PATH = DOCS / "seen_ids.json"
+INDEX_PATH = DOCS / "index.html"
+
+WARSAW = ZoneInfo("Europe/Warsaw")
+NEW_YORK = ZoneInfo("America/New_York")
+UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
+FENCE = chr(96) * 3
+
+MAX_NEWS = 20
+NOTIFY_MIN_IMPACT = 4
+NOTIFY_MAX_AGE_H = 6
+SEEN_KEEP_DAYS = 10
+
+RSS_FEEDS = [
+    ("Investing.com Economy", "https://www.investing.com/rss/news_14.rss"),
+    ("Investing.com Stocks", "https://www.investing.com/rss/news_25.rss"),
+    ("CNBC Top News", "https://www.cnbc.com/id/100003114/device/rss/rss.html"),
+    ("CNBC Markets", "https://www.cnbc.com/id/20910258/device/rss/rss.html"),
+    ("CNBC Finance", "https://www.cnbc.com/id/10000664/device/rss/rss.html"),
+    ("MarketWatch", "https://feeds.marketwatch.com/marketwatch/topstories/"),
+    ("MarketWatch Bulletins", "https://feeds.content.dowjones.io/public/rss/mw_bulletins"),
+    ("Yahoo Finance NDX", "https://finance.yahoo.com/rss/headline?s=%5ENDX"),
+    ("Yahoo Finance QQQ", "https://finance.yahoo.com/rss/headline?s=QQQ"),
+    ("Yahoo Finance NVDA", "https://finance.yahoo.com/rss/headline?s=NVDA"),
+    ("Yahoo Finance AAPL", "https://finance.yahoo.com/rss/headline?s=AAPL"),
+    ("Yahoo Finance MSFT", "https://finance.yahoo.com/rss/headline?s=MSFT"),
+    ("Google News Nasdaq", "https://news.google.com/rss/search?q=(%22Nasdaq%20100%22%20OR%20%22stock%20futures%22%20OR%20%22Wall%20Street%22%20OR%20%22S%26P%20500%22)%20when%3A1d&hl=en-US&gl=US&ceid=US:en"),
+    ("Google News Fed", "https://news.google.com/rss/search?q=%22Federal%20Reserve%22%20OR%20inflation%20OR%20%22Wall%20Street%22%20when%3A1d&hl=en-US&gl=US&ceid=US:en"),
+    ("Google News Big Tech", "https://news.google.com/rss/search?q=(Nvidia%20OR%20Apple%20OR%20Microsoft)%20(shares%20OR%20stocks%20OR%20chips)%20when%3A1d&hl=en-US&gl=US&ceid=US:en"),
+    ("Federal Reserve", "https://www.federalreserve.gov/feeds/press_all.xml"),
+]
+
+
+def log(*args):
+    print("[radar]", *args, flush=True)
+
+
+def now_utc() -> datetime:
+    return datetime.now(timezone.utc)
+
+
+def http_get(url: str, timeout: int = 20) -> bytes:
+    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "*/*"})
+    with urllib.request.urlopen(req, timeout=timeout) as resp:
+        return resp.read()
+
+
+def http_post_json(url: str, payload: dict, headers: dict, timeout: int = 60) -> dict:
+    data = json.dumps(payload).encode("utf-8")
+    h = {"Content-Type": "application/json", "User-Agent": UA}
+    h.update(headers)
+    req = urllib.request.Request(url, data=data, headers=h, method="POST")
+    with urllib.request.urlopen(req, timeout=timeout) as resp:
+        return json.loads(resp.read().decode("utf-8"))
+
+
+def load_json(path: Path, default):
+    try:
+        return json.loads(path.read_text(encoding="utf-8"))
+    except Exception:
+        return default
+
+
+def save_json(path: Path, obj) -> None:
+    tmp = path.with_suffix(path.suffix + ".tmp")
+    tmp.write_text(json.dumps(obj, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    tmp.replace(path)
+
+
+# ----------------------------------------------------------------------------
+# Formatowanie po polsku
+# ----------------------------------------------------------------------------
+
+def pl_number(x: float, decimals: int = 1) -> str:
+    s = f"{x:,.{decimals}f}"  # "28,272.5"
+    return s.replace(",", " ").replace(".", ",")
+
+
+def pl_pct(x: float) -> str:
+    sign = "+" if x > 0 else ("-" if x < 0 else "")
+    return sign + f"{abs(x):.2f}".replace(".", ",") + "%"
+
+
+def pl_time(dt: datetime) -> str:
+    return dt.astimezone(WARSAW).strftime("%H:%M")
+
+
+def pl_datetime_short(dt: datetime, ref: datetime) -> str:
+    d = dt.astimezone(WARSAW)
+    r = ref.astimezone(WARSAW)
+    if d.date() == r.date():
+        return d.strftime("%H:%M")
+    return d.strftime("%d.%m %H:%M")
+
+
+# ----------------------------------------------------------------------------
+# 1. Dane rynkowe NQ=F
+# ----------------------------------------------------------------------------
+
+CME_FULL_HOLIDAYS = {
+    "2026-01-01", "2026-04-03", "2026-12-25",
+    "2027-01-01", "2027-03-26", "2027-12-24",
+}
+CME_EARLY_CLOSE = {  # wcześniejsze zamknięcie ok. 13:15 ET
+    "2026-11-27", "2026-12-24",
+    "2027-11-26",
+}
+
+
+def schedule_open(now: datetime) -> bool:
+    """Przybliżony harmonogram CME Globex dla kontraktów na indeksy (czas Nowy Jork)."""
+    ny = now.astimezone(NEW_YORK)
+    wd = ny.weekday()  # 0=pon ... 6=niedz
+    minutes = ny.hour * 60 + ny.minute
+    day = ny.strftime("%Y-%m-%d")
+    if day in CME_FULL_HOLIDAYS:
+        return False
+    if wd == 5:
+        return False
+    if wd == 6 and minutes < 18 * 60:
+        return False
+    if wd == 4 and minutes >= 17 * 60:
+        return False
+    if 17 * 60 <= minutes < 18 * 60:
+        return False  # codzienna przerwa 17:00-18:00 ET
+    if day in CME_EARLY_CLOSE and minutes >= 13 * 60 + 15:
+        return False
+    return True
+
+
+def fetch_market() -> dict:
+    import yfinance as yf
+
+    t = yf.Ticker("NQ=F")
+    m15 = None
+    for _ in range(3):
+        try:
+            m15 = t.history(period="10d", interval="15m", auto_adjust=False)
+            if m15 is not None and len(m15) > 60:
+                break
+        except Exception as e:  # noqa
+            log("yfinance 15m błąd:", e)
+        time.sleep(3)
+    if m15 is None or len(m15) < 60:
+        raise RuntimeError("Brak danych 15m NQ=F z Yahoo Finance")
+    m15 = m15.dropna(subset=["Close"])
+
+    daily = None
+    try:
+        daily = t.history(period="1mo", interval="1d", auto_adjust=False).dropna(subset=["Close"])
+    except Exception as e:  # noqa
+        log("yfinance 1d błąd:", e)
+
+    meta = {}
+    try:
+        raw = http_get("https://query1.finance.yahoo.com/v8/finance/chart/NQ=F?interval=15m&range=1d")
+        meta = json.loads(raw)["chart"]["result"][0]["meta"]
+    except Exception as e:  # noqa
+        log("chart meta błąd:", e)
+
+    last_price = float(meta.get("regularMarketPrice") or m15["Close"].iloc[-1])
+    if meta.get("regularMarketTime"):
+        last_trade_time = datetime.fromtimestamp(int(meta["regularMarketTime"]), tz=timezone.utc)
+    else:
+        last_trade_time = m15.index[-1].to_pydatetime().astimezone(timezone.utc)
+
+    prev_close = None
+    if daily is not None and len(daily) >= 2:
+        last_daily_date = daily.index[-1].date()
+        last_trade_ny_date = last_trade_time.astimezone(NEW_YORK).date()
+        if last_daily_date >= last_trade_ny_date:
+            prev_close = float(daily["Close"].iloc[-2])
+        else:
+            prev_close = float(daily["Close"].iloc[-1])
+    if not prev_close:
+        prev_close = float(m15["Close"].iloc[0])
+
+    change_pct = (last_price - prev_close) / prev_close * 100.0 if prev_close else 0.0
+    if meta.get("regularMarketChangePercent") is not None:
+        try:
+            change_pct = float(meta["regularMarketChangePercent"])
+        except Exception:
+            pass
+
+    now = now_utc()
+    age_min = (now - last_trade_time).total_seconds() / 60.0
+    is_open = schedule_open(now) and age_min <= 75
+
+    return {
+        "m15": m15,
+        "price": last_price,
+        "prev_close": prev_close,
+        "change_pct": change_pct,
+        "last_trade_time": last_trade_time,
+        "market_open": bool(is_open),
+        "day_high": meta.get("regularMarketDayHigh"),
+        "day_low": meta.get("regularMarketDayLow"),
+    }
+
+
+# ----------------------------------------------------------------------------
+# 2. Tendencja techniczna (15m)
+# ----------------------------------------------------------------------------
+
+def ema(series, span):
+    return series.ewm(span=span, adjust=False).mean()
+
+
+def rsi(series, period=14):
+    delta = series.diff()
+    gain = delta.clip(lower=0.0)
+    loss = (-delta).clip(lower=0.0)
+    avg_gain = gain.ewm(alpha=1.0 / period, adjust=False, min_periods=period).mean()
+    avg_loss = loss.ewm(alpha=1.0 / period, adjust=False, min_periods=period).mean()
+    rs = avg_gain / avg_loss.replace(0, float("nan"))
+    out = 100.0 - 100.0 / (1.0 + rs)
+    return out.fillna(100.0)
+
+
+def atr(df, period=14):
+    import pandas as pd
+    high, low, close = df["High"], df["Low"], df["Close"]
+    prev = close.shift(1)
+    tr = pd.concat([(high - low), (high - prev).abs(), (low - prev).abs()], axis=1).max(axis=1)
+    return tr.ewm(alpha=1.0 / period, adjust=False, min_periods=period).mean()
+
+
+def compute_trend(m15) -> dict:
+    m15 = m15.copy()
+    for col in ("High", "Low", "Close"):
+        m15[col] = m15[col].astype(float)
+    close = m15["Close"]
+    e20 = ema(close, 20)
+    e50 = ema(close, 50)
+    r = rsi(close, 14)
+    a = atr(m15, 14)
+
+    c = float(close.iloc[-1])
+    v20 = float(e20.iloc[-1])
+    v50 = float(e50.iloc[-1])
+    vrsi = float(r.iloc[-1])
+    vatr = float(a.iloc[-1])
+    if math.isnan(vatr):
+        vatr = float((m15["High"] - m15["Low"]).tail(14).mean())
+    vatr = max(vatr, 0.25)
+    slope20 = float(e20.iloc[-1] - e20.iloc[-5])  # zmiana EMA20 w ciągu ostatniej godziny
+    gap = v20 - v50
+    gap_atr = gap / vatr
+    slope_atr = slope20 / vatr
+
+    # cena moze byc minimalnie pod/nad EMA20 (do 0.15 ATR) bez zmiany oceny
+    near = 0.15 * vatr
+    up = gap_atr >= 0.20 and c >= v20 - near and vrsi >= 51 and slope_atr >= -0.05
+    down = gap_atr <= -0.20 and c <= v20 + near and vrsi <= 49 and slope_atr <= 0.05
+    if not up and c > max(v20, v50) and vrsi >= 60 and slope_atr > 0.15 and gap_atr > 0:
+        up = True
+    if not down and c < min(v20, v50) and vrsi <= 40 and slope_atr < -0.15 and gap_atr < 0:
+        down = True
+
+    status = "WZROSTOWY" if up else ("SPADKOWY" if down else "KONSOLIDACJA")
+    rel = ">" if gap > 0 else ("<" if gap < 0 else "=")
+    detail = f"EMA20 {rel} EMA50 · RSI {vrsi:.0f}"
+    strength = max(0.0, min(100.0, 50.0 + gap_atr * 25.0 + (vrsi - 50.0)))
+
+    return {
+        "status": status,
+        "basis": "15m · EMA20/50 + RSI",
+        "detail": detail,
+        "ema20": round(v20, 2),
+        "ema50": round(v50, 2),
+        "rsi14": round(vrsi, 1),
+        "atr14": round(vatr, 2),
+        "ema_gap_atr": round(gap_atr, 3),
+        "ema20_slope_1h": round(slope20, 2),
+        "close_15m": round(c, 2),
+        "strength": round(strength),
+        "interval": "15m",
+    }
+
+
+# ----------------------------------------------------------------------------
+# 3. Newsy RSS
+# ----------------------------------------------------------------------------
+
+def strip_html(s: str) -> str:
+    s = re.sub(r"<[^>]+>", " ", s or "")
+    s = html.unescape(s)
+    return re.sub(r"\s+", " ", s).strip()
+
+
+def parse_date(s):
+    if not s:
+        return None
+    s = s.strip()
+    try:
+        dt = parsedate_to_datetime(s)
+        if dt.tzinfo is None:
+            dt = dt.replace(tzinfo=timezone.utc)
+        return dt.astimezone(timezone.utc)
+    except Exception:
+        pass
+    try:
+        dt = datetime.fromisoformat(s.replace("Z", "+00:00"))
+        if dt.tzinfo is None:
+            dt = dt.replace(tzinfo=timezone.utc)
+        return dt.astimezone(timezone.utc)
+    except Exception:
+        return None
+
+
+def local(tag: str) -> str:
+    return tag.split("}")[-1] if "}" in tag else tag
+
+
+def parse_feed(source: str, xml_bytes: bytes) -> list:
+    items = []
+    try:
+        root = ET.fromstring(xml_bytes)
+    except ET.ParseError:
+        txt = xml_bytes.decode("utf-8", errors="ignore")
+        start = txt.find("<")
+        try:
+            root = ET.fromstring(txt[start:].encode("utf-8"))
+        except Exception:
+            return items
+    for el in root.iter():
+        if local(el.tag) not in ("item", "entry"):
+            continue
+        title = link = desc = date = None
+        item_source = source
+        for ch in el:
+            cn = local(ch.tag)
+            if cn == "title" and ch.text:
+                title = strip_html(ch.text)
+            elif cn == "link":
+                if ch.text and ch.text.strip():
+                    link = ch.text.strip()
+                elif ch.get("href"):
+                    link = ch.get("href")
+            elif cn in ("description", "summary", "content") and not desc:
+                desc = strip_html(ch.text or "".join(ch.itertext()))
+            elif cn in ("pubDate", "published", "updated", "date") and ch.text and not date:
+                date = ch.text
+        if not title or not link:
+            continue
+        if item_source.startswith("Google News") and " - " in title:
+            head, _, tail = title.rpartition(" - ")
+            if head and len(tail) < 40:
+                title = head.strip()
+                item_source = item_source + " / " + tail.strip()
+        items.append({
+            "source": item_source,
+            "title": title,
+            "url": link,
+            "desc": (desc or "")[:400],
+            "published": parse_date(date),
+        })
+    return items
+
+
+def norm_url(u: str) -> str:
+    try:
+        p = urllib.parse.urlsplit(u)
+        return (p.netloc.lower().replace("www.", "") + p.path.rstrip("/")).lower()
+    except Exception:
+        return u.lower()
+
+
+def norm_title(t: str) -> str:
+    t = t.lower()
+    t = re.sub(r"[^a-z0-9ąćęłńóśźż ]+", " ", t)
+    return re.sub(r"\s+", " ", t).strip()
+
+
+def item_id(it: dict) -> str:
+    key = norm_title(it["title"]) or norm_url(it["url"])
+    return hashlib.sha1(key.encode("utf-8")).hexdigest()[:16]
+
+
+RELEVANCE = [
+    (5, r"\bnasdaq\b|\bndx\b|\bqqq\b"),
+    (4, r"\bnvidia\b|\bnvda\b|\bapple\b|\baapl\b|\bmicrosoft\b|\bmsft\b|\balphabet\b|\bgoogle\b|\bamazon\b|\bmeta\b|\btesla\b|\bbroadcom\b|\bamd\b|\bmicron\b"),
+    (4, r"\bfed\b|federal reserve|\bpowell\b|\bfomc\b|interest rates?|rate (cut|hike)s?"),
+    (4, r"\bcpi\b|inflation|\bpce\b|payrolls?|jobs report|unemployment|\bgdp\b|\bpmi\b|retail sales|jobless claims"),
+    (3, r"\bstocks?\b|wall street|s&p 500|futures|\btech\b|technology|semiconductor|chips?\b|\bai\b|artificial intelligence"),
+    (3, r"tariffs?|trade war|china|trump|treasury|yields?|bond|dollar"),
+    (2, r"earnings|shares|market|investor|economy|economic"),
+]
+NOISE = r"\b(recipe|horoscope|celebrity|nfl|nba|movie|travel|credit card|best savings|personal finance|retirement|moneyist|secret santa|dividend|declares)\b"
+CLICKBAIT = r"(\d+ (\w+ ){0,3}stocks|stocks to|bargain|better buy|stock forum|buy ratings|moats|upside|growth stock|reasons why|could surge|could rally|analysts think|analysts believe|takeaways|i'm buying|i’d add|i'd add|favorite stock|momentum stock|incredible|should you buy|prediction:|\bstocks? to (buy|watch|own)|reasons to buy|best \d+ stocks|in \d+ years|what a \$|here.s what|is .* fully valued|could grow into|price target|according to history|opinion:|forget |\?$)"
+SOURCE_BONUS = {
+    "Investing.com": 4,
+    "CNBC": 3,
+    "MarketWatch Bulletins": 3,
+    "Google News": 2,
+    "Federal Reserve": 1,
+}
+
+
+def relevance(it: dict) -> int:
+    text = (it["title"] + " " + it.get("desc", "")).lower()
+    score = 0
+    for w, pat in RELEVANCE:
+        if re.search(pat, text):
+            score += w
+    for prefix, bonus in SOURCE_BONUS.items():
+        if it["source"].startswith(prefix):
+            score += bonus
+            break
+    if it["source"].startswith("Yahoo Finance"):
+        score -= 1
+    if re.search(CLICKBAIT, it["title"].lower()):
+        score -= 6
+    if re.search(NOISE, text):
+        score -= 8
+    if it["source"] == "Federal Reserve" and re.search(r"enforcement action|invites comment|fixed-dollar", text):
+        score -= 8
+    if re.search(r"stocks (lower|higher) at close of trade|israel|turkey|morocco|sensex|nifty|kospi", it["title"].lower()):
+        score -= 6
+    return score
+
+
+def fetch_news():
+    all_items = []
+    status = []
+    for source, url in RSS_FEEDS:
+        try:
+            data = http_get(url, timeout=15)
+            items = parse_feed(source, data)
+            status.append(f"{source}: {len(items)}")
+            all_items.extend(items)
+        except Exception as e:  # noqa
+            status.append(f"{source}: BLAD {type(e).__name__}")
+    now = now_utc()
+    seen_urls, seen_titles = set(), set()
+    uniq = []
+    for it in all_items:
+        if it["published"] is None:
+            it["published"] = now
+        age_h = (now - it["published"]).total_seconds() / 3600.0
+        if age_h > 72 or age_h < -2:
+            continue
+        nu, nt = norm_url(it["url"]), norm_title(it["title"])
+        if nu in seen_urls or nt in seen_titles or len(nt) < 8:
+            continue
+        seen_urls.add(nu)
+        seen_titles.add(nt)
+        it["id"] = item_id(it)
+        it["relevance"] = relevance(it)
+        it["age_h"] = age_h
+        uniq.append(it)
+    return uniq, status
+
+
+# ----------------------------------------------------------------------------
+# 4a. Tryb zapasowy (bez AI)
+# ----------------------------------------------------------------------------
+
+MACRO_PAT = r"\bfed\b|federal reserve|powell|fomc|interest rates?|rate (cut|hike)|\bcpi\b|inflation|\bpce\b|payrolls?|jobs report|unemployment|\bgdp\b|\bpmi\b|retail sales|jobless claims|treasury|yields?|economy|economic|tariffs?|trade|central bank|ecb"
+IMPORTANT_PAT = r"\b(breaking|emergency|crash|crashes|plunge|plunges|soar|soars|surge|surges|selloff|sell-off|rout|record high|all-time high|halt|halts|war|attack|attacks|sanctions?|shutdown|crisis|surprise|shock)\b|retaliation|countermeasures"
+BULL_PAT = r"\b(surge|surges|soar|soars|rally|rallies|jump|jumps|gain|gains|rise|rises|record high|all-time high|beat|beats|optimism|rate cut|cuts rates|boost|higher)\b"
+BEAR_PAT = r"\b(plunge|plunges|crash|falls?|drop|drops|sink|sinks|slump|selloff|sell-off|rout|tumble|tumbles|miss|misses|fear|fears|recession|rate hike|hikes rates|tariffs?|lower|warns?)\b"
+
+# Prosty słownik dla trybu zapasowego (bez AI nagłówki są tłumaczone tylko częściowo).
+GLOSSARY = [
+    (r"\bFederal Reserve\b", "Fed"), (r"\bstocks\b", "akcje"), (r"\bstock\b", "akcje"),
+    (r"\bshares\b", "akcje"), (r"\bmarkets\b", "rynki"), (r"\bmarket\b", "rynek"),
+    (r"\bfutures\b", "kontrakty terminowe"), (r"\binflation\b", "inflacja"),
+    (r"\binterest rates\b", "stopy procentowe"), (r"\brate cut\b", "obniżka stóp"),
+    (r"\brate hike\b", "podwyżka stóp"), (r"\bearnings\b", "wyniki"),
+    (r"\bjobs report\b", "raport z rynku pracy"), (r"\bunemployment\b", "bezrobocie"),
+    (r"\btariffs\b", "cła"), (r"\btariff\b", "cła"), (r"\btrade war\b", "wojna handlowa"),
+    (r"\byields\b", "rentowności"), (r"\btech stocks\b", "spółki technologiczne"),
+    (r"\bsurges\b", "mocno rośnie"), (r"\bsoars\b", "gwałtownie rośnie"), (r"\bjumps\b", "rośnie"),
+    (r"\brises\b", "rośnie"), (r"\bgains\b", "zyskuje"), (r"\brally\b", "rajd"),
+    (r"\bfalls\b", "spada"), (r"\bdrops\b", "spada"), (r"\bplunges\b", "gwałtownie spada"),
+    (r"\btumbles\b", "mocno spada"), (r"\brecord high\b", "rekordowy szczyt"),
+    (r"\binvestors\b", "inwestorzy"), (r"\bsays\b", "mówi"), (r"\bafter\b", "po"),
+    (r"\bamid\b", "wśród"), (r"\band\b", "i"), (r"\bwhy\b", "dlaczego"), (r"\bhow\b", "jak"),
+    (r"\bdata\b", "dane"), (r"\breport\b", "raport"), (r"\btoday\b", "dziś"),
+    (r"\bChina\b", "Chiny"), (r"\bU\.S\.\b", "USA"),
+]
+
+
+def rule_translate(title: str) -> str:
+    # Bez AI nie tlumaczymy slowo po slowie (dawalo mieszanke PL/EN).
+    # Zostawiamy oryginalny naglowek; opis pod nim jest po polsku.
+    return title.strip()
+
+
+def rule_classify(it: dict) -> dict:
+    text = (it["title"] + " " + it.get("desc", "")).lower()
+    is_macro = bool(re.search(MACRO_PAT, text))
+    is_important = bool(re.search(IMPORTANT_PAT, text))
+    rel = it.get("relevance", 0)
+    impact = 2
+    if rel >= 5:
+        impact = 3
+    if is_important and rel >= 4:
+        impact = 4
+    if is_important and rel >= 8:
+        impact = 5
+    if it.get("age_h", 0) > 24:
+        impact = min(impact, 3)
+    if is_important and impact >= 4:
+        cat = "WAŻNE"
+    elif is_macro:
+        cat = "MAKRO"
+    else:
+        cat = "RYNEK"
+    bull = len(re.findall(BULL_PAT, text))
+    bear = len(re.findall(BEAR_PAT, text))
+    direction = "WZROSTOWY" if bull > bear else ("SPADKOWY" if bear > bull else "NEUTRALNY")
+    src = it["source"]
+    if cat == "MAKRO":
+        summary = f"Informacja makroekonomiczna ({src}), która może wpłynąć na nastroje na Nasdaq 100."
+    elif cat == "WAŻNE":
+        summary = f"Istotna wiadomość rynkowa ({src}) – warto obserwować reakcję US100."
+    else:
+        summary = f"Wiadomość rynkowa ({src}) dotycząca spółek lub nastrojów na giełdzie USA."
+    return {
+        "title_pl": rule_translate(it["title"]),
+        "summary_pl": summary,
+        "category": cat,
+        "impact": impact,
+        "direction": direction,
+    }
+
+
+# ----------------------------------------------------------------------------
+# 4b. Gemini (Google AI Studio)
+# ----------------------------------------------------------------------------
+
+def gemini_models() -> list:
+    env = (os.environ.get("GEMINI_MODEL") or "").strip()
+    models = [env] if env else []
+    for m in ["gemini-2.5-flash", "gemini-2.0-flash", "gemini-flash-latest", "gemini-2.5-flash-lite"]:
+        if m not in models:
+            models.append(m)
+    return models
+
+
+def gemini_generate(prompt: str, api_key: str):
+    last_err = ""
+    for model in gemini_models():
+        url = "https://generativelanguage.googleapis.com/v1beta/models/" + urllib.parse.quote(model) + ":generateContent"
+        payload = {
+            "contents": [{"role": "user", "parts": [{"text": prompt}]}],
+            "generationConfig": {"temperature": 0.2, "responseMimeType": "application/json"},
+        }
+        for attempt in range(2):
+            try:
+                resp = http_post_json(url, payload, {"x-goog-api-key": api_key}, timeout=90)
+                text = resp["candidates"][0]["content"]["parts"][0]["text"].strip()
+                if text.startswith(FENCE):
+                    text = re.sub("^" + FENCE + r"(?:json)?\s*|\s*" + FENCE + "$", "", text)
+                return json.loads(text), model
+            except urllib.error.HTTPError as e:
+                body = ""
+                try:
+                    body = e.read().decode("utf-8", errors="ignore")[:200]
+                except Exception:
+                    pass
+                last_err = f"{model}: HTTP {e.code} {body}"
+                log("Gemini błąd:", last_err)
+                if e.code == 429 and attempt == 0:
+                    time.sleep(8)
+                    continue
+                break
+            except Exception as e:  # noqa
+                last_err = f"{model}: {type(e).__name__} {e}"
+                log("Gemini błąd:", last_err)
+                break
+    return None, last_err
+
+
+def build_prompt(candidates: list, trend: dict, market: dict) -> str:
+    lines = []
+    for it in candidates:
+        pub = it["published"].astimezone(WARSAW).strftime("%d.%m %H:%M")
+        lines.append(json.dumps({
+            "id": it["id"], "source": it["source"], "time_pl": pub,
+            "title": it["title"], "desc": it.get("desc", "")[:250],
+        }, ensure_ascii=False))
+    news_block = "\n".join(lines)
+    trend_block = json.dumps({
+        "tendencja_15m": trend["status"], "opis": trend.get("detail"), "rsi14": trend.get("rsi14"),
+        "ema20": trend.get("ema20"), "ema50": trend.get("ema50"), "atr14": trend.get("atr14"),
+        "cena_NQF": market["price"], "zmiana_dzienna_pct": round(market["change_pct"], 2),
+        "rynek_otwarty": market["market_open"],
+    }, ensure_ascii=False)
+    return f"""Jesteś analitykiem rynku Nasdaq 100 (US100). Piszesz po polsku, naturalnie i zwięźle.
+Poniżej lista nagłówków (JSON per linia). Wybierz maksymalnie {MAX_NEWS} najważniejszych dla indeksu US100 / Nasdaq 100
+(pomijaj tematy niezwiązane z rynkiem, np. lifestyle, sport). Nie powtarzaj tej samej informacji z różnych źródeł.
+
+Dla każdej wybranej pozycji zwróć:
+- id: dokładnie to samo id co w danych wejściowych
+- title_pl: naturalne tłumaczenie nagłówka na polski (krótko)
+- summary_pl: 1 krótkie zdanie po polsku, co to oznacza dla US100 (max 140 znaków)
+- category: "WAŻNE" (pilne wydarzenie o dużym znaczeniu), "MAKRO" (dane makro, Fed, stopy, inflacja, cła, polityka gospodarcza) albo "RYNEK" (spółki, sektory, nastroje giełdowe)
+- impact: liczba całkowita 1-5, jak mocno news może ruszyć US100 (5 = bardzo mocno, np. decyzja Fed, CPI; 1 = marginalnie)
+- direction: "WZROSTOWY", "SPADKOWY" albo "NEUTRALNY" - prawdopodobny kierunek wpływu na US100
+
+Dodatkowo napisz "analysis_pl": dokładnie 2 zwięzłe zdania po polsku łączące techniczną tendencję (NQ=F, interwał 15m, EMA20/50, RSI) z najważniejszymi newsami.
+Nie podawaj rekomendacji kupna/sprzedaży. Jeśli rynek jest zamknięty, możesz to zaznaczyć.
+
+DANE TECHNICZNE:
+{trend_block}
+
+NAGŁÓWKI:
+{news_block}
+
+Zwróć wyłącznie JSON w formacie:
+{{"items": [{{"id": "...", "title_pl": "...", "summary_pl": "...", "category": "...", "impact": 3, "direction": "..."}}], "analysis_pl": "..."}}
+"""
+
+
+def clamp_impact(v) -> int:
+    try:
+        i = int(round(float(v)))
+    except Exception:
+        i = 2
+    return max(1, min(5, i))
+
+
+def clean_cat(v) -> str:
+    v = str(v or "").upper().strip().replace("WAZNE", "WAŻNE")
+    return v if v in ("WAŻNE", "RYNEK", "MAKRO") else "RYNEK"
+
+
+def clean_dir(v) -> str:
+    v = str(v or "").upper().strip()
+    return v if v in ("WZROSTOWY", "SPADKOWY", "NEUTRALNY") else "NEUTRALNY"
+
+
+def fallback_analysis(trend: dict, market: dict, news: list) -> str:
+    st = trend["status"]
+    detail = trend.get("detail", "")
+    if st == "WZROSTOWY":
+        s1 = f"Na interwale 15m kontrakt NQ=F pokazuje tendencję wzrostową ({detail}), kupujący mają przewagę."
+    elif st == "SPADKOWY":
+        s1 = f"Na interwale 15m kontrakt NQ=F pokazuje tendencję spadkową ({detail}), sprzedający mają przewagę."
+    else:
+        s1 = f"Na interwale 15m kontrakt NQ=F jest w konsolidacji ({detail}), bez wyraźnej przewagi żadnej ze stron."
+    top = news[0] if news else None
+    if top:
+        s2 = f"Wśród informacji wyróżnia się: „{top['title_pl']}” (wpływ {top['impact']}/5); kierunek warto potwierdzić na wykresie."
+    else:
+        s2 = "Brak świeżych istotnych informacji; kierunek warto potwierdzić na wykresie."
+    if not market["market_open"]:
+        s2 += " Rynek kontraktów jest obecnie zamknięty."
+    return s1 + " " + s2
+
+
+# ----------------------------------------------------------------------------
+# 6. ntfy push
+# ----------------------------------------------------------------------------
+
+def send_ntfy(topic: str, item: dict) -> bool:
+    server = (os.environ.get("NTFY_SERVER") or "https://ntfy.sh").rstrip("/")
+    url = f"{server}/{urllib.parse.quote(topic)}"
+    arrow = {"WZROSTOWY": "↗", "SPADKOWY": "↘"}.get(item.get("direction"), "→")
+    title = f"US100 {item['category']} · wpływ {item['impact']}/5"
+    body = (f"{item['title_pl']}\n{item.get('summary_pl', '')}\n"
+            f"{arrow} {item.get('direction', 'NEUTRALNY')} · {item.get('time_pl', '')} (czas PL) · {item.get('source', '')}")
+    headers = {
+        "Title": "=?UTF-8?B?" + base64.b64encode(title.encode("utf-8")).decode("ascii") + "?=",
+        "Priority": "urgent" if item["impact"] >= 5 else "high",
+        "Tags": "rotating_light" if item["impact"] >= 5 else "warning",
+        "Content-Type": "text/plain; charset=utf-8",
+        "User-Agent": UA,
+    }
+    if item.get("url"):
+        headers["Click"] = item["url"]
+    token = os.environ.get("NTFY_TOKEN")
+    if token:
+        headers["Authorization"] = f"Bearer {token}"
+    try:
+        req = urllib.request.Request(url, data=body.encode("utf-8"), headers=headers, method="POST")
+        with urllib.request.urlopen(req, timeout=20) as resp:
+            return 200 <= resp.status < 300
+    except Exception as e:  # noqa
+        log("ntfy błąd:", e)
+        return False
+
+
+# ----------------------------------------------------------------------------
+# Główna logika
+# ----------------------------------------------------------------------------
+
+def rank(it) -> float:
+    fresh = max(0.0, 1.0 - it["age_h"] / 48.0)
+    return it["relevance"] + 4.0 * fresh
+
+
+def main() -> int:
+    DOCS.mkdir(parents=True, exist_ok=True)
+    dry = os.environ.get("RADAR_DRY_RUN") == "1"
+    now = now_utc()
+    prev = load_json(RADAR_PATH, {}) or {}
+    seen_doc = load_json(SEEN_PATH, {}) or {}
+    if not isinstance(seen_doc, dict):
+        seen_doc = {}
+    seen: dict = seen_doc.get("seen", {}) or {}
+    notified: dict = seen_doc.get("notified", {}) or {}
+    first_run = not bool(seen_doc.get("initialized"))
+
+    # --- rynek ---
+    market_ok = True
+    try:
+        market = fetch_market()
+        trend = compute_trend(market["m15"])
+    except Exception as e:  # noqa
+        log("Dane rynkowe niedostępne:", e)
+        market_ok = False
+        pm = prev.get("market") or {}
+        pt = prev.get("trend") or {}
+        market = {
+            "price": float(pm.get("price") or 0.0),
+            "change_pct": float(pm.get("change_pct") or 0.0),
+            "prev_close": float(pm.get("prev_close") or 0.0),
+            "market_open": False,
+            "last_trade_time": now,
+            "day_high": pm.get("day_high"),
+            "day_low": pm.get("day_low"),
+        }
+        trend = pt or {"status": "KONSOLIDACJA", "basis": "15m · EMA20/50 + RSI", "detail": "brak danych"}
+        if pm.get("last_trade_pl"):
+            market["last_trade_pl_prev"] = pm.get("last_trade_pl")
+
+    # --- newsy ---
+    raw_news, feed_status = fetch_news()
+    log("Kanały RSS:", "; ".join(feed_status))
+    log(f"Unikalne newsy z ostatnich 72h: {len(raw_news)}")
+
+    raw_news.sort(key=rank, reverse=True)
+    candidates = [it for it in raw_news if it["relevance"] >= 2][:35]
+    if len(candidates) < 8:
+        candidates = raw_news[:20]
+    by_id = {it["id"]: it for it in raw_news}
+
+    prev_news = {n.get("id"): n for n in (prev.get("news") or []) if isinstance(n, dict)}
+
+    api_key = (os.environ.get("GEMINI_API_KEY") or "").strip()
+    ai_used = "fallback"
+    ai_note = ""
+    ai_items: dict = {}
+    ai_analysis = None
+
+    new_for_ai = [it for it in candidates
+                  if it["id"] not in prev_news or prev_news[it["id"]].get("ai") != "gemini"]
+    if api_key and candidates:
+        if new_for_ai or (prev.get("analysis") or {}).get("source") != "gemini":
+            result, info = gemini_generate(build_prompt(candidates, trend, market), api_key)
+            if result and isinstance(result.get("items"), list):
+                ai_used = "gemini"
+                ai_note = info
+                for rr in result["items"]:
+                    if isinstance(rr, dict) and rr.get("id") in by_id:
+                        ai_items[rr["id"]] = rr
+                if isinstance(result.get("analysis_pl"), str) and len(result["analysis_pl"].strip()) > 20:
+                    ai_analysis = result["analysis_pl"].strip()
+            else:
+                ai_note = info or "brak odpowiedzi"
+        else:
+            ai_used = "gemini"
+            ai_note = "bez zmian"
+    elif not api_key:
+        ai_note = "brak GEMINI_API_KEY"
+
+    news_out = []
+    for it in candidates:
+        base = {
+            "id": it["id"],
+            "source": it["source"],
+            "url": it["url"],
+            "title_original": it["title"],
+            "published_at": it["published"].astimezone(WARSAW).isoformat(timespec="minutes"),
+            "time_pl": pl_datetime_short(it["published"], now),
+            "_published": it["published"],
+        }
+        if it["id"] in ai_items:
+            rr = ai_items[it["id"]]
+            base.update({
+                "title_pl": strip_html(str(rr.get("title_pl") or it["title"]))[:200],
+                "summary_pl": strip_html(str(rr.get("summary_pl") or ""))[:220],
+                "category": clean_cat(rr.get("category")),
+                "impact": clamp_impact(rr.get("impact")),
+                "direction": clean_dir(rr.get("direction")),
+                "ai": "gemini",
+            })
+        elif it["id"] in prev_news and prev_news[it["id"]].get("ai") == "gemini" and ai_used == "gemini":
+            p = prev_news[it["id"]]
+            base.update({k: p.get(k) for k in ("title_pl", "summary_pl", "category", "impact", "direction", "ai")})
+        else:
+            base.update(rule_classify(it))
+            base["ai"] = "fallback"
+        if not base.get("summary_pl"):
+            base["summary_pl"] = rule_classify(it)["summary_pl"]
+        news_out.append(base)
+
+    if ai_items:
+        chosen = [n for n in news_out if n["id"] in ai_items]
+        rest = [n for n in news_out if n["id"] not in ai_items]
+        news_out = chosen + (rest if len(chosen) < 10 else [])
+
+    # wcześniejsze newsy z historii (do 48h), żeby lista nie skakała
+    ids_now = {n["id"] for n in news_out}
+    for pid, p in prev_news.items():
+        if pid in ids_now:
+            continue
+        try:
+            pdt = datetime.fromisoformat(p["published_at"])
+        except Exception:
+            continue
+        if pdt.tzinfo is None:
+            pdt = pdt.replace(tzinfo=WARSAW)
+        if (now - pdt).total_seconds() > 48 * 3600:
+            continue
+        q = dict(p)
+        q["_published"] = pdt
+        q["time_pl"] = pl_datetime_short(pdt, now)
+        news_out.append(q)
+
+    def final_rank(n):
+        age_h = (now - n["_published"]).total_seconds() / 3600.0
+        return n.get("impact", 2) * 1.2 + max(0.0, 6.0 - age_h / 4.0) + (0.5 if n.get("ai") == "gemini" else 0)
+
+    news_out.sort(key=final_rank, reverse=True)
+    news_out = news_out[:MAX_NEWS]
+
+    # jeśli wszystkie kanały padły i nie ma nic - zostaw poprzednią listę
+    if not news_out and prev.get("news"):
+        news_out = []
+        for p in prev["news"]:
+            q = dict(p)
+            try:
+                q["_published"] = datetime.fromisoformat(p["published_at"])
+            except Exception:
+                q["_published"] = now
+            news_out.append(q)
+
+    # --- analiza ---
+    if ai_analysis:
+        analysis = {"text_pl": ai_analysis, "source": "gemini"}
+    elif ai_used == "gemini" and (prev.get("analysis") or {}).get("source") == "gemini" and not new_for_ai:
+        analysis = prev["analysis"]
+    else:
+        analysis = {"text_pl": fallback_analysis(trend, market, news_out), "source": "fallback"}
+
+    # --- push ntfy ---
+    topic = (os.environ.get("NTFY_TOPIC") or "").strip()
+    pushed = []
+    stamp = now.isoformat(timespec="seconds")
+    for n in news_out:
+        nid = n["id"]
+        seen.setdefault(nid, stamp)
+        age_h = (now - n["_published"]).total_seconds() / 3600.0
+        if (n.get("impact") or 0) >= NOTIFY_MIN_IMPACT and nid not in notified and not first_run and age_h <= NOTIFY_MAX_AGE_H:
+            if topic and not dry:
+                if send_ntfy(topic, n):
+                    notified[nid] = stamp
+                    pushed.append(n["title_pl"])
+            else:
+                notified[nid] = stamp
+                pushed.append("(bez wysyłki) " + n["title_pl"])
+    if first_run:
+        for n in news_out:
+            notified.setdefault(n["id"], stamp)
+        log("Pierwsze uruchomienie: oznaczono bieżące newsy jako znane (bez push).")
+
+    cutoff = now - timedelta(days=SEEN_KEEP_DAYS)
+
+    def fresh_map(m):
+        out = {}
+        for k, v in m.items():
+            try:
+                if datetime.fromisoformat(v) >= cutoff:
+                    out[k] = v
+            except Exception:
+                pass
+        return out
+
+    seen = fresh_map(seen)
+    notified = fresh_map(notified)
+
+    # --- zapis ---
+    price = market["price"]
+    change = market["change_pct"]
+    last_trade_date = market["last_trade_time"].astimezone(WARSAW).date()
+    change_suffix = "dzisiaj" if market["market_open"] or last_trade_date == now.astimezone(WARSAW).date() else "ostatnia sesja"
+    lt_pl = market.get("last_trade_pl_prev") or market["last_trade_time"].astimezone(WARSAW).strftime("%d.%m.%Y %H:%M")
+    radar = {
+        "schema": 1,
+        "updated_at": now.astimezone(WARSAW).isoformat(timespec="seconds"),
+        "updated_time_pl": pl_time(now),
+        "updated_label": f"Aktualizacja: {pl_time(now)} (czas PL)",
+        "market": {
+            "symbol": "NQ=F",
+            "label": "US100 (NQ=F · nie XTB)",
+            "price": round(price, 2),
+            "price_pl": pl_number(price, 1) if price else "—",
+            "prev_close": round(market.get("prev_close") or 0.0, 2),
+            "change_pct": round(change, 3),
+            "change_pl": f"{pl_pct(change)} · {change_suffix}",
+            "market_open": bool(market["market_open"]),
+            "status": "NA ŻYWO" if market["market_open"] else "ZAMKNIĘTY",
+            "last_trade_pl": lt_pl,
+            "day_high": market.get("day_high"),
+            "day_low": market.get("day_low"),
+            "data_ok": market_ok,
+            "note": "Cena kontraktu futures NQ=F z Yahoo Finance – może różnić się od ceny US100 na XTB.",
+        },
+        "trend": trend,
+        "news": [{k: v for k, v in n.items() if not k.startswith("_")} for n in news_out],
+        "analysis": analysis,
+        "meta": {
+            "ai": ai_used,
+            "ai_note": ai_note,
+            "news_count": len(news_out),
+            "feeds": feed_status,
+            "push_sent": pushed,
+            "generator": "us100-market-radar backend",
+        },
+    }
+    save_json(RADAR_PATH, radar)
+    if not dry:
+        save_json(SEEN_PATH, {"initialized": True, "updated_at": stamp, "seen": seen, "notified": notified})
+    write_index(radar)
+
+    log(f"Cena NQ=F: {radar['market']['price_pl']} ({radar['market']['change_pl']}), status: {radar['market']['status']}, ostatnia transakcja: {radar['market']['last_trade_pl']} PL")
+    log(f"Tendencja: {trend['status']} ({trend.get('detail')}), EMA20={trend.get('ema20')} EMA50={trend.get('ema50')} RSI14={trend.get('rsi14')} ATR14={trend.get('atr14')}")
+    log(f"AI: {ai_used} ({ai_note}); newsów w radar.json: {len(news_out)}; push: {len(pushed)}")
+    for n in radar["news"][:6]:
+        log(f"  [{n['category']}] {n['impact']}/5 {n['time_pl']} {n['title_pl']}  ({n['source']})")
+    log("Analiza:", analysis["text_pl"])
+    return 0
+
+
+# ----------------------------------------------------------------------------
+# Podgląd WWW (docs/index.html)
+# ----------------------------------------------------------------------------
+
+INDEX_TEMPLATE = r"""<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0A0D12">
+<title>US100 Market Radar</title>
+<style>
+  :root { --bg:#0A0D12; --card:#141922; --border:#232A36; --text:#F3F4F6; --muted:#9CA3AF; --green:#22C55E; --red:#EF4444; --amber:#F59E0B; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; }
+  .wrap { max-width: 520px; margin: 0 auto; padding: 18px 14px 40px; }
+  .hdr { display:flex; align-items:center; justify-content:space-between; gap:10px; }
+  h1 { font-size: 22px; margin:0; letter-spacing:.3px; font-weight:800; }
+  .sub { color: var(--muted); font-size: 12px; letter-spacing: 1.5px; margin-top: 3px; }
+  .right { display:flex; align-items:center; gap:8px; }
+  .pill { font-size: 12px; font-weight: 700; padding: 5px 10px; border-radius: 999px; background: rgba(156,163,175,.15); color: var(--muted); white-space: nowrap; }
+  .pill.open { background: rgba(34,197,94,.15); color: var(--green); }
+  button.refresh { width: 36px; height: 36px; border-radius: 50%; border: 1px solid var(--border); background: var(--card); color: var(--text); font-size: 18px; cursor: pointer; }
+  .cards { display:grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 16px; }
+  .card { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 14px; min-width: 0; }
+  .label { color: var(--muted); font-size: 12px; font-weight: 600; letter-spacing: .4px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .price { font-size: 30px; font-weight: 800; margin-top: 8px; white-space: nowrap; }
+  .chg { font-size: 13px; margin-top: 6px; font-weight: 600; }
+  .up { color: var(--green); } .down { color: var(--red); } .flat { color: var(--muted); }
+  .trend { font-size: clamp(15px, 5.2vw, 24px); font-weight: 800; margin-top: 10px; white-space: nowrap; letter-spacing: .2px; }
+  .t-WZROSTOWY { color: var(--green); } .t-SPADKOWY { color: var(--red); } .t-KONSOLIDACJA { color: var(--amber); }
+  .basis { color: var(--muted); font-size: 12px; margin-top: 8px; }
+  h2 { font-size: 15px; letter-spacing: .8px; margin: 22px 0 10px; font-weight: 800; }
+  .news { display:flex; gap: 10px; padding: 10px 0; border-bottom: 1px solid rgba(35,42,54,.6); text-decoration: none; color: inherit; }
+  .badge { flex: 0 0 auto; font-size: 11px; font-weight: 800; padding: 4px 8px; border-radius: 8px; height: fit-content; letter-spacing: .4px; }
+  .b-WAZNE { background: rgba(239,68,68,.18); color: #F87171; }
+  .b-RYNEK { background: rgba(249,115,22,.18); color: #FB923C; }
+  .b-MAKRO { background: rgba(59,130,246,.18); color: #60A5FA; }
+  .nt { font-weight: 700; font-size: 15px; line-height: 1.3; }
+  .ns { color: #C3C8D1; font-size: 13px; margin-top: 3px; line-height: 1.35; }
+  .nm { color: var(--muted); font-size: 12px; margin-top: 5px; display:flex; gap: 8px; flex-wrap: wrap; }
+  .imp { border: 1px solid var(--border); border-radius: 6px; padding: 0 6px; }
+  .analysis { margin-top: 18px; }
+  .analysis .at { font-size: 13px; font-weight: 800; letter-spacing: .8px; color: #D1D5DB; }
+  .analysis p { margin: 8px 0 0; font-size: 14px; line-height: 1.45; }
+  .foot { display:flex; justify-content:space-between; color: var(--muted); font-size: 12px; margin-top: 16px; }
+  .note { color: #6B7280; font-size: 11px; margin-top: 14px; line-height: 1.4; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="hdr">
+    <div><h1>US100 MARKET RADAR</h1><div class="sub">AI MARKET INTELLIGENCE</div></div>
+    <div class="right"><span id="status" class="pill">…</span><button class="refresh" onclick="load()" title="Odśwież">⟳</button></div>
+  </div>
+  <div class="cards">
+    <div class="card"><div class="label">US100 (NQ=F · nie XTB)</div><div class="price" id="price">—</div><div class="chg" id="chg"></div></div>
+    <div class="card"><div class="label">TENDENCJA</div><div class="trend" id="trend">—</div><div class="basis" id="basis"></div></div>
+  </div>
+  <h2>NAJWAŻNIEJSZE INFORMACJE</h2>
+  <div id="news"></div>
+  <div class="card analysis"><div class="at">ANALIZA AI</div><p id="analysis"></p></div>
+  <div class="foot"><span id="updated"></span><span id="ai"></span></div>
+  <div class="note">Cena kontraktu futures NQ=F (Yahoo Finance) – może różnić się od ceny US100 na XTB. To nie jest rekomendacja inwestycyjna.</div>
+</div>
+<script id="embedded" type="application/json">__EMBEDDED_JSON__<\/script>
+<script>
+function esc(s){ return String(s==null?'':s).replace(/[&<>"']/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]; }); }
+function catClass(c){ return c === 'WAŻNE' ? 'b-WAZNE' : (c === 'MAKRO' ? 'b-MAKRO' : 'b-RYNEK'); }
+function render(d){
+  var m = d.market||{}, t = d.trend||{};
+  var st = document.getElementById('status');
+  st.textContent = m.status || (m.market_open ? 'NA ŻYWO' : 'ZAMKNIĘTY');
+  st.className = 'pill' + (m.market_open ? ' open' : '');
+  document.getElementById('price').textContent = m.price_pl || '—';
+  var chg = document.getElementById('chg');
+  chg.textContent = m.change_pl || '';
+  chg.className = 'chg ' + ((m.change_pct||0) > 0 ? 'up' : ((m.change_pct||0) < 0 ? 'down' : 'flat'));
+  var tr = document.getElementById('trend');
+  tr.textContent = t.status || '—';
+  tr.className = 'trend t-' + (t.status || '');
+  document.getElementById('basis').textContent = (t.basis || '15m · EMA20/50 + RSI') + (t.detail ? ' · ' + t.detail : '');
+  var box = document.getElementById('news');
+  var items = d.news || [];
+  box.innerHTML = items.map(function(n){
+    return '<a class="news" href="' + esc(n.url) + '" target="_blank" rel="noopener">' +
+      '<span class="badge ' + catClass(n.category) + '">' + esc(n.category) + '</span>' +
+      '<span><div class="nt">' + esc(n.title_pl) + '</div><div class="ns">' + esc(n.summary_pl) + '</div>' +
+      '<div class="nm"><span>' + esc(n.time_pl) + ' · ' + esc(n.source) + '</span><span class="imp">Wpływ: ' + esc(n.impact) + '/5</span></div></span></a>';
+  }).join('') || '<div class="ns">Brak informacji.</div>';
+  document.getElementById('analysis').textContent = (d.analysis||{}).text_pl || '';
+  document.getElementById('updated').textContent = d.updated_label || '';
+  document.getElementById('ai').textContent = (d.meta||{}).ai === 'gemini' ? 'AI: Gemini' : 'AI: tryb zapasowy';
+}
+async function load(){
+  try {
+    var r = await fetch('radar.json?t=' + Date.now(), {cache:'no-store'});
+    if(!r.ok) throw new Error(r.status);
+    render(await r.json());
+  } catch(e) {
+    try { render(JSON.parse(document.getElementById('embedded').textContent)); } catch(_) {}
+  }
+}
+load();
+setInterval(load, 5*60*1000);
+<\/script>
+</body>
+</html>
+"""
+
+
+def write_index(radar: dict) -> None:
+    embedded = json.dumps(radar, ensure_ascii=False).replace("</", "<\\/")
+    INDEX_PATH.write_text(INDEX_TEMPLATE.replace("__EMBEDDED_JSON__", embedded), encoding="utf-8")
+    (DOCS / ".nojekyll").write_text("", encoding="utf-8")
+
+
+if __name__ == "__main__":
+    try:
+        sys.exit(main())
+    except Exception as exc:
+        log("KRYTYCZNY BŁĄD:", repr(exc))
+        raise

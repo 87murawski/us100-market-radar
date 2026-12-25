@@ -1,0 +1,57 @@
+name: Budowanie APK US100 Market Radar
+
+on:
+  push:
+    paths:
+      - "android/**"
+      - ".github/workflows/build-apk.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Pobierz repozytorium
+        uses: actions/checkout@v4
+
+      - name: Java 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - name: Gradle
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: "8.11.1"
+
+      - name: Budowanie APK
+        working-directory: android
+        run: gradle assembleDebug --no-daemon --stacktrace
+
+      - name: Przygotowanie pliku APK
+        run: cp android/app/build/outputs/apk/debug/app-debug.apk US100-Market-Radar.apk
+
+      - name: Zapis APK jako artefakt
+        uses: actions/upload-artifact@v4
+        with:
+          name: US100-Market-Radar
+          path: US100-Market-Radar.apk
+          if-no-files-found: error
+
+      - name: Publikacja APK w wydaniu latest-apk
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if gh release view latest-apk >/dev/null 2>&1; then
+            gh release upload latest-apk US100-Market-Radar.apk --clobber
+          else
+            gh release create latest-apk US100-Market-Radar.apk \
+              --title "US100 Market Radar - najnowszy APK" \
+              --notes "Pobierz plik US100-Market-Radar.apk i zainstaluj go na telefonie z Androidem." \
+              --latest=false
+          fi
