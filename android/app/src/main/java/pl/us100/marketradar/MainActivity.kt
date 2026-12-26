@@ -76,13 +76,8 @@ class MainActivity : ComponentActivity() {
         RadarRefreshWorker.schedulePeriodic(this)
         CalendarScheduler.ensureChannel(this)
         CalendarScheduler.reschedule(this)
-        if (android.os.Build.VERSION.SDK_INT >= 33 &&
-            checkSelfPermission(android.Manifest.permission.POST_NOTIFICATIONS) != android.content.pm.PackageManager.PERMISSION_GRANTED &&
-            !getSharedPreferences(RadarRepository.PREFS, MODE_PRIVATE).getBoolean("asked_notifications", false)
-        ) {
-            getSharedPreferences(RadarRepository.PREFS, MODE_PRIVATE).edit().putBoolean("asked_notifications", true).apply()
-            requestPermissions(arrayOf(android.Manifest.permission.POST_NOTIFICATIONS), 41)
-        }
+        // Bez pytania o zgodę na powiadomienia: alerty przychodzą przez aplikację ntfy.
+        // Lokalne powiadomienia są opcjonalne i domyślnie wyłączone (zakładka Kalendarz).
         setContent {
             MaterialTheme(
                 colorScheme = darkColorScheme(
@@ -116,10 +111,16 @@ fun RadarScreen() {
     var history by remember { mutableStateOf(RadarRepository.cachedHistory(context)) }
     var calendar by remember { mutableStateOf(RadarRepository.cachedCalendar(context)) }
     var notifEnabled by remember { mutableStateOf(CalendarScheduler.notificationsEnabled(context)) }
+    var localAlerts by remember { mutableStateOf(CalendarScheduler.localAlertsEnabled(context)) }
     val permissionLauncher = androidx.activity.compose.rememberLauncherForActivityResult(
         androidx.activity.result.contract.ActivityResultContracts.RequestPermission()
     ) { granted ->
         notifEnabled = granted || CalendarScheduler.notificationsEnabled(context)
+        // zgoda dotyczy tylko opcjonalnych lokalnych powiadomień, które użytkownik sam włączył
+        if (!granted) {
+            CalendarScheduler.setLocalAlertsEnabled(context, false)
+            localAlerts = false
+        }
         CalendarScheduler.reschedule(context)
     }
     val onEnableNotifications: () -> Unit = {
@@ -145,6 +146,7 @@ fun RadarScreen() {
         val obs = LifecycleEventObserver { _, e ->
             if (e == Lifecycle.Event.ON_RESUME) {
                 notifEnabled = CalendarScheduler.notificationsEnabled(context)
+                localAlerts = CalendarScheduler.localAlertsEnabled(context)
                 dismissedVersion++
                 data = RadarRepository.cached(context)
             }
@@ -379,19 +381,31 @@ fun RadarScreen() {
                     )
                     Spacer(Modifier.height(4.dp))
                     Text(
-                        text = "Godziny w czasie polskim. Przy wydarzeniach o wysokiej ważności telefon przypomni ok. 15 minut wcześniej, jeśli zezwolisz na powiadomienia.",
+                        text = "Godziny w czasie polskim. Podsumowanie w dni sesyjne o 15:15 i przypomnienia ok. 15 minut przed ważnymi danymi przychodzą przez ntfy.",
                         color = TextMuted,
                         fontSize = 12.sp
                     )
                     Spacer(Modifier.height(8.dp))
                     Text(
-                        text = if (notifEnabled) "Powiadomienia w telefonie: włączone" else "Włącz powiadomienia w telefonie",
-                        color = if (notifEnabled) Green else Amber,
+                        text = if (localAlerts)
+                            "Dodatkowe powiadomienia w telefonie: włączone (mogą dublować ntfy) – stuknij, aby wyłączyć"
+                        else
+                            "Dodatkowe powiadomienia w telefonie: wyłączone – stuknij, aby włączyć",
+                        color = if (localAlerts) Amber else TextMuted,
                         fontSize = 13.sp,
                         fontWeight = FontWeight.SemiBold,
                         modifier = Modifier
                             .clip(RoundedCornerShape(8.dp))
-                            .clickable { onEnableNotifications() }
+                            .clickable {
+                                if (localAlerts) {
+                                    CalendarScheduler.setLocalAlertsEnabled(context, false)
+                                    localAlerts = false
+                                } else {
+                                    CalendarScheduler.setLocalAlertsEnabled(context, true)
+                                    localAlerts = true
+                                    if (!CalendarScheduler.notificationsEnabled(context)) onEnableNotifications()
+                                }
+                            }
                             .padding(vertical = 6.dp)
                     )
                     Spacer(Modifier.height(6.dp))

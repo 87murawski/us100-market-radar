@@ -14,6 +14,7 @@ class AlertReceiver : BroadcastReceiver() {
         val p = try { JSONObject(raw) } catch (_: Exception) { return }
         val kind = p.optString("kind")
         val app = context.applicationContext
+        if (!CalendarScheduler.localAlertsEnabled(app)) return
         if (kind == "reminder") {
             val id = p.optString("id")
             val key = "r_" + id
@@ -49,6 +50,7 @@ class AlertReceiver : BroadcastReceiver() {
 class BootReceiver : BroadcastReceiver() {
     override fun onReceive(context: Context, intent: Intent) {
         try {
+            // gdy lokalne alerty są wyłączone, reschedule tylko anuluje stare alarmy
             CalendarScheduler.reschedule(context.applicationContext)
         } catch (_: Exception) {
         }

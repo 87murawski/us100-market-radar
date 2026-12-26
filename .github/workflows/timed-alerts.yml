@@ -1,30 +1,33 @@
 name: Powiadomienia czasowe US100
 
-# Startuje rano w dni robocze i czeka do terminów dnia (15:15 PL oraz 15 min przed ważnymi danymi),
-# dzięki czemu opóźnienia harmonogramu GitHub Actions nie przesuwają wysyłki.
+# Zapasowe uruchomienia: planują w ntfy podsumowanie 15:15 PL i przypomnienia 15 min przed ważnymi danymi
+# (także wieczornymi, np. Fed o 20:00 PL). ntfy dostarcza je o czasie, więc workflow niczego nie czeka
+# i od razu zapisuje stan. Główne planowanie robi workflow "Aktualizacja US100 Market Radar" co 10 minut.
 on:
   schedule:
-    # 08:10 UTC: zimą 09:10 PL, latem 10:10 PL. Kolejne wpisy to zapas, gdyby pierwszy start przepadł.
+    - cron: "10 6 * * 1-5"
     - cron: "10 8 * * 1-5"
     - cron: "40 10 * * 1-5"
     - cron: "10 12 * * 1-5"
+    # niedziela wieczorem, po otwarciu kontraktów - zaplanuj poniedziałkowe podsumowanie
+    - cron: "20 22 * * 0"
   workflow_dispatch:
     inputs:
       dry_run:
-        description: "1 = nie wysyłaj powiadomień (test)"
+        description: "1 = nie wysyłaj i nie planuj powiadomień (test)"
         default: "0"
 
 permissions:
   contents: write
 
 concurrency:
-  group: timed-alerts
+  group: us100-radar-publish
   cancel-in-progress: false
 
 jobs:
-  wait-and-send:
+  schedule-alerts:
     runs-on: ubuntu-latest
-    timeout-minutes: 350
+    timeout-minutes: 10
     steps:
       - name: Pobierz repozytorium
         uses: actions/checkout@v4
@@ -39,13 +42,13 @@ jobs:
       - name: Instalacja bibliotek
         run: pip install -r backend/requirements.txt
 
-      - name: Czekanie i wysyłka o czasie
+      - name: Planowanie powiadomień w ntfy
         env:
           NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
           RADAR_DRY_RUN: ${{ github.event.inputs.dry_run == '1' && '1' || '0' }}
-        run: python backend/timed_alerts.py --mode wait
+        run: python backend/timed_alerts.py --mode schedule
 
-      - name: Zapis stanu wysyłek
+      - name: Zapis stanu (gdyby coś zostało niezacommitowane)
         if: ${{ github.event.inputs.dry_run != '1' }}
         run: |
           git config user.name "github-actions[bot]"
@@ -54,10 +57,10 @@ jobs:
           if git diff --cached --quiet; then
             echo "Brak zmian."
           else
+            git commit -m "Stan powiadomień US100 [skip ci]"
             for i in 1 2 3 4 5; do
-              git pull --rebase origin "${GITHUB_REF_NAME}" || true
+              git pull --rebase --autostash origin "${GITHUB_REF_NAME}" || git rebase --abort || true
               if git push; then exit 0; fi
-              git rebase --abort || true
               sleep 5
             done
             exit 1

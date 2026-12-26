@@ -28,6 +28,7 @@ object CalendarScheduler {
     const val CHANNEL = "us100_alerts"
     private const val KEY_ALARMS = "scheduled_alarms"
     private const val KEY_SENT = "local_sent"
+    private const val KEY_LOCAL = "local_alerts_enabled"
     private val WARSAW: ZoneId = ZoneId.of("Europe/Warsaw")
 
     private val HOLIDAYS = setOf(
@@ -41,6 +42,15 @@ object CalendarScheduler {
 
     private fun prefs(context: Context) =
         context.applicationContext.getSharedPreferences(RadarRepository.PREFS, Context.MODE_PRIVATE)
+
+    /** Lokalne powiadomienia telefonu są domyślnie WYŁĄCZONE: alerty 15:15 i przypomnienia przychodzą przez ntfy. */
+    fun localAlertsEnabled(context: Context): Boolean =
+        prefs(context).getBoolean(KEY_LOCAL, false)
+
+    fun setLocalAlertsEnabled(context: Context, enabled: Boolean) {
+        prefs(context).edit().putBoolean(KEY_LOCAL, enabled).apply()
+        reschedule(context)
+    }
 
     fun notificationsEnabled(context: Context): Boolean {
         if (Build.VERSION.SDK_INT >= 33 &&
@@ -104,6 +114,11 @@ object CalendarScheduler {
             }
         }
         val codes = JSONArray()
+        if (!localAlertsEnabled(ctx)) {
+            // wyłączone: anulowano poprzednie alarmy powyżej, nie ustawiamy nowych
+            prefs(ctx).edit().putString(KEY_ALARMS, codes.toString()).apply()
+            return
+        }
         val now = System.currentTimeMillis()
         val horizon = now + 7L * 24 * 3600 * 1000
 
@@ -166,6 +181,7 @@ object CalendarScheduler {
     }
 
     fun show(context: Context, title: String, body: String, id: Int) {
+        if (!localAlertsEnabled(context)) return
         if (!notificationsEnabled(context)) return
         ensureChannel(context)
         val open = PendingIntent.getActivity(

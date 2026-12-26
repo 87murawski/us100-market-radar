@@ -1,19 +1,29 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-Powiadomienia czasowe US100 Market Radar (GitHub Actions):
+Powiadomienia czasowe US100 Market Radar (GitHub Actions) - dostarczane przez ntfy:
 
-1. Podsumowanie w dni sesyjne ok. 15:15 czasu polskiego (przed otwarciem USA o 15:30):
+1. Podsumowanie w dni sesyjne o 15:15 czasu polskiego (przed otwarciem USA o 15:30):
    tendencja rynku + najważniejsze wiadomości, po polsku. Raz dziennie.
-2. Przypomnienie ok. 15 minut przed ważnym wydarzeniem makro z docs/calendar.json. Raz na wydarzenie.
+2. Przypomnienie 15 minut przed ważnym wydarzeniem makro z docs/calendar.json
+   (także wieczorne wydarzenia Fed, np. 20:00 PL). Raz na wydarzenie.
 
-Tryby:
-  --mode check  : wyślij tylko to, co jest należne w tej chwili (używane przez zwykłą aktualizację co 10 min)
-  --mode wait   : czekaj (sleep) do najbliższych terminów dnia i wyślij punktualnie
-                  (osobny workflow startuje rano, więc opóźnienia harmonogramu GitHub nie przesuwają wysyłki)
+Jak to działa (odporne na opóźnienia i pominięte starty GitHub Actions):
+- Każdy alert jest wcześniej ZAPLANOWANY na serwerze ntfy (nagłówek "Delay" z czasem Unix
+  oraz nagłówek "Sequence-ID"). ntfy dostarcza go punktualnie, nawet jeśli GitHub nic wtedy nie uruchomi.
+- Kolejne uruchomienia podmieniają zaplanowane podsumowanie świeższą treścią (ten sam Sequence-ID
+  zastępuje poprzednią zaplanowaną wiadomość - sprawdzone na ntfy.sh). Podmiana kończy się
+  REFRESH_STOP_SEC przed dostawą, żeby podmiana nie przyszła już po dostarczeniu (wtedy byłaby duplikatem).
+- Przypomnienia mają stałą treść, więc są planowane raz, do 3 dni naprzód (limit ntfy).
+- Jeśli alert nie został zaplanowany, a jego termin już minął (w oknie spóźnienia), jest wysyłany od razu,
+  ale dopiero po sprawdzeniu w pamięci podręcznej ntfy, że nie został już dostarczony.
+- Przed każdą decyzją stan jest pobierany z GitHuba, a po każdej zmianie od razu zapisywany
+  (funkcja commit_cb), więc równoległe workflow nie wysyłają duplikatów i nie trzymają stanu godzinami.
+- Skrypt nigdy długo nie czeka (koniec trybu "czekania" przez wiele godzin).
 
-Stan wysyłek: docs/notify_state.json (żeby nie wysłać dwa razy).
-RADAR_DRY_RUN=1 albo --dry-run : niczego nie wysyła, tylko wypisuje, co by wysłał.
+Stan: docs/notify_state.json.
+RADAR_DRY_RUN=1 albo --dry-run : niczego nie wysyła i nie zapisuje, tylko wypisuje plan.
+--now ISO : udawany bieżący czas (tylko do testów na sucho).
 """
 from __future__ import annotations
 
@@ -23,10 +33,9 @@ import json
 import re
 import os
 import sys
-import time
 import urllib.parse
 import urllib.request
-from datetime import datetime, timedelta, timezone
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -39,9 +48,15 @@ CAL_PATH = DOCS / "calendar.json"
 WARSAW = ur.WARSAW
 
 SUMMARY_H, SUMMARY_M = 15, 15
-SUMMARY_LATE_MIN = 15      # po 15:35 nie wysyłamy już spóźnionego podsumowania
+SUMMARY_LATE_MIN = 15      # po 15:30 nie wysyłamy już spóźnionego podsumowania
 REMIND_BEFORE_MIN = 15
 REMIND_LATE_MIN = 5        # przypomnienie najpóźniej 5 min przed publikacją; później pomijamy
+
+MAX_SCHEDULE_AHEAD = timedelta(hours=71)   # limit ntfy to 3 dni; zapas na opóźnienia zegara
+MIN_SCHEDULE_AHEAD = timedelta(seconds=30)  # limit ntfy to 10 s
+REFRESH_WINDOW = timedelta(hours=3)  # podsumowanie dostaje świeżą treść z ostatnich 3 h
+REFRESH_STOP_SEC = 120     # nie podmieniaj zaplanowanego podsumowania później niż 2 min przed dostawą
+KEEP_DAYS = 21
 
 
 def log(*a):
@@ -49,7 +64,7 @@ def log(*a):
 
 
 def sync_from_remote() -> None:
-    """W trybie czekania repozytorium mogło się zmienić (inna wysyłka zapisała stan) - pobierz aktualny stan."""
+    """Pobierz aktualny stan z GitHuba (inny workflow mógł już zaplanować alert)."""
     if os.environ.get("GITHUB_ACTIONS") != "true":
         return
     import subprocess
@@ -64,28 +79,113 @@ def load_state() -> dict:
     s = ur.load_json(STATE_PATH, {}) or {}
     if not isinstance(s, dict):
         s = {}
-    s.setdefault("summary_sent", {})
-    s.setdefault("reminders_sent", {})
+    for k in ("summary_sent", "reminders_sent", "summary_sched", "reminders_sched"):
+        if not isinstance(s.get(k), dict):
+            s[k] = {}
     return s
 
 
-def send_text(topic: str, title: str, body: str, priority: str = "high", tags: str = "chart_with_upwards_trend") -> bool:
-    server = (os.environ.get("NTFY_SERVER") or "https://ntfy.sh").rstrip("/")
-    url = f"{server}/{urllib.parse.quote(topic)}"
-    headers = {
+def merge_states(a: dict, b: dict) -> dict:
+    """Suma dwóch stanów (przy konflikcie zapisu): wpis obecny w którymkolwiek zostaje."""
+    out = {}
+    for k in ("summary_sent", "reminders_sent", "summary_sched", "reminders_sched"):
+        m = {}
+        for src in (a, b):
+            v = (src or {}).get(k)
+            if isinstance(v, dict):
+                for kk, vv in v.items():
+                    if kk not in m:
+                        m[kk] = vv
+                    elif isinstance(m[kk], dict) and isinstance(vv, dict):
+                        # nowsza podmiana wygrywa
+                        if str(vv.get("updated_at", "")) > str(m[kk].get("updated_at", "")):
+                            m[kk] = vv
+        out[k] = m
+    ups = [str((x or {}).get("updated_at", "")) for x in (a, b)]
+    if any(ups):
+        out["updated_at"] = max(ups)
+    return out
+
+
+def _server() -> str:
+    return (os.environ.get("NTFY_SERVER") or "https://ntfy.sh").rstrip("/")
+
+
+def _headers(title: str, priority: str, tags: str) -> dict:
+    h = {
         "Title": "=?UTF-8?B?" + base64.b64encode(title.encode("utf-8")).decode("ascii") + "?=",
         "Priority": priority,
         "Tags": tags,
         "Content-Type": "text/plain; charset=utf-8",
         "User-Agent": ur.UA,
     }
+    token = os.environ.get("NTFY_TOKEN")
+    if token:
+        h["Authorization"] = f"Bearer {token}"
+    return h
+
+
+def publish(topic: str, title: str, body: str, priority: str, tags: str, seq: str,
+            deliver_at: datetime | None = None) -> bool:
+    """Wyślij (deliver_at=None) albo zaplanuj wiadomość ntfy z danym Sequence-ID."""
+    url = f"{_server()}/{urllib.parse.quote(topic)}"
+    headers = _headers(title, priority, tags)
+    headers["Sequence-ID"] = seq
+    if deliver_at is not None:
+        headers["Delay"] = str(int(deliver_at.timestamp()))
     try:
         req = urllib.request.Request(url, data=body.encode("utf-8"), headers=headers, method="POST")
         with urllib.request.urlopen(req, timeout=20) as resp:
-            return 200 <= resp.status < 300
+            if not (200 <= resp.status < 300):
+                return False
+            try:
+                data = json.loads(resp.read().decode("utf-8") or "{}")
+            except Exception:  # noqa
+                data = {}
+            if deliver_at is not None and data:
+                # serwer powinien potwierdzić zaplanowany czas; jeśli dostarczył od razu, nie uznajemy za zaplanowane
+                t = data.get("time")
+                if isinstance(t, (int, float)) and abs(t - deliver_at.timestamp()) > 120:
+                    log("ntfy nie przyjął planowanego czasu (time=", t, ")")
+                    return False
+            return True
     except Exception as e:  # noqa
         log("ntfy błąd:", e)
         return False
+
+
+def send_text(topic: str, title: str, body: str, priority: str = "high", tags: str = "chart_with_upwards_trend") -> bool:
+    return publish(topic, title, body, priority, tags, seq="")
+
+
+def fetch_known_sequences(topic: str) -> set | None:
+    """Sequence-ID wiadomości zaplanowanych lub już dostarczonych (pamięć podręczna ntfy). None = nie udało się sprawdzić."""
+    url = f"{_server()}/{urllib.parse.quote(topic)}/json?poll=1&sched=1&since=all"
+    headers = {"User-Agent": ur.UA}
+    token = os.environ.get("NTFY_TOKEN")
+    if token:
+        headers["Authorization"] = f"Bearer {token}"
+    try:
+        req = urllib.request.Request(url, headers=headers)
+        with urllib.request.urlopen(req, timeout=20) as resp:
+            text = resp.read().decode("utf-8")
+    except Exception as e:  # noqa
+        log("ntfy poll błąd:", e)
+        return None
+    seqs, deleted = set(), set()
+    for line in text.splitlines():
+        try:
+            m = json.loads(line)
+        except Exception:  # noqa
+            continue
+        sid = m.get("sequence_id")
+        if not sid:
+            continue
+        if m.get("event") == "message":
+            seqs.add(sid)
+        elif m.get("event") == "message_delete":
+            deleted.add(sid)
+    return seqs - deleted
 
 
 def refresh_radar_snapshot() -> dict:
@@ -105,7 +205,7 @@ def refresh_radar_snapshot() -> dict:
     return radar
 
 
-def build_summary(radar: dict, cal: dict, now: datetime) -> tuple[str, str]:
+def build_summary(radar: dict, cal: dict, now: datetime, day: str | None = None) -> tuple[str, str]:
     trend = radar.get("_fresh_trend") or radar.get("trend") or {}
     market = radar.get("_fresh_market") or radar.get("market") or {}
     st = trend.get("status") or "KONSOLIDACJA"
@@ -136,7 +236,7 @@ def build_summary(radar: dict, cal: dict, now: datetime) -> tuple[str, str]:
     if analysis:
         lines.append("")
         lines.append("Analiza: " + analysis)
-    today = now.astimezone(WARSAW).date().isoformat()
+    today = day or now.astimezone(WARSAW).date().isoformat()
     todays = [e for e in (cal.get("events") or []) if e.get("date") == today and e.get("importance") != "święto"]
     if todays:
         lines.append("")
@@ -146,119 +246,277 @@ def build_summary(radar: dict, cal: dict, now: datetime) -> tuple[str, str]:
     return "US100 przed otwarciem USA · 15:15", "\n".join(lines)
 
 
-def due_events(cal: dict, now: datetime, state: dict) -> list:
-    out = []
-    for e in cal.get("events") or []:
-        if not e.get("reminder"):
+
+def reminder_text(e: dict, mins: int = REMIND_BEFORE_MIN) -> tuple[str, str]:
+    title = f"US100: za {mins} min – {e['title_pl']}"
+    body = f"{e['title_pl']}\nPublikacja: {e['date_pl']}, {e['hour_pl']} (czas PL)"
+    extra = []
+    if e.get("forecast"):
+        extra.append("prognoza: " + e["forecast"])
+    if e.get("previous"):
+        extra.append("poprzednio: " + e["previous"])
+    if extra:
+        body += "\n" + ", ".join(extra)
+    body += "\nWażne dane mogą mocno ruszyć US100 – uważaj na zmienność."
+    return title, body
+
+
+def summary_seq(day: str) -> str:
+    return "us100s" + day.replace("-", "")
+
+
+def reminder_seq(eid: str) -> str:
+    return "us100r" + re.sub(r"[^A-Za-z0-9_-]", "", str(eid))[:40]
+
+
+def summary_time(d: date) -> datetime:
+    return datetime(d.year, d.month, d.day, SUMMARY_H, SUMMARY_M, tzinfo=WARSAW).astimezone(timezone.utc)
+
+
+def next_summary_target(now: datetime) -> tuple[str, datetime] | None:
+    """Najbliższe podsumowanie 15:15 PL, którego okno spóźnienia jeszcze nie minęło."""
+    d = now.astimezone(WARSAW).date()
+    for i in range(0, 8):
+        dd = d + timedelta(days=i)
+        if not cf.is_us_trading_day(dd):
             continue
-        try:
-            t = datetime.fromisoformat(e["time_utc"])
-        except Exception:
-            continue
-        remind_at = t - timedelta(minutes=REMIND_BEFORE_MIN)
-        if remind_at <= now <= t - timedelta(minutes=REMIND_LATE_MIN) and e["id"] not in state["reminders_sent"]:
-            out.append(e)
-    return out
+        t = summary_time(dd)
+        if now <= t + timedelta(minutes=SUMMARY_LATE_MIN):
+            return dd.isoformat(), t
+    return None
 
 
-def summary_due(now: datetime, state: dict) -> bool:
-    w = now.astimezone(WARSAW)
-    if not cf.is_us_trading_day(w.date()):
-        return False
-    start = w.replace(hour=SUMMARY_H, minute=SUMMARY_M, second=0, microsecond=0)
-    if not (start <= w <= start + timedelta(minutes=SUMMARY_LATE_MIN)):
-        return False
-    return w.date().isoformat() not in state["summary_sent"]
+def _parse(ts) -> datetime | None:
+    try:
+        return datetime.fromisoformat(str(ts))
+    except Exception:  # noqa
+        return None
 
 
-def process(now: datetime, dry: bool, allow_summary: bool = True) -> bool:
-    sync_from_remote()
-    state = load_state()
-    cal = ur.load_json(CAL_PATH, {}) or {}
-    topic = (os.environ.get("NTFY_TOPIC") or "").strip()
-    changed = False
-    stamp = now.isoformat(timespec="seconds")
+class Planner:
+    def __init__(self, now: datetime, dry: bool, commit_cb=None):
+        self.now = now
+        self.dry = dry
+        self.commit_cb = commit_cb
+        self.topic = (os.environ.get("NTFY_TOPIC") or "").strip()
+        self.state = load_state()
+        self.known: set | None = None
+        self.known_loaded = False
+        self.actions: list[str] = []
 
-    for e in due_events(cal, now, state):
-        t = datetime.fromisoformat(e["time_pl"])
-        mins = max(0, int(round((datetime.fromisoformat(e["time_utc"]) - now).total_seconds() / 60.0)))
-        title = f"US100: za {mins} min – {e['title_pl']}"
-        body = f"{e['title_pl']}\nPublikacja: {e['date_pl']}, {e['hour_pl']} (czas PL)"
-        extra = []
-        if e.get("forecast"):
-            extra.append("prognoza: " + e["forecast"])
-        if e.get("previous"):
-            extra.append("poprzednio: " + e["previous"])
-        if extra:
-            body += "\n" + ", ".join(extra)
-        body += "\nWażne dane mogą mocno ruszyć US100 – uważaj na zmienność."
-        if dry or not topic:
-            log("(bez wysyłki) przypomnienie:", title)
-            ok = True
-        else:
-            ok = send_text(topic, title, body, "high", "alarm_clock")
-        if ok:
-            state["reminders_sent"][e["id"]] = stamp
-            changed = True
+    # --- pomocnicze ---
+    def known_sequences(self) -> set | None:
+        if not self.known_loaded:
+            self.known_loaded = True
+            self.known = fetch_known_sequences(self.topic) if self.topic else set()
+        return self.known
 
-    if allow_summary and summary_due(now, state):
-        radar = refresh_radar_snapshot()
-        title, body = build_summary(radar, cal, now)
-        if dry or not topic:
-            log("(bez wysyłki) podsumowanie:", title)
-            log(body)
-            ok = True
-        else:
-            ok = send_text(topic, title, body, "high", "bell")
-        if ok:
-            state["summary_sent"][now.astimezone(WARSAW).date().isoformat()] = stamp
-            changed = True
-
-    if changed and not dry:
-        cutoff = now - timedelta(days=21)
+    def save(self, what: str) -> None:
+        if self.dry:
+            return
+        cutoff = self.now - timedelta(days=KEEP_DAYS)
         for key in ("summary_sent", "reminders_sent"):
             kept = {}
-            for k, v in state[key].items():
-                try:
-                    if datetime.fromisoformat(v) >= cutoff:
-                        kept[k] = v
-                except Exception:
-                    pass
-            state[key] = kept
-        state["updated_at"] = stamp
-        ur.save_json(STATE_PATH, state)
-    return changed
+            for k, v in self.state[key].items():
+                t = _parse(v)
+                if t is None or t.tzinfo is None or t >= cutoff:
+                    kept[k] = v
+            self.state[key] = kept
+        for key in ("summary_sched", "reminders_sched"):
+            kept = {}
+            for k, v in self.state[key].items():
+                t = _parse((v or {}).get("deliver_at")) if isinstance(v, dict) else None
+                if t is None or t >= cutoff:
+                    kept[k] = v
+            self.state[key] = kept
+        self.state["updated_at"] = self.now.isoformat(timespec="seconds")
+        ur.save_json(STATE_PATH, self.state)
+        if self.commit_cb:
+            try:
+                self.commit_cb(what)
+            except Exception as e:  # noqa
+                log("Zapis stanu w repozytorium nie powiódł się:", repr(e))
+
+    def pl(self, t: datetime) -> str:
+        return t.astimezone(WARSAW).strftime("%a %d.%m %H:%M")
+
+    # --- przypomnienia ---
+    def handle_reminders(self, cal: dict) -> None:
+        st = self.state
+        for e in cal.get("events") or []:
+            if not e.get("reminder"):
+                continue
+            eid = str(e.get("id"))
+            t = _parse(e.get("time_utc"))
+            if t is None:
+                continue
+            if t.tzinfo is None:
+                t = t.replace(tzinfo=timezone.utc)
+            r = t - timedelta(minutes=REMIND_BEFORE_MIN)
+            latest = t - timedelta(minutes=REMIND_LATE_MIN)
+            if self.now > latest:
+                continue
+            if eid in st["reminders_sent"]:
+                continue
+            seq = reminder_seq(eid)
+            if eid in st["reminders_sched"]:
+                continue  # już zaplanowane na serwerze ntfy
+            title, body = reminder_text(e)
+            if r - self.now >= MIN_SCHEDULE_AHEAD:
+                if r - self.now > MAX_SCHEDULE_AHEAD:
+                    continue  # za daleko dla ntfy; zaplanujemy przy późniejszym uruchomieniu
+                known = self.known_sequences()
+                if known is not None and seq in known:
+                    log("Przypomnienie już jest na serwerze ntfy:", e["title_pl"])
+                    st["reminders_sched"][eid] = {"seq": seq, "deliver_at": r.isoformat(timespec="seconds"),
+                                                  "updated_at": self.now.isoformat(timespec="seconds")}
+                    self.save("przypomnienie już zaplanowane")
+                    continue
+                if self.dry or not self.topic:
+                    ok = True
+                else:
+                    ok = publish(self.topic, title, body, "high", "alarm_clock", seq, deliver_at=r)
+                msg = f"{'PLAN ' if self.dry else ''}zaplanuj przypomnienie na {self.pl(r)} PL: {e['title_pl']} ({e['date_pl']} {e['hour_pl']})"
+                log(("(bez wysyłki) " if self.dry else "") + msg, "" if ok else "- BŁĄD")
+                self.actions.append(msg + ("" if ok else " - BŁĄD"))
+                if ok:
+                    st["reminders_sched"][eid] = {"seq": seq, "deliver_at": r.isoformat(timespec="seconds"),
+                                                  "updated_at": self.now.isoformat(timespec="seconds")}
+                    self.save("zaplanowane przypomnienie")
+            elif self.now >= r or r - self.now < MIN_SCHEDULE_AHEAD:
+                # termin planowania minął albo jest za blisko: wyślij od razu, jeśli jeszcze w oknie
+                if self.now < r - timedelta(seconds=0) and r - self.now >= MIN_SCHEDULE_AHEAD:
+                    continue
+                known = self.known_sequences()
+                if known is not None and seq in known:
+                    log("Przypomnienie już dostarczone/zaplanowane w ntfy, pomijam:", e["title_pl"])
+                    st["reminders_sent"][eid] = self.now.isoformat(timespec="seconds")
+                    self.save("przypomnienie już w ntfy")
+                    continue
+                if known is None and self.topic and not self.dry:
+                    log("Nie można sprawdzić ntfy - nie wysyłam natychmiast, spróbuję przy następnym uruchomieniu.")
+                    continue
+                mins = max(0, int(round((t - self.now).total_seconds() / 60.0)))
+                title, body = reminder_text(e, mins)
+                if self.dry or not self.topic:
+                    ok = True
+                else:
+                    ok = publish(self.topic, title, body, "high", "alarm_clock", seq)
+                msg = f"wyślij teraz przypomnienie: {e['title_pl']}"
+                log(("(bez wysyłki) " if self.dry else "") + msg, "" if ok else "- BŁĄD")
+                self.actions.append(msg + ("" if ok else " - BŁĄD"))
+                if ok:
+                    st["reminders_sent"][eid] = self.now.isoformat(timespec="seconds")
+                    self.save("wysłane przypomnienie")
+
+    # --- podsumowanie 15:15 ---
+    def handle_summary(self, cal: dict) -> None:
+        st = self.state
+        nxt = next_summary_target(self.now)
+        if not nxt:
+            return
+        day, target = nxt
+        if day in st["summary_sent"]:
+            return
+        seq = summary_seq(day)
+        sched = st["summary_sched"].get(day)
+        stamp = self.now.isoformat(timespec="seconds")
+
+        if self.now < target - MIN_SCHEDULE_AHEAD:
+            if target - self.now > MAX_SCHEDULE_AHEAD:
+                return
+            if sched:
+                if (target - self.now).total_seconds() < REFRESH_STOP_SEC:
+                    return
+                if target - self.now > REFRESH_WINDOW:
+                    return  # treść odświeżamy dopiero w ostatnich godzinach przed 15:15 (limit wiadomości ntfy)
+                prev = _parse(sched.get("updated_at")) if isinstance(sched, dict) else None
+                if prev is not None and self.now - prev < timedelta(minutes=8):
+                    return
+                # podmień treść świeższymi danymi (ten sam Sequence-ID zastępuje zaplanowaną wiadomość)
+                radar = refresh_radar_snapshot() if not self.dry else (ur.load_json(ur.RADAR_PATH, {}) or {})
+                title, body = build_summary(radar, cal, self.now, day)
+                if self.dry or not self.topic:
+                    ok = True
+                else:
+                    ok = publish(self.topic, title, body, "high", "bell", seq, deliver_at=target)
+                msg = f"odśwież zaplanowane podsumowanie {day} (dostawa {self.pl(target)} PL)"
+                log(("(bez wysyłki) " if self.dry else "") + msg, "" if ok else "- BŁĄD")
+                self.actions.append(msg + ("" if ok else " - BŁĄD"))
+                if ok:
+                    st["summary_sched"][day] = {"seq": seq, "deliver_at": target.isoformat(timespec="seconds"), "updated_at": stamp}
+                    self.save("odświeżone podsumowanie")
+                return
+            known = self.known_sequences()
+            if known is not None and seq in known:
+                log("Podsumowanie już zaplanowane na serwerze ntfy:", day)
+                st["summary_sched"][day] = {"seq": seq, "deliver_at": target.isoformat(timespec="seconds"), "updated_at": stamp}
+                self.save("podsumowanie już zaplanowane")
+                return
+            radar = refresh_radar_snapshot() if not self.dry else (ur.load_json(ur.RADAR_PATH, {}) or {})
+            title, body = build_summary(radar, cal, self.now, day)
+            if self.dry or not self.topic:
+                ok = True
+            else:
+                ok = publish(self.topic, title, body, "high", "bell", seq, deliver_at=target)
+            msg = f"zaplanuj podsumowanie {day} na {self.pl(target)} PL"
+            log(("(bez wysyłki) " if self.dry else "") + msg, "" if ok else "- BŁĄD")
+            self.actions.append(msg + ("" if ok else " - BŁĄD"))
+            if ok:
+                st["summary_sched"][day] = {"seq": seq, "deliver_at": target.isoformat(timespec="seconds"), "updated_at": stamp}
+                self.save("zaplanowane podsumowanie")
+            return
+
+        # tuż przed terminem albo po terminie (w oknie spóźnienia)
+        if sched:
+            if self.now >= target:
+                st["summary_sent"][day] = stamp
+                self.save("podsumowanie dostarczone przez ntfy")
+            return
+        if self.now < target:
+            # mniej niż 30 s przed 15:15 - wyślemy przy najbliższym uruchomieniu po 15:15, jeśli trzeba
+            return
+        known = self.known_sequences()
+        if known is not None and seq in known:
+            log("Podsumowanie już jest w ntfy, pomijam:", day)
+            st["summary_sent"][day] = stamp
+            self.save("podsumowanie już w ntfy")
+            return
+        if known is None and self.topic and not self.dry:
+            log("Nie można sprawdzić ntfy - nie wysyłam natychmiast, spróbuję przy następnym uruchomieniu.")
+            return
+        radar = refresh_radar_snapshot() if not self.dry else (ur.load_json(ur.RADAR_PATH, {}) or {})
+        title, body = build_summary(radar, cal, self.now, day)
+        if self.dry or not self.topic:
+            ok = True
+        else:
+            ok = publish(self.topic, title, body, "high", "bell", seq)
+        msg = f"wyślij teraz spóźnione podsumowanie {day}"
+        log(("(bez wysyłki) " if self.dry else "") + msg, "" if ok else "- BŁĄD")
+        self.actions.append(msg + ("" if ok else " - BŁĄD"))
+        if ok:
+            st["summary_sent"][day] = stamp
+            self.save("wysłane podsumowanie")
 
 
-def upcoming_targets(now: datetime, cal: dict, state: dict) -> list:
-    """Terminy wysyłki (UTC) jeszcze przed nami, do końca dzisiejszego dnia PL."""
-    w = now.astimezone(WARSAW)
-    end = w.replace(hour=23, minute=0, second=0, microsecond=0)
-    targets = []
-    if cf.is_us_trading_day(w.date()) and w.date().isoformat() not in state["summary_sent"]:
-        s = w.replace(hour=SUMMARY_H, minute=SUMMARY_M, second=0, microsecond=0)
-        if now <= s + timedelta(minutes=SUMMARY_LATE_MIN) and s <= end:
-            targets.append(max(s, now))
-    for e in cal.get("events") or []:
-        if not e.get("reminder") or e["id"] in state["reminders_sent"]:
-            continue
-        try:
-            t = datetime.fromisoformat(e["time_utc"])
-        except Exception:
-            continue
-        r = t - timedelta(minutes=REMIND_BEFORE_MIN)
-        if t.astimezone(WARSAW) > end:
-            continue
-        if now <= t - timedelta(minutes=REMIND_LATE_MIN):
-            targets.append(max(r, now))
-    return sorted(set(targets))
+def process(now: datetime, dry: bool, allow_summary: bool = True, commit_cb=None) -> bool:
+    sync_from_remote()
+    cal = ur.load_json(CAL_PATH, {}) or {}
+    if commit_cb is None and not dry and os.environ.get("GITHUB_ACTIONS") == "true":
+        commit_cb = git_commit_state
+    p = Planner(now, dry, commit_cb)
+    p.handle_reminders(cal)
+    if allow_summary:
+        p.handle_summary(cal)
+    return bool(p.actions)
 
 
-def refresh_calendar(now: datetime) -> dict:
+def refresh_calendar(now: datetime, dry: bool = False) -> dict:
     try:
         cal = cf.build_calendar(now)
         if cal.get("events"):
-            ur.save_json(CAL_PATH, cal)
+            if not dry:
+                ur.save_json(CAL_PATH, cal)
             return cal
     except Exception as e:  # noqa
         log("Kalendarz: błąd", repr(e))
@@ -266,35 +524,87 @@ def refresh_calendar(now: datetime) -> dict:
 
 
 def main() -> int:
+    if len(sys.argv) == 5 and sys.argv[1] == "--merge-state":
+        a = ur.load_json(Path(sys.argv[2]), {}) or {}
+        b = ur.load_json(Path(sys.argv[3]), {}) or {}
+        ur.save_json(Path(sys.argv[4]), merge_states(a, b))
+        return 0
     ap = argparse.ArgumentParser()
-    ap.add_argument("--mode", choices=["check", "wait"], default="check")
+    ap.add_argument("--mode", choices=["check", "wait", "schedule"], default="schedule")
     ap.add_argument("--dry-run", action="store_true")
-    ap.add_argument("--max-wait-min", type=int, default=330)
+    ap.add_argument("--now", default="", help="udawany czas ISO (tylko z --dry-run)")
+    ap.add_argument("--no-refresh-calendar", action="store_true")
+    ap.add_argument("--commit", action="store_true", help="zapisz stan w repozytorium od razu po każdej zmianie")
     args = ap.parse_args()
     dry = args.dry_run or os.environ.get("RADAR_DRY_RUN") == "1"
-    now = datetime.now(timezone.utc)
-    refresh_calendar(now)
-    if args.mode == "check":
-        process(now, dry)
-        return 0
-
-    deadline = time.monotonic() + args.max_wait_min * 60
-    while True:
+    if args.now:
+        if not dry:
+            log("--now działa tylko z --dry-run")
+            return 2
+        now = datetime.fromisoformat(args.now)
+        if now.tzinfo is None:
+            now = now.replace(tzinfo=WARSAW)
+        now = now.astimezone(timezone.utc)
+    else:
         now = datetime.now(timezone.utc)
-        state = load_state()
+    if args.no_refresh_calendar or args.now:
         cal = ur.load_json(CAL_PATH, {}) or {}
-        process(now, dry)
-        state = load_state() if not dry else state
-        targets = [t for t in upcoming_targets(now, cal, state) if t > now + timedelta(seconds=30)]
-        if not targets:
-            log("Brak kolejnych terminów na dziś.")
-            return 0
-        wait = (targets[0] - now).total_seconds()
-        if time.monotonic() + wait > deadline:
-            log(f"Następny termin za {wait/60:.0f} min – poza limitem oczekiwania, kończę.")
-            return 0
-        log(f"Czekam {wait/60:.1f} min do {targets[0].astimezone(WARSAW).strftime('%H:%M')} PL")
-        time.sleep(max(1.0, wait))
+    else:
+        cal = refresh_calendar(now, dry)
+    log("Czas:", now.astimezone(WARSAW).strftime("%Y-%m-%d %H:%M:%S"), "PL;", "kalendarz:", len(cal.get("events") or []), "wydarzeń")
+    cb = git_commit_state if not dry else None
+    sync_from_remote()
+    p = Planner(now, dry, cb)
+    p.handle_reminders(cal)
+    p.handle_summary(cal)
+    if not p.actions:
+        log("Brak nowych działań.")
+    return 0
+
+
+def git_commit_state(what: str) -> None:
+    """Commit + push docs/notify_state.json od razu; przy konflikcie scal stany (suma wpisów)."""
+    import subprocess
+    if os.environ.get("GITHUB_ACTIONS") != "true":
+        return
+    root = str(ur.ROOT)
+    branch = os.environ.get("GITHUB_REF_NAME", "main")
+
+    def run(*a, check=False):
+        return subprocess.run(list(a), cwd=root, capture_output=True, text=True, timeout=120)
+
+    run("git", "config", "user.name", "github-actions[bot]")
+    run("git", "config", "user.email", "41898282+github-actions[bot]@users.noreply.github.com")
+    local = load_state()
+    for attempt in range(1, 7):
+        run("git", "add", "docs/notify_state.json")
+        run("git", "commit", "-m", f"Stan powiadomień US100: {what} [skip ci]")
+        run("git", "fetch", "origin", branch)
+        rb = run("git", "rebase", "--autostash", f"origin/{branch}")
+        if rb.returncode != 0:
+            # konflikt: scal notify_state.json, pozostałe pliki - wersja z repozytorium + nasze zmiany nie dotyczą ich
+            run("git", "rebase", "--abort")
+            # zachowaj niezacommitowane zmiany innych plików (np. radar.json)
+            run("git", "stash", "push", "--include-untracked", "-m", "timed-state")
+            remote_raw = run("git", "show", f"origin/{branch}:docs/notify_state.json").stdout
+            try:
+                remote = json.loads(remote_raw) if remote_raw.strip() else {}
+            except Exception:  # noqa
+                remote = {}
+            run("git", "reset", "--hard", f"origin/{branch}")
+            merged = merge_states(remote, local)
+            st = run("git", "stash", "pop")
+            if st.returncode != 0:
+                log("Nie udało się przywrócić lokalnych zmian po scaleniu stanu.")
+            ur.save_json(STATE_PATH, merged)
+            run("git", "add", "docs/notify_state.json")
+            run("git", "commit", "-m", f"Stan powiadomień US100: {what} (scalono) [skip ci]")
+        ps = run("git", "push", "origin", f"HEAD:{branch}")
+        if ps.returncode == 0:
+            log("Stan zapisany w repozytorium.")
+            return
+        log(f"Push stanu nie powiódł się (próba {attempt}), ponawiam.")
+    log("Nie udało się zapisać stanu w repozytorium.")
 
 
 if __name__ == "__main__":

@@ -16,7 +16,8 @@ permissions:
   contents: write
 
 concurrency:
-  group: update-radar
+  # wspólna grupa z workflow powiadomień czasowych: jedno uruchomienie naraz planuje alerty
+  group: us100-radar-publish
   cancel-in-progress: false
 
 jobs:
@@ -54,6 +55,23 @@ jobs:
             echo "Brak zmian."
           else
             git commit -m "Aktualizacja US100 Market Radar [skip ci]"
-            git pull --rebase origin "${GITHUB_REF_NAME}"
-            git push
+            for i in 1 2 3 4 5; do
+              if git pull --rebase --autostash origin "${GITHUB_REF_NAME}"; then
+                if git push; then exit 0; fi
+              else
+                # konflikt stanu powiadomień: scal wpisy z obu wersji, żeby nie zgubić zaplanowanych alertów
+                if git diff --name-only --diff-filter=U | grep -qx "docs/notify_state.json"; then
+                  git show :2:docs/notify_state.json > /tmp/ns_upstream.json || echo '{}' > /tmp/ns_upstream.json
+                  git show :3:docs/notify_state.json > /tmp/ns_local.json || echo '{}' > /tmp/ns_local.json
+                  python backend/timed_alerts.py --merge-state /tmp/ns_upstream.json /tmp/ns_local.json docs/notify_state.json
+                  git add docs/notify_state.json
+                  if GIT_EDITOR=true git rebase --continue; then
+                    if git push; then exit 0; fi
+                  fi
+                fi
+                git rebase --abort || true
+              fi
+              sleep 5
+            done
+            exit 1
           fi
