@@ -15,6 +15,7 @@ object RadarRepository {
     const val KEY_JSON = "cached_json"
     const val KEY_FETCHED_AT = "fetched_at"
     const val KEY_ERROR = "last_error"
+    const val KEY_HISTORY_JSON = "cached_history_json"
 
     /** Domyślny adres - użytkownik wpisuje własny w Ustawieniach aplikacji. */
     const val DEFAULT_URL = "https://TWOJ-LOGIN.github.io/us100-market-radar/radar.json"
@@ -47,6 +48,49 @@ object RadarRepository {
             RadarData.parse(json)
         } catch (e: Exception) {
             null
+        }
+    }
+
+    fun cachedHistory(context: Context): HistoryData? {
+        val json = prefs(context).getString(KEY_HISTORY_JSON, null) ?: return null
+        return try {
+            HistoryData.parse(json)
+        } catch (e: Exception) {
+            null
+        }
+    }
+
+    /** Adres pliku historii (history.json obok radar.json). */
+    fun historyUrl(context: Context): String {
+        val u = getUrl(context)
+        val q = u.indexOf('?')
+        val base = if (q >= 0) u.substring(0, q) else u
+        val suffix = if (q >= 0) u.substring(q) else ""
+        val h = if (base.endsWith("radar.json")) base.removeSuffix("radar.json") + "history.json"
+        else base.substringBeforeLast('/') + "/history.json"
+        return h + suffix
+    }
+
+    /** Pobiera historię wiadomości. Przy błędzie zwraca ostatnią zapisaną (jeśli jest). */
+    fun refreshHistory(context: Context): HistoryData? {
+        if (!isConfigured(context)) return cachedHistory(context)
+        return try {
+            val url = historyUrl(context)
+            val sep = if (url.contains("?")) "&" else "?"
+            val request = Request.Builder()
+                .url(url + sep + "t=" + System.currentTimeMillis())
+                .header("Cache-Control", "no-cache")
+                .header("User-Agent", "US100MarketRadar/1.1 (Android)")
+                .build()
+            client.newCall(request).execute().use { resp ->
+                if (!resp.isSuccessful) throw IllegalStateException("HTTP " + resp.code)
+                val body = resp.body?.string() ?: throw IllegalStateException("Pusta odpowiedź")
+                val data = HistoryData.parse(body)
+                prefs(context).edit().putString(KEY_HISTORY_JSON, body).apply()
+                data
+            }
+        } catch (e: Exception) {
+            cachedHistory(context)
         }
     }
 

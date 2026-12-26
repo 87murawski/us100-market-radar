@@ -42,6 +42,8 @@ ROOT = Path(__file__).resolve().parent.parent
 DOCS = ROOT / "docs"
 RADAR_PATH = DOCS / "radar.json"
 SEEN_PATH = DOCS / "seen_ids.json"
+HISTORY_PATH = DOCS / "history.json"
+HISTORY_KEEP_DAYS = 30
 INDEX_PATH = DOCS / "index.html"
 
 WARSAW = ZoneInfo("Europe/Warsaw")
@@ -1070,6 +1072,10 @@ def main() -> int:
         },
     }
     save_json(RADAR_PATH, radar)
+    try:
+        update_history(radar, prev, now)
+    except Exception as e:  # noqa
+        log("Historia: błąd, pomijam:", repr(e))
     if not dry:
         save_json(SEEN_PATH, {"initialized": True, "updated_at": stamp, "seen": seen, "notified": notified})
     write_index(radar)
@@ -1081,6 +1087,223 @@ def main() -> int:
         log(f"  [{n['category']}] {n['impact']}/5 {n['time_pl']} {n['title_pl']}  ({n['source']})")
     log("Analiza:", analysis["text_pl"])
     return 0
+
+
+# ----------------------------------------------------------------------------
+# Historia wiadomości (docs/history.json) - zakładka HISTORIA w aplikacji
+# ----------------------------------------------------------------------------
+
+PL_WEEKDAYS = ["poniedziałek", "wtorek", "środa", "czwartek", "piątek", "sobota", "niedziela"]
+
+
+def _hist_dt(item: dict):
+    try:
+        dt = datetime.fromisoformat(item.get("published_at", ""))
+    except Exception:
+        return None
+    if dt.tzinfo is None:
+        dt = dt.replace(tzinfo=WARSAW)
+    return dt.astimezone(WARSAW)
+
+
+def _history_record(n: dict) -> dict | None:
+    dt = _hist_dt(n)
+    if dt is None or not n.get("id"):
+        return None
+    return {
+        "id": n.get("id"),
+        "title_pl": n.get("title_pl") or n.get("title_original") or "",
+        "title_original": n.get("title_original", ""),
+        "summary_pl": n.get("summary_pl", ""),
+        "category": n.get("category", "RYNEK"),
+        "impact": clamp_impact(n.get("impact", 2)),
+        "direction": n.get("direction", "NEUTRALNY"),
+        "published_at": dt.isoformat(timespec="minutes"),
+        "datetime_pl": dt.strftime("%d.%m.%Y %H:%M"),
+        "source": n.get("source", ""),
+        "url": n.get("url", ""),
+        "ai": n.get("ai", ""),
+    }
+
+
+def _git_seed_news() -> list:
+    """Przy pierwszym utworzeniu historii: newsy z zapisanych wcześniej wersji radar.json w repozytorium.
+    To prawdziwe, wcześniej opublikowane wiadomości - niczego nie wymyślamy."""
+    import subprocess
+    out = []
+    try:
+        commits = subprocess.run(
+            ["git", "log", "--format=%h", "--", "docs/radar.json"],
+            cwd=str(ROOT), capture_output=True, text=True, timeout=30,
+        ).stdout.split()
+    except Exception:
+        return out
+    for c in commits:
+        try:
+            raw = subprocess.run(
+                ["git", "show", f"{c}:docs/radar.json"],
+                cwd=str(ROOT), capture_output=True, text=True, timeout=30,
+            ).stdout
+            d = json.loads(raw)
+            out.extend([n for n in d.get("news", []) if isinstance(n, dict)])
+        except Exception:
+            continue
+    return out
+
+
+def fallback_day_headline(items: list) -> str:
+    """Deterministyczny nagłówek dnia bez AI: najważniejsza wiadomość dnia (wpływ, potem świeżość)."""
+    if not items:
+        return "Brak zapisanych wiadomości."
+    def _is_evergreen(n):
+        t = (n.get("title_original") or n.get("title_pl") or "").lower()
+        return bool(re.search(EVERGREEN_PAT, t))
+    pool = [n for n in items if not _is_evergreen(n)] or items
+    top = sorted(pool, key=lambda n: (n.get("impact", 2), n.get("published_at", "")), reverse=True)[0]
+    title = (top.get("title_pl") or "").strip().rstrip(".")
+    if len(title) > 120:
+        title = title[:117].rsplit(" ", 1)[0] + "…"
+    important = sum(1 for n in items if n.get("category") == "WAŻNE" or (n.get("impact") or 0) >= 4)
+    extra = f" (+{len(items) - 1} inne)" if len(items) > 1 else ""
+    prefix = "Najważniejsze: " if important else "Dzień w skrócie: "
+    return prefix + title + extra
+
+
+def gemini_day_headlines(days: dict, api_key: str) -> dict:
+    """Prosi Gemini o krótki polski nagłówek dla każdego dnia. Zwraca {data: nagłówek}."""
+    blocks = []
+    for date, items in days.items():
+        lines = [json.dumps({"tytul": n.get("title_pl"), "kategoria": n.get("category"),
+                             "wplyw": n.get("impact"), "kierunek": n.get("direction")}, ensure_ascii=False)
+                 for n in items[:15]]
+        blocks.append(f"DZIEŃ {date}:\n" + "\n".join(lines))
+    prompt = (
+        "Jesteś redaktorem serwisu o rynku Nasdaq 100 (US100). Dla każdego dnia poniżej napisz po polsku "
+        "JEDEN krótki nagłówek (maksymalnie 110 znaków) podsumowujący najważniejsze wydarzenia tego dnia "
+        "dla US100. Opieraj się wyłącznie na podanych tytułach, nie dodawaj faktów, liczb ani wydarzeń, "
+        "których tam nie ma. Bez rekomendacji.\n\n" + "\n\n".join(blocks) +
+        '\n\nZwróć wyłącznie JSON: {"days": [{"date": "RRRR-MM-DD", "headline_pl": "..."}]}'
+    )
+    result, info = gemini_generate(prompt, api_key)
+    out = {}
+    if result and isinstance(result.get("days"), list):
+        for d in result["days"]:
+            if isinstance(d, dict) and d.get("date") in days and isinstance(d.get("headline_pl"), str):
+                h = strip_html(d["headline_pl"]).strip()
+                if 8 <= len(h) <= 160:
+                    out[d["date"]] = h
+    else:
+        log("Historia: Gemini nie przygotował nagłówków:", info)
+    return out
+
+
+def update_history(radar: dict, prev_radar: dict, now: datetime) -> dict:
+    stored = load_json(HISTORY_PATH, None)
+    first = not (isinstance(stored, dict) and isinstance(stored.get("items"), list))
+    known: dict = {}
+    if not first:
+        for n in stored["items"]:
+            if isinstance(n, dict) and n.get("id"):
+                known[n["id"]] = n
+    candidates = []
+    if first:
+        candidates.extend(_git_seed_news())
+    candidates.extend([n for n in (prev_radar.get("news") or []) if isinstance(n, dict)])
+    candidates.extend([n for n in (radar.get("news") or []) if isinstance(n, dict)])
+
+    for n in candidates:
+        rec = _history_record(n)
+        if rec is None:
+            continue
+        old = known.get(rec["id"])
+        if old is None:
+            known[rec["id"]] = rec
+        else:
+            # aktualizuj tłumaczenie/ocenę, jeśli nowa wersja pochodzi z Gemini, a stara nie
+            if rec.get("ai") == "gemini" or old.get("ai") != "gemini":
+                for k in ("title_pl", "summary_pl", "category", "impact", "direction", "ai"):
+                    if rec.get(k) not in (None, ""):
+                        old[k] = rec[k]
+
+    cutoff = now.astimezone(WARSAW) - timedelta(days=HISTORY_KEEP_DAYS)
+    items = []
+    for rec in known.values():
+        dt = _hist_dt(rec)
+        if dt is not None and dt >= cutoff:
+            rec["datetime_pl"] = dt.strftime("%d.%m.%Y %H:%M")
+            items.append(rec)
+    items.sort(key=lambda n: n.get("published_at", ""), reverse=True)
+
+    by_day: dict = {}
+    for rec in items:
+        by_day.setdefault(_hist_dt(rec).date().isoformat(), []).append(rec)
+
+    prev_days = {}
+    if not first:
+        for d in stored.get("days", []) or []:
+            if isinstance(d, dict) and d.get("date"):
+                prev_days[d["date"]] = d
+
+    def signature(lst):
+        return hashlib.sha1("|".join(sorted(n["id"] for n in lst)).encode()).hexdigest()[:12]
+
+    days_out = []
+    need_ai = {}
+    for date in sorted(by_day.keys(), reverse=True):
+        lst = by_day[date]
+        sig = signature(lst)
+        pd = prev_days.get(date)
+        if pd and pd.get("items_sig") == sig and pd.get("headline_pl"):
+            headline, source = pd["headline_pl"], pd.get("headline_source", "fallback")
+            # nagłówek zapasowy: spróbuj ponownie z Gemini przy kolejnej okazji
+            if source != "gemini":
+                need_ai[date] = lst
+        else:
+            headline, source = fallback_day_headline(lst), "fallback"
+            need_ai[date] = lst
+        d = datetime.fromisoformat(date).date()
+        days_out.append({
+            "date": date,
+            "date_pl": f"{PL_WEEKDAYS[d.weekday()]}, {d.strftime('%d.%m.%Y')}",
+            "headline_pl": headline,
+            "headline_source": source,
+            "items_sig": sig,
+            "items": lst,
+        })
+
+    api_key = (os.environ.get("GEMINI_API_KEY") or "").strip()
+    # dzień bieżący zmienia się często - nagłówek AI odświeżamy najwyżej raz na godzinę,
+    # chyba że to pierwsze utworzenie historii
+    today = now.astimezone(WARSAW).date().isoformat()
+    last_ai = stored.get("last_headline_ai_at") if not first else None
+    allow_ai = first
+    try:
+        allow_ai = allow_ai or last_ai is None or (now - datetime.fromisoformat(last_ai)) >= timedelta(minutes=55)
+    except Exception:
+        allow_ai = True
+    ai_done = False
+    if api_key and need_ai and allow_ai:
+        heads = gemini_day_headlines(need_ai, api_key)
+        for d in days_out:
+            if d["date"] in heads:
+                d["headline_pl"] = heads[d["date"]]
+                d["headline_source"] = "gemini"
+                ai_done = True
+    if ai_done:
+        last_ai = now.isoformat(timespec="seconds")
+
+    doc = {
+        "schema": 1,
+        "updated_at": now.astimezone(WARSAW).isoformat(timespec="seconds"),
+        "updated_label": f"Historia zaktualizowana: {now.astimezone(WARSAW).strftime('%d.%m.%Y %H:%M')} (czas PL)",
+        "retention_days": HISTORY_KEEP_DAYS,
+        "last_headline_ai_at": last_ai,
+        "items": items,
+        "days": days_out,
+    }
+    save_json(HISTORY_PATH, doc)
+    log(f"Historia: {len(items)} wiadomości, {len(days_out)} dni" + (" (pierwsze utworzenie)" if first else ""))
+    return doc
 
 
 # ----------------------------------------------------------------------------

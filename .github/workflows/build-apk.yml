@@ -31,10 +31,26 @@ jobs:
 
       - name: Budowanie APK
         working-directory: android
-        run: gradle assembleDebug --no-daemon --stacktrace
+        env:
+          RADAR_KEYSTORE_BASE64: ${{ secrets.RADAR_KEYSTORE_BASE64 }}
+          RADAR_KEYSTORE_PASSWORD: ${{ secrets.RADAR_KEYSTORE_PASSWORD }}
+        run: |
+          if [ -n "$RADAR_KEYSTORE_BASE64" ]; then
+            echo "$RADAR_KEYSTORE_BASE64" | base64 -d > "$RUNNER_TEMP/radar-release.jks"
+            export RADAR_KEYSTORE_PATH="$RUNNER_TEMP/radar-release.jks"
+            gradle assembleRelease --no-daemon --stacktrace
+          else
+            echo "::warning::Brak sekretu RADAR_KEYSTORE_BASE64 - APK podpisany tymczasowym kluczem debug."
+            gradle assembleDebug --no-daemon --stacktrace
+          fi
 
       - name: Przygotowanie pliku APK
-        run: cp android/app/build/outputs/apk/debug/app-debug.apk US100-Market-Radar.apk
+        run: |
+          if [ -f android/app/build/outputs/apk/release/app-release.apk ]; then
+            cp android/app/build/outputs/apk/release/app-release.apk US100-Market-Radar.apk
+          else
+            cp android/app/build/outputs/apk/debug/app-debug.apk US100-Market-Radar.apk
+          fi
 
       - name: Zapis APK jako artefakt
         uses: actions/upload-artifact@v4
@@ -43,7 +59,23 @@ jobs:
           path: US100-Market-Radar.apk
           if-no-files-found: error
 
+      - name: Sprawdzenie podpisu (musi pasować do zainstalowanej aplikacji)
+        id: sig
+        run: |
+          # Certyfikat APK z wydania latest-apk (26.12.2026), który użytkownik ma zainstalowany.
+          EXPECTED="84e707de61c343ba3c99859c3c2f76bfbdd4897068ec1b63ad87b1319427f503"
+          ACTUAL=$(ls -d "$ANDROID_HOME"/build-tools/* | sort -V | tail -1)/apksigner
+          DIGEST=$("$ACTUAL" verify --print-certs US100-Market-Radar.apk | grep -m1 "certificate SHA-256 digest" | awk '{print $NF}')
+          echo "Certyfikat zbudowanego APK: $DIGEST"
+          if [ "$DIGEST" = "$EXPECTED" ]; then
+            echo "match=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "match=false" >> "$GITHUB_OUTPUT"
+            echo "::warning::Podpis APK różni się od zainstalowanej wersji - nie publikuję w latest-apk, żeby aktualizacja nie wymagała odinstalowania."
+          fi
+
       - name: Publikacja APK w wydaniu latest-apk
+        if: steps.sig.outputs.match == 'true'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |

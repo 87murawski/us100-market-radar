@@ -1,7 +1,14 @@
 package pl.us100.marketradar
 
 import android.content.Context
+import android.os.Handler
+import android.os.Looper
+import android.widget.Toast
 import androidx.compose.runtime.Composable
+import androidx.datastore.preferences.core.Preferences
+import androidx.datastore.preferences.core.intPreferencesKey
+import androidx.datastore.preferences.core.longPreferencesKey
+import androidx.datastore.preferences.core.stringPreferencesKey
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.DpSize
@@ -13,16 +20,23 @@ import androidx.glance.GlanceModifier
 import androidx.glance.GlanceTheme
 import androidx.glance.LocalSize
 import androidx.glance.action.ActionParameters
+import androidx.glance.action.actionParametersOf
 import androidx.glance.action.actionStartActivity
 import androidx.glance.action.clickable
 import androidx.glance.appwidget.GlanceAppWidget
+import androidx.glance.appwidget.GlanceAppWidgetManager
 import androidx.glance.appwidget.GlanceAppWidgetReceiver
 import androidx.glance.appwidget.SizeMode
 import androidx.glance.appwidget.action.ActionCallback
 import androidx.glance.appwidget.action.actionRunCallback
 import androidx.glance.appwidget.cornerRadius
+import androidx.glance.appwidget.lazy.LazyColumn
+import androidx.glance.appwidget.lazy.items
 import androidx.glance.appwidget.provideContent
+import androidx.glance.appwidget.state.updateAppWidgetState
+import androidx.glance.appwidget.updateAll
 import androidx.glance.background
+import androidx.glance.currentState
 import androidx.glance.layout.Alignment
 import androidx.glance.layout.Box
 import androidx.glance.layout.Column
@@ -34,12 +48,14 @@ import androidx.glance.layout.height
 import androidx.glance.layout.padding
 import androidx.glance.layout.size
 import androidx.glance.layout.width
+import androidx.glance.state.PreferencesGlanceStateDefinition
 import androidx.glance.text.FontWeight
 import androidx.glance.text.Text
 import androidx.glance.text.TextAlign
 import androidx.glance.text.TextStyle
 import androidx.glance.unit.ColorProvider
 import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.delay
 import kotlinx.coroutines.withContext
 
 private val Bg = Color(0xFF0A0D12)
@@ -67,6 +83,67 @@ private fun categoryColor(cat: String): Color = when (cat) {
     else -> Orange
 }
 
+private val KEY_REVISION = intPreferencesKey("revision")
+private val KEY_STATUS = stringPreferencesKey("status_text")
+private val KEY_STATUS_AT = longPreferencesKey("status_at")
+private const val STATUS_VISIBLE_MS = 6000L
+
+private val NEWS_ID = ActionParameters.Key<String>("news_id")
+
+/**
+ * Odświeża wszystkie widżety. Zwiększa licznik w stanie Glance, który jest czytany
+ * WEWNĄTRZ provideContent - dzięki temu aktywna sesja Glance na pewno przerysuje widżet
+ * z nowymi danymi (wcześniej dane były czytane poza provideContent i mogły zostać stare).
+ */
+object RadarWidgetUpdater {
+    suspend fun updateAll(context: Context, status: String? = null) {
+        try {
+            val widget = RadarWidget()
+            val ids = GlanceAppWidgetManager(context).getGlanceIds(RadarWidget::class.java)
+            for (id in ids) {
+                updateAppWidgetState(context, PreferencesGlanceStateDefinition, id) { prefs ->
+                    prefs.toMutablePreferences().apply {
+                        this[KEY_REVISION] = (this[KEY_REVISION] ?: 0) + 1
+                        if (status != null) {
+                            this[KEY_STATUS] = status
+                            this[KEY_STATUS_AT] = System.currentTimeMillis()
+                        }
+                    }
+                }
+                widget.update(context, id)
+            }
+        } catch (_: Exception) {
+            // widżet może nie być dodany
+        }
+    }
+
+    suspend fun clearStatus(context: Context) {
+        try {
+            val widget = RadarWidget()
+            val ids = GlanceAppWidgetManager(context).getGlanceIds(RadarWidget::class.java)
+            for (id in ids) {
+                updateAppWidgetState(context, PreferencesGlanceStateDefinition, id) { prefs ->
+                    prefs.toMutablePreferences().apply {
+                        this[KEY_REVISION] = (this[KEY_REVISION] ?: 0) + 1
+                        remove(KEY_STATUS)
+                    }
+                }
+                widget.update(context, id)
+            }
+        } catch (_: Exception) {
+        }
+    }
+
+    fun toast(context: Context, text: String) {
+        Handler(Looper.getMainLooper()).post {
+            try {
+                Toast.makeText(context.applicationContext, text, Toast.LENGTH_SHORT).show()
+            } catch (_: Exception) {
+            }
+        }
+    }
+}
+
 class RadarWidgetReceiver : GlanceAppWidgetReceiver() {
     override val glanceAppWidget: GlanceAppWidget = RadarWidget()
 
@@ -80,8 +157,30 @@ class RadarWidgetReceiver : GlanceAppWidgetReceiver() {
 /** Przycisk odświeżania na widżecie. */
 class RefreshAction : ActionCallback {
     override suspend fun onAction(context: Context, glanceId: GlanceId, parameters: ActionParameters) {
-        withContext(Dispatchers.IO) { RadarRepository.refresh(context) }
-        RadarWidget().update(context, glanceId)
+        RadarWidgetUpdater.updateAll(context, "Odświeżam…")
+        val before = RadarRepository.cached(context)?.updatedLabel
+        val result = withContext(Dispatchers.IO) { RadarRepository.refresh(context) }
+        val err = RadarRepository.lastError(context)
+        val msg = when {
+            result.isFailure -> "Błąd odświeżania"
+            err != null -> "Brak połączenia – pokazuję ostatnie dane"
+            else -> "Odświeżono" + (result.getOrNull()?.updatedTimePl?.let { " · dane z " + it } ?: "")
+        }
+        RadarWidgetUpdater.updateAll(context, msg)
+        RadarWidgetUpdater.toast(context, msg)
+        // po chwili chowamy komunikat w stopce
+        delay(STATUS_VISIBLE_MS)
+        RadarWidgetUpdater.clearStatus(context)
+        @Suppress("UNUSED_VARIABLE") val unused = before
+    }
+}
+
+/** Przycisk X przy wiadomości: ukrywa przeczytaną wiadomość. */
+class DismissNewsAction : ActionCallback {
+    override suspend fun onAction(context: Context, glanceId: GlanceId, parameters: ActionParameters) {
+        val id = parameters[NEWS_ID] ?: return
+        DismissedNews.dismiss(context, id)
+        RadarWidgetUpdater.updateAll(context)
     }
 }
 
@@ -90,52 +189,64 @@ class RadarWidget : GlanceAppWidget() {
     // Exact: układ dopasowuje się do faktycznego rozmiaru widżetu (różne ekrany, także Mix Flip).
     override val sizeMode: SizeMode = SizeMode.Exact
 
+    override val stateDefinition = PreferencesGlanceStateDefinition
+
     override suspend fun provideGlance(context: Context, id: GlanceId) {
-        val data = RadarRepository.cached(context)
-        val configured = RadarRepository.isConfigured(context)
         provideContent {
+            // Stan i dane czytane wewnątrz kompozycji, żeby każda zmiana stanu przerysowała widżet.
+            val prefs = currentState<Preferences>()
+            val revision = prefs[KEY_REVISION] ?: 0
+            val statusAt = prefs[KEY_STATUS_AT] ?: 0L
+            val status = prefs[KEY_STATUS]?.takeIf {
+                System.currentTimeMillis() - statusAt < STATUS_VISIBLE_MS + 2000L
+            }
+            val data = RadarRepository.cached(context)
+            val dismissed = DismissedNews.ids(context)
+            val configured = RadarRepository.isConfigured(context)
             GlanceTheme {
-                WidgetContent(data, configured)
+                WidgetContent(data, configured, dismissed, status, revision)
             }
         }
     }
 }
 
 @Composable
-private fun WidgetContent(data: RadarData?, configured: Boolean) {
+private fun WidgetContent(
+    data: RadarData?,
+    configured: Boolean,
+    dismissed: Set<String>,
+    status: String?,
+    revision: Int,
+) {
     val size: DpSize = LocalSize.current
     val w = size.width
     val h = size.height
 
-    // Ile miejsca mamy: mały widżet (np. ekran zewnętrzny) pokazuje mniej elementów.
     val compact = h < 230.dp
-    val newsCount = when {
-        h < 200.dp -> 0
-        h < 280.dp -> 1
-        h < 340.dp -> 2
-        else -> 3
-    }
-    // ANALIZA AI i stopka są widoczne na każdym średnim i wysokim widżecie.
-    val showAnalysis = h >= 280.dp && data != null && data.analysisPl.isNotBlank()
-    val showFooter = h >= 200.dp
     val narrow = w < 260.dp
+    // Bardzo niski widżet: tylko nagłówek + cena/tendencja + jedna przewijana lista wiadomości.
+    val tiny = h < 190.dp
+    val showAnalysis = !tiny && data != null && data.analysisPl.isNotBlank()
+    val showFooter = h >= 170.dp
 
-    // UWAGA: Glance (RemoteViews) pokazuje maksymalnie 10 bezpośrednich dzieci w jednej kolumnie.
-    // Dlatego wszystkie newsy są w jednej zagnieżdżonej kolumnie, a liczba dzieci głównej kolumny to najwyżej 6.
+    val news = data?.news?.filter { it.id !in dismissed } ?: emptyList()
+
+    // Glance (RemoteViews) pokazuje maksymalnie 10 bezpośrednich dzieci w jednej kolumnie.
+    // Główna kolumna ma najwyżej 8 dzieci.
     Column(
         modifier = GlanceModifier
             .fillMaxSize()
             .background(cp(Bg))
             .cornerRadius(22.dp)
             .padding(if (compact) 8.dp else 12.dp)
-            .clickable(actionStartActivity<MainActivity>())
     ) {
         Header(data, narrow, compact)
-        Spacer(GlanceModifier.height(if (compact) 6.dp else 10.dp))
+        Spacer(GlanceModifier.height(if (compact) 6.dp else 8.dp))
 
         if (data == null) {
             Box(
-                modifier = GlanceModifier.fillMaxWidth().defaultWeight().background(cp(Card)).cornerRadius(14.dp).padding(12.dp),
+                modifier = GlanceModifier.fillMaxWidth().defaultWeight().background(cp(Card)).cornerRadius(14.dp).padding(12.dp)
+                    .clickable(actionStartActivity<MainActivity>()),
                 contentAlignment = Alignment.Center
             ) {
                 Text(
@@ -147,17 +258,27 @@ private fun WidgetContent(data: RadarData?, configured: Boolean) {
         } else {
             Cards(data, w, compact)
 
-            if (newsCount > 0 && data.news.isNotEmpty()) {
-                Column(modifier = GlanceModifier.fillMaxWidth().padding(top = if (compact) 6.dp else 10.dp)) {
-                    if (!compact) {
-                        Text(
-                            text = "NAJWAŻNIEJSZE INFORMACJE",
-                            style = TextStyle(color = cp(TextMain), fontSize = 13.sp, fontWeight = FontWeight.Bold),
-                            maxLines = 1
-                        )
-                        Spacer(GlanceModifier.height(2.dp))
+            // Sekcja wiadomości - przewijana w pionie, wszystkie (do 20) widoczne wiadomości.
+            Column(modifier = GlanceModifier.fillMaxWidth().defaultWeight().padding(top = if (compact) 4.dp else 8.dp)) {
+                if (!compact) {
+                    Text(
+                        text = "NAJWAŻNIEJSZE INFORMACJE (" + news.size + ")",
+                        style = TextStyle(color = cp(TextMain), fontSize = 12.sp, fontWeight = FontWeight.Bold),
+                        maxLines = 1
+                    )
+                    Spacer(GlanceModifier.height(2.dp))
+                }
+                LazyColumn(modifier = GlanceModifier.fillMaxWidth().defaultWeight()) {
+                    if (news.isEmpty()) {
+                        item {
+                            Text(
+                                text = if (data.news.isEmpty()) "Brak informacji." else "Wszystkie wiadomości przeczytane. Przywrócisz je w aplikacji.",
+                                style = TextStyle(color = cp(TextMuted), fontSize = 12.sp),
+                                modifier = GlanceModifier.padding(vertical = 6.dp).clickable(actionStartActivity<MainActivity>())
+                            )
+                        }
                     }
-                    data.news.take(newsCount).forEach { item ->
+                    items(news, itemId = { stableId(it.id) }) { item ->
                         NewsRow(item)
                     }
                 }
@@ -165,34 +286,47 @@ private fun WidgetContent(data: RadarData?, configured: Boolean) {
 
             if (showAnalysis) {
                 Column(
-                    modifier = GlanceModifier.fillMaxWidth().padding(top = 8.dp).background(cp(Card)).cornerRadius(14.dp).padding(10.dp)
+                    modifier = GlanceModifier.fillMaxWidth().defaultWeight()
+                        .padding(top = 6.dp)
+                        .background(cp(Card)).cornerRadius(14.dp)
+                        .padding(horizontal = 10.dp, vertical = 6.dp)
                 ) {
                     Text(
                         text = "ANALIZA AI",
                         style = TextStyle(color = cp(TextSoft), fontSize = 11.sp, fontWeight = FontWeight.Bold),
                         maxLines = 1
                     )
-                    Spacer(GlanceModifier.height(4.dp))
-                    Text(
-                        text = data.analysisPl,
-                        style = TextStyle(color = cp(TextMain), fontSize = 12.sp),
-                        maxLines = 3
-                    )
+                    LazyColumn(modifier = GlanceModifier.fillMaxWidth().defaultWeight()) {
+                        item {
+                            Text(
+                                text = data.analysisPl,
+                                style = TextStyle(color = cp(TextMain), fontSize = 12.sp),
+                                modifier = GlanceModifier.fillMaxWidth().padding(top = 3.dp)
+                                    .clickable(actionStartActivity<MainActivity>())
+                            )
+                        }
+                    }
                 }
             }
 
             if (showFooter) {
-                Spacer(GlanceModifier.defaultWeight())
-                Footer(data, compact)
+                Footer(data, compact, status)
             }
         }
     }
 }
 
+/** Stabilny identyfikator elementu listy (RemoteViews wymaga Long). */
+private fun stableId(id: String): Long {
+    var h = 1125899906842597L
+    for (c in id) h = 31 * h + c.code
+    return h and Long.MAX_VALUE
+}
+
 @Composable
 private fun Header(data: RadarData?, narrow: Boolean, compact: Boolean) {
     Row(modifier = GlanceModifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
-        Column(modifier = GlanceModifier.defaultWeight()) {
+        Column(modifier = GlanceModifier.defaultWeight().clickable(actionStartActivity<MainActivity>())) {
             Text(
                 text = "US100 MARKET RADAR",
                 style = TextStyle(color = cp(TextMain), fontSize = if (narrow) 14.sp else 17.sp, fontWeight = FontWeight.Bold),
@@ -243,7 +377,6 @@ private fun Header(data: RadarData?, narrow: Boolean, compact: Boolean) {
 
 @Composable
 private fun Cards(data: RadarData, w: Dp, compact: Boolean) {
-    // Rozmiar napisu tendencji dobrany do szerokości karty, żeby "KONSOLIDACJA" nigdy nie łamało się w środku słowa.
     val cardWidth = (w.value - 24f - 8f) / 2f
     val trendSize: TextUnit = when {
         cardWidth >= 170f -> 20.sp
@@ -257,17 +390,18 @@ private fun Cards(data: RadarData, w: Dp, compact: Boolean) {
         else -> 18.sp
     }
     val changeColor = if (data.changePct > 0) Green else if (data.changePct < 0) Red else TextMuted
+    val pad = if (compact) 6.dp else 10.dp
 
-    Row(modifier = GlanceModifier.fillMaxWidth()) {
+    Row(modifier = GlanceModifier.fillMaxWidth().clickable(actionStartActivity<MainActivity>())) {
         Column(
-            modifier = GlanceModifier.defaultWeight().background(cp(Card)).cornerRadius(14.dp).padding(10.dp)
+            modifier = GlanceModifier.defaultWeight().background(cp(Card)).cornerRadius(14.dp).padding(pad)
         ) {
             Text(
                 text = if (cardWidth >= 150f) data.priceLabel else "US100 (NQ=F)",
                 style = TextStyle(color = cp(TextMuted), fontSize = 11.sp, fontWeight = FontWeight.Medium),
                 maxLines = 1
             )
-            Spacer(GlanceModifier.height(4.dp))
+            Spacer(GlanceModifier.height(if (compact) 2.dp else 4.dp))
             Text(
                 text = data.pricePl,
                 style = TextStyle(color = cp(TextMain), fontSize = priceSize, fontWeight = FontWeight.Bold),
@@ -281,14 +415,14 @@ private fun Cards(data: RadarData, w: Dp, compact: Boolean) {
         }
         Spacer(GlanceModifier.width(8.dp))
         Column(
-            modifier = GlanceModifier.defaultWeight().background(cp(Card)).cornerRadius(14.dp).padding(10.dp)
+            modifier = GlanceModifier.defaultWeight().background(cp(Card)).cornerRadius(14.dp).padding(pad)
         ) {
             Text(
                 text = "TENDENCJA",
                 style = TextStyle(color = cp(TextMuted), fontSize = 11.sp, fontWeight = FontWeight.Medium),
                 maxLines = 1
             )
-            Spacer(GlanceModifier.height(4.dp))
+            Spacer(GlanceModifier.height(if (compact) 2.dp else 4.dp))
             Text(
                 text = data.trendStatus,
                 style = TextStyle(color = cp(trendColor(data.trendStatus)), fontSize = trendSize, fontWeight = FontWeight.Bold),
@@ -306,31 +440,54 @@ private fun Cards(data: RadarData, w: Dp, compact: Boolean) {
 @Composable
 private fun NewsRow(item: NewsItem) {
     val color = categoryColor(item.category)
-    Row(modifier = GlanceModifier.fillMaxWidth().padding(vertical = 3.dp)) {
+    Row(
+        modifier = GlanceModifier.fillMaxWidth().padding(vertical = 3.dp),
+        verticalAlignment = Alignment.CenterVertically
+    ) {
+        Row(
+            modifier = GlanceModifier.defaultWeight().clickable(actionStartActivity<MainActivity>()),
+            verticalAlignment = Alignment.CenterVertically
+        ) {
+            Box(
+                modifier = GlanceModifier
+                    .width(58.dp)
+                    .background(cp(color.copy(alpha = 0.18f)))
+                    .cornerRadius(7.dp)
+                    .padding(vertical = 3.dp),
+                contentAlignment = Alignment.Center
+            ) {
+                Text(
+                    text = item.category,
+                    style = TextStyle(color = cp(color), fontSize = 10.sp, fontWeight = FontWeight.Bold, textAlign = TextAlign.Center),
+                    maxLines = 1
+                )
+            }
+            Spacer(GlanceModifier.width(8.dp))
+            Column(modifier = GlanceModifier.defaultWeight()) {
+                Text(
+                    text = item.titlePl,
+                    style = TextStyle(color = cp(TextMain), fontSize = 13.sp, fontWeight = FontWeight.Bold),
+                    maxLines = 2
+                )
+                Text(
+                    text = item.timePl + "  ·  Wpływ: " + item.impact + "/5",
+                    style = TextStyle(color = cp(TextMuted), fontSize = 10.sp),
+                    maxLines = 1
+                )
+            }
+        }
+        Spacer(GlanceModifier.width(4.dp))
         Box(
             modifier = GlanceModifier
-                .width(58.dp)
-                .background(cp(color.copy(alpha = 0.18f)))
-                .cornerRadius(7.dp)
-                .padding(vertical = 3.dp),
+                .size(30.dp)
+                .background(cp(Card))
+                .cornerRadius(15.dp)
+                .clickable(actionRunCallback<DismissNewsAction>(actionParametersOf(NEWS_ID to item.id))),
             contentAlignment = Alignment.Center
         ) {
             Text(
-                text = item.category,
-                style = TextStyle(color = cp(color), fontSize = 10.sp, fontWeight = FontWeight.Bold, textAlign = TextAlign.Center),
-                maxLines = 1
-            )
-        }
-        Spacer(GlanceModifier.width(8.dp))
-        Column(modifier = GlanceModifier.defaultWeight()) {
-            Text(
-                text = item.titlePl,
-                style = TextStyle(color = cp(TextMain), fontSize = 13.sp, fontWeight = FontWeight.Bold),
-                maxLines = 2
-            )
-            Text(
-                text = item.timePl + "  ·  Wpływ: " + item.impact + "/5",
-                style = TextStyle(color = cp(TextMuted), fontSize = 10.sp),
+                text = "✕",
+                style = TextStyle(color = cp(TextSoft), fontSize = 14.sp, textAlign = TextAlign.Center),
                 maxLines = 1
             )
         }
@@ -338,14 +495,14 @@ private fun NewsRow(item: NewsItem) {
 }
 
 @Composable
-private fun Footer(data: RadarData, compact: Boolean) {
+private fun Footer(data: RadarData, compact: Boolean, status: String?) {
     Row(
-        modifier = GlanceModifier.fillMaxWidth().padding(top = 6.dp),
+        modifier = GlanceModifier.fillMaxWidth().padding(top = 4.dp),
         verticalAlignment = Alignment.CenterVertically
     ) {
         Text(
-            text = if (data.updatedLabel.isNotBlank()) data.updatedLabel else "Aktualizacja: " + data.updatedTimePl + " (czas PL)",
-            style = TextStyle(color = cp(TextMuted), fontSize = 11.sp),
+            text = status ?: if (data.updatedLabel.isNotBlank()) data.updatedLabel else "Aktualizacja: " + data.updatedTimePl + " (czas PL)",
+            style = TextStyle(color = cp(if (status != null) Green else TextMuted), fontSize = 11.sp, fontWeight = if (status != null) FontWeight.Bold else FontWeight.Normal),
             maxLines = 1,
             modifier = GlanceModifier.defaultWeight()
         )

@@ -20,7 +20,7 @@ class RadarRefreshWorker(context: Context, params: WorkerParameters) : Coroutine
     override suspend fun doWork(): Result {
         withContext(Dispatchers.IO) { RadarRepository.refresh(applicationContext) }
         try {
-            RadarWidget().updateAll(applicationContext)
+            RadarWidgetUpdater.updateAll(applicationContext)
         } catch (e: Exception) {
             // widżet może nie być dodany - to nie jest błąd
         }

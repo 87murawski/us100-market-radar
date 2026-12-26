@@ -12,14 +12,28 @@ android {
         applicationId = "pl.us100.marketradar"
         minSdk = 26
         targetSdk = 35
-        versionCode = 1
-        versionName = "1.0"
+        versionCode = 2
+        versionName = "1.1"
+    }
+
+    // Stały klucz podpisu: plik keystore poza repozytorium (zmienne środowiskowe RADAR_KEYSTORE_*).
+    // Bez tych zmiennych używany jest lokalny klucz debug (tylko do testów).
+    val ksPath = System.getenv("RADAR_KEYSTORE_PATH")
+    signingConfigs {
+        create("radar") {
+            if (!ksPath.isNullOrBlank()) {
+                storeFile = file(ksPath)
+                storePassword = System.getenv("RADAR_KEYSTORE_PASSWORD")
+                keyAlias = System.getenv("RADAR_KEY_ALIAS") ?: "us100radar"
+                keyPassword = System.getenv("RADAR_KEY_PASSWORD") ?: System.getenv("RADAR_KEYSTORE_PASSWORD")
+            }
+        }
     }
 
     buildTypes {
         release {
             isMinifyEnabled = false
-            signingConfig = signingConfigs.getByName("debug")
+            signingConfig = if (!ksPath.isNullOrBlank()) signingConfigs.getByName("radar") else signingConfigs.getByName("debug")
         }
     }
     compileOptions {

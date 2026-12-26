@@ -33,8 +33,10 @@ import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.material3.darkColorScheme
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
@@ -44,11 +46,13 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.LocalLifecycleOwner
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
-import androidx.glance.appwidget.updateAll
+import androidx.lifecycle.Lifecycle
+import androidx.lifecycle.LifecycleEventObserver
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
@@ -86,15 +90,40 @@ class MainActivity : ComponentActivity() {
     }
 }
 
+private fun openUrl(context: android.content.Context, url: String) {
+    if (url.startsWith("http")) {
+        try {
+            context.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(url)))
+        } catch (_: Exception) {
+        }
+    }
+}
+
 @Composable
 fun RadarScreen() {
     val context = LocalContext.current
     val scope = rememberCoroutineScope()
     var data by remember { mutableStateOf(RadarRepository.cached(context)) }
+    var history by remember { mutableStateOf(RadarRepository.cachedHistory(context)) }
     var loading by remember { mutableStateOf(false) }
     var error by remember { mutableStateOf(RadarRepository.lastError(context)) }
     var showSettings by remember { mutableStateOf(!RadarRepository.isConfigured(context)) }
     var urlText by remember { mutableStateOf(RadarRepository.getUrl(context)) }
+    var tab by remember { mutableIntStateOf(0) }
+    var dismissedVersion by remember { mutableIntStateOf(0) }
+
+    // Po powrocie do aplikacji (np. po usunięciu wiadomości na widżecie) odświeżamy listę ukrytych.
+    val lifecycleOwner = LocalLifecycleOwner.current
+    DisposableEffect(lifecycleOwner) {
+        val obs = LifecycleEventObserver { _, e ->
+            if (e == Lifecycle.Event.ON_RESUME) {
+                dismissedVersion++
+                data = RadarRepository.cached(context)
+            }
+        }
+        lifecycleOwner.lifecycle.addObserver(obs)
+        onDispose { lifecycleOwner.lifecycle.removeObserver(obs) }
+    }
 
     fun refresh() {
         if (loading) return
@@ -103,17 +132,36 @@ fun RadarScreen() {
             val result = withContext(Dispatchers.IO) { RadarRepository.refresh(context) }
             result.onSuccess { data = it }
             error = RadarRepository.lastError(context)
+            val h = withContext(Dispatchers.IO) { RadarRepository.refreshHistory(context) }
+            if (h != null) history = h
             loading = false
-            try {
-                RadarWidget().updateAll(context)
-            } catch (_: Exception) {
-            }
+            RadarWidgetUpdater.updateAll(context)
         }
+    }
+
+    fun dismiss(id: String) {
+        DismissedNews.dismiss(context, id)
+        dismissedVersion++
+        scope.launch { RadarWidgetUpdater.updateAll(context) }
+    }
+
+    fun restoreAll() {
+        DismissedNews.restoreAll(context)
+        dismissedVersion++
+        scope.launch { RadarWidgetUpdater.updateAll(context) }
+    }
+
+    fun restoreOne(id: String) {
+        DismissedNews.restore(context, id)
+        dismissedVersion++
+        scope.launch { RadarWidgetUpdater.updateAll(context) }
     }
 
     LaunchedEffect(Unit) {
         if (RadarRepository.isConfigured(context)) refresh()
     }
+
+    val dismissed = remember(dismissedVersion) { DismissedNews.ids(context) }
 
     Box(modifier = Modifier.fillMaxSize().background(Bg)) {
         LazyColumn(
@@ -131,84 +179,164 @@ fun RadarScreen() {
                         showSettings = true
                     }
                 )
+                Spacer(Modifier.height(12.dp))
+                Tabs(tab) { tab = it }
                 Spacer(Modifier.height(14.dp))
-                TopCards(data)
-                if (error != null) {
-                    Spacer(Modifier.height(10.dp))
-                    Text(text = error ?: "", color = Amber, fontSize = 12.sp)
-                }
-                if (!RadarRepository.isConfigured(context)) {
-                    Spacer(Modifier.height(10.dp))
-                    Text(
-                        text = "Otwórz ⚙ Ustawienia i wklej adres radar.json ze swojego GitHub Pages.",
-                        color = Amber,
-                        fontSize = 13.sp
-                    )
-                }
-                Spacer(Modifier.height(20.dp))
-                Text(
-                    text = "NAJWAŻNIEJSZE INFORMACJE",
-                    color = TextMain,
-                    fontSize = 15.sp,
-                    fontWeight = FontWeight.Bold,
-                    letterSpacing = 0.8.sp
-                )
-                Spacer(Modifier.height(6.dp))
             }
 
-            val news = data?.news ?: emptyList()
-            if (news.isEmpty()) {
+            if (tab == 0) {
                 item {
-                    Text(
-                        text = if (loading) "Pobieranie danych…" else "Brak informacji do wyświetlenia.",
-                        color = TextMuted,
-                        fontSize = 13.sp,
-                        modifier = Modifier.padding(vertical = 12.dp)
-                    )
-                }
-            }
-            items(news.take(20)) { item ->
-                NewsRowApp(item) {
-                    if (item.url.startsWith("http")) {
-                        try {
-                            context.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(item.url)))
-                        } catch (_: Exception) {
+                    TopCards(data)
+                    if (error != null) {
+                        Spacer(Modifier.height(10.dp))
+                        Text(text = error ?: "", color = Amber, fontSize = 12.sp)
+                    }
+                    if (!RadarRepository.isConfigured(context)) {
+                        Spacer(Modifier.height(10.dp))
+                        Text(
+                            text = "Otwórz ⚙ Ustawienia i wklej adres radar.json ze swojego GitHub Pages.",
+                            color = Amber,
+                            fontSize = 13.sp
+                        )
+                    }
+                    Spacer(Modifier.height(20.dp))
+                    Row(modifier = Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
+                        Text(
+                            text = "NAJWAŻNIEJSZE INFORMACJE",
+                            color = TextMain,
+                            fontSize = 15.sp,
+                            fontWeight = FontWeight.Bold,
+                            letterSpacing = 0.8.sp,
+                            modifier = Modifier.weight(1f)
+                        )
+                        if (dismissed.isNotEmpty()) {
+                            Text(
+                                text = "Przywróć ukryte (" + dismissed.size + ")",
+                                color = Green,
+                                fontSize = 12.sp,
+                                fontWeight = FontWeight.SemiBold,
+                                modifier = Modifier
+                                    .clip(RoundedCornerShape(8.dp))
+                                    .clickable { restoreAll() }
+                                    .padding(horizontal = 6.dp, vertical = 4.dp)
+                            )
                         }
                     }
+                    Spacer(Modifier.height(6.dp))
                 }
-            }
 
-            item {
-                Spacer(Modifier.height(16.dp))
-                AnalysisCard(data)
-                Spacer(Modifier.height(12.dp))
-                Row(
-                    modifier = Modifier.fillMaxWidth(),
-                    horizontalArrangement = Arrangement.SpaceBetween,
-                    verticalAlignment = Alignment.CenterVertically
-                ) {
+                val news = (data?.news ?: emptyList()).filter { it.id !in dismissed }
+                if (news.isEmpty()) {
+                    item {
+                        Text(
+                            text = when {
+                                loading -> "Pobieranie danych…"
+                                (data?.news?.isNotEmpty() == true) -> "Wszystkie wiadomości zostały ukryte. Użyj „Przywróć ukryte”, aby je zobaczyć."
+                                else -> "Brak informacji do wyświetlenia."
+                            },
+                            color = TextMuted,
+                            fontSize = 13.sp,
+                            modifier = Modifier.padding(vertical = 12.dp)
+                        )
+                    }
+                }
+                items(news.take(20), key = { "n_" + it.id }) { item ->
+                    NewsRowApp(item, onDismiss = { dismiss(item.id) }) { openUrl(context, item.url) }
+                }
+
+                item {
+                    Spacer(Modifier.height(16.dp))
+                    AnalysisCard(data)
+                    Spacer(Modifier.height(12.dp))
+                    Row(
+                        modifier = Modifier.fillMaxWidth(),
+                        horizontalArrangement = Arrangement.SpaceBetween,
+                        verticalAlignment = Alignment.CenterVertically
+                    ) {
+                        Text(
+                            text = data?.updatedLabel ?: "",
+                            color = TextMuted,
+                            fontSize = 12.sp
+                        )
+                        Text(
+                            text = if (loading) "Odświeżanie…" else "⟳ Odśwież",
+                            color = TextSoft,
+                            fontSize = 13.sp,
+                            modifier = Modifier
+                                .clip(RoundedCornerShape(10.dp))
+                                .clickable { refresh() }
+                                .padding(horizontal = 8.dp, vertical = 6.dp)
+                        )
+                    }
+                    Spacer(Modifier.height(8.dp))
                     Text(
-                        text = data?.updatedLabel ?: "",
+                        text = "Cena kontraktu futures NQ=F (Yahoo Finance) – może różnić się od ceny US100 na XTB. To nie jest rekomendacja inwestycyjna.",
+                        color = Color(0xFF6B7280),
+                        fontSize = 11.sp
+                    )
+                    Spacer(Modifier.height(24.dp))
+                }
+            } else {
+                item {
+                    Row(modifier = Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
+                        Text(
+                            text = "HISTORIA WIADOMOŚCI",
+                            color = TextMain,
+                            fontSize = 15.sp,
+                            fontWeight = FontWeight.Bold,
+                            letterSpacing = 0.8.sp,
+                            modifier = Modifier.weight(1f)
+                        )
+                        if (dismissed.isNotEmpty()) {
+                            Text(
+                                text = "Przywróć ukryte (" + dismissed.size + ")",
+                                color = Green,
+                                fontSize = 12.sp,
+                                fontWeight = FontWeight.SemiBold,
+                                modifier = Modifier
+                                    .clip(RoundedCornerShape(8.dp))
+                                    .clickable { restoreAll() }
+                                    .padding(horizontal = 6.dp, vertical = 4.dp)
+                            )
+                        }
+                    }
+                    Spacer(Modifier.height(4.dp))
+                    Text(
+                        text = "Wiadomości z ostatnich 30 dni, pogrupowane według dni. Są tu także wiadomości ukryte przyciskiem ✕.",
                         color = TextMuted,
                         fontSize = 12.sp
                     )
-                    Text(
-                        text = if (loading) "Odświeżanie…" else "⟳ Odśwież",
-                        color = TextSoft,
-                        fontSize = 13.sp,
-                        modifier = Modifier
-                            .clip(RoundedCornerShape(10.dp))
-                            .clickable { refresh() }
-                            .padding(horizontal = 8.dp, vertical = 6.dp)
-                    )
+                    Spacer(Modifier.height(10.dp))
                 }
-                Spacer(Modifier.height(8.dp))
-                Text(
-                    text = "Cena kontraktu futures NQ=F (Yahoo Finance) – może różnić się od ceny US100 na XTB. To nie jest rekomendacja inwestycyjna.",
-                    color = Color(0xFF6B7280),
-                    fontSize = 11.sp
-                )
-                Spacer(Modifier.height(24.dp))
+                val days = history?.days ?: emptyList()
+                if (days.isEmpty()) {
+                    item {
+                        Text(
+                            text = if (loading) "Pobieranie historii…" else "Historia pojawi się po pierwszym pobraniu danych.",
+                            color = TextMuted,
+                            fontSize = 13.sp,
+                            modifier = Modifier.padding(vertical = 12.dp)
+                        )
+                    }
+                }
+                days.forEach { day ->
+                    item(key = "d_" + day.date) {
+                        DayHeader(day)
+                    }
+                    items(day.items, key = { "h_" + day.date + "_" + it.id }) { h ->
+                        HistoryRow(
+                            item = h,
+                            hidden = h.id in dismissed,
+                            onRestore = { restoreOne(h.id) },
+                            onClick = { openUrl(context, h.url) }
+                        )
+                    }
+                }
+                item {
+                    Spacer(Modifier.height(12.dp))
+                    Text(text = history?.updatedLabel ?: "", color = TextMuted, fontSize = 12.sp)
+                    Spacer(Modifier.height(24.dp))
+                }
             }
         }
     }
@@ -241,6 +369,12 @@ fun RadarScreen() {
                             cursorColor = Green,
                         )
                     )
+                    if (dismissed.isNotEmpty()) {
+                        Spacer(Modifier.height(12.dp))
+                        TextButton(onClick = { restoreAll() }) {
+                            Text("Przywróć ukryte wiadomości (" + dismissed.size + ")", color = Green)
+                        }
+                    }
                 }
             },
             confirmButton = {
@@ -255,6 +389,111 @@ fun RadarScreen() {
             }
         )
     }
+}
+
+@Composable
+private fun Tabs(selected: Int, onSelect: (Int) -> Unit) {
+    Row(
+        modifier = Modifier
+            .fillMaxWidth()
+            .clip(RoundedCornerShape(12.dp))
+            .background(CardBg)
+            .border(1.dp, Border, RoundedCornerShape(12.dp))
+            .padding(4.dp)
+    ) {
+        listOf("RADAR", "HISTORIA").forEachIndexed { i, label ->
+            val active = i == selected
+            Box(
+                modifier = Modifier
+                    .weight(1f)
+                    .clip(RoundedCornerShape(9.dp))
+                    .background(if (active) Color(0xFF232A36) else Color.Transparent)
+                    .clickable { onSelect(i) }
+                    .padding(vertical = 8.dp),
+                contentAlignment = Alignment.Center
+            ) {
+                Text(
+                    text = label,
+                    color = if (active) TextMain else TextMuted,
+                    fontSize = 13.sp,
+                    fontWeight = FontWeight.Bold,
+                    letterSpacing = 0.8.sp
+                )
+            }
+        }
+    }
+}
+
+@Composable
+private fun DayHeader(day: HistoryDay) {
+    Column(
+        modifier = Modifier
+            .fillMaxWidth()
+            .padding(top = 10.dp, bottom = 4.dp)
+            .clip(RoundedCornerShape(12.dp))
+            .background(CardBg)
+            .border(1.dp, Border, RoundedCornerShape(12.dp))
+            .padding(12.dp)
+    ) {
+        Text(text = day.datePl.uppercase(), color = Amber, fontSize = 12.sp, fontWeight = FontWeight.Bold, letterSpacing = 0.6.sp)
+        if (day.headlinePl.isNotBlank()) {
+            Spacer(Modifier.height(4.dp))
+            Text(text = day.headlinePl, color = TextMain, fontSize = 15.sp, fontWeight = FontWeight.Bold, lineHeight = 20.sp)
+        }
+    }
+}
+
+@Composable
+private fun HistoryRow(item: HistoryItem, hidden: Boolean, onRestore: () -> Unit, onClick: () -> Unit) {
+    val color = when (item.category) {
+        "WAŻNE" -> Red
+        "MAKRO" -> Blue
+        else -> Orange
+    }
+    Row(
+        modifier = Modifier.fillMaxWidth().clickable { onClick() }.padding(vertical = 9.dp),
+        verticalAlignment = Alignment.Top
+    ) {
+        Box(
+            modifier = Modifier
+                .width(62.dp)
+                .clip(RoundedCornerShape(8.dp))
+                .background(color.copy(alpha = 0.18f))
+                .padding(vertical = 4.dp),
+            contentAlignment = Alignment.Center
+        ) {
+            Text(text = item.category, color = color, fontSize = 11.sp, fontWeight = FontWeight.Bold, maxLines = 1)
+        }
+        Spacer(Modifier.width(10.dp))
+        Column(modifier = Modifier.weight(1f)) {
+            Text(text = item.titlePl, color = if (hidden) TextSoft else TextMain, fontSize = 14.sp, fontWeight = FontWeight.Bold, lineHeight = 18.sp)
+            if (item.summaryPl.isNotBlank()) {
+                Spacer(Modifier.height(3.dp))
+                Text(text = item.summaryPl, color = TextSoft, fontSize = 12.sp, lineHeight = 16.sp)
+            }
+            Spacer(Modifier.height(4.dp))
+            Text(
+                text = listOf(item.datetimePl, item.source, "Wpływ: " + item.impact + "/5").filter { it.isNotBlank() }.joinToString(" · ") +
+                    (if (hidden) " · ukryta" else ""),
+                color = TextMuted,
+                fontSize = 11.sp
+            )
+        }
+        if (hidden) {
+            Spacer(Modifier.width(6.dp))
+            Text(
+                text = "Przywróć",
+                color = Green,
+                fontSize = 12.sp,
+                fontWeight = FontWeight.SemiBold,
+                modifier = Modifier
+                    .clip(RoundedCornerShape(8.dp))
+                    .clickable { onRestore() }
+                    .padding(horizontal = 6.dp, vertical = 6.dp)
+            )
+        }
+    }
+    Box(modifier = Modifier.fillMaxWidth().height(1.dp).background(Border.copy(alpha = 0.6f)))
 }
 
 @Composable
@@ -397,7 +636,7 @@ private fun TopCards(data: RadarData?) {
 }
 
 @Composable
-private fun NewsRowApp(item: NewsItem, onClick: () -> Unit) {
+private fun NewsRowApp(item: NewsItem, onDismiss: (() -> Unit)?, onClick: () -> Unit) {
     val color = when (item.category) {
         "WAŻNE" -> Red
         "MAKRO" -> Blue
@@ -407,7 +646,8 @@ private fun NewsRowApp(item: NewsItem, onClick: () -> Unit) {
         modifier = Modifier
             .fillMaxWidth()
             .clickable { onClick() }
-            .padding(vertical = 10.dp)
+            .padding(vertical = 10.dp),
+        verticalAlignment = Alignment.Top
     ) {
         Box(
             modifier = Modifier
@@ -445,6 +685,20 @@ private fun NewsRowApp(item: NewsItem, onClick: () -> Unit) {
                 ) {
                     Text(text = "Wpływ: " + item.impact + "/5", color = TextMuted, fontSize = 11.sp, maxLines = 1)
                 }
+            }
+        }
+        if (onDismiss != null) {
+            Spacer(Modifier.width(6.dp))
+            Box(
+                modifier = Modifier
+                    .size(34.dp)
+                    .clip(CircleShape)
+                    .background(CardBg)
+                    .border(1.dp, Border, CircleShape)
+                    .clickable { onDismiss() },
+                contentAlignment = Alignment.Center
+            ) {
+                Text(text = "✕", color = TextSoft, fontSize = 15.sp)
             }
         }
     }
