@@ -577,7 +577,7 @@ def rule_classify(it: dict) -> dict:
 def gemini_models() -> list:
     env = (os.environ.get("GEMINI_MODEL") or "").strip()
     models = [env] if env else []
-    for m in ["gemini-2.5-flash", "gemini-2.0-flash", "gemini-flash-latest", "gemini-2.5-flash-lite"]:
+    for m in ["gemini-3.5-flash-lite", "gemini-3.8-flash", "gemini-2.5-flash", "gemini-flash-latest"]:
         if m not in models:
             models.append(m)
     return models
