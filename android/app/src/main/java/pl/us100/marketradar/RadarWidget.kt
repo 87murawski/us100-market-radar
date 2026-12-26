@@ -6,6 +6,7 @@ import android.os.Looper
 import android.widget.Toast
 import androidx.compose.runtime.Composable
 import androidx.datastore.preferences.core.Preferences
+import androidx.datastore.preferences.core.booleanPreferencesKey
 import androidx.datastore.preferences.core.intPreferencesKey
 import androidx.datastore.preferences.core.longPreferencesKey
 import androidx.datastore.preferences.core.stringPreferencesKey
@@ -30,8 +31,6 @@ import androidx.glance.appwidget.SizeMode
 import androidx.glance.appwidget.action.ActionCallback
 import androidx.glance.appwidget.action.actionRunCallback
 import androidx.glance.appwidget.cornerRadius
-import androidx.glance.appwidget.lazy.LazyColumn
-import androidx.glance.appwidget.lazy.items
 import androidx.glance.appwidget.provideContent
 import androidx.glance.appwidget.state.updateAppWidgetState
 import androidx.glance.appwidget.updateAll
@@ -190,6 +189,56 @@ class DismissNewsAction : ActionCallback {
     }
 }
 
+
+private val KEY_NEWS_PAGE = intPreferencesKey("news_page")
+private val KEY_ANALYSIS_PAGE = intPreferencesKey("analysis_page")
+private val PAGE_CURRENT = ActionParameters.Key<Int>("page_current")
+private val PAGE_COUNT = ActionParameters.Key<Int>("page_count")
+private val PAGE_DELTA = ActionParameters.Key<Int>("page_delta")
+
+/** Strzałki ◀ ▶ przy wiadomościach: pokazują poprzednią / następną porcję wiadomości. */
+class NewsPageAction : ActionCallback {
+    override suspend fun onAction(context: Context, glanceId: GlanceId, parameters: ActionParameters) {
+        val target = nextPage(parameters[PAGE_CURRENT] ?: 0, parameters[PAGE_COUNT] ?: 1, parameters[PAGE_DELTA] ?: 0)
+        updateAppWidgetState(context, PreferencesGlanceStateDefinition, glanceId) { prefs ->
+            prefs.toMutablePreferences().apply {
+                this[KEY_NEWS_PAGE] = target
+                this[KEY_REVISION] = (this[KEY_REVISION] ?: 0) + 1
+            }
+        }
+        RadarWidget().update(context, glanceId)
+    }
+}
+
+/** Strzałki ◀ ▶ przy analizie AI: pokazują poprzednią / następną część analizy. */
+class AnalysisPageAction : ActionCallback {
+    override suspend fun onAction(context: Context, glanceId: GlanceId, parameters: ActionParameters) {
+        val target = nextPage(parameters[PAGE_CURRENT] ?: 0, parameters[PAGE_COUNT] ?: 1, parameters[PAGE_DELTA] ?: 0)
+        updateAppWidgetState(context, PreferencesGlanceStateDefinition, glanceId) { prefs ->
+            prefs.toMutablePreferences().apply {
+                this[KEY_ANALYSIS_PAGE] = target
+                this[KEY_REVISION] = (this[KEY_REVISION] ?: 0) + 1
+            }
+        }
+        RadarWidget().update(context, glanceId)
+    }
+}
+
+private val KEY_ANALYSIS_VIEW = booleanPreferencesKey("analysis_view")
+
+/** Przycisk "ANALIZA AI" / "WIADOMOŚCI" na niższych widżetach: przełącza dolną część widżetu. */
+class ToggleAnalysisViewAction : ActionCallback {
+    override suspend fun onAction(context: Context, glanceId: GlanceId, parameters: ActionParameters) {
+        updateAppWidgetState(context, PreferencesGlanceStateDefinition, glanceId) { prefs ->
+            prefs.toMutablePreferences().apply {
+                this[KEY_ANALYSIS_VIEW] = !(this[KEY_ANALYSIS_VIEW] ?: false)
+                this[KEY_REVISION] = (this[KEY_REVISION] ?: 0) + 1
+            }
+        }
+        RadarWidget().update(context, glanceId)
+    }
+}
+
 class RadarWidget : GlanceAppWidget() {
 
     // Exact: układ dopasowuje się do faktycznego rozmiaru widżetu (różne ekrany, także Mix Flip).
@@ -208,9 +257,12 @@ class RadarWidget : GlanceAppWidget() {
             }
             val data = RadarRepository.cached(context)
             val dismissed = DismissedNews.ids(context)
+            val newsPage = prefs[KEY_NEWS_PAGE] ?: 0
+            val analysisPage = prefs[KEY_ANALYSIS_PAGE] ?: 0
+            val analysisView = prefs[KEY_ANALYSIS_VIEW] ?: false
             val configured = RadarRepository.isConfigured(context)
             GlanceTheme {
-                WidgetContent(data, configured, dismissed, status, revision)
+                WidgetContent(data, configured, dismissed, status, revision, newsPage, analysisPage, analysisView)
             }
         }
     }
@@ -223,22 +275,21 @@ private fun WidgetContent(
     dismissed: Set<String>,
     status: String?,
     revision: Int,
+    newsPage: Int,
+    analysisPage: Int,
+    analysisView: Boolean,
 ) {
     val size: DpSize = LocalSize.current
     val w = size.width
     val h = size.height
 
-    val compact = h < 230.dp
-    val narrow = w < 260.dp
-    // Bardzo niski widżet: tylko nagłówek + cena/tendencja + jedna przewijana lista wiadomości.
-    val tiny = h < 190.dp
-    val showAnalysis = !tiny && data != null && data.analysisPl.isNotBlank()
-    val showFooter = h >= 170.dp
-
     val news = data?.news?.filter { it.id !in dismissed } ?: emptyList()
+    val plan = planWidget(w.value, h.value, data?.analysisPl ?: "")
+    val compact = plan.compact
+    val narrow = plan.narrow
 
     // Glance (RemoteViews) pokazuje maksymalnie 10 bezpośrednich dzieci w jednej kolumnie.
-    // Główna kolumna ma najwyżej 8 dzieci.
+    // Główna kolumna ma najwyżej 6 dzieci.
     Column(
         modifier = GlanceModifier
             .fillMaxSize()
@@ -264,69 +315,184 @@ private fun WidgetContent(
         } else {
             Cards(data, w, compact)
 
-            // Sekcja wiadomości - przewijana w pionie, wszystkie (do 20) widoczne wiadomości.
-            Column(modifier = GlanceModifier.fillMaxWidth().defaultWeight().padding(top = if (compact) 4.dp else 8.dp)) {
-                if (!compact) {
-                    Text(
-                        text = "NAJWAŻNIEJSZE INFORMACJE (" + news.size + ")",
-                        style = TextStyle(color = cp(TextMain), fontSize = 12.sp, fontWeight = FontWeight.Bold),
-                        maxLines = 1
-                    )
-                    Spacer(GlanceModifier.height(2.dp))
-                }
-                LazyColumn(modifier = GlanceModifier.fillMaxWidth().defaultWeight()) {
-                    if (news.isEmpty()) {
-                        item {
-                            Text(
-                                text = if (data.news.isEmpty()) "Brak informacji." else "Wszystkie wiadomości przeczytane. Przywrócisz je w aplikacji.",
-                                style = TextStyle(color = cp(TextMuted), fontSize = 12.sp),
-                                modifier = GlanceModifier.padding(vertical = 6.dp).clickable(actionStartActivity<MainActivity>())
-                            )
-                        }
-                    }
-                    items(news, itemId = { stableId(it.id) }) { item ->
-                        NewsRow(item)
-                    }
-                }
-            }
+            // Na niższym widżecie analiza nie mieści się pod wiadomościami: przycisk przełącza dolną część.
+            val toggleMode = plan.analysisToggle && data.analysisPl.isNotBlank()
+            val analysisOnly = toggleMode && analysisView
 
-            if (showAnalysis) {
+            if (analysisOnly) {
+                val ap = planAnalysisOnly(w.value, h.value)
+                val chunks = splitAnalysis(data.analysisPl, ap.analysisCharsPerChunk)
+                val slice = pageSlice(chunks.size, 1, analysisPage)
                 Column(
                     modifier = GlanceModifier.fillMaxWidth().defaultWeight()
                         .padding(top = 6.dp)
                         .background(cp(Card)).cornerRadius(14.dp)
                         .padding(horizontal = 10.dp, vertical = 6.dp)
                 ) {
+                    AnalysisPagerHeader(slice, showBackToNews = true)
                     Text(
-                        text = "ANALIZA AI",
-                        style = TextStyle(color = cp(TextSoft), fontSize = 11.sp, fontWeight = FontWeight.Bold),
-                        maxLines = 1
+                        text = chunks[slice.from.coerceAtMost(chunks.size - 1)],
+                        style = TextStyle(color = cp(TextMain), fontSize = 12.sp),
+                        maxLines = ap.analysisLines,
+                        modifier = GlanceModifier.fillMaxWidth().padding(top = 3.dp)
+                            .clickable(actionStartActivity<MainActivity>())
                     )
-                    LazyColumn(modifier = GlanceModifier.fillMaxWidth().defaultWeight()) {
-                        item {
-                            Text(
-                                text = data.analysisPl,
-                                style = TextStyle(color = cp(TextMain), fontSize = 12.sp),
-                                modifier = GlanceModifier.fillMaxWidth().padding(top = 3.dp)
-                                    .clickable(actionStartActivity<MainActivity>())
-                            )
+                }
+            } else {
+                // Sekcja wiadomości - zwykłe widoki, porcjami po kilka wiadomości, strzałki ◀ ▶ zmieniają stronę.
+                Column(modifier = GlanceModifier.fillMaxWidth().defaultWeight().padding(top = if (compact) 4.dp else 8.dp)) {
+                    val slice = pageSlice(news.size, plan.newsPerPage, newsPage)
+                    NewsPagerHeader(news.size, slice, compact, data.news.isNotEmpty(), showAnalysisButton = toggleMode)
+                    if (news.isEmpty()) {
+                        Text(
+                            text = if (data.news.isEmpty()) "Brak informacji." else "Wszystkie wiadomości przeczytane. Przywrócisz je w aplikacji.",
+                            style = TextStyle(color = cp(TextMuted), fontSize = 12.sp),
+                            modifier = GlanceModifier.padding(vertical = 6.dp).clickable(actionStartActivity<MainActivity>())
+                        )
+                    } else {
+                        for (i in slice.from until slice.to) {
+                            NewsRow(news[i])
                         }
                     }
                 }
             }
 
-            if (showFooter) {
+            if (plan.showAnalysis) {
+                val chunks = splitAnalysis(data.analysisPl, plan.analysisCharsPerChunk)
+                val slice = pageSlice(chunks.size, 1, analysisPage)
+                Column(
+                    modifier = GlanceModifier.fillMaxWidth().height(plan.analysisPanelDp.dp)
+                        .padding(top = 6.dp)
+                        .background(cp(Card)).cornerRadius(14.dp)
+                        .padding(horizontal = 10.dp, vertical = 6.dp)
+                ) {
+                    AnalysisPagerHeader(slice, showBackToNews = false)
+                    Text(
+                        text = chunks[slice.from.coerceAtMost(chunks.size - 1)],
+                        style = TextStyle(color = cp(TextMain), fontSize = 12.sp),
+                        maxLines = plan.analysisLines,
+                        modifier = GlanceModifier.fillMaxWidth().padding(top = 3.dp)
+                            .clickable(actionStartActivity<MainActivity>())
+                    )
+                }
+            }
+
+            if (plan.showFooter) {
                 Footer(data, compact, status)
             }
         }
     }
 }
 
-/** Stabilny identyfikator elementu listy (RemoteViews wymaga Long). */
-private fun stableId(id: String): Long {
-    var h = 1125899906842597L
-    for (c in id) h = 31 * h + c.code
-    return h and Long.MAX_VALUE
+@Composable
+private fun PagerArrow(label: String, enabled: Boolean, action: androidx.glance.action.Action) {
+    Box(
+        modifier = GlanceModifier
+            .size(width = 38.dp, height = 24.dp)
+            .background(cp(Card))
+            .cornerRadius(13.dp)
+            .then(if (enabled) GlanceModifier.clickable(action) else GlanceModifier),
+        contentAlignment = Alignment.Center
+    ) {
+        Text(
+            text = label,
+            style = TextStyle(
+                color = cp(if (enabled) TextMain else Color(0xFF4B5563)),
+                fontSize = 14.sp,
+                fontWeight = FontWeight.Bold,
+                textAlign = TextAlign.Center
+            ),
+            maxLines = 1
+        )
+    }
+}
+
+/** Nagłówek wiadomości: tytuł z liczbą, zakres np. "1–3 / 20" i strzałki. Najwyżej 4 dzieci. */
+@Composable
+private fun NewsPagerHeader(count: Int, slice: PageSlice, compact: Boolean, showPager: Boolean, showAnalysisButton: Boolean) {
+    Row(
+        modifier = GlanceModifier.fillMaxWidth().height(PAGER_ROW_DP.dp),
+        verticalAlignment = Alignment.CenterVertically
+    ) {
+        Text(
+            text = if (compact) "INFORMACJE (" + count + ")" else "NAJWAŻNIEJSZE INFORMACJE (" + count + ")",
+            style = TextStyle(color = cp(TextMain), fontSize = if (compact) 11.sp else 12.sp, fontWeight = FontWeight.Bold),
+            maxLines = 1,
+            modifier = GlanceModifier.defaultWeight()
+        )
+        if (showAnalysisButton) {
+            Text(
+                text = "ANALIZA AI ›",
+                style = TextStyle(color = cp(TextMain), fontSize = 11.sp, fontWeight = FontWeight.Bold),
+                maxLines = 1,
+                modifier = GlanceModifier.background(cp(Card)).cornerRadius(12.dp)
+                    .clickable(actionRunCallback<ToggleAnalysisViewAction>())
+                    .padding(horizontal = 8.dp, vertical = 4.dp)
+            )
+            Spacer(GlanceModifier.width(6.dp))
+        }
+        if (showPager && count > 0 && slice.pageCount > 1) {
+            Text(
+                text = (slice.from + 1).toString() + "–" + slice.to + " / " + count,
+                style = TextStyle(color = cp(TextMuted), fontSize = 11.sp),
+                maxLines = 1
+            )
+            Spacer(GlanceModifier.width(6.dp))
+            PagerArrow(
+                "◀", slice.hasPrev,
+                actionRunCallback<NewsPageAction>(actionParametersOf(PAGE_CURRENT to slice.page, PAGE_COUNT to slice.pageCount, PAGE_DELTA to -1))
+            )
+            Spacer(GlanceModifier.width(4.dp))
+            PagerArrow(
+                "▶", slice.hasNext,
+                actionRunCallback<NewsPageAction>(actionParametersOf(PAGE_CURRENT to slice.page, PAGE_COUNT to slice.pageCount, PAGE_DELTA to 1))
+            )
+        }
+    }
+}
+
+/** Nagłówek analizy AI: tytuł, numer części i strzałki. Najwyżej 5 dzieci. */
+@Composable
+private fun AnalysisPagerHeader(slice: PageSlice, showBackToNews: Boolean) {
+    Row(
+        modifier = GlanceModifier.fillMaxWidth().height(PAGER_ROW_DP.dp),
+        verticalAlignment = Alignment.CenterVertically
+    ) {
+        Text(
+            text = "ANALIZA AI",
+            style = TextStyle(color = cp(TextSoft), fontSize = 11.sp, fontWeight = FontWeight.Bold),
+            maxLines = 1,
+            modifier = GlanceModifier.defaultWeight()
+        )
+        if (showBackToNews) {
+            Text(
+                text = "‹ WIADOMOŚCI",
+                style = TextStyle(color = cp(TextMain), fontSize = 11.sp, fontWeight = FontWeight.Bold),
+                maxLines = 1,
+                modifier = GlanceModifier.background(cp(Bg)).cornerRadius(12.dp)
+                    .clickable(actionRunCallback<ToggleAnalysisViewAction>())
+                    .padding(horizontal = 8.dp, vertical = 4.dp)
+            )
+            Spacer(GlanceModifier.width(6.dp))
+        }
+        if (slice.pageCount > 1) {
+            Text(
+                text = "część " + (slice.page + 1) + "/" + slice.pageCount,
+                style = TextStyle(color = cp(TextMuted), fontSize = 11.sp),
+                maxLines = 1
+            )
+            Spacer(GlanceModifier.width(6.dp))
+            PagerArrow(
+                "◀", slice.hasPrev,
+                actionRunCallback<AnalysisPageAction>(actionParametersOf(PAGE_CURRENT to slice.page, PAGE_COUNT to slice.pageCount, PAGE_DELTA to -1))
+            )
+            Spacer(GlanceModifier.width(4.dp))
+            PagerArrow(
+                "▶", slice.hasNext,
+                actionRunCallback<AnalysisPageAction>(actionParametersOf(PAGE_CURRENT to slice.page, PAGE_COUNT to slice.pageCount, PAGE_DELTA to 1))
+            )
+        }
+    }
 }
 
 @Composable
@@ -447,7 +613,7 @@ private fun Cards(data: RadarData, w: Dp, compact: Boolean) {
 private fun NewsRow(item: NewsItem) {
     val color = categoryColor(item.category)
     Row(
-        modifier = GlanceModifier.fillMaxWidth().padding(vertical = 3.dp),
+        modifier = GlanceModifier.fillMaxWidth().padding(vertical = 2.dp),
         verticalAlignment = Alignment.CenterVertically
     ) {
         Row(
@@ -475,16 +641,18 @@ private fun NewsRow(item: NewsItem) {
                     style = TextStyle(color = cp(TextMain), fontSize = 13.sp, fontWeight = FontWeight.Bold),
                     maxLines = 2
                 )
-                Text(
-                    text = item.timePl + "  ·  Wpływ: " + item.impact + "/5",
-                    style = TextStyle(color = cp(TextMuted), fontSize = 10.sp),
-                    maxLines = 1
-                )
-                Text(
-                    text = sentimentText(item.sentimentPl),
-                    style = TextStyle(color = cp(sentimentColorW(item.sentimentPl)), fontSize = 10.sp, fontWeight = FontWeight.Bold),
-                    maxLines = 1
-                )
+                Row(verticalAlignment = Alignment.CenterVertically) {
+                    Text(
+                        text = item.timePl + "  ·  Wpływ: " + item.impact + "/5  ·  ",
+                        style = TextStyle(color = cp(TextMuted), fontSize = 10.sp),
+                        maxLines = 1
+                    )
+                    Text(
+                        text = sentimentText(item.sentimentPl),
+                        style = TextStyle(color = cp(sentimentColorW(item.sentimentPl)), fontSize = 10.sp, fontWeight = FontWeight.Bold),
+                        maxLines = 1
+                    )
+                }
             }
         }
         Spacer(GlanceModifier.width(4.dp))

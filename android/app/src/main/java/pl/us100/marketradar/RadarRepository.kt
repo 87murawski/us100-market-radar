@@ -19,7 +19,7 @@ object RadarRepository {
     const val KEY_CALENDAR_JSON = "cached_calendar_json"
 
     /** Domyślny adres - użytkownik wpisuje własny w Ustawieniach aplikacji. */
-    const val DEFAULT_URL = "https://TWOJ-LOGIN.github.io/us100-market-radar/radar.json"
+    const val DEFAULT_URL = "https://87murawski.github.io/us100-market-radar/radar.json"
 
     private val client: OkHttpClient by lazy {
         OkHttpClient.Builder()
