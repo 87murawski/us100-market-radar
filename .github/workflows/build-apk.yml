@@ -62,8 +62,8 @@ jobs:
       - name: Sprawdzenie podpisu (musi pasować do zainstalowanej aplikacji)
         id: sig
         run: |
-          # Certyfikat APK z wydania latest-apk (26.12.2026), który użytkownik ma zainstalowany.
-          EXPECTED="84e707de61c343ba3c99859c3c2f76bfbdd4897068ec1b63ad87b1319427f503"
+          # Stały certyfikat podpisu (klucz w sekretach RADAR_KEYSTORE_*), używany od wersji 1.1 (26.12.2026).
+          EXPECTED="b50841849873d066d2d9f5d77e1b120824ad7443ee1e2a28f8f4ceb187647355"
           ACTUAL=$(ls -d "$ANDROID_HOME"/build-tools/* | sort -V | tail -1)/apksigner
           DIGEST=$("$ACTUAL" verify --print-certs US100-Market-Radar.apk | grep -m1 "certificate SHA-256 digest" | awk '{print $NF}')
           echo "Certyfikat zbudowanego APK: $DIGEST"
