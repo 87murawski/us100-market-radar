@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-26T11:16:40+01:00",
-  "updated_time_pl": "11:16",
-  "updated_label": "Aktualizacja: 11:16 (czas PL)",
+  "updated_at": "2026-12-26T11:29:18+01:00",
+  "updated_time_pl": "11:29",
+  "updated_label": "Aktualizacja: 11:29 (czas PL)",
   "market": {
     "symbol": "NQ=F",
     "label": "US100 (NQ=F · nie XTB)",
@@ -63,14 +63,14 @@
       "ai": "fallback"
     },
     {
-      "id": "aec880abdbe73a71",
-      "source": "Google News Fed / Greenwich Time",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVUVMX01Zcm1BM0lJeHJ3ajBUT0VjaDBDdkVYNDIzc2pGSEpmX3ppRy0yODBfd3AtMFd0N3VxeXQ1b0dySnI2cTdtRWVQWEUzQmQtRnRMajZXRUY2VG9FelZpY3pkV3JJSGhBMXYtWmV5R2FwczctcWJpWHBpNnpJdGtOSHFVaUJmcWtaZzBZdFJOVjVIcmRCam53?oc=5",
-      "title_original": "Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight",
-      "published_at": "2026-12-26T10:45+01:00",
-      "time_pl": "10:45",
-      "title_pl": "Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight",
-      "summary_pl": "Informacja makroekonomiczna (Google News Fed / Greenwich Time), która może wpłynąć na nastroje na Nasdaq 100.",
+      "id": "b5aeb0d483b1b6a1",
+      "source": "Google News Nasdaq / The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPS1Bsa3NpZ0dDX01JMk1vUG5DbjhYQlcxNlpxNFZhWG51ejYyckdGTkV5WHlXUVp4MkM3bGhtV0pxdzlzUkZoQk9DZExsN3hraE9VNzJLWThGV19tREFfYktIam81ZFhQUzVTS1MzTWRSdlVfdGE2WHBZVFFaaU1FVUxEU3FfaW83YTlXWXZxR1hudFZwelVudnFqQlFCd1ZwMWR4MDZETjlOODhkS0dsNGhMd2p4dnh6Z0cwSkpEOFIzRDZVTlNTdFZsbUxMdEFlcUNMMDZQdWYxSTFBb19QTjZNUWdaVmtpZ2gyaG1EUGstQ0VObURkWXJYa0NTdXNHNGY5SDJoWQ?oc=5",
+      "title_original": "The Stock Market Sounds an Alarm as Investors Get Bad News About President Trump’s Economy",
+      "published_at": "2026-12-26T11:08+01:00",
+      "time_pl": "11:08",
+      "title_pl": "The Stock Market Sounds an Alarm as Investors Get Bad News About President Trump’s Economy",
+      "summary_pl": "Informacja makroekonomiczna (Google News Nasdaq / The Globe and Mail), która może wpłynąć na nastroje na Nasdaq 100.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -121,7 +121,7 @@
     {
       "id": "e67c609cbc5d83fc",
       "source": "Google News Fed / Anadolu Ajansı",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRThoSUdGbHJhUlRJOTFURnRJQTJEVUk1WTRhT2pIV2VNRnkxZGZYWGdLZ2xVajRJNHBnQTJJTVJkcUZlLTFWcFdWS0MxVERnS0E1dnctZUhJSnZrZHB1ODRad0FqZmRtVjhPZWJ1SUlYN1FKOFpKQ2VNUnFRZlVONFpJbjdoM3hmWU1WUVJlM0hvel83TmI1Tk1GUjktdmJRV0NVR25iS2ExSnM?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPa0Z4ZjZpVHpSRkh0VHlsdlVFeE5USU9hUnh1U0ZjMG5sMjE5enRORDhpc1hVMk9nekZoT09IZ1JqMWlMNW53RHpRVmowMEVRdjFNVUd4OW9BR1BlalQ1cWsxdmI1NTNsaHB2UktNbktxSkxHOTFGeWtCamRnemlNSTJFd09mZ2Q4SXBDYmVXbFdya0hmX3hyZVBVc3R2TmI3VndMOFJsdXlpOGIyaDhMZQ?oc=5",
       "title_original": "Persistent inflation keeps Fed on track for further rate hikes in 2027",
       "published_at": "2026-12-26T10:26+01:00",
       "time_pl": "10:26",
@@ -147,6 +147,20 @@
       "ai": "fallback"
     },
     {
+      "id": "aec880abdbe73a71",
+      "source": "Google News Fed / hngnews.com",
+      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQeFBtT0VtTWFlZ3dOSUVKOVZhVThGUEFkMmhZbXBYako3b3QxUWFBdVJKUW05WXdBaHp4X1NOUXl5YVM5UlZVWkN4VXMwZFpoQzRjbUd3djBfVDRXWVFNTmRVZTFFczRBVmFtZWo0S1ppRGE5VEVGSGVhRGpnV1pyVXV0VGJ5dXdKT2sxYlFXSkFGQnJIZERELXZWVkJYODFWY0d3YmtUMGI0cHF2Skg1Nk1DSC1BdHNhVndzOGRTS3VlenZwMy11UnVrTmdzMTlhTlhXZTZiR2NCWmFQaEt1MVNuWllUUUdlb2FRVHZBcElmUGN3R0hudXdrcFUtLVFYZDlkUEpYM1dXcmo1R2pB?oc=5",
+      "title_original": "Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight",
+      "published_at": "2026-12-26T10:00+01:00",
+      "time_pl": "10:00",
+      "title_pl": "Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight",
+      "summary_pl": "Informacja makroekonomiczna (Google News Fed / hngnews.com), która może wpłynąć na nastroje na Nasdaq 100.",
+      "category": "MAKRO",
+      "impact": 3,
+      "direction": "NEUTRALNY",
+      "ai": "fallback"
+    },
+    {
       "id": "220ae16c37ef4980",
       "source": "Google News Big Tech / Binance",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Jb01UOFRYdmpKNnFGLVByX3J2aGRXNm43am1zeUxiRUFIeDVST0plNjAzV2JpVlNZYTFVdlQ1ZExCOC1iX3piVjFYRHNuekFPWk5ydUFiNFNGbVozWmJxWDhOMlM?oc=5",
@@ -158,6 +172,20 @@
       "category": "RYNEK",
       "impact": 3,
       "direction": "SPADKOWY",
+      "ai": "fallback"
+    },
+    {
+      "id": "fae86881030b3db9",
+      "source": "Google News Nasdaq / Forex.com",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSm5NazNweENaYWFkNXB5cTgtRGdOVTVfM3JkY0xVT2xBaGUxQ1ZONVM4Q3hWUjRTRG00a1FWVEV6SFpNU1g0dkxWaloxUjczS1lzRFJqQk1yS25xakJmcVlrcEN0Mm91bFRldDZ5MmVJSHA5X0trSjNKRTRoQ1ZGR3lQRGlubVN4c3FKTUdiVkZpUmJYTmN5Rnc2LWNaZ25kbUl4VFdYSkhhLTI5ZHB0eDk0SmRFWGh2ZGF1c0Jn?oc=5",
+      "title_original": "Nasdaq 100 forecast: US tech stocks extend decline as AI concerns intensify",
+      "published_at": "2026-12-26T09:55+01:00",
+      "time_pl": "09:55",
+      "title_pl": "Nasdaq 100 forecast: US tech stocks extend decline as AI concerns intensify",
+      "summary_pl": "Wiadomość rynkowa (Google News Nasdaq / Forex.com) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "category": "RYNEK",
+      "impact": 3,
+      "direction": "NEUTRALNY",
       "ai": "fallback"
     },
     {
@@ -282,34 +310,6 @@
       "title_pl": "Fed’s favored inflation measure shows prices climbed 3.8% last month, above central bank’s target",
       "summary_pl": "Informacja makroekonomiczna (Google News Fed / Griffin Daily News), która może wpłynąć na nastroje na Nasdaq 100.",
       "category": "MAKRO",
-      "impact": 3,
-      "direction": "NEUTRALNY",
-      "ai": "fallback"
-    },
-    {
-      "id": "c87df2fdc32d686e",
-      "source": "Google News Nasdaq / Investor's Business Daily",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPQjRhYWE3bWFjTl85ZnpLX0hFNlByZHhhRmxCLTQ3c3BqaExFSEQzMDcxVDVfYmx5cENXZENTU05yQ2ZMVWJlX0JZWkdlTERYOVJRV3RpV05BVjFpb3JTR3JRSWJjX3daUWhaS2FNckhpOUtOVHlpS3NMZ2xOM1hLN0VUb0RsSzNDUnZwaDdLQ2hNM2NjcHMtU3Z4dkdDSjViM09EQUJDZ2pqZHJnOENUQVktU2ZqYzVWTGJZdTJPM25WR0pYX2pNVEdiWjdEVmttX1RpcXNR?oc=5",
-      "title_original": "Dow Jones Futures: Will Market Extend Santa Claus Rally? Amazon, SpaceX, Visa Lead 10 Stocks Near Buy Points",
-      "published_at": "2026-12-26T05:45+01:00",
-      "time_pl": "05:45",
-      "title_pl": "Dow Jones Futures: Will Market Extend Santa Claus Rally? Amazon, SpaceX, Visa Lead 10 Stocks Near Buy Points",
-      "summary_pl": "Wiadomość rynkowa (Google News Nasdaq / Investor's Business Daily) dotycząca spółek lub nastrojów na giełdzie USA.",
-      "category": "RYNEK",
-      "impact": 3,
-      "direction": "WZROSTOWY",
-      "ai": "fallback"
-    },
-    {
-      "id": "427e28c3cb7e7893",
-      "source": "Investing.com Economy",
-      "url": "https://www.investing.com/news/economy-news/china-to-speed-up-ai-data-rules-and-build-national-data-market-5104129",
-      "title_original": "China to speed up AI data rules and build national data market",
-      "published_at": "2026-12-26T05:09+01:00",
-      "time_pl": "05:09",
-      "title_pl": "China to speed up AI data rules and build national data market",
-      "summary_pl": "Wiadomość rynkowa (Investing.com Economy) dotycząca spółek lub nastrojów na giełdzie USA.",
-      "category": "RYNEK",
       "impact": 3,
       "direction": "NEUTRALNY",
       "ai": "fallback"
