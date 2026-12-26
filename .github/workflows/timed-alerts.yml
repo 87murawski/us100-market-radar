@@ -1,0 +1,64 @@
+name: Powiadomienia czasowe US100
+
+# Startuje rano w dni robocze i czeka do terminów dnia (15:15 PL oraz 15 min przed ważnymi danymi),
+# dzięki czemu opóźnienia harmonogramu GitHub Actions nie przesuwają wysyłki.
+on:
+  schedule:
+    # 08:10 UTC: zimą 09:10 PL, latem 10:10 PL. Kolejne wpisy to zapas, gdyby pierwszy start przepadł.
+    - cron: "10 8 * * 1-5"
+    - cron: "40 10 * * 1-5"
+    - cron: "10 12 * * 1-5"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "1 = nie wysyłaj powiadomień (test)"
+        default: "0"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: timed-alerts
+  cancel-in-progress: false
+
+jobs:
+  wait-and-send:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - name: Pobierz repozytorium
+        uses: actions/checkout@v4
+
+      - name: Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: backend/requirements.txt
+
+      - name: Instalacja bibliotek
+        run: pip install -r backend/requirements.txt
+
+      - name: Czekanie i wysyłka o czasie
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          RADAR_DRY_RUN: ${{ github.event.inputs.dry_run == '1' && '1' || '0' }}
+        run: python backend/timed_alerts.py --mode wait
+
+      - name: Zapis stanu wysyłek
+        if: ${{ github.event.inputs.dry_run != '1' }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/notify_state.json docs/calendar.json
+          if git diff --cached --quiet; then
+            echo "Brak zmian."
+          else
+            for i in 1 2 3 4 5; do
+              git pull --rebase origin "${GITHUB_REF_NAME}" || true
+              if git push; then exit 0; fi
+              git rebase --abort || true
+              sleep 5
+            done
+            exit 1
+          fi

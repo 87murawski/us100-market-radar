@@ -16,6 +16,7 @@ object RadarRepository {
     const val KEY_FETCHED_AT = "fetched_at"
     const val KEY_ERROR = "last_error"
     const val KEY_HISTORY_JSON = "cached_history_json"
+    const val KEY_CALENDAR_JSON = "cached_calendar_json"
 
     /** Domyślny adres - użytkownik wpisuje własny w Ustawieniach aplikacji. */
     const val DEFAULT_URL = "https://TWOJ-LOGIN.github.io/us100-market-radar/radar.json"
@@ -91,6 +92,39 @@ object RadarRepository {
             }
         } catch (e: Exception) {
             cachedHistory(context)
+        }
+    }
+
+    fun cachedCalendar(context: Context): CalendarData? {
+        val json = prefs(context).getString(KEY_CALENDAR_JSON, null) ?: return null
+        return try {
+            CalendarData.parse(json)
+        } catch (e: Exception) {
+            null
+        }
+    }
+
+    fun calendarUrl(context: Context): String = historyUrl(context).replace("history.json", "calendar.json")
+
+    fun refreshCalendar(context: Context): CalendarData? {
+        if (!isConfigured(context)) return cachedCalendar(context)
+        return try {
+            val url = calendarUrl(context)
+            val sep = if (url.contains("?")) "&" else "?"
+            val request = Request.Builder()
+                .url(url + sep + "t=" + System.currentTimeMillis())
+                .header("Cache-Control", "no-cache")
+                .header("User-Agent", "US100MarketRadar/1.2 (Android)")
+                .build()
+            client.newCall(request).execute().use { resp ->
+                if (!resp.isSuccessful) throw IllegalStateException("HTTP " + resp.code)
+                val body = resp.body?.string() ?: throw IllegalStateException("Pusta odpowiedź")
+                val data = CalendarData.parse(body)
+                prefs(context).edit().putString(KEY_CALENDAR_JSON, body).apply()
+                data
+            }
+        } catch (e: Exception) {
+            cachedCalendar(context)
         }
     }
 

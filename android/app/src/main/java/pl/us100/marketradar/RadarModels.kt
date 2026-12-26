@@ -2,6 +2,22 @@ package pl.us100.marketradar
 
 import org.json.JSONObject
 
+fun sentimentLabel(sentiment: String?, direction: String?): String {
+    val s = (sentiment ?: "").uppercase().trim()
+    if (s == "KORZYSTNA" || s == "NIEKORZYSTNA" || s == "NEUTRALNA") return s
+    return when ((direction ?: "").uppercase().trim()) {
+        "WZROSTOWY" -> "KORZYSTNA"
+        "SPADKOWY" -> "NIEKORZYSTNA"
+        else -> "NEUTRALNA"
+    }
+}
+
+fun sentimentText(label: String): String = when (label) {
+    "KORZYSTNA" -> "▲ korzystna dla US100"
+    "NIEKORZYSTNA" -> "▼ niekorzystna dla US100"
+    else -> "● neutralna dla US100"
+}
+
 data class NewsItem(
     val id: String,
     val titlePl: String,
@@ -9,6 +25,7 @@ data class NewsItem(
     val category: String,
     val impact: Int,
     val direction: String,
+    val sentimentPl: String,
     val timePl: String,
     val source: String,
     val url: String,
@@ -50,6 +67,7 @@ data class RadarData(
                             category = n.optString("category", "RYNEK"),
                             impact = n.optInt("impact", 2),
                             direction = n.optString("direction", "NEUTRALNY"),
+                            sentimentPl = sentimentLabel(n.optString("sentiment_pl"), n.optString("direction", "NEUTRALNY")),
                             timePl = n.optString("time_pl"),
                             source = n.optString("source"),
                             url = n.optString("url"),

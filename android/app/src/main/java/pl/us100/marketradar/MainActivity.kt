@@ -74,6 +74,15 @@ class MainActivity : ComponentActivity() {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
         RadarRefreshWorker.schedulePeriodic(this)
+        CalendarScheduler.ensureChannel(this)
+        CalendarScheduler.reschedule(this)
+        if (android.os.Build.VERSION.SDK_INT >= 33 &&
+            checkSelfPermission(android.Manifest.permission.POST_NOTIFICATIONS) != android.content.pm.PackageManager.PERMISSION_GRANTED &&
+            !getSharedPreferences(RadarRepository.PREFS, MODE_PRIVATE).getBoolean("asked_notifications", false)
+        ) {
+            getSharedPreferences(RadarRepository.PREFS, MODE_PRIVATE).edit().putBoolean("asked_notifications", true).apply()
+            requestPermissions(arrayOf(android.Manifest.permission.POST_NOTIFICATIONS), 41)
+        }
         setContent {
             MaterialTheme(
                 colorScheme = darkColorScheme(
@@ -105,6 +114,24 @@ fun RadarScreen() {
     val scope = rememberCoroutineScope()
     var data by remember { mutableStateOf(RadarRepository.cached(context)) }
     var history by remember { mutableStateOf(RadarRepository.cachedHistory(context)) }
+    var calendar by remember { mutableStateOf(RadarRepository.cachedCalendar(context)) }
+    var notifEnabled by remember { mutableStateOf(CalendarScheduler.notificationsEnabled(context)) }
+    val permissionLauncher = androidx.activity.compose.rememberLauncherForActivityResult(
+        androidx.activity.result.contract.ActivityResultContracts.RequestPermission()
+    ) { granted ->
+        notifEnabled = granted || CalendarScheduler.notificationsEnabled(context)
+        CalendarScheduler.reschedule(context)
+    }
+    val onEnableNotifications: () -> Unit = {
+        if (android.os.Build.VERSION.SDK_INT >= 33 && !CalendarScheduler.notificationsEnabled(context)) {
+            permissionLauncher.launch(android.Manifest.permission.POST_NOTIFICATIONS)
+        } else {
+            context.startActivity(
+                Intent(android.provider.Settings.ACTION_APP_NOTIFICATION_SETTINGS)
+                    .putExtra(android.provider.Settings.EXTRA_APP_PACKAGE, context.packageName)
+            )
+        }
+    }
     var loading by remember { mutableStateOf(false) }
     var error by remember { mutableStateOf(RadarRepository.lastError(context)) }
     var showSettings by remember { mutableStateOf(!RadarRepository.isConfigured(context)) }
@@ -117,6 +144,7 @@ fun RadarScreen() {
     DisposableEffect(lifecycleOwner) {
         val obs = LifecycleEventObserver { _, e ->
             if (e == Lifecycle.Event.ON_RESUME) {
+                notifEnabled = CalendarScheduler.notificationsEnabled(context)
                 dismissedVersion++
                 data = RadarRepository.cached(context)
             }
@@ -134,6 +162,9 @@ fun RadarScreen() {
             error = RadarRepository.lastError(context)
             val h = withContext(Dispatchers.IO) { RadarRepository.refreshHistory(context) }
             if (h != null) history = h
+            val c = withContext(Dispatchers.IO) { RadarRepository.refreshCalendar(context) }
+            if (c != null) calendar = c
+            CalendarScheduler.reschedule(context)
             loading = false
             RadarWidgetUpdater.updateAll(context)
         }
@@ -276,7 +307,7 @@ fun RadarScreen() {
                     )
                     Spacer(Modifier.height(24.dp))
                 }
-            } else {
+            } else if (tab == 1) {
                 item {
                     Row(modifier = Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically) {
                         Text(
@@ -335,6 +366,74 @@ fun RadarScreen() {
                 item {
                     Spacer(Modifier.height(12.dp))
                     Text(text = history?.updatedLabel ?: "", color = TextMuted, fontSize = 12.sp)
+                    Spacer(Modifier.height(24.dp))
+                }
+            } else {
+                item {
+                    Text(
+                        text = "KALENDARZ MAKRO (USA)",
+                        color = TextMain,
+                        fontSize = 15.sp,
+                        fontWeight = FontWeight.Bold,
+                        letterSpacing = 0.8.sp
+                    )
+                    Spacer(Modifier.height(4.dp))
+                    Text(
+                        text = "Godziny w czasie polskim. Przy wydarzeniach o wysokiej ważności telefon przypomni ok. 15 minut wcześniej, jeśli zezwolisz na powiadomienia.",
+                        color = TextMuted,
+                        fontSize = 12.sp
+                    )
+                    Spacer(Modifier.height(8.dp))
+                    Text(
+                        text = if (notifEnabled) "Powiadomienia w telefonie: włączone" else "Włącz powiadomienia w telefonie",
+                        color = if (notifEnabled) Green else Amber,
+                        fontSize = 13.sp,
+                        fontWeight = FontWeight.SemiBold,
+                        modifier = Modifier
+                            .clip(RoundedCornerShape(8.dp))
+                            .clickable { onEnableNotifications() }
+                            .padding(vertical = 6.dp)
+                    )
+                    Spacer(Modifier.height(6.dp))
+                }
+                val events = calendar?.events ?: emptyList()
+                if (events.isEmpty()) {
+                    item {
+                        Text(
+                            text = if (loading) "Pobieranie kalendarza…" else "Kalendarz pojawi się po pobraniu danych.",
+                            color = TextMuted,
+                            fontSize = 13.sp,
+                            modifier = Modifier.padding(vertical = 12.dp)
+                        )
+                    }
+                }
+                var lastDay = ""
+                events.forEach { ev ->
+                    if (ev.date != lastDay) {
+                        lastDay = ev.date
+                        item(key = "cd_" + ev.date) {
+                            Text(
+                                text = ev.datePl.uppercase(),
+                                color = Amber,
+                                fontSize = 12.sp,
+                                fontWeight = FontWeight.Bold,
+                                modifier = Modifier.padding(top = 10.dp, bottom = 4.dp)
+                            )
+                        }
+                    }
+                    item(key = "ce_" + ev.id) {
+                        CalendarRow(ev)
+                    }
+                }
+                item {
+                    Spacer(Modifier.height(12.dp))
+                    Text(text = calendar?.updatedLabel ?: "", color = TextMuted, fontSize = 12.sp)
+                    Spacer(Modifier.height(4.dp))
+                    Text(
+                        text = "Źródła: Forex Factory, BEA, Census Bureau, Rezerwa Federalna, harmonogram BLS. Terminy mogą się zmienić.",
+                        color = Color(0xFF6B7280),
+                        fontSize = 11.sp
+                    )
                     Spacer(Modifier.height(24.dp))
                 }
             }
@@ -401,7 +500,7 @@ private fun Tabs(selected: Int, onSelect: (Int) -> Unit) {
             .border(1.dp, Border, RoundedCornerShape(12.dp))
             .padding(4.dp)
     ) {
-        listOf("RADAR", "HISTORIA").forEachIndexed { i, label ->
+        listOf("RADAR", "HISTORIA", "KALENDARZ").forEachIndexed { i, label ->
             val active = i == selected
             Box(
                 modifier = Modifier
@@ -478,6 +577,8 @@ private fun HistoryRow(item: HistoryItem, hidden: Boolean, onRestore: () -> Unit
                 color = TextMuted,
                 fontSize = 11.sp
             )
+            Spacer(Modifier.height(3.dp))
+            SentimentBadge(item.sentimentPl)
         }
         if (hidden) {
             Spacer(Modifier.width(6.dp))
@@ -686,6 +787,8 @@ private fun NewsRowApp(item: NewsItem, onDismiss: (() -> Unit)?, onClick: () -> 
                     Text(text = "Wpływ: " + item.impact + "/5", color = TextMuted, fontSize = 11.sp, maxLines = 1)
                 }
             }
+            Spacer(Modifier.height(4.dp))
+            SentimentBadge(item.sentimentPl)
         }
         if (onDismiss != null) {
             Spacer(Modifier.width(6.dp))
@@ -703,6 +806,25 @@ private fun NewsRowApp(item: NewsItem, onDismiss: (() -> Unit)?, onClick: () -> 
         }
     }
     Box(modifier = Modifier.fillMaxWidth().height(1.dp).background(Border.copy(alpha = 0.6f)))
+}
+
+fun sentimentColor(label: String): Color = when (label) {
+    "KORZYSTNA" -> Green
+    "NIEKORZYSTNA" -> Red
+    else -> TextMuted
+}
+
+@Composable
+fun SentimentBadge(label: String) {
+    val c = sentimentColor(label)
+    Box(
+        modifier = Modifier
+            .clip(RoundedCornerShape(6.dp))
+            .background(c.copy(alpha = 0.16f))
+            .padding(horizontal = 6.dp, vertical = 2.dp)
+    ) {
+        Text(text = sentimentText(label), color = c, fontSize = 11.sp, fontWeight = FontWeight.SemiBold, maxLines = 1)
+    }
 }
 
 @Composable
@@ -724,4 +846,36 @@ private fun AnalysisCard(data: RadarData?) {
             lineHeight = 20.sp
         )
     }
+}
+
+@Composable
+private fun CalendarRow(ev: CalendarEvent) {
+    val color = when (ev.importance) {
+        "wysoka" -> Red
+        "święto" -> TextMuted
+        else -> Amber
+    }
+    Row(
+        modifier = Modifier.fillMaxWidth().padding(vertical = 8.dp),
+        verticalAlignment = Alignment.Top
+    ) {
+        Column(modifier = Modifier.width(62.dp), horizontalAlignment = Alignment.CenterHorizontally) {
+            Text(text = ev.hourPl, color = TextMain, fontSize = 15.sp, fontWeight = FontWeight.Bold)
+            Text(text = ev.importance, color = color, fontSize = 10.sp, fontWeight = FontWeight.Bold)
+        }
+        Spacer(Modifier.width(10.dp))
+        Column(modifier = Modifier.weight(1f)) {
+            Text(text = ev.titlePl, color = TextMain, fontSize = 14.sp, fontWeight = FontWeight.Bold, lineHeight = 18.sp)
+            val extra = listOf(
+                if (ev.forecast.isNotBlank()) "prognoza: " + ev.forecast else "",
+                if (ev.previous.isNotBlank()) "poprzednio: " + ev.previous else "",
+                if (ev.reminder) "przypomnienie 15 min wcześniej" else ""
+            ).filter { it.isNotBlank() }.joinToString(" · ")
+            if (extra.isNotBlank()) {
+                Spacer(Modifier.height(2.dp))
+                Text(text = extra, color = TextMuted, fontSize = 11.sp)
+            }
+        }
+    }
+    Box(modifier = Modifier.fillMaxWidth().height(1.dp).background(Border.copy(alpha = 0.6f)))
 }

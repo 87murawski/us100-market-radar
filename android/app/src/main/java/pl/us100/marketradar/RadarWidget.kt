@@ -77,6 +77,12 @@ private fun trendColor(status: String): Color = when (status) {
     else -> Amber
 }
 
+private fun sentimentColorW(label: String): Color = when (label) {
+    "KORZYSTNA" -> Green
+    "NIEKORZYSTNA" -> Red
+    else -> TextMuted
+}
+
 private fun categoryColor(cat: String): Color = when (cat) {
     "WAŻNE" -> Red
     "MAKRO" -> Blue
@@ -472,6 +478,11 @@ private fun NewsRow(item: NewsItem) {
                 Text(
                     text = item.timePl + "  ·  Wpływ: " + item.impact + "/5",
                     style = TextStyle(color = cp(TextMuted), fontSize = 10.sp),
+                    maxLines = 1
+                )
+                Text(
+                    text = sentimentText(item.sentimentPl),
+                    style = TextStyle(color = cp(sentimentColorW(item.sentimentPl)), fontSize = 10.sp, fontWeight = FontWeight.Bold),
                     maxLines = 1
                 )
             }

@@ -749,6 +749,11 @@ def clean_cat(v) -> str:
     return v if v in ("WAŻNE", "RYNEK", "MAKRO") else "RYNEK"
 
 
+def sentiment_label(direction) -> str:
+    d = clean_dir(direction)
+    return {"WZROSTOWY": "KORZYSTNA", "SPADKOWY": "NIEKORZYSTNA"}.get(d, "NEUTRALNA")
+
+
 def clean_dir(v) -> str:
     v = str(v or "").upper().strip()
     return v if v in ("WZROSTOWY", "SPADKOWY", "NEUTRALNY") else "NEUTRALNY"
@@ -1071,6 +1076,10 @@ def main() -> int:
             "generator": "us100-market-radar backend",
         },
     }
+    for n in news_out:
+        n["direction"] = clean_dir(n.get("direction"))
+        n["sentiment_pl"] = sentiment_label(n["direction"])
+    radar["news"] = [{k: v for k, v in n.items() if not k.startswith("_")} for n in news_out]
     save_json(RADAR_PATH, radar)
     try:
         update_history(radar, prev, now)
@@ -1079,6 +1088,20 @@ def main() -> int:
     if not dry:
         save_json(SEEN_PATH, {"initialized": True, "updated_at": stamp, "seen": seen, "notified": notified})
     write_index(radar)
+
+    try:
+        import calendar_feed
+        cal = calendar_feed.build_calendar(now)
+        if cal.get("events"):
+            save_json(DOCS / "calendar.json", cal)
+            log(f"Kalendarz: {len(cal['events'])} wydarzeń; źródła: {', '.join(cal.get('sources') or [])}")
+    except Exception as e:  # noqa
+        log("Kalendarz: błąd, pomijam:", repr(e))
+    try:
+        import timed_alerts
+        timed_alerts.process(now, dry)
+    except Exception as e:  # noqa
+        log("Powiadomienia czasowe: błąd, pomijam:", repr(e))
 
     log(f"Cena NQ=F: {radar['market']['price_pl']} ({radar['market']['change_pl']}), status: {radar['market']['status']}, ostatnia transakcja: {radar['market']['last_trade_pl']} PL")
     log(f"Tendencja: {trend['status']} ({trend.get('detail')}), EMA20={trend.get('ema20')} EMA50={trend.get('ema50')} RSI14={trend.get('rsi14')} ATR14={trend.get('atr14')}")
@@ -1117,7 +1140,8 @@ def _history_record(n: dict) -> dict | None:
         "summary_pl": n.get("summary_pl", ""),
         "category": n.get("category", "RYNEK"),
         "impact": clamp_impact(n.get("impact", 2)),
-        "direction": n.get("direction", "NEUTRALNY"),
+        "direction": clean_dir(n.get("direction", "NEUTRALNY")),
+        "sentiment_pl": sentiment_label(n.get("direction", "NEUTRALNY")),
         "published_at": dt.isoformat(timespec="minutes"),
         "datetime_pl": dt.strftime("%d.%m.%Y %H:%M"),
         "source": n.get("source", ""),
@@ -1151,37 +1175,243 @@ def _git_seed_news() -> list:
     return out
 
 
+# --- język: rozpoznawanie, czy tekst jest po polsku -------------------------------
+
+_EN_WORDS = {
+    "the", "and", "as", "of", "to", "for", "with", "from", "after", "says", "said", "stocks", "stock",
+    "market", "shares", "inflation", "will", "has", "have", "are", "is", "its", "that", "this", "into",
+    "over", "about", "report", "reports", "rally", "rises", "rebound", "fed", "rate", "rates", "why",
+    "how", "what", "could", "may", "than", "their", "his", "her", "on", "in", "at", "by", "be", "was",
+    "were", "not", "but", "or", "an", "a", "it", "new", "data", "price", "prices", "investors",
+}
+_PL_WORDS = {
+    "się", "oraz", "dla", "jest", "nie", "że", "czy", "które", "który", "która", "przez", "według",
+    "wobec", "spada", "dodaje", "rośnie", "wzrost", "spadek", "akcje", "inflacja", "rynku", "rynek",
+    "giełda", "giełdy", "w", "na", "do", "po", "za", "od", "przy", "jak", "ale", "lub", "i", "z", "o",
+    "roku", "dolarów", "firmy", "spółek", "pod", "bez", "już", "też", "może", "będzie", "są",
+}
+
+
+def is_polish_text(text: str) -> bool:
+    """Heurystyka: polskie znaki diakrytyczne albo przewaga polskich słów funkcyjnych."""
+    text = (text or "").strip()
+    if not text:
+        return False
+    if _looks_polish(text):
+        return True
+    words = re.findall(r"[A-Za-zÀ-ž']+", text.lower())
+    if not words:
+        return False
+    pl = sum(1 for w in words if w in _PL_WORDS)
+    en = sum(1 for w in words if w in _EN_WORDS)
+    return pl > 0 and pl >= en
+
+
+def history_title_needs_polish(rec: dict) -> bool:
+    pl = (rec.get("title_pl") or "").strip()
+    orig = (rec.get("title_original") or "").strip()
+    if not pl:
+        return bool(orig)
+    if is_polish_text(pl):
+        return False
+    if orig and pl == orig:
+        return True
+    words = re.findall(r"[A-Za-z']+", pl.lower())
+    en = sum(1 for w in words if w in _EN_WORDS)
+    return en >= 1 or not is_polish_text(pl)
+
+
+def gemini_translate_titles(records: list, api_key: str) -> dict:
+    """Tłumaczy przez Gemini tytuły historii, które nie są po polsku. Zwraca {id: title_pl}."""
+    if not records or not api_key:
+        return {}
+    out = {}
+    for i in range(0, len(records), 40):
+        chunk = records[i:i + 40]
+        lines = [json.dumps({"id": r["id"], "title": r.get("title_original") or r.get("title_pl")}, ensure_ascii=False)
+                 for r in chunk]
+        prompt = (
+            "Przetłumacz poniższe nagłówki wiadomości finansowych na naturalny, poprawny polski. "
+            "Zachowaj nazwy własne, liczby i tickery. Nie dodawaj ani nie usuwaj faktów. "
+            "Każde tłumaczenie musi być po polsku.\n\n" + "\n".join(lines) +
+            '\n\nZwróć wyłącznie JSON: {"items": [{"id": "...", "title_pl": "..."}]}'
+        )
+        result, info = gemini_generate(prompt, api_key)
+        if not result or not isinstance(result.get("items"), list):
+            log("Historia: Gemini nie przetłumaczył tytułów:", info)
+            continue
+        ids = {r["id"] for r in chunk}
+        for rr in result["items"]:
+            if isinstance(rr, dict) and rr.get("id") in ids and isinstance(rr.get("title_pl"), str):
+                t = strip_html(rr["title_pl"]).strip()
+                if t and is_polish_text(t):
+                    out[rr["id"]] = t[:200]
+    return out
+
+
+def fix_translation_artifacts(text: str) -> str:
+    """Poprawia znane potknięcia tłumacza maszynowego (nazwy własne)."""
+    text = text or ""
+    text = re.sub(r"\bDo Jones\b", "Dow Jones", text)
+    text = re.sub(r"\bDowa Jonesa\b", "Dow Jones", text)
+    return text.replace("\u00a0", " ").strip()
+
+
+def ensure_history_polish(items: list, api_key: str) -> int:
+    """Każda pozycja historii ma mieć polski title_pl (także starsze dni spoza bieżących newsów)."""
+    todo = [r for r in items if history_title_needs_polish(r)]
+    if not todo:
+        return 0
+    done = 0
+    if api_key:
+        got = gemini_translate_titles(todo, api_key)
+        for r in todo:
+            if r["id"] in got:
+                r["title_pl"] = got[r["id"]]
+                r["translated_by"] = "gemini"
+                done += 1
+    for r in todo:
+        if not history_title_needs_polish(r):
+            continue
+        # ponowna próba: chwilowe błędy tłumacza nie mogą zostawić angielskiego tytułu na stałe
+        if _TRANSLATE_STATE["google_fails"] >= 3 or _TRANSLATE_STATE["mm_fails"] >= 3:
+            _TRANSLATE_STATE["google_fails"] = 0
+            _TRANSLATE_STATE["mm_fails"] = 0
+        src = (r.get("title_original") or r.get("title_pl") or "").strip()
+        pl = translate_to_polish(src)
+        if pl and pl.strip() != src and (is_polish_text(pl) or pl.strip().lower() != src.lower()):
+            # akceptuj tłumaczenie, jeśli różni się od oryginału i nie wygląda na angielski
+            if is_polish_text(pl) or not history_title_needs_polish({"title_pl": pl, "title_original": src}):
+                r["title_pl"] = pl.strip()[:200]
+                r["translated_by"] = "mt"
+                done += 1
+    left = sum(1 for r in items if history_title_needs_polish(r))
+    log(f"Historia: przetłumaczono na polski {done} pozycji, pozostało nieprzetłumaczonych: {left}")
+    return done
+
+
+def _is_clickbait_item(n: dict) -> bool:
+    t = ((n.get("title_original") or "") + " " + (n.get("title_pl") or "")).lower()
+    if re.search(EVERGREEN_PAT, t) or re.search(CLICKBAIT, t):
+        return True
+    if "?" in t:
+        return True
+    if re.search(r"historia (mówi|przychodzi|pokazuje|podpowiada)|history says|analytics:|historical data|dane historyczne|i asked chatgpt|asked chatgpt|poprosiłem chatgpt", t):
+        return True
+    if re.search(r"pomysły|ideas|stocks that|akcje,? które|prognoza|forecast|outlook", t):
+        return True
+    return False
+
+
+def _shorten_title(title: str, limit: int = 95) -> str:
+    title = re.sub(r"\s+", " ", (title or "").strip()).rstrip(".")
+    title = re.sub(r"\s+[-–]\s+[^-–]{2,25}$", "", title)  # dopisek źródła na końcu, np. " - ABC News"
+    if len(title) <= limit:
+        return title
+    cut = title[:limit]
+    for sep in (";", ":", " – ", " - ", ","):
+        idx = cut.rfind(sep)
+        if idx >= 45:
+            return cut[:idx].strip()
+    return cut.rsplit(" ", 1)[0].rstrip(",;:") + "…"
+
+
 def fallback_day_headline(items: list) -> str:
-    """Deterministyczny nagłówek dnia bez AI: najważniejsza wiadomość dnia (wpływ, potem świeżość)."""
+    """Nagłówek dnia bez AI: 1-2 najważniejsze, nierozdmuchane wiadomości dnia, po polsku."""
     if not items:
         return "Brak zapisanych wiadomości."
-    def _is_evergreen(n):
-        t = (n.get("title_original") or n.get("title_pl") or "").lower()
-        return bool(re.search(EVERGREEN_PAT, t))
-    pool = [n for n in items if not _is_evergreen(n)] or items
-    top = sorted(pool, key=lambda n: (n.get("impact", 2), n.get("published_at", "")), reverse=True)[0]
-    title = (top.get("title_pl") or "").strip().rstrip(".")
-    if len(title) > 120:
-        title = title[:117].rsplit(" ", 1)[0] + "…"
-    important = sum(1 for n in items if n.get("category") == "WAŻNE" or (n.get("impact") or 0) >= 4)
-    extra = f" (+{len(items) - 1} inne)" if len(items) > 1 else ""
-    prefix = "Najważniejsze: " if important else "Dzień w skrócie: "
-    return prefix + title + extra
+    pool = [n for n in items if not _is_clickbait_item(n)] or list(items)
+    polish_pool = [n for n in pool if is_polish_text(n.get("title_pl") or "")]
+    pool = polish_pool or pool
+
+    def score(n):
+        text = ((n.get("title_pl") or "") + " " + (n.get("title_original") or "")).lower()
+        s = float(n.get("impact") or 2) * 2.0
+        if n.get("category") == "WAŻNE":
+            s += 3
+        if n.get("category") == "MAKRO":
+            s += 2
+        if re.search(r"\bfed\b|fomc|powell|inflac|inflation|\bcpi\b|\bpce\b|cł|tariff|chiny|china|nasdaq|stóp|stopy|payroll|miejsc pracy|bezroboci|pkb|\bgdp\b|rentowno|yield", text):
+            s += 2
+        if re.search(r"nvidia|apple|microsoft|s&p", text):
+            s += 0.5
+        # konkretne odczyty i ruchy rynku ważniejsze niż ogólne komentarze
+        if re.search(r"\d+([.,]\d+)?\s?%", text):
+            s += 1.5
+        if re.search(r"ulubiona miara|favou?red inflation|dow jones|indeks dow|\bdow\b|s&p 500|wall street", text):
+            s += 1.5
+        if re.search(r"żywno|food|upraw|crop|rolni", text):
+            s -= 3
+        if len(n.get("title_pl") or "") > 130:
+            s -= 1
+        if _is_clickbait_item(n):
+            s -= 8
+        return s
+
+    ranked = sorted(pool, key=lambda n: (score(n), n.get("published_at", "")), reverse=True)
+    chosen, keys = [], []
+    for pass_no in (0, 1):
+      for n in ranked:
+        title = _shorten_title(n.get("title_pl") or "")
+        if not title:
+            continue
+        # w pierwszym przebiegu bierzemy tylko tytuły, które mieszczą się w całości
+        if pass_no == 0 and "…" in title:
+            continue
+        if any(title.lower() == c.lower() for c in chosen):
+            continue
+        key = set(re.findall(r"\w{5,}", title.lower()))
+        if any(len(key & k) >= 2 for k in keys):
+            continue
+        chosen.append(title)
+        keys.append(key)
+        if len(chosen) == 2:
+            break
+      if len(chosen) == 2:
+        break
+    if not chosen:
+        return "Brak istotnych wiadomości rynkowych."
+    text = "; ".join(chosen)
+    if len(text) > 150 or "…" in text:
+        text = chosen[0]
+    if "…" in text:
+        text = _shorten_title(text.replace("…", ""), 150)
+    return text[0].upper() + text[1:]
+
+
+def headline_is_good(h: str) -> bool:
+    h = (h or "").strip()
+    if len(h) < 8:
+        return False
+    if re.search(r"\(\+\d+", h) or h.startswith("Najważniejsze:") or h.startswith("Dzień w skrócie:"):
+        return False
+    if not is_polish_text(h):
+        return False
+    if re.search(r"historia przychodzi|history says|\?|…", h, re.I):
+        return False
+    return True
 
 
 def gemini_day_headlines(days: dict, api_key: str) -> dict:
     """Prosi Gemini o krótki polski nagłówek dla każdego dnia. Zwraca {data: nagłówek}."""
     blocks = []
     for date, items in days.items():
-        lines = [json.dumps({"tytul": n.get("title_pl"), "kategoria": n.get("category"),
-                             "wplyw": n.get("impact"), "kierunek": n.get("direction")}, ensure_ascii=False)
-                 for n in items[:15]]
+        ranked = sorted(items, key=lambda n: (0 if _is_clickbait_item(n) else 1, n.get("impact", 2)), reverse=True)
+        lines = [json.dumps({"tytul": n.get("title_pl"), "oryginal": n.get("title_original"),
+                             "kategoria": n.get("category"), "wplyw": n.get("impact"),
+                             "kierunek": n.get("direction"),
+                             "clickbait_lub_poradnik": _is_clickbait_item(n)}, ensure_ascii=False)
+                 for n in ranked[:25]]
         blocks.append(f"DZIEŃ {date}:\n" + "\n".join(lines))
     prompt = (
-        "Jesteś redaktorem serwisu o rynku Nasdaq 100 (US100). Dla każdego dnia poniżej napisz po polsku "
-        "JEDEN krótki nagłówek (maksymalnie 110 znaków) podsumowujący najważniejsze wydarzenia tego dnia "
-        "dla US100. Opieraj się wyłącznie na podanych tytułach, nie dodawaj faktów, liczb ani wydarzeń, "
-        "których tam nie ma. Bez rekomendacji.\n\n" + "\n\n".join(blocks) +
+        "Jesteś redaktorem polskiego serwisu o rynku Nasdaq 100 (US100). Dla każdego dnia poniżej napisz "
+        "JEDEN zwięzły nagłówek WYŁĄCZNIE PO POLSKU (maksymalnie 120 znaków), który naturalnie podsumowuje "
+        "najważniejsze wydarzenia rynkowe tego dnia dla US100 (np. dane o inflacji, Fed, cła i Chiny, ruch indeksów, "
+        "duże spółki technologiczne). Wybierz 1-2 najważniejsze tematy. Pomiń teksty typu clickbait, poradniki, "
+        "'historia mówi', pytania retoryczne i zestawienia danych historycznych. Nie kopiuj jednego sensacyjnego tytułu. "
+        "Nie dopisuj liczby pozostałych wiadomości (np. '(+12 inne)'). Nie używaj przedrostków 'Najważniejsze:'. "
+        "Opieraj się wyłącznie na podanych tytułach, nie dodawaj faktów, liczb ani wydarzeń, których tam nie ma. "
+        "Bez rekomendacji.\n\n" + "\n\n".join(blocks) +
         '\n\nZwróć wyłącznie JSON: {"days": [{"date": "RRRR-MM-DD", "headline_pl": "..."}]}'
     )
     result, info = gemini_generate(prompt, api_key)
@@ -1190,7 +1420,8 @@ def gemini_day_headlines(days: dict, api_key: str) -> dict:
         for d in result["days"]:
             if isinstance(d, dict) and d.get("date") in days and isinstance(d.get("headline_pl"), str):
                 h = strip_html(d["headline_pl"]).strip()
-                if 8 <= len(h) <= 160:
+                h = re.sub(r"^(Najważniejsze|Dzień w skrócie)\s*:\s*", "", h)
+                if len(h) <= 160 and headline_is_good(h):
                     out[d["date"]] = h
     else:
         log("Historia: Gemini nie przygotował nagłówków:", info)
@@ -1223,7 +1454,13 @@ def update_history(radar: dict, prev_radar: dict, now: datetime) -> dict:
             if rec.get("ai") == "gemini" or old.get("ai") != "gemini":
                 for k in ("title_pl", "summary_pl", "category", "impact", "direction", "ai"):
                     if rec.get(k) not in (None, ""):
+                        # nie nadpisuj polskiego tytułu angielskim
+                        if k == "title_pl" and is_polish_text(old.get("title_pl") or "") and not is_polish_text(rec.get("title_pl") or ""):
+                            continue
                         old[k] = rec[k]
+            for k in ("direction", "sentiment_pl"):
+                if rec.get(k):
+                    old.setdefault(k, rec[k])
 
     cutoff = now.astimezone(WARSAW) - timedelta(days=HISTORY_KEEP_DAYS)
     items = []
@@ -1233,6 +1470,12 @@ def update_history(radar: dict, prev_radar: dict, now: datetime) -> dict:
             rec["datetime_pl"] = dt.strftime("%d.%m.%Y %H:%M")
             items.append(rec)
     items.sort(key=lambda n: n.get("published_at", ""), reverse=True)
+
+    api_key = (os.environ.get("GEMINI_API_KEY") or "").strip()
+    ensure_history_polish(items, api_key)
+    for rec in items:
+        rec["title_pl"] = fix_translation_artifacts(rec.get("title_pl") or "")
+        rec["sentiment_pl"] = sentiment_label(rec.get("direction"))
 
     by_day: dict = {}
     for rec in items:
@@ -1245,7 +1488,9 @@ def update_history(radar: dict, prev_radar: dict, now: datetime) -> dict:
                 prev_days[d["date"]] = d
 
     def signature(lst):
-        return hashlib.sha1("|".join(sorted(n["id"] for n in lst)).encode()).hexdigest()[:12]
+        # sygnatura uwzględnia też tytuły, żeby nagłówek przeliczyć po przetłumaczeniu pozycji
+        blob = "|".join(sorted(n["id"] + "=" + (n.get("title_pl") or "") for n in lst))
+        return hashlib.sha1(blob.encode()).hexdigest()[:12]
 
     days_out = []
     need_ai = {}
@@ -1253,9 +1498,9 @@ def update_history(radar: dict, prev_radar: dict, now: datetime) -> dict:
         lst = by_day[date]
         sig = signature(lst)
         pd = prev_days.get(date)
-        if pd and pd.get("items_sig") == sig and pd.get("headline_pl"):
+        if (pd and pd.get("items_sig") == sig and pd.get("headline_source") == "gemini"
+                and headline_is_good(pd.get("headline_pl", ""))):
             headline, source = pd["headline_pl"], pd.get("headline_source", "fallback")
-            # nagłówek zapasowy: spróbuj ponownie z Gemini przy kolejnej okazji
             if source != "gemini":
                 need_ai[date] = lst
         else:
@@ -1271,15 +1516,17 @@ def update_history(radar: dict, prev_radar: dict, now: datetime) -> dict:
             "items": lst,
         })
 
-    api_key = (os.environ.get("GEMINI_API_KEY") or "").strip()
     # dzień bieżący zmienia się często - nagłówek AI odświeżamy najwyżej raz na godzinę,
-    # chyba że to pierwsze utworzenie historii
+    # chyba że to pierwsze utworzenie historii albo któryś nagłówek jest wadliwy
     today = now.astimezone(WARSAW).date().isoformat()
     last_ai = stored.get("last_headline_ai_at") if not first else None
     allow_ai = first
     try:
         allow_ai = allow_ai or last_ai is None or (now - datetime.fromisoformat(last_ai)) >= timedelta(minutes=55)
     except Exception:
+        allow_ai = True
+    bad = any(not headline_is_good(d["headline_pl"]) or d["headline_source"] != "gemini" for d in days_out)
+    if bad:
         allow_ai = True
     ai_done = False
     if api_key and need_ai and allow_ai:
@@ -1291,6 +1538,12 @@ def update_history(radar: dict, prev_radar: dict, now: datetime) -> dict:
                 ai_done = True
     if ai_done:
         last_ai = now.isoformat(timespec="seconds")
+
+    # ostatnia kontrola: nagłówek zapasowy zawsze po polsku i bez "(+N inne)"
+    for d in days_out:
+        if not headline_is_good(d["headline_pl"]):
+            d["headline_pl"] = fallback_day_headline(d["items"])
+            d["headline_source"] = "fallback"
 
     doc = {
         "schema": 1,

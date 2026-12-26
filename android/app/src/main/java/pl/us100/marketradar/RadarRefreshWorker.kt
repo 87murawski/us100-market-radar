@@ -18,7 +18,14 @@ import java.util.concurrent.TimeUnit
 /** Odświeżanie w tle co 15 minut (minimum Androida) + odświeżanie na żądanie. */
 class RadarRefreshWorker(context: Context, params: WorkerParameters) : CoroutineWorker(context, params) {
     override suspend fun doWork(): Result {
-        withContext(Dispatchers.IO) { RadarRepository.refresh(applicationContext) }
+        withContext(Dispatchers.IO) {
+            RadarRepository.refresh(applicationContext)
+            RadarRepository.refreshCalendar(applicationContext)
+        }
+        try {
+            CalendarScheduler.reschedule(applicationContext)
+        } catch (_: Exception) {
+        }
         try {
             RadarWidgetUpdater.updateAll(applicationContext)
         } catch (e: Exception) {

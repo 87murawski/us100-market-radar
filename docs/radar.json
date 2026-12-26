@@ -47,7 +47,8 @@
       "impact": 5,
       "direction": "NEUTRALNY",
       "ai": "fallback",
-      "translated_by": "mt"
+      "translated_by": "mt",
+      "sentiment_pl": "NEUTRALNA"
     },
     {
       "id": "b5aeb0d483b1b6a1",
@@ -62,7 +63,8 @@
       "impact": 3,
       "direction": "NEUTRALNY",
       "ai": "fallback",
-      "translated_by": "mt"
+      "translated_by": "mt",
+      "sentiment_pl": "NEUTRALNA"
     },
     {
       "id": "8edfa885c60b1025",
@@ -77,7 +79,8 @@
       "impact": 3,
       "direction": "WZROSTOWY",
       "ai": "fallback",
-      "translated_by": "mt"
+      "translated_by": "mt",
+      "sentiment_pl": "KORZYSTNA"
     },
     {
       "id": "8a369ca8e3f7a632",
@@ -92,7 +95,8 @@
       "impact": 3,
       "direction": "NEUTRALNY",
       "ai": "fallback",
-      "translated_by": "mt"
+      "translated_by": "mt",
+      "sentiment_pl": "NEUTRALNA"
     },
     {
       "id": "e67c609cbc5d83fc",
@@ -107,7 +111,8 @@
       "impact": 3,
       "direction": "NEUTRALNY",
       "ai": "fallback",
-      "translated_by": "mt"
+      "translated_by": "mt",
+      "sentiment_pl": "NEUTRALNA"
     },
     {
       "id": "aec880abdbe73a71",
@@ -122,7 +127,8 @@
       "impact": 3,
       "direction": "NEUTRALNY",
       "ai": "fallback",
-      "translated_by": "mt"
+      "translated_by": "mt",
+      "sentiment_pl": "NEUTRALNA"
     },
     {
       "id": "220ae16c37ef4980",
@@ -137,7 +143,8 @@
       "impact": 3,
       "direction": "SPADKOWY",
       "ai": "fallback",
-      "translated_by": "mt"
+      "translated_by": "mt",
+      "sentiment_pl": "NIEKORZYSTNA"
     },
     {
       "id": "fae86881030b3db9",
@@ -152,7 +159,8 @@
       "impact": 3,
       "direction": "NEUTRALNY",
       "ai": "fallback",
-      "translated_by": "mt"
+      "translated_by": "mt",
+      "sentiment_pl": "NEUTRALNA"
     },
     {
       "id": "d885b05ca573bdae",
@@ -167,7 +175,8 @@
       "impact": 3,
       "direction": "NEUTRALNY",
       "ai": "fallback",
-      "translated_by": "mt"
+      "translated_by": "mt",
+      "sentiment_pl": "NEUTRALNA"
     },
     {
       "id": "aadb69702f3930ff",
@@ -182,7 +191,8 @@
       "impact": 3,
       "direction": "NEUTRALNY",
       "ai": "fallback",
-      "translated_by": "mt"
+      "translated_by": "mt",
+      "sentiment_pl": "NEUTRALNA"
     },
     {
       "id": "6eb86538b9ad6c1b",
@@ -197,7 +207,8 @@
       "impact": 3,
       "direction": "NEUTRALNY",
       "ai": "fallback",
-      "translated_by": "mt"
+      "translated_by": "mt",
+      "sentiment_pl": "NEUTRALNA"
     },
     {
       "id": "23accbf98f26f5e1",
@@ -212,7 +223,8 @@
       "impact": 3,
       "direction": "NEUTRALNY",
       "ai": "fallback",
-      "translated_by": "mt"
+      "translated_by": "mt",
+      "sentiment_pl": "NEUTRALNA"
     },
     {
       "id": "33fc4abf74fdb8e1",
@@ -227,7 +239,8 @@
       "impact": 3,
       "direction": "NEUTRALNY",
       "ai": "fallback",
-      "translated_by": "mt"
+      "translated_by": "mt",
+      "sentiment_pl": "NEUTRALNA"
     },
     {
       "id": "56453991c4cd5c80",
@@ -242,7 +255,8 @@
       "impact": 5,
       "direction": "NEUTRALNY",
       "ai": "fallback",
-      "translated_by": "mt"
+      "translated_by": "mt",
+      "sentiment_pl": "NEUTRALNA"
     },
     {
       "id": "eab9afdb026819d7",
@@ -257,7 +271,8 @@
       "impact": 3,
       "direction": "NEUTRALNY",
       "ai": "fallback",
-      "translated_by": "mt"
+      "translated_by": "mt",
+      "sentiment_pl": "NEUTRALNA"
     },
     {
       "id": "076fdc2c186f4e83",
@@ -272,7 +287,8 @@
       "impact": 3,
       "direction": "WZROSTOWY",
       "ai": "fallback",
-      "translated_by": "mt"
+      "translated_by": "mt",
+      "sentiment_pl": "KORZYSTNA"
     },
     {
       "id": "37983f9be9fce60e",
@@ -287,7 +303,8 @@
       "impact": 3,
       "direction": "NEUTRALNY",
       "ai": "fallback",
-      "translated_by": "mt"
+      "translated_by": "mt",
+      "sentiment_pl": "NEUTRALNA"
     },
     {
       "id": "427e28c3cb7e7893",
@@ -302,7 +319,8 @@
       "impact": 3,
       "direction": "NEUTRALNY",
       "ai": "fallback",
-      "translated_by": "mt"
+      "translated_by": "mt",
+      "sentiment_pl": "NEUTRALNA"
     },
     {
       "id": "ed542e091635b401",
@@ -317,7 +335,8 @@
       "impact": 3,
       "direction": "NEUTRALNY",
       "ai": "fallback",
-      "translated_by": "mt"
+      "translated_by": "mt",
+      "sentiment_pl": "NEUTRALNA"
     },
     {
       "id": "8e357fa5b96b6a2a",
@@ -332,7 +351,8 @@
       "impact": 5,
       "direction": "NEUTRALNY",
       "ai": "fallback",
-      "translated_by": "mt"
+      "translated_by": "mt",
+      "sentiment_pl": "NEUTRALNA"
     }
   ],
   "analysis": {
