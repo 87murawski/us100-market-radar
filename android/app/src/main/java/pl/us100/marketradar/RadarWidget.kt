@@ -111,14 +111,17 @@ private fun WidgetContent(data: RadarData?, configured: Boolean) {
     val compact = h < 230.dp
     val newsCount = when {
         h < 200.dp -> 0
-        h < 300.dp -> 1
-        h < 380.dp -> 2
+        h < 280.dp -> 1
+        h < 340.dp -> 2
         else -> 3
     }
-    val showSummary = h >= 340.dp
-    val showAnalysis = h >= 330.dp && data != null && data.analysisPl.isNotBlank()
+    // ANALIZA AI i stopka są widoczne na każdym średnim i wysokim widżecie.
+    val showAnalysis = h >= 280.dp && data != null && data.analysisPl.isNotBlank()
+    val showFooter = h >= 200.dp
     val narrow = w < 260.dp
 
+    // UWAGA: Glance (RemoteViews) pokazuje maksymalnie 10 bezpośrednich dzieci w jednej kolumnie.
+    // Dlatego wszystkie newsy są w jednej zagnieżdżonej kolumnie, a liczba dzieci głównej kolumny to najwyżej 6.
     Column(
         modifier = GlanceModifier
             .fillMaxSize()
@@ -143,24 +146,26 @@ private fun WidgetContent(data: RadarData?, configured: Boolean) {
             }
         } else {
             Cards(data, w, compact)
-            if (newsCount > 0) {
-                Spacer(GlanceModifier.height(if (compact) 6.dp else 10.dp))
-                if (!compact) {
-                    Text(
-                        text = "NAJWAŻNIEJSZE INFORMACJE",
-                        style = TextStyle(color = cp(TextMain), fontSize = 13.sp, fontWeight = FontWeight.Bold),
-                        maxLines = 1
-                    )
-                    Spacer(GlanceModifier.height(4.dp))
-                }
-                data.news.take(newsCount).forEach { item ->
-                    NewsRow(item, showSummary)
+
+            if (newsCount > 0 && data.news.isNotEmpty()) {
+                Column(modifier = GlanceModifier.fillMaxWidth().padding(top = if (compact) 6.dp else 10.dp)) {
+                    if (!compact) {
+                        Text(
+                            text = "NAJWAŻNIEJSZE INFORMACJE",
+                            style = TextStyle(color = cp(TextMain), fontSize = 13.sp, fontWeight = FontWeight.Bold),
+                            maxLines = 1
+                        )
+                        Spacer(GlanceModifier.height(2.dp))
+                    }
+                    data.news.take(newsCount).forEach { item ->
+                        NewsRow(item)
+                    }
                 }
             }
+
             if (showAnalysis) {
-                Spacer(GlanceModifier.height(8.dp))
                 Column(
-                    modifier = GlanceModifier.fillMaxWidth().background(cp(Card)).cornerRadius(14.dp).padding(10.dp)
+                    modifier = GlanceModifier.fillMaxWidth().padding(top = 8.dp).background(cp(Card)).cornerRadius(14.dp).padding(10.dp)
                 ) {
                     Text(
                         text = "ANALIZA AI",
@@ -171,12 +176,15 @@ private fun WidgetContent(data: RadarData?, configured: Boolean) {
                     Text(
                         text = data.analysisPl,
                         style = TextStyle(color = cp(TextMain), fontSize = 12.sp),
-                        maxLines = if (h >= 440.dp) 4 else 3
+                        maxLines = 3
                     )
                 }
             }
-            Spacer(GlanceModifier.defaultWeight())
-            Footer(data, compact)
+
+            if (showFooter) {
+                Spacer(GlanceModifier.defaultWeight())
+                Footer(data, compact)
+            }
         }
     }
 }
@@ -296,9 +304,9 @@ private fun Cards(data: RadarData, w: Dp, compact: Boolean) {
 }
 
 @Composable
-private fun NewsRow(item: NewsItem, showSummary: Boolean) {
+private fun NewsRow(item: NewsItem) {
     val color = categoryColor(item.category)
-    Row(modifier = GlanceModifier.fillMaxWidth().padding(vertical = 4.dp)) {
+    Row(modifier = GlanceModifier.fillMaxWidth().padding(vertical = 3.dp)) {
         Box(
             modifier = GlanceModifier
                 .width(58.dp)
@@ -320,13 +328,6 @@ private fun NewsRow(item: NewsItem, showSummary: Boolean) {
                 style = TextStyle(color = cp(TextMain), fontSize = 13.sp, fontWeight = FontWeight.Bold),
                 maxLines = 2
             )
-            if (showSummary && item.summaryPl.isNotBlank()) {
-                Text(
-                    text = item.summaryPl,
-                    style = TextStyle(color = cp(TextSoft), fontSize = 11.sp),
-                    maxLines = 2
-                )
-            }
             Text(
                 text = item.timePl + "  ·  Wpływ: " + item.impact + "/5",
                 style = TextStyle(color = cp(TextMuted), fontSize = 10.sp),

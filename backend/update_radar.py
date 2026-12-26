@@ -430,7 +430,7 @@ RELEVANCE = [
     (2, r"earnings|shares|market|investor|economy|economic"),
 ]
 NOISE = r"\b(recipe|horoscope|celebrity|nfl|nba|movie|travel|credit card|best savings|personal finance|retirement|moneyist|secret santa|dividend|declares)\b"
-CLICKBAIT = r"(\d+ (\w+ ){0,3}stocks|stocks to|bargain|better buy|stock forum|buy ratings|moats|upside|growth stock|reasons why|could surge|could rally|analysts think|analysts believe|takeaways|i'm buying|i’d add|i'd add|favorite stock|momentum stock|incredible|should you buy|prediction:|\bstocks? to (buy|watch|own)|reasons to buy|best \d+ stocks|in \d+ years|what a \$|here.s what|is .* fully valued|could grow into|price target|according to history|opinion:|forget |\?$)"
+CLICKBAIT = r"(history says|if a crash|usually costs|analytics: price dynamics|historical data for|price dynamics|quarterly returns|stock forum|i asked chatgpt|according to wall street|what to expect|\b\d+ (\w+ ){0,3}stocks\b|stocks to|bargain|better buy|stock forum|buy ratings|moats|upside|growth stock|reasons why|could surge|could rally|analysts think|analysts believe|takeaways|i'm buying|i’d add|i'd add|favorite stock|momentum stock|incredible|should you buy|prediction:|\bstocks? to (buy|watch|own)|reasons to buy|best \d+ stocks|in \d+ years|what a \$|here.s what|is .* fully valued|could grow into|price target|according to history|opinion:|forget |\?$)"
 SOURCE_BONUS = {
     "Investing.com": 4,
     "CNBC": 3,
@@ -454,6 +454,8 @@ def relevance(it: dict) -> int:
         score -= 1
     if re.search(CLICKBAIT, it["title"].lower()):
         score -= 6
+    if re.search(EVERGREEN_PAT, it["title"].lower()):
+        score -= 10
     if re.search(NOISE, text):
         score -= 8
     if it["source"] == "Federal Reserve" and re.search(r"enforcement action|invites comment|fixed-dollar", text):
@@ -525,16 +527,90 @@ GLOSSARY = [
 ]
 
 
+
+# ----------------------------------------------------------------------------
+# Tłumaczenie zapasowe (bez klucza), gdy Gemini jest niedostępny
+# ----------------------------------------------------------------------------
+
+def _looks_polish(text: str) -> bool:
+    return bool(re.search(r"[ąćęłńóśźżĄĆĘŁŃÓŚŹŻ]", text or ""))
+
+
+def _translate_google(text: str) -> str | None:
+    url = ("https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=pl&dt=t&q="
+           + urllib.parse.quote(text))
+    try:
+        raw = http_get(url, timeout=6).decode("utf-8", errors="ignore")
+        data = json.loads(raw)
+        parts = [seg[0] for seg in data[0] if seg and seg[0]]
+        out = "".join(parts).strip()
+        return out or None
+    except Exception:
+        return None
+
+
+def _translate_mymemory(text: str) -> str | None:
+    url = ("https://api.mymemory.translated.net/get?langpair=en%7Cpl&q=" + urllib.parse.quote(text))
+    try:
+        raw = http_get(url, timeout=8).decode("utf-8", errors="ignore")
+        data = json.loads(raw)
+        if str(data.get("responseStatus")) != "200":
+            return None
+        out = html.unescape(str((data.get("responseData") or {}).get("translatedText") or "")).strip()
+        if not out or out.upper().startswith("MYMEMORY WARNING") or "QUERY LENGTH LIMIT" in out.upper():
+            return None
+        return out
+    except Exception:
+        return None
+
+
+_TRANSLATE_CACHE: dict = {}
+_TRANSLATE_STATE = {"google_fails": 0, "mm_fails": 0}
+
+
+def translate_to_polish(text: str) -> str:
+    """Tłumaczy nagłówek na polski darmowym endpointem bez klucza. Przy błędzie zwraca oryginał."""
+    text = (text or "").strip()
+    if not text or _looks_polish(text):
+        return text
+    if text in _TRANSLATE_CACHE:
+        return _TRANSLATE_CACHE[text]
+    out = None
+    # Google bywa chwilowo niedostępny dla pojedynczych zapytań, więc wyłączamy go dopiero po 3 porażkach z rzędu.
+    if _TRANSLATE_STATE["google_fails"] < 3:
+        out = _translate_google(text)
+        _TRANSLATE_STATE["google_fails"] = 0 if out else _TRANSLATE_STATE["google_fails"] + 1
+    if out is None and _TRANSLATE_STATE["mm_fails"] < 3:
+        out = _translate_mymemory(text)
+        if out:
+            _TRANSLATE_STATE["mm_fails"] = 0
+        else:
+            time.sleep(1.0)
+            out = _translate_mymemory(text)
+            _TRANSLATE_STATE["mm_fails"] = 0 if out else _TRANSLATE_STATE["mm_fails"] + 1
+    if out:
+        out = out.replace(" ,", ",").strip()
+        _TRANSLATE_CACHE[text] = out
+        return out
+    return text
+
+
 def rule_translate(title: str) -> str:
     # Bez AI nie tlumaczymy slowo po slowie (dawalo mieszanke PL/EN).
     # Zostawiamy oryginalny naglowek; opis pod nim jest po polsku.
     return title.strip()
 
 
+EVERGREEN_PAT = r"(history says|if a crash|usually costs|analytics: price dynamics|historical data for|price dynamics|quarterly returns|stock forum|i asked chatgpt|in decades|over the past|what happens next|tend to)"
+
+
 def rule_classify(it: dict) -> dict:
     text = (it["title"] + " " + it.get("desc", "")).lower()
     is_macro = bool(re.search(MACRO_PAT, text))
     is_important = bool(re.search(IMPORTANT_PAT, text))
+    evergreen = bool(re.search(EVERGREEN_PAT, it["title"].lower()))
+    if evergreen:
+        is_important = False
     rel = it.get("relevance", 0)
     impact = 2
     if rel >= 5:
@@ -577,7 +653,7 @@ def rule_classify(it: dict) -> dict:
 def gemini_models() -> list:
     env = (os.environ.get("GEMINI_MODEL") or "").strip()
     models = [env] if env else []
-    for m in ["gemini-3.5-flash-lite", "gemini-3.8-flash", "gemini-2.5-flash", "gemini-flash-latest"]:
+    for m in ["gemini-3.5-flash-lite", "gemini-3.8-flash", "gemini-flash-latest"]:
         if m not in models:
             models.append(m)
     return models
@@ -865,9 +941,18 @@ def main() -> int:
         q["time_pl"] = pl_datetime_short(pdt, now)
         news_out.append(q)
 
+    for n in news_out:
+        t = (n.get("title_original") or "").lower()
+        if t and re.search(EVERGREEN_PAT, t):
+            n["impact"] = min(int(n.get("impact") or 2), 2)
+            if n.get("category") == "WAŻNE":
+                n["category"] = "RYNEK"
+            n["_evergreen"] = True
+
     def final_rank(n):
         age_h = (now - n["_published"]).total_seconds() / 3600.0
-        return n.get("impact", 2) * 1.2 + max(0.0, 6.0 - age_h / 4.0) + (0.5 if n.get("ai") == "gemini" else 0)
+        evergreen_penalty = 6.0 if n.get("_evergreen") else 0.0
+        return n.get("impact", 2) * 1.2 + max(0.0, 6.0 - age_h / 4.0) + (0.5 if n.get("ai") == "gemini" else 0) - evergreen_penalty
 
     news_out.sort(key=final_rank, reverse=True)
     news_out = news_out[:MAX_NEWS]
@@ -882,6 +967,24 @@ def main() -> int:
             except Exception:
                 q["_published"] = now
             news_out.append(q)
+
+    # --- tłumaczenie zapasowe nagłówków na polski (gdy Gemini nie zadziałał) ---
+    translated = 0
+    for n in news_out:
+        if n.get("ai") == "gemini":
+            continue
+        original = n.get("title_original") or n.get("title_pl") or ""
+        current = n.get("title_pl") or ""
+        if _looks_polish(current):
+            continue
+        source_title = original or current
+        pl = translate_to_polish(source_title)
+        if pl and pl != source_title:
+            n["title_pl"] = pl[:200]
+            n["translated_by"] = "mt"
+            translated += 1
+    if translated:
+        log(f"Tłumaczenie zapasowe: {translated} nagłówków po polsku")
 
     # --- analiza ---
     if ai_analysis:

@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-26T11:29:18+01:00",
-  "updated_time_pl": "11:29",
-  "updated_label": "Aktualizacja: 11:29 (czas PL)",
+  "updated_at": "2026-12-26T11:36:45+01:00",
+  "updated_time_pl": "11:36",
+  "updated_label": "Aktualizacja: 11:36 (czas PL)",
   "market": {
     "symbol": "NQ=F",
     "label": "US100 (NQ=F · nie XTB)",
@@ -35,32 +35,19 @@
   },
   "news": [
     {
-      "id": "e842d74aa34e0560",
-      "source": "Google News Nasdaq / Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOX3k4ZVptNHExTTlXbTc5LXBSYjJjVG1qMGljZk4xVGFPUkdBRWQ2TEhLN2FLSU8xM1hSdWtsMUxQcW5xWmpHRS1ucG1IUk9MMGNNTXFldGJJSTc2M3pTR3kyaDdMYktPbnhuODBsYlhxMkxFV3hrMlZUNkJXT2dqT1RVbXFxMzludnRuVVNiQVd0ZEQ4RnB6Y0V1a0xEM0MyektrdTJmRQ?oc=5",
-      "title_original": "If a Crash Hits the Stock Market, History Says What Panic Selling Usually Costs",
-      "published_at": "2026-12-26T04:03+01:00",
-      "time_pl": "04:03",
-      "title_pl": "If a Crash Hits the Stock Market, History Says What Panic Selling Usually Costs",
-      "summary_pl": "Istotna wiadomość rynkowa (Google News Nasdaq / Nasdaq) – warto obserwować reakcję US100.",
-      "category": "WAŻNE",
-      "impact": 5,
-      "direction": "SPADKOWY",
-      "ai": "fallback"
-    },
-    {
       "id": "c6c3f01ec8fb429f",
       "source": "Google News Big Tech / Benzinga",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMGc4VHpLbHJwLV91MlJ1aWswVl8yeEZUTzBvR3JsLW9XUU96c2oyWFFpSGhibzJkX29oNzFNYnpvSEVaWVdzUUN1b3FiZ3VOc0xEYXRzTllWZ3hZdHRjOUQ2ODBtMnJ6a0J0bkdWNXdxS29CSTJobFlEajVGUVZFdDZKQlV1dFE5bTRDMnhRN0lMVzFSX0lBNW5obGpfTFNhOVg2MVhDdTdrdDQ?oc=5",
       "title_original": "China Threatens Retaliation Over US Chip Export Crackdown - NVIDIA (NASDAQ:NVDA)",
       "published_at": "2026-12-26T03:17+01:00",
       "time_pl": "03:17",
-      "title_pl": "China Threatens Retaliation Over US Chip Export Crackdown - NVIDIA (NASDAQ:NVDA)",
+      "title_pl": "Chiny grożą odwetem w związku z ograniczeniami eksportu chipów z USA – NVIDIA (NASDAQ:NVDA)",
       "summary_pl": "Istotna wiadomość rynkowa (Google News Big Tech / Benzinga) – warto obserwować reakcję US100.",
       "category": "WAŻNE",
       "impact": 5,
       "direction": "NEUTRALNY",
-      "ai": "fallback"
+      "ai": "fallback",
+      "translated_by": "mt"
     },
     {
       "id": "b5aeb0d483b1b6a1",
@@ -69,40 +56,28 @@
       "title_original": "The Stock Market Sounds an Alarm as Investors Get Bad News About President Trump’s Economy",
       "published_at": "2026-12-26T11:08+01:00",
       "time_pl": "11:08",
-      "title_pl": "The Stock Market Sounds an Alarm as Investors Get Bad News About President Trump’s Economy",
+      "title_pl": "Giełda wydaje sygnał alarmowy, gdy inwestorzy otrzymują złe wieści na temat gospodarki prezydenta Trumpa",
       "summary_pl": "Informacja makroekonomiczna (Google News Nasdaq / The Globe and Mail), która może wpłynąć na nastroje na Nasdaq 100.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "NEUTRALNY",
-      "ai": "fallback"
+      "ai": "fallback",
+      "translated_by": "mt"
     },
     {
-      "id": "facb1c3dac962dee",
-      "source": "Google News Nasdaq / CryptoRank",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBVQ3RUVXdYTGo1eHd3UXVDaG5xTHdFbE5LVWJiWVRreDRKTjlWcUg2OU9xMHJZSlF2Y2o5UW5fbnh4MGMtYlZaTjNyVTFuUG1KaURuSFVDZHNsbDZPUzZhNEhFNGFJeXdOVTF0SU5kWTdOZjRNaGg2WA?oc=5",
-      "title_original": "iShares Nasdaq 100 ETF (Coinbase) Analytics: Price Dynamics, Quarterly Returns, and Annual Price Changes in USD",
-      "published_at": "2026-12-26T10:43+01:00",
-      "time_pl": "10:43",
-      "title_pl": "iShares Nasdaq 100 ETF (Coinbase) Analytics: Price Dynamics, Quarterly Returns, and Annual Price Changes in USD",
-      "summary_pl": "Wiadomość rynkowa (Google News Nasdaq / CryptoRank) dotycząca spółek lub nastrojów na giełdzie USA.",
-      "category": "RYNEK",
+      "id": "8edfa885c60b1025",
+      "source": "Google News Fed / Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUVpTNjJRb1N2ZkRJb25fS0ZLd3ZlblJRSDVsX25YS2F2TnJrT2lOOEtGYW5YcFhBOVA2d09KdGxGQ1N0V3FXRlF6X0ZEaGRYRl95QjZRcmt5RGZMcWFMTXpxTmJmTGtial95UXRoRVJIei1VWHBwY1Ntb1RGbEV3ZVd6UWhkMzNlbnJVRzFrR1VNZm9qVmF4MVZ3YmY3VUFIWF9TNEhRWjI?oc=5",
+      "title_original": "Food Inflation Stocks Investors Are Watching Before Crop Costs Rise",
+      "published_at": "2026-12-26T11:07+01:00",
+      "time_pl": "11:07",
+      "title_pl": "Akcje związane z inflacją cen żywności, na które inwestorzy zwracają uwagę przed wzrostem kosztów upraw",
+      "summary_pl": "Informacja makroekonomiczna (Google News Fed / Yahoo Finance), która może wpłynąć na nastroje na Nasdaq 100.",
+      "category": "MAKRO",
       "impact": 3,
-      "direction": "NEUTRALNY",
-      "ai": "fallback"
-    },
-    {
-      "id": "a9b1c7ce46558818",
-      "source": "Google News Nasdaq / CryptoRank",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTWp3MUx3VnFKMXk2cEFKTUZrX2JLREtjNmNkM2l1SENzakxWcVh4TGdjOUdmZUs5aXhQNWdmMGxEdUFZTzBIQjd3c01ONzdTY3ZQcTVydVdfUjY2TGNCbFB1TGlpamdiRENvYmk1VjdXMl84VFlJeTRUNEpKZ2wtTw?oc=5",
-      "title_original": "Historical Data for iShares Nasdaq 100 ETF (Coinbase) in USD",
-      "published_at": "2026-12-26T10:42+01:00",
-      "time_pl": "10:42",
-      "title_pl": "Historical Data for iShares Nasdaq 100 ETF (Coinbase) in USD",
-      "summary_pl": "Wiadomość rynkowa (Google News Nasdaq / CryptoRank) dotycząca spółek lub nastrojów na giełdzie USA.",
-      "category": "RYNEK",
-      "impact": 3,
-      "direction": "NEUTRALNY",
-      "ai": "fallback"
+      "direction": "WZROSTOWY",
+      "ai": "fallback",
+      "translated_by": "mt"
     },
     {
       "id": "8a369ca8e3f7a632",
@@ -111,12 +86,13 @@
       "title_original": "Inflation, AI and debt will test central bankers' mettle in 2027",
       "published_at": "2026-12-26T10:39+01:00",
       "time_pl": "10:39",
-      "title_pl": "Inflation, AI and debt will test central bankers' mettle in 2027",
+      "title_pl": "Inflacja, sztuczna inteligencja i dług przetestują odwagę bankierów centralnych w 2027 r",
       "summary_pl": "Informacja makroekonomiczna (Google News Fed / Awani International), która może wpłynąć na nastroje na Nasdaq 100.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "NEUTRALNY",
-      "ai": "fallback"
+      "ai": "fallback",
+      "translated_by": "mt"
     },
     {
       "id": "e67c609cbc5d83fc",
@@ -125,40 +101,28 @@
       "title_original": "Persistent inflation keeps Fed on track for further rate hikes in 2027",
       "published_at": "2026-12-26T10:26+01:00",
       "time_pl": "10:26",
-      "title_pl": "Persistent inflation keeps Fed on track for further rate hikes in 2027",
+      "title_pl": "Utrzymująca się inflacja utrzymuje Fed na dobrej drodze do dalszych podwyżek stóp procentowych w 2027 r",
       "summary_pl": "Informacja makroekonomiczna (Google News Fed / Anadolu Ajansı), która może wpłynąć na nastroje na Nasdaq 100.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "NEUTRALNY",
-      "ai": "fallback"
-    },
-    {
-      "id": "4858399916e7959c",
-      "source": "Google News Fed / The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOR0s1TDVnazBsR2lWRFZ6bm51Y3cyUkdwYmJmaGdLUnJzYXBZMHdvRmZLM1hiYnc1LWhGc2lDcGx4d0RWaVoyQ2plSjQ4RXhOdVBWR0E2SFpoYll5YjVvME5ucF9TMFlJdngzQ0lJVkhiYVR0aFkxX3U5STUtZkFBUnotNTZZbGlnQ2FxVVZlOFVmY1B0U2dzLVlRNHZLeTda?oc=5",
-      "title_original": "Stock Market Investors Just Got a Rare Warning From the Federal Reserve. History Says This Could Happen in 2027.",
-      "published_at": "2026-12-26T10:12+01:00",
-      "time_pl": "10:12",
-      "title_pl": "Stock Market Investors Just Got a Rare Warning From the Federal Reserve. History Says This Could Happen in 2027.",
-      "summary_pl": "Informacja makroekonomiczna (Google News Fed / The Motley Fool), która może wpłynąć na nastroje na Nasdaq 100.",
-      "category": "MAKRO",
-      "impact": 3,
-      "direction": "NEUTRALNY",
-      "ai": "fallback"
+      "ai": "fallback",
+      "translated_by": "mt"
     },
     {
       "id": "aec880abdbe73a71",
-      "source": "Google News Fed / hngnews.com",
-      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQeFBtT0VtTWFlZ3dOSUVKOVZhVThGUEFkMmhZbXBYako3b3QxUWFBdVJKUW05WXdBaHp4X1NOUXl5YVM5UlZVWkN4VXMwZFpoQzRjbUd3djBfVDRXWVFNTmRVZTFFczRBVmFtZWo0S1ppRGE5VEVGSGVhRGpnV1pyVXV0VGJ5dXdKT2sxYlFXSkFGQnJIZERELXZWVkJYODFWY0d3YmtUMGI0cHF2Skg1Nk1DSC1BdHNhVndzOGRTS3VlenZwMy11UnVrTmdzMTlhTlhXZTZiR2NCWmFQaEt1MVNuWllUUUdlb2FRVHZBcElmUGN3R0hudXdrcFUtLVFYZDlkUEpYM1dXcmo1R2pB?oc=5",
+      "source": "Google News Fed / The Independent",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNT0doMWNBZ2ZRQTFhM2F5U0pXSWoycVplc2hROXZkTGtGbkZPTEN4clJacG5yaS1IVjlEWENqU3RQMXVMZ1ljbWtLa0N2dTBScXdNenpia1pMbmdVSk45RUlrS0N0SEJIc2VSYnJUM2lsNUxhaXNYY2FBOWRMTFhUVHUwcWtiMEo4ekhPOW84VXpUc1FnR3c0MlppbmJNYldWRTZmUHF4N0g?oc=5",
       "title_original": "Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight",
       "published_at": "2026-12-26T10:00+01:00",
       "time_pl": "10:00",
-      "title_pl": "Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight",
-      "summary_pl": "Informacja makroekonomiczna (Google News Fed / hngnews.com), która może wpłynąć na nastroje na Nasdaq 100.",
+      "title_pl": "Protokoły Rezerwy Federalnej dominują w tygodniu skróconym w okresie świątecznym, zapewniając wgląd w walkę z inflacją",
+      "summary_pl": "Informacja makroekonomiczna (Google News Fed / The Independent), która może wpłynąć na nastroje na Nasdaq 100.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "NEUTRALNY",
-      "ai": "fallback"
+      "ai": "fallback",
+      "translated_by": "mt"
     },
     {
       "id": "220ae16c37ef4980",
@@ -167,12 +131,13 @@
       "title_original": "TradFi News | Nvidia Draws 36% of Retail Stock Buying This Quarter Despite 41% Drop; S&P Cuts Its Rating to AA−",
       "published_at": "2026-12-26T09:58+01:00",
       "time_pl": "09:58",
-      "title_pl": "TradFi News | Nvidia Draws 36% of Retail Stock Buying This Quarter Despite 41% Drop; S&P Cuts Its Rating to AA−",
+      "title_pl": "Wiadomości TradFi | Nvidia generuje w tym kwartale 36% zakupów akcji w handlu detalicznym pomimo spadku o 41%; S&P obniża rating do AA−",
       "summary_pl": "Wiadomość rynkowa (Google News Big Tech / Binance) dotycząca spółek lub nastrojów na giełdzie USA.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "SPADKOWY",
-      "ai": "fallback"
+      "ai": "fallback",
+      "translated_by": "mt"
     },
     {
       "id": "fae86881030b3db9",
@@ -181,26 +146,13 @@
       "title_original": "Nasdaq 100 forecast: US tech stocks extend decline as AI concerns intensify",
       "published_at": "2026-12-26T09:55+01:00",
       "time_pl": "09:55",
-      "title_pl": "Nasdaq 100 forecast: US tech stocks extend decline as AI concerns intensify",
+      "title_pl": "Prognoza Nasdaq 100: Akcje spółek technologicznych w USA kontynuują spadki w miarę nasilania się obaw związanych ze sztuczną inteligencją",
       "summary_pl": "Wiadomość rynkowa (Google News Nasdaq / Forex.com) dotycząca spółek lub nastrojów na giełdzie USA.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "NEUTRALNY",
-      "ai": "fallback"
-    },
-    {
-      "id": "02385c2fc8ce69fb",
-      "source": "Google News Big Tech / Yahoo Finance UK",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSTdxcXcxaVZndGEwRVZLY3NvaVRReUxDTUU4WXZQcDZtU2RFUC1sb0hnVkpVZWQtRExIZFE4UjVPWWtxdHB4Z1ZMd1kwbWtMUlg3OFlYN0pjRXFnZ3ZJSkdncUF0enBIVGZiSGdaUzNTYzRzVWVhc1JTWi11MEhSYWRpcFd0emM?oc=5",
-      "title_original": "I asked ChatGPT to find me the next ‘Nvidia stock’ and it gave me this…",
-      "published_at": "2026-12-26T09:36+01:00",
-      "time_pl": "09:36",
-      "title_pl": "I asked ChatGPT to find me the next ‘Nvidia stock’ and it gave me this…",
-      "summary_pl": "Wiadomość rynkowa (Google News Big Tech / Yahoo Finance UK) dotycząca spółek lub nastrojów na giełdzie USA.",
-      "category": "RYNEK",
-      "impact": 3,
-      "direction": "NEUTRALNY",
-      "ai": "fallback"
+      "ai": "fallback",
+      "translated_by": "mt"
     },
     {
       "id": "d885b05ca573bdae",
@@ -209,12 +161,13 @@
       "title_original": "Nvidia Spent $62 Billion Buying Its Own Stock at an Average Price of $205",
       "published_at": "2026-12-26T09:28+01:00",
       "time_pl": "09:28",
-      "title_pl": "Nvidia Spent $62 Billion Buying Its Own Stock at an Average Price of $205",
+      "title_pl": "Nvidia wydała 62 miliardy dolarów na zakup własnych akcji po średniej cenie 205 dolarów",
       "summary_pl": "Wiadomość rynkowa (Google News Big Tech / Coinpaper) dotycząca spółek lub nastrojów na giełdzie USA.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "NEUTRALNY",
-      "ai": "fallback"
+      "ai": "fallback",
+      "translated_by": "mt"
     },
     {
       "id": "aadb69702f3930ff",
@@ -223,12 +176,13 @@
       "title_original": "Inflation, debt, AI and more: The global economy in 2026",
       "published_at": "2026-12-26T09:17+01:00",
       "time_pl": "09:17",
-      "title_pl": "Inflation, debt, AI and more: The global economy in 2026",
+      "title_pl": "Inflacja, dług, sztuczna inteligencja i nie tylko: Gospodarka światowa w 2026 roku",
       "summary_pl": "Informacja makroekonomiczna (Google News Fed / Xinhua), która może wpłynąć na nastroje na Nasdaq 100.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "NEUTRALNY",
-      "ai": "fallback"
+      "ai": "fallback",
+      "translated_by": "mt"
     },
     {
       "id": "6eb86538b9ad6c1b",
@@ -237,12 +191,28 @@
       "title_original": "‘Not very good chips’: Trump shrugs off NYT report on US-made Nvidia chips in Iranian drones",
       "published_at": "2026-12-26T09:14+01:00",
       "time_pl": "09:14",
-      "title_pl": "‘Not very good chips’: Trump shrugs off NYT report on US-made Nvidia chips in Iranian drones",
+      "title_pl": "„Niezbyt dobre chipy”: Trump lekceważy raport NYT na temat produkowanych w USA chipów Nvidia w irańskich dronach",
       "summary_pl": "Informacja makroekonomiczna (Google News Big Tech / The Economic Times), która może wpłynąć na nastroje na Nasdaq 100.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "NEUTRALNY",
-      "ai": "fallback"
+      "ai": "fallback",
+      "translated_by": "mt"
+    },
+    {
+      "id": "23accbf98f26f5e1",
+      "source": "Google News Big Tech / TradingView",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNOFFEQ3liNUFOLUplSDAwblB0VWo4VlE0bW5HVnd1Ql9PRzY2dEJaZHR3ZlFsN0twckRTWUZzMjkzb1FKbXk4em9HRnhYM1FGQUlsNmxtMHdNTFRfaXptbnRGbXlYYzQzZUNHY0xlaG1tZ2hXOWREaUoxN3ZfZ0VORUw1b1d3VWpsSzRxbzZxVkNJSWdPSmd1bW1hR0RpamI2cHBYMlB3eUNaNVNVWjB2TERuYW1JVjV3SUR6MS02bWR6QzRkazBwR1hObXF2VERYcHR0RUN3NWE4QTZuU1E?oc=5",
+      "title_original": "Key facts: NVIDIA law passes House; JPMorgan sees 65%-75% AI shipments; RTX 60 may debut",
+      "published_at": "2026-12-26T09:00+01:00",
+      "time_pl": "09:00",
+      "title_pl": "Najważniejsze fakty: Izba Reprezentantów przyjęła ustawę dotyczącą NVIDII; JPMorgan przewiduje 65–75% dostaw związanych ze sztuczną inteligencją; możliwa premiera RTX 60",
+      "summary_pl": "Wiadomość rynkowa (Google News Big Tech / TradingView) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "category": "RYNEK",
+      "impact": 3,
+      "direction": "NEUTRALNY",
+      "ai": "fallback",
+      "translated_by": "mt"
     },
     {
       "id": "33fc4abf74fdb8e1",
@@ -251,12 +221,13 @@
       "title_original": "SpaceX Is Reportedly Buying $250 Billion Worth of Artificial Intelligence (AI) Chips From Nvidia. Here's Why I Don't Like The Deal.",
       "published_at": "2026-12-26T08:30+01:00",
       "time_pl": "08:30",
-      "title_pl": "SpaceX Is Reportedly Buying $250 Billion Worth of Artificial Intelligence (AI) Chips From Nvidia. Here's Why I Don't Like The Deal.",
+      "title_pl": "SpaceX podobno kupuje od Nvidii chipy sztucznej inteligencji (AI) o wartości 250 miliardów dolarów. Oto dlaczego nie podoba mi się ta umowa.",
       "summary_pl": "Wiadomość rynkowa (Google News Big Tech / The Globe and Mail) dotycząca spółek lub nastrojów na giełdzie USA.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "NEUTRALNY",
-      "ai": "fallback"
+      "ai": "fallback",
+      "translated_by": "mt"
     },
     {
       "id": "56453991c4cd5c80",
@@ -265,26 +236,13 @@
       "title_original": "Trump to sign bill restricting China’s access to AI chips; Beijing threatens retaliation",
       "published_at": "2026-12-25T22:00+01:00",
       "time_pl": "25.12 22:00",
-      "title_pl": "Trump to sign bill restricting China’s access to AI chips; Beijing threatens retaliation",
+      "title_pl": "Trump podpisze ustawę ograniczającą dostęp Chin do chipów AI; Pekin grozi odwetem",
       "summary_pl": "Istotna wiadomość rynkowa (Investing.com Stocks) – warto obserwować reakcję US100.",
       "category": "WAŻNE",
       "impact": 5,
       "direction": "NEUTRALNY",
-      "ai": "fallback"
-    },
-    {
-      "id": "a833dcb485e80b0e",
-      "source": "Google News Nasdaq / Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVkg0ajY2Q1JsZ1NiV18xRDVmTHoweHVlNzZLV1BDQUdfMFlsVXd4NFRhNXVjM2REQzFnblRJQzZGbHRJQmwzN042aTB2enZBdmdiUnd6Q2RGcllXOWhsT0RJZzVLWmhmVlBlNW1GR2dpVXphM0VuRmF6WDM5bEViRFN0aXJrX010Rzk5VktkblpBTV9iWjZ3dGF3WDFIaFpUTm1sMlZZb3VXNXE4UU5PbDRYNFJ1ZjFmUjJZeUJR?oc=5",
-      "title_original": "The Stock Market Has Staged a Comeback Seen Only 4 Other Times in Decades. History Says How the Next 12 Months Tend to Go.",
-      "published_at": "2026-12-26T07:22+01:00",
-      "time_pl": "07:22",
-      "title_pl": "The Stock Market Has Staged a Comeback Seen Only 4 Other Times in Decades. History Says How the Next 12 Months Tend to Go.",
-      "summary_pl": "Wiadomość rynkowa (Google News Nasdaq / Nasdaq) dotycząca spółek lub nastrojów na giełdzie USA.",
-      "category": "RYNEK",
-      "impact": 3,
-      "direction": "NEUTRALNY",
-      "ai": "fallback"
+      "ai": "fallback",
+      "translated_by": "mt"
     },
     {
       "id": "076fdc2c186f4e83",
@@ -293,12 +251,13 @@
       "title_original": "Apple Shares Rise 27% This Year... Thanks to \"Restraint in AI Investment\"",
       "published_at": "2026-12-26T06:24+01:00",
       "time_pl": "06:24",
-      "title_pl": "Apple Shares Rise 27% This Year... Thanks to \"Restraint in AI Investment\"",
+      "title_pl": "Akcje Apple zwyżkują w tym roku o 27%... dzięki „powściągliwości w inwestycjach w sztuczną inteligencję”",
       "summary_pl": "Wiadomość rynkowa (Google News Big Tech / 아시아경제) dotycząca spółek lub nastrojów na giełdzie USA.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "WZROSTOWY",
-      "ai": "fallback"
+      "ai": "fallback",
+      "translated_by": "mt"
     },
     {
       "id": "37983f9be9fce60e",
@@ -307,21 +266,82 @@
       "title_original": "Fed’s favored inflation measure shows prices climbed 3.8% last month, above central bank’s target",
       "published_at": "2026-12-26T06:00+01:00",
       "time_pl": "06:00",
-      "title_pl": "Fed’s favored inflation measure shows prices climbed 3.8% last month, above central bank’s target",
+      "title_pl": "Ulubiona miara inflacji Fed pokazuje, że ceny wzrosły w zeszłym miesiącu o 3,8%, powyżej celu banku centralnego",
       "summary_pl": "Informacja makroekonomiczna (Google News Fed / Griffin Daily News), która może wpłynąć na nastroje na Nasdaq 100.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "NEUTRALNY",
-      "ai": "fallback"
+      "ai": "fallback",
+      "translated_by": "mt"
+    },
+    {
+      "id": "427e28c3cb7e7893",
+      "source": "Investing.com Economy",
+      "url": "https://www.investing.com/news/economy-news/china-to-speed-up-ai-data-rules-and-build-national-data-market-5104129",
+      "title_original": "China to speed up AI data rules and build national data market",
+      "published_at": "2026-12-26T05:09+01:00",
+      "time_pl": "05:09",
+      "title_pl": "Chiny przyspieszą zasady dotyczące danych AI i zbudują krajowy rynek danych",
+      "summary_pl": "Wiadomość rynkowa (Investing.com Economy) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "category": "RYNEK",
+      "impact": 3,
+      "direction": "NEUTRALNY",
+      "ai": "fallback",
+      "translated_by": "mt"
+    },
+    {
+      "id": "ed542e091635b401",
+      "source": "Google News Big Tech / Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWGxvWkJObC1oaldNM0hXbkVxZVRhTXpwZ3BubWdCZGphRG1PUWN0NVFZd24wdEowVkFhakc3SVEyb1R4X25JNW9HbkZ3R2xNUHJrV3g2WHFZbjZsa2RILTVtYVlpeE9KSlB6cnFmTFBFbEpET2Zwd3FQUm04cFlfcll5NGN1dFlSekNYdUNfblJLRGpxcmpFX2dRYTEtd3Z3?oc=5",
+      "title_original": "Nvidia Stock News Is Sending Investors Toward AI Infrastructure Leaders",
+      "published_at": "2026-12-26T02:06+01:00",
+      "time_pl": "02:06",
+      "title_pl": "Wiadomości giełdowe Nvidia kierują inwestorów do liderów infrastruktury AI",
+      "summary_pl": "Wiadomość rynkowa (Google News Big Tech / Yahoo Finance) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "category": "RYNEK",
+      "impact": 3,
+      "direction": "NEUTRALNY",
+      "ai": "fallback",
+      "translated_by": "mt"
+    },
+    {
+      "id": "8e357fa5b96b6a2a",
+      "source": "Google News Big Tech / The Jerusalem Post",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9RMzNzcHhTaWVlMVVQZi1xTXpzbXRKS3ZRVHdEcXZNaVZiX2lzMUlxbFdxY1llakk2M3FzTkJldlJjWHJTU1ZjMkhsWHZqWENlSEtCQW42NnBjS3Q3M1dJcGNNaWJ2ZkttdEVibQ?oc=5",
+      "title_original": "China threatens retaliation over US bill restricting access to Nvidia AI chips",
+      "published_at": "2026-12-25T15:38+01:00",
+      "time_pl": "25.12 15:38",
+      "title_pl": "Chiny grożą odwetem za amerykański projekt ustawy ograniczający dostęp do chipów Nvidia AI",
+      "summary_pl": "Istotna wiadomość rynkowa (Google News Big Tech / The Jerusalem Post) – warto obserwować reakcję US100.",
+      "category": "WAŻNE",
+      "impact": 5,
+      "direction": "NEUTRALNY",
+      "ai": "fallback",
+      "translated_by": "mt"
+    },
+    {
+      "id": "38dac2eb607c1e93",
+      "source": "Google News Nasdaq / TV News Check",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUG1PRE1VelhXWXZfZWNZV2ktVFVfQVdmbEZxRlhxbi13V0ZIZk1ZZmY4dFR0MUFFOGMtN1FFR29tQWNKd3BqR3RabWdhWnktR0VVRzFqZVdkRVM2cW5MdGlQMmpQbVBXOTdPZU5PWEJwVVRKQXFtODdfZFlzWC1jRHRMMHJiMjRzRTR6VmRnUmpJZVU?oc=5",
+      "title_original": "Dow Drops 100, Nasdaq Adds 84, S&P 500 Inches Up 5",
+      "published_at": "2026-12-25T23:33+01:00",
+      "time_pl": "25.12 23:33",
+      "title_pl": "Dow spada o 100, Nasdaq dodaje 84, S&P 500 cali w górę o 5",
+      "summary_pl": "Wiadomość rynkowa (Google News Nasdaq / TV News Check) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "category": "RYNEK",
+      "impact": 3,
+      "direction": "SPADKOWY",
+      "ai": "fallback",
+      "translated_by": "mt"
     }
   ],
   "analysis": {
-    "text_pl": "Na interwale 15m kontrakt NQ=F pokazuje tendencję wzrostową (EMA20 > EMA50 · RSI 53), kupujący mają przewagę. Wśród informacji wyróżnia się: „If a Crash Hits the Stock Market, History Says What Panic Selling Usually Costs” (wpływ 5/5); kierunek warto potwierdzić na wykresie. Rynek kontraktów jest obecnie zamknięty.",
+    "text_pl": "Na interwale 15m kontrakt NQ=F pokazuje tendencję wzrostową (EMA20 > EMA50 · RSI 53), kupujący mają przewagę. Wśród informacji wyróżnia się: „Chiny grożą odwetem w związku z ograniczeniami eksportu chipów z USA – NVIDIA (NASDAQ:NVDA)” (wpływ 5/5); kierunek warto potwierdzić na wykresie. Rynek kontraktów jest obecnie zamknięty.",
     "source": "fallback"
   },
   "meta": {
     "ai": "fallback",
-    "ai_note": "gemini-flash-latest: HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+    "ai_note": "brak GEMINI_API_KEY",
     "news_count": 20,
     "feeds": [
       "Investing.com Economy: 10",

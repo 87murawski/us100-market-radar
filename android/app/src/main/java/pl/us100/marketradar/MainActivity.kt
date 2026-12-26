@@ -264,7 +264,7 @@ private fun HeaderBar(data: RadarData?, loading: Boolean, onRefresh: () -> Unit,
             Text(
                 text = "US100 MARKET RADAR",
                 color = TextMain,
-                fontSize = 21.sp,
+                fontSize = 17.sp,
                 fontWeight = FontWeight.ExtraBold,
                 maxLines = 1,
                 overflow = TextOverflow.Ellipsis
