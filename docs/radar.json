@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-26T11:15:17+01:00",
-  "updated_time_pl": "11:15",
-  "updated_label": "Aktualizacja: 11:15 (czas PL)",
+  "updated_at": "2026-12-26T11:16:40+01:00",
+  "updated_time_pl": "11:16",
+  "updated_label": "Aktualizacja: 11:16 (czas PL)",
   "market": {
     "symbol": "NQ=F",
     "label": "US100 (NQ=F · nie XTB)",
@@ -59,6 +59,20 @@
       "summary_pl": "Istotna wiadomość rynkowa (Google News Big Tech / Benzinga) – warto obserwować reakcję US100.",
       "category": "WAŻNE",
       "impact": 5,
+      "direction": "NEUTRALNY",
+      "ai": "fallback"
+    },
+    {
+      "id": "aec880abdbe73a71",
+      "source": "Google News Fed / Greenwich Time",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQVUVMX01Zcm1BM0lJeHJ3ajBUT0VjaDBDdkVYNDIzc2pGSEpmX3ppRy0yODBfd3AtMFd0N3VxeXQ1b0dySnI2cTdtRWVQWEUzQmQtRnRMajZXRUY2VG9FelZpY3pkV3JJSGhBMXYtWmV5R2FwczctcWJpWHBpNnpJdGtOSHFVaUJmcWtaZzBZdFJOVjVIcmRCam53?oc=5",
+      "title_original": "Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight",
+      "published_at": "2026-12-26T10:45+01:00",
+      "time_pl": "10:45",
+      "title_pl": "Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight",
+      "summary_pl": "Informacja makroekonomiczna (Google News Fed / Greenwich Time), która może wpłynąć na nastroje na Nasdaq 100.",
+      "category": "MAKRO",
+      "impact": 3,
       "direction": "NEUTRALNY",
       "ai": "fallback"
     },
@@ -133,20 +147,6 @@
       "ai": "fallback"
     },
     {
-      "id": "aec880abdbe73a71",
-      "source": "Google News Fed / hngnews.com",
-      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQeFBtT0VtTWFlZ3dOSUVKOVZhVThGUEFkMmhZbXBYako3b3QxUWFBdVJKUW05WXdBaHp4X1NOUXl5YVM5UlZVWkN4VXMwZFpoQzRjbUd3djBfVDRXWVFNTmRVZTFFczRBVmFtZWo0S1ppRGE5VEVGSGVhRGpnV1pyVXV0VGJ5dXdKT2sxYlFXSkFGQnJIZERELXZWVkJYODFWY0d3YmtUMGI0cHF2Skg1Nk1DSC1BdHNhVndzOGRTS3VlenZwMy11UnVrTmdzMTlhTlhXZTZiR2NCWmFQaEt1MVNuWllUUUdlb2FRVHZBcElmUGN3R0hudXdrcFUtLVFYZDlkUEpYM1dXcmo1R2pB?oc=5",
-      "title_original": "Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight",
-      "published_at": "2026-12-26T10:00+01:00",
-      "time_pl": "10:00",
-      "title_pl": "Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight",
-      "summary_pl": "Informacja makroekonomiczna (Google News Fed / hngnews.com), która może wpłynąć na nastroje na Nasdaq 100.",
-      "category": "MAKRO",
-      "impact": 3,
-      "direction": "NEUTRALNY",
-      "ai": "fallback"
-    },
-    {
       "id": "220ae16c37ef4980",
       "source": "Google News Big Tech / Binance",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9Jb01UOFRYdmpKNnFGLVByX3J2aGRXNm43am1zeUxiRUFIeDVST0plNjAzV2JpVlNZYTFVdlQ1ZExCOC1iX3piVjFYRHNuekFPWk5ydUFiNFNGbVozWmJxWDhOMlM?oc=5",
@@ -197,6 +197,20 @@
       "time_pl": "09:17",
       "title_pl": "Inflation, debt, AI and more: The global economy in 2026",
       "summary_pl": "Informacja makroekonomiczna (Google News Fed / Xinhua), która może wpłynąć na nastroje na Nasdaq 100.",
+      "category": "MAKRO",
+      "impact": 3,
+      "direction": "NEUTRALNY",
+      "ai": "fallback"
+    },
+    {
+      "id": "6eb86538b9ad6c1b",
+      "source": "Google News Big Tech / The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOUWpYMHBRdk9yajNLWEgyNm9IZ1dRYWNEMnJ0cWJ2NTRfQ2JWRTg0TmhGUWZYMmp0SjljT0tKd19teC1Eek5YdS1UUHQ4ODE4bkx6VlpKTmJuZFFHUkJiMWZDZUt6MzFfMFlPWHpnVzktSU4zQ001eFV5c2lRaXo1QklaMVJna1d0Y2RqazFNeklER0lGUWUxaHktaFppTmQ4VGQyOU1BT2xqXzJRdnJ2aEhyZ1hFUjBrUEJEWGJxOUdFS2VmVm5kd19xY1VJeUVzanp2UUFWTm04Wi1HRDZqUXlNQWJiOXJNNTB3RjhPbGdGUDRMNnFlS0xJRzNlUFpE0gGGAkFVX3lxTE5WRG9OM1VXN1pONWNFMlNOeWd3b3VPWmNla2M5UzR6by1hZkNoWGEzRVVJR29lRHpEcmJuZVliTGhkdXp2TGp1M1pVemsxbHctTkllQ243RmE3S0JZVF9BaHlOaG5oLVpTR2hDN0xTSndIVzludksxS2dLUzdSb0lOLUhBWmhLdnlaVU5uOUNWcHdxSFVQT2xNemQzX2dCOFNtajZMWEZkaUd4cEMtM0ctbW1jWmZCNTJMaWZkbDlsZkVITGdYNzd3QTFGZ0NTT04zRElPYkRnNXdXZVRjYU5Lc05rZEtJZnlaOWdjSzhoVVpvbk9NdzBCM3dTUlV6N1VpOWpYc2c?oc=5",
+      "title_original": "‘Not very good chips’: Trump shrugs off NYT report on US-made Nvidia chips in Iranian drones",
+      "published_at": "2026-12-26T09:14+01:00",
+      "time_pl": "09:14",
+      "title_pl": "‘Not very good chips’: Trump shrugs off NYT report on US-made Nvidia chips in Iranian drones",
+      "summary_pl": "Informacja makroekonomiczna (Google News Big Tech / The Economic Times), która może wpłynąć na nastroje na Nasdaq 100.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -299,20 +313,6 @@
       "impact": 3,
       "direction": "NEUTRALNY",
       "ai": "fallback"
-    },
-    {
-      "id": "66c2d15c25b257d3",
-      "source": "Google News Fed / BGNES",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUlRWWEtUajZzcHpnZjg4TWNveGs5SnFHcFZVRHItZUxMSjlHbGxCanJ5WGhnOWRqT0tVOXV0RTlMVEFIUWZvZko0S2xHNC1xWE5pYzJ1dHRHS2o3NnQwdmZqZDJuSzQ2clFISllJa0pPaXRCQ3RtS3FrRTR5NGNwb3hId0EyVnk2dXZvU1dZSEcxVlFyMEtVajZKVWhUSTk5?oc=5",
-      "title_original": "US companies keep raising prices, adding to inflation pressures on Fed",
-      "published_at": "2026-12-26T04:30+01:00",
-      "time_pl": "04:30",
-      "title_pl": "US companies keep raising prices, adding to inflation pressures on Fed",
-      "summary_pl": "Informacja makroekonomiczna (Google News Fed / BGNES), która może wpłynąć na nastroje na Nasdaq 100.",
-      "category": "MAKRO",
-      "impact": 3,
-      "direction": "NEUTRALNY",
-      "ai": "fallback"
     }
   ],
   "analysis": {
@@ -321,7 +321,7 @@
   },
   "meta": {
     "ai": "fallback",
-    "ai_note": "gemini-2.5-flash-lite: HTTP 404 {\n  \"error\": {\n    \"code\": 404,\n    \"message\": \"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest ",
+    "ai_note": "gemini-flash-latest: HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
     "news_count": 20,
     "feeds": [
       "Investing.com Economy: 10",
