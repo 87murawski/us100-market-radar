@@ -1,39 +1,72 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-28T00:29:09+01:00",
-  "updated_time_pl": "00:29",
-  "updated_label": "Aktualizacja: 00:29 (czas PL)",
+  "updated_at": "2026-12-28T00:34:06+01:00",
+  "updated_time_pl": "00:34",
+  "updated_label": "Aktualizacja: 00:34 (czas PL)",
   "market": {
     "symbol": "NQ=F",
     "label": "US100 (NQ=F · nie XTB)",
-    "price": 28156.25,
-    "price_pl": "28 156,2",
+    "price": 28157.25,
+    "price_pl": "28 157,2",
     "prev_close": 28272.5,
-    "change_pct": -0.411,
+    "change_pct": -0.408,
     "change_pl": "-0,41% · dzisiaj",
     "market_open": true,
+    "data_stale": false,
     "status": "NA ŻYWO",
-    "last_trade_pl": "28.12.2026 00:19",
-    "day_high": 28277.0,
-    "day_low": 28120.75,
+    "last_trade_pl": "28.12.2026 00:24",
+    "last_trade_ts": 1798413846,
+    "day_high": 28276.5,
+    "day_low": 28119.25,
     "data_ok": true,
     "note": "Cena kontraktu futures NQ=F z Yahoo Finance – może różnić się od ceny US100 na XTB."
   },
   "trend": {
-    "status": "KONSOLIDACJA",
-    "basis": "15m · EMA20/50 + RSI",
-    "detail": "EMA20 > EMA50 · RSI 40",
-    "ema20": 28256.27,
-    "ema50": 28184.94,
-    "rsi14": 39.6,
-    "atr14": 56.91,
-    "ema_gap_atr": 1.253,
-    "ema20_slope_1h": -25.49,
-    "close_15m": 28156.25,
+    "status": "SPADKOWY",
+    "basis": "15m · EMA5/20/50 + RSI",
+    "detail": "Cena < EMA20 · RSI 40 (tło: EMA20 > EMA50)",
+    "ema5": 28216.94,
+    "ema20": 28256.1,
+    "ema50": 28184.84,
+    "rsi14": 39.8,
+    "atr14": 57.09,
+    "ema_gap_atr": 1.248,
+    "ema20_slope_1h": -25.62,
+    "close_15m": 28157.25,
     "strength": 71,
     "interval": "15m"
   },
   "news": [
+    {
+      "id": "8dbf500897a288e3",
+      "source": "Google News Fed / Hindustan Times",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQanBpTmZXTU80YTAxRkh3UUdvTlZOcmdwSTBMU3VfZXk2S0Mtdm5NaVAzWVhuRlhrSlVRZ0RXMWVqUWN4UFlURm1DSWtpbTVFTnA2YVZITk1TeldYaHRlalFDTFRpWThuNm5nNjE2UFdnc09OM2d3Yko4S2NlOEVIV2hFSVhOanFRdVdaV0N1ZDl0WHMwXzhTNUNSVHVFZm1pckhBWUc4eDBobXVhbU1hcFVwNzlfS3o5SklncVVuaG9tUEpITndEVmRuQUVSZXFaUGdXbUNubGpNUE9YbjdzS1dYY0pYclJLeVlRYVJGd1JpX0ZK0gH6AUFVX3lxTE53WGdzbC1maURsYkNncWZ2MWRCOEl3UWloSmRoQTZWS01aWHZ4Ykx5VmRjc1BEWjh2aHR6cEpfZVFZX0ZjR2RXNjA3ZXNwYVBCa0k3S2FOYWw3SUVoSWRhdTFHclozM3JIV2JoVjZpcnpiaThFYl9wV3lRZWp6ZVI3WjRubnNSak9HQXQxai1tNjVNNWRUd1ZyMUxQMXFEbVBSNE1sZ2hjM3lPMm41bVJORTJNY0NRYTRVTTZDTnRZLVM2aEI0Ni0wTEdfWGVkZ20yaTBxejVrU2IxV3Fza2xSZzNHcGo0VVRpVHVVQ3JDT04tQ0JNRmZfQVE?oc=5",
+      "title_original": "Trump calls Federal Reserve nation’s ‘most dangerous enemy’; renews demand for lowest interest | Hindustan Times",
+      "published_at": "2026-12-27T23:41+01:00",
+      "time_pl": "27.12 23:41",
+      "title_pl": "Trump krytykuje Rezerwę Federalną",
+      "summary_pl": "Ostre słowa pod adresem banku centralnego zwiększają niepewność polityczną wokół polityki monetarnej.",
+      "category": "MAKRO",
+      "impact": 4,
+      "direction": "SPADKOWY",
+      "ai": "gemini",
+      "sentiment_pl": "NIEKORZYSTNA"
+    },
+    {
+      "id": "c79f30780fa84983",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/investingclub/2026/12/27/2-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html",
+      "title_original": "2 big things we're watching in the stock market in the week ahead",
+      "published_at": "2026-12-27T23:30+01:00",
+      "time_pl": "27.12 23:30",
+      "title_pl": "Protokół z posiedzenia Fedu głównym wydarzeniem tygodnia",
+      "summary_pl": "Publikacja minutes Fedu może wywołać zmienność w oczekiwaniach dotyczących stóp procentowych.",
+      "category": "MAKRO",
+      "impact": 4,
+      "direction": "NEUTRALNY",
+      "ai": "gemini",
+      "sentiment_pl": "NEUTRALNA"
+    },
     {
       "id": "c60ebfad3133acb1",
       "source": "Google News Fed",
@@ -65,6 +98,21 @@
       "ai": "fallback",
       "translated_by": "mt",
       "sentiment_pl": "NIEKORZYSTNA"
+    },
+    {
+      "id": "a1375aa45bf502e6",
+      "source": "Investing.com Stocks",
+      "url": "https://www.investing.com/news/stock-market-news/trump-says-he-wont-sign-china-chip-bill-but-will-let-it-become-law-5104214",
+      "title_original": "Trump says he won’t sign China chip bill but will let it become law",
+      "published_at": "2026-12-27T23:16+01:00",
+      "time_pl": "27.12 23:16",
+      "title_pl": "Trump pozwoli wejść w życie ustawie o czipach z Chin",
+      "summary_pl": "Brak bezpośredniego weta wobec restrykcji technologicznych stabilizuje otoczenie regulacyjne.",
+      "category": "MAKRO",
+      "impact": 3,
+      "direction": "NEUTRALNY",
+      "ai": "gemini",
+      "sentiment_pl": "NEUTRALNA"
     },
     {
       "id": "67525696e909e957",
@@ -99,22 +147,6 @@
       "sentiment_pl": "NEUTRALNA"
     },
     {
-      "id": "8dbf500897a288e3",
-      "source": "Google News Fed / Hindustan Times",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQanBpTmZXTU80YTAxRkh3UUdvTlZOcmdwSTBMU3VfZXk2S0Mtdm5NaVAzWVhuRlhrSlVRZ0RXMWVqUWN4UFlURm1DSWtpbTVFTnA2YVZITk1TeldYaHRlalFDTFRpWThuNm5nNjE2UFdnc09OM2d3Yko4S2NlOEVIV2hFSVhOanFRdVdaV0N1ZDl0WHMwXzhTNUNSVHVFZm1pckhBWUc4eDBobXVhbU1hcFVwNzlfS3o5SklncVVuaG9tUEpITndEVmRuQUVSZXFaUGdXbUNubGpNUE9YbjdzS1dYY0pYclJLeVlRYVJGd1JpX0ZK0gH6AUFVX3lxTE53WGdzbC1maURsYkNncWZ2MWRCOEl3UWloSmRoQTZWS01aWHZ4Ykx5VmRjc1BEWjh2aHR6cEpfZVFZX0ZjR2RXNjA3ZXNwYVBCa0k3S2FOYWw3SUVoSWRhdTFHclozM3JIV2JoVjZpcnpiaThFYl9wV3lRZWp6ZVI3WjRubnNSak9HQXQxai1tNjVNNWRUd1ZyMUxQMXFEbVBSNE1sZ2hjM3lPMm41bVJORTJNY0NRYTRVTTZDTnRZLVM2aEI0Ni0wTEdfWGVkZ20yaTBxejVrU2IxV3Fza2xSZzNHcGo0VVRpVHVVQ3JDT04tQ0JNRmZfQVE?oc=5",
-      "title_original": "Trump calls Federal Reserve nation’s ‘most dangerous enemy’; renews demand for lowest interest | Hindustan Times",
-      "published_at": "2026-12-27T23:41+01:00",
-      "time_pl": "27.12 23:41",
-      "title_pl": "Trump nazywa Rezerwę Federalną „najniebezpieczniejszym wrogiem”; odnawia popyt przy najniższym oprocentowaniu | Czasy Hindustanu",
-      "summary_pl": "Informacja makroekonomiczna (Google News Fed / Hindustan Times), która może wpłynąć na nastroje na Nasdaq 100.",
-      "category": "MAKRO",
-      "impact": 3,
-      "direction": "NEUTRALNY",
-      "ai": "fallback",
-      "translated_by": "mt",
-      "sentiment_pl": "NEUTRALNA"
-    },
-    {
       "id": "5a29366b03a8924a",
       "source": "Google News Nasdaq / Seeking Alpha",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOc09GVF80Rm8xamVQUlZSaXJNS3RsUW5uVHpoWmthX2xpYjNLRWZZekVOU3VDRE5VU2FHNUZoZEtOb0std3JHeVE3MnJPRjU5QTI5cmViYUc0RVZlN1pyR2ktNFNVZGtUQmpraWViRi1iQVhEeEtpSEtMcGJmdVJ1M19lc1JxRmlUUE9HVFRabmVvSC1Rd01Qa0hR?oc=5",
@@ -131,38 +163,6 @@
       "sentiment_pl": "NEUTRALNA"
     },
     {
-      "id": "c79f30780fa84983",
-      "source": "CNBC Top News",
-      "url": "https://www.cnbc.com/investingclub/2026/12/27/2-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html",
-      "title_original": "2 big things we're watching in the stock market in the week ahead",
-      "published_at": "2026-12-27T23:30+01:00",
-      "time_pl": "27.12 23:30",
-      "title_pl": "Dwie ważne rzeczy, które będziemy obserwować na giełdzie w nadchodzącym tygodniu",
-      "summary_pl": "Informacja makroekonomiczna (CNBC Top News), która może wpłynąć na nastroje na Nasdaq 100.",
-      "category": "MAKRO",
-      "impact": 3,
-      "direction": "NEUTRALNY",
-      "ai": "fallback",
-      "translated_by": "mt",
-      "sentiment_pl": "NEUTRALNA"
-    },
-    {
-      "id": "9e5b0ebafbdad8b1",
-      "source": "Investing.com Stocks",
-      "url": "https://www.investing.com/news/stock-market-news/google-rolls-out-gemini-safeguards-as-ai-encryption-fears-rattle-wall-street-5104216",
-      "title_original": "Google rolls out Gemini safeguards as AI encryption fears rattle Wall Street",
-      "published_at": "2026-12-27T23:30+01:00",
-      "time_pl": "27.12 23:30",
-      "title_pl": "Google wprowadza zabezpieczenia Gemini, ponieważ szyfrowanie AI grozi wstrząsem na Wall Street",
-      "summary_pl": "Wiadomość rynkowa (Investing.com Stocks) dotycząca spółek lub nastrojów na giełdzie USA.",
-      "category": "RYNEK",
-      "impact": 3,
-      "direction": "SPADKOWY",
-      "ai": "fallback",
-      "translated_by": "mt",
-      "sentiment_pl": "NIEKORZYSTNA"
-    },
-    {
       "id": "fb655713e9b65c1d",
       "source": "Google News Fed / Global News",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQeU9vTmdYUjl3SkJFQjBJZVQ0MFJvNFY3bWpEcDFHb05Mc0xZVmVfWHRNakJkampMa1A4NEctY1QzSHVxWXhKSEc1b2J2UnVsdUlOc0E4ZkJzV3VNTmd3SDJ6akxkMGdvZjB4MlBmdWJLbndCRjdmbXA4MzJqSV9Kd3dUYV9VSHRyMnpmMFdTMW5ZRWQ1YjcwOE5OOGFFY05fdUdaaDFNejN5S3VKUTJUZkt4WjEwZEJS?oc=5",
@@ -172,22 +172,6 @@
       "title_pl": "Macklem z Bank of Canada „bardziej komfortowo” ze stopami procentowymi w miarę obniżania się inflacji",
       "summary_pl": "Informacja makroekonomiczna (Google News Fed / Global News), która może wpłynąć na nastroje na Nasdaq 100.",
       "category": "MAKRO",
-      "impact": 3,
-      "direction": "NEUTRALNY",
-      "ai": "fallback",
-      "translated_by": "mt",
-      "sentiment_pl": "NEUTRALNA"
-    },
-    {
-      "id": "a1375aa45bf502e6",
-      "source": "Investing.com Stocks",
-      "url": "https://www.investing.com/news/stock-market-news/trump-says-he-wont-sign-china-chip-bill-but-will-let-it-become-law-5104214",
-      "title_original": "Trump says he won’t sign China chip bill but will let it become law",
-      "published_at": "2026-12-27T23:16+01:00",
-      "time_pl": "27.12 23:16",
-      "title_pl": "Trump twierdzi, że nie podpisze chińskiej ustawy o chipach, ale pozwoli, aby stała się prawem",
-      "summary_pl": "Wiadomość rynkowa (Investing.com Stocks) dotycząca spółek lub nastrojów na giełdzie USA.",
-      "category": "RYNEK",
       "impact": 3,
       "direction": "NEUTRALNY",
       "ai": "fallback",
@@ -289,6 +273,21 @@
       "sentiment_pl": "NEUTRALNA"
     },
     {
+      "id": "ed159722505f8231",
+      "source": "Google News Fed / The Ritz Herald",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSmtmTWFmWlJDWnl6WlhSamF0dUFpMjg1WjJVVHlib3RoMGt3VFJYcVdhSE85bU4yajhLTGRNaFFNc2dkQzdiQlBzSndPWHgwaXJUQXJWQm9qNkRpMXJEX3NfMUs2d2NzanVlajJ3SFAyNjROQm0yV2E3eFl2ZVY1RzJQZU1PR1F0RGlleVpJUFdfYm9POE9uOHNhZw?oc=5",
+      "title_original": "U.S.-China Trade Truce Extended to July 2027 as Inflation Stays Elevated",
+      "published_at": "2026-12-27T20:00+01:00",
+      "time_pl": "27.12 20:00",
+      "title_pl": "Rozejm handlowy USA-Chiny przedłużony do lipca",
+      "summary_pl": "Odroczenie eskalacji konfliktów taryfowych łagodzi obawy o łańcuchy dostaw w sektorze tech.",
+      "category": "MAKRO",
+      "impact": 3,
+      "direction": "WZROSTOWY",
+      "ai": "gemini",
+      "sentiment_pl": "KORZYSTNA"
+    },
+    {
       "id": "072a6c9327084c74",
       "source": "Google News Big Tech / BigGo Finance",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9GS09jaHk5aDVxOHZDVG9xSG1LcHRtTi1hcHZsclJqU3VWbmpUc1Y2YXR2NXdnV3ZBRnFIRUhibFBCYW51VnVkVnVEV1VJRVJrQnNUVjVlSk5YNkVhRW52MS1PUzFUU1hpSEJKeFpqYTdPLVlUWGc?oc=5",
@@ -353,12 +352,12 @@
     }
   ],
   "analysis": {
-    "text_pl": "Na interwale 15m kontrakt NQ=F jest w konsolidacji (EMA20 > EMA50 · RSI 40), bez wyraźnej przewagi żadnej ze stron. Wśród informacji wyróżnia się: „Pięć podwyżek stóp procentowych, sztuczna inteligencja i kryzys paliwowy: jaki to był rok gospodarczy - ABC News & Headlines – Australian Broadcasting Corporation” (wpływ 5/5); kierunek warto potwierdzić na wykresie.",
-    "source": "fallback"
+    "text_pl": "Notowania kontraktów na Nasdaq 100 (NQ=F) znajdują się w krótkoterminowym trendzie spadkowym, utrzymując się poniżej EMA20 przy wskaźniku RSI na poziomie 40. Presja ze strony doniesień regulacyjnych oraz krytyka Fedu podtrzymują niedźwiedzi sentyment pomimo otwartej sesji.",
+    "source": "gemini"
   },
   "meta": {
-    "ai": "fallback",
-    "ai_note": "gemini-flash-latest: HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+    "ai": "gemini",
+    "ai_note": "gemini-3.5-flash-lite",
     "news_count": 20,
     "feeds": [
       "Investing.com Economy: 10",
@@ -379,7 +378,7 @@
       "Federal Reserve: 20"
     ],
     "push_sent": [
-      "Pięć podwyżek stóp procentowych, sztuczna inteligencja i kryzys paliwowy: jaki to był rok gospodarczy - ABC News & Headlines – Australian Broadcasting Corporation"
+      "(bez wysyłki) Trump krytykuje Rezerwę Federalną"
     ],
     "generator": "us100-market-radar backend"
   }
