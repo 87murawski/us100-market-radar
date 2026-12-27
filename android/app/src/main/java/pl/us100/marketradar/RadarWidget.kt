@@ -169,7 +169,7 @@ class RefreshAction : ActionCallback {
         val msg = when {
             result.isFailure -> "Błąd odświeżania"
             err != null -> "Brak połączenia – pokazuję ostatnie dane"
-            else -> "Odświeżono" + (result.getOrNull()?.updatedTimePl?.let { " · dane z " + it } ?: "")
+            else -> "Odświeżono" + (result.getOrNull()?.updatedTimePl?.let { " · cena " + it } ?: "")
         }
         RadarWidgetUpdater.updateAll(context, msg)
         RadarWidgetUpdater.toast(context, msg)
@@ -329,7 +329,7 @@ private fun WidgetContent(
                         .background(cp(Card)).cornerRadius(14.dp)
                         .padding(horizontal = 10.dp, vertical = 6.dp)
                 ) {
-                    AnalysisPagerHeader(slice, showBackToNews = true)
+                    AnalysisPagerHeader(slice, showBackToNews = true, stale = data.newsStale)
                     Text(
                         text = chunks[slice.from.coerceAtMost(chunks.size - 1)],
                         style = TextStyle(color = cp(TextMain), fontSize = 12.sp),
@@ -366,7 +366,7 @@ private fun WidgetContent(
                         .background(cp(Card)).cornerRadius(14.dp)
                         .padding(horizontal = 10.dp, vertical = 6.dp)
                 ) {
-                    AnalysisPagerHeader(slice, showBackToNews = false)
+                    AnalysisPagerHeader(slice, showBackToNews = false, stale = data.newsStale)
                     Text(
                         text = chunks[slice.from.coerceAtMost(chunks.size - 1)],
                         style = TextStyle(color = cp(TextMain), fontSize = 12.sp),
@@ -415,7 +415,7 @@ private fun NewsPagerHeader(count: Int, slice: PageSlice, compact: Boolean, show
         verticalAlignment = Alignment.CenterVertically
     ) {
         Text(
-            text = if (compact) "INFORMACJE (" + count + ")" else "NAJWAŻNIEJSZE INFORMACJE (" + count + ")",
+            text = if (showAnalysisButton) "NEWSY (" + count + ")" else "INFORMACJE (" + count + ")",
             style = TextStyle(color = cp(TextMain), fontSize = if (compact) 11.sp else 12.sp, fontWeight = FontWeight.Bold),
             maxLines = 1,
             modifier = GlanceModifier.defaultWeight()
@@ -453,14 +453,14 @@ private fun NewsPagerHeader(count: Int, slice: PageSlice, compact: Boolean, show
 
 /** Nagłówek analizy AI: tytuł, numer części i strzałki. Najwyżej 5 dzieci. */
 @Composable
-private fun AnalysisPagerHeader(slice: PageSlice, showBackToNews: Boolean) {
+private fun AnalysisPagerHeader(slice: PageSlice, showBackToNews: Boolean, stale: Boolean) {
     Row(
         modifier = GlanceModifier.fillMaxWidth().height(PAGER_ROW_DP.dp),
         verticalAlignment = Alignment.CenterVertically
     ) {
         Text(
-            text = "ANALIZA AI",
-            style = TextStyle(color = cp(TextSoft), fontSize = 11.sp, fontWeight = FontWeight.Bold),
+            text = if (stale) "ANALIZA AI · STARA" else "ANALIZA AI",
+            style = TextStyle(color = cp(if (stale) Amber else TextSoft), fontSize = 11.sp, fontWeight = FontWeight.Bold),
             maxLines = 1,
             modifier = GlanceModifier.defaultWeight()
         )
@@ -513,16 +513,27 @@ private fun Header(data: RadarData?, narrow: Boolean, compact: Boolean) {
             }
         }
         val open = data?.marketOpen == true
+        val stale = data?.priceStale == true
+        val badgeBg = when {
+            open && stale -> Color(0xFF332611)
+            open -> Color(0xFF12301F)
+            else -> Color(0xFF232A36)
+        }
+        val badgeFg = when {
+            open && stale -> Amber
+            open -> Green
+            else -> TextMuted
+        }
         Box(
             modifier = GlanceModifier
-                .background(cp(if (open) Color(0xFF12301F) else Color(0xFF232A36)))
+                .background(cp(badgeBg))
                 .cornerRadius(12.dp)
                 .padding(horizontal = 8.dp, vertical = 4.dp)
         ) {
             Text(
                 text = data?.status ?: "—",
                 style = TextStyle(
-                    color = cp(if (open) Green else TextMuted),
+                    color = cp(badgeFg),
                     fontSize = 11.sp,
                     fontWeight = FontWeight.Bold
                 ),
@@ -681,7 +692,7 @@ private fun Footer(data: RadarData, compact: Boolean, status: String?) {
     ) {
         Text(
             text = status ?: if (data.updatedLabel.isNotBlank()) data.updatedLabel else "Aktualizacja: " + data.updatedTimePl + " (czas PL)",
-            style = TextStyle(color = cp(if (status != null) Green else TextMuted), fontSize = 11.sp, fontWeight = if (status != null) FontWeight.Bold else FontWeight.Normal),
+            style = TextStyle(color = cp(if (status != null) Green else if (data.priceStale) Amber else TextMuted), fontSize = 11.sp, fontWeight = if (status != null) FontWeight.Bold else FontWeight.Normal),
             maxLines = 1,
             modifier = GlanceModifier.defaultWeight()
         )

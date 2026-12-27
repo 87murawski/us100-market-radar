@@ -228,8 +228,9 @@ def fetch_market() -> dict:
             pass
 
     now = now_utc()
-    age_min = (now - last_trade_time).total_seconds() / 60.0
-    is_open = schedule_open(now) and age_min <= 75
+    age_min = max(0.0, (now - last_trade_time).total_seconds() / 60.0)
+    sched_open = schedule_open(now)
+    data_stale = bool(sched_open and age_min > 25.0)
 
     return {
         "m15": m15,
@@ -237,7 +238,8 @@ def fetch_market() -> dict:
         "prev_close": prev_close,
         "change_pct": change_pct,
         "last_trade_time": last_trade_time,
-        "market_open": bool(is_open),
+        "market_open": bool(sched_open),
+        "data_stale": data_stale,
         "day_high": meta.get("regularMarketDayHigh"),
         "day_low": meta.get("regularMarketDayLow"),
     }
@@ -270,17 +272,23 @@ def atr(df, period=14):
     return tr.ewm(alpha=1.0 / period, adjust=False, min_periods=period).mean()
 
 
-def compute_trend(m15) -> dict:
+def compute_trend(m15, session_change_pct: float = 0.0, live_price: float | None = None) -> dict:
     m15 = m15.copy()
     for col in ("High", "Low", "Close"):
         m15[col] = m15[col].astype(float)
+    if live_price is not None and live_price > 0 and len(m15) > 0:
+        m15.iloc[-1, m15.columns.get_loc("Close")] = float(live_price)
+        m15.iloc[-1, m15.columns.get_loc("High")] = max(float(m15["High"].iloc[-1]), float(live_price))
+        m15.iloc[-1, m15.columns.get_loc("Low")] = min(float(m15["Low"].iloc[-1]), float(live_price))
     close = m15["Close"]
+    e5 = ema(close, 5)
     e20 = ema(close, 20)
     e50 = ema(close, 50)
     r = rsi(close, 14)
     a = atr(m15, 14)
 
     c = float(close.iloc[-1])
+    v5 = float(e5.iloc[-1])
     v20 = float(e20.iloc[-1])
     v50 = float(e50.iloc[-1])
     vrsi = float(r.iloc[-1])
@@ -292,25 +300,45 @@ def compute_trend(m15) -> dict:
     gap = v20 - v50
     gap_atr = gap / vatr
     slope_atr = slope20 / vatr
+    c_vs_ema20_atr = (c - v20) / vatr
+    e5_vs_ema20_atr = (v5 - v20) / vatr
 
-    # cena moze byc minimalnie pod/nad EMA20 (do 0.15 ATR) bez zmiany oceny
     near = 0.15 * vatr
-    up = gap_atr >= 0.20 and c >= v20 - near and vrsi >= 51 and slope_atr >= -0.05
-    down = gap_atr <= -0.20 and c <= v20 + near and vrsi <= 49 and slope_atr <= 0.05
+    up = gap_atr >= 0.20 and c >= v20 - near and vrsi >= 51 and slope_atr >= -0.05 and session_change_pct > -0.25
+    down = gap_atr <= -0.20 and c <= v20 + near and vrsi <= 49 and slope_atr <= 0.05 and session_change_pct < 0.25
     if not up and c > max(v20, v50) and vrsi >= 60 and slope_atr > 0.15 and gap_atr > 0:
         up = True
     if not down and c < min(v20, v50) and vrsi <= 40 and slope_atr < -0.15 and gap_atr < 0:
         down = True
 
-    status = "WZROSTOWY" if up else ("SPADKOWY" if down else "KONSOLIDACJA")
+    fast_down = c_vs_ema20_atr <= -0.35 and vrsi <= 46 and (session_change_pct <= -0.20 or slope_atr <= -0.25 or e5_vs_ema20_atr <= -0.25)
+    fast_up = c_vs_ema20_atr >= 0.35 and vrsi >= 54 and (session_change_pct >= 0.20 or slope_atr >= 0.25 or e5_vs_ema20_atr >= 0.25)
+
+    if fast_down:
+        status = "SPADKOWY"
+    elif fast_up:
+        status = "WZROSTOWY"
+    elif up:
+        status = "WZROSTOWY"
+    elif down:
+        status = "SPADKOWY"
+    else:
+        status = "KONSOLIDACJA"
+
     rel = ">" if gap > 0 else ("<" if gap < 0 else "=")
-    detail = f"EMA20 {rel} EMA50 · RSI {vrsi:.0f}"
+    if fast_down and gap > 0:
+        detail = f"Cena < EMA20 · RSI {vrsi:.0f} (tło: EMA20 > EMA50)"
+    elif fast_up and gap < 0:
+        detail = f"Cena > EMA20 · RSI {vrsi:.0f} (tło: EMA20 < EMA50)"
+    else:
+        detail = f"EMA20 {rel} EMA50 · RSI {vrsi:.0f}"
     strength = max(0.0, min(100.0, 50.0 + gap_atr * 25.0 + (vrsi - 50.0)))
 
     return {
         "status": status,
-        "basis": "15m · EMA20/50 + RSI",
+        "basis": "15m · EMA5/20/50 + RSI",
         "detail": detail,
+        "ema5": round(v5, 2),
         "ema20": round(v20, 2),
         "ema50": round(v50, 2),
         "rsi14": round(vrsi, 1),
@@ -835,7 +863,7 @@ def main() -> int:
     market_ok = True
     try:
         market = fetch_market()
-        trend = compute_trend(market["m15"])
+        trend = compute_trend(market["m15"], market["change_pct"], market["price"])
     except Exception as e:  # noqa
         log("Dane rynkowe niedostępne:", e)
         market_ok = False
@@ -845,8 +873,9 @@ def main() -> int:
             "price": float(pm.get("price") or 0.0),
             "change_pct": float(pm.get("change_pct") or 0.0),
             "prev_close": float(pm.get("prev_close") or 0.0),
-            "market_open": False,
-            "last_trade_time": now,
+            "market_open": schedule_open(now),
+            "data_stale": schedule_open(now),
+            "last_trade_time": datetime.fromtimestamp(int(pm["last_trade_ts"]), tz=timezone.utc) if pm.get("last_trade_ts") else now,
             "day_high": pm.get("day_high"),
             "day_low": pm.get("day_low"),
         }
@@ -1057,8 +1086,10 @@ def main() -> int:
             "change_pct": round(change, 3),
             "change_pl": f"{pl_pct(change)} · {change_suffix}",
             "market_open": bool(market["market_open"]),
-            "status": "NA ŻYWO" if market["market_open"] else "ZAMKNIĘTY",
+            "data_stale": bool(market.get("data_stale", False)),
+            "status": ("STARE DANE" if market.get("data_stale") else "NA ŻYWO") if market["market_open"] else "ZAMKNIĘTY",
             "last_trade_pl": lt_pl,
+            "last_trade_ts": int(market["last_trade_time"].timestamp()),
             "day_high": market.get("day_high"),
             "day_low": market.get("day_low"),
             "data_ok": market_ok,

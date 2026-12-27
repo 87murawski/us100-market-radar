@@ -1,30 +1,39 @@
 package pl.us100.marketradar
 
 import android.content.Context
+import okhttp3.CacheControl
 import okhttp3.OkHttpClient
 import okhttp3.Request
+import java.time.Duration
+import java.time.Instant
 import java.util.concurrent.TimeUnit
 
 /**
- * Pobiera docs/radar.json z GitHub Pages i zapisuje kopię w pamięci telefonu,
- * żeby widżet mógł pokazać ostatnie dane także bez internetu.
+ * Łączy dwa niezależne źródła:
+ * 1. Bezpośrednie notowania i trend 15m NQ=F z Yahoo Finance (na telefonie, bez czekania na GitHub Actions).
+ * 2. docs/radar.json (polskie wiadomości AI, analiza, historia, kalendarz) + szybki mirror raw.githubusercontent.com
+ *    oraz bezpośrednie nagłówki RSS, gdy serwer ma opóźnienie.
  */
 object RadarRepository {
     const val PREFS = "radar_prefs"
     const val KEY_URL = "feed_url"
     const val KEY_JSON = "cached_json"
+    const val KEY_LIVE_MARKET_JSON = "cached_live_market_json"
+    const val KEY_DIRECT_NEWS_JSON = "cached_direct_news_json"
+    const val KEY_DIRECT_NEWS_AT = "cached_direct_news_at"
     const val KEY_FETCHED_AT = "fetched_at"
     const val KEY_ERROR = "last_error"
     const val KEY_HISTORY_JSON = "cached_history_json"
     const val KEY_CALENDAR_JSON = "cached_calendar_json"
 
-    /** Domyślny adres - użytkownik wpisuje własny w Ustawieniach aplikacji. */
     const val DEFAULT_URL = "https://87murawski.github.io/us100-market-radar/radar.json"
+    private const val DEFAULT_RAW_URL = "https://raw.githubusercontent.com/87murawski/us100-market-radar/main/docs/radar.json"
 
     private val client: OkHttpClient by lazy {
         OkHttpClient.Builder()
-            .connectTimeout(15, TimeUnit.SECONDS)
-            .readTimeout(20, TimeUnit.SECONDS)
+            .connectTimeout(12, TimeUnit.SECONDS)
+            .readTimeout(15, TimeUnit.SECONDS)
+            .cache(null)
             .build()
     }
 
@@ -43,12 +52,29 @@ object RadarRepository {
         return u.startsWith("http") && !u.contains("TWOJ-LOGIN")
     }
 
+    fun cachedLive(context: Context): LiveMarketSnapshot? {
+        val json = prefs(context).getString(KEY_LIVE_MARKET_JSON, null) ?: return null
+        return LiveMarketSnapshot.fromJson(json)
+    }
+
+    fun cachedDirectNews(context: Context): List<NewsItem> {
+        val json = prefs(context).getString(KEY_DIRECT_NEWS_JSON, null) ?: return emptyList()
+        return DirectNewsClient.fromJson(json)
+    }
+
+    /** Zawsze przelicza status otwarcia rynku CME na bieżącą godzinę z zegara telefonu. */
     fun cached(context: Context): RadarData? {
-        val json = prefs(context).getString(KEY_JSON, null) ?: return null
-        return try {
-            RadarData.parse(json)
-        } catch (e: Exception) {
-            null
+        val now = Instant.now()
+        val live = cachedLive(context)
+        val directNews = cachedDirectNews(context)
+        val json = prefs(context).getString(KEY_JSON, null)
+        val base = if (json != null) {
+            try { RadarData.parse(json) } catch (_: Exception) { null }
+        } else null
+        return when {
+            base != null -> base.withLiveAndSchedule(live, directNews, now)
+            live != null -> RadarData.fromLiveOnly(live, directNews, now)
+            else -> null
         }
     }
 
@@ -56,12 +82,11 @@ object RadarRepository {
         val json = prefs(context).getString(KEY_HISTORY_JSON, null) ?: return null
         return try {
             HistoryData.parse(json)
-        } catch (e: Exception) {
+        } catch (_: Exception) {
             null
         }
     }
 
-    /** Adres pliku historii (history.json obok radar.json). */
     fun historyUrl(context: Context): String {
         val u = getUrl(context)
         val q = u.indexOf('?')
@@ -72,25 +97,14 @@ object RadarRepository {
         return h + suffix
     }
 
-    /** Pobiera historię wiadomości. Przy błędzie zwraca ostatnią zapisaną (jeśli jest). */
     fun refreshHistory(context: Context): HistoryData? {
         if (!isConfigured(context)) return cachedHistory(context)
         return try {
-            val url = historyUrl(context)
-            val sep = if (url.contains("?")) "&" else "?"
-            val request = Request.Builder()
-                .url(url + sep + "t=" + System.currentTimeMillis())
-                .header("Cache-Control", "no-cache")
-                .header("User-Agent", "US100MarketRadar/1.1 (Android)")
-                .build()
-            client.newCall(request).execute().use { resp ->
-                if (!resp.isSuccessful) throw IllegalStateException("HTTP " + resp.code)
-                val body = resp.body?.string() ?: throw IllegalStateException("Pusta odpowiedź")
-                val data = HistoryData.parse(body)
-                prefs(context).edit().putString(KEY_HISTORY_JSON, body).apply()
-                data
-            }
-        } catch (e: Exception) {
+            val body = fetchNoCache(historyUrl(context))
+            val data = HistoryData.parse(body)
+            prefs(context).edit().putString(KEY_HISTORY_JSON, body).apply()
+            data
+        } catch (_: Exception) {
             cachedHistory(context)
         }
     }
@@ -99,7 +113,7 @@ object RadarRepository {
         val json = prefs(context).getString(KEY_CALENDAR_JSON, null) ?: return null
         return try {
             CalendarData.parse(json)
-        } catch (e: Exception) {
+        } catch (_: Exception) {
             null
         }
     }
@@ -109,58 +123,130 @@ object RadarRepository {
     fun refreshCalendar(context: Context): CalendarData? {
         if (!isConfigured(context)) return cachedCalendar(context)
         return try {
-            val url = calendarUrl(context)
-            val sep = if (url.contains("?")) "&" else "?"
-            val request = Request.Builder()
-                .url(url + sep + "t=" + System.currentTimeMillis())
-                .header("Cache-Control", "no-cache")
-                .header("User-Agent", "US100MarketRadar/1.2 (Android)")
-                .build()
-            client.newCall(request).execute().use { resp ->
-                if (!resp.isSuccessful) throw IllegalStateException("HTTP " + resp.code)
-                val body = resp.body?.string() ?: throw IllegalStateException("Pusta odpowiedź")
-                val data = CalendarData.parse(body)
-                prefs(context).edit().putString(KEY_CALENDAR_JSON, body).apply()
-                data
-            }
-        } catch (e: Exception) {
+            val body = fetchNoCache(calendarUrl(context))
+            val data = CalendarData.parse(body)
+            prefs(context).edit().putString(KEY_CALENDAR_JSON, body).apply()
+            data
+        } catch (_: Exception) {
             cachedCalendar(context)
         }
     }
 
     fun lastError(context: Context): String? = prefs(context).getString(KEY_ERROR, null)
 
-    /** Pobiera świeże dane. Przy błędzie zwraca ostatnie zapisane dane (jeśli są). */
-    fun refresh(context: Context): Result<RadarData> {
-        val url = getUrl(context)
-        if (!isConfigured(context)) {
-            val msg = "Ustaw adres radar.json w Ustawieniach aplikacji."
-            prefs(context).edit().putString(KEY_ERROR, msg).apply()
-            return cached(context)?.let { Result.success(it) } ?: Result.failure(IllegalStateException(msg))
+    /** Szybkie odświeżenie samej ceny i trendu 15m bezpośrednio z Yahoo Finance (co 30 s przy otwartej aplikacji). */
+    fun refreshLivePrice(context: Context): Result<RadarData> {
+        val liveRes = LiveMarketClient.fetch()
+        liveRes.onSuccess { snap ->
+            prefs(context).edit()
+                .putString(KEY_LIVE_MARKET_JSON, snap.toJson())
+                .remove(KEY_ERROR)
+                .apply()
         }
-        return try {
-            val sep = if (url.contains("?")) "&" else "?"
-            val request = Request.Builder()
-                .url(url + sep + "t=" + System.currentTimeMillis())
-                .header("Cache-Control", "no-cache")
-                .header("User-Agent", "US100MarketRadar/1.0 (Android)")
-                .build()
-            client.newCall(request).execute().use { resp ->
-                if (!resp.isSuccessful) throw IllegalStateException("Serwer odpowiedział kodem " + resp.code)
-                val body = resp.body?.string() ?: throw IllegalStateException("Pusta odpowiedź serwera")
-                val data = RadarData.parse(body)
+        val merged = cached(context)
+        return if (merged != null) Result.success(merged)
+        else Result.failure(liveRes.exceptionOrNull() ?: IllegalStateException("Brak danych NQ=F"))
+    }
+
+    /**
+     * Pełne odświeżenie: bezpośrednia cena i trend NQ=F + radar.json (z pominięciem cache GitHub Pages)
+     * + bezpośrednie nagłówki RSS, gdy radar.json jest starszy niż 10 minut.
+     */
+    fun refresh(context: Context): Result<RadarData> {
+        val liveRes = LiveMarketClient.fetch()
+        liveRes.onSuccess { snap ->
+            prefs(context).edit().putString(KEY_LIVE_MARKET_JSON, snap.toJson()).apply()
+        }
+
+        var serverErr: String? = null
+        val url = getUrl(context)
+        if (isConfigured(context)) {
+            try {
+                val body = fetchNewestRadarJson(url)
+                RadarData.parse(body) // walidacja JSON przed zapisem
                 prefs(context).edit()
                     .putString(KEY_JSON, body)
                     .putLong(KEY_FETCHED_AT, System.currentTimeMillis())
-                    .remove(KEY_ERROR)
                     .apply()
-                Result.success(data)
+            } catch (e: Exception) {
+                serverErr = "Nie udało się pobrać wiadomości: " + (e.message ?: e.javaClass.simpleName)
             }
-        } catch (e: Exception) {
-            val msg = "Nie udało się pobrać danych: " + (e.message ?: e.javaClass.simpleName)
-            prefs(context).edit().putString(KEY_ERROR, msg).apply()
-            val c = cached(context)
-            if (c != null) Result.success(c) else Result.failure(e)
+        } else {
+            serverErr = "Ustaw adres radar.json w Ustawieniach aplikacji."
+        }
+
+        // Gdy serwerowy radar.json ma >10 min opóźnienia, dociągnij najnowsze nagłówki RSS bezpośrednio na telefon.
+        try {
+            val now = Instant.now()
+            val json = prefs(context).getString(KEY_JSON, null)
+            val serverUpdated = json?.let { RadarData.parse(it).updatedAtIso }?.let { MarketSchedule.parseIsoInstant(it) }
+            val serverAgeMin = serverUpdated?.let { Duration.between(it, now).toMinutes() } ?: 999L
+            val lastDirectAt = prefs(context).getLong(KEY_DIRECT_NEWS_AT, 0L)
+            if (serverAgeMin >= 10L && System.currentTimeMillis() - lastDirectAt >= 90_000L) {
+                val fresh = DirectNewsClient.fetchNewerThan(serverUpdated, now, maxItems = 5)
+                prefs(context).edit()
+                    .putString(KEY_DIRECT_NEWS_JSON, DirectNewsClient.toJson(fresh))
+                    .putLong(KEY_DIRECT_NEWS_AT, System.currentTimeMillis())
+                    .apply()
+            } else if (serverAgeMin < 10L) {
+                prefs(context).edit().remove(KEY_DIRECT_NEWS_JSON).apply()
+            }
+        } catch (_: Exception) {
+        }
+
+        val errMsg = when {
+            liveRes.isFailure && serverErr != null -> serverErr
+            liveRes.isFailure -> "Brak połączenia z Yahoo Finance (pokazuję ostatnią cenę)"
+            serverErr != null -> serverErr
+            else -> null
+        }
+        if (errMsg != null) {
+            prefs(context).edit().putString(KEY_ERROR, errMsg).apply()
+        } else {
+            prefs(context).edit().remove(KEY_ERROR).apply()
+        }
+
+        val merged = cached(context)
+        return if (merged != null) Result.success(merged)
+        else Result.failure(liveRes.exceptionOrNull() ?: IllegalStateException(errMsg ?: "Brak danych"))
+    }
+
+    private fun fetchNewestRadarJson(configuredUrl: String): String {
+        if (configuredUrl.trim() != DEFAULT_URL) {
+            return fetchNoCache(configuredUrl)
+        }
+        // Dla domyślnego repo sprawdzamy raw.githubusercontent.com (bez opóźnienia publikacji Pages) oraz GitHub Pages.
+        var bestBody: String? = null
+        var bestInstant: Instant? = null
+        var lastEx: Exception? = null
+        for (candidate in listOf(DEFAULT_RAW_URL, configuredUrl)) {
+            try {
+                val body = fetchNoCache(candidate)
+                val parsed = RadarData.parse(body)
+                val ts = MarketSchedule.parseIsoInstant(parsed.updatedAtIso)
+                if (bestBody == null || (ts != null && (bestInstant == null || ts.isAfter(bestInstant)))) {
+                    bestBody = body
+                    bestInstant = ts
+                }
+            } catch (e: Exception) {
+                lastEx = e
+            }
+        }
+        return bestBody ?: throw (lastEx ?: IllegalStateException("Brak odpowiedzi serwera"))
+    }
+
+    private fun fetchNoCache(url: String): String {
+        val sep = if (url.contains("?")) "&" else "?"
+        val request = Request.Builder()
+            .url(url + sep + "t=" + System.currentTimeMillis())
+            .cacheControl(CacheControl.FORCE_NETWORK)
+            .header("Cache-Control", "no-cache, no-store")
+            .header("Pragma", "no-cache")
+            .header("User-Agent", "US100MarketRadar/1.5 (Android)")
+            .build()
+        client.newCall(request).execute().use { resp ->
+            if (!resp.isSuccessful) throw IllegalStateException("Serwer odpowiedział kodem " + resp.code)
+            return resp.body?.string() ?: throw IllegalStateException("Pusta odpowiedź serwera")
         }
     }
 }

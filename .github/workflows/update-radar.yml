@@ -3,9 +3,9 @@ name: Aktualizacja US100 Market Radar
 on:
   schedule:
     # Co 10 minut, poniedziałek-piątek (czas UTC). GitHub może czasem opóźnić start o kilka minut.
-    - cron: "*/10 * * * 1-5"
+    - cron: "*/5 * * * 1-5"
     # Niedziela wieczorem (otwarcie kontraktów CME o 18:00 czasu Nowy Jork)
-    - cron: "*/30 22-23 * * 0"
+    - cron: "*/5 22-23 * * 0"
   workflow_dispatch:
     inputs:
       dry_run:

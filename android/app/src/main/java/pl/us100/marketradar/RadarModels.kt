@@ -1,6 +1,7 @@
 package pl.us100.marketradar
 
 import org.json.JSONObject
+import java.time.Instant
 
 fun sentimentLabel(sentiment: String?, direction: String?): String {
     val s = (sentiment ?: "").uppercase().trim()
@@ -32,6 +33,7 @@ data class NewsItem(
 )
 
 data class RadarData(
+    val updatedAtIso: String,
     val updatedLabel: String,
     val updatedTimePl: String,
     val priceLabel: String,
@@ -40,6 +42,13 @@ data class RadarData(
     val changePct: Double,
     val marketOpen: Boolean,
     val status: String,
+    val priceStale: Boolean = false,
+    val newsStale: Boolean = false,
+    val isLivePrice: Boolean = false,
+    val lastTradeEpochSec: Long? = null,
+    val priceFreshnessPl: String = "",
+    val newsFreshnessPl: String = "",
+    val statusReasonPl: String = "",
     val trendStatus: String,
     val trendBasis: String,
     val trendDetail: String,
@@ -47,7 +56,91 @@ data class RadarData(
     val analysisPl: String,
     val aiSource: String,
 ) {
+    /** Łączy dane z radar.json z bezpośrednim notowaniem z telefonu oraz aktualnym zegarem CME. */
+    fun withLiveAndSchedule(
+        live: LiveMarketSnapshot?,
+        directNews: List<NewsItem> = emptyList(),
+        now: Instant = Instant.now(),
+    ): RadarData {
+        val serverPriceSec = lastTradeEpochSec
+        val useLive = live != null && (serverPriceSec == null || live.lastTradeEpochSec >= serverPriceSec)
+        val effectivePriceSec = if (useLive) live!!.lastTradeEpochSec else serverPriceSec
+        val priceInstant = effectivePriceSec?.let { Instant.ofEpochSecond(it) }
+            ?: MarketSchedule.parseIsoInstant(updatedAtIso)
+
+        val mStatus = MarketSchedule.evaluateStatus(now, priceInstant)
+        val priceFresh = MarketSchedule.formatPriceFreshnessPl(now, priceInstant, mStatus, useLive)
+        val newsInstant = MarketSchedule.parseIsoInstant(updatedAtIso)
+        val (newsFresh, isNewsStale) = MarketSchedule.formatNewsFreshnessPl(now, newsInstant, mStatus.open)
+
+        val mergedNews = if (directNews.isEmpty()) news else {
+            val existingUrls = news.map { DirectNewsClient.normalizeUrl(it.url) }.toHashSet()
+            val existingTitles = news.map { it.titlePl.lowercase().trim() }.toHashSet()
+            val extras = directNews.filter {
+                DirectNewsClient.normalizeUrl(it.url) !in existingUrls &&
+                    it.titlePl.lowercase().trim() !in existingTitles
+            }
+            (extras + news).take(20)
+        }
+
+        val effectivePricePl = if (useLive) live!!.pricePl() else pricePl
+        val effectiveChangePct = if (useLive) live!!.changePct else changePct
+        val effectiveChangePl = if (useLive) live!!.changePl(mStatus.open) else changePl
+        val effectiveTrendStatus = if (useLive) live!!.trendStatus else trendStatus
+        val effectiveTrendBasis = if (useLive) live!!.trendBasis else trendBasis
+        val effectiveTrendDetail = if (useLive) live!!.trendDetail else trendDetail
+        val effectiveTimePl = priceInstant?.let { MarketSchedule.formatShortPl(it, now) } ?: updatedTimePl
+        val compactFooter = if (mStatus.open && !mStatus.stale) {
+            "Cena " + effectiveTimePl + " · " + newsFresh
+        } else {
+            priceFresh + " · " + newsFresh
+        }
+
+        return copy(
+            updatedLabel = compactFooter,
+            updatedTimePl = effectiveTimePl,
+            pricePl = effectivePricePl,
+            changePl = effectiveChangePl,
+            changePct = effectiveChangePct,
+            marketOpen = mStatus.open,
+            status = mStatus.badgeApp,
+            priceStale = mStatus.stale,
+            newsStale = isNewsStale,
+            isLivePrice = useLive,
+            lastTradeEpochSec = effectivePriceSec,
+            priceFreshnessPl = priceFresh,
+            newsFreshnessPl = newsFresh,
+            statusReasonPl = mStatus.reasonPl,
+            trendStatus = effectiveTrendStatus,
+            trendBasis = effectiveTrendBasis,
+            trendDetail = effectiveTrendDetail,
+            news = mergedNews,
+        )
+    }
+
     companion object {
+        fun fromLiveOnly(live: LiveMarketSnapshot, directNews: List<NewsItem>, now: Instant = Instant.now()): RadarData {
+            val base = RadarData(
+                updatedAtIso = "",
+                updatedLabel = "",
+                updatedTimePl = "",
+                priceLabel = "US100 (NQ=F · nie XTB)",
+                pricePl = live.pricePl(),
+                changePl = live.changePl(true),
+                changePct = live.changePct,
+                marketOpen = true,
+                status = "NA ŻYWO",
+                lastTradeEpochSec = live.lastTradeEpochSec,
+                trendStatus = live.trendStatus,
+                trendBasis = live.trendBasis,
+                trendDetail = live.trendDetail,
+                news = directNews,
+                analysisPl = "",
+                aiSource = "",
+            )
+            return base.withLiveAndSchedule(live, emptyList(), now)
+        }
+
         fun parse(json: String): RadarData {
             val root = JSONObject(json)
             val m = root.optJSONObject("market") ?: JSONObject()
@@ -76,7 +169,9 @@ data class RadarData(
                 }
             }
             val open = m.optBoolean("market_open", false)
+            val tradeTs = m.optLong("last_trade_ts", 0L).takeIf { it > 0L }
             return RadarData(
+                updatedAtIso = root.optString("updated_at", ""),
                 updatedLabel = root.optString("updated_label", ""),
                 updatedTimePl = root.optString("updated_time_pl", ""),
                 priceLabel = m.optString("label", "US100 (NQ=F · nie XTB)"),
@@ -85,6 +180,7 @@ data class RadarData(
                 changePct = m.optDouble("change_pct", 0.0),
                 marketOpen = open,
                 status = m.optString("status", if (open) "NA ŻYWO" else "ZAMKNIĘTY"),
+                lastTradeEpochSec = tradeTs,
                 trendStatus = t.optString("status", "KONSOLIDACJA"),
                 trendBasis = t.optString("basis", "15m · EMA20/50 + RSI"),
                 trendDetail = t.optString("detail", ""),

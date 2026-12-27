@@ -54,6 +54,7 @@ import androidx.compose.ui.unit.sp
 import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.LifecycleEventObserver
 import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 
@@ -139,16 +140,20 @@ fun RadarScreen() {
     var urlText by remember { mutableStateOf(RadarRepository.getUrl(context)) }
     var tab by remember { mutableIntStateOf(0) }
     var dismissedVersion by remember { mutableIntStateOf(0) }
+    var isResumed by remember { mutableStateOf(true) }
 
     // Po powrocie do aplikacji (np. po usunięciu wiadomości na widżecie) odświeżamy listę ukrytych.
     val lifecycleOwner = LocalLifecycleOwner.current
     DisposableEffect(lifecycleOwner) {
         val obs = LifecycleEventObserver { _, e ->
             if (e == Lifecycle.Event.ON_RESUME) {
+                isResumed = true
                 notifEnabled = CalendarScheduler.notificationsEnabled(context)
                 localAlerts = CalendarScheduler.localAlertsEnabled(context)
                 dismissedVersion++
                 data = RadarRepository.cached(context)
+            } else if (e == Lifecycle.Event.ON_PAUSE) {
+                isResumed = false
             }
         }
         lifecycleOwner.lifecycle.addObserver(obs)
@@ -194,6 +199,24 @@ fun RadarScreen() {
         if (RadarRepository.isConfigured(context)) refresh()
     }
 
+    // Gdy aplikacja jest otwarta na ekranie: co 30 s bezpośrednia cena i trend NQ=F, co 3 min pełne odświeżenie.
+    LaunchedEffect(isResumed) {
+        if (!isResumed) return@LaunchedEffect
+        var tick = 0
+        while (true) {
+            delay(30_000L)
+            tick++
+            if (tick % 6 == 0) {
+                refresh()
+            } else if (!loading) {
+                val liveRes = withContext(Dispatchers.IO) { RadarRepository.refreshLivePrice(context) }
+                liveRes.onSuccess { data = it }
+                error = RadarRepository.lastError(context)
+                RadarWidgetUpdater.updateAll(context)
+            }
+        }
+    }
+
     val dismissed = remember(dismissedVersion) { DismissedNews.ids(context) }
 
     Box(modifier = Modifier.fillMaxSize().background(Bg)) {
@@ -220,6 +243,14 @@ fun RadarScreen() {
             if (tab == 0) {
                 item {
                     TopCards(data)
+                    if (data?.priceStale == true) {
+                        Spacer(Modifier.height(8.dp))
+                        Text(
+                            text = "Rynek jest otwarty, ale notowanie jest nieaktualne (" + (data?.priceFreshnessPl ?: "") + "). Stuknij ⟳ Odśwież.",
+                            color = Amber,
+                            fontSize = 12.sp
+                        )
+                    }
                     if (error != null) {
                         Spacer(Modifier.height(10.dp))
                         Text(text = error ?: "", color = Amber, fontSize = 12.sp)
@@ -286,11 +317,20 @@ fun RadarScreen() {
                         horizontalArrangement = Arrangement.SpaceBetween,
                         verticalAlignment = Alignment.CenterVertically
                     ) {
-                        Text(
-                            text = data?.updatedLabel ?: "",
-                            color = TextMuted,
-                            fontSize = 12.sp
-                        )
+                        Column(modifier = Modifier.weight(1f)) {
+                            Text(
+                                text = data?.priceFreshnessPl?.ifBlank { data?.updatedLabel ?: "" } ?: "",
+                                color = if (data?.priceStale == true) Amber else TextMuted,
+                                fontSize = 12.sp
+                            )
+                            if (!data?.newsFreshnessPl.isNullOrBlank()) {
+                                Text(
+                                    text = data?.newsFreshnessPl ?: "",
+                                    color = if (data?.newsStale == true) Amber else TextMuted,
+                                    fontSize = 11.sp
+                                )
+                            }
+                        }
                         Text(
                             text = if (loading) "Odświeżanie…" else "⟳ Odśwież",
                             color = TextSoft,
@@ -632,15 +672,26 @@ private fun HeaderBar(data: RadarData?, loading: Boolean, onRefresh: () -> Unit,
             )
         }
         val open = data?.marketOpen == true
+        val stale = data?.priceStale == true
+        val badgeBg = when {
+            open && stale -> Amber.copy(alpha = 0.18f)
+            open -> Green.copy(alpha = 0.15f)
+            else -> Color(0xFF9CA3AF).copy(alpha = 0.15f)
+        }
+        val badgeFg = when {
+            open && stale -> Amber
+            open -> Green
+            else -> TextMuted
+        }
         Box(
             modifier = Modifier
                 .clip(RoundedCornerShape(50))
-                .background(if (open) Green.copy(alpha = 0.15f) else Color(0xFF9CA3AF).copy(alpha = 0.15f))
+                .background(badgeBg)
                 .padding(horizontal = 10.dp, vertical = 5.dp)
         ) {
             Text(
                 text = data?.status ?: "—",
-                color = if (open) Green else TextMuted,
+                color = badgeFg,
                 fontSize = 12.sp,
                 fontWeight = FontWeight.Bold,
                 maxLines = 1
@@ -714,8 +765,8 @@ private fun TopCards(data: RadarData?) {
                 .padding(14.dp)
         ) {
             Text(
-                text = "TENDENCJA",
-                color = TextMuted,
+                text = if (data?.priceStale == true) "TENDENCJA · STARA" else "TENDENCJA",
+                color = if (data?.priceStale == true) Amber else TextMuted,
                 fontSize = 12.sp,
                 fontWeight = FontWeight.SemiBold,
                 maxLines = 1
@@ -851,7 +902,14 @@ private fun AnalysisCard(data: RadarData?) {
             .border(1.dp, Border, RoundedCornerShape(16.dp))
             .padding(14.dp)
     ) {
-        Text(text = "ANALIZA AI", color = Color(0xFFD1D5DB), fontSize = 13.sp, fontWeight = FontWeight.Bold, letterSpacing = 0.8.sp)
+        val staleAi = data?.newsStale == true
+        Text(
+            text = if (staleAi) "ANALIZA AI · NIEAKTUALNA (" + (data?.newsFreshnessPl ?: "") + ")" else "ANALIZA AI",
+            color = if (staleAi) Amber else Color(0xFFD1D5DB),
+            fontSize = 13.sp,
+            fontWeight = FontWeight.Bold,
+            letterSpacing = 0.8.sp
+        )
         Spacer(Modifier.height(8.dp))
         Text(
             text = data?.analysisPl?.ifBlank { "Analiza pojawi się po pierwszym pobraniu danych." } ?: "Analiza pojawi się po pierwszym pobraniu danych.",
