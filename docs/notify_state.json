@@ -1,7 +1,13 @@
 {
   "summary_sent": {},
   "reminders_sent": {},
-  "summary_sched": {},
+  "summary_sched": {
+    "2026-12-28": {
+      "seq": "us100s20261228",
+      "deliver_at": "2026-12-28T14:15:00+00:00",
+      "updated_at": "2026-12-27T22:32:36+00:00"
+    }
+  },
   "reminders_sched": {
     "e2072f8c7582": {
       "seq": "us100re2072f8c7582",
