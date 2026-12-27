@@ -56,18 +56,24 @@ jobs:
           else
             git commit -m "Aktualizacja US100 Market Radar [skip ci]"
             for i in 1 2 3 4 5; do
-              if git pull --rebase --autostash origin "${GITHUB_REF_NAME}"; then
-                if git push; then exit 0; fi
+              if git pull --rebase origin "${GITHUB_REF_NAME}"; then
+                if python -m json.tool docs/radar.json >/dev/null && git push; then exit 0; fi
               else
-                # konflikt stanu powiadomień: scal wpisy z obu wersji, żeby nie zgubić zaplanowanych alertów
+                # konflikt stanu powiadomień: scal wpisy; pozostałe pliki docs/ bierzemy w nowszej lokalnej wersji
                 if git diff --name-only --diff-filter=U | grep -qx "docs/notify_state.json"; then
                   git show :2:docs/notify_state.json > /tmp/ns_upstream.json || echo '{}' > /tmp/ns_upstream.json
                   git show :3:docs/notify_state.json > /tmp/ns_local.json || echo '{}' > /tmp/ns_local.json
                   python backend/timed_alerts.py --merge-state /tmp/ns_upstream.json /tmp/ns_local.json docs/notify_state.json
                   git add docs/notify_state.json
-                  if GIT_EDITOR=true git rebase --continue; then
-                    if git push; then exit 0; fi
+                fi
+                for f in docs/radar.json docs/history.json docs/seen_ids.json docs/index.html docs/calendar.json; do
+                  if git diff --name-only --diff-filter=U | grep -qx "$f"; then
+                    git checkout --theirs "$f"
+                    git add "$f"
                   fi
+                done
+                if GIT_EDITOR=true git rebase --continue; then
+                  if python -m json.tool docs/radar.json >/dev/null && git push; then exit 0; fi
                 fi
                 git rebase --abort || true
               fi
