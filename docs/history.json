@@ -1,5 +1,6 @@
 {
   "schema": 1,
+<<<<<<< Updated upstream
   "updated_at": "2026-12-28T00:29:09+01:00",
   "updated_label": "Historia zaktualizowana: 28.12.2026 00:29 (czas PL)",
   "retention_days": 30,
@@ -42,19 +43,37 @@
       "summary_pl": "Informacja makroekonomiczna (Google News Fed / Hindustan Times), która może wpłynąć na nastroje na Nasdaq 100.",
       "category": "MAKRO",
       "impact": 3,
+=======
+  "updated_at": "2026-12-28T00:31:30+01:00",
+  "updated_label": "Historia zaktualizowana: 28.12.2026 00:31 (czas PL)",
+  "retention_days": 30,
+  "last_headline_ai_at": "2026-12-27T23:31:30+00:00",
+  "items": [
+    {
+      "id": "8dbf500897a288e3",
+      "title_pl": "Trump nazywa Fed największym wrogiem kraju",
+      "title_original": "Trump calls Federal Reserve nation’s ‘most dangerous enemy’; renews demand for lowest interest | Hindustan Times",
+      "summary_pl": "Krytyka banku centralnego przez Trumpa i żądanie niskich stóp zwiększa presję polityczną.",
+      "category": "MAKRO",
+      "impact": 4,
+>>>>>>> Stashed changes
       "direction": "NEUTRALNY",
       "sentiment_pl": "NEUTRALNA",
       "published_at": "2026-12-27T23:41+01:00",
       "datetime_pl": "27.12.2026 23:41",
       "source": "Google News Fed / Hindustan Times",
       "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQanBpTmZXTU80YTAxRkh3UUdvTlZOcmdwSTBMU3VfZXk2S0Mtdm5NaVAzWVhuRlhrSlVRZ0RXMWVqUWN4UFlURm1DSWtpbTVFTnA2YVZITk1TeldYaHRlalFDTFRpWThuNm5nNjE2UFdnc09OM2d3Yko4S2NlOEVIV2hFSVhOanFRdVdaV0N1ZDl0WHMwXzhTNUNSVHVFZm1pckhBWUc4eDBobXVhbU1hcFVwNzlfS3o5SklncVVuaG9tUEpITndEVmRuQUVSZXFaUGdXbUNubGpNUE9YbjdzS1dYY0pYclJLeVlRYVJGd1JpX0ZK0gH6AUFVX3lxTE53WGdzbC1maURsYkNncWZ2MWRCOEl3UWloSmRoQTZWS01aWHZ4Ykx5VmRjc1BEWjh2aHR6cEpfZVFZX0ZjR2RXNjA3ZXNwYVBCa0k3S2FOYWw3SUVoSWRhdTFHclozM3JIV2JoVjZpcnpiaThFYl9wV3lRZWp6ZVI3WjRubnNSak9HQXQxai1tNjVNNWRUd1ZyMUxQMXFEbVBSNE1sZ2hjM3lPMm41bVJORTJNY0NRYTRVTTZDTnRZLVM2aEI0Ni0wTEdfWGVkZ20yaTBxejVrU2IxV3Fza2xSZzNHcGo0VVRpVHVVQ3JDT04tQ0JNRmZfQVE?oc=5",
+<<<<<<< Updated upstream
       "ai": "fallback"
+=======
+      "ai": "gemini"
+>>>>>>> Stashed changes
     },
     {
       "id": "c79f30780fa84983",
-      "title_pl": "Dwa kluczowe tematy na giełdzie w nadchodzącym tygodniu",
+      "title_pl": "Protokół z posiedzenia Fedu głównym wydarzeniem tygodnia",
       "title_original": "2 big things we're watching in the stock market in the week ahead",
-      "summary_pl": "Oczekiwanie na protokół z posiedzenia Rezerwy Federalnej skupia uwagę inwestorów makro.",
+      "summary_pl": "Publikacja minutes Fedu przyniesie wskazówki co do przyszłej ścieżki stóp procentowych.",
       "category": "MAKRO",
       "impact": 5,
       "direction": "NEUTRALNY",
@@ -67,6 +86,7 @@
     },
     {
       "id": "9e5b0ebafbdad8b1",
+<<<<<<< Updated upstream
       "title_pl": "Google wprowadza zabezpieczenia Gemini, ponieważ szyfrowanie AI grozi wstrząsem na Wall Street",
       "title_original": "Google rolls out Gemini safeguards as AI encryption fears rattle Wall Street",
       "summary_pl": "Wiadomość rynkowa (Investing.com Stocks) dotycząca spółek lub nastrojów na giełdzie USA.",
@@ -101,9 +121,46 @@
       "title_original": "Trump says he won’t sign China chip bill but will let it become law",
       "summary_pl": "Brak bezpośredniego weta stabilizuje otoczenie prawne dla krajowych producentów półprzewodników.",
       "category": "MAKRO",
+=======
+      "title_pl": "Google wprowadza zabezpieczenia Gemini, podczas gdy obawy przed szyfrowaniem AI niepokoją Wall Street",
+      "title_original": "Google rolls out Gemini safeguards as AI encryption fears rattle Wall Street",
+      "summary_pl": "Nowe funkcje AI od Google adresują obawy rynkowe związane z bezpieczeństwem danych.",
+      "category": "RYNEK",
+>>>>>>> Stashed changes
       "impact": 3,
       "direction": "NEUTRALNY",
       "sentiment_pl": "NEUTRALNA",
+      "published_at": "2026-12-27T23:30+01:00",
+      "datetime_pl": "27.12.2026 23:30",
+      "source": "Investing.com Stocks",
+      "url": "https://www.investing.com/news/stock-market-news/google-rolls-out-gemini-safeguards-as-ai-encryption-fears-rattle-wall-street-5104216",
+      "ai": "gemini",
+      "translated_by": "gemini"
+    },
+    {
+      "id": "ba9cef8b9e258bf9",
+      "title_pl": "Trump ostrzega przed inwazją Chin na Tajwan",
+      "title_original": "Trump Warns Chinese Invasion of Taiwan ‘Inevitable’ After Congress Passes Chip Bill",
+      "summary_pl": "Napięcia geopolityczne wokół Tajwanu stanowią długoterminowe ryzyko dla łańcuchów dostaw chipów.",
+      "category": "MAKRO",
+      "impact": 3,
+      "direction": "SPADKOWY",
+      "sentiment_pl": "NIEKORZYSTNA",
+      "published_at": "2026-12-27T23:25+01:00",
+      "datetime_pl": "27.12.2026 23:25",
+      "source": "Google News Nasdaq / WSJ",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOREJRNHRtRFUtZlJPOUI0YUxTTzFaU1RuRkgxQTMzVUhQRlI3MjJZXzAxY2xQVDNtOUFWalZWOWdVR2NrQm5zbmhWeW5fNjZGLThHYWpUd29CVWFMUFNsS21hSUVhNmQ3cW1SNUE4S01ValcyZzhNWUdqZWxTamZYUnJtWGFQMUtRblFCOXJWcXJuV1ZZNlZ4cFdXVEwwV2NsTTRqSGVyOEZYTU1ZWk1VZ2x4UloyOVJ4MFU4dVpqVQ?oc=5",
+      "ai": "gemini"
+    },
+    {
+      "id": "a1375aa45bf502e6",
+      "title_pl": "Trump pozwoli na wejście w życie ustawy o chipach dla Chin",
+      "title_original": "Trump says he won’t sign China chip bill but will let it become law",
+      "summary_pl": "Brak weta prezydenta wobec restrykcji eksportowych rzuca cień na spółki półprzewodnikowe.",
+      "category": "MAKRO",
+      "impact": 4,
+      "direction": "SPADKOWY",
+      "sentiment_pl": "NIEKORZYSTNA",
       "published_at": "2026-12-27T23:16+01:00",
       "datetime_pl": "27.12.2026 23:16",
       "source": "Investing.com Stocks",
@@ -246,12 +303,27 @@
       "ai": "gemini"
     },
     {
+      "id": "784789bca6e96bd6",
+      "title_pl": "Bernstein: Rynek procesorów serwerowych wzrośnie do 2030 roku",
+      "title_original": "Bernstein Sees Server CPUs Hitting $223 Billion by 2030, 3.5x 2026. That’s Great News for AMD and Arm",
+      "summary_pl": "Prognozy silnego wzrostu rynku CPU napędzają optymizm wokół AMD oraz Arm.",
+      "category": "RYNEK",
+      "impact": 3,
+      "direction": "WZROSTOWY",
+      "sentiment_pl": "KORZYSTNA",
+      "published_at": "2026-12-27T20:01+01:00",
+      "datetime_pl": "27.12.2026 20:01",
+      "source": "Yahoo Finance NVDA",
+      "url": "https://www.tikr.com/blog/bernstein-sees-server-cpus-hitting-223-billion-by-2030-3-5x-2026-thats-great-news-for-amd-and-arm?ref=yahoofinance&tlnk=yf-261227-hf54cv4x&.tsrc=rss",
+      "ai": "gemini"
+    },
+    {
       "id": "ed159722505f8231",
-      "title_pl": "Rozejm handlowy USA-Chiny przedłużony do lipca 2027 roku przy podwyższonej inflacji",
+      "title_pl": "Rozejm handlowy USA-Chiny przedłużony do lipca 2027",
       "title_original": "U.S.-China Trade Truce Extended to July 2027 as Inflation Stays Elevated",
-      "summary_pl": "Utrzymanie stabilności w relacjach handlowych łagodzi obawy o zakłócenia w łańcuchach dostaw.",
+      "summary_pl": "Przedłużenie rozejmu handlowego łagodzi obawy o eskalację cłową w relacjach z Chinami.",
       "category": "MAKRO",
-      "impact": 4,
+      "impact": 3,
       "direction": "WZROSTOWY",
       "sentiment_pl": "KORZYSTNA",
       "published_at": "2026-12-27T20:00+01:00",
@@ -276,6 +348,7 @@
       "ai": "gemini"
     },
     {
+<<<<<<< Updated upstream
       "id": "c60ebfad3133acb1",
       "title_pl": "Pięć podwyżek stóp procentowych, sztuczna inteligencja i kryzys paliwowy: jaki to był rok gospodarczy - ABC News & Headlines – Australian Broadcasting Corporation",
       "title_original": "Five rate hikes, AI and a fuel supply crisis: the economic year that was - ABC News & Headlines – Australian Broadcasting Corporation",
@@ -289,6 +362,21 @@
       "source": "Google News Fed",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYXJ1UEhkX2dVd3cweEtEWDNwd2pwUXVfWkpSNHhrWkRxclQ0U2ZBeFRPZFBjMkJObkMya0hONTJGQXRiUDdxMG12TjY2bmY3UDVlRmxYYWdoZHI5VmRFdFhNNzlOMVBsQnR1N19haEdKRUhDeFRGeGlraFZ5MHlwbEhlVllHUGprMHctZzJpN3pzTTZuRWxOTFIyMnMxUnFBRHZ3TlR6azFteVRxVVYwd0RhMA?oc=5",
       "ai": "fallback"
+=======
+      "id": "617fecb50254552b",
+      "title_pl": "Akcje w górę po przedłużeniu rozejmu USA-Chiny",
+      "title_original": "Stocks Rise After U.S., China Extend Trade Truce",
+      "summary_pl": "Stabilizacja w relacjach handlowych wspiera chwilowe odbicie na głównych giełdach.",
+      "category": "RYNEK",
+      "impact": 3,
+      "direction": "WZROSTOWY",
+      "sentiment_pl": "KORZYSTNA",
+      "published_at": "2026-12-27T19:20+01:00",
+      "datetime_pl": "27.12.2026 19:20",
+      "source": "Google News Nasdaq / WSJ",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNb1hweEVvbFZLOXE2TjBPbTlzV0dmanlDVUx6enROdzBGUUdsZWF1SnhkRHVvMmpGS2pWb1V1aW1zNnVlbXJLXzBJNjREWXF5MzBEQ1dld0pGNXdmY1JiU29ia2tULTBGNGV1QmpST0ZhazM4enJmTlJPSFljWUhpN0x1bFNPRDFORkY1dXBGN2dldXEydzFuLWhCbXFJT2FHTU5ncEhiUQ?oc=5",
+      "ai": "gemini"
+>>>>>>> Stashed changes
     },
     {
       "id": "c3ff6877e48a9258",
@@ -367,9 +455,9 @@
     },
     {
       "id": "df7af99f17344392",
-      "title_pl": "Wall Street prognozuje kapitalizację Nvidii na 5,1 bln USD do końca 2027 roku",
+      "title_pl": "Wall Street: Nvidia warta 5,1 bln USD do końca 2027",
       "title_original": "Wall Street Says Nvidia Will Be Worth $5.1 Trillion by the End of 2027. Here’s Why That Prediction Could Be Too Low.",
-      "summary_pl": "Optymistyczne prognozy dla giganta technologicznego wspierają wycenę całego indeksu Nasdaq 100.",
+      "summary_pl": "Długoterminowy optymizm wokół Nvidii wspiera sentyment do całego sektora półprzewodników.",
       "category": "RYNEK",
       "impact": 4,
       "direction": "WZROSTOWY",
@@ -1563,6 +1651,7 @@
     {
       "date": "2026-12-27",
       "date_pl": "niedziela, 27.12.2026",
+<<<<<<< Updated upstream
       "headline_pl": "Rajd na Wall Street po przedłużeniu rozejmu handlowego USA-Chiny; Następny cykl zysków Apple może zaskoczyć Wall Street (AAPL)",
       "headline_source": "fallback",
       "items_sig": "9eb2aa03305d",
@@ -1589,19 +1678,36 @@
           "summary_pl": "Informacja makroekonomiczna (Google News Fed / Hindustan Times), która może wpłynąć na nastroje na Nasdaq 100.",
           "category": "MAKRO",
           "impact": 3,
+=======
+      "headline_pl": "Rajd na Wall Street po przedłużeniu rozejmu handlowego USA-Chiny i protokół Fedu w centrum uwagi",
+      "headline_source": "gemini",
+      "items_sig": "935eb814d900",
+      "items": [
+        {
+          "id": "8dbf500897a288e3",
+          "title_pl": "Trump nazywa Fed największym wrogiem kraju",
+          "title_original": "Trump calls Federal Reserve nation’s ‘most dangerous enemy’; renews demand for lowest interest | Hindustan Times",
+          "summary_pl": "Krytyka banku centralnego przez Trumpa i żądanie niskich stóp zwiększa presję polityczną.",
+          "category": "MAKRO",
+          "impact": 4,
+>>>>>>> Stashed changes
           "direction": "NEUTRALNY",
           "sentiment_pl": "NEUTRALNA",
           "published_at": "2026-12-27T23:41+01:00",
           "datetime_pl": "27.12.2026 23:41",
           "source": "Google News Fed / Hindustan Times",
           "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQanBpTmZXTU80YTAxRkh3UUdvTlZOcmdwSTBMU3VfZXk2S0Mtdm5NaVAzWVhuRlhrSlVRZ0RXMWVqUWN4UFlURm1DSWtpbTVFTnA2YVZITk1TeldYaHRlalFDTFRpWThuNm5nNjE2UFdnc09OM2d3Yko4S2NlOEVIV2hFSVhOanFRdVdaV0N1ZDl0WHMwXzhTNUNSVHVFZm1pckhBWUc4eDBobXVhbU1hcFVwNzlfS3o5SklncVVuaG9tUEpITndEVmRuQUVSZXFaUGdXbUNubGpNUE9YbjdzS1dYY0pYclJLeVlRYVJGd1JpX0ZK0gH6AUFVX3lxTE53WGdzbC1maURsYkNncWZ2MWRCOEl3UWloSmRoQTZWS01aWHZ4Ykx5VmRjc1BEWjh2aHR6cEpfZVFZX0ZjR2RXNjA3ZXNwYVBCa0k3S2FOYWw3SUVoSWRhdTFHclozM3JIV2JoVjZpcnpiaThFYl9wV3lRZWp6ZVI3WjRubnNSak9HQXQxai1tNjVNNWRUd1ZyMUxQMXFEbVBSNE1sZ2hjM3lPMm41bVJORTJNY0NRYTRVTTZDTnRZLVM2aEI0Ni0wTEdfWGVkZ20yaTBxejVrU2IxV3Fza2xSZzNHcGo0VVRpVHVVQ3JDT04tQ0JNRmZfQVE?oc=5",
+<<<<<<< Updated upstream
           "ai": "fallback"
+=======
+          "ai": "gemini"
+>>>>>>> Stashed changes
         },
         {
           "id": "c79f30780fa84983",
-          "title_pl": "Dwa kluczowe tematy na giełdzie w nadchodzącym tygodniu",
+          "title_pl": "Protokół z posiedzenia Fedu głównym wydarzeniem tygodnia",
           "title_original": "2 big things we're watching in the stock market in the week ahead",
-          "summary_pl": "Oczekiwanie na protokół z posiedzenia Rezerwy Federalnej skupia uwagę inwestorów makro.",
+          "summary_pl": "Publikacja minutes Fedu przyniesie wskazówki co do przyszłej ścieżki stóp procentowych.",
           "category": "MAKRO",
           "impact": 5,
           "direction": "NEUTRALNY",
@@ -1614,6 +1720,7 @@
         },
         {
           "id": "9e5b0ebafbdad8b1",
+<<<<<<< Updated upstream
           "title_pl": "Google wprowadza zabezpieczenia Gemini, ponieważ szyfrowanie AI grozi wstrząsem na Wall Street",
           "title_original": "Google rolls out Gemini safeguards as AI encryption fears rattle Wall Street",
           "summary_pl": "Wiadomość rynkowa (Investing.com Stocks) dotycząca spółek lub nastrojów na giełdzie USA.",
@@ -1648,9 +1755,46 @@
           "title_original": "Trump says he won’t sign China chip bill but will let it become law",
           "summary_pl": "Brak bezpośredniego weta stabilizuje otoczenie prawne dla krajowych producentów półprzewodników.",
           "category": "MAKRO",
+=======
+          "title_pl": "Google wprowadza zabezpieczenia Gemini, podczas gdy obawy przed szyfrowaniem AI niepokoją Wall Street",
+          "title_original": "Google rolls out Gemini safeguards as AI encryption fears rattle Wall Street",
+          "summary_pl": "Nowe funkcje AI od Google adresują obawy rynkowe związane z bezpieczeństwem danych.",
+          "category": "RYNEK",
+>>>>>>> Stashed changes
           "impact": 3,
           "direction": "NEUTRALNY",
           "sentiment_pl": "NEUTRALNA",
+          "published_at": "2026-12-27T23:30+01:00",
+          "datetime_pl": "27.12.2026 23:30",
+          "source": "Investing.com Stocks",
+          "url": "https://www.investing.com/news/stock-market-news/google-rolls-out-gemini-safeguards-as-ai-encryption-fears-rattle-wall-street-5104216",
+          "ai": "gemini",
+          "translated_by": "gemini"
+        },
+        {
+          "id": "ba9cef8b9e258bf9",
+          "title_pl": "Trump ostrzega przed inwazją Chin na Tajwan",
+          "title_original": "Trump Warns Chinese Invasion of Taiwan ‘Inevitable’ After Congress Passes Chip Bill",
+          "summary_pl": "Napięcia geopolityczne wokół Tajwanu stanowią długoterminowe ryzyko dla łańcuchów dostaw chipów.",
+          "category": "MAKRO",
+          "impact": 3,
+          "direction": "SPADKOWY",
+          "sentiment_pl": "NIEKORZYSTNA",
+          "published_at": "2026-12-27T23:25+01:00",
+          "datetime_pl": "27.12.2026 23:25",
+          "source": "Google News Nasdaq / WSJ",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOREJRNHRtRFUtZlJPOUI0YUxTTzFaU1RuRkgxQTMzVUhQRlI3MjJZXzAxY2xQVDNtOUFWalZWOWdVR2NrQm5zbmhWeW5fNjZGLThHYWpUd29CVWFMUFNsS21hSUVhNmQ3cW1SNUE4S01ValcyZzhNWUdqZWxTamZYUnJtWGFQMUtRblFCOXJWcXJuV1ZZNlZ4cFdXVEwwV2NsTTRqSGVyOEZYTU1ZWk1VZ2x4UloyOVJ4MFU4dVpqVQ?oc=5",
+          "ai": "gemini"
+        },
+        {
+          "id": "a1375aa45bf502e6",
+          "title_pl": "Trump pozwoli na wejście w życie ustawy o chipach dla Chin",
+          "title_original": "Trump says he won’t sign China chip bill but will let it become law",
+          "summary_pl": "Brak weta prezydenta wobec restrykcji eksportowych rzuca cień na spółki półprzewodnikowe.",
+          "category": "MAKRO",
+          "impact": 4,
+          "direction": "SPADKOWY",
+          "sentiment_pl": "NIEKORZYSTNA",
           "published_at": "2026-12-27T23:16+01:00",
           "datetime_pl": "27.12.2026 23:16",
           "source": "Investing.com Stocks",
@@ -1793,12 +1937,27 @@
           "ai": "gemini"
         },
         {
+          "id": "784789bca6e96bd6",
+          "title_pl": "Bernstein: Rynek procesorów serwerowych wzrośnie do 2030 roku",
+          "title_original": "Bernstein Sees Server CPUs Hitting $223 Billion by 2030, 3.5x 2026. That’s Great News for AMD and Arm",
+          "summary_pl": "Prognozy silnego wzrostu rynku CPU napędzają optymizm wokół AMD oraz Arm.",
+          "category": "RYNEK",
+          "impact": 3,
+          "direction": "WZROSTOWY",
+          "sentiment_pl": "KORZYSTNA",
+          "published_at": "2026-12-27T20:01+01:00",
+          "datetime_pl": "27.12.2026 20:01",
+          "source": "Yahoo Finance NVDA",
+          "url": "https://www.tikr.com/blog/bernstein-sees-server-cpus-hitting-223-billion-by-2030-3-5x-2026-thats-great-news-for-amd-and-arm?ref=yahoofinance&tlnk=yf-261227-hf54cv4x&.tsrc=rss",
+          "ai": "gemini"
+        },
+        {
           "id": "ed159722505f8231",
-          "title_pl": "Rozejm handlowy USA-Chiny przedłużony do lipca 2027 roku przy podwyższonej inflacji",
+          "title_pl": "Rozejm handlowy USA-Chiny przedłużony do lipca 2027",
           "title_original": "U.S.-China Trade Truce Extended to July 2027 as Inflation Stays Elevated",
-          "summary_pl": "Utrzymanie stabilności w relacjach handlowych łagodzi obawy o zakłócenia w łańcuchach dostaw.",
+          "summary_pl": "Przedłużenie rozejmu handlowego łagodzi obawy o eskalację cłową w relacjach z Chinami.",
           "category": "MAKRO",
-          "impact": 4,
+          "impact": 3,
           "direction": "WZROSTOWY",
           "sentiment_pl": "KORZYSTNA",
           "published_at": "2026-12-27T20:00+01:00",
@@ -1823,6 +1982,7 @@
           "ai": "gemini"
         },
         {
+<<<<<<< Updated upstream
           "id": "c60ebfad3133acb1",
           "title_pl": "Pięć podwyżek stóp procentowych, sztuczna inteligencja i kryzys paliwowy: jaki to był rok gospodarczy - ABC News & Headlines – Australian Broadcasting Corporation",
           "title_original": "Five rate hikes, AI and a fuel supply crisis: the economic year that was - ABC News & Headlines – Australian Broadcasting Corporation",
@@ -1836,6 +1996,21 @@
           "source": "Google News Fed",
           "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYXJ1UEhkX2dVd3cweEtEWDNwd2pwUXVfWkpSNHhrWkRxclQ0U2ZBeFRPZFBjMkJObkMya0hONTJGQXRiUDdxMG12TjY2bmY3UDVlRmxYYWdoZHI5VmRFdFhNNzlOMVBsQnR1N19haEdKRUhDeFRGeGlraFZ5MHlwbEhlVllHUGprMHctZzJpN3pzTTZuRWxOTFIyMnMxUnFBRHZ3TlR6azFteVRxVVYwd0RhMA?oc=5",
           "ai": "fallback"
+=======
+          "id": "617fecb50254552b",
+          "title_pl": "Akcje w górę po przedłużeniu rozejmu USA-Chiny",
+          "title_original": "Stocks Rise After U.S., China Extend Trade Truce",
+          "summary_pl": "Stabilizacja w relacjach handlowych wspiera chwilowe odbicie na głównych giełdach.",
+          "category": "RYNEK",
+          "impact": 3,
+          "direction": "WZROSTOWY",
+          "sentiment_pl": "KORZYSTNA",
+          "published_at": "2026-12-27T19:20+01:00",
+          "datetime_pl": "27.12.2026 19:20",
+          "source": "Google News Nasdaq / WSJ",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNb1hweEVvbFZLOXE2TjBPbTlzV0dmanlDVUx6enROdzBGUUdsZWF1SnhkRHVvMmpGS2pWb1V1aW1zNnVlbXJLXzBJNjREWXF5MzBEQ1dld0pGNXdmY1JiU29ia2tULTBGNGV1QmpST0ZhazM4enJmTlJPSFljWUhpN0x1bFNPRDFORkY1dXBGN2dldXEydzFuLWhCbXFJT2FHTU5ncEhiUQ?oc=5",
+          "ai": "gemini"
+>>>>>>> Stashed changes
         },
         {
           "id": "c3ff6877e48a9258",
@@ -1914,9 +2089,9 @@
         },
         {
           "id": "df7af99f17344392",
-          "title_pl": "Wall Street prognozuje kapitalizację Nvidii na 5,1 bln USD do końca 2027 roku",
+          "title_pl": "Wall Street: Nvidia warta 5,1 bln USD do końca 2027",
           "title_original": "Wall Street Says Nvidia Will Be Worth $5.1 Trillion by the End of 2027. Here’s Why That Prediction Could Be Too Low.",
-          "summary_pl": "Optymistyczne prognozy dla giganta technologicznego wspierają wycenę całego indeksu Nasdaq 100.",
+          "summary_pl": "Długoterminowy optymizm wokół Nvidii wspiera sentyment do całego sektora półprzewodników.",
           "category": "RYNEK",
           "impact": 4,
           "direction": "WZROSTOWY",

@@ -1,5 +1,6 @@
 {
   "schema": 1,
+<<<<<<< Updated upstream
   "updated_at": "2026-12-28T00:29:09+01:00",
   "updated_time_pl": "00:29",
   "updated_label": "Aktualizacja: 00:29 (czas PL)",
@@ -14,12 +15,31 @@
     "market_open": true,
     "status": "NA ŻYWO",
     "last_trade_pl": "28.12.2026 00:19",
+=======
+  "updated_at": "2026-12-28T00:31:30+01:00",
+  "updated_time_pl": "00:31",
+  "updated_label": "Aktualizacja: 00:31 (czas PL)",
+  "market": {
+    "symbol": "NQ=F",
+    "label": "US100 (NQ=F · nie XTB)",
+    "price": 28147.25,
+    "price_pl": "28 147,2",
+    "prev_close": 28272.5,
+    "change_pct": -0.443,
+    "change_pl": "-0,44% · dzisiaj",
+    "market_open": true,
+    "data_stale": false,
+    "status": "NA ŻYWO",
+    "last_trade_pl": "28.12.2026 00:21",
+    "last_trade_ts": 1798413689,
+>>>>>>> Stashed changes
     "day_high": 28277.0,
     "day_low": 28120.75,
     "data_ok": true,
     "note": "Cena kontraktu futures NQ=F z Yahoo Finance – może różnić się od ceny US100 na XTB."
   },
   "trend": {
+<<<<<<< Updated upstream
     "status": "KONSOLIDACJA",
     "basis": "15m · EMA20/50 + RSI",
     "detail": "EMA20 > EMA50 · RSI 40",
@@ -31,10 +51,25 @@
     "ema20_slope_1h": -25.49,
     "close_15m": 28156.25,
     "strength": 71,
+=======
+    "status": "SPADKOWY",
+    "basis": "15m · EMA5/20/50 + RSI",
+    "detail": "Cena < EMA20 · RSI 38 (tło: EMA20 > EMA50)",
+    "ema5": 28214.15,
+    "ema20": 28255.41,
+    "ema50": 28184.59,
+    "rsi14": 38.4,
+    "atr14": 56.91,
+    "ema_gap_atr": 1.245,
+    "ema20_slope_1h": -26.35,
+    "close_15m": 28147.25,
+    "strength": 69,
+>>>>>>> Stashed changes
     "interval": "15m"
   },
   "news": [
     {
+<<<<<<< Updated upstream
       "id": "c60ebfad3133acb1",
       "source": "Google News Fed",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYXJ1UEhkX2dVd3cweEtEWDNwd2pwUXVfWkpSNHhrWkRxclQ0U2ZBeFRPZFBjMkJObkMya0hONTJGQXRiUDdxMG12TjY2bmY3UDVlRmxYYWdoZHI5VmRFdFhNNzlOMVBsQnR1N19haEdKRUhDeFRGeGlraFZ5MHlwbEhlVllHUGprMHctZzJpN3pzTTZuRWxOTFIyMnMxUnFBRHZ3TlR6azFteVRxVVYwd0RhMA?oc=5",
@@ -44,6 +79,17 @@
       "title_pl": "Pięć podwyżek stóp procentowych, sztuczna inteligencja i kryzys paliwowy: jaki to był rok gospodarczy - ABC News & Headlines – Australian Broadcasting Corporation",
       "summary_pl": "Istotna wiadomość rynkowa (Google News Fed) – warto obserwować reakcję US100.",
       "category": "WAŻNE",
+=======
+      "id": "c79f30780fa84983",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/investingclub/2026/12/27/2-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html",
+      "title_original": "2 big things we're watching in the stock market in the week ahead",
+      "published_at": "2026-12-27T23:30+01:00",
+      "time_pl": "27.12 23:30",
+      "title_pl": "Protokół z posiedzenia Fedu głównym wydarzeniem tygodnia",
+      "summary_pl": "Publikacja minutes Fedu przyniesie wskazówki co do przyszłej ścieżki stóp procentowych.",
+      "category": "MAKRO",
+>>>>>>> Stashed changes
       "impact": 5,
       "direction": "NEUTRALNY",
       "ai": "fallback",
@@ -51,22 +97,78 @@
       "sentiment_pl": "NEUTRALNA"
     },
     {
+<<<<<<< Updated upstream
+=======
+      "id": "8dbf500897a288e3",
+      "source": "Google News Fed / Hindustan Times",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQanBpTmZXTU80YTAxRkh3UUdvTlZOcmdwSTBMU3VfZXk2S0Mtdm5NaVAzWVhuRlhrSlVRZ0RXMWVqUWN4UFlURm1DSWtpbTVFTnA2YVZITk1TeldYaHRlalFDTFRpWThuNm5nNjE2UFdnc09OM2d3Yko4S2NlOEVIV2hFSVhOanFRdVdaV0N1ZDl0WHMwXzhTNUNSVHVFZm1pckhBWUc4eDBobXVhbU1hcFVwNzlfS3o5SklncVVuaG9tUEpITndEVmRuQUVSZXFaUGdXbUNubGpNUE9YbjdzS1dYY0pYclJLeVlRYVJGd1JpX0ZK0gH6AUFVX3lxTE53WGdzbC1maURsYkNncWZ2MWRCOEl3UWloSmRoQTZWS01aWHZ4Ykx5VmRjc1BEWjh2aHR6cEpfZVFZX0ZjR2RXNjA3ZXNwYVBCa0k3S2FOYWw3SUVoSWRhdTFHclozM3JIV2JoVjZpcnpiaThFYl9wV3lRZWp6ZVI3WjRubnNSak9HQXQxai1tNjVNNWRUd1ZyMUxQMXFEbVBSNE1sZ2hjM3lPMm41bVJORTJNY0NRYTRVTTZDTnRZLVM2aEI0Ni0wTEdfWGVkZ20yaTBxejVrU2IxV3Fza2xSZzNHcGo0VVRpVHVVQ3JDT04tQ0JNRmZfQVE?oc=5",
+      "title_original": "Trump calls Federal Reserve nation’s ‘most dangerous enemy’; renews demand for lowest interest | Hindustan Times",
+      "published_at": "2026-12-27T23:41+01:00",
+      "time_pl": "27.12 23:41",
+      "title_pl": "Trump nazywa Fed największym wrogiem kraju",
+      "summary_pl": "Krytyka banku centralnego przez Trumpa i żądanie niskich stóp zwiększa presję polityczną.",
+      "category": "MAKRO",
+      "impact": 4,
+      "direction": "NEUTRALNY",
+      "ai": "gemini",
+      "sentiment_pl": "NEUTRALNA"
+    },
+    {
+      "id": "a1375aa45bf502e6",
+      "source": "Investing.com Stocks",
+      "url": "https://www.investing.com/news/stock-market-news/trump-says-he-wont-sign-china-chip-bill-but-will-let-it-become-law-5104214",
+      "title_original": "Trump says he won’t sign China chip bill but will let it become law",
+      "published_at": "2026-12-27T23:16+01:00",
+      "time_pl": "27.12 23:16",
+      "title_pl": "Trump pozwoli na wejście w życie ustawy o chipach dla Chin",
+      "summary_pl": "Brak weta prezydenta wobec restrykcji eksportowych rzuca cień na spółki półprzewodnikowe.",
+      "category": "MAKRO",
+      "impact": 4,
+      "direction": "SPADKOWY",
+      "ai": "gemini",
+      "sentiment_pl": "NIEKORZYSTNA"
+    },
+    {
+      "id": "97116e9791694c0c",
+      "source": "Google News Fed / Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSExiMGV5dVRzUk54UG05ZnUtOG9GOFFBVktxekdkUGd4Q3dTZUU2Z05oSUdfS3dWQUI0VmNjNXMtWWJFZ2lCSFlXS3VIOVdnTXVkTXdvTEZWZVdIalltMkJkN1pnSDhlUnUyZmpZUHZFekt2Zk4ybzNyM1VXZHlVeHlyUldnbGNNRHBWQkxnYnJMYjg5VVFKbEhGSVpYOEVXQk5WdHBmYm5DbzJYTVM1dmd2SQ?oc=5",
+      "title_original": "US Bond Market Focus Turns to Fed Minutes in Last Week of Year",
+      "published_at": "2026-12-27T21:00+01:00",
+      "time_pl": "27.12 21:00",
+      "title_pl": "Rynek obligacji USA skupia się na minutes Fedu pod koniec roku",
+      "summary_pl": "Publikacja protokołu z posiedzenia banku centralnego określi dalszą ścieżkę rentowności obligacji.",
+      "category": "MAKRO",
+      "impact": 4,
+      "direction": "NEUTRALNY",
+      "ai": "gemini",
+      "sentiment_pl": "NEUTRALNA"
+    },
+    {
+>>>>>>> Stashed changes
       "id": "e619d727a35cbd4f",
       "source": "Google News Big Tech / BeInCrypto",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9Jd2xuYUVUXzRIdmRaZkZuSzNCMXBGaWxlN0FiSTIyVmxiZ25BaXZFYWoxN1h3U01uaFNiSmh1d0d5MHJaTWd3SmJoaG5TNFdYLVl6LU5OVWJqUG94allucTdiRnVWQWlFRVllTzRacw?oc=5",
       "title_original": "Nvidia Takes On Its Own Customers as Stock Plunges 41% From Peak",
       "published_at": "2026-12-27T20:00+01:00",
       "time_pl": "27.12 20:00",
+<<<<<<< Updated upstream
       "title_pl": "Nvidia zdobywa własnych klientów, gdy akcje spółki spadają o 41% od szczytu",
       "summary_pl": "Istotna wiadomość rynkowa (Google News Big Tech / BeInCrypto) – warto obserwować reakcję US100.",
       "category": "WAŻNE",
       "impact": 5,
+=======
+      "title_pl": "Nvidia mierzy się z własnymi klientami, a akcje spadają o 41% od szczytów",
+      "summary_pl": "Rozwój własnych układów przez klientów big tech stanowi długoterminowe wyzwanie dla dominacji Nvidii.",
+      "category": "RYNEK",
+      "impact": 4,
+>>>>>>> Stashed changes
       "direction": "SPADKOWY",
       "ai": "fallback",
       "translated_by": "mt",
       "sentiment_pl": "NIEKORZYSTNA"
     },
     {
+<<<<<<< Updated upstream
       "id": "67525696e909e957",
       "source": "Google News Fed / Briefs Finance",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbHV0ekxxWXU2djVaMENKTUJJSHBTcXBwOVJhc1VqTXRqQmozMVM1TWdOTk5mc0R3RW1lcC1HeDh2bUpvRk5IZ3dBWXJSVzNVTGh4aDFZdDdXamNRcTg1UnpGbUVtUm1CeGRBWGlWMGNKYi1HbG5OQ1RLNW1lY1pZZDBGRkhaajBpb2NwQzVUbmo?oc=5",
@@ -187,6 +289,16 @@
       "time_pl": "27.12 23:16",
       "title_pl": "Trump twierdzi, że nie podpisze chińskiej ustawy o chipach, ale pozwoli, aby stała się prawem",
       "summary_pl": "Wiadomość rynkowa (Investing.com Stocks) dotycząca spółek lub nastrojów na giełdzie USA.",
+=======
+      "id": "9e5b0ebafbdad8b1",
+      "source": "Investing.com Stocks",
+      "url": "https://www.investing.com/news/stock-market-news/google-rolls-out-gemini-safeguards-as-ai-encryption-fears-rattle-wall-street-5104216",
+      "title_original": "Google rolls out Gemini safeguards as AI encryption fears rattle Wall Street",
+      "published_at": "2026-12-27T23:30+01:00",
+      "time_pl": "27.12 23:30",
+      "title_pl": "Google wprowadza zabezpieczenia Gemini",
+      "summary_pl": "Nowe funkcje AI od Google adresują obawy rynkowe związane z bezpieczeństwem danych.",
+>>>>>>> Stashed changes
       "category": "RYNEK",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -195,6 +307,7 @@
       "sentiment_pl": "NEUTRALNA"
     },
     {
+<<<<<<< Updated upstream
       "id": "1f6c475041a7b94a",
       "source": "Google News Fed / Hindustan Times",
       "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPWl9adDJWSkl0MllEaXFZU2lfX2JfM2RXcDV4RXlDZXRhQjd4OE5ZYWo0Q2RmRWs2VXRoVmxNX1dVdi1nMHpHY2JfYVBNTE55ZmdyaVlHS2xnd3VDNkxVZlNDT00wcS1LejNtOE5VcHkwLTYwRjNlQWhlMThjaE40LTRRRURlNk1jTWtqRGhWT0NyanBlSHhLdDdrNUZLLWdXMXkzanFKdVhEa3gxalp5aXlfeWZSaEtCUXQ4Mnlld1lsUC1lTVFjc2xyUFN2NFl2RVJyRnhwQ3NRUHVkVUp1d1BDd1h5d0QxYTAtNEVXWFQwUHpianA3MnRZNNIBgAJBVV95cUxNdzByV3l5SnJIaDNjcFBjdUNVN0NzX0Z4MGVab3RfNW14OEMyMjBqdUVRN1lIMnVGZ0NOTzVYQlFMVkU3NHZ6TjhUUGkxZUtFNWtqUWltNWt5N2stV1Q1R2pqczBtTGlYa2IwOV9LbVNrVE5EeDluQmptOXdnWTJ2eTB0ZXBUMXloOUpKaElmQ1I3VEhvRVhIdWNJVHYxa21wREdfSmpyWkNqRnNHUzUxYndtOV9ZSldBZ0VJbndmSWtEdFdxM3MzYlJrVTZhRjRwOTFNRk9MekJQX2ZrX0V3ZEg5YXg2eXRJb0JkZU1BZk5nT2wtN2tHMHRReW02aXlZ?oc=5",
@@ -208,6 +321,20 @@
       "direction": "SPADKOWY",
       "ai": "fallback",
       "translated_by": "mt",
+=======
+      "id": "ba9cef8b9e258bf9",
+      "source": "Google News Nasdaq / WSJ",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOREJRNHRtRFUtZlJPOUI0YUxTTzFaU1RuRkgxQTMzVUhQRlI3MjJZXzAxY2xQVDNtOUFWalZWOWdVR2NrQm5zbmhWeW5fNjZGLThHYWpUd29CVWFMUFNsS21hSUVhNmQ3cW1SNUE4S01ValcyZzhNWUdqZWxTamZYUnJtWGFQMUtRblFCOXJWcXJuV1ZZNlZ4cFdXVEwwV2NsTTRqSGVyOEZYTU1ZWk1VZ2x4UloyOVJ4MFU4dVpqVQ?oc=5",
+      "title_original": "Trump Warns Chinese Invasion of Taiwan ‘Inevitable’ After Congress Passes Chip Bill",
+      "published_at": "2026-12-27T23:25+01:00",
+      "time_pl": "27.12 23:25",
+      "title_pl": "Trump ostrzega przed inwazją Chin na Tajwan",
+      "summary_pl": "Napięcia geopolityczne wokół Tajwanu stanowią długoterminowe ryzyko dla łańcuchów dostaw chipów.",
+      "category": "MAKRO",
+      "impact": 3,
+      "direction": "SPADKOWY",
+      "ai": "gemini",
+>>>>>>> Stashed changes
       "sentiment_pl": "NIEKORZYSTNA"
     },
     {
@@ -221,6 +348,39 @@
       "summary_pl": "Informacja makroekonomiczna (Google News Fed / Crypto Briefing), która może wpłynąć na nastroje na Nasdaq 100.",
       "category": "MAKRO",
       "impact": 3,
+<<<<<<< Updated upstream
+=======
+      "direction": "SPADKOWY",
+      "ai": "gemini",
+      "sentiment_pl": "NIEKORZYSTNA"
+    },
+    {
+      "id": "c0d565cf426e8c7b",
+      "source": "Google News Nasdaq / Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZEh4T2JySGFONk1fY0tkSDdqQkRBaG1mcV9nS2JKNWw0NFlFUk9LczB4RVJocXA1bzN2bVZodnc0WkN6WVlZOVhaQ2xjSGtmd3VIdjBjbnF0WW1YRUlxMHdPd2NDMG5GMHN3NV9ySDlJMmx0SkhTVGJTY3BnOVZGb1k2eHg0RWlLT2p3aGR6NVE3b01aZlhIVXUtNHhRTmxDN2lXRy1FRXJGelhVU19FRWd1UmNfZ0dOMFEwWA?oc=5",
+      "title_original": "2027 Market Outlook: Fed, SpaceX, Anthropic Could Take S&P 500 Down 18% (NYSEARCA:IWM)",
+      "published_at": "2026-12-27T21:27+01:00",
+      "time_pl": "27.12 21:27",
+      "title_pl": "Prognoza rynkowa na 2027 rok: Fed, SpaceX i Anthropic",
+      "summary_pl": "Długoterminowe obawy makroekonomiczne i ryzyko regulacyjne mogą ciążyć przyszłym wycenom giełdowym.",
+      "category": "MAKRO",
+      "impact": 3,
+      "direction": "SPADKOWY",
+      "ai": "gemini",
+      "sentiment_pl": "NIEKORZYSTNA"
+    },
+    {
+      "id": "aec880abdbe73a71",
+      "source": "Google News Fed / WRAL",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZWoyeHNJN2pHT3FKeXBjdWFydHhSeEpncjZ4NkhDTlNPTkY4V205OHVVZmxsVmdsb3hOWXN5dFNfVWVaN3dia2JQLTRiZVpLN1hYZmdMM0tFMWhHNG1GdDhXVTlhUjEyVlFsSXhTLXhCbzVaTzdZQ2c4X3RZMzdhSDV0eEFYbjFDd05HaXBJdkotMVhGdWJZS1MyWFUwbUZGYkNyMjg4ZXNDY2MtV1pNY1FEbklidTFQLWNVM2duckV4RzNFMDRGclF1dDU?oc=5",
+      "title_original": "Federal Reserve minutes dominate a holiday-shortened week, providing insight into inflation fight",
+      "published_at": "2026-12-27T16:32+01:00",
+      "time_pl": "27.12 16:32",
+      "title_pl": "Minutki Fedu zdominują skrócony tydzień handlowy",
+      "summary_pl": "Inwestorzy szukają w zapisach Fedu wskazówek dotyczących tempa przyszłych cięć stóp procentowych.",
+      "category": "MAKRO",
+      "impact": 4,
+>>>>>>> Stashed changes
       "direction": "NEUTRALNY",
       "ai": "fallback",
       "translated_by": "mt",
@@ -273,6 +433,7 @@
       "sentiment_pl": "NIEKORZYSTNA"
     },
     {
+<<<<<<< Updated upstream
       "id": "aec880abdbe73a71",
       "source": "Google News Fed / WRAL",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZWoyeHNJN2pHT3FKeXBjdWFydHhSeEpncjZ4NkhDTlNPTkY4V205OHVVZmxsVmdsb3hOWXN5dFNfVWVaN3dia2JQLTRiZVpLN1hYZmdMM0tFMWhHNG1GdDhXVTlhUjEyVlFsSXhTLXhCbzVaTzdZQ2c4X3RZMzdhSDV0eEFYbjFDd05HaXBJdkotMVhGdWJZS1MyWFUwbUZGYkNyMjg4ZXNDY2MtV1pNY1FEbklidTFQLWNVM2duckV4RzNFMDRGclF1dDU?oc=5",
@@ -287,6 +448,51 @@
       "ai": "fallback",
       "translated_by": "mt",
       "sentiment_pl": "NEUTRALNA"
+=======
+      "id": "df7af99f17344392",
+      "source": "Google News Nasdaq / Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbnB1a2tONzlRMjFkS2xoYjQxZDVXUHZlbVhSdm10M1ROZUdEbkNjeFdZbzQ0LWVjSFpOYy1LbGRnOGE2RGUyMnhuejBOT2tBM3FwdUk0cGVtTjNLanBXOUhHMlVhZy1BZmcxdlJXRl9mUHo3YWNXNE5ISWJWWmxBcUE1akpaelBEd0Y3V2dlcXJCZXFQNGxNZF9kX1JKdnlZQTZGX0F4WHIzNFNSWk5TaDhoWHAxUjcxalZJYQ?oc=5",
+      "title_original": "Wall Street Says Nvidia Will Be Worth $5.1 Trillion by the End of 2027. Here’s Why That Prediction Could Be Too Low.",
+      "published_at": "2026-12-27T15:31+01:00",
+      "time_pl": "27.12 15:31",
+      "title_pl": "Wall Street: Nvidia warta 5,1 bln USD do końca 2027",
+      "summary_pl": "Długoterminowy optymizm wokół Nvidii wspiera sentyment do całego sektora półprzewodników.",
+      "category": "RYNEK",
+      "impact": 4,
+      "direction": "WZROSTOWY",
+      "ai": "gemini",
+      "sentiment_pl": "KORZYSTNA"
+>>>>>>> Stashed changes
+    },
+    {
+      "id": "784789bca6e96bd6",
+      "source": "Yahoo Finance NVDA",
+      "url": "https://www.tikr.com/blog/bernstein-sees-server-cpus-hitting-223-billion-by-2030-3-5x-2026-thats-great-news-for-amd-and-arm?ref=yahoofinance&tlnk=yf-261227-hf54cv4x&.tsrc=rss",
+      "title_original": "Bernstein Sees Server CPUs Hitting $223 Billion by 2030, 3.5x 2026. That’s Great News for AMD and Arm",
+      "published_at": "2026-12-27T20:01+01:00",
+      "time_pl": "27.12 20:01",
+      "title_pl": "Bernstein: Rynek procesorów serwerowych wzrośnie do 2030 roku",
+      "summary_pl": "Prognozy silnego wzrostu rynku CPU napędzają optymizm wokół AMD oraz Arm.",
+      "category": "RYNEK",
+      "impact": 3,
+      "direction": "WZROSTOWY",
+      "ai": "gemini",
+      "sentiment_pl": "KORZYSTNA"
+    },
+    {
+      "id": "ed159722505f8231",
+      "source": "Google News Fed / The Ritz Herald",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSmtmTWFmWlJDWnl6WlhSamF0dUFpMjg1WjJVVHlib3RoMGt3VFJYcVdhSE85bU4yajhLTGRNaFFNc2dkQzdiQlBzSndPWHgwaXJUQXJWQm9qNkRpMXJEX3NfMUs2d2NzanVlajJ3SFAyNjROQm0yV2E3eFl2ZVY1RzJQZU1PR1F0RGlleVpJUFdfYm9POE9uOHNhZw?oc=5",
+      "title_original": "U.S.-China Trade Truce Extended to July 2027 as Inflation Stays Elevated",
+      "published_at": "2026-12-27T20:00+01:00",
+      "time_pl": "27.12 20:00",
+      "title_pl": "Rozejm handlowy USA-Chiny przedłużony do lipca 2027",
+      "summary_pl": "Przedłużenie rozejmu handlowego łagodzi obawy o eskalację cłową w relacjach z Chinami.",
+      "category": "MAKRO",
+      "impact": 3,
+      "direction": "WZROSTOWY",
+      "ai": "gemini",
+      "sentiment_pl": "KORZYSTNA"
     },
     {
       "id": "072a6c9327084c74",
@@ -304,6 +510,7 @@
       "sentiment_pl": "KORZYSTNA"
     },
     {
+<<<<<<< Updated upstream
       "id": "c0d565cf426e8c7b",
       "source": "Google News Nasdaq / Seeking Alpha",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZEh4T2JySGFONk1fY0tkSDdqQkRBaG1mcV9nS2JKNWw0NFlFUk9LczB4RVJocXA1bzN2bVZodnc0WkN6WVlZOVhaQ2xjSGtmd3VIdjBjbnF0WW1YRUlxMHdPd2NDMG5GMHN3NV9ySDlJMmx0SkhTVGJTY3BnOVZGb1k2eHg0RWlLT2p3aGR6NVE3b01aZlhIVXUtNHhRTmxDN2lXRy1FRXJGelhVU19FRWd1UmNfZ0dOMFEwWA?oc=5",
@@ -355,6 +562,71 @@
   "analysis": {
     "text_pl": "Na interwale 15m kontrakt NQ=F jest w konsolidacji (EMA20 > EMA50 · RSI 40), bez wyraźnej przewagi żadnej ze stron. Wśród informacji wyróżnia się: „Pięć podwyżek stóp procentowych, sztuczna inteligencja i kryzys paliwowy: jaki to był rok gospodarczy - ABC News & Headlines – Australian Broadcasting Corporation” (wpływ 5/5); kierunek warto potwierdzić na wykresie.",
     "source": "fallback"
+=======
+      "id": "617fecb50254552b",
+      "source": "Google News Nasdaq / WSJ",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNb1hweEVvbFZLOXE2TjBPbTlzV0dmanlDVUx6enROdzBGUUdsZWF1SnhkRHVvMmpGS2pWb1V1aW1zNnVlbXJLXzBJNjREWXF5MzBEQ1dld0pGNXdmY1JiU29ia2tULTBGNGV1QmpST0ZhazM4enJmTlJPSFljWUhpN0x1bFNPRDFORkY1dXBGN2dldXEydzFuLWhCbXFJT2FHTU5ncEhiUQ?oc=5",
+      "title_original": "Stocks Rise After U.S., China Extend Trade Truce",
+      "published_at": "2026-12-27T19:20+01:00",
+      "time_pl": "27.12 19:20",
+      "title_pl": "Akcje w górę po przedłużeniu rozejmu USA-Chiny",
+      "summary_pl": "Stabilizacja w relacjach handlowych wspiera chwilowe odbicie na głównych giełdach.",
+      "category": "RYNEK",
+      "impact": 3,
+      "direction": "WZROSTOWY",
+      "ai": "gemini",
+      "sentiment_pl": "KORZYSTNA"
+    },
+    {
+      "id": "c3ff6877e48a9258",
+      "source": "Google News Big Tech / BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9MOWJkd3k1c1JKSWlldEM5YW02Qko3RUVnRVQwejhMNjFaTE9PZDNYc0dOcHQ4eEhOaFJMallQVVU3T3pGbU5VMDlKOVZ3MXgtbUxhLXAwc2dqTEZjVjdwanJJV0s3bFVzQUdKVUdFNWd3T3dBaFE?oc=5",
+      "title_original": "Alphabet, Meta Top Analysts' 2027 AI Stock Picks as Investing Map Widens Beyond Chips",
+      "published_at": "2026-12-27T19:05+01:00",
+      "time_pl": "27.12 19:05",
+      "title_pl": "Alphabet i Meta faworytami analityków na rynku AI w 2027 roku",
+      "summary_pl": "Dywersyfikacja inwestycji w sztuczną inteligencję poza samych producentów czipów wspiera szeroki rynek.",
+      "category": "RYNEK",
+      "impact": 3,
+      "direction": "WZROSTOWY",
+      "ai": "gemini",
+      "sentiment_pl": "KORZYSTNA"
+    },
+    {
+      "id": "355ee1c5dac60c20",
+      "source": "Google News Big Tech / The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPY2JnU2dUWUJWYmRtbDVsNlFjdDljU1pweTVyQ3AtTEVoRTluNXVWS3RFTEVKdWRLODJzU3h6RlRjVzhOSFdVcXVvZ1Z0RzU1dl9oeDMtZVFLcWlyZUhuUEUtNXBreENYdjZMZlQzZFAydFFLV1loaGVVcExLekRVbUZBX0NVTU5wMEV1dWRQdFFFS1Q2bHZHNTBNVVBMTDZ5VTBMb0NkbS16d2dhcXJNZXdiZ2FWdWpvY0tieWtPSnpCYm9UcWF0Q1NuY3NZZUtZRTd6ZG1ySUNzeF9zTklxbndoTk1HY1pXTV93dDlZTGl3a0dhTDRzNWhaSTNLN1pkR1VZ?oc=5",
+      "title_original": "Not Nvidia. Not Taiwan Semi. This Dutch Company Controls the Machines Behind Every AI Chip.",
+      "published_at": "2026-12-27T18:50+01:00",
+      "time_pl": "27.12 18:50",
+      "title_pl": "Holenderska spółka kontrolująca maszyny do produkcji czipów AI w centrum uwagi",
+      "summary_pl": "Kluczowa rola podwykonawców w ekosystemie półprzewodników pozostaje fundamentalna dla całego sektora.",
+      "category": "RYNEK",
+      "impact": 3,
+      "direction": "WZROSTOWY",
+      "ai": "gemini",
+      "sentiment_pl": "KORZYSTNA"
+    },
+    {
+      "id": "06beb619b86b341d",
+      "source": "Google News Big Tech / TechSpot",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZlNRdkxLR01pWXZzS3hETXViSWliWWh6SDhWczZEclpobkREQ0tSZjd1bVR6eFFJcEZhcWxuM1BGZkptZ0JrZmJTS3B0SHlhRXdhdkpJOXpjbm11aV9tTVlEcXEwV2tPMTN5Q0RqTy1xNkpzWDQtbnpBS0xSZEtoRDBaeXhLY3loMXk1Y0RYV05leFVkdDBhXzJnQQ?oc=5",
+      "title_original": "Nvidia's Jensen Huang says the company will be a \"frontier AI model company\"",
+      "published_at": "2026-12-27T18:04+01:00",
+      "time_pl": "27.12 18:04",
+      "title_pl": "Jensen Huang zapowiada, że Nvidia stanie się firmą tworzącą modele AI",
+      "summary_pl": "Wejście Nvidii na rynek oprogramowania i modeli językowych rozszerza jej model biznesowy.",
+      "category": "RYNEK",
+      "impact": 3,
+      "direction": "WZROSTOWY",
+      "ai": "gemini",
+      "sentiment_pl": "KORZYSTNA"
+    }
+  ],
+  "analysis": {
+    "text_pl": "Notowania kontraktów na Nasdaq 100 (NQ=F) znajdują się w krótkoterminowym trendzie spadkowym na wykresie 15-minutowym, testując poziom poniżej EMA20 przy wskaźniku RSI na poziomie 38. Rynki ważą doniesienia o polityce handlowej oraz oczekiwania na protokół z posiedzenia Fedu.",
+    "source": "gemini"
+>>>>>>> Stashed changes
   },
   "meta": {
     "ai": "fallback",
@@ -375,11 +647,16 @@
       "Yahoo Finance MSFT: 20",
       "Google News Nasdaq: 100",
       "Google News Fed: 100",
-      "Google News Big Tech: 100",
+      "Google News Big Tech: BLAD HTTPError",
       "Federal Reserve: 20"
     ],
     "push_sent": [
+<<<<<<< Updated upstream
       "Pięć podwyżek stóp procentowych, sztuczna inteligencja i kryzys paliwowy: jaki to był rok gospodarczy - ABC News & Headlines – Australian Broadcasting Corporation"
+=======
+      "(bez wysyłki) Trump nazywa Fed największym wrogiem kraju",
+      "(bez wysyłki) Trump pozwoli na wejście w życie ustawy o chipach dla Chin"
+>>>>>>> Stashed changes
     ],
     "generator": "us100-market-radar backend"
   }
