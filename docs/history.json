@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-28T13:46:12+01:00",
-  "updated_label": "Historia zaktualizowana: 28.12.2026 13:46 (czas PL)",
+  "updated_at": "2026-12-28T13:51:11+01:00",
+  "updated_label": "Historia zaktualizowana: 28.12.2026 13:51 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-28T12:46:12+00:00",
+  "last_headline_ai_at": "2026-12-28T12:51:11+00:00",
   "items": [
     {
       "id": "3396b8418cc1bcc8",
@@ -64,6 +64,21 @@
       "source": "Google News Geopolitics / The National",
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPaXVval9wVGZmNll0Qy1Ib2RZOUxlbm1qcDVVYUpjWTczUUE5ZjFVbzQ0dHVveVB5ZGlONlAzeWNuMkRHX3JacHk0MmtmdHZQN2R2MEdyMy1IRjZlVVdIaEhoY0haVy1kcTl3V3lLdnR5LTFFSHpUWU1lWkhaMXFOTGhMNDIwTFpoX3AyMXlUQmtrWUVHaGlHZnppd2pkVE9qYmh4M2JfLTc4ekp0RUUwU1lMRnlRYjdFZEhnX0IxZmRVX0VzOXRXU2lPeVVrcXFVU3dFdTN3?oc=5",
       "ai": "fallback"
+    },
+    {
+      "id": "ed5e0bcd464c89c7",
+      "title_pl": "Akcje spółek technologicznych spadają w obliczu nowych ograniczeń eksportowych",
+      "title_original": "Chip shares fall as strict new U.S. chip export curbs loom",
+      "summary_pl": "Ustawa ograniczająca dostęp Chin do chipów AI negatywnie wpływa na sektor technologiczny.",
+      "category": "WAŻNE",
+      "impact": 4,
+      "direction": "SPADKOWY",
+      "sentiment_pl": "NIEKORZYSTNA",
+      "published_at": "2026-12-28T12:59+01:00",
+      "datetime_pl": "28.12.2026 12:59",
+      "source": "Yahoo Finance NDX",
+      "url": "https://finance.yahoo.com/technology/articles/chip-shares-fall-strict-u-115939938.html?.tsrc=rss",
+      "ai": "gemini"
     },
     {
       "id": "b98445863877634a",
@@ -142,18 +157,18 @@
     },
     {
       "id": "0eae436ba1bb9639",
-      "title_pl": "Giełda dzisiaj, 28 grudnia: Rynki grożą atakiem Kuby i cofnięciem ustawy o chipach Trumpa wraz z rozpoczęciem ostatniego tygodnia handlowego",
+      "title_pl": "Rynki ważą skutki uderzenia na Kubę i nowych przepisów dotyczących chipów",
       "title_original": "Stock Market Today, Dec. 28: Markets Weigh Cuba Strike and Trump’s Chip Bill Reversal as Final Trading Week Begins",
-      "summary_pl": "Wiadomość rynkowa (Google News Geopolitics / TipRanks) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "summary_pl": "Kumulacja negatywnych informacji geopolitycznych i regulacyjnych psuje końcówkę roku na giełdzie.",
       "category": "WAŻNE",
-      "impact": 5,
-      "direction": "NEUTRALNY",
-      "sentiment_pl": "NEUTRALNA",
+      "impact": 4,
+      "direction": "SPADKOWY",
+      "sentiment_pl": "NIEKORZYSTNA",
       "published_at": "2026-12-28T11:42+01:00",
       "datetime_pl": "28.12.2026 11:42",
       "source": "Google News Geopolitics / TipRanks",
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOY3ZZT2JZMjliRlpMUFMzem55RDR6ZG1hUTdxWWs0N0N1Q0VJOWN1ejgzSUNubFlQeGpRdDV2NTMwaDd0eGVfbFJnYzRSd2lERmVKbE5GZDZRZkxndURTVXRBdW1NUE10dERUWE5pdGpZSWZXdlptMFNFMFRyX3A0QWtUWVZoUFE0aC1ka0Z4OHZHVlpFeWlrMkxXb2NWaGJCZmpYQlJ5S2phLVAxV1VOOVZrQXJEa1MtYk1nZnJMLVdVVVgtMEJFY0xST3Q1Q0JfOW9BQUZVUQ?oc=5",
-      "ai": "fallback"
+      "ai": "gemini"
     },
     {
       "id": "6998546c2d9fee54",
@@ -2919,9 +2934,9 @@
     {
       "date": "2026-12-28",
       "date_pl": "poniedziałek, 28.12.2026",
-      "headline_pl": "Spadek kontraktów na US100 w reakcji na amerykański atak na Kubę i nowe ograniczenia chipowe",
+      "headline_pl": "Kontrakty na amerykańskie akcje spadają po ataku na Kubę i w obliczu ograniczeń eksportu chipów",
       "headline_source": "gemini",
-      "items_sig": "c4784befdf38",
+      "items_sig": "4417d357ebeb",
       "items": [
         {
           "id": "3396b8418cc1bcc8",
@@ -2982,6 +2997,21 @@
           "source": "Google News Geopolitics / The National",
           "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPaXVval9wVGZmNll0Qy1Ib2RZOUxlbm1qcDVVYUpjWTczUUE5ZjFVbzQ0dHVveVB5ZGlONlAzeWNuMkRHX3JacHk0MmtmdHZQN2R2MEdyMy1IRjZlVVdIaEhoY0haVy1kcTl3V3lLdnR5LTFFSHpUWU1lWkhaMXFOTGhMNDIwTFpoX3AyMXlUQmtrWUVHaGlHZnppd2pkVE9qYmh4M2JfLTc4ekp0RUUwU1lMRnlRYjdFZEhnX0IxZmRVX0VzOXRXU2lPeVVrcXFVU3dFdTN3?oc=5",
           "ai": "fallback"
+        },
+        {
+          "id": "ed5e0bcd464c89c7",
+          "title_pl": "Akcje spółek technologicznych spadają w obliczu nowych ograniczeń eksportowych",
+          "title_original": "Chip shares fall as strict new U.S. chip export curbs loom",
+          "summary_pl": "Ustawa ograniczająca dostęp Chin do chipów AI negatywnie wpływa na sektor technologiczny.",
+          "category": "WAŻNE",
+          "impact": 4,
+          "direction": "SPADKOWY",
+          "sentiment_pl": "NIEKORZYSTNA",
+          "published_at": "2026-12-28T12:59+01:00",
+          "datetime_pl": "28.12.2026 12:59",
+          "source": "Yahoo Finance NDX",
+          "url": "https://finance.yahoo.com/technology/articles/chip-shares-fall-strict-u-115939938.html?.tsrc=rss",
+          "ai": "gemini"
         },
         {
           "id": "b98445863877634a",
@@ -3060,18 +3090,18 @@
         },
         {
           "id": "0eae436ba1bb9639",
-          "title_pl": "Giełda dzisiaj, 28 grudnia: Rynki grożą atakiem Kuby i cofnięciem ustawy o chipach Trumpa wraz z rozpoczęciem ostatniego tygodnia handlowego",
+          "title_pl": "Rynki ważą skutki uderzenia na Kubę i nowych przepisów dotyczących chipów",
           "title_original": "Stock Market Today, Dec. 28: Markets Weigh Cuba Strike and Trump’s Chip Bill Reversal as Final Trading Week Begins",
-          "summary_pl": "Wiadomość rynkowa (Google News Geopolitics / TipRanks) dotycząca spółek lub nastrojów na giełdzie USA.",
+          "summary_pl": "Kumulacja negatywnych informacji geopolitycznych i regulacyjnych psuje końcówkę roku na giełdzie.",
           "category": "WAŻNE",
-          "impact": 5,
-          "direction": "NEUTRALNY",
-          "sentiment_pl": "NEUTRALNA",
+          "impact": 4,
+          "direction": "SPADKOWY",
+          "sentiment_pl": "NIEKORZYSTNA",
           "published_at": "2026-12-28T11:42+01:00",
           "datetime_pl": "28.12.2026 11:42",
           "source": "Google News Geopolitics / TipRanks",
           "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOY3ZZT2JZMjliRlpMUFMzem55RDR6ZG1hUTdxWWs0N0N1Q0VJOWN1ejgzSUNubFlQeGpRdDV2NTMwaDd0eGVfbFJnYzRSd2lERmVKbE5GZDZRZkxndURTVXRBdW1NUE10dERUWE5pdGpZSWZXdlptMFNFMFRyX3A0QWtUWVZoUFE0aC1ka0Z4OHZHVlpFeWlrMkxXb2NWaGJCZmpYQlJ5S2phLVAxV1VOOVZrQXJEa1MtYk1nZnJMLVdVVVgtMEJFY0xST3Q1Q0JfOW9BQUZVUQ?oc=5",
-          "ai": "fallback"
+          "ai": "gemini"
         },
         {
           "id": "6998546c2d9fee54",
