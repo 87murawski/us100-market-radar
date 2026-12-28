@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-28T23:31:23+01:00",
-  "updated_label": "Kalendarz zaktualizowany: 28.12.2026 23:31 (czas PL)",
+  "updated_at": "2026-12-28T23:35:53+01:00",
+  "updated_label": "Kalendarz zaktualizowany: 28.12.2026 23:35 (czas PL)",
   "timezone": "Europe/Warsaw",
   "note": "Godziny w czasie polskim. Przypomnienie ok. 15 minut przed wydarzeniami o wysokiej ważności.",
   "sources": [
     "ForexFactory thisweek: 38",
-    "ForexFactory nextweek: błąd HTTPError",
+    "ForexFactory nextweek: jeszcze nieopublikowany (oficjalne harmonogramy)",
     "BEA: ok",
     "Census: ok",
     "Fed: ok"
