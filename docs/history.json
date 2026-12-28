@@ -1,15 +1,15 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-28T20:46:05+01:00",
-  "updated_label": "Historia zaktualizowana: 28.12.2026 20:46 (czas PL)",
+  "updated_at": "2026-12-28T21:01:37+01:00",
+  "updated_label": "Historia zaktualizowana: 28.12.2026 21:01 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-28T19:46:05+00:00",
+  "last_headline_ai_at": "2026-12-28T20:01:37+00:00",
   "items": [
     {
       "id": "ddaa9711b21f1cb7",
-      "title_pl": "Nvidia, AMD i Micron na czele wyprzedaży chipów z powodu restrykcji",
+      "title_pl": "Nvidia, AMD i Micron na czele wyprzedaży chipów z powodu ograniczeń eksportowych",
       "title_original": "Nvidia, AMD and Micron Stocks Leads Chip Sell-Off as U.S. Export Curbs Loom",
-      "summary_pl": "Nowe ograniczenia eksportowe mocno obciążają sektor półprzewodników w US100.",
+      "summary_pl": "Perspektywa nowych restrykcji eksportowych uderza w spółki półprzewodnikowe, mocno obciążając indeks Nasdaq.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "SPADKOWY",
@@ -54,9 +54,9 @@
     },
     {
       "id": "061837ec16b3b7d9",
-      "title_pl": "Spadek sektora technologicznego po ataku w sprawie Kuby, ograniczenia dotyczące chińskich układów scalonych; cena gazu ziemnego spada o 15%: dzisiejsza sesja na giełdzie",
+      "title_pl": "Technologia traci przez atak na Kubę i chińskie restrykcje na chipy",
       "title_original": "Tech Slips on Cuba Strike, China Chip Curbs; Natural Gas Sinks 15%: Stock Market Today",
-      "summary_pl": "Wiadomość rynkowa (Google News Geopolitics / Benzinga) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "summary_pl": "Sektor technologiczny znajduje się pod presją podaży w obliczu eskalacji napięć handlowych i geopolitycznych.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "SPADKOWY",
@@ -65,7 +65,7 @@
       "datetime_pl": "28.12.2026 18:39",
       "source": "Google News Geopolitics / Benzinga",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRll4YzhWWUc4YUZ3Z3RYMzRuSEM1cUhvd2M4R3R0bDR5anVobzlUUGd1RGhvYURpNDRhNWU0cU84SGMxa2FZNTdUSDI0SU5PNFNSV0xfVGVDODdoRzdRRFNRZnNob3Y0Sm1qSWk5d1o2Tm9mSjdDM05peGtaTUFXdnF4cldZdFlzZVVpd0o4ZS1WbmhNN0NPYU51TEVtNDNVSVA5M3VPVjFJUlBVbEZqenFpMVhvUnM?oc=5",
-      "ai": "fallback"
+      "ai": "gemini"
     },
     {
       "id": "9820656aff098c56",
@@ -205,9 +205,9 @@
     },
     {
       "id": "8f3a92a2a58a13f8",
-      "title_pl": "Indeks przemysłowy Dallas Fed spada do -1.9",
+      "title_pl": "Indeks aktywności biznesowej Fed z Dallas spada do -1.9",
       "title_original": "Dallas Fed Mfg. Bus. Index Actual -1.9 (Forecast 5, Previous 6.80)",
-      "summary_pl": "Słabsze od oczekiwań dane makroekonomiczne z Teksasu sygnalizują spowolnienie w sektorze wytwórczym.",
+      "summary_pl": "Gorsze od oczekiwań dane makroekonomiczne z regionu Dallas sygnalizują spowolnienie w sektorze wytwórczym.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -3568,15 +3568,15 @@
     {
       "date": "2026-12-28",
       "date_pl": "poniedziałek, 28.12.2026",
-      "headline_pl": "Spadki na Wall Street po ataku USA na Kubę i nowych restrykcjach dotyczących chipów",
+      "headline_pl": "Spadki na Wall Street po ataku USA na Kubę i nowych restrykcjach na chipy",
       "headline_source": "gemini",
-      "items_sig": "a562169941b4",
+      "items_sig": "f23e1cabc343",
       "items": [
         {
           "id": "ddaa9711b21f1cb7",
-          "title_pl": "Nvidia, AMD i Micron na czele wyprzedaży chipów z powodu restrykcji",
+          "title_pl": "Nvidia, AMD i Micron na czele wyprzedaży chipów z powodu ograniczeń eksportowych",
           "title_original": "Nvidia, AMD and Micron Stocks Leads Chip Sell-Off as U.S. Export Curbs Loom",
-          "summary_pl": "Nowe ograniczenia eksportowe mocno obciążają sektor półprzewodników w US100.",
+          "summary_pl": "Perspektywa nowych restrykcji eksportowych uderza w spółki półprzewodnikowe, mocno obciążając indeks Nasdaq.",
           "category": "WAŻNE",
           "impact": 4,
           "direction": "SPADKOWY",
@@ -3621,9 +3621,9 @@
         },
         {
           "id": "061837ec16b3b7d9",
-          "title_pl": "Spadek sektora technologicznego po ataku w sprawie Kuby, ograniczenia dotyczące chińskich układów scalonych; cena gazu ziemnego spada o 15%: dzisiejsza sesja na giełdzie",
+          "title_pl": "Technologia traci przez atak na Kubę i chińskie restrykcje na chipy",
           "title_original": "Tech Slips on Cuba Strike, China Chip Curbs; Natural Gas Sinks 15%: Stock Market Today",
-          "summary_pl": "Wiadomość rynkowa (Google News Geopolitics / Benzinga) dotycząca spółek lub nastrojów na giełdzie USA.",
+          "summary_pl": "Sektor technologiczny znajduje się pod presją podaży w obliczu eskalacji napięć handlowych i geopolitycznych.",
           "category": "WAŻNE",
           "impact": 4,
           "direction": "SPADKOWY",
@@ -3632,7 +3632,7 @@
           "datetime_pl": "28.12.2026 18:39",
           "source": "Google News Geopolitics / Benzinga",
           "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRll4YzhWWUc4YUZ3Z3RYMzRuSEM1cUhvd2M4R3R0bDR5anVobzlUUGd1RGhvYURpNDRhNWU0cU84SGMxa2FZNTdUSDI0SU5PNFNSV0xfVGVDODdoRzdRRFNRZnNob3Y0Sm1qSWk5d1o2Tm9mSjdDM05peGtaTUFXdnF4cldZdFlzZVVpd0o4ZS1WbmhNN0NPYU51TEVtNDNVSVA5M3VPVjFJUlBVbEZqenFpMVhvUnM?oc=5",
-          "ai": "fallback"
+          "ai": "gemini"
         },
         {
           "id": "9820656aff098c56",
@@ -3772,9 +3772,9 @@
         },
         {
           "id": "8f3a92a2a58a13f8",
-          "title_pl": "Indeks przemysłowy Dallas Fed spada do -1.9",
+          "title_pl": "Indeks aktywności biznesowej Fed z Dallas spada do -1.9",
           "title_original": "Dallas Fed Mfg. Bus. Index Actual -1.9 (Forecast 5, Previous 6.80)",
-          "summary_pl": "Słabsze od oczekiwań dane makroekonomiczne z Teksasu sygnalizują spowolnienie w sektorze wytwórczym.",
+          "summary_pl": "Gorsze od oczekiwań dane makroekonomiczne z regionu Dallas sygnalizują spowolnienie w sektorze wytwórczym.",
           "category": "MAKRO",
           "impact": 3,
           "direction": "NEUTRALNY",
