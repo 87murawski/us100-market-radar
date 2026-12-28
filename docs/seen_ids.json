@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-28T12:55:54+00:00",
+  "updated_at": "2026-12-28T13:01:42+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -171,7 +171,9 @@
     "aaf9be21e019b3bd": "2026-12-28T12:41:09+00:00",
     "e21cdd7dfdfbb0d7": "2026-12-28T12:46:12+00:00",
     "d024dd2b08e8d0bf": "2026-12-28T12:46:12+00:00",
-    "ed5e0bcd464c89c7": "2026-12-28T12:51:11+00:00"
+    "ed5e0bcd464c89c7": "2026-12-28T12:51:11+00:00",
+    "2bac57f70fa5b0ce": "2026-12-28T13:01:42+00:00",
+    "3cee50bdf967f608": "2026-12-28T13:01:42+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -252,7 +254,8 @@
     "3396b8418cc1bcc8": "2026-12-28T12:35:59+00:00",
     "aaf9be21e019b3bd": "2026-12-28T12:41:09+00:00",
     "e21cdd7dfdfbb0d7": "2026-12-28T12:46:12+00:00",
-    "ed5e0bcd464c89c7": "2026-12-28T12:51:11+00:00"
+    "ed5e0bcd464c89c7": "2026-12-28T12:51:11+00:00",
+    "3cee50bdf967f608": "2026-12-28T13:01:42+00:00"
   },
   "translations": {
     "Stock Market Today, Dec. 28: Markets Weigh Cuba Strike and Trump’s Chip Bill Reversal as Final Trading Week Begins": "Giełda dzisiaj, 28 grudnia: Rynki grożą strajkiem Kuby i cofnięciem ustawy o chipach Trumpa wraz z rozpoczęciem ostatniego tygodnia handlowego",
@@ -289,7 +292,8 @@
     "Market Wrap: Trump escalates, the Wall Street declines": "Podsumowanie rynku: Trump eskaluje, Wall Street spada",
     "US dollar gains, equity futures fall as US hits cuba: Markets wrap": "Dolar amerykański zyskuje, kontrakty terminowe na akcje spadają, gdy USA uderzają w Kubę: podsumowanie sytuacji na rynkach",
     "Singapore charges tech firm at the heart of Nvidia chip export case": "Singapur oskarża firmę technologiczną w sprawie eksportu chipów Nvidia",
-    "Premarket movers: Nvidia, Micron fall; USA Rare Earth jumps": "Zmiany przed otwarciem sesji: spadki Nvidia, Micron; wzrost USA Rare Earth"
+    "Premarket movers: Nvidia, Micron fall; USA Rare Earth jumps": "Zmiany przed otwarciem sesji: spadki Nvidia, Micron; wzrost USA Rare Earth",
+    "Micron Stock's Drop Hasn't Used Up Its Market Risk": "Spadek kursu akcji Micron nie wyczerpał ryzyka rynkowego"
   },
   "notified_events": [
     {
@@ -336,6 +340,11 @@
       "id": "ed5e0bcd464c89c7",
       "title": "Chip shares fall as strict new U.S. chip export curbs loom",
       "at": "2026-12-28T12:51:11+00:00"
+    },
+    {
+      "id": "3cee50bdf967f608",
+      "title": "Chip Stocks Broadly Weaker in US Premarket; Arm Leads Declines Down 3.9%, Nvidia Falls 2.8%",
+      "at": "2026-12-28T13:01:42+00:00"
     }
   ]
 }

@@ -1,21 +1,21 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-28T13:55:54+01:00",
-  "updated_time_pl": "13:55",
-  "updated_label": "Aktualizacja: 13:55 (czas PL)",
+  "updated_at": "2026-12-28T14:01:42+01:00",
+  "updated_time_pl": "14:01",
+  "updated_label": "Aktualizacja: 14:01 (czas PL)",
   "market": {
     "symbol": "NQ=F",
     "label": "US100 (NQ=F · nie XTB)",
-    "price": 27956.25,
-    "price_pl": "27 956,2",
+    "price": 27985.5,
+    "price_pl": "27 985,5",
     "prev_close": 28272.5,
-    "change_pct": -1.119,
-    "change_pl": "-1,12% · dzisiaj",
+    "change_pct": -1.015,
+    "change_pl": "-1,01% · dzisiaj",
     "market_open": true,
     "data_stale": false,
     "status": "NA ŻYWO",
-    "last_trade_pl": "28.12.2026 13:45",
-    "last_trade_ts": 1798461953,
+    "last_trade_pl": "28.12.2026 13:51",
+    "last_trade_ts": 1798462300,
     "day_high": 28283.0,
     "day_low": 27861.0,
     "data_ok": true,
@@ -24,22 +24,22 @@
   "trend": {
     "status": "SPADKOWY",
     "basis": "15m · EMA5/20/50 + RSI",
-    "detail": "EMA20 < EMA50 · RSI 41",
-    "ema5": 27962.48,
-    "ema20": 27983.12,
-    "ema50": 28026.48,
-    "rsi14": 40.6,
-    "atr14": 35.45,
-    "ema_gap_atr": -1.223,
-    "ema20_slope_1h": -12.81,
-    "close_15m": 27956.25,
-    "strength": 10,
+    "detail": "EMA20 < EMA50 · RSI 48",
+    "ema5": 27972.23,
+    "ema20": 27985.91,
+    "ema50": 28027.63,
+    "rsi14": 47.7,
+    "atr14": 37.48,
+    "ema_gap_atr": -1.113,
+    "ema20_slope_1h": -10.02,
+    "close_15m": 27985.5,
+    "strength": 20,
     "interval": "15m",
     "move_now": {
       "status": "SPADKOWY",
       "label": "teraz",
       "basis": "5m · ostatnie 90 min",
-      "bar_ts": 1798461600,
+      "bar_ts": 1798461900,
       "range_high": 28018.25,
       "range_low": 27942.0
     }
@@ -52,8 +52,8 @@
       "title_original": "Chip shares fall as strict new U.S. chip export curbs loom",
       "published_at": "2026-12-28T12:59+01:00",
       "time_pl": "12:59",
-      "title_pl": "Akcje spółek technologicznych spadają w obliczu nowych ograniczeń eksportowych",
-      "summary_pl": "Ustawa ograniczająca dostęp Chin do chipów AI negatywnie wpływa na sektor technologiczny.",
+      "title_pl": "Akcje producentów chipów tracą w obliczu zbliżających się restrykcji eksportowych USA",
+      "summary_pl": "Nowe przepisy dotyczące dostępu do zaawansowanych chipów AI obciążają sektor technologiczny.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "SPADKOWY",
@@ -73,6 +73,22 @@
       "impact": 4,
       "direction": "SPADKOWY",
       "ai": "gemini",
+      "sentiment_pl": "NIEKORZYSTNA"
+    },
+    {
+      "id": "2bac57f70fa5b0ce",
+      "source": "Yahoo Finance NVDA",
+      "url": "https://www.trefis.com/stock/mu/articles/638921/micron-stock-s-drop-hasn-t-used-up-its-market-risk/2026-12-28?.tsrc=rss",
+      "title_original": "Micron Stock's Drop Hasn't Used Up Its Market Risk",
+      "published_at": "2026-12-28T13:41+01:00",
+      "time_pl": "13:41",
+      "title_pl": "Spadek kursu akcji Micron nie wyczerpał ryzyka rynkowego",
+      "summary_pl": "Istotna wiadomość rynkowa (Yahoo Finance NVDA) – warto obserwować reakcję US100.",
+      "category": "RYNEK",
+      "impact": 3,
+      "direction": "SPADKOWY",
+      "ai": "fallback",
+      "translated_by": "mt",
       "sentiment_pl": "NIEKORZYSTNA"
     },
     {
@@ -122,6 +138,36 @@
       "sentiment_pl": "NIEKORZYSTNA"
     },
     {
+      "id": "3cee50bdf967f608",
+      "source": "Google News Big Tech / BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB0R2l1bWYyZ0dFZkRwbmhmcHcwOEhGRlBZSWlWT25ZR0V4Yi1vUFpyT3NZcWdvNGJQc0pCUVdWMDlNeUdwZzJiZTR4bDB5Sk1WbjlZWUw0U1loU29CNmpXNDBKX2xsRE9mN2d4Q1VvYVpXbVBpQlE?oc=5",
+      "title_original": "Chip Stocks Broadly Weaker in US Premarket; Arm Leads Declines Down 3.9%, Nvidia Falls 2.8%",
+      "published_at": "2026-12-28T11:25+01:00",
+      "time_pl": "11:25",
+      "title_pl": "Słabość spółek półprzewodnikowych w handlu przedsesyjnym: Arm spada o 3,9%, Nvidia o 2,8%",
+      "summary_pl": "Wyprzedaż liderów technologicznych negatywnie wpływa na cały indeks Nasdaq 100.",
+      "category": "WAŻNE",
+      "impact": 4,
+      "direction": "SPADKOWY",
+      "ai": "gemini",
+      "sentiment_pl": "NIEKORZYSTNA"
+    },
+    {
+      "id": "4c351a1185e155dd",
+      "source": "Google News Geopolitics / MLQ.ai",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbU1iS3dYQnQ4ZGJHWDBOOVRvcFhEbGc0WjlfSnZVckgyZ3FvUHZLMV9kenNxZFJUbEJKYnAtQkxVUlpWdmFVVEJIY1VWSXd4eWtnMEcyTVE3UVFveUNQbUJwV1Z4eGZwbDEyejdlX1dTZFV5UjVGTnUzZDhCZm8yZ0dNUnVGc0h4QjNiekRhNjI?oc=5",
+      "title_original": "ASML and STMicro fall 2% at Europe's open as Nasdaq futures slide 1.2%",
+      "published_at": "2026-12-28T09:28+01:00",
+      "time_pl": "09:28",
+      "title_pl": "ASML i STMicro tracą po 2% na starcie sesji w Europie, a kontrakty na Nasdaq zniżkują o 1,2%",
+      "summary_pl": "Globalny odwrót od akcji technologicznych rozlewa się z rynków azjatyckich i europejskich.",
+      "category": "WAŻNE",
+      "impact": 4,
+      "direction": "SPADKOWY",
+      "ai": "gemini",
+      "sentiment_pl": "NIEKORZYSTNA"
+    },
+    {
       "id": "978c1b7bd4c49e41",
       "source": "Google News Nasdaq / marketscreener.com",
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNcXZ3YlpaLXlWVUl4anZkVkxvLUNEQ3p2Z2dJMUpMbnhPMThCaXNrSTlNa2I1aHdpeUZVU05XeEtMbS11bF9FYWFuUnpPUjFueDVaYzdKYWpQTGNfNE1XMndFUlN6MDRKeXVXNU1tcVRDSjBGWTk5LWpuMFhZT2dYNXFDaDZucWtERTR2MTVRSldOck93MGNFcFZudlc2N3B4aWxXNEx4NUVkRDVfQTJPVHFBRTIxb1ZlNGpSOEo3My1pb3Y4UWZYYUMxTFE4d1dqb0NSbVZ5MA?oc=5",
@@ -136,32 +182,16 @@
       "ai": "fallback",
       "translated_by": "mt",
       "sentiment_pl": "NIEKORZYSTNA"
-    },
-    {
-      "id": "4c351a1185e155dd",
-      "source": "Google News Geopolitics / MLQ.ai",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbU1iS3dYQnQ4ZGJHWDBOOVRvcFhEbGc0WjlfSnZVckgyZ3FvUHZLMV9kenNxZFJUbEJKYnAtQkxVUlpWdmFVVEJIY1VWSXd4eWtnMEcyTVE3UVFveUNQbUJwV1Z4eGZwbDEyejdlX1dTZFV5UjVGTnUzZDhCZm8yZ0dNUnVGc0h4QjNiekRhNjI?oc=5",
-      "title_original": "ASML and STMicro fall 2% at Europe's open as Nasdaq futures slide 1.2%",
-      "published_at": "2026-12-28T09:28+01:00",
-      "time_pl": "09:28",
-      "title_pl": "ASML i STMicro spadają o 2% na europejskim otwarciu, podczas gdy kontrakty terminowe Nasdaq spadają o 1,2%",
-      "summary_pl": "Wiadomość rynkowa (Google News Geopolitics / MLQ.ai) dotycząca spółek lub nastrojów na giełdzie USA.",
-      "category": "WAŻNE",
-      "impact": 4,
-      "direction": "SPADKOWY",
-      "ai": "fallback",
-      "translated_by": "mt",
-      "sentiment_pl": "NIEKORZYSTNA"
     }
   ],
   "analysis": {
-    "text_pl": "Notowania kontraktów na Nasdaq 100 utrzymują się w negatywnym trendzie, co potwierdza układ poniżej średnich kroczących EMA20 i EMA50 przy RSI na poziomie 41. Presję na spadek indeksu wywołuje narastająca napięcie geopolityczne po ataku USA na Kubę oraz nowe restrykcje eksportowe na chipy do Chin.",
+    "text_pl": "Notowania NQ=F na interwale 15m utrzymują się w trendzie spadkowym poniżej linii EMA20 i EMA50 przy wskaźniku RSI na poziomie 48, co odzwierciedla trwającą presję podażową. Presję tę potęgują nagłe doniesienia o amerykańskim ataku militarnym na Kubę oraz nowe restrykcje eksportowe na chipy dla Chin.",
     "source": "gemini"
   },
   "meta": {
     "ai": "gemini",
     "ai_note": "gemini-3.5-flash-lite",
-    "news_count": 7,
+    "news_count": 9,
     "feeds": [
       "Investing.com Economy: 10",
       "Investing.com Stocks: 10",
@@ -176,17 +206,19 @@
       "Yahoo Finance AAPL: 20",
       "Yahoo Finance MSFT: 19",
       "Google News Nasdaq: 100",
-      "Google News Fed: 100",
+      "Google News Fed: BLAD HTTPError",
       "Google News Big Tech: 100",
-      "Google News Geopolitics: 88",
+      "Google News Geopolitics: 100",
       "Federal Reserve: 20"
     ],
-    "push_sent": [],
+    "push_sent": [
+      "Słabość spółek półprzewodnikowych w handlu przedsesyjnym: Arm spada o 3,9%, Nvidia o 2,8%"
+    ],
     "generator": "us100-market-radar backend",
     "ai_state": {
-      "last_attempt_at": "2026-12-28T12:55:54+00:00",
+      "last_attempt_at": "2026-12-28T13:01:42+00:00",
       "last_ok": true,
-      "last_success_at": "2026-12-28T12:55:54+00:00"
+      "last_success_at": "2026-12-28T13:01:42+00:00"
     }
   }
 }

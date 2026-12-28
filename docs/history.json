@@ -1,10 +1,25 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-28T13:55:54+01:00",
-  "updated_label": "Historia zaktualizowana: 28.12.2026 13:55 (czas PL)",
+  "updated_at": "2026-12-28T14:01:42+01:00",
+  "updated_label": "Historia zaktualizowana: 28.12.2026 14:01 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-28T12:51:11+00:00",
+  "last_headline_ai_at": "2026-12-28T13:01:42+00:00",
   "items": [
+    {
+      "id": "2bac57f70fa5b0ce",
+      "title_pl": "Spadek kursu akcji Micron nie wyczerpał ryzyka rynkowego",
+      "title_original": "Micron Stock's Drop Hasn't Used Up Its Market Risk",
+      "summary_pl": "Istotna wiadomość rynkowa (Yahoo Finance NVDA) – warto obserwować reakcję US100.",
+      "category": "RYNEK",
+      "impact": 3,
+      "direction": "SPADKOWY",
+      "sentiment_pl": "NIEKORZYSTNA",
+      "published_at": "2026-12-28T13:41+01:00",
+      "datetime_pl": "28.12.2026 13:41",
+      "source": "Yahoo Finance NVDA",
+      "url": "https://www.trefis.com/stock/mu/articles/638921/micron-stock-s-drop-hasn-t-used-up-its-market-risk/2026-12-28?.tsrc=rss",
+      "ai": "fallback"
+    },
     {
       "id": "3396b8418cc1bcc8",
       "title_pl": "Podsumowanie rynku: Trump eskaluje, Wall Street spada",
@@ -67,9 +82,9 @@
     },
     {
       "id": "ed5e0bcd464c89c7",
-      "title_pl": "Akcje spółek technologicznych spadają w obliczu nowych ograniczeń eksportowych",
+      "title_pl": "Akcje producentów chipów tracą w obliczu zbliżających się restrykcji eksportowych USA",
       "title_original": "Chip shares fall as strict new U.S. chip export curbs loom",
-      "summary_pl": "Ustawa ograniczająca dostęp Chin do chipów AI negatywnie wpływa na sektor technologiczny.",
+      "summary_pl": "Nowe przepisy dotyczące dostępu do zaawansowanych chipów AI obciążają sektor technologiczny.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "SPADKOWY",
@@ -214,6 +229,21 @@
       "source": "Google News Geopolitics / Livemint",
       "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPcDZpVFF6X3VQLWxqLVA2Vm5WdWc2ekRubmlfYTdSLVc2WV85T1JqR1dRTUNHazVYd3hwUmNDajhwNi1FZGZNTFpDOUtxS29ENkJmRDQ0X0NMdmJDUnNkcmdNVm03UW1oTkpMRVR4M1FJT0l0dlB3T0lSWkdlb3pCUXRxNU1IQm5BaFYxblpfQjJLT0VUVjRtNTZ2cnlJQ3NnVlpTNnQ3RlVEd1JScGdfNWFzc0d0UzAyVEtNeGVGcGhYLVpPSXlHd1FnaXNNTG92cGFhUmtiWlZXQUE0Rmdwb1QyTjhjd0o0SFpBeVpJcjYxNUVXNXZxejJhakRHWVhGdFdqMFowTDhZN2NIdWfSAZMCQVVfeXFMTTdVM2NuY1dXcXZVdXdSTzl0eDJjSFB5MllCdVZIdVMzd1E3T01hOTJUMFBqRC1VZjdVdkN5MXRjSnpIOE85b29PYmozRUU5RlZEblY5MWFpWGtHd0tjMzluLUVadllrSENuazhaTndidk9lUVpjZ05xWGxCaHdWc1FoZnJNWnFibkVzdFgzZlpHVWtPTi02c3h2bEF5U09qQk9TVm5MS0FDME1ySTJyRlJrbTRUcG9QYnB4WmZuSDZBM2pmMjRGWTB4Y2dDQUR3eWxmczdPN0czbTU2Um15UXBNdUNoOWRUZ0pscVo5elpZa2h2T0ViUlJtbkxBdmtubDhLMW9JTE5zOGxIVlF6emR4azQ?oc=5",
       "ai": "fallback"
+    },
+    {
+      "id": "3cee50bdf967f608",
+      "title_pl": "Słabość spółek półprzewodnikowych w handlu przedsesyjnym: Arm spada o 3,9%, Nvidia o 2,8%",
+      "title_original": "Chip Stocks Broadly Weaker in US Premarket; Arm Leads Declines Down 3.9%, Nvidia Falls 2.8%",
+      "summary_pl": "Wyprzedaż liderów technologicznych negatywnie wpływa na cały indeks Nasdaq 100.",
+      "category": "WAŻNE",
+      "impact": 4,
+      "direction": "SPADKOWY",
+      "sentiment_pl": "NIEKORZYSTNA",
+      "published_at": "2026-12-28T11:25+01:00",
+      "datetime_pl": "28.12.2026 11:25",
+      "source": "Google News Big Tech / BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB0R2l1bWYyZ0dFZkRwbmhmcHcwOEhGRlBZSWlWT25ZR0V4Yi1vUFpyT3NZcWdvNGJQc0pCUVdWMDlNeUdwZzJiZTR4bDB5Sk1WbjlZWUw0U1loU29CNmpXNDBKX2xsRE9mN2d4Q1VvYVpXbVBpQlE?oc=5",
+      "ai": "gemini"
     },
     {
       "id": "b8d711262978a8b0",
@@ -592,10 +622,10 @@
     },
     {
       "id": "4c351a1185e155dd",
-      "title_pl": "ASML i STMicro tracą 2% na otwarciu w Europie przy spadku kontraktów na Nasdaq",
+      "title_pl": "ASML i STMicro tracą po 2% na starcie sesji w Europie, a kontrakty na Nasdaq zniżkują o 1,2%",
       "title_original": "ASML and STMicro fall 2% at Europe's open as Nasdaq futures slide 1.2%",
-      "summary_pl": "Wyprzedaż w europejskim sektorze półprzewodników potwierdza globalny odwrót od technologii przed sesją w USA.",
-      "category": "RYNEK",
+      "summary_pl": "Globalny odwrót od akcji technologicznych rozlewa się z rynków azjatyckich i europejskich.",
+      "category": "WAŻNE",
       "impact": 4,
       "direction": "SPADKOWY",
       "sentiment_pl": "NIEKORZYSTNA",
@@ -2934,10 +2964,25 @@
     {
       "date": "2026-12-28",
       "date_pl": "poniedziałek, 28.12.2026",
-      "headline_pl": "Kontrakty na giełdy w USA spadają po ataku na Kubę i restrykcjach chipowych",
-      "headline_source": "fallback",
-      "items_sig": "f03265050294",
+      "headline_pl": "Kontrakty na Nasdaq 100 spadają po ataku USA na Kubę i restrykcjach chipowych",
+      "headline_source": "gemini",
+      "items_sig": "e920b8c58162",
       "items": [
+        {
+          "id": "2bac57f70fa5b0ce",
+          "title_pl": "Spadek kursu akcji Micron nie wyczerpał ryzyka rynkowego",
+          "title_original": "Micron Stock's Drop Hasn't Used Up Its Market Risk",
+          "summary_pl": "Istotna wiadomość rynkowa (Yahoo Finance NVDA) – warto obserwować reakcję US100.",
+          "category": "RYNEK",
+          "impact": 3,
+          "direction": "SPADKOWY",
+          "sentiment_pl": "NIEKORZYSTNA",
+          "published_at": "2026-12-28T13:41+01:00",
+          "datetime_pl": "28.12.2026 13:41",
+          "source": "Yahoo Finance NVDA",
+          "url": "https://www.trefis.com/stock/mu/articles/638921/micron-stock-s-drop-hasn-t-used-up-its-market-risk/2026-12-28?.tsrc=rss",
+          "ai": "fallback"
+        },
         {
           "id": "3396b8418cc1bcc8",
           "title_pl": "Podsumowanie rynku: Trump eskaluje, Wall Street spada",
@@ -3000,9 +3045,9 @@
         },
         {
           "id": "ed5e0bcd464c89c7",
-          "title_pl": "Akcje spółek technologicznych spadają w obliczu nowych ograniczeń eksportowych",
+          "title_pl": "Akcje producentów chipów tracą w obliczu zbliżających się restrykcji eksportowych USA",
           "title_original": "Chip shares fall as strict new U.S. chip export curbs loom",
-          "summary_pl": "Ustawa ograniczająca dostęp Chin do chipów AI negatywnie wpływa na sektor technologiczny.",
+          "summary_pl": "Nowe przepisy dotyczące dostępu do zaawansowanych chipów AI obciążają sektor technologiczny.",
           "category": "WAŻNE",
           "impact": 4,
           "direction": "SPADKOWY",
@@ -3147,6 +3192,21 @@
           "source": "Google News Geopolitics / Livemint",
           "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPcDZpVFF6X3VQLWxqLVA2Vm5WdWc2ekRubmlfYTdSLVc2WV85T1JqR1dRTUNHazVYd3hwUmNDajhwNi1FZGZNTFpDOUtxS29ENkJmRDQ0X0NMdmJDUnNkcmdNVm03UW1oTkpMRVR4M1FJT0l0dlB3T0lSWkdlb3pCUXRxNU1IQm5BaFYxblpfQjJLT0VUVjRtNTZ2cnlJQ3NnVlpTNnQ3RlVEd1JScGdfNWFzc0d0UzAyVEtNeGVGcGhYLVpPSXlHd1FnaXNNTG92cGFhUmtiWlZXQUE0Rmdwb1QyTjhjd0o0SFpBeVpJcjYxNUVXNXZxejJhakRHWVhGdFdqMFowTDhZN2NIdWfSAZMCQVVfeXFMTTdVM2NuY1dXcXZVdXdSTzl0eDJjSFB5MllCdVZIdVMzd1E3T01hOTJUMFBqRC1VZjdVdkN5MXRjSnpIOE85b29PYmozRUU5RlZEblY5MWFpWGtHd0tjMzluLUVadllrSENuazhaTndidk9lUVpjZ05xWGxCaHdWc1FoZnJNWnFibkVzdFgzZlpHVWtPTi02c3h2bEF5U09qQk9TVm5MS0FDME1ySTJyRlJrbTRUcG9QYnB4WmZuSDZBM2pmMjRGWTB4Y2dDQUR3eWxmczdPN0czbTU2Um15UXBNdUNoOWRUZ0pscVo5elpZa2h2T0ViUlJtbkxBdmtubDhLMW9JTE5zOGxIVlF6emR4azQ?oc=5",
           "ai": "fallback"
+        },
+        {
+          "id": "3cee50bdf967f608",
+          "title_pl": "Słabość spółek półprzewodnikowych w handlu przedsesyjnym: Arm spada o 3,9%, Nvidia o 2,8%",
+          "title_original": "Chip Stocks Broadly Weaker in US Premarket; Arm Leads Declines Down 3.9%, Nvidia Falls 2.8%",
+          "summary_pl": "Wyprzedaż liderów technologicznych negatywnie wpływa na cały indeks Nasdaq 100.",
+          "category": "WAŻNE",
+          "impact": 4,
+          "direction": "SPADKOWY",
+          "sentiment_pl": "NIEKORZYSTNA",
+          "published_at": "2026-12-28T11:25+01:00",
+          "datetime_pl": "28.12.2026 11:25",
+          "source": "Google News Big Tech / BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB0R2l1bWYyZ0dFZkRwbmhmcHcwOEhGRlBZSWlWT25ZR0V4Yi1vUFpyT3NZcWdvNGJQc0pCUVdWMDlNeUdwZzJiZTR4bDB5Sk1WbjlZWUw0U1loU29CNmpXNDBKX2xsRE9mN2d4Q1VvYVpXbVBpQlE?oc=5",
+          "ai": "gemini"
         },
         {
           "id": "b8d711262978a8b0",
@@ -3525,10 +3585,10 @@
         },
         {
           "id": "4c351a1185e155dd",
-          "title_pl": "ASML i STMicro tracą 2% na otwarciu w Europie przy spadku kontraktów na Nasdaq",
+          "title_pl": "ASML i STMicro tracą po 2% na starcie sesji w Europie, a kontrakty na Nasdaq zniżkują o 1,2%",
           "title_original": "ASML and STMicro fall 2% at Europe's open as Nasdaq futures slide 1.2%",
-          "summary_pl": "Wyprzedaż w europejskim sektorze półprzewodników potwierdza globalny odwrót od technologii przed sesją w USA.",
-          "category": "RYNEK",
+          "summary_pl": "Globalny odwrót od akcji technologicznych rozlewa się z rynków azjatyckich i europejskich.",
+          "category": "WAŻNE",
           "impact": 4,
           "direction": "SPADKOWY",
           "sentiment_pl": "NIEKORZYSTNA",
