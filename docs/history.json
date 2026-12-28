@@ -1,10 +1,25 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-28T15:36:08+01:00",
-  "updated_label": "Historia zaktualizowana: 28.12.2026 15:36 (czas PL)",
+  "updated_at": "2026-12-28T15:51:01+01:00",
+  "updated_label": "Historia zaktualizowana: 28.12.2026 15:51 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-28T14:36:08+00:00",
+  "last_headline_ai_at": "2026-12-28T14:51:01+00:00",
   "items": [
+    {
+      "id": "55464133a54b995c",
+      "title_pl": "Trump w sprawie Kuby: Staraliśmy się wyeliminować drony szturmowe i program rakietowy. Ataki zakończyły się pełnym sukcesem.",
+      "title_original": "Trump on Cuba: We sought to eliminate attack drones and the missile program. Strikes were a complete success.",
+      "summary_pl": "Istotna wiadomość rynkowa (FinancialJuice) – warto obserwować reakcję US100.",
+      "category": "WAŻNE",
+      "impact": 4,
+      "direction": "SPADKOWY",
+      "sentiment_pl": "NIEKORZYSTNA",
+      "published_at": "2026-12-28T15:50+01:00",
+      "datetime_pl": "28.12.2026 15:50",
+      "source": "FinancialJuice",
+      "url": "https://www.financialjuice.com/News/9909379/Trump-on-Cuba-We-sought-to-eliminate-attack-drones-and-the-missile-program-Strikes-were-a-complete-success.aspx?xy=rss",
+      "ai": "fallback"
+    },
     {
       "id": "74d38435c929e99c",
       "title_pl": "Ograniczenia eksportu chipów i strajki w sprawie Kuby są czynnikami wpływającymi na spadki na giełdach w USA",
@@ -3249,10 +3264,25 @@
     {
       "date": "2026-12-28",
       "date_pl": "poniedziałek, 28.12.2026",
-      "headline_pl": "Spadki kontraktów na giełdach w USA po ataku na Kubę i ograniczeniach eksportu chipów AI",
+      "headline_pl": "Spadki kontraktów na giełdach w USA po ataku na Kubę i ograniczeniach eksportu chipów",
       "headline_source": "gemini",
-      "items_sig": "e62f88315675",
+      "items_sig": "7cefdbec5977",
       "items": [
+        {
+          "id": "55464133a54b995c",
+          "title_pl": "Trump w sprawie Kuby: Staraliśmy się wyeliminować drony szturmowe i program rakietowy. Ataki zakończyły się pełnym sukcesem.",
+          "title_original": "Trump on Cuba: We sought to eliminate attack drones and the missile program. Strikes were a complete success.",
+          "summary_pl": "Istotna wiadomość rynkowa (FinancialJuice) – warto obserwować reakcję US100.",
+          "category": "WAŻNE",
+          "impact": 4,
+          "direction": "SPADKOWY",
+          "sentiment_pl": "NIEKORZYSTNA",
+          "published_at": "2026-12-28T15:50+01:00",
+          "datetime_pl": "28.12.2026 15:50",
+          "source": "FinancialJuice",
+          "url": "https://www.financialjuice.com/News/9909379/Trump-on-Cuba-We-sought-to-eliminate-attack-drones-and-the-missile-program-Strikes-were-a-complete-success.aspx?xy=rss",
+          "ai": "fallback"
+        },
         {
           "id": "74d38435c929e99c",
           "title_pl": "Ograniczenia eksportu chipów i strajki w sprawie Kuby są czynnikami wpływającymi na spadki na giełdach w USA",
