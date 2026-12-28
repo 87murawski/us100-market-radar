@@ -1,15 +1,15 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-28T21:31:30+01:00",
-  "updated_label": "Historia zaktualizowana: 28.12.2026 21:31 (czas PL)",
+  "updated_at": "2026-12-28T21:41:04+01:00",
+  "updated_label": "Historia zaktualizowana: 28.12.2026 21:41 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-28T20:31:30+00:00",
+  "last_headline_ai_at": "2026-12-28T20:41:04+00:00",
   "items": [
     {
       "id": "13e3e4a0fe7c28c9",
-      "title_pl": "Światowe giełdy pod presją, dolar zyskuje po amerykańskim uderzeniu na Kubę",
+      "title_pl": "Światowe giełdy pod presją, dolar rośnie po amerykańskim ataku na Kubę",
       "title_original": "World stocks under pressure, dollar gains after US strike on Cuba",
-      "summary_pl": "Globalny odwrót od akcji wspiera walutę bezpiecznej przystani kosztem indeksów.",
+      "summary_pl": "Geopolitika i interwencja zbrojna zwiększają awersję do ryzyka na rynkach akcji.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "WZROSTOWY",
@@ -22,9 +22,9 @@
     },
     {
       "id": "ddaa9711b21f1cb7",
-      "title_pl": "Nvidia, AMD i Micron na czele wyprzedaży chipów przed nowymi restrykcjami",
+      "title_pl": "Nvidia, AMD i Micron prowadzą wyprzedaż chipów w obliczu restrykcji eksportowych",
       "title_original": "Nvidia, AMD and Micron Stocks Leads Chip Sell-Off as U.S. Export Curbs Loom",
-      "summary_pl": "Zaostrzenie polityki exportowej wobec Chin silnie uderza w segment półprzewodników.",
+      "summary_pl": "Nowe ograniczenia dla procesorów Blackwell w Chinach negatywnie wpływają na sektor półprzewodników.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "SPADKOWY",
@@ -54,9 +54,9 @@
     },
     {
       "id": "20a2460976edde22",
-      "title_pl": "Łączna wartość ofert na 3-miesięczne bony skarbowe złożonych do Fed wynosi 8,9 mld USD.",
+      "title_pl": "Popyt na 3-miesięczne bon skarbowe Fed wyniósł 8,9 mld USD",
       "title_original": "Fed bids for 3-month bills total $8.9 bln.",
-      "summary_pl": "Informacja makroekonomiczna (FinancialJuice), która może wpłynąć na nastroje na Nasdaq 100.",
+      "summary_pl": "Operacje krótkoterminowe Fed mają neutralny przebieg dla bieżących nastrojów technologicznych.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -65,7 +65,7 @@
       "datetime_pl": "28.12.2026 18:45",
       "source": "FinancialJuice",
       "url": "https://www.financialjuice.com/News/9909560/Fed-bids-for-3-month-bills-total-89-bln.aspx?xy=rss",
-      "ai": "fallback"
+      "ai": "gemini"
     },
     {
       "id": "061837ec16b3b7d9",
@@ -130,9 +130,9 @@
     },
     {
       "id": "96c2226c06ea0386",
-      "title_pl": "Trump nazywa Rezerwę Federalną 'najbardziej niebezpiecznym wrogiem Ameryki'",
+      "title_pl": "Trump nazywa Fed „najgroźniejszym wrogiem Ameryki”",
       "title_original": "Trump Calls the Fed America’s ‘Most Dangerous Enemy.’ I’m a CPA: Inflation Is the Bigger Threat to Retirees",
-      "summary_pl": "Krytyka banku centralnego wprowadza dodatkowy element niepewności co do polityki monetarnej.",
+      "summary_pl": "Krytyka banku centralnego zwiększa niepewność co do przyszłej polityki monetarnej USA.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -207,7 +207,7 @@
       "id": "ae31db794d936b9e",
       "title_pl": "Trump zakończył konferencję prasową dotyczącą sytuacji w sprawie Kuby",
       "title_original": "Trump ends news conference on Cuba",
-      "summary_pl": "Wypowiedzi o operacji militarnej zwiększają niepewność polityczną i ciążą kontraktom.",
+      "summary_pl": "Wypowiedzi polityczne podtrzymują napięcie geopolityczne, osłabiając risk-appetite.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -220,9 +220,9 @@
     },
     {
       "id": "8f3a92a2a58a13f8",
-      "title_pl": "Indeks aktywności biznesowej Dallas Fed spada do -1.9",
+      "title_pl": "Indeks aktywności biznesowej Dallas Fed wyniósł -1.9",
       "title_original": "Dallas Fed Mfg. Bus. Index Actual -1.9 (Forecast 5, Previous 6.80)",
-      "summary_pl": "Słabsze dane makroekonomiczne z przemysłu mogą wpływać na nastroje inwestorów na Wall Street.",
+      "summary_pl": "Słabsze dane regionalne z przemysłu lekko obciążają sentyment wokół kondycji gospodarki.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -3583,15 +3583,15 @@
     {
       "date": "2026-12-28",
       "date_pl": "poniedziałek, 28.12.2026",
-      "headline_pl": "Spadki na Wall Street i umocnienie dolara po ataku na Kubę oraz ograniczeniach eksportu chipów",
+      "headline_pl": "Spadki na Wall Street po ataku USA na Kubę i nowych restrykcjach na chipy",
       "headline_source": "gemini",
-      "items_sig": "b03ee85b55e8",
+      "items_sig": "34a04dad84b2",
       "items": [
         {
           "id": "13e3e4a0fe7c28c9",
-          "title_pl": "Światowe giełdy pod presją, dolar zyskuje po amerykańskim uderzeniu na Kubę",
+          "title_pl": "Światowe giełdy pod presją, dolar rośnie po amerykańskim ataku na Kubę",
           "title_original": "World stocks under pressure, dollar gains after US strike on Cuba",
-          "summary_pl": "Globalny odwrót od akcji wspiera walutę bezpiecznej przystani kosztem indeksów.",
+          "summary_pl": "Geopolitika i interwencja zbrojna zwiększają awersję do ryzyka na rynkach akcji.",
           "category": "WAŻNE",
           "impact": 4,
           "direction": "WZROSTOWY",
@@ -3604,9 +3604,9 @@
         },
         {
           "id": "ddaa9711b21f1cb7",
-          "title_pl": "Nvidia, AMD i Micron na czele wyprzedaży chipów przed nowymi restrykcjami",
+          "title_pl": "Nvidia, AMD i Micron prowadzą wyprzedaż chipów w obliczu restrykcji eksportowych",
           "title_original": "Nvidia, AMD and Micron Stocks Leads Chip Sell-Off as U.S. Export Curbs Loom",
-          "summary_pl": "Zaostrzenie polityki exportowej wobec Chin silnie uderza w segment półprzewodników.",
+          "summary_pl": "Nowe ograniczenia dla procesorów Blackwell w Chinach negatywnie wpływają na sektor półprzewodników.",
           "category": "WAŻNE",
           "impact": 4,
           "direction": "SPADKOWY",
@@ -3636,9 +3636,9 @@
         },
         {
           "id": "20a2460976edde22",
-          "title_pl": "Łączna wartość ofert na 3-miesięczne bony skarbowe złożonych do Fed wynosi 8,9 mld USD.",
+          "title_pl": "Popyt na 3-miesięczne bon skarbowe Fed wyniósł 8,9 mld USD",
           "title_original": "Fed bids for 3-month bills total $8.9 bln.",
-          "summary_pl": "Informacja makroekonomiczna (FinancialJuice), która może wpłynąć na nastroje na Nasdaq 100.",
+          "summary_pl": "Operacje krótkoterminowe Fed mają neutralny przebieg dla bieżących nastrojów technologicznych.",
           "category": "MAKRO",
           "impact": 3,
           "direction": "NEUTRALNY",
@@ -3647,7 +3647,7 @@
           "datetime_pl": "28.12.2026 18:45",
           "source": "FinancialJuice",
           "url": "https://www.financialjuice.com/News/9909560/Fed-bids-for-3-month-bills-total-89-bln.aspx?xy=rss",
-          "ai": "fallback"
+          "ai": "gemini"
         },
         {
           "id": "061837ec16b3b7d9",
@@ -3712,9 +3712,9 @@
         },
         {
           "id": "96c2226c06ea0386",
-          "title_pl": "Trump nazywa Rezerwę Federalną 'najbardziej niebezpiecznym wrogiem Ameryki'",
+          "title_pl": "Trump nazywa Fed „najgroźniejszym wrogiem Ameryki”",
           "title_original": "Trump Calls the Fed America’s ‘Most Dangerous Enemy.’ I’m a CPA: Inflation Is the Bigger Threat to Retirees",
-          "summary_pl": "Krytyka banku centralnego wprowadza dodatkowy element niepewności co do polityki monetarnej.",
+          "summary_pl": "Krytyka banku centralnego zwiększa niepewność co do przyszłej polityki monetarnej USA.",
           "category": "MAKRO",
           "impact": 3,
           "direction": "NEUTRALNY",
@@ -3789,7 +3789,7 @@
           "id": "ae31db794d936b9e",
           "title_pl": "Trump zakończył konferencję prasową dotyczącą sytuacji w sprawie Kuby",
           "title_original": "Trump ends news conference on Cuba",
-          "summary_pl": "Wypowiedzi o operacji militarnej zwiększają niepewność polityczną i ciążą kontraktom.",
+          "summary_pl": "Wypowiedzi polityczne podtrzymują napięcie geopolityczne, osłabiając risk-appetite.",
           "category": "RYNEK",
           "impact": 3,
           "direction": "NEUTRALNY",
@@ -3802,9 +3802,9 @@
         },
         {
           "id": "8f3a92a2a58a13f8",
-          "title_pl": "Indeks aktywności biznesowej Dallas Fed spada do -1.9",
+          "title_pl": "Indeks aktywności biznesowej Dallas Fed wyniósł -1.9",
           "title_original": "Dallas Fed Mfg. Bus. Index Actual -1.9 (Forecast 5, Previous 6.80)",
-          "summary_pl": "Słabsze dane makroekonomiczne z przemysłu mogą wpływać na nastroje inwestorów na Wall Street.",
+          "summary_pl": "Słabsze dane regionalne z przemysłu lekko obciążają sentyment wokół kondycji gospodarki.",
           "category": "MAKRO",
           "impact": 3,
           "direction": "NEUTRALNY",
