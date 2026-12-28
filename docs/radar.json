@@ -1,21 +1,21 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-28T14:46:11+01:00",
-  "updated_time_pl": "14:46",
-  "updated_label": "Aktualizacja: 14:46 (czas PL)",
+  "updated_at": "2026-12-28T14:51:08+01:00",
+  "updated_time_pl": "14:51",
+  "updated_label": "Aktualizacja: 14:51 (czas PL)",
   "market": {
     "symbol": "NQ=F",
     "label": "US100 (NQ=F · nie XTB)",
-    "price": 28061.0,
-    "price_pl": "28 061,0",
+    "price": 28064.5,
+    "price_pl": "28 064,5",
     "prev_close": 28272.5,
-    "change_pct": -0.748,
-    "change_pl": "-0,75% · dzisiaj",
+    "change_pct": -0.736,
+    "change_pl": "-0,74% · dzisiaj",
     "market_open": true,
     "data_stale": false,
     "status": "NA ŻYWO",
-    "last_trade_pl": "28.12.2026 14:36",
-    "last_trade_ts": 1798464971,
+    "last_trade_pl": "28.12.2026 14:41",
+    "last_trade_ts": 1798465266,
     "day_high": 28283.0,
     "day_low": 27861.0,
     "data_ok": true,
@@ -24,23 +24,23 @@
   "trend": {
     "status": "WZROSTOWY",
     "basis": "15m · EMA5/20/50 + RSI",
-    "detail": "Cena > EMA20 · RSI 61 (tło: EMA20 < EMA50)",
-    "ema5": 28025.61,
-    "ema20": 28002.07,
-    "ema50": 28030.0,
-    "rsi14": 61.2,
+    "detail": "Cena > EMA20 · RSI 62 (tło: EMA20 < EMA50)",
+    "ema5": 28026.78,
+    "ema20": 28002.41,
+    "ema50": 28030.13,
+    "rsi14": 61.8,
     "atr14": 40.12,
-    "ema_gap_atr": -0.696,
-    "ema20_slope_1h": 16.12,
-    "close_15m": 28061.0,
+    "ema_gap_atr": -0.691,
+    "ema20_slope_1h": 16.46,
+    "close_15m": 28064.5,
     "strength": 44,
     "interval": "15m",
     "move_now": {
       "status": "WZROSTOWY",
       "label": "teraz",
       "basis": "5m · ostatnie 90 min",
-      "bar_ts": 1798464600,
-      "range_high": 28059.0,
+      "bar_ts": 1798464900,
+      "range_high": 28073.25,
       "range_low": 27942.0
     }
   },
@@ -52,8 +52,8 @@
       "title_original": "US Strike On Cuba, Chip Export Curbs Cloud Market’s Santa Rally As Fed Minutes Loom: 3 Charts To Watch This Week",
       "published_at": "2026-12-28T14:02+01:00",
       "time_pl": "14:02",
-      "title_pl": "Atak na Kubę i ograniczenia eksportu chipów zagrażają rajdowi Świętego Mikołaja",
-      "summary_pl": "Kombinacja napięć geopolitycznych i restrykcji uderza w sentyment technologiczny.",
+      "title_pl": "Atak na Kubę i restrykcje na chipy zagrażają rajdowi Świętego Mikołaja",
+      "summary_pl": "Kumulacja negatywnych wiadomości geopolitycznych i regulacyjnych hamuje wzrosty na rynku.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "SPADKOWY",
@@ -123,6 +123,21 @@
       "sentiment_pl": "NEUTRALNA"
     },
     {
+      "id": "15489c9d92a9725f",
+      "source": "Google News Big Tech / TVP World",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcy1BUTVNQUN4Wk0yQV9TQ2hUTVNTZ3NOdEJCSl9XRkxUT0x0OGd4NFBVVjJZcUszTU1VTXJlVGl3b2prSEdDVmZpQ3FaYXJsenRZeGhWaVFHNHZkLWxvVU9McjlVYlgwQi1kSHZtWl9HUV9UUnRSNGRwM1lNa1pzVlIzYTVoSnIwUzFGX0RGRmdiYWM?oc=5",
+      "title_original": "Singapore charges tech firm at the heart of Nvidia chip export case",
+      "published_at": "2026-12-28T12:05+01:00",
+      "time_pl": "12:05",
+      "title_pl": "Singapur stawia zarzuty firmie technologicznej powiązanej ze sprawą chipów Nvidii",
+      "summary_pl": "Kłopoty wokół nielegalnego obrotu technologiami AI zwiększają presję regulacyjną.",
+      "category": "MAKRO",
+      "impact": 3,
+      "direction": "NEUTRALNY",
+      "ai": "gemini",
+      "sentiment_pl": "NEUTRALNA"
+    },
+    {
       "id": "5cff1209bc021e0c",
       "source": "Google News Nasdaq / Barron's",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNcHNsX2twTzZYaXh4SzNjV2w5QlZvd2ZyRkRFUldlZXJhZFF6QUh3Q0JRZ3Uzc1dCWmNjVUIxZS1sOVoyQVBOS3BoeWNod3hsa2NkdDhwLTBLU0pTc0k5UDFpeTBuZFY1cFhBc3pma2JUNGpGTWctMzlOVEppS2s1THliLXdtSXd6TDg2R0xodWRWTjA3R2Z5SS1wNkdZQkRaX0RGWEszZUNrbkFOd1I1MFlXcUdvN201eFQ3VVJaMWl1RVhXZ3c?oc=5",
@@ -147,22 +162,6 @@
       "time_pl": "13:27",
       "title_pl": "Podsumowanie rynku: Trump eskaluje, Wall Street spada",
       "summary_pl": "Wiadomość rynkowa (Google News Fed / XTB.com) dotycząca spółek lub nastrojów na giełdzie USA.",
-      "category": "RYNEK",
-      "impact": 3,
-      "direction": "SPADKOWY",
-      "ai": "fallback",
-      "translated_by": "mt",
-      "sentiment_pl": "NIEKORZYSTNA"
-    },
-    {
-      "id": "327b3324613df558",
-      "source": "Yahoo Finance NVDA",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-falls-singapore-charges-121553427.html?.tsrc=rss",
-      "title_original": "Nvidia Stock Falls as Singapore Charges Former Customer in $162 Million Chip Case",
-      "published_at": "2026-12-28T13:15+01:00",
-      "time_pl": "13:15",
-      "title_pl": "Kurs akcji Nvidii spada po tym, jak Singapur oskarżył byłego klienta w sprawie dotyczącej układów scalonych o wartości 162 milionów dolarów",
-      "summary_pl": "Wiadomość rynkowa (Yahoo Finance NVDA) dotycząca spółek lub nastrojów na giełdzie USA.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -251,7 +250,7 @@
     }
   ],
   "analysis": {
-    "text_pl": "Notowania NQ=F na wykresie 15-minutowym utrzymują się powyżej EMA20 przy RSI na poziomie 61, mimo negatywnej presji w sesji dziennej. Głównymi motorami ruchów pozostają niespodziewany atak militarny USA na Kubę oraz zapowiedź surowszych ograniczeń eksportu chipów AI do Chin.",
+    "text_pl": "Notowania kontraktów NQ=F utrzymują się powyżej EMA20 przy wskaźniku RSI na poziomie 62, co technicznie wskazuje na krótkoterminową siłę pomimo negatywnego tła szerszych średnich. Głównymi czynnikami napędzającymi rynkową niepewność w ostatnich godzinach są niespodziewany atak wojskowy USA na Kubę oraz wejście w życie surowych ograniczeń na eksport chipów AI do Chin.",
     "source": "gemini"
   },
   "meta": {
@@ -259,6 +258,7 @@
     "ai_note": "gemini-3.5-flash-lite",
     "news_count": 13,
     "feeds": [
+      "FinancialJuice: 100",
       "Investing.com Economy: 10",
       "Investing.com Stocks: 10",
       "CNBC Top News: 30",
@@ -273,16 +273,16 @@
       "Yahoo Finance MSFT: 19",
       "Google News Nasdaq: 100",
       "Google News Fed: 100",
-      "Google News Big Tech: BLAD HTTPError",
+      "Google News Big Tech: 100",
       "Google News Geopolitics: 100",
       "Federal Reserve: 20"
     ],
     "push_sent": [],
     "generator": "us100-market-radar backend",
     "ai_state": {
-      "last_attempt_at": "2026-12-28T13:46:11+00:00",
+      "last_attempt_at": "2026-12-28T13:51:08+00:00",
       "last_ok": true,
-      "last_success_at": "2026-12-28T13:46:11+00:00"
+      "last_success_at": "2026-12-28T13:51:08+00:00"
     }
   }
 }
