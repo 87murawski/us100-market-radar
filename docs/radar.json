@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-28T23:21:06+01:00",
-  "updated_time_pl": "23:21",
-  "updated_label": "Aktualizacja: 23:21 (czas PL)",
+  "updated_at": "2026-12-28T23:25:55+01:00",
+  "updated_time_pl": "23:25",
+  "updated_label": "Aktualizacja: 23:25 (czas PL)",
   "market": {
     "symbol": "^NDX",
     "label": "US100 (^NDX · zamknięcie sesji 22:00 · nie XTB)",
@@ -19,30 +19,30 @@
     "day_high": 27949.277,
     "day_low": 27651.709,
     "data_ok": true,
-    "note": "Cena zamknięcia indeksu Nasdaq 100 (^NDX) o 22:00 z Yahoo Finance – może różnić się od ceny US100 na XTB. Po sesji QQQ: -0,28% względem zamknięcia; tendencja i strzałka 'teraz' są liczone na żywo z QQQ."
+    "note": "Cena zamknięcia indeksu Nasdaq 100 (^NDX) o 22:00 z Yahoo Finance – może różnić się od ceny US100 na XTB. Po sesji QQQ: -0,29% względem zamknięcia; tendencja i strzałka 'teraz' są liczone na żywo z QQQ."
   },
   "trend": {
     "status": "WZROSTOWY",
-    "basis": "Trend na żywo: QQQ 23:20",
-    "detail": "EMA20 > EMA50 · RSI 63 · QQQ -0,28% (po sesji)",
-    "ema5": 678.9,
+    "basis": "Trend na żywo: QQQ 23:25",
+    "detail": "EMA20 > EMA50 · RSI 62 · QQQ -0,29% (po sesji)",
+    "ema5": 678.88,
     "ema20": 678.02,
-    "ema50": 677.22,
-    "rsi14": 62.6,
+    "ema50": 677.21,
+    "rsi14": 62.1,
     "atr14": 0.77,
-    "ema_gap_atr": 1.046,
-    "ema20_slope_1h": 0.46,
-    "close_15m": 678.93,
-    "strength": 89,
+    "ema_gap_atr": 1.041,
+    "ema20_slope_1h": 0.45,
+    "close_15m": 678.88,
+    "strength": 88,
     "interval": "15m",
     "source": "QQQ",
-    "source_time_pl": "23:20",
-    "source_change_pct": -0.281,
+    "source_time_pl": "23:25",
+    "source_change_pct": -0.288,
     "move_now": {
       "status": "KONSOLIDACJA",
       "label": "teraz",
       "basis": "1m · ostatnie 25 min",
-      "bar_ts": 1798496454,
+      "bar_ts": 1798496755,
       "range_high": 679.1,
       "range_low": 678.67
     }
@@ -101,8 +101,8 @@
       "title_original": "Trump Wants Lower Interest Rates. Wall Street Is Debating How High They’ll Go.",
       "published_at": "2026-12-28T22:21+01:00",
       "time_pl": "22:21",
-      "title_pl": "Trump chce niższych stóp, a Wall Street debatuje nad ich ścieżką",
-      "summary_pl": "Dyskusja o przyszłej polityce monetarnej Fed i presja polityczna zwiększają zmienność na rynkach akcji.",
+      "title_pl": "Trump chce niższych stóp procentowych, a Wall Street debatuje",
+      "summary_pl": "Komentarze polityczne o stopach Fed wpływają na oczekiwania rynkowe.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -235,7 +235,7 @@
     }
   ],
   "analysis": {
-    "text_pl": "Wykres QQQ na interwale 15m utrzymuje układ wzrostowy z EMA20 powyżej EMA50 oraz RSI na poziomie 63, pomimo lekkiego cofnięcia o 0,28% po sesji. Rynek pozostaje pod głównym wpływem napięć geopolitycznych po amerykańskim ataku na Kubę oraz obaw wokół nowych ograniczeń eksportu chipów do Chin.",
+    "text_pl": "Mimo że na wykresie 15m instrumentu QQQ wskaźnik EMA20 znajduje się ponad EMA50 przy RSI na poziomie 62, rynek pozostaje zamknięty po niedawnej sesji na minusie. Głównymi czynnikami presji na indeks są niespodziewany atak USA na Kubę oraz nowe restrykcije eksportowe na chipy do Chin.",
     "source": "gemini"
   },
   "meta": {
@@ -265,9 +265,9 @@
     "push_sent": [],
     "generator": "us100-market-radar backend",
     "ai_state": {
-      "last_attempt_at": "2026-12-28T22:21:06+00:00",
+      "last_attempt_at": "2026-12-28T22:25:55+00:00",
       "last_ok": true,
-      "last_success_at": "2026-12-28T22:21:06+00:00"
+      "last_success_at": "2026-12-28T22:25:55+00:00"
     }
   }
 }
