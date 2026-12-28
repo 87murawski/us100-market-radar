@@ -31,6 +31,10 @@ object MarketSchedule {
     /** Próg uznania notowania za przestarzałe przy otwartym rynku (Yahoo CME ma ok. 10 min opóźnienia). */
     const val PRICE_STALE_MINUTES = 25L
 
+    const val NQ_DELAYED_LABEL = "US100 (NQ=F · opóźnienie ok. 10 min · nie XTB)"
+    const val NQ_CLOSED_LABEL = "US100 (NQ=F · ostatnie notowanie · nie XTB)"
+    const val NQ_CHANGE_REF = "vs poprzednie rozliczenie NQ=F"
+
     /** Próg uznania wiadomości z serwera za opóźnione przy otwartym rynku. */
     const val NEWS_STALE_MINUTES = 35L
 
@@ -98,7 +102,23 @@ object MarketSchedule {
                 priceAgeMinutes = ageMin,
             )
         }
-        val stale = ageMin == null || ageMin > PRICE_STALE_MINUTES
+        // Zaraz po otwarciu CME o 18:00 ET opóźniony kanał jeszcze przez kilka minut podaje
+        // ostatnie notowanie sprzed przerwy. Nie oznaczaj tego od razu jako starych danych.
+        val ny = now.atZone(NEW_YORK)
+        val minutes = ny.hour * 60 + ny.minute
+        val reopenGrace = minutes in (18 * 60) until (18 * 60 + 20) && priceTime != null && run {
+            var probe = ny.withHour(18).withMinute(0).withSecond(0).withNano(0).minusMinutes(1)
+            var grace = false
+            for (i in 0 until 5 * 24 * 4) {
+                if (isMarketOpen(probe.toInstant())) {
+                    grace = !priceTime.isBefore(probe.toInstant().minusSeconds(PRICE_STALE_MINUTES * 60))
+                    break
+                }
+                probe = probe.minusMinutes(15)
+            }
+            grace
+        }
+        val stale = ageMin == null || (ageMin > PRICE_STALE_MINUTES && !reopenGrace)
         return if (stale) {
             MarketStatus(
                 open = true,

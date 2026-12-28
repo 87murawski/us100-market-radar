@@ -830,7 +830,7 @@ private fun TopCards(data: RadarData?) {
                 color = if (pct > 0) Green else if (pct < 0) Red else TextMuted,
                 fontSize = 13.sp,
                 fontWeight = FontWeight.SemiBold,
-                maxLines = 1
+                maxLines = 2
             )
             val liveQqq = data?.liveQqqLabel ?: ""
             if (liveQqq.isNotBlank()) {

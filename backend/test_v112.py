@@ -45,8 +45,8 @@ class StatusTest(unittest.TestCase):
         now = at(23, 30)
         self.assertEqual("PRZERWA", ur.market_status_label({"market_open": False}, now))
 
-    def test_after_close_before_break_keeps_session_closed(self):
-        self.assertEqual("ZAMKNIĘCIE SESJI", ur.market_status_label({"market_open": True, "session_closed": True}, at(22, 30)))
+    def test_after_close_before_break_futures_are_open(self):
+        self.assertEqual("OTWARTY", ur.market_status_label({"market_open": True, "symbol": "NQ=F"}, at(22, 30)))
         self.assertEqual("NA ŻYWO", ur.market_status_label({"market_open": True}, at(17, 0)))
 
     def test_weekend_and_holiday_closed(self):

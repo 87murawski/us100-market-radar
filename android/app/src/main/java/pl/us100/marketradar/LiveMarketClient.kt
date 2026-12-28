@@ -51,6 +51,8 @@ data class LiveMarketSnapshot(
     val liveQqqTimeSec: Long = 0L,
     /** Zmiana QQQ w ostatnich 15 minutach (%), null gdy brak danych. */
     val liveQqqChange15mPct: Double? = null,
+    /** Wersja 1.13: punkt odniesienia zmiany procentowej. */
+    val changeReference: String = "",
 ) {
     /** "QQQ na żywo: -0,42% (15:24) · nie XTB" albo pusty tekst. */
     fun liveQqqLabel(): String {
@@ -69,6 +71,7 @@ data class LiveMarketSnapshot(
 
     fun changePl(marketOpen: Boolean): String {
         val pct = formatPlPct(changePct)
+        if (changeReference.isNotBlank()) return pct + " · " + changeReference
         return if (marketOpen) pct else pct + " · ostatnia sesja"
     }
 
@@ -87,6 +90,7 @@ data class LiveMarketSnapshot(
         }
         put("price_label", priceLabel)
         put("trend_source", trendSource)
+        if (changeReference.isNotBlank()) put("change_reference", changeReference)
         if (liveQqqChangePct != null) {
             put("live_qqq_change_pct", liveQqqChangePct)
             put("live_qqq_time_sec", liveQqqTimeSec)
@@ -112,6 +116,7 @@ data class LiveMarketSnapshot(
                 moveNowBarSec = o.optLong("move_now_bar_sec", 0L),
                 priceLabel = o.optString("price_label", "US100 (NQ=F · nie XTB)").ifBlank { "US100 (NQ=F · nie XTB)" },
                 trendSource = o.optString("trend_source", "NQ=F").ifBlank { "NQ=F" },
+                changeReference = o.optString("change_reference", ""),
                 liveQqqChangePct = if (o.has("live_qqq_change_pct")) o.optDouble("live_qqq_change_pct").takeIf { !it.isNaN() } else null,
                 liveQqqTimeSec = o.optLong("live_qqq_time_sec", 0L),
                 liveQqqChange15mPct = if (o.has("live_qqq_change_15m_pct")) o.optDouble("live_qqq_change_15m_pct").takeIf { !it.isNaN() } else null,
@@ -159,7 +164,11 @@ object LiveMarketClient {
             .build()
     }
 
+    /** Podmiana pobierania danych w testach jednostkowych. */
+    internal var testTransport: ((String) -> String)? = null
+
     private fun get(url: String): String {
+        testTransport?.let { return it(url) }
         val request = Request.Builder()
             .url(url)
             .cacheControl(CacheControl.FORCE_NETWORK)
@@ -275,13 +284,13 @@ object LiveMarketClient {
     }
 
     /**
-     * Wersja 1.11:
+     * Wersja 1.13:
      * - sesja USA (09:30-16:00 ET): cena, tendencja i strzałka z ^NDX na żywo,
+     * - poza sesją USA, gdy CME handluje: cena NQ=F z etykietą opóźnienia,
      * - pre-market (także 15:25 PL) i po sesji (16:00-20:00 ET): tendencja i strzałka z QQQ na żywo;
      *   świeżość QQQ według ostatniej świecy 1m (regularMarketTime QQQ stoi na zamknięciu sesji),
-     *   cena przed sesją NQ=F z etykietą opóźnienia, po sesji zamknięcie ^NDX z etykietą "zamknięcie sesji",
      * - w nocy, gdy QQQ nie handluje: NQ=F.
-     * Zamknięty ^NDX nigdy nie jest opisany jako "na żywo".
+     * W przerwie, weekend i święta: ostatnie notowanie NQ=F.
      */
     fun fetch(nowMillis: Long = System.currentTimeMillis()): Result<LiveMarketSnapshot> {
         var lastError: Exception? = null
@@ -295,6 +304,13 @@ object LiveMarketClient {
             }
         }
         if (nq == null) return Result.failure(lastError ?: IllegalStateException("Nie udało się pobrać NQ=F"))
+        val futuresOpen = MarketSchedule.isMarketOpen(java.time.Instant.ofEpochMilli(nowMillis))
+        nq = nq.copy(
+            priceLabel = if (futuresOpen) MarketSchedule.NQ_DELAYED_LABEL else MarketSchedule.NQ_CLOSED_LABEL,
+            trendSource = "NQ=F",
+            trendBasis = if (futuresOpen) "Trend: NQ=F (opóźnienie ok. 10 min) · 15m" else "Trend: NQ=F (ostatnie notowanie) · 15m",
+            changeReference = nq.changeReference.ifBlank { MarketSchedule.NQ_CHANGE_REF },
+        )
 
         val nowSec = nowMillis / 1000L
         val phase = usSessionPhase(nowMillis)
@@ -326,6 +342,7 @@ object LiveMarketClient {
                     trendBasis = "Trend na żywo: ^NDX " + hhmm(ndxLast?.lastBarSec ?: ndxMeta.timeSec),
                     priceLabel = "US100 (^NDX · na żywo · nie XTB)",
                     trendSource = "^NDX",
+                    changeReference = "vs poprzednie zamknięcie ^NDX",
                 )
             } else if ((phase == "pre" || phase == "post" || phase == "regular") && qqqLive && qqq1 != null && qqqLast != null) {
                 val qqq15 = getAny(chartUrl("QQQ", "15m", "5d"), nowMillis)
@@ -336,36 +353,11 @@ object LiveMarketClient {
                 // trend QQQ liczony na ostatniej świecy z handlu rozszerzonego, nie na cenie zamknięcia
                 val qTrend = recomputeWithLivePrice(qqq15, qqqLast.lastBarClose, qchg, nowMillis) ?: trendSnap
                 val phasePl = when (phase) { "pre" -> " (przed sesją)"; "post" -> " (po sesji)"; else -> "" }
-                snap = if (phase == "post" && ndxMeta != null) {
-                    val closeSec = ndxLast?.lastBarSec ?: ndxMeta.timeSec
-                    nq.copy(
-                        price = ndxMeta.price,
-                        prevClose = ndxMeta.prevClose,
-                        changePct = ndxMeta.changePct,
-                        lastTradeEpochSec = closeSec,
-                        trendStatus = qTrend.trendStatus,
-                        trendDetail = qTrend.trendDetail + " · QQQ " + formatPlPct(qchg) + phasePl,
-                        trendBasis = "Trend na żywo: QQQ " + hhmm(qqqLast.lastBarSec),
-                        priceLabel = "US100 (^NDX · zamknięcie sesji " + hhmm(closeSec) + " · nie XTB)",
-                        trendSource = "QQQ",
-                    )
-                } else {
-                    nq.copy(
-                        trendStatus = qTrend.trendStatus,
-                        trendDetail = qTrend.trendDetail + " · QQQ " + formatPlPct(qchg) + phasePl,
-                        trendBasis = "Trend na żywo: QQQ " + hhmm(qqqLast.lastBarSec),
-                        priceLabel = "US100 (NQ=F · opóźn. ~10 min · nie XTB)",
-                        trendSource = "QQQ",
-                    )
-                }
-            } else if (phase == "post" && ndxMeta != null) {
-                val closeSec = ndxLast?.lastBarSec ?: ndxMeta.timeSec
                 snap = nq.copy(
-                    price = ndxMeta.price,
-                    prevClose = ndxMeta.prevClose,
-                    changePct = ndxMeta.changePct,
-                    lastTradeEpochSec = closeSec,
-                    priceLabel = "US100 (^NDX · zamknięcie sesji " + hhmm(closeSec) + " · nie XTB)",
+                    trendStatus = qTrend.trendStatus,
+                    trendDetail = qTrend.trendDetail + " · QQQ " + formatPlPct(qchg) + phasePl,
+                    trendBasis = "Trend na żywo: QQQ " + hhmm(qqqLast.lastBarSec),
+                    trendSource = "QQQ",
                 )
             }
         } catch (_: Exception) {
@@ -506,8 +498,13 @@ object LiveMarketClient {
         // Ważne: dla range=5d chartPreviousClose to zamknięcie sprzed 5 dni, a previousClose to poprzednia sesja.
         val prevCloseMeta = meta.optDouble("previousClose", Double.NaN)
         val chartPrevMeta = meta.optDouble("chartPreviousClose", Double.NaN)
+        val isFutures = meta.optString("symbol", "") == "NQ=F"
+        val yahooChange = meta.optDouble("regularMarketChangePercent", Double.NaN)
+        val derivedPrev = if (isFutures && yahooChange.isFinite() && yahooChange > -100.0)
+            price / (1.0 + yahooChange / 100.0) else Double.NaN
         val prevClose = when {
             !prevCloseMeta.isNaN() && prevCloseMeta > 0.0 -> prevCloseMeta
+            derivedPrev.isFinite() && derivedPrev > 0.0 -> derivedPrev
             !chartPrevMeta.isNaN() && chartPrevMeta > 0.0 -> chartPrevMeta
             bars.isNotEmpty() -> bars.first().close
             else -> price
@@ -535,6 +532,10 @@ object LiveMarketClient {
             trendStatus = trend.status,
             trendBasis = trend.basis,
             trendDetail = trend.detail,
+            changeReference = if (isFutures) {
+                if ((!prevCloseMeta.isNaN() && prevCloseMeta > 0.0) || (derivedPrev.isFinite() && derivedPrev > 0.0))
+                    MarketSchedule.NQ_CHANGE_REF else "vs wcześniejsze notowanie NQ=F"
+            } else "",
         )
     }
 

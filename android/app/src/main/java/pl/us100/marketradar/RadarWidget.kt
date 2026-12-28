@@ -600,7 +600,7 @@ private fun Cards(data: RadarData, w: Dp, compact: Boolean) {
             Text(
                 text = data.changePl,
                 style = TextStyle(color = cp(changeColor), fontSize = 12.sp, fontWeight = FontWeight.Medium),
-                maxLines = 1
+                maxLines = 2
             )
             if (data.liveQqqLabel.isNotBlank()) {
                 // wersja 1.12: żywa zmiana QQQ, gdy pokazana cena jest opóźniona albo jest zamknięciem sesji

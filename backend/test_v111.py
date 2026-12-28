@@ -30,14 +30,14 @@ class SessionSourceTest(unittest.TestCase):
         self.assertEqual("QQQ", c["trend"])
         self.assertEqual("NQ=F", c["price"])
 
-    def test_after_hours_uses_qqq_and_close_label(self):
+    def test_break_uses_qqq_and_last_futures_price(self):
         now = at(23, 12)
         ts = int(now.timestamp())
         qqq = {"time": ts - 72 * 60, "last_bar_time": ts - 60, "last_bar_price": 678.9}
         ndx = {"time": ts, "last_bar_time": ts - 72 * 60, "price": 27924.6}
         c = ur.choose_live_sources(qqq, ndx, now)
         self.assertEqual("QQQ", c["trend"])
-        self.assertEqual("NDX_CLOSE", c["price"])
+        self.assertEqual("NQ=F", c["price"])
 
     def test_regular_session_uses_ndx(self):
         now = at(17, 0)

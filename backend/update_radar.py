@@ -155,6 +155,16 @@ CME_EARLY_CLOSE = {  # wcześniejsze zamknięcie ok. 13:15 ET
     "2026-11-27", "2026-12-24",
     "2027-11-26",
 }
+# Święta federalne: CME kończy handel o 13:00 ET i wznawia o 18:00 ET (zgodnie z Androidem).
+CME_EARLY_CLOSE_1300 = {
+    "2026-01-19", "2026-02-16", "2026-05-25", "2026-06-19", "2026-07-03", "2026-09-07", "2026-11-26",
+    "2027-01-18", "2027-02-15", "2027-05-31", "2027-06-18", "2027-07-05", "2027-09-06", "2027-11-25",
+    "2028-01-17", "2028-02-21", "2028-05-29", "2028-06-19", "2028-07-04", "2028-09-04", "2028-11-23",
+}
+NQ_DELAYED_LABEL = "US100 (NQ=F · opóźnienie ok. 10 min · nie XTB)"
+NQ_CLOSED_LABEL = "US100 (NQ=F · ostatnie notowanie · nie XTB)"
+NQ_CHANGE_REF = "vs poprzednie rozliczenie NQ=F"
+NQ_STALE_MIN = 25.0  # Yahoo opóźnia NQ=F o ok. 10 min
 
 
 def cme_daily_break(now: datetime) -> bool:
@@ -169,18 +179,45 @@ def cme_daily_break(now: datetime) -> bool:
         return False
     if day in CME_EARLY_CLOSE and minutes >= 13 * 60 + 15:
         return False
+    if day in CME_EARLY_CLOSE_1300:
+        return False
     return True
 
 
 def market_status_label(market: dict, now: datetime) -> str:
-    """Wersja 1.12: w przerwie dobowej CME status "PRZERWA" zamiast mylącego "ZAMKNIĘTY"."""
+    """Wersja 1.13: otwarte kontrakty z opóźnioną ceną mają status "OTWARTY", nie alarmowy."""
     if market.get("market_open"):
-        if market.get("session_closed"):
-            return "ZAMKNIĘCIE SESJI"
-        return "STARE DANE" if market.get("data_stale") else "NA ŻYWO"
+        if market.get("data_stale"):
+            return "STARE DANE"
+        if market.get("symbol") == "NQ=F":
+            return "OTWARTY"
+        return "NA ŻYWO"
     if cme_daily_break(now):
         return "PRZERWA"
     return "ZAMKNIĘTY"
+
+
+def futures_price_stale(now: datetime, last_trade: datetime | None) -> bool:
+    """NQ=F z Yahoo ma ok. 10 min opóźnienia. Zaraz po otwarciu o 18:00 ET opóźniony kanał
+    przez kilka minut pokazuje jeszcze ostatnie notowanie sprzed przerwy."""
+    if not schedule_open(now):
+        return False
+    if last_trade is None:
+        return True
+    age_min = max(0.0, (now - last_trade).total_seconds() / 60.0)
+    if age_min <= NQ_STALE_MIN:
+        return False
+    ny = now.astimezone(NEW_YORK)
+    m = ny.hour * 60 + ny.minute
+    if 18 * 60 <= m < 18 * 60 + 20:
+        # Ostatnia chwila otwarcia przed bieżącą sesją; szukamy najwyżej 5 dni wstecz.
+        opened = ny.replace(hour=18, minute=0, second=0, microsecond=0)
+        probe = opened - timedelta(minutes=1)
+        for _ in range(5 * 24 * 4):
+            if schedule_open(probe):
+                return last_trade < probe - timedelta(minutes=NQ_STALE_MIN)
+            probe -= timedelta(minutes=15)
+    return True
 
 
 def schedule_open(now: datetime) -> bool:
@@ -201,7 +238,35 @@ def schedule_open(now: datetime) -> bool:
         return False  # codzienna przerwa 17:00-18:00 ET
     if day in CME_EARLY_CLOSE and minutes >= 13 * 60 + 15:
         return False
+    if day in CME_EARLY_CLOSE_1300 and 13 * 60 <= minutes < 18 * 60:
+        return False
     return True
+
+
+def _positive(v):
+    try:
+        f = float(v)
+        return f if math.isfinite(f) and f > 0 else None
+    except (TypeError, ValueError):
+        return None
+
+
+def futures_reference(meta: dict, last_price: float, daily_prev: float | None, fallback: float) -> tuple[float, str]:
+    """Poprzednie rozliczenie NQ=F podawane przez Yahoo (previousClose), z zapasowymi odniesieniami."""
+    prev = _positive(meta.get("previousClose"))
+    if prev:
+        return prev, NQ_CHANGE_REF
+    try:
+        ch = meta.get("regularMarketChangePercent")
+        if ch is not None and math.isfinite(float(ch)) and float(ch) > -100:
+            derived = _positive(last_price / (1.0 + float(ch) / 100.0))
+            if derived:
+                return derived, NQ_CHANGE_REF
+    except (TypeError, ValueError):
+        pass
+    if _positive(daily_prev):
+        return float(daily_prev), "vs poprzednie zamknięcie NQ=F"
+    return float(fallback), "vs wcześniejsze notowanie NQ=F"
 
 
 def fetch_market() -> dict:
@@ -248,26 +313,19 @@ def fetch_market() -> dict:
             prev_close = float(daily["Close"].iloc[-2])
         else:
             prev_close = float(daily["Close"].iloc[-1])
-    if not prev_close:
-        prev_close = float(m15["Close"].iloc[0])
-
+    prev_close, change_reference = futures_reference(meta, last_price, prev_close, float(m15["Close"].iloc[0]))
     change_pct = (last_price - prev_close) / prev_close * 100.0 if prev_close else 0.0
-    if meta.get("regularMarketChangePercent") is not None:
-        try:
-            change_pct = float(meta["regularMarketChangePercent"])
-        except Exception:
-            pass
 
     now = now_utc()
-    age_min = max(0.0, (now - last_trade_time).total_seconds() / 60.0)
     sched_open = schedule_open(now)
-    data_stale = bool(sched_open and age_min > 25.0)
+    data_stale = futures_price_stale(now, last_trade_time)
 
     return {
         "m15": m15,
         "price": last_price,
         "prev_close": prev_close,
         "change_pct": change_pct,
+        "change_reference": change_reference,
         "last_trade_time": last_trade_time,
         "market_open": bool(sched_open),
         "data_stale": data_stale,
@@ -684,7 +742,7 @@ def us_session_phase(now: datetime) -> str:
 def choose_live_sources(qqq: dict | None, ndx: dict | None, now: datetime) -> dict:
     """Zwraca źródło trendu/strzałki i źródło wyświetlanej ceny.
 
-    Wersja 1.11: wybór według fazy sesji (czas Nowy Jork); świeżość QQQ według ostatniej świecy 1m,
+    Wersja 1.13: wybór według fazy sesji (czas Nowy Jork); świeżość QQQ według ostatniej świecy 1m,
     bo regularMarketTime QQQ zatrzymuje się na 16:00 ET (zamknięcie), także w after-hours.
     """
     phase = us_session_phase(now)
@@ -697,12 +755,10 @@ def choose_live_sources(qqq: dict | None, ndx: dict | None, now: datetime) -> di
         if qqq_live:
             return {"trend": "QQQ", "price": "NQ=F", "qqq_live": True, "ndx_live": False, "phase": phase}
         return {"trend": "NQ=F", "price": "NQ=F", "qqq_live": False, "ndx_live": False, "phase": phase}
+    # Wersja 1.13: poza sesją USA cena to zawsze NQ=F (także 16:00-17:00 ET i po 18:00 ET).
+    # W przerwie, weekend i święta zostaje ostatnie notowanie NQ=F.
     if phase in ("pre", "post") and qqq_live:
-        # cena: przed sesją NQ=F (w skali indeksu, z etykietą opóźnienia); po sesji zamknięcie ^NDX ("zamknięcie sesji")
-        price = "NDX_CLOSE" if phase == "post" and ndx is not None and ndx.get("price") else "NQ=F"
-        return {"trend": "QQQ", "price": price, "qqq_live": True, "ndx_live": False, "phase": phase}
-    if phase == "post" and ndx is not None and ndx.get("price"):
-        return {"trend": "NQ=F", "price": "NDX_CLOSE", "qqq_live": False, "ndx_live": False, "phase": phase}
+        return {"trend": "QQQ", "price": "NQ=F", "qqq_live": True, "ndx_live": False, "phase": phase}
     return {"trend": "NQ=F", "price": "NQ=F", "qqq_live": False, "ndx_live": False, "phase": phase}
 
 # ----------------------------------------------------------------------------
@@ -1608,7 +1664,7 @@ def qqq_extended_quote(qqq: dict) -> tuple[float | None, int, float | None]:
 
 
 def apply_realtime_sources(market: dict, now: datetime) -> dict:
-    """Wersja 1.11: trend i strzałka z ^NDX w sesji USA, z QQQ przed sesją i po sesji; NQ=F tylko w nocy."""
+    """Wersja 1.13: ^NDX w sesji USA; poza nią cena NQ=F, a trend i strzałka z QQQ lub NQ=F."""
     out = {"trend_obj": None, "move_bars": None, "source": "NQ=F"}
     qqq = ndx = None
     try:
@@ -1686,36 +1742,31 @@ def apply_realtime_sources(market: dict, now: datetime) -> dict:
         market["day_high"] = ndx.get("day_high")
         market["day_low"] = ndx.get("day_low")
         market["data_stale"] = False
-    elif choice["price"] == "NDX_CLOSE" and ndx is not None and ndx.get("price"):
-        # wersja 1.11: po zamknięciu sesji ^NDX stoi na cenie zamknięcia - nigdy nie opisujemy jej jako "na żywo"
-        close_ts = int(ndx.get("last_bar_time") or ndx["time"])
-        close_pl = datetime.fromtimestamp(close_ts, tz=timezone.utc).astimezone(WARSAW).strftime("%H:%M")
-        market["symbol"] = "^NDX"
-        market["label"] = f"US100 (^NDX · zamknięcie sesji {close_pl} · nie XTB)"
-        note = f"Cena zamknięcia indeksu Nasdaq 100 (^NDX) o {close_pl} z Yahoo Finance – może różnić się od ceny US100 na XTB."
-        if choice["trend"] == "QQQ" and qqq is not None:
-            _, _, qchg = qqq_extended_quote(qqq)
-            if qchg is not None:
-                note += f" Po sesji QQQ: {pl_pct(float(qchg))} względem zamknięcia; tendencja i strzałka 'teraz' są liczone na żywo z QQQ."
-        market["note"] = note
-        market["price"] = float(ndx["price"])
-        if ndx.get("prev_close"):
-            market["prev_close"] = float(ndx["prev_close"])
-        if ndx.get("change_pct") is not None:
-            market["change_pct"] = float(ndx["change_pct"])
-        market["last_trade_time"] = datetime.fromtimestamp(close_ts, tz=timezone.utc)
-        market["day_high"] = ndx.get("day_high")
-        market["day_low"] = ndx.get("day_low")
-        market["data_stale"] = False
-        market["session_closed"] = True
-    elif choice["trend"] == "QQQ":
+        market["change_reference"] = "vs poprzednie zamknięcie ^NDX"
+    else:
         age_min = max(0.0, (now - market["last_trade_time"]).total_seconds() / 60.0)
-        market["label"] = "US100 (NQ=F · opóźn. ~10 min · nie XTB)"
-        market["note"] = (
-            "Cena kontraktu futures NQ=F z Yahoo Finance jest opóźniona o ok. 10 min i może różnić się od XTB. "
-            "Tendencja i strzałka 'teraz' są liczone na żywo z QQQ."
-        )
-        market["price_delay_note"] = f"opóźn. ~{age_min:.0f} min"
+        market["symbol"] = "NQ=F"
+        market.pop("session_closed", None)
+        market["market_open"] = schedule_open(now)
+        market["data_stale"] = futures_price_stale(now, market["last_trade_time"])
+        market.setdefault("change_reference", NQ_CHANGE_REF)
+        if market["market_open"]:
+            market["label"] = NQ_DELAYED_LABEL
+            note = "Cena kontraktu futures NQ=F z Yahoo Finance jest opóźniona o ok. 10 min i może różnić się od XTB."
+            market["price_delay_note"] = f"opóźn. ~{age_min:.0f} min"
+        else:
+            market["label"] = NQ_CLOSED_LABEL
+            note = "Ostatnie notowanie kontraktu futures NQ=F z Yahoo Finance; kontrakty CME są teraz nieczynne. Cena może różnić się od XTB."
+        if out["trend_obj"] is not None and choice["trend"] == "QQQ":
+            note += " Tendencja i strzałka 'teraz' są liczone na żywo z QQQ."
+        else:
+            out["source"] = "NQ=F"
+            out["move_bars"] = None
+            note += " Tendencja i strzałka 'teraz' są liczone z NQ=F."
+        ref = market.get("change_reference")
+        if ref and market.get("prev_close"):
+            note += f" Zmiana {ref}: {pl_number(float(market['prev_close']), 2)}."
+        market["note"] = note
     return out
 
 
@@ -1748,12 +1799,15 @@ def main() -> int:
     try:
         market = fetch_market()
         market["symbol"] = "NQ=F"
-        market["label"] = "US100 (NQ=F · nie XTB)"
+        market["label"] = NQ_DELAYED_LABEL if market.get("market_open") else NQ_CLOSED_LABEL
         market["note"] = "Cena kontraktu futures NQ=F z Yahoo Finance – może różnić się od ceny US100 na XTB."
         trend = compute_trend(market["m15"], market["change_pct"], market["price"])
         live_info = apply_realtime_sources(market, now)
         if live_info.get("trend_obj") is not None:
             trend = live_info["trend_obj"]
+        else:
+            trend["source"] = "NQ=F"
+            trend["basis"] = "Trend: NQ=F (opóźnienie ok. 10 min) · 15m" if market.get("market_open") else "Trend: NQ=F (ostatnie notowanie) · 15m"
         try:
             mv = None
             if live_info.get("move_bars"):
@@ -1781,6 +1835,8 @@ def main() -> int:
             "day_high": pm.get("day_high"),
             "day_low": pm.get("day_low"),
         }
+        if pm.get("change_reference"):
+            market["change_reference"] = pm["change_reference"]
         live_info = {}
         trend = pt or {"status": "KONSOLIDACJA", "basis": "15m · EMA20/50 + RSI", "detail": "brak danych"}
         if pm.get("last_trade_pl"):
@@ -2135,6 +2191,8 @@ def main() -> int:
     change = market["change_pct"]
     last_trade_date = market["last_trade_time"].astimezone(WARSAW).date()
     change_suffix = "dzisiaj" if market["market_open"] or last_trade_date == now.astimezone(WARSAW).date() else "ostatnia sesja"
+    if market.get("change_reference"):
+        change_suffix = market["change_reference"]
     lt_pl = market.get("last_trade_pl_prev") or market["last_trade_time"].astimezone(WARSAW).strftime("%d.%m.%Y %H:%M")
     # wersja 1.12: żywa zmiana QQQ obok ceny, gdy wyświetlana cena nie jest na żywo
     live_qqq = None
@@ -2167,6 +2225,8 @@ def main() -> int:
             "data_ok": market_ok,
             "note": market.get("note") or "Cena kontraktu futures NQ=F z Yahoo Finance – może różnić się od ceny US100 na XTB.",
             "live_qqq": live_qqq,
+            "change_reference": market.get("change_reference"),
+            "delay_minutes": 0 if market.get("symbol") == "^NDX" else 10,
         },
         "trend": trend,
         "news": [{k: v for k, v in n.items() if not k.startswith("_")} for n in news_out],

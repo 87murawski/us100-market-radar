@@ -78,12 +78,39 @@ data class RadarData(
         now: Instant = Instant.now(),
     ): RadarData {
         val serverPriceSec = lastTradeEpochSec
-        val useLive = live != null && (serverPriceSec == null || live.lastTradeEpochSec >= serverPriceSec)
+        val futuresOpen = MarketSchedule.isMarketOpen(now)
+        val regular = LiveMarketClient.usSessionPhase(now.toEpochMilli()) == "regular"
+        val serverIsNdx = priceLabel.contains("^NDX")
+        val liveIsNdx = live?.priceLabel?.contains("^NDX") == true
+        // Wersja 1.13: wybór źródła według bieżącej sesji ma pierwszeństwo przed samym czasem notowania.
+        // Opóźnione NQ=F zaraz po 16:00 ET ma starszy czas niż zamknięcie ^NDX.
+        val useLive = when {
+            live == null -> false
+            futuresOpen && !regular && serverIsNdx && !liveIsNdx -> true
+            futuresOpen && !regular && !serverIsNdx && liveIsNdx -> false
+            futuresOpen && regular && liveIsNdx && !serverIsNdx &&
+                now.epochSecond - live.lastTradeEpochSec <= 5 * 60 -> true
+            futuresOpen && regular && !liveIsNdx && serverIsNdx &&
+                serverPriceSec != null && now.epochSecond - serverPriceSec <= 5 * 60 -> false
+            else -> serverPriceSec == null || live.lastTradeEpochSec >= serverPriceSec
+        }
         val effectivePriceSec = if (useLive) live!!.lastTradeEpochSec else serverPriceSec
         val priceInstant = effectivePriceSec?.let { Instant.ofEpochSecond(it) }
             ?: MarketSchedule.parseIsoInstant(updatedAtIso)
 
-        val mStatus = MarketSchedule.evaluateStatus(now, priceInstant)
+        val chosenLabel = if (useLive && live!!.priceLabel.isNotBlank()) live.priceLabel else priceLabel
+        val effectivePriceLabel = when {
+            chosenLabel.contains("NQ=F") && futuresOpen -> MarketSchedule.NQ_DELAYED_LABEL
+            chosenLabel.contains("NQ=F") && !futuresOpen -> MarketSchedule.NQ_CLOSED_LABEL
+            else -> chosenLabel
+        }
+        val mStatus = if (chosenLabel.contains("^NDX") && futuresOpen && !regular) {
+            // Stary zapis z poprzedniej wersji: zamknięcie indeksu, choć kontrakty już handlują.
+            MarketSchedule.evaluateStatus(now, priceInstant).copy(
+                stale = true, badgeApp = "STARE DANE", badgeWidget = "STARE DANE",
+                reasonPl = "Rynek otwarty, brak świeżego notowania NQ=F",
+            )
+        } else MarketSchedule.evaluateStatus(now, priceInstant)
         val priceFresh = MarketSchedule.formatPriceFreshnessPl(now, priceInstant, mStatus, useLive)
         val newsInstant = MarketSchedule.parseIsoInstant(updatedAtIso)
         val (newsFresh, isNewsStale) = MarketSchedule.formatNewsFreshnessPl(now, newsInstant, mStatus.open)
@@ -91,9 +118,13 @@ data class RadarData(
         val mergedNews = mergeNews(news, directNews)
 
         val effectivePricePl = if (useLive) live!!.pricePl() else pricePl
-        val effectivePriceLabel = if (useLive && live!!.priceLabel.isNotBlank()) live.priceLabel else priceLabel
         val effectiveChangePct = if (useLive) live!!.changePct else changePct
-        val effectiveChangePl = if (useLive) live!!.changePl(mStatus.open) else changePl
+        val rawChangePl = if (useLive) live!!.changePl(mStatus.open) else changePl
+        val effectiveChangePl = if (chosenLabel.contains("NQ=F") && !rawChangePl.contains("vs ")) {
+            // Zapis z poprzedniej wersji aplikacji lub serwera.
+            val pct = formatPlPct(if (useLive) live!!.changePct else changePct)
+            pct + " · vs poprzednia sesja NQ=F"
+        } else rawChangePl
         val effectiveTrendStatus = if (useLive) live!!.trendStatus else trendStatus
         val effectiveTrendBasis = if (useLive) live!!.trendBasis else trendBasis
         val effectiveTrendDetail = if (useLive) live!!.trendDetail else trendDetail
@@ -133,7 +164,7 @@ data class RadarData(
             changePl = effectiveChangePl,
             changePct = effectiveChangePct,
             marketOpen = mStatus.open,
-            status = if (mStatus.badgeApp == "NA ŻYWO" && effectivePriceLabel.contains("zamknięcie sesji")) "ZAMKNIĘCIE SESJI" else mStatus.badgeApp,
+            status = if (mStatus.open && !mStatus.stale && chosenLabel.contains("NQ=F")) "OTWARTY" else mStatus.badgeApp,
             liveQqqLabel = liveLabel,
             liveQqqChangePct = livePct,
             liveQqq15mLabel = live15,

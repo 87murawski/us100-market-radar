@@ -55,7 +55,7 @@ class LiveMarketClientTest {
         val merged = base.withLiveAndSchedule(live, emptyList(), now)
         assertTrue(merged.marketOpen)
         assertFalse(merged.priceStale)
-        assertEquals("NA ŻYWO", merged.status)
+        assertEquals("OTWARTY", merged.status)
         assertEquals("SPADKOWY", merged.trendStatus)
         assertEquals("28 139,3", merged.pricePl)
         assertTrue(merged.newsStale)

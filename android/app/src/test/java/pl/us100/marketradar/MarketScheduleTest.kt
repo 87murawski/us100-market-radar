@@ -28,7 +28,7 @@ class MarketScheduleTest {
     @Test
     fun staleDataDuringOpenMarketIsNotClosed() {
         val now = warsaw(2026, 12, 28, 0, 18)
-        val oldTrade = warsaw(2026, 12, 24, 19, 14)
+        val oldTrade = warsaw(2026, 12, 23, 19, 14)
         val status = MarketSchedule.evaluateStatus(now, oldTrade)
         assertTrue(status.open)
         assertTrue(status.stale)
