@@ -1,10 +1,25 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-28T14:51:08+01:00",
-  "updated_label": "Historia zaktualizowana: 28.12.2026 14:51 (czas PL)",
+  "updated_at": "2026-12-28T14:56:07+01:00",
+  "updated_label": "Historia zaktualizowana: 28.12.2026 14:56 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-28T13:51:08+00:00",
+  "last_headline_ai_at": "2026-12-28T13:56:07+00:00",
   "items": [
+    {
+      "id": "ffa260f29abe9377",
+      "title_pl": "Trump: konferencja prasowa w Mar-A-Lago w sprawie Kuby o godz. 09:30 ET",
+      "title_original": "Trump: Press conference at Mar-A-Lago, on Cuba, at 09:30 ET",
+      "summary_pl": "Wiadomość rynkowa (FinancialJuice) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "category": "RYNEK",
+      "impact": 3,
+      "direction": "NEUTRALNY",
+      "sentiment_pl": "NEUTRALNA",
+      "published_at": "2026-12-28T14:29+01:00",
+      "datetime_pl": "28.12.2026 14:29",
+      "source": "FinancialJuice",
+      "url": "https://www.financialjuice.com/News/9909274/Trump-Press-conference-at-Mar-A-Lago-on-Cuba-at-0930-ET.aspx?xy=rss",
+      "ai": "fallback"
+    },
     {
       "id": "3934a717aff29dba",
       "title_pl": "Trump nazywa Rezerwę Federalną „największym i najgroźniejszym wrogiem” USA",
@@ -48,6 +63,36 @@
       "datetime_pl": "28.12.2026 14:18",
       "source": "Google News Geopolitics / Limapagi",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA2SWRzcDJPNDB4czFlYXIzWGVkUDFrTXhoVFZadG9NdmZ1cTkwNGl6aXBRWEZXYTgxQW5NSGwtM3NUV3hHU0kzenlJbW5UallSZGZHbFZ6enJNbW1ySlpYMXJmZDl3dWcw?oc=5",
+      "ai": "fallback"
+    },
+    {
+      "id": "67dea11c257e1ebb",
+      "title_pl": "Kontrakty terminowe Dow spadają o 218 punktów po tym, jak Trump oznajmił, że Stany Zjednoczone rozpoczęły atak na Kubę",
+      "title_original": "Dow futures fall 218 points after Trump says the U.S. launched a strike on Cuba",
+      "summary_pl": "Wiadomość rynkowa (Google News Geopolitics / Quartz) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "category": "WAŻNE",
+      "impact": 4,
+      "direction": "SPADKOWY",
+      "sentiment_pl": "NIEKORZYSTNA",
+      "published_at": "2026-12-28T14:09+01:00",
+      "datetime_pl": "28.12.2026 14:09",
+      "source": "Google News Geopolitics / Quartz",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdkhkcUttZnUxNmphcWs4Z3NoZFRtR1lhaEJhLTRjc3JQcmhGRFNjeDQ5NUdtUGNzMmpMYVhnVURnanVRaWtyLTFMU0hZMkMtRnlMY0psRUM4cks1ZFBmVTBTYVZlVVJNbWdlVmh6dThqdzE5OXhTUFVJUUwxWHk5ag?oc=5",
+      "ai": "fallback"
+    },
+    {
+      "id": "2239e617062a7ad6",
+      "title_pl": "Trump: Kubańczycy powiedzieli Rubio, że chcą pokoju – Fox News.",
+      "title_original": "Trump: Cubans told Rubio they want peace - Fox News.",
+      "summary_pl": "Wiadomość rynkowa (FinancialJuice) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "category": "WAŻNE",
+      "impact": 4,
+      "direction": "WZROSTOWY",
+      "sentiment_pl": "KORZYSTNA",
+      "published_at": "2026-12-28T14:09+01:00",
+      "datetime_pl": "28.12.2026 14:09",
+      "source": "FinancialJuice",
+      "url": "https://www.financialjuice.com/News/9909252/Trump-Cubans-told-Rubio-they-want-peace---Fox-News.aspx?xy=rss",
       "ai": "fallback"
     },
     {
@@ -3099,10 +3144,25 @@
     {
       "date": "2026-12-28",
       "date_pl": "poniedziałek, 28.12.2026",
-      "headline_pl": "Spadek kontraktów na US100 w reakcji na amerykański atak na Kubę i ograniczenia chipowe",
+      "headline_pl": "Kontrakty na amerykańskie akcje spadają po ataku USA na Kubę i w obliczu nowych ograniczeń na chipy",
       "headline_source": "gemini",
-      "items_sig": "8cb44d25b2ad",
+      "items_sig": "0c6866839363",
       "items": [
+        {
+          "id": "ffa260f29abe9377",
+          "title_pl": "Trump: konferencja prasowa w Mar-A-Lago w sprawie Kuby o godz. 09:30 ET",
+          "title_original": "Trump: Press conference at Mar-A-Lago, on Cuba, at 09:30 ET",
+          "summary_pl": "Wiadomość rynkowa (FinancialJuice) dotycząca spółek lub nastrojów na giełdzie USA.",
+          "category": "RYNEK",
+          "impact": 3,
+          "direction": "NEUTRALNY",
+          "sentiment_pl": "NEUTRALNA",
+          "published_at": "2026-12-28T14:29+01:00",
+          "datetime_pl": "28.12.2026 14:29",
+          "source": "FinancialJuice",
+          "url": "https://www.financialjuice.com/News/9909274/Trump-Press-conference-at-Mar-A-Lago-on-Cuba-at-0930-ET.aspx?xy=rss",
+          "ai": "fallback"
+        },
         {
           "id": "3934a717aff29dba",
           "title_pl": "Trump nazywa Rezerwę Federalną „największym i najgroźniejszym wrogiem” USA",
@@ -3146,6 +3206,36 @@
           "datetime_pl": "28.12.2026 14:18",
           "source": "Google News Geopolitics / Limapagi",
           "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA2SWRzcDJPNDB4czFlYXIzWGVkUDFrTXhoVFZadG9NdmZ1cTkwNGl6aXBRWEZXYTgxQW5NSGwtM3NUV3hHU0kzenlJbW5UallSZGZHbFZ6enJNbW1ySlpYMXJmZDl3dWcw?oc=5",
+          "ai": "fallback"
+        },
+        {
+          "id": "67dea11c257e1ebb",
+          "title_pl": "Kontrakty terminowe Dow spadają o 218 punktów po tym, jak Trump oznajmił, że Stany Zjednoczone rozpoczęły atak na Kubę",
+          "title_original": "Dow futures fall 218 points after Trump says the U.S. launched a strike on Cuba",
+          "summary_pl": "Wiadomość rynkowa (Google News Geopolitics / Quartz) dotycząca spółek lub nastrojów na giełdzie USA.",
+          "category": "WAŻNE",
+          "impact": 4,
+          "direction": "SPADKOWY",
+          "sentiment_pl": "NIEKORZYSTNA",
+          "published_at": "2026-12-28T14:09+01:00",
+          "datetime_pl": "28.12.2026 14:09",
+          "source": "Google News Geopolitics / Quartz",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdkhkcUttZnUxNmphcWs4Z3NoZFRtR1lhaEJhLTRjc3JQcmhGRFNjeDQ5NUdtUGNzMmpMYVhnVURnanVRaWtyLTFMU0hZMkMtRnlMY0psRUM4cks1ZFBmVTBTYVZlVVJNbWdlVmh6dThqdzE5OXhTUFVJUUwxWHk5ag?oc=5",
+          "ai": "fallback"
+        },
+        {
+          "id": "2239e617062a7ad6",
+          "title_pl": "Trump: Kubańczycy powiedzieli Rubio, że chcą pokoju – Fox News.",
+          "title_original": "Trump: Cubans told Rubio they want peace - Fox News.",
+          "summary_pl": "Wiadomość rynkowa (FinancialJuice) dotycząca spółek lub nastrojów na giełdzie USA.",
+          "category": "WAŻNE",
+          "impact": 4,
+          "direction": "WZROSTOWY",
+          "sentiment_pl": "KORZYSTNA",
+          "published_at": "2026-12-28T14:09+01:00",
+          "datetime_pl": "28.12.2026 14:09",
+          "source": "FinancialJuice",
+          "url": "https://www.financialjuice.com/News/9909252/Trump-Cubans-told-Rubio-they-want-peace---Fox-News.aspx?xy=rss",
           "ai": "fallback"
         },
         {
