@@ -67,7 +67,10 @@ object MarketSchedule {
         if (wd == DayOfWeek.SATURDAY) return "Weekend"
         if (wd == DayOfWeek.SUNDAY && minutes < 18 * 60) return "Weekend (otwarcie 18:00 ET)"
         if (wd == DayOfWeek.FRIDAY && minutes >= 17 * 60) return "Weekend"
-        if (minutes in (17 * 60) until (18 * 60)) return "Przerwa dobowa CME"
+        // wersja 1.12: po skróconej sesji rynek jest już zamknięty, więc 17:00-18:00 ET to nie zwykła przerwa
+        if (minutes in (17 * 60) until (18 * 60)) {
+            return if (day in CME_EARLY_CLOSE_1315 || day in CME_EARLY_CLOSE_1300) "Skrócona sesja CME" else "Przerwa dobowa CME"
+        }
         if (day in CME_EARLY_CLOSE_1315 && minutes >= 13 * 60 + 15) return "Skrócona sesja CME"
         if (day in CME_EARLY_CLOSE_1300 && minutes >= 13 * 60 && minutes < 18 * 60) return "Skrócona sesja CME"
         return null
@@ -84,11 +87,13 @@ object MarketSchedule {
             if (diff < 0) 0L else diff
         }
         if (reason != null) {
+            // wersja 1.12: codzienna przerwa techniczna CME to "PRZERWA", a nie mylące "ZAMKNIĘTY"
+            val badge = if (reason == "Przerwa dobowa CME") "PRZERWA" else "ZAMKNIĘTY"
             return MarketStatus(
                 open = false,
                 stale = false,
-                badgeApp = "ZAMKNIĘTY",
-                badgeWidget = "ZAMKNIĘTY",
+                badgeApp = badge,
+                badgeWidget = badge,
                 reasonPl = reason,
                 priceAgeMinutes = ageMin,
             )

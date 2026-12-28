@@ -20,6 +20,7 @@ import hashlib
 import html
 import json
 import re
+import urllib.error
 import urllib.request
 from datetime import date, datetime, time, timedelta, timezone
 from zoneinfo import ZoneInfo
@@ -119,8 +120,16 @@ def from_forexfactory(status: list) -> list:
         try:
             data = json.loads(_get(url).decode("utf-8"))
             status.append(f"ForexFactory {name}: {len(data)}")
+        except urllib.error.HTTPError as e:
+            # wersja 1.12: plik następnego tygodnia bywa niepublikowany (HTTP 404) - to nie jest błąd,
+            # kolejne dni uzupełniają oficjalne harmonogramy (BLS, BEA, Census, Fed).
+            if name == "nextweek" and e.code == 404:
+                status.append("ForexFactory nextweek: jeszcze nieopublikowany (oficjalne harmonogramy)")
+            else:
+                status.append(f"ForexFactory {name}: niedostępny (HTTP {e.code})")
+            continue
         except Exception as e:  # noqa
-            status.append(f"ForexFactory {name}: błąd {type(e).__name__}")
+            status.append(f"ForexFactory {name}: niedostępny ({type(e).__name__})")
             continue
         for e in data:
             if e.get("country") != "USD":

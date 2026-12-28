@@ -602,6 +602,24 @@ private fun Cards(data: RadarData, w: Dp, compact: Boolean) {
                 style = TextStyle(color = cp(changeColor), fontSize = 12.sp, fontWeight = FontWeight.Medium),
                 maxLines = 1
             )
+            if (data.liveQqqLabel.isNotBlank()) {
+                // wersja 1.12: żywa zmiana QQQ, gdy pokazana cena jest opóźniona albo jest zamknięciem sesji
+                val liveColor = if (data.liveQqqChangePct > 0) Green else if (data.liveQqqChangePct < 0) Red else TextMuted
+                val liveText = if (cardWidth >= 150f) data.liveQqqLabel.removeSuffix(" · nie XTB")
+                    else data.liveQqqLabel.removeSuffix(" · nie XTB").replace("QQQ na żywo: ", "QQQ: ")
+                Text(
+                    text = liveText,
+                    style = TextStyle(color = cp(liveColor), fontSize = if (cardWidth >= 120f) 11.sp else 10.sp, fontWeight = FontWeight.Bold),
+                    maxLines = 2
+                )
+                if (!compact && cardWidth >= 150f && data.liveQqq15mLabel.isNotBlank()) {
+                    Text(
+                        text = data.liveQqq15mLabel,
+                        style = TextStyle(color = cp(TextSoft), fontSize = 10.sp),
+                        maxLines = 1
+                    )
+                }
+            }
         }
         Spacer(GlanceModifier.width(8.dp))
         Column(

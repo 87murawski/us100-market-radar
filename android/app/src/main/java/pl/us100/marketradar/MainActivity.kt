@@ -832,6 +832,27 @@ private fun TopCards(data: RadarData?) {
                 fontWeight = FontWeight.SemiBold,
                 maxLines = 1
             )
+            val liveQqq = data?.liveQqqLabel ?: ""
+            if (liveQqq.isNotBlank()) {
+                Spacer(Modifier.height(4.dp))
+                val lp = data?.liveQqqChangePct ?: 0.0
+                Text(
+                    text = liveQqq,
+                    color = if (lp > 0) Green else if (lp < 0) Red else TextMuted,
+                    fontSize = 12.sp,
+                    fontWeight = FontWeight.Bold,
+                    maxLines = 2
+                )
+                val l15 = data?.liveQqq15mLabel ?: ""
+                if (l15.isNotBlank()) {
+                    Text(
+                        text = l15,
+                        color = TextMuted,
+                        fontSize = 11.sp,
+                        maxLines = 1
+                    )
+                }
+            }
         }
         Column(
             modifier = Modifier

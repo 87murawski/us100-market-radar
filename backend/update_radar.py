@@ -157,6 +157,32 @@ CME_EARLY_CLOSE = {  # wcześniejsze zamknięcie ok. 13:15 ET
 }
 
 
+def cme_daily_break(now: datetime) -> bool:
+    """Codzienna przerwa techniczna CME 17:00-18:00 ET (23:00-00:00 PL zimą), od poniedziałku do czwartku.
+    W piątek o 17:00 ET zaczyna się weekend, a w święta rynek jest zamknięty na cały dzień."""
+    ny = now.astimezone(NEW_YORK)
+    day = ny.strftime("%Y-%m-%d")
+    if ny.weekday() > 3 or day in CME_FULL_HOLIDAYS:
+        return False
+    minutes = ny.hour * 60 + ny.minute
+    if not (17 * 60 <= minutes < 18 * 60):
+        return False
+    if day in CME_EARLY_CLOSE and minutes >= 13 * 60 + 15:
+        return False
+    return True
+
+
+def market_status_label(market: dict, now: datetime) -> str:
+    """Wersja 1.12: w przerwie dobowej CME status "PRZERWA" zamiast mylącego "ZAMKNIĘTY"."""
+    if market.get("market_open"):
+        if market.get("session_closed"):
+            return "ZAMKNIĘCIE SESJI"
+        return "STARE DANE" if market.get("data_stale") else "NA ŻYWO"
+    if cme_daily_break(now):
+        return "PRZERWA"
+    return "ZAMKNIĘTY"
+
+
 def schedule_open(now: datetime) -> bool:
     """Przybliżony harmonogram CME Globex dla kontraktów na indeksy (czas Nowy Jork)."""
     ny = now.astimezone(NEW_YORK)
@@ -995,6 +1021,8 @@ _EVENT_SYNONYMS = {
     "airstrike": "strike", "airstrikes": "strike", "tension": "strike", "tensions": "strike",
     "havana": "cuba", "cuban": "cuba", "curbs": "curb", "restrictions": "curb", "restriction": "curb",
     "controls": "curb", "chips": "chip",
+    # wersja 1.12: "biggest enemy" i "most dangerous enemy" to ten sam cytat Trumpa o Fed
+    "biggest": "dangerou", "greatest": "dangerou",
 }
 _GEO_ANCHORS = {
     "cuba", "iran", "israel", "gaza", "lebanon", "syria", "yemen", "houthi", "iraq", "ukraine", "russia", "taiwan",
@@ -1516,6 +1544,53 @@ def rank(it) -> float:
 
 
 
+def qqq_live_change(qqq: dict | None, now: datetime) -> dict | None:
+    """Wersja 1.12: żywa zmiana QQQ względem poprzedniego zamknięcia sesji oraz zmiana z ostatnich 15 minut.
+
+    Liczona z ostatniej świecy 1m (także pre-market / after-hours). None, gdy QQQ nie ma świeżej świecy
+    albo brak poprzedniego zamknięcia.
+    """
+    if not qqq or not qqq.get("bars"):
+        return None
+    if bar_age_sec(qqq, now) > QQQ_FRESH_SEC + 3 * 60:
+        return None
+    px, ts, chg = qqq_extended_quote(qqq)
+    prev = qqq.get("prev_close")
+    if px is None or not prev or chg is None or ts <= 0:
+        return None
+    bars = qqq["bars"]
+    target = ts - 15 * 60
+    ref = None
+    for b in bars:
+        if b["t"] <= target:
+            ref = b
+        else:
+            break
+    chg15 = None
+    # świeca odniesienia nie starsza niż 25 min przed ostatnią (luki w danych)
+    if ref is not None and target - ref["t"] <= 10 * 60 and ref["c"]:
+        chg15 = (float(px) - float(ref["c"])) / float(ref["c"]) * 100.0
+    hhmm = datetime.fromtimestamp(int(ts), tz=timezone.utc).astimezone(WARSAW).strftime("%H:%M")
+    out = {
+        "symbol": "QQQ",
+        "price": round(float(px), 2),
+        "prev_close": round(float(prev), 2),
+        "change_pct": round(float(chg), 3),
+        "time_pl": hhmm,
+        "time_ts": int(ts),
+        "label": f"QQQ na żywo: {pl_pct(float(chg))} ({hhmm}) · nie XTB",
+    }
+    if chg15 is not None:
+        out["change_15m_pct"] = round(float(chg15), 3)
+        out["change_15m_label"] = f"15 min: {pl_pct(float(chg15))}"
+    return out
+
+
+def displayed_price_is_live(market: dict) -> bool:
+    """Wyświetlana cena jest na żywo tylko dla ^NDX w trakcie sesji USA."""
+    return "na żywo" in str(market.get("label") or "")
+
+
 def qqq_extended_quote(qqq: dict) -> tuple[float | None, int, float | None]:
     """Cena QQQ z ostatniej świecy (pre-market / after-hours) i zmiana względem poprzedniego zamknięcia."""
     px = qqq.get("last_bar_price") or qqq.get("fullday_price") or qqq.get("price")
@@ -1538,6 +1613,7 @@ def apply_realtime_sources(market: dict, now: datetime) -> dict:
     except Exception as e:  # noqa
         log("^NDX 1m niedostępne:", e)
     choice = choose_live_sources(qqq, ndx, now)
+    out["qqq"] = qqq
     out["source"] = choice["trend"]
     out["phase"] = choice.get("phase")
     log(f"Źródła na żywo: faza {choice.get('phase')}, trend {choice['trend']}, cena {choice['price']}, "
@@ -1698,6 +1774,7 @@ def main() -> int:
             "day_high": pm.get("day_high"),
             "day_low": pm.get("day_low"),
         }
+        live_info = {}
         trend = pt or {"status": "KONSOLIDACJA", "basis": "15m · EMA20/50 + RSI", "detail": "brak danych"}
         if pm.get("last_trade_pl"):
             market["last_trade_pl_prev"] = pm.get("last_trade_pl")
@@ -2052,6 +2129,14 @@ def main() -> int:
     last_trade_date = market["last_trade_time"].astimezone(WARSAW).date()
     change_suffix = "dzisiaj" if market["market_open"] or last_trade_date == now.astimezone(WARSAW).date() else "ostatnia sesja"
     lt_pl = market.get("last_trade_pl_prev") or market["last_trade_time"].astimezone(WARSAW).strftime("%d.%m.%Y %H:%M")
+    # wersja 1.12: żywa zmiana QQQ obok ceny, gdy wyświetlana cena nie jest na żywo
+    live_qqq = None
+    try:
+        if market_ok and not displayed_price_is_live(market):
+            live_qqq = qqq_live_change(live_info.get("qqq") if isinstance(live_info, dict) else None, now)
+    except Exception as e:  # noqa
+        log("Żywa zmiana QQQ niedostępna:", repr(e))
+        live_qqq = None
     radar = {
         "schema": 1,
         "updated_at": now.astimezone(WARSAW).isoformat(timespec="seconds"),
@@ -2067,13 +2152,14 @@ def main() -> int:
             "change_pl": f"{pl_pct(change)} · {change_suffix}",
             "market_open": bool(market["market_open"]),
             "data_stale": bool(market.get("data_stale", False)),
-            "status": ("ZAMKNIĘCIE SESJI" if market.get("session_closed") else ("STARE DANE" if market.get("data_stale") else "NA ŻYWO")) if market["market_open"] else "ZAMKNIĘTY",
+            "status": market_status_label(market, now),
             "last_trade_pl": lt_pl,
             "last_trade_ts": int(market["last_trade_time"].timestamp()),
             "day_high": market.get("day_high"),
             "day_low": market.get("day_low"),
             "data_ok": market_ok,
             "note": market.get("note") or "Cena kontraktu futures NQ=F z Yahoo Finance – może różnić się od ceny US100 na XTB.",
+            "live_qqq": live_qqq,
         },
         "trend": trend,
         "news": [{k: v for k, v in n.items() if not k.startswith("_")} for n in news_out],
@@ -2575,7 +2661,15 @@ def update_history(radar: dict, prev_radar: dict, now: datetime) -> dict:
             lambda n: int(n.get("impact") or 0),
             time_of=_hist_dt,
         ))
-    items = sorted(collapsed, key=lambda n: n.get("published_at", ""), reverse=True)
+    # wersja 1.12: podobne nagłówki o tej samej sprawie (np. dwie wersje "Futures Fall ... Enemy, Trump Says")
+    by_day_hist: dict = {}
+    for rec in collapsed:
+        dt = _hist_dt(rec)
+        by_day_hist.setdefault(dt.date().isoformat() if dt else "", []).append(rec)
+    deduped = []
+    for day_items in by_day_hist.values():
+        deduped.extend(cluster_similar_news(day_items, window_h=24.0))
+    items = sorted(deduped, key=lambda n: n.get("published_at", ""), reverse=True)
     items = backfill_geo_history(items)
 
     api_key = (os.environ.get("GEMINI_API_KEY") or "").strip()

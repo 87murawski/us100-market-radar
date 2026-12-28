@@ -45,7 +45,26 @@ data class LiveMarketSnapshot(
     val priceLabel: String = "US100 (NQ=F · nie XTB)",
     /** Źródło tendencji i strzałki: ^NDX, QQQ albo NQ=F. */
     val trendSource: String = "NQ=F",
+    /** Wersja 1.12: żywa zmiana QQQ (%) względem poprzedniego zamknięcia, gdy wyświetlana cena nie jest na żywo. */
+    val liveQqqChangePct: Double? = null,
+    /** Czas ostatniej świecy QQQ (epoch s). */
+    val liveQqqTimeSec: Long = 0L,
+    /** Zmiana QQQ w ostatnich 15 minutach (%), null gdy brak danych. */
+    val liveQqqChange15mPct: Double? = null,
 ) {
+    /** "QQQ na żywo: -0,42% (15:24) · nie XTB" albo pusty tekst. */
+    fun liveQqqLabel(): String {
+        val pct = liveQqqChangePct ?: return ""
+        if (liveQqqTimeSec <= 0L) return ""
+        val t = java.time.Instant.ofEpochSecond(liveQqqTimeSec).atZone(java.time.ZoneId.of("Europe/Warsaw"))
+        return "QQQ na żywo: " + formatPlPct(pct) + " (" + "%02d:%02d".format(t.hour, t.minute) + ") · nie XTB"
+    }
+
+    fun liveQqq15mLabel(): String {
+        val pct = liveQqqChange15mPct ?: return ""
+        return "15 min: " + formatPlPct(pct)
+    }
+
     fun pricePl(): String = formatPlNumber(price, 1)
 
     fun changePl(marketOpen: Boolean): String {
@@ -68,6 +87,11 @@ data class LiveMarketSnapshot(
         }
         put("price_label", priceLabel)
         put("trend_source", trendSource)
+        if (liveQqqChangePct != null) {
+            put("live_qqq_change_pct", liveQqqChangePct)
+            put("live_qqq_time_sec", liveQqqTimeSec)
+            if (liveQqqChange15mPct != null) put("live_qqq_change_15m_pct", liveQqqChange15mPct)
+        }
     }.toString()
 
     companion object {
@@ -88,6 +112,9 @@ data class LiveMarketSnapshot(
                 moveNowBarSec = o.optLong("move_now_bar_sec", 0L),
                 priceLabel = o.optString("price_label", "US100 (NQ=F · nie XTB)").ifBlank { "US100 (NQ=F · nie XTB)" },
                 trendSource = o.optString("trend_source", "NQ=F").ifBlank { "NQ=F" },
+                liveQqqChangePct = if (o.has("live_qqq_change_pct")) o.optDouble("live_qqq_change_pct").takeIf { !it.isNaN() } else null,
+                liveQqqTimeSec = o.optLong("live_qqq_time_sec", 0L),
+                liveQqqChange15mPct = if (o.has("live_qqq_change_15m_pct")) o.optDouble("live_qqq_change_15m_pct").takeIf { !it.isNaN() } else null,
             )
         } catch (_: Exception) {
             null
@@ -355,7 +382,34 @@ object LiveMarketClient {
         }
         val move = moveBars?.let { CurrentMove.compute(it) }
         if (move != null) snap = snap.copy(moveNowStatus = move.status, moveNowBarSec = move.barSec)
+        // wersja 1.12: gdy pokazana cena nie jest na żywo (NQ=F opóźnione albo zamknięcie ^NDX),
+        // dołącz żywą zmianę QQQ, jeśli QQQ ma świeżą świecę 1m (pre-market, po sesji, czasem w nocy).
+        if (!snap.priceLabel.contains("na żywo") && qqqLive && qqq1 != null && qqqLast != null) {
+            val live = runCatching { qqqLiveChange(qqq1, qqqMeta?.prevClose ?: 0.0, qqqLast) }.getOrNull()
+            if (live != null) {
+                snap = snap.copy(liveQqqChangePct = live.first, liveQqqTimeSec = qqqLast.lastBarSec, liveQqqChange15mPct = live.second)
+            }
+        }
         return Result.success(snap)
+    }
+
+    /**
+     * Wersja 1.12: zmiana QQQ względem poprzedniego zamknięcia sesji oraz zmiana z ostatnich 15 minut.
+     * Zwraca (zmiana %, zmiana 15 min %) albo null.
+     */
+    fun qqqLiveChange(qqq1mJson: String, prevClose: Double, last: BarQuote): Pair<Double, Double?>? {
+        if (prevClose <= 0.0 || last.lastBarClose <= 0.0) return null
+        val chg = (last.lastBarClose - prevClose) / prevClose * 100.0
+        val bars = parseBars1m(qqq1mJson)
+        val target = last.lastBarSec - 15 * 60
+        var ref: CurrentMove.Bar5m? = null
+        for (b in bars) {
+            if (b.timestampSec <= target) ref = b else break
+        }
+        val chg15 = if (ref != null && target - ref.timestampSec <= 10 * 60 && ref.close > 0.0) {
+            (last.lastBarClose - ref.close) / ref.close * 100.0
+        } else null
+        return chg to chg15
     }
 
     /** Liczy trend 15m z wykresu, podstawiając bieżącą cenę (np. QQQ po sesji) do ostatniej świecy. */

@@ -60,6 +60,14 @@ data class RadarData(
     val analysisPl: String,
     val aiSource: String,
     val phoneNewsLabel: String = "",
+    /** Wersja 1.12: "QQQ na żywo: -0,42% (15:24) · nie XTB", gdy pokazana cena nie jest na żywo; puste = nie pokazuj. */
+    val liveQqqLabel: String = "",
+    val liveQqqChangePct: Double = 0.0,
+    /** "15 min: -0,10" ; puste = brak. */
+    val liveQqq15mLabel: String = "",
+    /** Skąd pochodzi żywa zmiana: true = policzona na telefonie w tym odświeżeniu. */
+    val liveQqqFromPhone: Boolean = false,
+    val liveQqqTimeSec: Long? = null,
 ) {
     fun withPhoneLabel(label: String): RadarData = if (label.isBlank()) this else copy(phoneNewsLabel = label)
 
@@ -92,6 +100,25 @@ data class RadarData(
         val liveMove = if (useLive) live!!.moveNowStatus else null
         val effectiveMove = if (!liveMove.isNullOrBlank()) liveMove else moveNowStatus
         val effectiveTimePl = priceInstant?.let { MarketSchedule.formatShortPl(it, now) } ?: updatedTimePl
+        // wersja 1.12: żywa zmiana QQQ - z telefonu, a gdy telefon jej nie ma, z radar.json (jeśli świeża)
+        val priceIsLive = effectivePriceLabel.contains("na żywo")
+        var liveLabel = ""
+        var livePct = 0.0
+        var live15 = ""
+        var liveFromPhone = false
+        if (!priceIsLive) {
+            if (useLive && live!!.liveQqqLabel().isNotBlank()) {
+                liveLabel = live.liveQqqLabel()
+                livePct = live.liveQqqChangePct ?: 0.0
+                live15 = live.liveQqq15mLabel()
+                liveFromPhone = true
+            } else if (liveQqqLabel.isNotBlank() && serverLiveQqqFresh(now)) {
+                liveLabel = liveQqqLabel
+                livePct = liveQqqChangePct
+                live15 = liveQqq15mLabel
+            }
+        }
+
         val compactFooter = if (mStatus.open && !mStatus.stale) {
             "Cena " + effectiveTimePl + " · " + newsFresh
         } else {
@@ -107,6 +134,10 @@ data class RadarData(
             changePct = effectiveChangePct,
             marketOpen = mStatus.open,
             status = if (mStatus.badgeApp == "NA ŻYWO" && effectivePriceLabel.contains("zamknięcie sesji")) "ZAMKNIĘCIE SESJI" else mStatus.badgeApp,
+            liveQqqLabel = liveLabel,
+            liveQqqChangePct = livePct,
+            liveQqq15mLabel = live15,
+            liveQqqFromPhone = liveFromPhone,
             priceStale = mStatus.stale,
             newsStale = isNewsStale,
             isLivePrice = useLive,
@@ -120,6 +151,13 @@ data class RadarData(
             moveNowStatus = effectiveMove,
             news = mergedNews,
         )
+    }
+
+    /** Serwerowa żywa zmiana QQQ jest aktualna, jeśli jej świeca ma najwyżej 15 minut. */
+    private fun serverLiveQqqFresh(now: Instant): Boolean {
+        val ts = liveQqqTimeSec ?: return true
+        val age = DurationAge.minutes(ts, now)
+        return age <= 15
     }
 
     companion object {
@@ -207,6 +245,11 @@ data class RadarData(
                 }
             }
             val open = m.optBoolean("market_open", false)
+            val lq = m.optJSONObject("live_qqq")
+            val lqLabel = lq?.optString("label", "") ?: ""
+            val lqPct = lq?.optDouble("change_pct", 0.0) ?: 0.0
+            val lq15 = lq?.optString("change_15m_label", "") ?: ""
+            val lqTs = lq?.optLong("time_ts", 0L)?.takeIf { it > 0L }
             val tradeTs = m.optLong("last_trade_ts", 0L).takeIf { it > 0L }
             return RadarData(
                 updatedAtIso = root.optString("updated_at", ""),
@@ -226,7 +269,18 @@ data class RadarData(
                 news = news,
                 analysisPl = a.optString("text_pl", ""),
                 aiSource = meta.optString("ai", ""),
+                liveQqqLabel = lqLabel,
+                liveQqqChangePct = if (lqPct.isNaN()) 0.0 else lqPct,
+                liveQqq15mLabel = lq15,
+                liveQqqTimeSec = lqTs,
             )
         }
+    }
+}
+
+private object DurationAge {
+    fun minutes(epochSec: Long, now: Instant): Long {
+        val diff = now.epochSecond - epochSec
+        return if (diff < 0) 0L else diff / 60L
     }
 }

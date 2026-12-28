@@ -456,6 +456,8 @@ _STORIES = [
     ("cuba", _rx(r"\bcuba|havana")),
     ("chipbill", _rx(r"chip (bill|curbs?|export)|export (curbs?|controls?|restrictions?|bill)|chips? export|ai chip")),
     ("fedenemy", _rx(r"(fed|federal reserve).{0,40}enemy|enemy.{0,40}(fed|federal reserve)")),
+    # wersja 1.12: cytat Trumpa "our biggest / most dangerous enemy" bez nazwy Fed w nagłówku
+    ("fedenemy", _rx(r"trump.{0,60}\benemy\b|\benemy\b.{0,60}trump")),
 ]
 
 

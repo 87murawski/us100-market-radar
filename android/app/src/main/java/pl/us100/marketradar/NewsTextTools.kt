@@ -171,6 +171,8 @@ object NewsTextTools {
         "airstrike" to "strike", "airstrikes" to "strike", "tension" to "strike", "tensions" to "strike",
         "havana" to "cuba", "cuban" to "cuba", "curbs" to "curb", "restrictions" to "curb", "restriction" to "curb",
         "controls" to "curb", "chips" to "chip", "cubas" to "cuba",
+        // wersja 1.12: "biggest enemy" i "most dangerous enemy" to ten sam cytat
+        "biggest" to "dangerou", "greatest" to "dangerou",
     )
 
     /** Kraje/miejsca, które zwykle wskazują konkretne wydarzenie geopolityczne. */
@@ -278,6 +280,39 @@ object NewsTextTools {
             val t = fixMarketTranslation(n.titleOriginal, fixPolishStrike(n.titleOriginal, n.titlePl))
             if (t == n.titlePl) n else n.copy(titlePl = t)
         }
-        return cluster(fixed.map { Candidate(it, it.titleOriginal ?: it.titlePl, it.publishedAtMs, priorityOf(it)) })
+        val clustered = cluster(fixed.map { Candidate(it, it.titleOriginal ?: it.titlePl, it.publishedAtMs, priorityOf(it)) })
+        return collapseStoryKeys(clustered)
+    }
+
+    /** Wersja 1.12: jedna wiadomość na sprawę (np. cytat Trumpa o "enemy"), także gdy słowa kluczowe się różnią. */
+    private val STORY_KEYS = listOf(
+        "fedenemy" to Regex("trump.{0,60}\\benemy\\b|\\benemy\\b.{0,60}trump|(fed|federal reserve).{0,40}enemy|enemy.{0,40}(fed|federal reserve)"),
+    )
+
+    fun storyKey(title: String): String {
+        val t = title.lowercase(Locale.US).replace('’', '\'')
+        for ((k, rx) in STORY_KEYS) if (rx.containsMatchIn(t)) return k
+        return ""
+    }
+
+    private fun collapseStoryKeys(items: List<NewsItem>): List<NewsItem> {
+        val best = HashMap<String, Int>()
+        items.forEachIndexed { i, n ->
+            val k = storyKey(n.titleOriginal ?: n.titlePl)
+            if (k.isEmpty()) return@forEachIndexed
+            val cur = best[k]
+            if (cur == null || priorityOf(n) > priorityOf(items[cur])) best[k] = i
+        }
+        return items.filterIndexed { i, n ->
+            val k = storyKey(n.titleOriginal ?: n.titlePl)
+            if (k.isEmpty()) true else {
+                val b = best[k] ?: i
+                if (b == i) true else {
+                    val tb = items[b].publishedAtMs
+                    val tn = n.publishedAtMs
+                    tb != null && tn != null && Math.abs(tb - tn) > 24L * 3600_000L
+                }
+            }
+        }
     }
 }
