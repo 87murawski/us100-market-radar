@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T00:46:03+01:00",
-  "updated_label": "Historia zaktualizowana: 29.12.2026 00:46 (czas PL)",
+  "updated_at": "2026-12-29T00:51:04+01:00",
+  "updated_label": "Historia zaktualizowana: 29.12.2026 00:51 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-28T23:46:03+00:00",
+  "last_headline_ai_at": "2026-12-28T23:51:04+00:00",
   "items": [
     {
       "id": "fb0e3f5b62e6cf86",
@@ -129,7 +129,7 @@
       "id": "6c817ced7d62ec97",
       "title_pl": "Trump w sprawie Kuby: faza pierwsza się zaczyna, to nie koniec",
       "title_original": "Trump on Cuba: Phase one starts now, but it's not the end",
-      "summary_pl": "Zapowiedź dalszych działań politycznych stymuluje awersję do ryzyka w segmencie akcji.",
+      "summary_pl": "Zapowiedź dalszych działań polityczno-wojskowych podwyższa premię za ryzyko na giełdzie.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "SPADKOWY",
@@ -203,9 +203,9 @@
     },
     {
       "id": "2239e617062a7ad6",
-      "title_pl": "Fox News: Kubańczycy przekazali przez Rubio chęć pokoju",
+      "title_pl": "Fox News: Kubańczycy przekazali przez Rubio, że chcą pokoju",
       "title_original": "Trump: Cubans told Rubio they want peace - Fox News.",
-      "summary_pl": "Sygnały dyplomatyczne mogą wnieść chwilowe uspokojenie w nastrojach inwestorów.",
+      "summary_pl": "Sygnały o możliwych dyplomatycznych rozmowach mogą złagodzić napięcia rynkowe.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "WZROSTOWY",
@@ -1093,9 +1093,9 @@
     {
       "date": "2026-12-28",
       "date_pl": "poniedziałek, 28.12.2026",
-      "headline_pl": "Kontrakty na Nasdaq 100 spadają po atakach USA na Kubę i przecenie spółek technologicznych",
+      "headline_pl": "Kontrakty na Nasdaq 100 spadają w reakcji na sytuację wokół Kuby i spadki spółek półprzewodnikowych",
       "headline_source": "gemini",
-      "items_sig": "247e90527c33",
+      "items_sig": "5b945c3cf8d8",
       "items": [
         {
           "id": "fb0e3f5b62e6cf86",
@@ -1221,7 +1221,7 @@
           "id": "6c817ced7d62ec97",
           "title_pl": "Trump w sprawie Kuby: faza pierwsza się zaczyna, to nie koniec",
           "title_original": "Trump on Cuba: Phase one starts now, but it's not the end",
-          "summary_pl": "Zapowiedź dalszych działań politycznych stymuluje awersję do ryzyka w segmencie akcji.",
+          "summary_pl": "Zapowiedź dalszych działań polityczno-wojskowych podwyższa premię za ryzyko na giełdzie.",
           "category": "WAŻNE",
           "impact": 4,
           "direction": "SPADKOWY",
@@ -1295,9 +1295,9 @@
         },
         {
           "id": "2239e617062a7ad6",
-          "title_pl": "Fox News: Kubańczycy przekazali przez Rubio chęć pokoju",
+          "title_pl": "Fox News: Kubańczycy przekazali przez Rubio, że chcą pokoju",
           "title_original": "Trump: Cubans told Rubio they want peace - Fox News.",
-          "summary_pl": "Sygnały dyplomatyczne mogą wnieść chwilowe uspokojenie w nastrojach inwestorów.",
+          "summary_pl": "Sygnały o możliwych dyplomatycznych rozmowach mogą złagodzić napięcia rynkowe.",
           "category": "WAŻNE",
           "impact": 4,
           "direction": "WZROSTOWY",
