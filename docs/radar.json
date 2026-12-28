@@ -1,21 +1,21 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-28T20:01:35+01:00",
-  "updated_time_pl": "20:01",
-  "updated_label": "Aktualizacja: 20:01 (czas PL)",
+  "updated_at": "2026-12-28T20:05:55+01:00",
+  "updated_time_pl": "20:05",
+  "updated_label": "Aktualizacja: 20:05 (czas PL)",
   "market": {
     "symbol": "^NDX",
     "label": "US100 (^NDX · na żywo · nie XTB)",
-    "price": 27857.38,
-    "price_pl": "27 857,4",
+    "price": 27850.94,
+    "price_pl": "27 850,9",
     "prev_close": 28003.51,
-    "change_pct": -0.522,
-    "change_pl": "-0,52% · dzisiaj",
+    "change_pct": -0.545,
+    "change_pl": "-0,54% · dzisiaj",
     "market_open": true,
     "data_stale": false,
     "status": "NA ŻYWO",
-    "last_trade_pl": "28.12.2026 20:01",
-    "last_trade_ts": 1798484495,
+    "last_trade_pl": "28.12.2026 20:05",
+    "last_trade_ts": 1798484752,
     "day_high": 27885.56,
     "day_low": 27651.709,
     "data_ok": true,
@@ -23,28 +23,28 @@
   },
   "trend": {
     "status": "KONSOLIDACJA",
-    "basis": "Trend na żywo: ^NDX 20:01",
-    "detail": "EMA20 > EMA50 · RSI 52",
-    "ema5": 27851.34,
-    "ema20": 27841.07,
-    "ema50": 27825.16,
-    "rsi14": 51.8,
-    "atr14": 42.3,
-    "ema_gap_atr": 0.376,
-    "ema20_slope_1h": 11.64,
-    "close_15m": 27857.38,
-    "strength": 61,
+    "basis": "Trend na żywo: ^NDX 20:05",
+    "detail": "EMA20 > EMA50 · RSI 51",
+    "ema5": 27849.65,
+    "ema20": 27840.64,
+    "ema50": 27824.98,
+    "rsi14": 51.0,
+    "atr14": 43.01,
+    "ema_gap_atr": 0.364,
+    "ema20_slope_1h": 11.2,
+    "close_15m": 27850.94,
+    "strength": 60,
     "interval": "15m",
     "source": "^NDX",
-    "source_time_pl": "20:01",
-    "source_change_pct": -0.522,
+    "source_time_pl": "20:05",
+    "source_change_pct": -0.545,
     "move_now": {
       "status": "KONSOLIDACJA",
       "label": "teraz",
       "basis": "1m · ostatnie 25 min",
-      "bar_ts": 1798484489,
+      "bar_ts": 1798484754,
       "range_high": 677.91,
-      "range_low": 677.07
+      "range_low": 677.03
     }
   },
   "news": [
@@ -300,22 +300,6 @@
       "sentiment_pl": "NIEKORZYSTNA"
     },
     {
-      "id": "e28bfdfc7f852a6b",
-      "source": "FinancialJuice",
-      "url": "https://www.financialjuice.com/News/9909321/Trump-Some-Congress-leaders-were-contacted-before-strikes---NBC.aspx?xy=rss",
-      "title_original": "Trump: Some Congress leaders were contacted before strikes - NBC.",
-      "published_at": "2026-12-28T15:13+01:00",
-      "time_pl": "15:13",
-      "title_pl": "Trump: Skontaktowano się z niektórymi przywódcami Kongresu przed strajkami – NBC.",
-      "summary_pl": "Wiadomość rynkowa (FinancialJuice) dotycząca spółek lub nastrojów na giełdzie USA.",
-      "category": "WAŻNE",
-      "impact": 4,
-      "direction": "SPADKOWY",
-      "ai": "fallback",
-      "translated_by": "mt",
-      "sentiment_pl": "NIEKORZYSTNA"
-    },
-    {
       "id": "20a2460976edde22",
       "source": "FinancialJuice",
       "url": "https://www.financialjuice.com/News/9909560/Fed-bids-for-3-month-bills-total-89-bln.aspx?xy=rss",
@@ -361,10 +345,26 @@
       "ai": "fallback",
       "translated_by": "mt",
       "sentiment_pl": "NEUTRALNA"
+    },
+    {
+      "id": "e28bfdfc7f852a6b",
+      "source": "FinancialJuice",
+      "url": "https://www.financialjuice.com/News/9909321/Trump-Some-Congress-leaders-were-contacted-before-strikes---NBC.aspx?xy=rss",
+      "title_original": "Trump: Some Congress leaders were contacted before strikes - NBC.",
+      "published_at": "2026-12-28T15:13+01:00",
+      "time_pl": "15:13",
+      "title_pl": "Trump: Skontaktowano się z niektórymi przywódcami Kongresu przed strajkami – NBC.",
+      "summary_pl": "Wiadomość rynkowa (FinancialJuice) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "category": "WAŻNE",
+      "impact": 4,
+      "direction": "SPADKOWY",
+      "ai": "fallback",
+      "translated_by": "mt",
+      "sentiment_pl": "NIEKORZYSTNA"
     }
   ],
   "analysis": {
-    "text_pl": "Notowania kontraktów NQ=F na interwale 15m poruszają się w konsolidacji (EMA20 nad EMA50, RSI 52), co odzwierciedla niezdecydowanie inwestorów w obliczu świątecznego okresu. Nastroje studzą jednak doniesienia o amerykańskim uderzeniu na Kubę oraz nowe restrykcje eksportowe na chińskie chipy, wywołując presję spadkową na sektor technologiczny.",
+    "text_pl": "Notowania kontraktów na Nasdaq 100 poruszają się w rejonie 27850 pkt, utrzymując techniczną konsolidację powyżej średnich EMA20 i EMA50 przy neutralnym wskaźniku RSI na poziomie 51. Presję na indeks wywierają przede wszystkim nowe restrykcje eksportowe na chipy dla Chin oraz niespodziewane amerykańskie uderzenia militarne na Kubę.",
     "source": "gemini"
   },
   "meta": {
@@ -386,17 +386,17 @@
       "Yahoo Finance AAPL: 18",
       "Yahoo Finance MSFT: 19",
       "Google News Nasdaq: 100",
-      "Google News Fed: BLAD HTTPError",
+      "Google News Fed: 100",
       "Google News Big Tech: 100",
-      "Google News Geopolitics: 100",
+      "Google News Geopolitics: BLAD HTTPError",
       "Federal Reserve: 20"
     ],
     "push_sent": [],
     "generator": "us100-market-radar backend",
     "ai_state": {
-      "last_attempt_at": "2026-12-28T19:01:35+00:00",
+      "last_attempt_at": "2026-12-28T19:05:55+00:00",
       "last_ok": true,
-      "last_success_at": "2026-12-28T19:01:35+00:00"
+      "last_success_at": "2026-12-28T19:05:55+00:00"
     }
   }
 }
