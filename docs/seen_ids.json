@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-28T13:05:56+00:00",
+  "updated_at": "2026-12-28T13:11:09+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -174,7 +174,8 @@
     "ed5e0bcd464c89c7": "2026-12-28T12:51:11+00:00",
     "2bac57f70fa5b0ce": "2026-12-28T13:01:42+00:00",
     "3cee50bdf967f608": "2026-12-28T13:01:42+00:00",
-    "c22940149a6e151d": "2026-12-28T13:05:56+00:00"
+    "c22940149a6e151d": "2026-12-28T13:05:56+00:00",
+    "e07d70452a18f72f": "2026-12-28T13:11:09+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -257,7 +258,8 @@
     "e21cdd7dfdfbb0d7": "2026-12-28T12:46:12+00:00",
     "ed5e0bcd464c89c7": "2026-12-28T12:51:11+00:00",
     "3cee50bdf967f608": "2026-12-28T13:01:42+00:00",
-    "c22940149a6e151d": "2026-12-28T13:05:56+00:00"
+    "c22940149a6e151d": "2026-12-28T13:05:56+00:00",
+    "e07d70452a18f72f": "2026-12-28T13:11:09+00:00"
   },
   "translations": {
     "Stock Market Today, Dec. 28: Markets Weigh Cuba Strike and Trump’s Chip Bill Reversal as Final Trading Week Begins": "Giełda dzisiaj, 28 grudnia: Rynki grożą strajkiem Kuby i cofnięciem ustawy o chipach Trumpa wraz z rozpoczęciem ostatniego tygodnia handlowego",
@@ -297,7 +299,8 @@
     "Premarket movers: Nvidia, Micron fall; USA Rare Earth jumps": "Zmiany przed otwarciem sesji: spadki Nvidia, Micron; wzrost USA Rare Earth",
     "Micron Stock's Drop Hasn't Used Up Its Market Risk": "Spadek kursu akcji Micron nie wyczerpał ryzyka rynkowego",
     "Crypto stocks slide premarket as Bitcoin drops on chip-curb jitters": "Spadek akcji kryptowalutowych przed sesją giełdową, gdy Bitcoin traci na wartości z powodu obaw związanych z ograniczeniem produkcji chipów",
-    "Chip shares fall as strict new U.S. chip export curbs loom": "Spadek cen akcji producentów układów scalonych w związku z nadchodzącymi surowymi ograniczeniami eksportu układów scalonych z USA"
+    "Chip shares fall as strict new U.S. chip export curbs loom": "Spadek cen akcji producentów układów scalonych w związku z nadchodzącymi surowymi ograniczeniami eksportu układów scalonych z USA",
+    "Stocks dip on chip worries; US attack on Cuba boosts dollar": "Spadek kursów akcji z powodu obaw związanych z półprzewodnikami; atak USA na Kubę wzmacnia dolara"
   },
   "notified_events": [
     {

@@ -1,10 +1,25 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-28T14:05:56+01:00",
-  "updated_label": "Historia zaktualizowana: 28.12.2026 14:05 (czas PL)",
+  "updated_at": "2026-12-28T14:11:09+01:00",
+  "updated_label": "Historia zaktualizowana: 28.12.2026 14:11 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-28T13:05:56+00:00",
+  "last_headline_ai_at": "2026-12-28T13:11:09+00:00",
   "items": [
+    {
+      "id": "e07d70452a18f72f",
+      "title_pl": "Spadek kursów akcji z powodu obaw związanych z półprzewodnikami; atak USA na Kubę wzmacnia dolara",
+      "title_original": "Stocks dip on chip worries; US attack on Cuba boosts dollar",
+      "summary_pl": "Istotna wiadomość rynkowa (Google News Geopolitics / Reuters) – warto obserwować reakcję US100.",
+      "category": "WAŻNE",
+      "impact": 4,
+      "direction": "SPADKOWY",
+      "sentiment_pl": "NIEKORZYSTNA",
+      "published_at": "2026-12-28T14:06+01:00",
+      "datetime_pl": "28.12.2026 14:06",
+      "source": "Google News Geopolitics / Reuters",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82MzlvOHBXY25VaWdIY3lHWWdYUmpBRm84aXpVLVBCTEtidHdwdFBqZFNSU19WbGhyNG5yT3ZhVVVnUWpXR3dqWmc5cXJBQXNoOFdZTkkwS0VuX09iVFo0SnMzTGd0eW9SX1RiX3laXzVvX3Zya1NIc3M1MA?oc=5",
+      "ai": "fallback"
+    },
     {
       "id": "c22940149a6e151d",
       "title_pl": "Spadek akcji kryptowalutowych przed sesją giełdową, gdy Bitcoin traci na wartości z powodu obaw związanych z ograniczeniem produkcji chipów",
@@ -2979,10 +2994,25 @@
     {
       "date": "2026-12-28",
       "date_pl": "poniedziałek, 28.12.2026",
-      "headline_pl": "Kontrakty na Nasdaq 100 spadają po amerykańskim ataku na Kubę oraz nowych restrykcjach na chipy",
+      "headline_pl": "Kontrakty na Nasdaq 100 spadają po ataku USA na Kubę i w obliczu nowych ograniczeń na chipy",
       "headline_source": "gemini",
-      "items_sig": "6ff0da665361",
+      "items_sig": "8bdd0abf7ae6",
       "items": [
+        {
+          "id": "e07d70452a18f72f",
+          "title_pl": "Spadek kursów akcji z powodu obaw związanych z półprzewodnikami; atak USA na Kubę wzmacnia dolara",
+          "title_original": "Stocks dip on chip worries; US attack on Cuba boosts dollar",
+          "summary_pl": "Istotna wiadomość rynkowa (Google News Geopolitics / Reuters) – warto obserwować reakcję US100.",
+          "category": "WAŻNE",
+          "impact": 4,
+          "direction": "SPADKOWY",
+          "sentiment_pl": "NIEKORZYSTNA",
+          "published_at": "2026-12-28T14:06+01:00",
+          "datetime_pl": "28.12.2026 14:06",
+          "source": "Google News Geopolitics / Reuters",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE82MzlvOHBXY25VaWdIY3lHWWdYUmpBRm84aXpVLVBCTEtidHdwdFBqZFNSU19WbGhyNG5yT3ZhVVVnUWpXR3dqWmc5cXJBQXNoOFdZTkkwS0VuX09iVFo0SnMzTGd0eW9SX1RiX3laXzVvX3Zya1NIc3M1MA?oc=5",
+          "ai": "fallback"
+        },
         {
           "id": "c22940149a6e151d",
           "title_pl": "Spadek akcji kryptowalutowych przed sesją giełdową, gdy Bitcoin traci na wartości z powodu obaw związanych z ograniczeniem produkcji chipów",
