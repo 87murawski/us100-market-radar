@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-28T19:41:16+01:00",
-  "updated_label": "Historia zaktualizowana: 28.12.2026 19:41 (czas PL)",
+  "updated_at": "2026-12-28T19:46:05+01:00",
+  "updated_label": "Historia zaktualizowana: 28.12.2026 19:46 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-28T18:41:16+00:00",
+  "last_headline_ai_at": "2026-12-28T18:46:05+00:00",
   "items": [
     {
       "id": "ddaa9711b21f1cb7",
-      "title_pl": "Akcje Nvidia, AMD i Micron na czele wyprzedaży spółek chipowych w obliczu zbliżających się amerykańskich ograniczeń eksportowych",
+      "title_pl": "Akcje Nvidia, AMD i Micron na czele wyprzedaży akcji producentów układów scalonych w związku z nadchodzącymi ograniczeniami eksportu w USA",
       "title_original": "Nvidia, AMD and Micron Stocks Leads Chip Sell-Off as U.S. Export Curbs Loom",
       "summary_pl": "Istotna wiadomość rynkowa (Yahoo Finance NVDA) – warto obserwować reakcję US100.",
       "category": "WAŻNE",
@@ -3523,13 +3523,13 @@
     {
       "date": "2026-12-28",
       "date_pl": "poniedziałek, 28.12.2026",
-      "headline_pl": "Spadki na Wall Street i wyprzedaż spółek technologicznych po ataku na Kubę oraz ograniczeniach eksportu chipów",
+      "headline_pl": "Spadki na rynkach po ataku USA na Kubę i nowych ograniczeniach eksportu chipów",
       "headline_source": "gemini",
-      "items_sig": "dfb765f21dee",
+      "items_sig": "a1537f86c022",
       "items": [
         {
           "id": "ddaa9711b21f1cb7",
-          "title_pl": "Akcje Nvidia, AMD i Micron na czele wyprzedaży spółek chipowych w obliczu zbliżających się amerykańskich ograniczeń eksportowych",
+          "title_pl": "Akcje Nvidia, AMD i Micron na czele wyprzedaży akcji producentów układów scalonych w związku z nadchodzącymi ograniczeniami eksportu w USA",
           "title_original": "Nvidia, AMD and Micron Stocks Leads Chip Sell-Off as U.S. Export Curbs Loom",
           "summary_pl": "Istotna wiadomość rynkowa (Yahoo Finance NVDA) – warto obserwować reakcję US100.",
           "category": "WAŻNE",
