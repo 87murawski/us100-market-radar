@@ -1,15 +1,30 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-28T21:05:53+01:00",
-  "updated_label": "Historia zaktualizowana: 28.12.2026 21:05 (czas PL)",
+  "updated_at": "2026-12-28T21:16:06+01:00",
+  "updated_label": "Historia zaktualizowana: 28.12.2026 21:16 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-28T20:05:53+00:00",
+  "last_headline_ai_at": "2026-12-28T20:16:06+00:00",
   "items": [
     {
+      "id": "13e3e4a0fe7c28c9",
+      "title_pl": "Światowe giełdy pod presją, dolar rośnie po uderzeniu USA w Kubę",
+      "title_original": "World stocks under pressure, dollar gains after US strike on Cuba",
+      "summary_pl": "Wzrost awersji do ryzyka wspiera walutę USA kosztem ryzykownych aktywów.",
+      "category": "WAŻNE",
+      "impact": 4,
+      "direction": "WZROSTOWY",
+      "sentiment_pl": "KORZYSTNA",
+      "published_at": "2026-12-28T21:00+01:00",
+      "datetime_pl": "28.12.2026 21:00",
+      "source": "Investing.com Economy",
+      "url": "https://www.investing.com/news/economy-news/stocks-hesitant-as-us-bill-to-curb-chinas-chip-access-casts-shadow-5104225",
+      "ai": "gemini"
+    },
+    {
       "id": "ddaa9711b21f1cb7",
-      "title_pl": "Nvidia, AMD i Micron na czele wyprzedaży chipów z powodu ograniczeń eksportowych",
+      "title_pl": "Nvidia, AMD i Micron na czele wyprzedaży chipów przed nowymi restrykcjami",
       "title_original": "Nvidia, AMD and Micron Stocks Leads Chip Sell-Off as U.S. Export Curbs Loom",
-      "summary_pl": "Perspektywa nowych restrykcji eksportowych uderza w spółki półprzewodnikowe, mocno obciążając indeks Nasdaq.",
+      "summary_pl": "Zaostrzenie polityki exportowej wobec Chin silnie uderza w segment półprzewodników.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "SPADKOWY",
@@ -100,9 +115,9 @@
     },
     {
       "id": "eb9c315c119e5457",
-      "title_pl": "Amerykańskie akcje spółek technologicznych i chińskie akcje spółek koncepcyjnych spadają w parze; Nvidia traci ponad 2%, Bilibili ponad 6%",
+      "title_pl": "Amerykańskie techy i spółki chińskie spadają wspólnie, Nvidia traci ponad 2%",
       "title_original": "US Tech Stocks and China Concept Stocks Fall in Tandem; Nvidia Drops Over 2%, Bilibili Plunges More Than 6%",
-      "summary_pl": "Istotna wiadomość rynkowa (Google News Big Tech / BigGo Finance) – warto obserwować reakcję US100.",
+      "summary_pl": "Sentyment do całego sektora technologicznego pogarsza się przez presję regulacyjną.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "SPADKOWY",
@@ -111,7 +126,7 @@
       "datetime_pl": "28.12.2026 17:55",
       "source": "Google News Big Tech / BigGo Finance",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1NZ0J5NHhoZnAzV21ucEpvN1liTXJqeUN1MGR2QUxwOFRqLU1KY1NQSG4xLUU1QlpWYVllU0RZb1o1Sm1jUkl6WGlZYmN1WU1HdEJYT1FIbjROV3Z1Q3F4UlRZTURGbVdlQlM1OTllM0QzMXpfMmc?oc=5",
-      "ai": "fallback"
+      "ai": "gemini"
     },
     {
       "id": "96c2226c06ea0386",
@@ -205,9 +220,9 @@
     },
     {
       "id": "8f3a92a2a58a13f8",
-      "title_pl": "Indeks aktywności biznesowej Fed z Dallas spada do -1.9",
+      "title_pl": "Indeks aktywności biznesowej Dallas Fed spada do -1.9",
       "title_original": "Dallas Fed Mfg. Bus. Index Actual -1.9 (Forecast 5, Previous 6.80)",
-      "summary_pl": "Gorsze od oczekiwań dane makroekonomiczne z regionu Dallas sygnalizują spowolnienie w sektorze wytwórczym.",
+      "summary_pl": "Gorsze od oczekiwań dane makroekonomiczne dodają obaw o kondycję gospodarki.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -3568,15 +3583,30 @@
     {
       "date": "2026-12-28",
       "date_pl": "poniedziałek, 28.12.2026",
-      "headline_pl": "Amerykańskie akcje spadają po ataku na Kubę i restrykcjach dotyczących chipów",
+      "headline_pl": "Spadki na Wall Street po ataku USA na Kubę i nowych restrykcjach na chipy",
       "headline_source": "gemini",
-      "items_sig": "3c2d25422309",
+      "items_sig": "b15a7457bb81",
       "items": [
         {
+          "id": "13e3e4a0fe7c28c9",
+          "title_pl": "Światowe giełdy pod presją, dolar rośnie po uderzeniu USA w Kubę",
+          "title_original": "World stocks under pressure, dollar gains after US strike on Cuba",
+          "summary_pl": "Wzrost awersji do ryzyka wspiera walutę USA kosztem ryzykownych aktywów.",
+          "category": "WAŻNE",
+          "impact": 4,
+          "direction": "WZROSTOWY",
+          "sentiment_pl": "KORZYSTNA",
+          "published_at": "2026-12-28T21:00+01:00",
+          "datetime_pl": "28.12.2026 21:00",
+          "source": "Investing.com Economy",
+          "url": "https://www.investing.com/news/economy-news/stocks-hesitant-as-us-bill-to-curb-chinas-chip-access-casts-shadow-5104225",
+          "ai": "gemini"
+        },
+        {
           "id": "ddaa9711b21f1cb7",
-          "title_pl": "Nvidia, AMD i Micron na czele wyprzedaży chipów z powodu ograniczeń eksportowych",
+          "title_pl": "Nvidia, AMD i Micron na czele wyprzedaży chipów przed nowymi restrykcjami",
           "title_original": "Nvidia, AMD and Micron Stocks Leads Chip Sell-Off as U.S. Export Curbs Loom",
-          "summary_pl": "Perspektywa nowych restrykcji eksportowych uderza w spółki półprzewodnikowe, mocno obciążając indeks Nasdaq.",
+          "summary_pl": "Zaostrzenie polityki exportowej wobec Chin silnie uderza w segment półprzewodników.",
           "category": "WAŻNE",
           "impact": 4,
           "direction": "SPADKOWY",
@@ -3667,9 +3697,9 @@
         },
         {
           "id": "eb9c315c119e5457",
-          "title_pl": "Amerykańskie akcje spółek technologicznych i chińskie akcje spółek koncepcyjnych spadają w parze; Nvidia traci ponad 2%, Bilibili ponad 6%",
+          "title_pl": "Amerykańskie techy i spółki chińskie spadają wspólnie, Nvidia traci ponad 2%",
           "title_original": "US Tech Stocks and China Concept Stocks Fall in Tandem; Nvidia Drops Over 2%, Bilibili Plunges More Than 6%",
-          "summary_pl": "Istotna wiadomość rynkowa (Google News Big Tech / BigGo Finance) – warto obserwować reakcję US100.",
+          "summary_pl": "Sentyment do całego sektora technologicznego pogarsza się przez presję regulacyjną.",
           "category": "WAŻNE",
           "impact": 4,
           "direction": "SPADKOWY",
@@ -3678,7 +3708,7 @@
           "datetime_pl": "28.12.2026 17:55",
           "source": "Google News Big Tech / BigGo Finance",
           "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1NZ0J5NHhoZnAzV21ucEpvN1liTXJqeUN1MGR2QUxwOFRqLU1KY1NQSG4xLUU1QlpWYVllU0RZb1o1Sm1jUkl6WGlZYmN1WU1HdEJYT1FIbjROV3Z1Q3F4UlRZTURGbVdlQlM1OTllM0QzMXpfMmc?oc=5",
-          "ai": "fallback"
+          "ai": "gemini"
         },
         {
           "id": "96c2226c06ea0386",
@@ -3772,9 +3802,9 @@
         },
         {
           "id": "8f3a92a2a58a13f8",
-          "title_pl": "Indeks aktywności biznesowej Fed z Dallas spada do -1.9",
+          "title_pl": "Indeks aktywności biznesowej Dallas Fed spada do -1.9",
           "title_original": "Dallas Fed Mfg. Bus. Index Actual -1.9 (Forecast 5, Previous 6.80)",
-          "summary_pl": "Gorsze od oczekiwań dane makroekonomiczne z regionu Dallas sygnalizują spowolnienie w sektorze wytwórczym.",
+          "summary_pl": "Gorsze od oczekiwań dane makroekonomiczne dodają obaw o kondycję gospodarki.",
           "category": "MAKRO",
           "impact": 3,
           "direction": "NEUTRALNY",
