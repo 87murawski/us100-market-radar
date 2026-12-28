@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-28T13:35:59+01:00",
-  "updated_label": "Historia zaktualizowana: 28.12.2026 13:35 (czas PL)",
+  "updated_at": "2026-12-28T13:41:09+01:00",
+  "updated_label": "Historia zaktualizowana: 28.12.2026 13:41 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-28T12:35:59+00:00",
+  "last_headline_ai_at": "2026-12-28T12:41:09+00:00",
   "items": [
     {
       "id": "3396b8418cc1bcc8",
@@ -18,6 +18,21 @@
       "datetime_pl": "28.12.2026 13:27",
       "source": "Google News Fed / XTB.com",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPM0U5NnZzY3hSNXg4MjRwcDc3WFBCcFMzeDRPdkNQSWh0RmRma0ROMlpSSHVwZUZXaVVkNFJmZFBVaTRQVnFtNkZnZXg4bFZQaUlUUzlQcjdCbkQzSW5fTHlya2laVmJrMEJ0TnNRQ0xwUXhRR18zZHdEVDhRTWFUNGk3SXQwYjY4dmxKWVZTU3E4Sk5RR3VIWlBxeGpZZkRkLVRIbk9Tclg0bHlHZXc?oc=5",
+      "ai": "fallback"
+    },
+    {
+      "id": "aaf9be21e019b3bd",
+      "title_pl": "Dolar amerykański zyskuje, kontrakty terminowe na akcje spadają, gdy USA uderzają w Kubę: podsumowanie sytuacji na rynkach",
+      "title_original": "US dollar gains, equity futures fall as US hits cuba: Markets wrap",
+      "summary_pl": "Wiadomość rynkowa (Google News Geopolitics / The Edge Singapore) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "category": "WAŻNE",
+      "impact": 5,
+      "direction": "NEUTRALNY",
+      "sentiment_pl": "NEUTRALNA",
+      "published_at": "2026-12-28T13:18+01:00",
+      "datetime_pl": "28.12.2026 13:18",
+      "source": "Google News Geopolitics / The Edge Singapore",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSFJRTVJ1ZWVjZUF6eVRjZlJEYzhKVEhMclNMNXhuMTJRSVdtOUFhWWRvanpERzlrX3JOWVczdjlTYzRKVDEyaDJwdnVKMFgxc2ZtOEttVzh2Q05YNVk0ZU80Y2JxakJsaFBMdUhRaDNBMy1NaTBjV0IyRml5WF92VTl0WC1TdjJLdWRIWTd0RHQwQ1VBQlJvM3FvQ0djRWRTc2ZXV3NtemVlZE9rTUh0ejFpd0I?oc=5",
       "ai": "fallback"
     },
     {
@@ -2874,9 +2889,9 @@
     {
       "date": "2026-12-28",
       "date_pl": "poniedziałek, 28.12.2026",
-      "headline_pl": "Spadek kontraktów na US100 i giełd po amerykańskim ataku na Kubę oraz ograniczeniach eksportu chipów",
+      "headline_pl": "Kontrakty na amerykańskie akcje i spółki technologiczne spadają po ataku USA na Kubę i nowych restrykcjach chipowych",
       "headline_source": "gemini",
-      "items_sig": "62fb6d5161ee",
+      "items_sig": "d2de7a8ff275",
       "items": [
         {
           "id": "3396b8418cc1bcc8",
@@ -2891,6 +2906,21 @@
           "datetime_pl": "28.12.2026 13:27",
           "source": "Google News Fed / XTB.com",
           "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPM0U5NnZzY3hSNXg4MjRwcDc3WFBCcFMzeDRPdkNQSWh0RmRma0ROMlpSSHVwZUZXaVVkNFJmZFBVaTRQVnFtNkZnZXg4bFZQaUlUUzlQcjdCbkQzSW5fTHlya2laVmJrMEJ0TnNRQ0xwUXhRR18zZHdEVDhRTWFUNGk3SXQwYjY4dmxKWVZTU3E4Sk5RR3VIWlBxeGpZZkRkLVRIbk9Tclg0bHlHZXc?oc=5",
+          "ai": "fallback"
+        },
+        {
+          "id": "aaf9be21e019b3bd",
+          "title_pl": "Dolar amerykański zyskuje, kontrakty terminowe na akcje spadają, gdy USA uderzają w Kubę: podsumowanie sytuacji na rynkach",
+          "title_original": "US dollar gains, equity futures fall as US hits cuba: Markets wrap",
+          "summary_pl": "Wiadomość rynkowa (Google News Geopolitics / The Edge Singapore) dotycząca spółek lub nastrojów na giełdzie USA.",
+          "category": "WAŻNE",
+          "impact": 5,
+          "direction": "NEUTRALNY",
+          "sentiment_pl": "NEUTRALNA",
+          "published_at": "2026-12-28T13:18+01:00",
+          "datetime_pl": "28.12.2026 13:18",
+          "source": "Google News Geopolitics / The Edge Singapore",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSFJRTVJ1ZWVjZUF6eVRjZlJEYzhKVEhMclNMNXhuMTJRSVdtOUFhWWRvanpERzlrX3JOWVczdjlTYzRKVDEyaDJwdnVKMFgxc2ZtOEttVzh2Q05YNVk0ZU80Y2JxakJsaFBMdUhRaDNBMy1NaTBjV0IyRml5WF92VTl0WC1TdjJLdWRIWTd0RHQwQ1VBQlJvM3FvQ0djRWRTc2ZXV3NtemVlZE9rTUh0ejFpd0I?oc=5",
           "ai": "fallback"
         },
         {
