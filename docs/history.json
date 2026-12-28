@@ -1,10 +1,26 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-28T18:55:55+01:00",
-  "updated_label": "Historia zaktualizowana: 28.12.2026 18:55 (czas PL)",
+  "updated_at": "2026-12-28T19:06:11+01:00",
+  "updated_label": "Historia zaktualizowana: 28.12.2026 19:06 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-28T17:55:55+00:00",
+  "last_headline_ai_at": "2026-12-28T18:06:11+00:00",
   "items": [
+    {
+      "id": "b8c46e6d7f8e3954",
+      "title_pl": "Dyrektor generalna AMD Lisa Su sprzedała na początku tego miesiąca akcje o wartości 16 milionów dolarów. Akcje wciąż zyskują 120% w tym roku pomimo 7-procentowego spadku w ujęciu tygodniowym",
+      "title_original": "AMD CEO Lisa Su Sold $16 Million of Stock Earlier This Month. Shares Are Still Up 120% This Year Despite a 7% Weekly Slide",
+      "summary_pl": "Istotna wiadomość rynkowa (Yahoo Finance NVDA) – warto obserwować reakcję US100.",
+      "category": "RYNEK",
+      "impact": 3,
+      "direction": "SPADKOWY",
+      "sentiment_pl": "NIEKORZYSTNA",
+      "published_at": "2026-12-28T18:53+01:00",
+      "datetime_pl": "28.12.2026 18:53",
+      "source": "Yahoo Finance NVDA",
+      "url": "https://247wallst.com/investing/2026/12/28/amd-ceo-lisa-su-sold-16-million-of-stock-earlier-this-month-shares-are-still-up-120-this-year-despite-a-7-weekly-slide/?.tsrc=rss",
+      "ai": "fallback",
+      "translated_by": "gemini"
+    },
     {
       "id": "20a2460976edde22",
       "title_pl": "Łączna wartość ofert na 3-miesięczne bony skarbowe złożonych do Fed wynosi 8,9 mld USD.",
@@ -3476,10 +3492,26 @@
     {
       "date": "2026-12-28",
       "date_pl": "poniedziałek, 28.12.2026",
-      "headline_pl": "Spadki na Wall Street i giełdach w reakcji na atak USA na Kubę oraz ograniczenia w handlu chipami",
+      "headline_pl": "Spadek amerykańskich akcji w reakcji na atak USA na Kubę oraz ograniczenia w handlu chipami AI",
       "headline_source": "gemini",
-      "items_sig": "ebeca096f203",
+      "items_sig": "d83f964f0fae",
       "items": [
+        {
+          "id": "b8c46e6d7f8e3954",
+          "title_pl": "Dyrektor generalna AMD Lisa Su sprzedała na początku tego miesiąca akcje o wartości 16 milionów dolarów. Akcje wciąż zyskują 120% w tym roku pomimo 7-procentowego spadku w ujęciu tygodniowym",
+          "title_original": "AMD CEO Lisa Su Sold $16 Million of Stock Earlier This Month. Shares Are Still Up 120% This Year Despite a 7% Weekly Slide",
+          "summary_pl": "Istotna wiadomość rynkowa (Yahoo Finance NVDA) – warto obserwować reakcję US100.",
+          "category": "RYNEK",
+          "impact": 3,
+          "direction": "SPADKOWY",
+          "sentiment_pl": "NIEKORZYSTNA",
+          "published_at": "2026-12-28T18:53+01:00",
+          "datetime_pl": "28.12.2026 18:53",
+          "source": "Yahoo Finance NVDA",
+          "url": "https://247wallst.com/investing/2026/12/28/amd-ceo-lisa-su-sold-16-million-of-stock-earlier-this-month-shares-are-still-up-120-this-year-despite-a-7-weekly-slide/?.tsrc=rss",
+          "ai": "fallback",
+          "translated_by": "gemini"
+        },
         {
           "id": "20a2460976edde22",
           "title_pl": "Łączna wartość ofert na 3-miesięczne bony skarbowe złożonych do Fed wynosi 8,9 mld USD.",
