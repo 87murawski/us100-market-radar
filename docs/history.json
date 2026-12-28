@@ -1,15 +1,15 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-28T21:16:06+01:00",
-  "updated_label": "Historia zaktualizowana: 28.12.2026 21:16 (czas PL)",
+  "updated_at": "2026-12-28T21:31:30+01:00",
+  "updated_label": "Historia zaktualizowana: 28.12.2026 21:31 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-28T20:16:06+00:00",
+  "last_headline_ai_at": "2026-12-28T20:31:30+00:00",
   "items": [
     {
       "id": "13e3e4a0fe7c28c9",
-      "title_pl": "Światowe giełdy pod presją, dolar rośnie po uderzeniu USA w Kubę",
+      "title_pl": "Światowe giełdy pod presją, dolar zyskuje po amerykańskim uderzeniu na Kubę",
       "title_original": "World stocks under pressure, dollar gains after US strike on Cuba",
-      "summary_pl": "Wzrost awersji do ryzyka wspiera walutę USA kosztem ryzykownych aktywów.",
+      "summary_pl": "Globalny odwrót od akcji wspiera walutę bezpiecznej przystani kosztem indeksów.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "WZROSTOWY",
@@ -205,9 +205,9 @@
     },
     {
       "id": "ae31db794d936b9e",
-      "title_pl": "Trump kończy konferencję prasową dotyczącą sytuacji w sprawie Kuby",
+      "title_pl": "Trump zakończył konferencję prasową dotyczącą sytuacji w sprawie Kuby",
       "title_original": "Trump ends news conference on Cuba",
-      "summary_pl": "Wypowiedzi administracji USA na temat operacji militarnej zwiększają niepewność inwestorów.",
+      "summary_pl": "Wypowiedzi o operacji militarnej zwiększają niepewność polityczną i ciążą kontraktom.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -222,7 +222,7 @@
       "id": "8f3a92a2a58a13f8",
       "title_pl": "Indeks aktywności biznesowej Dallas Fed spada do -1.9",
       "title_original": "Dallas Fed Mfg. Bus. Index Actual -1.9 (Forecast 5, Previous 6.80)",
-      "summary_pl": "Gorsze od oczekiwań dane makroekonomiczne dodają obaw o kondycję gospodarki.",
+      "summary_pl": "Słabsze dane makroekonomiczne z przemysłu mogą wpływać na nastroje inwestorów na Wall Street.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -343,7 +343,7 @@
       "id": "e28bfdfc7f852a6b",
       "title_pl": "Trump: Skontaktowano się z niektórymi przywódcami Kongresu przed strajkami – NBC.",
       "title_original": "Trump: Some Congress leaders were contacted before strikes - NBC.",
-      "summary_pl": "Wiadomość rynkowa (FinancialJuice) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "summary_pl": "Reakcja polityczna w kraju może wpłynąć na stabilność nastrojów wokół akcji.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "SPADKOWY",
@@ -352,7 +352,7 @@
       "datetime_pl": "28.12.2026 15:13",
       "source": "FinancialJuice",
       "url": "https://www.financialjuice.com/News/9909321/Trump-Some-Congress-leaders-were-contacted-before-strikes---NBC.aspx?xy=rss",
-      "ai": "fallback"
+      "ai": "gemini"
     },
     {
       "id": "8b2b8ae41b254fd3",
@@ -3583,15 +3583,15 @@
     {
       "date": "2026-12-28",
       "date_pl": "poniedziałek, 28.12.2026",
-      "headline_pl": "Spadki na Wall Street po ataku USA na Kubę i nowych restrykcjach na chipy",
+      "headline_pl": "Spadki na Wall Street i umocnienie dolara po ataku na Kubę oraz ograniczeniach eksportu chipów",
       "headline_source": "gemini",
-      "items_sig": "b15a7457bb81",
+      "items_sig": "b03ee85b55e8",
       "items": [
         {
           "id": "13e3e4a0fe7c28c9",
-          "title_pl": "Światowe giełdy pod presją, dolar rośnie po uderzeniu USA w Kubę",
+          "title_pl": "Światowe giełdy pod presją, dolar zyskuje po amerykańskim uderzeniu na Kubę",
           "title_original": "World stocks under pressure, dollar gains after US strike on Cuba",
-          "summary_pl": "Wzrost awersji do ryzyka wspiera walutę USA kosztem ryzykownych aktywów.",
+          "summary_pl": "Globalny odwrót od akcji wspiera walutę bezpiecznej przystani kosztem indeksów.",
           "category": "WAŻNE",
           "impact": 4,
           "direction": "WZROSTOWY",
@@ -3787,9 +3787,9 @@
         },
         {
           "id": "ae31db794d936b9e",
-          "title_pl": "Trump kończy konferencję prasową dotyczącą sytuacji w sprawie Kuby",
+          "title_pl": "Trump zakończył konferencję prasową dotyczącą sytuacji w sprawie Kuby",
           "title_original": "Trump ends news conference on Cuba",
-          "summary_pl": "Wypowiedzi administracji USA na temat operacji militarnej zwiększają niepewność inwestorów.",
+          "summary_pl": "Wypowiedzi o operacji militarnej zwiększają niepewność polityczną i ciążą kontraktom.",
           "category": "RYNEK",
           "impact": 3,
           "direction": "NEUTRALNY",
@@ -3804,7 +3804,7 @@
           "id": "8f3a92a2a58a13f8",
           "title_pl": "Indeks aktywności biznesowej Dallas Fed spada do -1.9",
           "title_original": "Dallas Fed Mfg. Bus. Index Actual -1.9 (Forecast 5, Previous 6.80)",
-          "summary_pl": "Gorsze od oczekiwań dane makroekonomiczne dodają obaw o kondycję gospodarki.",
+          "summary_pl": "Słabsze dane makroekonomiczne z przemysłu mogą wpływać na nastroje inwestorów na Wall Street.",
           "category": "MAKRO",
           "impact": 3,
           "direction": "NEUTRALNY",
@@ -3925,7 +3925,7 @@
           "id": "e28bfdfc7f852a6b",
           "title_pl": "Trump: Skontaktowano się z niektórymi przywódcami Kongresu przed strajkami – NBC.",
           "title_original": "Trump: Some Congress leaders were contacted before strikes - NBC.",
-          "summary_pl": "Wiadomość rynkowa (FinancialJuice) dotycząca spółek lub nastrojów na giełdzie USA.",
+          "summary_pl": "Reakcja polityczna w kraju może wpłynąć na stabilność nastrojów wokół akcji.",
           "category": "WAŻNE",
           "impact": 4,
           "direction": "SPADKOWY",
@@ -3934,7 +3934,7 @@
           "datetime_pl": "28.12.2026 15:13",
           "source": "FinancialJuice",
           "url": "https://www.financialjuice.com/News/9909321/Trump-Some-Congress-leaders-were-contacted-before-strikes---NBC.aspx?xy=rss",
-          "ai": "fallback"
+          "ai": "gemini"
         },
         {
           "id": "8b2b8ae41b254fd3",
