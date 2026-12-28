@@ -1,15 +1,15 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-28T23:21:06+01:00",
-  "updated_label": "Historia zaktualizowana: 28.12.2026 23:21 (czas PL)",
+  "updated_at": "2026-12-28T23:31:23+01:00",
+  "updated_label": "Historia zaktualizowana: 28.12.2026 23:31 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-28T22:21:06+00:00",
+  "last_headline_ai_at": "2026-12-28T22:31:23+00:00",
   "items": [
     {
       "id": "fb0e3f5b62e6cf86",
-      "title_pl": "Trump chce niższych stóp, a Wall Street debatuje nad ich ścieżką",
+      "title_pl": "Trump chce niższych stóp procentowych, a Wall Street debatuje",
       "title_original": "Trump Wants Lower Interest Rates. Wall Street Is Debating How High They’ll Go.",
-      "summary_pl": "Dyskusja o przyszłej polityce monetarnej Fed i presja polityczna zwiększają zmienność na rynkach akcji.",
+      "summary_pl": "Komentarze polityczne o stopach Fed wpływają na oczekiwania rynkowe.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -37,9 +37,9 @@
     },
     {
       "id": "eb9c315c119e5457",
-      "title_pl": "Amerykańskie spółki technologiczne i chińskie akcje tracą równocześnie",
+      "title_pl": "Amerykańskie spółki technologiczne i chińskie akcje spadają wspólnie",
       "title_original": "US Tech Stocks and China Concept Stocks Fall in Tandem; Nvidia Drops Over 2%, Bilibili Plunges More Than 6%",
-      "summary_pl": "Pogorszenie nastrojów na linii USA-Chiny silnie obciąża segment technologiczny.",
+      "summary_pl": "Nvidia traci ponad 2% na tle szerokiej wyprzedaży akcji technologicznych.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "SPADKOWY",
@@ -82,9 +82,9 @@
     },
     {
       "id": "6c817ced7d62ec97",
-      "title_pl": "Trump w sprawie Kuby: Faza pierwsza zaczyna się teraz, ale to nie koniec",
+      "title_pl": "Trump w sprawie Kuby: pierwsza faza się zaczyna, ale to nie koniec",
       "title_original": "Trump on Cuba: Phase one starts now, but it's not the end",
-      "summary_pl": "Wiadomość rynkowa (FinancialJuice) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "summary_pl": "Zapowiedź dalszych potencjalnych działań utrzymuje niepewność polityczną.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "SPADKOWY",
@@ -93,7 +93,7 @@
       "datetime_pl": "28.12.2026 16:35",
       "source": "FinancialJuice",
       "url": "https://www.financialjuice.com/News/9909449/Trump-on-Cuba-Phase-one-starts-now-but-its-not-the-end.aspx?xy=rss",
-      "ai": "fallback"
+      "ai": "gemini"
     },
     {
       "id": "8f3a92a2a58a13f8",
@@ -1078,15 +1078,15 @@
     {
       "date": "2026-12-28",
       "date_pl": "poniedziałek, 28.12.2026",
-      "headline_pl": "Spadki kontraktów na Nasdaq i akcji technologicznych w obliczu napięć geopolitycznych oraz krytyki Fedu przez Trumpa",
+      "headline_pl": "Spadki na kontraktach Nasdaq 100 po działaniach USA wobec Kuby i nowej ustawie o chipach",
       "headline_source": "gemini",
-      "items_sig": "688238fb940f",
+      "items_sig": "ef32d222ed3a",
       "items": [
         {
           "id": "fb0e3f5b62e6cf86",
-          "title_pl": "Trump chce niższych stóp, a Wall Street debatuje nad ich ścieżką",
+          "title_pl": "Trump chce niższych stóp procentowych, a Wall Street debatuje",
           "title_original": "Trump Wants Lower Interest Rates. Wall Street Is Debating How High They’ll Go.",
-          "summary_pl": "Dyskusja o przyszłej polityce monetarnej Fed i presja polityczna zwiększają zmienność na rynkach akcji.",
+          "summary_pl": "Komentarze polityczne o stopach Fed wpływają na oczekiwania rynkowe.",
           "category": "MAKRO",
           "impact": 3,
           "direction": "SPADKOWY",
@@ -1114,9 +1114,9 @@
         },
         {
           "id": "eb9c315c119e5457",
-          "title_pl": "Amerykańskie spółki technologiczne i chińskie akcje tracą równocześnie",
+          "title_pl": "Amerykańskie spółki technologiczne i chińskie akcje spadają wspólnie",
           "title_original": "US Tech Stocks and China Concept Stocks Fall in Tandem; Nvidia Drops Over 2%, Bilibili Plunges More Than 6%",
-          "summary_pl": "Pogorszenie nastrojów na linii USA-Chiny silnie obciąża segment technologiczny.",
+          "summary_pl": "Nvidia traci ponad 2% na tle szerokiej wyprzedaży akcji technologicznych.",
           "category": "WAŻNE",
           "impact": 4,
           "direction": "SPADKOWY",
@@ -1159,9 +1159,9 @@
         },
         {
           "id": "6c817ced7d62ec97",
-          "title_pl": "Trump w sprawie Kuby: Faza pierwsza zaczyna się teraz, ale to nie koniec",
+          "title_pl": "Trump w sprawie Kuby: pierwsza faza się zaczyna, ale to nie koniec",
           "title_original": "Trump on Cuba: Phase one starts now, but it's not the end",
-          "summary_pl": "Wiadomość rynkowa (FinancialJuice) dotycząca spółek lub nastrojów na giełdzie USA.",
+          "summary_pl": "Zapowiedź dalszych potencjalnych działań utrzymuje niepewność polityczną.",
           "category": "WAŻNE",
           "impact": 4,
           "direction": "SPADKOWY",
@@ -1170,7 +1170,7 @@
           "datetime_pl": "28.12.2026 16:35",
           "source": "FinancialJuice",
           "url": "https://www.financialjuice.com/News/9909449/Trump-on-Cuba-Phase-one-starts-now-but-its-not-the-end.aspx?xy=rss",
-          "ai": "fallback"
+          "ai": "gemini"
         },
         {
           "id": "8f3a92a2a58a13f8",
