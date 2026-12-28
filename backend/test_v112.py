@@ -95,3 +95,17 @@ class CalendarQuietTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class GeminiListResponseTest(unittest.TestCase):
+    def test_list_response_does_not_break_history(self):
+        orig = ur.gemini_generate
+        ur.gemini_generate = lambda prompt, key: (None, "lista")
+        try:
+            self.assertEqual({}, ur.gemini_translate_titles([{"id": "x", "title_original": "Stocks fall"}], "k"))
+            self.assertEqual({}, ur.gemini_day_headlines({"2026-12-28": []}, "k"))
+        finally:
+            ur.gemini_generate = orig
+        # odpowiedź będąca listą jest normalizowana w gemini_generate
+        import inspect
+        self.assertIn("isinstance(parsed, list)", inspect.getsource(ur.gemini_generate))

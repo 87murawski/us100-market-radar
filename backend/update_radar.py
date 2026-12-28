@@ -1379,7 +1379,14 @@ def gemini_generate(prompt: str, api_key: str):
                 text = resp["candidates"][0]["content"]["parts"][0]["text"].strip()
                 if text.startswith(FENCE):
                     text = re.sub("^" + FENCE + r"(?:json)?\s*|\s*" + FENCE + "$", "", text)
-                return json.loads(text), model
+                parsed = json.loads(text)
+                # wersja 1.12: Gemini czasem zwraca listę zamiast obiektu - wtedy bierzemy pierwszy obiekt
+                if isinstance(parsed, list):
+                    parsed = next((x for x in parsed if isinstance(x, dict)), None)
+                if not isinstance(parsed, dict):
+                    last_err = f"{model}: odpowiedź nie jest obiektem JSON"
+                    break
+                return parsed, model
             except urllib.error.HTTPError as e:
                 body = ""
                 try:
@@ -2345,7 +2352,7 @@ def gemini_translate_titles(records: list, api_key: str) -> dict:
             '\n\nZwróć wyłącznie JSON: {"items": [{"id": "...", "title_pl": "..."}]}'
         )
         result, info = gemini_generate(prompt, api_key)
-        if not result or not isinstance(result.get("items"), list):
+        if not isinstance(result, dict) or not isinstance(result.get("items"), list):
             log("Historia: Gemini nie przetłumaczył tytułów:", info)
             continue
         ids = {r["id"] for r in chunk}
@@ -2535,7 +2542,7 @@ def gemini_day_headlines(days: dict, api_key: str) -> dict:
     )
     result, info = gemini_generate(prompt, api_key)
     out = {}
-    if result and isinstance(result.get("days"), list):
+    if isinstance(result, dict) and isinstance(result.get("days"), list):
         for d in result["days"]:
             if isinstance(d, dict) and d.get("date") in days and isinstance(d.get("headline_pl"), str):
                 h = strip_html(d["headline_pl"]).strip()
