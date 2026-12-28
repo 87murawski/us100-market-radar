@@ -213,12 +213,48 @@ object LiveMarketClient {
         return "%02d:%02d".format(z.hour, z.minute)
     }
 
+    // ---- Wersja 1.11: wybór źródła według fazy sesji USA (czas Nowy Jork) ----
+    private val US_CASH_HOLIDAYS = setOf(
+        "2026-01-01", "2026-01-19", "2026-02-16", "2026-04-03", "2026-05-25", "2026-06-19", "2026-07-03",
+        "2026-09-07", "2026-11-26", "2026-12-25",
+        "2027-01-01", "2027-01-18", "2027-02-15", "2027-03-26", "2027-05-31", "2027-06-18", "2027-07-05",
+        "2027-09-06", "2027-11-25", "2027-12-24",
+    )
+    private val US_CASH_EARLY_CLOSE = setOf("2026-11-27", "2026-12-24", "2027-11-26")
+
+    /** "regular" 09:30-16:00 ET, "pre" 04:00-09:30 ET, "post" 16:00-20:00 ET, "overnight", "closed_day". */
+    fun usSessionPhase(nowMillis: Long): String {
+        val ny = java.time.Instant.ofEpochMilli(nowMillis).atZone(java.time.ZoneId.of("America/New_York"))
+        val day = ny.toLocalDate().toString()
+        val dow = ny.dayOfWeek
+        if (dow == java.time.DayOfWeek.SATURDAY || dow == java.time.DayOfWeek.SUNDAY || day in US_CASH_HOLIDAYS) return "closed_day"
+        val m = ny.hour * 60 + ny.minute
+        val closeM = if (day in US_CASH_EARLY_CLOSE) 13 * 60 else 16 * 60
+        return when {
+            m >= 4 * 60 && m < 9 * 60 + 30 -> "pre"
+            m >= 9 * 60 + 30 && m < closeM -> "regular"
+            m >= closeM && m < 20 * 60 -> "post"
+            else -> "overnight"
+        }
+    }
+
+    data class BarQuote(val lastBarSec: Long, val lastBarClose: Double)
+
+    /** Ostatnia świeca z wykresu (także pre-market / after-hours). */
+    fun lastBar(json: String): BarQuote? {
+        val bars = parseBars1m(json)
+        val b = bars.lastOrNull() ?: return null
+        return BarQuote(b.timestampSec, b.close)
+    }
+
     /**
-     * Wersja 1.10:
-     * - sesja USA, gdy ^NDX jest świeży (do 3 min): cena, tendencja i strzałka z ^NDX/^QQQ na żywo,
-     * - pre-market i po sesji, gdy QQQ jest świeże (do 5 min): tendencja i strzałka z QQQ na żywo,
-     *   a wyświetlana cena zostaje NQ=F z uczciwą etykietą opóźnienia,
-     * - w nocy, gdy QQQ nie handluje: NQ=F jak dotychczas.
+     * Wersja 1.11:
+     * - sesja USA (09:30-16:00 ET): cena, tendencja i strzałka z ^NDX na żywo,
+     * - pre-market (także 15:25 PL) i po sesji (16:00-20:00 ET): tendencja i strzałka z QQQ na żywo;
+     *   świeżość QQQ według ostatniej świecy 1m (regularMarketTime QQQ stoi na zamknięciu sesji),
+     *   cena przed sesją NQ=F z etykietą opóźnienia, po sesji zamknięcie ^NDX z etykietą "zamknięcie sesji",
+     * - w nocy, gdy QQQ nie handluje: NQ=F.
+     * Zamknięty ^NDX nigdy nie jest opisany jako "na żywo".
      */
     fun fetch(nowMillis: Long = System.currentTimeMillis()): Result<LiveMarketSnapshot> {
         var lastError: Exception? = null
@@ -234,19 +270,23 @@ object LiveMarketClient {
         if (nq == null) return Result.failure(lastError ?: IllegalStateException("Nie udało się pobrać NQ=F"))
 
         val nowSec = nowMillis / 1000L
+        val phase = usSessionPhase(nowMillis)
         var qqq1: String? = null
         var ndx1: String? = null
         try { qqq1 = getAny(chartUrl("QQQ", "1m", "1d"), nowMillis) } catch (_: Exception) {}
         try { ndx1 = getAny(chartUrl("^NDX", "1m", "1d"), nowMillis) } catch (_: Exception) {}
         val qqqMeta = qqq1?.let { chartMeta(it) }
         val ndxMeta = ndx1?.let { chartMeta(it) }
-        val qqqLive = qqqMeta != null && nowSec - qqqMeta.timeSec <= 5 * 60
-        val ndxLive = ndxMeta != null && nowSec - ndxMeta.timeSec <= 3 * 60
+        val qqqLast = qqq1?.let { runCatching { lastBar(it) }.getOrNull() }
+        val ndxLast = ndx1?.let { runCatching { lastBar(it) }.getOrNull() }
+        val qqqLive = qqqLast != null && nowSec - qqqLast.lastBarSec <= 8 * 60
+        val ndxLive = ndxMeta != null && (
+            nowSec - ndxMeta.timeSec <= 5 * 60 || (ndxLast != null && nowSec - ndxLast.lastBarSec <= 5 * 60))
 
         var snap = nq
         var moveBars: List<CurrentMove.Bar5m>? = null
         try {
-            if (ndxLive && ndxMeta != null) {
+            if (phase == "regular" && ndxLive && ndxMeta != null) {
                 val ndx15 = getAny(chartUrl("^NDX", "15m", "5d"), nowMillis)
                 val trendSnap = parseYahooChart(ndx15, nowMillis)
                 val bars = if (qqqLive && qqq1 != null) parseBars1m(qqq1) else parseBars1m(ndx1!!)
@@ -255,21 +295,50 @@ object LiveMarketClient {
                     price = ndxMeta.price,
                     prevClose = ndxMeta.prevClose,
                     changePct = ndxMeta.changePct,
-                    lastTradeEpochSec = ndxMeta.timeSec,
-                    trendBasis = "Trend na żywo: ^NDX " + hhmm(ndxMeta.timeSec),
+                    lastTradeEpochSec = ndxLast?.lastBarSec ?: ndxMeta.timeSec,
+                    trendBasis = "Trend na żywo: ^NDX " + hhmm(ndxLast?.lastBarSec ?: ndxMeta.timeSec),
                     priceLabel = "US100 (^NDX · na żywo · nie XTB)",
                     trendSource = "^NDX",
                 )
-            } else if (qqqLive && qqqMeta != null && qqq1 != null) {
+            } else if ((phase == "pre" || phase == "post" || phase == "regular") && qqqLive && qqq1 != null && qqqLast != null) {
                 val qqq15 = getAny(chartUrl("QQQ", "15m", "5d"), nowMillis)
                 val trendSnap = parseYahooChart(qqq15, nowMillis)
                 moveBars = parseBars1m(qqq1)
+                val prev = qqqMeta?.prevClose ?: 0.0
+                val qchg = if (prev > 0.0) (qqqLast.lastBarClose - prev) / prev * 100.0 else (qqqMeta?.changePct ?: 0.0)
+                // trend QQQ liczony na ostatniej świecy z handlu rozszerzonego, nie na cenie zamknięcia
+                val qTrend = recomputeWithLivePrice(qqq15, qqqLast.lastBarClose, qchg, nowMillis) ?: trendSnap
+                val phasePl = when (phase) { "pre" -> " (przed sesją)"; "post" -> " (po sesji)"; else -> "" }
+                snap = if (phase == "post" && ndxMeta != null) {
+                    val closeSec = ndxLast?.lastBarSec ?: ndxMeta.timeSec
+                    nq.copy(
+                        price = ndxMeta.price,
+                        prevClose = ndxMeta.prevClose,
+                        changePct = ndxMeta.changePct,
+                        lastTradeEpochSec = closeSec,
+                        trendStatus = qTrend.trendStatus,
+                        trendDetail = qTrend.trendDetail + " · QQQ " + formatPlPct(qchg) + phasePl,
+                        trendBasis = "Trend na żywo: QQQ " + hhmm(qqqLast.lastBarSec),
+                        priceLabel = "US100 (^NDX · zamknięcie sesji " + hhmm(closeSec) + " · nie XTB)",
+                        trendSource = "QQQ",
+                    )
+                } else {
+                    nq.copy(
+                        trendStatus = qTrend.trendStatus,
+                        trendDetail = qTrend.trendDetail + " · QQQ " + formatPlPct(qchg) + phasePl,
+                        trendBasis = "Trend na żywo: QQQ " + hhmm(qqqLast.lastBarSec),
+                        priceLabel = "US100 (NQ=F · opóźn. ~10 min · nie XTB)",
+                        trendSource = "QQQ",
+                    )
+                }
+            } else if (phase == "post" && ndxMeta != null) {
+                val closeSec = ndxLast?.lastBarSec ?: ndxMeta.timeSec
                 snap = nq.copy(
-                    trendStatus = trendSnap.trendStatus,
-                    trendDetail = trendSnap.trendDetail + " · QQQ " + formatPlPct(qqqMeta.changePct),
-                    trendBasis = "Trend na żywo: QQQ " + hhmm(qqqMeta.timeSec),
-                    priceLabel = "US100 (NQ=F · opóźn. ~10 min)",
-                    trendSource = "QQQ",
+                    price = ndxMeta.price,
+                    prevClose = ndxMeta.prevClose,
+                    changePct = ndxMeta.changePct,
+                    lastTradeEpochSec = closeSec,
+                    priceLabel = "US100 (^NDX · zamknięcie sesji " + hhmm(closeSec) + " · nie XTB)",
                 )
             }
         } catch (_: Exception) {
@@ -287,6 +356,36 @@ object LiveMarketClient {
         val move = moveBars?.let { CurrentMove.compute(it) }
         if (move != null) snap = snap.copy(moveNowStatus = move.status, moveNowBarSec = move.barSec)
         return Result.success(snap)
+    }
+
+    /** Liczy trend 15m z wykresu, podstawiając bieżącą cenę (np. QQQ po sesji) do ostatniej świecy. */
+    private fun recomputeWithLivePrice(json: String, livePrice: Double, changePct: Double, nowMillis: Long): LiveMarketSnapshot? {
+        return try {
+            val base = parseYahooChart(json, nowMillis)
+            val root = JSONObject(json)
+            val result = root.getJSONObject("chart").getJSONArray("result").getJSONObject(0)
+            val timestamps = result.optJSONArray("timestamp") ?: return base
+            val quote = result.optJSONObject("indicators")?.optJSONArray("quote")?.optJSONObject(0) ?: return base
+            val closes = quote.optJSONArray("close") ?: return base
+            val highs = quote.optJSONArray("high")
+            val lows = quote.optJSONArray("low")
+            val bars = ArrayList<Bar15m>()
+            for (i in 0 until timestamps.length()) {
+                if (closes.isNull(i)) continue
+                val c = closes.optDouble(i, Double.NaN)
+                if (c.isNaN()) continue
+                val h = if (highs != null && !highs.isNull(i)) highs.optDouble(i, c) else c
+                val l = if (lows != null && !lows.isNull(i)) lows.optDouble(i, c) else c
+                bars.add(Bar15m(timestamps.optLong(i, 0L), if (h.isNaN()) c else h, if (l.isNaN()) c else l, c))
+            }
+            if (bars.isEmpty() || livePrice <= 0.0) return base
+            val lb = bars.last()
+            bars[bars.lastIndex] = lb.copy(high = max(lb.high, livePrice), low = min(lb.low, livePrice), close = livePrice)
+            val t = computeTrend(bars, changePct)
+            base.copy(trendStatus = t.status, trendDetail = t.detail)
+        } catch (_: Exception) {
+            null
+        }
     }
 
     /** Zgodność: strzałka jest już liczona w fetch(). */

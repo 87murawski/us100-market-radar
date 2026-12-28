@@ -106,7 +106,7 @@ data class RadarData(
             changePl = effectiveChangePl,
             changePct = effectiveChangePct,
             marketOpen = mStatus.open,
-            status = mStatus.badgeApp,
+            status = if (mStatus.badgeApp == "NA ŻYWO" && effectivePriceLabel.contains("zamknięcie sesji")) "ZAMKNIĘCIE SESJI" else mStatus.badgeApp,
             priceStale = mStatus.stale,
             newsStale = isNewsStale,
             isLivePrice = useLive,

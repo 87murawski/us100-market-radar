@@ -43,7 +43,7 @@ class DirectNewsClientTest {
         )
         val direct = listOf(
             NewsItem("live_1", "Duplikat", "", "RYNEK", 3, "NEUTRALNY", "NEUTRALNA", "08:00", "Telefon", "https://b.com/x", 1500L, "Nasdaq 100 futures drop after US strikes Cuba"),
-            NewsItem("live_2", "Nowa wiadomość", "", "WAŻNE", 5, "SPADKOWY", "NIEKORZYSTNA", "10:20", "Telefon", "https://b.com/y", 5000L, "Nvidia shares fall 3% premarket after Singapore charges former customer Megaspeed"),
+            NewsItem("live_2", "Nowa wiadomość", "", "WAŻNE", 5, "SPADKOWY", "NIEKORZYSTNA", "10:20", "Telefon", "https://b.com/y", 5000L, "Nvidia shares fall 3% after Singapore charges former customer Megaspeed"),
         )
         val merged = RadarData.mergeNews(server, direct)
         assertEquals(listOf("live_2", "s1"), merged.map { it.id })

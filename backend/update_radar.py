@@ -54,6 +54,7 @@ UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like 
 FENCE = chr(96) * 3
 
 MAX_NEWS = 20
+PREMARKET_TITLE_PAT = re.compile(r"pre-?market|premarket|pre-bell|before the bell|premkt", re.I)
 NOTIFY_MIN_IMPACT = 4
 NOTIFY_MAX_AGE_H = 6
 SEEN_KEEP_DAYS = 10
@@ -601,6 +602,10 @@ def fetch_chart(symbol: str, interval: str, range_: str) -> dict:
         "change_pct": change,
         "day_high": meta.get("regularMarketDayHigh"),
         "day_low": meta.get("regularMarketDayLow"),
+        # wersja 1.11: ostatnia świeca (także pre-market / after-hours); regularMarketTime QQQ stoi na zamknięciu sesji
+        "last_bar_time": int(bars[-1]["t"]) if bars else 0,
+        "last_bar_price": float(bars[-1]["c"]) if bars else None,
+        "fullday_price": float(meta["fulldayPrice"]) if meta.get("fulldayPrice") else None,
     }
 
 
@@ -610,15 +615,69 @@ def chart_age_sec(chart: dict | None, now: datetime) -> float:
     return max(0.0, now.timestamp() - float(chart["time"]))
 
 
+def bar_age_sec(chart: dict | None, now: datetime) -> float:
+    """Wiek ostatniej świecy (działa też w pre-markecie i po sesji, gdy regularMarketTime stoi)."""
+    if not chart or not chart.get("last_bar_time"):
+        return 1e9
+    return max(0.0, now.timestamp() - float(chart["last_bar_time"]))
+
+
+US_CASH_HOLIDAYS = {
+    "2026-01-01", "2026-01-19", "2026-02-16", "2026-04-03", "2026-05-25", "2026-06-19", "2026-07-03",
+    "2026-09-07", "2026-11-26", "2026-12-25",
+    "2027-01-01", "2027-01-18", "2027-02-15", "2027-03-26", "2027-05-31", "2027-06-18", "2027-07-05",
+    "2027-09-06", "2027-11-25", "2027-12-24",
+}
+US_CASH_EARLY_CLOSE = {"2026-11-27", "2026-12-24", "2027-11-26"}  # zamknięcie 13:00 ET
+
+
+def us_session_phase(now: datetime) -> str:
+    """Wersja 1.11: faza sesji akcji USA według czasu Nowy Jork (poprawnie przy zmianie czasu).
+
+    "regular"    09:30-16:00 ET (15:30-22:00 PL zimą) -> ^NDX na żywo
+    "pre"        04:00-09:30 ET (10:00-15:30 PL)      -> QQQ na żywo (także o 15:25 PL)
+    "post"       16:00-20:00 ET (22:00-02:00 PL)      -> QQQ na żywo
+    "overnight"  pozostałe godziny dnia sesyjnego     -> NQ=F
+    "closed_day" weekend lub święto                   -> NQ=F
+    """
+    ny = now.astimezone(NEW_YORK)
+    day = ny.strftime("%Y-%m-%d")
+    if ny.weekday() >= 5 or day in US_CASH_HOLIDAYS:
+        return "closed_day"
+    m = ny.hour * 60 + ny.minute
+    close_m = 13 * 60 if day in US_CASH_EARLY_CLOSE else 16 * 60
+    if 4 * 60 <= m < 9 * 60 + 30:
+        return "pre"
+    if 9 * 60 + 30 <= m < close_m:
+        return "regular"
+    if close_m <= m < 20 * 60:
+        return "post"
+    return "overnight"
+
+
 def choose_live_sources(qqq: dict | None, ndx: dict | None, now: datetime) -> dict:
-    """Zwraca źródło trendu/strzałki i źródło wyświetlanej ceny."""
-    qqq_live = qqq is not None and chart_age_sec(qqq, now) <= QQQ_FRESH_SEC
-    ndx_live = ndx is not None and chart_age_sec(ndx, now) <= NDX_FRESH_SEC
-    if ndx_live:
-        return {"trend": "^NDX", "price": "^NDX", "qqq_live": qqq_live, "ndx_live": True}
-    if qqq_live:
-        return {"trend": "QQQ", "price": "NQ=F", "qqq_live": True, "ndx_live": False}
-    return {"trend": "NQ=F", "price": "NQ=F", "qqq_live": False, "ndx_live": False}
+    """Zwraca źródło trendu/strzałki i źródło wyświetlanej ceny.
+
+    Wersja 1.11: wybór według fazy sesji (czas Nowy Jork); świeżość QQQ według ostatniej świecy 1m,
+    bo regularMarketTime QQQ zatrzymuje się na 16:00 ET (zamknięcie), także w after-hours.
+    """
+    phase = us_session_phase(now)
+    qqq_live = qqq is not None and bar_age_sec(qqq, now) <= QQQ_FRESH_SEC + 3 * 60
+    ndx_live = ndx is not None and bool(ndx.get("price")) and (
+        chart_age_sec(ndx, now) <= NDX_FRESH_SEC + 2 * 60 or bar_age_sec(ndx, now) <= NDX_FRESH_SEC + 2 * 60)
+    if phase == "regular":
+        if ndx_live:
+            return {"trend": "^NDX", "price": "^NDX", "qqq_live": qqq_live, "ndx_live": True, "phase": phase}
+        if qqq_live:
+            return {"trend": "QQQ", "price": "NQ=F", "qqq_live": True, "ndx_live": False, "phase": phase}
+        return {"trend": "NQ=F", "price": "NQ=F", "qqq_live": False, "ndx_live": False, "phase": phase}
+    if phase in ("pre", "post") and qqq_live:
+        # cena: przed sesją NQ=F (w skali indeksu, z etykietą opóźnienia); po sesji zamknięcie ^NDX ("zamknięcie sesji")
+        price = "NDX_CLOSE" if phase == "post" and ndx is not None and ndx.get("price") else "NQ=F"
+        return {"trend": "QQQ", "price": price, "qqq_live": True, "ndx_live": False, "phase": phase}
+    if phase == "post" and ndx is not None and ndx.get("price"):
+        return {"trend": "NQ=F", "price": "NDX_CLOSE", "qqq_live": False, "ndx_live": False, "phase": phase}
+    return {"trend": "NQ=F", "price": "NQ=F", "qqq_live": False, "ndx_live": False, "phase": phase}
 
 # ----------------------------------------------------------------------------
 # 3. Newsy RSS
@@ -824,7 +883,7 @@ _STRIKE_ACTORS = r"u\.?s\.?|us|american|israeli|russian|ukrainian|iranian|milita
 _LABOR_STRIKE_PAT = re.compile(
     r"(\bworkers?\b|\bunions?\b|\blabou?r\b|\bemployees\b|walkout|\bwages?\b|\bpay\b|pickett?|\bcontract\b|industrial action|"
     r"\bon strike\b|strike action|\bstriking\b|\bstrikes? over\b|teachers|pilots|nurses|dockworkers|autoworkers|\buaw\b|teamsters|"
-    r"rail|writers|actors|staff|\bjobs? action\b|general strike|nationwide strike|strike vote|threaten(s|ed)? to strike|plan(s|ned)? to strike)",
+    r"\brail\w*|\bwriters\b|\bactors\b|\bstaff\b|\bjobs? action\b|general strike|nationwide strike|strike vote|threaten(s|ed)? to strike|plan(s|ned)? to strike)",
     re.I,
 )
 _MILITARY_WORD_PAT = re.compile(
@@ -847,11 +906,23 @@ def is_military_strike(text: str) -> bool:
         return True
     anchored = bool(_PLACE_STRIKE_PAT.search(t) or _STRIKE_ON_PLACE_PAT.search(t) or _ACTOR_STRIKE_PAT.search(t)
                     or _STRUCK_PLACE_PAT.search(t))
-    if _LABOR_STRIKE_PAT.search(t) and not _MILITARY_WORD_PAT.search(t):
-        return False
+    # wersja 1.11: kontekst geopolityczny (kraj, wojsko, Kongres przed atakiem) ma pierwszeństwo przed słowami o strajku pracowniczym
+    geo_context = bool(re.search(r"\b(" + _STRIKE_COUNTRIES + r")\b", t) or _MILITARY_WORD_PAT.search(t)
+                       or _GEO_STRIKE_CONTEXT_PAT.search(t))
     if anchored:
         return True
-    return bool(re.search(r"\b(" + _STRIKE_COUNTRIES + r")\b", t) and _MILITARY_WORD_PAT.search(t))
+    if geo_context:
+        if _LABOR_STRIKE_PAT.search(t) and not _MILITARY_WORD_PAT.search(t):
+            return False
+        return True
+    return False
+
+
+_GEO_STRIKE_CONTEXT_PAT = re.compile(
+    r"(before (the )?strikes|after (the )?strikes|more (us |u\.s\. )?strikes|strikes were|further strikes|new strikes|"
+    r"congress\w* .{0,40}strikes|strikes? against|military strike|precision strike)",
+    re.I,
+)
 
 
 def _keep_case(original: str, replacement: str) -> str:
@@ -897,10 +968,12 @@ def fix_military_strike_pl(original: str, polish: str) -> str:
         return polish
     orig = original or ""
     military = bool(orig) and is_military_strike(orig)
-    if orig and _LABOR_STRIKE_PAT.search(orig) and not military:
-        return polish
     geo_pl = bool(_PL_GEO_PAT.search(polish)) and not _PL_LABOR_PAT.search(polish)
-    if not military and not geo_pl:
+    # wersja 1.11: "przed strajkami" w depeszy o ataku bez nazwy kraju - kontekst militarny w oryginale
+    geo_orig = bool(orig) and bool(_GEO_STRIKE_CONTEXT_PAT.search(orig)) and not _PL_LABOR_PAT.search(polish)
+    if orig and _LABOR_STRIKE_PAT.search(orig) and not military and not geo_pl and not geo_orig:
+        return polish
+    if not military and not geo_pl and not geo_orig:
         return polish
     s = polish
     for bad, good in _STRAJK_FORMS:
@@ -1287,8 +1360,8 @@ def gemini_generate(prompt: str, api_key: str):
                     pass
                 last_err = f"{model}: HTTP {e.code} {body}"
                 log("Gemini błąd:", last_err)
-                if e.code == 429 and attempt == 0:
-                    time.sleep(8)
+                if e.code in (429, 500, 503) and attempt == 0:
+                    time.sleep(4 if e.code != 429 else 8)
                     continue
                 break
             except Exception as e:  # noqa
@@ -1330,7 +1403,7 @@ Dla każdej wybranej pozycji zwróć:
 - impact: liczba całkowita 1-5, jak mocno news może ruszyć US100 (5 = bardzo mocno, np. decyzja Fed, CPI; 1 = marginalnie)
 - direction: "WZROSTOWY", "SPADKOWY" albo "NEUTRALNY" - prawdopodobny kierunek wpływu na US100
 
-Dodatkowo napisz "analysis_pl": dokładnie 2 zwięzłe zdania po polsku łączące techniczną tendencję (NQ=F, interwał 15m, EMA20/50, RSI) z najważniejszymi newsami.
+Dodatkowo napisz "analysis_pl": dokładnie 2 zwięzłe zdania po polsku łączące techniczną tendencję (źródło podane w danych: ^NDX albo QQQ, interwał 15m, EMA20/50, RSI) z najważniejszymi newsami. Nie nazywaj źródła NQ=F, chyba że w danych źródłem tendencji jest NQ=F.
 Drugie zdanie analizy ma wymieniać 1-2 najważniejsze aktualne czynniki rynkowe z ostatnich godzin (np. atak, cła, Fed, dane makro), a nie artykuły poradnikowe.
 Nie podawaj rekomendacji kupna/sprzedaży. Jeśli rynek jest zamknięty, możesz to zaznaczyć.
 
@@ -1371,12 +1444,14 @@ def clean_dir(v) -> str:
 def fallback_analysis(trend: dict, market: dict, news: list) -> str:
     st = trend["status"]
     detail = trend.get("detail", "")
+    src = trend.get("source") or "NQ=F"
+    src_name = {"^NDX": "indeks Nasdaq 100 (^NDX)", "QQQ": "fundusz QQQ (na żywo)"}.get(src, "kontrakt NQ=F")
     if st == "WZROSTOWY":
-        s1 = f"Na interwale 15m kontrakt NQ=F pokazuje tendencję wzrostową ({detail}), kupujący mają przewagę."
+        s1 = f"Na interwale 15m {src_name} pokazuje tendencję wzrostową ({detail}), kupujący mają przewagę."
     elif st == "SPADKOWY":
-        s1 = f"Na interwale 15m kontrakt NQ=F pokazuje tendencję spadkową ({detail}), sprzedający mają przewagę."
+        s1 = f"Na interwale 15m {src_name} pokazuje tendencję spadkową ({detail}), sprzedający mają przewagę."
     else:
-        s1 = f"Na interwale 15m kontrakt NQ=F jest w konsolidacji ({detail}), bez wyraźnej przewagi żadnej ze stron."
+        s1 = f"Na interwale 15m {src_name} jest w konsolidacji ({detail}), bez wyraźnej przewagi żadnej ze stron."
     now = now_utc()
     drivers = [n for n in news if not n.get("_evergreen") and (n.get("_driver", 0) >= 2 or (n.get("impact") or 0) >= 4)]
     drivers.sort(key=lambda n: (n.get("_driver", 0), n.get("impact", 0), n["_published"].timestamp()), reverse=True)
@@ -1441,8 +1516,17 @@ def rank(it) -> float:
 
 
 
+def qqq_extended_quote(qqq: dict) -> tuple[float | None, int, float | None]:
+    """Cena QQQ z ostatniej świecy (pre-market / after-hours) i zmiana względem poprzedniego zamknięcia."""
+    px = qqq.get("last_bar_price") or qqq.get("fullday_price") or qqq.get("price")
+    ts = int(qqq.get("last_bar_time") or qqq.get("time") or 0)
+    prev = qqq.get("prev_close")
+    chg = (float(px) - float(prev)) / float(prev) * 100.0 if px and prev else qqq.get("change_pct")
+    return (float(px) if px else None), ts, chg
+
+
 def apply_realtime_sources(market: dict, now: datetime) -> dict:
-    """Wersja 1.10: trend i strzałka z QQQ/^NDX na żywo; cena ^NDX w sesji USA, NQ=F poza nią."""
+    """Wersja 1.11: trend i strzałka z ^NDX w sesji USA, z QQQ przed sesją i po sesji; NQ=F tylko w nocy."""
     out = {"trend_obj": None, "move_bars": None, "source": "NQ=F"}
     qqq = ndx = None
     try:
@@ -1455,7 +1539,9 @@ def apply_realtime_sources(market: dict, now: datetime) -> dict:
         log("^NDX 1m niedostępne:", e)
     choice = choose_live_sources(qqq, ndx, now)
     out["source"] = choice["trend"]
-    log(f"Źródła na żywo: trend {choice['trend']}, cena {choice['price']}, QQQ wiek {chart_age_sec(qqq, now):.0f}s, ^NDX wiek {chart_age_sec(ndx, now):.0f}s")
+    out["phase"] = choice.get("phase")
+    log(f"Źródła na żywo: faza {choice.get('phase')}, trend {choice['trend']}, cena {choice['price']}, "
+        f"QQQ świeca {bar_age_sec(qqq, now):.0f}s, ^NDX wiek {chart_age_sec(ndx, now):.0f}s")
 
     trend_chart_15 = None
     if choice["trend"] == "^NDX":
@@ -1480,19 +1566,25 @@ def apply_realtime_sources(market: dict, now: datetime) -> dict:
 
     if trend_chart_15 is not None and trend_chart_15.get("frame") is not None and len(trend_chart_15["frame"]) >= 30:
         src = choice["trend"]
-        live_price = (ndx if src == "^NDX" else qqq)["price"]
-        chg = (ndx if src == "^NDX" else qqq).get("change_pct")
+        if src == "QQQ":
+            live_price, tsec, chg = qqq_extended_quote(qqq)
+        else:
+            live_price = ndx["price"]
+            chg = ndx.get("change_pct")
+            tsec = int(ndx.get("last_bar_time") or ndx["time"])
+        if live_price is None:
+            live_price = market.get("price")
         if chg is None:
             chg = market.get("change_pct") or 0.0
-        tr = compute_trend(trend_chart_15["frame"], float(chg), live_price)
-        tsec = (ndx if src == "^NDX" else qqq)["time"]
+        tr = compute_trend(trend_chart_15["frame"], float(chg), float(live_price) if live_price else None)
         hhmm = datetime.fromtimestamp(int(tsec), tz=timezone.utc).astimezone(WARSAW).strftime("%H:%M")
         tr["basis"] = f"Trend na żywo: {src} {hhmm}"
         tr["source"] = src
         tr["source_time_pl"] = hhmm
         tr["source_change_pct"] = round(float(chg), 3)
         if src == "QQQ":
-            tr["detail"] = (tr.get("detail") or "") + f" · QQQ {pl_pct(float(chg))}"
+            phase_pl = {"pre": "przed sesją", "post": "po sesji"}.get(choice.get("phase"), "")
+            tr["detail"] = (tr.get("detail") or "") + f" · QQQ {pl_pct(float(chg))}" + (f" ({phase_pl})" if phase_pl else "")
         out["trend_obj"] = tr
     else:
         # zapas: NQ=F, z uczciwą etykietą opóźnienia
@@ -1507,13 +1599,35 @@ def apply_realtime_sources(market: dict, now: datetime) -> dict:
             market["prev_close"] = float(ndx["prev_close"])
         if ndx.get("change_pct") is not None:
             market["change_pct"] = float(ndx["change_pct"])
-        market["last_trade_time"] = datetime.fromtimestamp(int(ndx["time"]), tz=timezone.utc)
+        market["last_trade_time"] = datetime.fromtimestamp(int(ndx.get("last_bar_time") or ndx["time"]), tz=timezone.utc)
         market["day_high"] = ndx.get("day_high")
         market["day_low"] = ndx.get("day_low")
         market["data_stale"] = False
+    elif choice["price"] == "NDX_CLOSE" and ndx is not None and ndx.get("price"):
+        # wersja 1.11: po zamknięciu sesji ^NDX stoi na cenie zamknięcia - nigdy nie opisujemy jej jako "na żywo"
+        close_ts = int(ndx.get("last_bar_time") or ndx["time"])
+        close_pl = datetime.fromtimestamp(close_ts, tz=timezone.utc).astimezone(WARSAW).strftime("%H:%M")
+        market["symbol"] = "^NDX"
+        market["label"] = f"US100 (^NDX · zamknięcie sesji {close_pl} · nie XTB)"
+        note = f"Cena zamknięcia indeksu Nasdaq 100 (^NDX) o {close_pl} z Yahoo Finance – może różnić się od ceny US100 na XTB."
+        if choice["trend"] == "QQQ" and qqq is not None:
+            _, _, qchg = qqq_extended_quote(qqq)
+            if qchg is not None:
+                note += f" Po sesji QQQ: {pl_pct(float(qchg))} względem zamknięcia; tendencja i strzałka 'teraz' są liczone na żywo z QQQ."
+        market["note"] = note
+        market["price"] = float(ndx["price"])
+        if ndx.get("prev_close"):
+            market["prev_close"] = float(ndx["prev_close"])
+        if ndx.get("change_pct") is not None:
+            market["change_pct"] = float(ndx["change_pct"])
+        market["last_trade_time"] = datetime.fromtimestamp(close_ts, tz=timezone.utc)
+        market["day_high"] = ndx.get("day_high")
+        market["day_low"] = ndx.get("day_low")
+        market["data_stale"] = False
+        market["session_closed"] = True
     elif choice["trend"] == "QQQ":
         age_min = max(0.0, (now - market["last_trade_time"]).total_seconds() / 60.0)
-        market["label"] = "US100 (NQ=F · opóźn. ~10 min)"
+        market["label"] = "US100 (NQ=F · opóźn. ~10 min · nie XTB)"
         market["note"] = (
             "Cena kontraktu futures NQ=F z Yahoo Finance jest opóźniona o ok. 10 min i może różnić się od XTB. "
             "Tendencja i strzałka 'teraz' są liczone na żywo z QQQ."
@@ -1778,6 +1892,12 @@ def main() -> int:
         lambda n: int(n.get("impact") or 0),
         time_of=lambda n: n["_published"],
     )
+    # wersja 1.11: po zamknięciu sesji USA nie pokazuj porannych nagłówków o handlu przedsesyjnym
+    if us_session_phase(now) in ("post", "overnight", "closed_day"):
+        before_pm = len(news_out)
+        news_out = [n for n in news_out if not PREMARKET_TITLE_PAT.search(n.get("title_original") or "")]
+        if len(news_out) < before_pm:
+            log(f"Po sesji: pominięto {before_pm - len(news_out)} nagłówków przedsesyjnych")
     news_out = news_out[:MAX_NEWS]
 
     # jeśli wszystkie kanały padły i nie ma nic - zostaw poprzednią listę (też po filtrze)
@@ -1824,6 +1944,13 @@ def main() -> int:
         analysis = prev["analysis"]
     else:
         analysis = {"text_pl": fallback_analysis(trend, market, news_out), "source": "fallback"}
+
+    # wersja 1.11: analiza nie może nazywać źródła NQ=F, gdy tendencja pochodzi z ^NDX lub QQQ
+    src_now = trend.get("source") or "NQ=F"
+    if src_now in ("^NDX", "QQQ") and isinstance(analysis.get("text_pl"), str) and "NQ=F" in analysis["text_pl"]:
+        repl = "indeks Nasdaq 100 (^NDX)" if src_now == "^NDX" else "fundusz QQQ"
+        analysis = dict(analysis)
+        analysis["text_pl"] = analysis["text_pl"].replace("kontraktów NQ=F", repl).replace("kontraktu NQ=F", repl).replace("kontrakt NQ=F", repl).replace("NQ=F", repl)
 
     # --- push ntfy ---
     topic = (os.environ.get("NTFY_TOPIC") or "").strip()
@@ -1940,7 +2067,7 @@ def main() -> int:
             "change_pl": f"{pl_pct(change)} · {change_suffix}",
             "market_open": bool(market["market_open"]),
             "data_stale": bool(market.get("data_stale", False)),
-            "status": ("STARE DANE" if market.get("data_stale") else "NA ŻYWO") if market["market_open"] else "ZAMKNIĘTY",
+            "status": ("ZAMKNIĘCIE SESJI" if market.get("session_closed") else ("STARE DANE" if market.get("data_stale") else "NA ŻYWO")) if market["market_open"] else "ZAMKNIĘTY",
             "last_trade_pl": lt_pl,
             "last_trade_ts": int(market["last_trade_time"].timestamp()),
             "day_high": market.get("day_high"),
@@ -1963,6 +2090,7 @@ def main() -> int:
     }
     for n in news_out:
         n["direction"] = clean_dir(n.get("direction"))
+        n["direction"] = news_filter.correct_market_direction(n.get("title_original") or n.get("title_pl") or "", n["direction"])
         n["sentiment_pl"] = sentiment_label(n["direction"])
     radar["news"] = [{k: v for k, v in n.items() if not k.startswith("_")} for n in news_out]
     save_json(RADAR_PATH, radar)
@@ -2333,6 +2461,52 @@ def gemini_day_headlines(days: dict, api_key: str) -> dict:
     return out
 
 
+
+GEO_BACKFILL = [
+    {
+        "id": "backfill-cuba-ties-20261228",
+        "title_original": "Cuba's foreign minister Rodriguez: Cuba severs diplomatic ties with US.",
+        "title_pl": "Kuba zrywa stosunki dyplomatyczne z USA (MSZ Kuby)",
+        "summary_pl": "Zerwanie stosunków dyplomatycznych zwiększa napięcie po amerykańskim ataku na Kubę.",
+        "published_at": "2026-12-28T15:01+01:00",
+        "direction": "SPADKOWY",
+        "impact": 4,
+    },
+    {
+        "id": "backfill-cuba-dialogue-20261228",
+        "title_original": "Cuba's Diaz-Canel: Cuba willing to establish constructive dialogue with US",
+        "title_pl": "Díaz-Canel: Kuba jest gotowa na konstruktywny dialog z USA",
+        "summary_pl": "Sygnał gotowości do dialogu łagodzi obawy o dalszą eskalację.",
+        "published_at": "2026-12-28T19:28+01:00",
+        "direction": "WZROSTOWY",
+        "impact": 4,
+    },
+]
+
+
+def backfill_geo_history(items: list) -> list:
+    """Dopisuje ważne depesze FinancialJuice, które filtr wcześniej odrzucił, jeśli ich nie ma."""
+    have = " ".join((n.get("title_original") or "").lower() for n in items)
+    out = list(items)
+    for b in GEO_BACKFILL:
+        key = "diplomatic ties" if "diplomatic" in b["title_original"].lower() else "constructive dialogue"
+        if key in have:
+            continue
+        dt = datetime.fromisoformat(b["published_at"])
+        rec = dict(b)
+        rec.update({
+            "category": "WAŻNE",
+            "sentiment_pl": sentiment_label(b["direction"]),
+            "datetime_pl": dt.strftime("%d.%m.%Y %H:%M"),
+            "source": "FinancialJuice",
+            "url": "https://www.financialjuice.com/feed.ashx?xy=rss",
+            "ai": "fallback",
+        })
+        out.append(rec)
+    out.sort(key=lambda n: n.get("published_at", ""), reverse=True)
+    return out
+
+
 def update_history(radar: dict, prev_radar: dict, now: datetime) -> dict:
     stored = load_json(HISTORY_PATH, None)
     first = not (isinstance(stored, dict) and isinstance(stored.get("items"), list))
@@ -2382,12 +2556,34 @@ def update_history(radar: dict, prev_radar: dict, now: datetime) -> dict:
             rec["datetime_pl"] = dt.strftime("%d.%m.%Y %H:%M")
             items.append(rec)
     items.sort(key=lambda n: n.get("published_at", ""), reverse=True)
+    # wersja 1.11: usuń z historii szum i powtórzenia tej samej sprawy w danym dniu
+    cleaned = []
+    for rec in items:
+        title = rec.get("title_original") or rec.get("title_pl") or ""
+        if news_filter.is_relevant(title) or news_filter.is_geo_keep(title):
+            cleaned.append(rec)
+    items = cleaned
+    by_day_tmp: dict = {}
+    for rec in items:
+        dt = _hist_dt(rec)
+        by_day_tmp.setdefault(dt.date().isoformat() if dt else "", []).append(rec)
+    collapsed = []
+    for day_items in by_day_tmp.values():
+        collapsed.extend(news_filter.collapse_stories(
+            day_items,
+            lambda n: n.get("title_original") or n.get("title_pl") or "",
+            lambda n: int(n.get("impact") or 0),
+            time_of=_hist_dt,
+        ))
+    items = sorted(collapsed, key=lambda n: n.get("published_at", ""), reverse=True)
+    items = backfill_geo_history(items)
 
     api_key = (os.environ.get("GEMINI_API_KEY") or "").strip()
     ensure_history_polish(items, api_key)
     for rec in items:
         rec["title_pl"] = fix_translation_artifacts(rec.get("title_pl") or "")
         rec["title_pl"] = news_filter.fix_market_translation(rec.get("title_original") or "", rec["title_pl"])
+        rec["direction"] = news_filter.correct_market_direction(rec.get("title_original") or rec.get("title_pl") or "", clean_dir(rec.get("direction")))
         rec["sentiment_pl"] = sentiment_label(rec.get("direction"))
 
     by_day: dict = {}

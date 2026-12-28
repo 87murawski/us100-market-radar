@@ -182,6 +182,38 @@ def _index_pct(t: str) -> float:
     return best
 
 
+# --- wersja 1.11: szum bez wpływu na US100 -------------------------------------
+NOISE_111 = _rx(
+    r"(fed bids for|\bfed bids\b|effective fed funds|secured overnight financing|\bsofr\b|"
+    r"\b(ceo|chief executive|cfo|director|insider|executive)\b.{0,40}\b(sold|sells|sale of|bought)\b.{0,30}(stock|shares)|"
+    r"sold \$[\d.,]+ (million|billion) of stock|"
+    r"hasn.t used up its market risk|inflation dilemma|\bi.m a cpa\b|"
+    r"crypto stocks|bitcoin drops|"
+    r"space sector|rocket lab|intuitive machines|"
+    r"stock market news for [a-z]{3} \d|"
+    r"\((jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.? \d{1,2}\)\s*$|"
+    r"equal-weight etf|healthcare stocks have history|"
+    r"\bstocks for investors\b|\b\d+ (us |u\.s\. )?.{0,40}stocks (for|to) (investors|buy|watch)|"
+    r"\b(ceo|chief executive)\b.{0,50}\bgifts?\b.{0,30}shares)")
+
+# ważne depesze geopolityczne, których nie wolno zgubić ani scalić z porannym atakiem
+GEO_KEEP_111 = _rx(
+    r"(severs? diplomatic|cuts? diplomatic ties|diplomatic ties|breaks? (off )?diplomatic|"
+    r"constructive dialogue|open to .{0,20}dialogue|willing to .{0,30}dialogue|"
+    r"more (us |u\.s\. |american )?strikes|not finished|phase one starts|"
+    r"orders us diplomats|expel\w* .{0,20}diplomats)")
+GEO_POSITIVE_111 = _rx(r"(constructive dialogue|dialogue with (the )?us|want(s)? peace|peace talks|cease-?fire|de-?escalat)")
+GEO_NEGATIVE_111 = _rx(r"(severs? diplomatic|cuts? diplomatic ties|diplomatic ties|more (us |u\.s\. |american )?strikes|not finished|phase one starts|orders us diplomats)")
+
+FALLING_111 = _rx(r"(under pressure|\bfall|\bfell|\bdrop|\bslip|\bdip|\bslide|\bsink|plunge|tumble|decline|lower|losses|sell-?off|selloff|slump|falter|weigh)")
+RISING_111 = _rx(r"(\brise|\brose|\bgain|\bjump|rally|rebound|higher|surge|soar|climb)")
+
+
+def is_geo_keep(title: str) -> bool:
+    t = (title or "").lower()
+    return bool(GEO_KEEP_111.search(t)) and bool(re.search(r"cuba|cuban|havana|iran|israel|taiwan|china|russia|ukraine|trump|u\.?s\.?", t))
+
+
 def classify(title: str, desc: str = "") -> dict:
     """Zwraca {keep, impact, direction, topic, reason}. impact 1-5; keep tylko gdy impact >= 3."""
     raw = _strip_source(strip_wire_prefix(title))
@@ -196,6 +228,18 @@ def classify(title: str, desc: str = "") -> dict:
 
     if len(t) < 12:
         return drop("za krótki")
+    # wersja 1.11: kluczowe depesze geopolityczne zawsze zostają (także gdy zawierają "could")
+    if is_geo_keep(raw):
+        if GEO_POSITIVE_111.search(t) and not GEO_NEGATIVE_111.search(t):
+            direction = "WZROSTOWY"
+        elif GEO_NEGATIVE_111.search(t):
+            direction = "SPADKOWY"
+        else:
+            direction = "NEUTRALNY"
+        res.update({"keep": True, "impact": 4, "direction": direction, "topic": "geopolityka", "reason": "ważna depesza geopolityczna"})
+        return res
+    if NOISE_111.search(t):
+        return drop("szum bez wpływu na US100 (operacje Fed, sprzedaż akcji przez zarząd, opinia, stara data)")
     advice_input = raw.replace("’", "'")
     data_print = bool(DATA_PRINT.search(t))
     if data_print:
@@ -318,6 +362,9 @@ def classify(title: str, desc: str = "") -> dict:
 
     down = bool(EQUITY_DOWN.search(t))
     up = bool(EQUITY_UP.search(t))
+    # wersja 1.11: "stocks under pressure ... dollar gains" to spadek rynku akcji, nie wzrost
+    if re.search(r"(stocks|shares|futures|equities|markets)\b.{0,30}under pressure", t):
+        down, up = True, False
     if down and not up:
         direction = "SPADKOWY"
     elif up and not down:
@@ -383,6 +430,7 @@ def fix_market_translation(original: str, polish: str) -> str:
         s = re.sub(r"\bkrótkie spodenki\b", "krótka pozycja", s, flags=re.I)
     s = re.sub(r"\bDo Jones\b", "Dow Jones", s)
     s = strip_wire_prefix(s)
+    s = fix_translation_111(o, s)
     if re.search(r"\bon cuba\b", o, re.I):
         s = re.sub(r"\bna Kubie\b", "w sprawie Kuby", s)
         s = re.sub(r"\bo Kubie\b", "w sprawie Kuby", s)
@@ -401,6 +449,9 @@ def fix_market_translation(original: str, polish: str) -> str:
 _STORIES = [
     ("megaspeed", _rx(r"megaspeed|singapore (charges|prosecutors)|chip scandal")),
     ("cuba-press", _rx(r"(press conference|news conference|news briefing|press briefing).*(\bcuba|havana)|(\bcuba|havana).*(press conference|news conference|news briefing|press briefing)")),
+    ("cuba-diplomacy", _rx(r"(severs? diplomatic|cuts? diplomatic ties|diplomatic ties|orders us diplomats)")),
+    ("cuba-dialogue", _rx(r"(constructive dialogue|dialogue with (the )?us)")),
+    ("cuba-escalation", _rx(r"(more (us |u\.s\. |american )?strikes|not finished|phase one starts)")),
     ("cuba-peace", _rx(r"(\bcuba|havana|cuban).*(" + DEESC.pattern.strip("()") + r")|(" + DEESC.pattern.strip("()") + r").*(\bcuba|havana|cuban)")),
     ("cuba", _rx(r"\bcuba|havana")),
     ("chipbill", _rx(r"chip (bill|curbs?|export)|export (curbs?|controls?|restrictions?|bill)|chips? export|ai chip")),
@@ -442,3 +493,64 @@ def collapse_stories(news: list, title_of, impact_of, window_h: float = 24.0, ti
             continue
         keep.append(n)
     return keep
+
+
+def fix_translation_111(original: str, polish: str) -> str:
+    """Wersja 1.11: poprawki typowych błędów tłumaczenia nagłówków rynkowych."""
+    o = original or ""
+    s = polish or ""
+    ol = o.lower()
+    # amerykańska ustawa o chipach dla Chin, nie "chińska ustawa"
+    if re.search(r"chip", ol) and re.search(r"bill|law|export|curb", ol):
+        s = re.sub(r"\bchińsk(a|ą|iej|ie) ustaw\w*( dotycząc\w*)?", lambda m: {"a": "amerykańska ustawa", "ą": "amerykańską ustawą", "iej": "amerykańskiej ustawy", "ie": "amerykańskie ustawy"}.get(m.group(1), "amerykańska ustawa") + ("" if ("chip" in (m.group(0) or "") or "chip" in s[m.end():m.end()+25].lower()) else " ws. chipów"), s, flags=re.I)
+        s = re.sub(r"\bprojekt ustawy ograniczającej eksport chipów", "ustawę ograniczającą eksport chipów", s, flags=re.I)
+        s = re.sub(r"\bprzez projekt ustawy\b", "przez ustawę", s, flags=re.I)
+    # ataki USA na Kubę, nie "ataki Kuby"
+    if re.search(r"cuba", ol) and re.search(r"strike|attack", ol):
+        s = re.sub(r"\batak(i|ów|ach|ami)? Kuby\b", lambda m: "atak" + (m.group(1) or "") + " USA na Kubę", s)
+        s = re.sub(r"\bpo atakach Kuby\b", "po atakach USA na Kubę", s)
+        s = re.sub(r"\b(atak\w*|uderzeni\w*) na Kubie\b", r"\1 na Kubę", s)
+        s = re.sub(r"\bChiny ograniczają obroty chipami, a\b", "ograniczenia USA na chipy dla Chin i", s)
+        s = re.sub(r"\bChiny ograniczają obroty chipami\b", "ograniczenia USA na chipy dla Chin", s)
+        s = re.sub(r"\bdrgawki AI\b", "obawy o AI", s, flags=re.I)
+    if re.search(r"markets wrap|market wrap", ol):
+        s = re.sub(r":\s*zamknięcie rynków\s*$", ": podsumowanie rynków", s, flags=re.I)
+        s = re.sub(r"\bzamknięcie rynków\b", "podsumowanie rynków", s, flags=re.I)
+    if re.search(r"\bcharg", ol):
+        s = re.sub(r"\bnaliczon\w*\b", "oskarżony", s, flags=re.I)
+    if re.search(r"draws fire", ol):
+        s = re.sub(r"\bwywołuje ogień\b", "wywołuje krytykę", s, flags=re.I)
+    if re.search(r"rips", ol):
+        s = re.sub(r"\bzrywa rachunek za chipy\b", "krytykuje ustawę o chipach", s, flags=re.I)
+    if re.search(r"yields ease", ol):
+        s = re.sub(r"poszybowały w górę od", "oddaliły się od", s, flags=re.I)
+        s = re.sub(r"miękkiej boi naftowej", "tańszej ropy", s, flags=re.I)
+    s = re.sub(r"\bPrecyzyjny uderzenie\b", "Precyzyjne uderzenie", s)
+    s = re.sub(r"\bprecyzyjny uderzenie\b", "precyzyjne uderzenie", s)
+    if re.search(r"dallas fed mfg", ol):
+        m = re.search(r"actual\s+(-?[\d.,]+)", ol)
+        s = "Indeks aktywności biznesowej Dallas Fed" + (f" {m.group(1).replace('.', ',')}" if m else "")
+    if re.search(r"stocks rise as chips, inflation keep rally tenuous", ol):
+        s = "Akcje rosną, ale chipy i inflacja sprawiają, że rajd jest niepewny"
+    if re.search(r"wall st\w* falls as china chip bill", ol):
+        s = re.sub(r"półprzewodników", "", s).replace("  ", " ")
+    return s
+
+
+def correct_market_direction(title: str, direction: str) -> str:
+    """Wersja 1.11: nagłówek o spadku rynku akcji/kontraktów nie może być WZROSTOWY ani zostać neutralny."""
+    t = (title or "").lower().replace("’", "'")
+    market = re.search(r"\b(stocks?|shares|futures|equities|nasdaq|s&p|dow|wall st\w*|markets?)\b", t)
+    if not market:
+        return direction
+    falling = bool(FALLING_111.search(t))
+    rising = bool(RISING_111.search(t))
+    if falling and not rising:
+        return "SPADKOWY"
+    if falling and rising:
+        # np. "dollar gains, equity futures fall": liczy się ruch akcji/kontraktów
+        m = re.search(r"(stocks?|shares|futures|equities|nasdaq|s&p|dow)\b[^.;]{0,40}", t)
+        seg = m.group(0) if m else t
+        if FALLING_111.search(seg) and not RISING_111.search(seg):
+            return "SPADKOWY"
+    return direction

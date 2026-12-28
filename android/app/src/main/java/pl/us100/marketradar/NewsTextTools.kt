@@ -23,7 +23,7 @@ object NewsTextTools {
     private val LABOR = Regex(
         "(\\bworkers?\\b|\\bunions?\\b|\\blabou?r\\b|\\bemployees\\b|walkout|\\bwages?\\b|\\bpay\\b|pickett?|\\bcontract\\b|industrial action|" +
             "\\bon strike\\b|strike action|\\bstriking\\b|\\bstrikes? over\\b|teachers|pilots|nurses|dockworkers|autoworkers|\\buaw\\b|teamsters|" +
-            "rail|writers|actors|staff|\\bjobs? action\\b|general strike|nationwide strike|strike vote|threaten(s|ed)? to strike|plan(s|ned)? to strike)",
+            "\\brail\\w*|\\bwriters\\b|\\bactors\\b|\\bstaff\\b|\\bjobs? action\\b|general strike|nationwide strike|strike vote|threaten(s|ed)? to strike|plan(s|ned)? to strike)",
         RegexOption.IGNORE_CASE
     )
 
@@ -45,11 +45,20 @@ object NewsTextTools {
         if (AIRSTRIKE.containsMatchIn(t)) return true
         val anchored = PLACE_STRIKE.containsMatchIn(t) || STRIKE_ON_PLACE.containsMatchIn(t) || ACTOR_STRIKE.containsMatchIn(t) ||
             STRUCK_PLACE.containsMatchIn(t)
-        if (LABOR.containsMatchIn(t) && !MILITARY_WORD.containsMatchIn(t)) return false
-        if (anchored) return true
+        // wersja 1.11: kontekst geopolityczny ma pierwszeństwo; słowa o strajku pracowniczym dopasowane tylko jako całe wyrazy
         val hasPlace = Regex("\\b(" + PLACE_ALT.take(PLACE_ALT.indexOf("|targets")) + ")\\b").containsMatchIn(t)
-        return hasPlace && MILITARY_WORD.containsMatchIn(t)
+        if (anchored) return true
+        if (LABOR.containsMatchIn(t) && !MILITARY_WORD.containsMatchIn(t)) return false
+        if (hasPlace) return true
+        if (GEO_STRIKE_CONTEXT.containsMatchIn(t)) return true
+        return false
     }
+
+    private val GEO_STRIKE_CONTEXT = Regex(
+        "(before (the )?strikes|after (the )?strikes|more (us |u\\.s\\. )?strikes|strikes were|further strikes|new strikes|" +
+            "congress\\w* .{0,40}strikes|strikes? against|military strike|precision strike)",
+        RegexOption.IGNORE_CASE,
+    )
 
     /** Tekst wysyłany do tłumacza: wojskowe strike/strikes/struck -> attack/attacks/attacked. */
     fun prepareForTranslation(text: String): String {
@@ -86,9 +95,10 @@ object NewsTextTools {
         if (!polish.contains("strajk", ignoreCase = true)) return polish
         val orig = original ?: ""
         val military = orig.isNotBlank() && isMilitaryStrike(orig)
-        if (orig.isNotBlank() && LABOR.containsMatchIn(orig) && !military) return polish
         val geoPl = PL_GEO.containsMatchIn(polish) && !PL_LABOR.containsMatchIn(polish)
-        if (!military && !geoPl) return polish
+        val geoOrig = orig.isNotBlank() && GEO_STRIKE_CONTEXT.containsMatchIn(orig) && !PL_LABOR.containsMatchIn(polish)
+        if (orig.isNotBlank() && LABOR.containsMatchIn(orig) && !military && !geoPl && !geoOrig) return polish
+        if (!military && !geoPl && !geoOrig) return polish
         var s = polish
         for ((bad, good) in STRAJK_FORMS) {
             s = Regex("\\b" + bad + "\\b", RegexOption.IGNORE_CASE).replace(s) { m -> keepCase(m.value, good) }

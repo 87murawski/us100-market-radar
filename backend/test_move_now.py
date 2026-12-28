@@ -121,14 +121,14 @@ class SourceChoiceTest(unittest.TestCase):
     def test_choice(self):
         now = datetime(2026, 12, 28, 14, 47, tzinfo=ZoneInfo("UTC"))
         ts = int(now.timestamp())
-        qqq = {"time": ts - 10}
-        ndx = {"time": ts - 5}
+        qqq = {"time": ts - 10, "last_bar_time": ts - 10}
+        ndx = {"time": ts - 5, "last_bar_time": ts - 5, "price": 27700.0}
         self.assertEqual("^NDX", ur.choose_live_sources(qqq, ndx, now)["price"])
-        old_ndx = {"time": ts - 3600}
+        old_ndx = {"time": ts - 3600, "last_bar_time": ts - 3600, "price": 27700.0}
         c = ur.choose_live_sources(qqq, old_ndx, now)
         self.assertEqual("QQQ", c["trend"])
         self.assertEqual("NQ=F", c["price"])
-        stale = {"time": ts - 8 * 3600}
+        stale = {"time": ts - 8 * 3600, "last_bar_time": ts - 8 * 3600, "price": 27700.0}
         c = ur.choose_live_sources(stale, stale, now)
         self.assertEqual("NQ=F", c["trend"])
 

@@ -584,6 +584,7 @@ def git_commit_state(what: str) -> None:
         run("git", "commit", "-m", f"Stan powiadomień US100: {what} [skip ci]")
         run("git", "fetch", "origin", branch)
         rb = run("git", "rebase", "--autostash", f"origin/{branch}")
+        subprocess.run([sys.executable, str(Path(__file__).resolve().parent / "validate_docs.py"), f"origin/{branch}"], cwd=root, timeout=60)
         if rb.returncode != 0:
             # konflikt: scal notify_state.json, pozostałe pliki - wersja z repozytorium + nasze zmiany nie dotyczą ich
             run("git", "rebase", "--abort")
@@ -599,6 +600,8 @@ def git_commit_state(what: str) -> None:
             st = run("git", "stash", "pop")
             if st.returncode != 0:
                 log("Nie udało się przywrócić lokalnych zmian po scaleniu stanu.")
+            # wersja 1.11: konflikt przy stash pop zostawia znaczniki w docs/*.json - przywróć wersję z repozytorium
+            subprocess.run([sys.executable, str(Path(__file__).resolve().parent / "validate_docs.py"), f"origin/{branch}"], cwd=root, timeout=60)
             ur.save_json(STATE_PATH, merged)
             run("git", "add", "docs/notify_state.json")
             run("git", "commit", "-m", f"Stan powiadomień US100: {what} (scalono) [skip ci]")

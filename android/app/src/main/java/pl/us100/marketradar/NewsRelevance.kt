@@ -187,11 +187,41 @@ object NewsRelevance {
         return best
     }
 
+    private val NOISE_111 = rx(
+        "(fed bids for|\\bfed bids\\b|effective fed funds|secured overnight financing|\\bsofr\\b|" +
+            "\\b(ceo|chief executive|cfo|director|insider|executive)\\b.{0,40}\\b(sold|sells|sale of|bought)\\b.{0,30}(stock|shares)|" +
+            "sold \\$[\\d.,]+ (million|billion) of stock|" +
+            "hasn.t used up its market risk|inflation dilemma|\\bi.m a cpa\\b|" +
+            "crypto stocks|bitcoin drops|" +
+            "space sector|rocket lab|intuitive machines|" +
+            "stock market news for [a-z]{3} \\d|" +
+            "\\((jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\\.? \\d{1,2}\\)\\s*$|" +
+            "equal-weight etf|healthcare stocks have history)"
+    )
+    private val GEO_KEEP_111 = rx(
+        "(severs? diplomatic|cuts? diplomatic ties|diplomatic ties|breaks? (off )?diplomatic|" +
+            "constructive dialogue|open to .{0,20}dialogue|willing to .{0,30}dialogue|" +
+            "more (us |u\\.s\\. |american )?strikes|not finished|phase one starts|" +
+            "orders us diplomats|expel\\w* .{0,20}diplomats)"
+    )
+    private val GEO_POSITIVE_111 = rx("(constructive dialogue|dialogue with (the )?us|want(s)? peace|peace talks|cease-?fire|de-?escalat)")
+    private val GEO_NEGATIVE_111 = rx("(severs? diplomatic|cuts? diplomatic ties|diplomatic ties|more (us |u\\.s\\. |american )?strikes|not finished|phase one starts|orders us diplomats)")
+
     fun classify(title: String?): Result {
         val raw = Regex("\\s+").replace(stripSource(stripWirePrefix(title ?: "")), " ").trim()
         val t = raw.lowercase(Locale.US).replace("’", "'").replace("‘", "'").replace("wall street journal", "wsj")
         fun drop(reason: String, impact: Int = 1) = Result(false, impact, "NEUTRALNY", "", reason)
         if (t.length < 12) return drop("za krótki")
+        // wersja 1.11: kluczowe depesze geopolityczne zawsze zostają
+        if (GEO_KEEP_111.containsMatchIn(t) && rx("cuba|cuban|havana|iran|israel|taiwan|china|russia|ukraine|trump|u\\.?s\\.?").containsMatchIn(t)) {
+            val dir = when {
+                GEO_POSITIVE_111.containsMatchIn(t) && !GEO_NEGATIVE_111.containsMatchIn(t) -> "WZROSTOWY"
+                GEO_NEGATIVE_111.containsMatchIn(t) -> "SPADKOWY"
+                else -> "NEUTRALNY"
+            }
+            return Result(true, 4, dir, "geopolityka", "ważna depesza geopolityczna")
+        }
+        if (NOISE_111.containsMatchIn(t)) return drop("szum bez wpływu na US100")
         var adviceInput = raw.replace("’", "'")
         val dataPrint = DATA_PRINT.containsMatchIn(t)
         if (dataPrint) adviceInput = Regex("\\bforecast\\b", RegexOption.IGNORE_CASE).replace(adviceInput, "prognoza-odczytu")
@@ -297,8 +327,12 @@ object NewsRelevance {
 
         if (impact < MIN_SHOW_IMPACT) return drop("brak realnego wpływu na US100", maxOf(impact, 1))
 
-        val down = EQUITY_DOWN.containsMatchIn(t)
-        val up = EQUITY_UP.containsMatchIn(t)
+        var down = EQUITY_DOWN.containsMatchIn(t)
+        var up = EQUITY_UP.containsMatchIn(t)
+        if (rx("(stocks|shares|futures|equities|markets)\\b.{0,30}under pressure").containsMatchIn(t)) {
+            down = true
+            up = false
+        }
         var direction = when {
             down && !up -> "SPADKOWY"
             up && !down -> "WZROSTOWY"
@@ -326,6 +360,9 @@ object NewsRelevance {
     private val STORIES = listOf(
         "megaspeed" to rx("megaspeed|singapore (charges|prosecutors)|chip scandal"),
         "cuba-press" to rx("(press conference|news conference|news briefing|press briefing).*(\\bcuba|havana)|(\\bcuba|havana).*(press conference|news conference|news briefing|press briefing)"),
+        "cuba-diplomacy" to rx("(severs? diplomatic|cuts? diplomatic ties|diplomatic ties|orders us diplomats)"),
+        "cuba-dialogue" to rx("(constructive dialogue|dialogue with (the )?us)"),
+        "cuba-escalation" to rx("(more (us |u\\.s\\. |american )?strikes|not finished|phase one starts)"),
         "cuba-peace" to rx("(\\bcuba|havana|cuban).*(" + DEESC.pattern.removePrefix("(").removeSuffix(")") + ")|(" + DEESC.pattern.removePrefix("(").removeSuffix(")") + ").*(\\bcuba|havana|cuban)"),
         "cuba" to rx("\\bcuba|havana"),
         "chipbill" to rx("chip (bill|curbs?|export)|export (curbs?|controls?|restrictions?|bill)|chips? export|ai chip"),
@@ -360,7 +397,12 @@ object NewsRelevance {
      */
     fun filterForDisplay(items: List<NewsItem>): List<NewsItem> {
         val out = ArrayList<NewsItem>()
+        // wersja 1.11: po zamknięciu sesji USA pomijamy poranne nagłówki o handlu przedsesyjnym (także z pamięci telefonu)
+        val phase = LiveMarketClient.usSessionPhase(System.currentTimeMillis())
+        val dropPremarket = phase == "post" || phase == "overnight" || phase == "closed_day"
+        val premarketRx = Regex("pre-?market|premarket|pre-bell|before the bell|przedsesyjn|przed sesją", RegexOption.IGNORE_CASE)
         for (n in items) {
+            if (dropPremarket && (premarketRx.containsMatchIn(n.titleOriginal ?: "") || premarketRx.containsMatchIn(n.titlePl))) continue
             val orig = n.titleOriginal?.takeIf { it.isNotBlank() }
             val c = classify(orig ?: n.titlePl)
             if (!c.keep) {
@@ -371,12 +413,17 @@ object NewsRelevance {
                 continue
             }
             val title = NewsTextTools.fixMarketTranslation(orig, NewsTextTools.fixPolishStrike(orig, n.titlePl))
+            // wersja 1.11: etykieta serwera zostaje, chyba że reguły telefonu są pewne (wyraźny ruch indeksów w tytule)
+            val serverLabel = n.sentimentPl?.takeIf { it == "KORZYSTNA" || it == "NIEKORZYSTNA" || it == "NEUTRALNA" }
+            val fromPhone = NewsTextTools.isPhoneItem(n)
+            val confident = rx("(futures|stocks|shares|nasdaq|s&p|dow|equit\\w*)\\b[^.;]{0,40}\\b(fall|fell|drop|slip|dip|slide|sink|plunge|tumble|decline|lower|rise|rose|gain|jump|rally|rebound|higher)|under pressure|constructive dialogue|diplomatic ties").containsMatchIn((orig ?: n.titlePl).lowercase(Locale.US))
+            val label = if (!fromPhone && serverLabel != null && !confident) serverLabel else sentimentLabel(null, c.direction)
             out.add(
                 n.copy(
                     titlePl = title,
                     impact = c.impact,
                     direction = c.direction,
-                    sentimentPl = sentimentLabel(null, c.direction),
+                    sentimentPl = label,
                     category = categoryFor(c),
                 )
             )

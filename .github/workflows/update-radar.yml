@@ -53,6 +53,8 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git fetch origin "${GITHUB_REF_NAME}" || true
+          python backend/validate_docs.py "origin/${GITHUB_REF_NAME}" || true
           git add docs/radar.json docs/history.json docs/seen_ids.json docs/index.html docs/.nojekyll docs/calendar.json docs/notify_state.json
           if git diff --cached --quiet; then
             echo "Brak zmian."
@@ -60,7 +62,7 @@ jobs:
             git commit -m "Aktualizacja US100 Market Radar [skip ci]"
             for i in 1 2 3 4 5; do
               if git pull --rebase origin "${GITHUB_REF_NAME}"; then
-                if python -m json.tool docs/radar.json >/dev/null && git push; then exit 0; fi
+                if python backend/validate_docs.py "origin/${GITHUB_REF_NAME}" && git push; then exit 0; fi
               else
                 # konflikt stanu powiadomień: scal wpisy; pozostałe pliki docs/ bierzemy w nowszej lokalnej wersji
                 if git diff --name-only --diff-filter=U | grep -qx "docs/notify_state.json"; then
@@ -76,7 +78,7 @@ jobs:
                   fi
                 done
                 if GIT_EDITOR=true git rebase --continue; then
-                  if python -m json.tool docs/radar.json >/dev/null && git push; then exit 0; fi
+                  if python backend/validate_docs.py "origin/${GITHUB_REF_NAME}" && git push; then exit 0; fi
                 fi
                 git rebase --abort || true
               fi
