@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-28T13:21:09+01:00",
-  "updated_label": "Historia zaktualizowana: 28.12.2026 13:21 (czas PL)",
+  "updated_at": "2026-12-28T13:25:59+01:00",
+  "updated_label": "Historia zaktualizowana: 28.12.2026 13:25 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-28T12:21:09+00:00",
+  "last_headline_ai_at": "2026-12-28T12:25:59+00:00",
   "items": [
     {
       "id": "b98445863877634a",
@@ -217,9 +217,9 @@
     },
     {
       "id": "b06a190957904259",
-      "title_pl": "Spadek akcji półprzewodników: Nvidia, AMD i Micron w dół",
+      "title_pl": "Akcje producentów chipów tracą po wejściu w życie restrykcji na Chiny",
       "title_original": "Chips Crash Pre-Market: Nvidia, AMD, Micron Slide Up To 5% As Trump Lets China Chip Curbs Become Law",
-      "summary_pl": "Ograniczenia eksportu chipów do Chin uderzają w wyceny gigantów technologicznych i ciągną indeks w dół.",
+      "summary_pl": "Ograniczenia eksportu półprzewodników bezpośrednio szkodzą liderom sektora AI, takim jak Nvidia i AMD.",
       "category": "WAŻNE",
       "impact": 5,
       "direction": "SPADKOWY",
@@ -2844,9 +2844,9 @@
     {
       "date": "2026-12-28",
       "date_pl": "poniedziałek, 28.12.2026",
-      "headline_pl": "Amerykańskie akcje i kontrakty spadają po ataku na Kubę oraz restrykcjach chipowych",
+      "headline_pl": "Spadek amerykańskich kontraktów po ataku na Kubę i restrykcjach na chipy",
       "headline_source": "gemini",
-      "items_sig": "5e6e258e541d",
+      "items_sig": "2c5a82ba3c9f",
       "items": [
         {
           "id": "b98445863877634a",
@@ -3060,9 +3060,9 @@
         },
         {
           "id": "b06a190957904259",
-          "title_pl": "Spadek akcji półprzewodników: Nvidia, AMD i Micron w dół",
+          "title_pl": "Akcje producentów chipów tracą po wejściu w życie restrykcji na Chiny",
           "title_original": "Chips Crash Pre-Market: Nvidia, AMD, Micron Slide Up To 5% As Trump Lets China Chip Curbs Become Law",
-          "summary_pl": "Ograniczenia eksportu chipów do Chin uderzają w wyceny gigantów technologicznych i ciągną indeks w dół.",
+          "summary_pl": "Ograniczenia eksportu półprzewodników bezpośrednio szkodzą liderom sektora AI, takim jak Nvidia i AMD.",
           "category": "WAŻNE",
           "impact": 5,
           "direction": "SPADKOWY",
