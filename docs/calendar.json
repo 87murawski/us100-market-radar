@@ -1,7 +1,12 @@
 {
   "schema": 1,
+<<<<<<< Updated upstream
   "updated_at": "2026-12-28T14:05:56+01:00",
   "updated_label": "Kalendarz zaktualizowany: 28.12.2026 14:05 (czas PL)",
+=======
+  "updated_at": "2026-12-28T14:08:05+01:00",
+  "updated_label": "Kalendarz zaktualizowany: 28.12.2026 14:08 (czas PL)",
+>>>>>>> Stashed changes
   "timezone": "Europe/Warsaw",
   "note": "Godziny w czasie polskim. Przypomnienie ok. 15 minut przed wydarzeniami o wysokiej ważności.",
   "sources": [
