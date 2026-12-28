@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-28T11:54:40+01:00",
-  "updated_label": "Historia zaktualizowana: 28.12.2026 11:54 (czas PL)",
+  "updated_at": "2026-12-28T11:58:31+01:00",
+  "updated_label": "Historia zaktualizowana: 28.12.2026 11:58 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2026-12-28T10:54:40+00:00",
   "items": [
     {
       "id": "0eae436ba1bb9639",
-      "title_pl": "Giełda dzisiaj, 28 grudnia: Rynki grożą strajkiem Kuby i cofnięciem ustawy o chipach Trumpa wraz z rozpoczęciem ostatniego tygodnia handlowego",
+      "title_pl": "Giełda dzisiaj, 28 grudnia: Rynki grożą atakiem Kuby i cofnięciem ustawy o chipach Trumpa wraz z rozpoczęciem ostatniego tygodnia handlowego",
       "title_original": "Stock Market Today, Dec. 28: Markets Weigh Cuba Strike and Trump’s Chip Bill Reversal as Final Trading Week Begins",
       "summary_pl": "Wiadomość rynkowa (Google News Geopolitics / TipRanks) dotycząca spółek lub nastrojów na giełdzie USA.",
       "category": "WAŻNE",
@@ -82,7 +82,7 @@
     },
     {
       "id": "83229cfd82d702ac",
-      "title_pl": "Dzisiejsza giełda: Spadek kontraktów terminowych na Dow Jones i S&P 500 po ogłoszeniu przez Trumpa amerykańskiego strajku na Kubie — SMCI, RKLB",
+      "title_pl": "Dzisiejsza giełda: Spadek kontraktów terminowych na Dow Jones i S&P 500 po ogłoszeniu przez Trumpa amerykańskiego ataku na Kubie — SMCI, RKLB",
       "title_original": "Stock Market Today: Dow Jones, S&P 500 Futures Fall After Trump Announces US Strike on Cuba— SMCI, RKLB",
       "summary_pl": "Wiadomość rynkowa (Google News Nasdaq / Benzinga) dotycząca spółek lub nastrojów na giełdzie USA.",
       "category": "WAŻNE",
@@ -232,7 +232,7 @@
     },
     {
       "id": "fdf7709c6d53c16a",
-      "title_pl": "Giełdy w USA spadają, gdy inwestorzy rozważają strajk na Kubie",
+      "title_pl": "Giełdy w USA spadają, gdy inwestorzy rozważają atak na Kubie",
       "title_original": "US stocks fall as traders weigh Cuba strike",
       "summary_pl": "Informacja makroekonomiczna (Google News Geopolitics / Business Post), która może wpłynąć na nastroje na Nasdaq 100.",
       "category": "WAŻNE",
@@ -288,6 +288,21 @@
       "datetime_pl": "28.12.2026 10:20",
       "source": "Investing.com Stocks",
       "url": "https://www.investing.com/news/stock-market-news/chinas-banks-to-boost-cybersecurity-budgets-for-2027-amid-ai-threats--report-5104297",
+      "ai": "fallback"
+    },
+    {
+      "id": "4cdcb3d375b404f0",
+      "title_pl": "Lokalne akcje spadły o 2,4% w wyniku amerykańskich ceł",
+      "title_original": "Local stocks plunge 2.4% on US tariffs",
+      "summary_pl": "Istotna wiadomość rynkowa (Google News Geopolitics / Manila Standard) – warto obserwować reakcję US100.",
+      "category": "WAŻNE",
+      "impact": 5,
+      "direction": "SPADKOWY",
+      "sentiment_pl": "NIEKORZYSTNA",
+      "published_at": "2026-12-28T10:19+01:00",
+      "datetime_pl": "28.12.2026 10:19",
+      "source": "Google News Geopolitics / Manila Standard",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1sUXBnSEg3ckJEUW8wNkRPQ012bXJha2NTRGFIYnU2d2lDOUNmUGpLSmFmeXVDdWF2MUItZWV6V29fZ0h0d2FnY2tZZlU2WEsybllyUlJlaVZOX3FUdEZqT3NuQUljOFFWUVhpTGFDbnpYTW5fLXM1VmQ1ZjRSdw?oc=5",
       "ai": "fallback"
     },
     {
@@ -502,7 +517,7 @@
     },
     {
       "id": "28c3b25f459398bc",
-      "title_pl": "Dolar rośnie, a amerykańskie akcje spadają po oświadczeniu Trumpa o strajku na Kubie",
+      "title_pl": "Dolar rośnie, a amerykańskie akcje spadają po oświadczeniu Trumpa o ataku na Kubie",
       "title_original": "The dollar is rising, and U.S. stocks are falling following Trump's statement about a strike on Cuba",
       "summary_pl": "Wiadomość rynkowa (Google News Geopolitics / Oninvest) dotycząca spółek lub nastrojów na giełdzie USA.",
       "category": "WAŻNE",
@@ -802,7 +817,7 @@
     },
     {
       "id": "0c9be86401279bc6",
-      "title_pl": "ETF o tej samej wadze mógłby zabezpieczyć ryzyko mega-kapitalizacji podczas inwestowania w indeks S&P 500 (GSPC). Oto haczyk.",
+      "title_pl": "Fundusz ETF o tej samej wadze mógłby zabezpieczyć ryzyko mega-kapitalizacji podczas inwestowania w indeks S&P 500 (GSPC). Oto haczyk.",
       "title_original": "An Equal-Weight ETF Could Hedge Mega-Cap Risk When Investing in the S&P 500 Index (GSPC). Here's the Catch.",
       "summary_pl": "Wiadomość rynkowa (Google News Nasdaq / Nasdaq) dotycząca spółek lub nastrojów na giełdzie USA.",
       "category": "RYNEK",
@@ -846,6 +861,21 @@
       "ai": "fallback"
     },
     {
+      "id": "38b6e3da8666938e",
+      "title_pl": "Giełda na Bliskim Wschodzie: Większość rynków w Zatoce Perskiej spada w obliczu ataków tankowców, działań wojennych Arabii Saudyjskiej i Houthi oraz ryzyka ze strony Iranu",
+      "title_original": "Mideast Stocks: Most Gulf markets fall as tanker attacks, Saudi-Houthi hostilities and Iran risks weigh",
+      "summary_pl": "Istotna wiadomość rynkowa (Google News Geopolitics / Zawya) – warto obserwować reakcję US100.",
+      "category": "WAŻNE",
+      "impact": 5,
+      "direction": "SPADKOWY",
+      "sentiment_pl": "NIEKORZYSTNA",
+      "published_at": "2026-12-28T03:57+01:00",
+      "datetime_pl": "28.12.2026 03:57",
+      "source": "Google News Geopolitics / Zawya",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOQjJoYTlTQm9EYndlWkVHelk3T1l6WnRTNHdIa0h4Z2h0LU5tWTNxQzhDT0JiM2Zkc1B5aDFwam5NbkRfZkFsaDBYNWpjTzM4SThWQWlHMDliMW12UGtQTTB2NU9id09mZlRpci16d1dvZ0VDTXdsTEFEbjJNSzdsWVhYcHdTaEtOMDJGUTNPSFhacVl4VDhMQU40bHZ3Q0tEOEI4dDd5ZHVCbGpsVFlwY21IckhrN3ZjQWxpdEJnOFdpUlMyd0tNOTZpY055V3dDaXkyenR5aXZjSVRRTUJfcjVSN2Q?oc=5",
+      "ai": "fallback"
+    },
+    {
       "id": "d5fd2edbb13c6ed2",
       "title_pl": "Trump ostro atakuje: Fed jest największym wrogiem Ameryki, a stopy procentowe powinny być najniższe na świecie",
       "title_original": "Trump Fires Away: The Fed Is America's Biggest Enemy, and Interest Rates Should Be the Lowest in the World",
@@ -858,6 +888,21 @@
       "datetime_pl": "28.12.2026 03:55",
       "source": "Google News Fed / BigGo Finance",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ieVNwQjFBMW12QUZWMGduRHkyVTVRRmRCTE9sQmtNeFhmYUlrMjhKdko5ZWVoel9XcTY5dF83QjdUMUdnWDR3bEl5Y21EamxWaVJ6eEo0amIxVU00Ylp5cHkwTW1GSEFCeFV0eXlVTF9RMy1DVGc?oc=5",
+      "ai": "fallback"
+    },
+    {
+      "id": "5ba2d31558ce0d67",
+      "title_pl": "Giełdy w Azji spadają, gdy Trump pozwala na wejście w życie amerykańskiej ustawy o chipach",
+      "title_original": "Asian stocks sink as Trump to allow US chip bill to become law",
+      "summary_pl": "Wiadomość rynkowa (Google News Geopolitics / Yahoo Finance) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "category": "WAŻNE",
+      "impact": 5,
+      "direction": "SPADKOWY",
+      "sentiment_pl": "NIEKORZYSTNA",
+      "published_at": "2026-12-28T03:45+01:00",
+      "datetime_pl": "28.12.2026 03:45",
+      "source": "Google News Geopolitics / Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOLWpBUnZCR3N2bUhPSEtmN3dDMExSOGtjYWNsWDI3dW5yQkhxUVhXWXcySkhRZDhhYmNMQS1MWXFnOEJ0ZnA2M1U3UzdITEJ2Yy16NGpvaVZPZ0Q0dUVZRVNkbEgtUk5wRjV6ZnBNYzVLc3RjZEZ4amJIVDFXTVFkVWhlalhSYWV3MjZsYlRMQUNhdy04MkNVNkhnanlMOVdIWDhv?oc=5",
       "ai": "fallback"
     },
     {
@@ -2694,13 +2739,13 @@
     {
       "date": "2026-12-28",
       "date_pl": "poniedziałek, 28.12.2026",
-      "headline_pl": "Spadek kontraktów na Nasdaq 100 po amerykańskim uderzeniu na Kubę i nowych restrykcjach na chipy",
-      "headline_source": "gemini",
-      "items_sig": "94374dc5cb56",
+      "headline_pl": "Kontrakty na amerykańskie indeksy spadają po ataku USA na Kubę i nowych restrykcjach na chipy",
+      "headline_source": "fallback",
+      "items_sig": "6cd73d0ae9dc",
       "items": [
         {
           "id": "0eae436ba1bb9639",
-          "title_pl": "Giełda dzisiaj, 28 grudnia: Rynki grożą strajkiem Kuby i cofnięciem ustawy o chipach Trumpa wraz z rozpoczęciem ostatniego tygodnia handlowego",
+          "title_pl": "Giełda dzisiaj, 28 grudnia: Rynki grożą atakiem Kuby i cofnięciem ustawy o chipach Trumpa wraz z rozpoczęciem ostatniego tygodnia handlowego",
           "title_original": "Stock Market Today, Dec. 28: Markets Weigh Cuba Strike and Trump’s Chip Bill Reversal as Final Trading Week Begins",
           "summary_pl": "Wiadomość rynkowa (Google News Geopolitics / TipRanks) dotycząca spółek lub nastrojów na giełdzie USA.",
           "category": "WAŻNE",
@@ -2775,7 +2820,7 @@
         },
         {
           "id": "83229cfd82d702ac",
-          "title_pl": "Dzisiejsza giełda: Spadek kontraktów terminowych na Dow Jones i S&P 500 po ogłoszeniu przez Trumpa amerykańskiego strajku na Kubie — SMCI, RKLB",
+          "title_pl": "Dzisiejsza giełda: Spadek kontraktów terminowych na Dow Jones i S&P 500 po ogłoszeniu przez Trumpa amerykańskiego ataku na Kubie — SMCI, RKLB",
           "title_original": "Stock Market Today: Dow Jones, S&P 500 Futures Fall After Trump Announces US Strike on Cuba— SMCI, RKLB",
           "summary_pl": "Wiadomość rynkowa (Google News Nasdaq / Benzinga) dotycząca spółek lub nastrojów na giełdzie USA.",
           "category": "WAŻNE",
@@ -2925,7 +2970,7 @@
         },
         {
           "id": "fdf7709c6d53c16a",
-          "title_pl": "Giełdy w USA spadają, gdy inwestorzy rozważają strajk na Kubie",
+          "title_pl": "Giełdy w USA spadają, gdy inwestorzy rozważają atak na Kubie",
           "title_original": "US stocks fall as traders weigh Cuba strike",
           "summary_pl": "Informacja makroekonomiczna (Google News Geopolitics / Business Post), która może wpłynąć na nastroje na Nasdaq 100.",
           "category": "WAŻNE",
@@ -2981,6 +3026,21 @@
           "datetime_pl": "28.12.2026 10:20",
           "source": "Investing.com Stocks",
           "url": "https://www.investing.com/news/stock-market-news/chinas-banks-to-boost-cybersecurity-budgets-for-2027-amid-ai-threats--report-5104297",
+          "ai": "fallback"
+        },
+        {
+          "id": "4cdcb3d375b404f0",
+          "title_pl": "Lokalne akcje spadły o 2,4% w wyniku amerykańskich ceł",
+          "title_original": "Local stocks plunge 2.4% on US tariffs",
+          "summary_pl": "Istotna wiadomość rynkowa (Google News Geopolitics / Manila Standard) – warto obserwować reakcję US100.",
+          "category": "WAŻNE",
+          "impact": 5,
+          "direction": "SPADKOWY",
+          "sentiment_pl": "NIEKORZYSTNA",
+          "published_at": "2026-12-28T10:19+01:00",
+          "datetime_pl": "28.12.2026 10:19",
+          "source": "Google News Geopolitics / Manila Standard",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1sUXBnSEg3ckJEUW8wNkRPQ012bXJha2NTRGFIYnU2d2lDOUNmUGpLSmFmeXVDdWF2MUItZWV6V29fZ0h0d2FnY2tZZlU2WEsybllyUlJlaVZOX3FUdEZqT3NuQUljOFFWUVhpTGFDbnpYTW5fLXM1VmQ1ZjRSdw?oc=5",
           "ai": "fallback"
         },
         {
@@ -3195,7 +3255,7 @@
         },
         {
           "id": "28c3b25f459398bc",
-          "title_pl": "Dolar rośnie, a amerykańskie akcje spadają po oświadczeniu Trumpa o strajku na Kubie",
+          "title_pl": "Dolar rośnie, a amerykańskie akcje spadają po oświadczeniu Trumpa o ataku na Kubie",
           "title_original": "The dollar is rising, and U.S. stocks are falling following Trump's statement about a strike on Cuba",
           "summary_pl": "Wiadomość rynkowa (Google News Geopolitics / Oninvest) dotycząca spółek lub nastrojów na giełdzie USA.",
           "category": "WAŻNE",
@@ -3495,7 +3555,7 @@
         },
         {
           "id": "0c9be86401279bc6",
-          "title_pl": "ETF o tej samej wadze mógłby zabezpieczyć ryzyko mega-kapitalizacji podczas inwestowania w indeks S&P 500 (GSPC). Oto haczyk.",
+          "title_pl": "Fundusz ETF o tej samej wadze mógłby zabezpieczyć ryzyko mega-kapitalizacji podczas inwestowania w indeks S&P 500 (GSPC). Oto haczyk.",
           "title_original": "An Equal-Weight ETF Could Hedge Mega-Cap Risk When Investing in the S&P 500 Index (GSPC). Here's the Catch.",
           "summary_pl": "Wiadomość rynkowa (Google News Nasdaq / Nasdaq) dotycząca spółek lub nastrojów na giełdzie USA.",
           "category": "RYNEK",
@@ -3539,6 +3599,21 @@
           "ai": "fallback"
         },
         {
+          "id": "38b6e3da8666938e",
+          "title_pl": "Giełda na Bliskim Wschodzie: Większość rynków w Zatoce Perskiej spada w obliczu ataków tankowców, działań wojennych Arabii Saudyjskiej i Houthi oraz ryzyka ze strony Iranu",
+          "title_original": "Mideast Stocks: Most Gulf markets fall as tanker attacks, Saudi-Houthi hostilities and Iran risks weigh",
+          "summary_pl": "Istotna wiadomość rynkowa (Google News Geopolitics / Zawya) – warto obserwować reakcję US100.",
+          "category": "WAŻNE",
+          "impact": 5,
+          "direction": "SPADKOWY",
+          "sentiment_pl": "NIEKORZYSTNA",
+          "published_at": "2026-12-28T03:57+01:00",
+          "datetime_pl": "28.12.2026 03:57",
+          "source": "Google News Geopolitics / Zawya",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOQjJoYTlTQm9EYndlWkVHelk3T1l6WnRTNHdIa0h4Z2h0LU5tWTNxQzhDT0JiM2Zkc1B5aDFwam5NbkRfZkFsaDBYNWpjTzM4SThWQWlHMDliMW12UGtQTTB2NU9id09mZlRpci16d1dvZ0VDTXdsTEFEbjJNSzdsWVhYcHdTaEtOMDJGUTNPSFhacVl4VDhMQU40bHZ3Q0tEOEI4dDd5ZHVCbGpsVFlwY21IckhrN3ZjQWxpdEJnOFdpUlMyd0tNOTZpY055V3dDaXkyenR5aXZjSVRRTUJfcjVSN2Q?oc=5",
+          "ai": "fallback"
+        },
+        {
           "id": "d5fd2edbb13c6ed2",
           "title_pl": "Trump ostro atakuje: Fed jest największym wrogiem Ameryki, a stopy procentowe powinny być najniższe na świecie",
           "title_original": "Trump Fires Away: The Fed Is America's Biggest Enemy, and Interest Rates Should Be the Lowest in the World",
@@ -3551,6 +3626,21 @@
           "datetime_pl": "28.12.2026 03:55",
           "source": "Google News Fed / BigGo Finance",
           "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ieVNwQjFBMW12QUZWMGduRHkyVTVRRmRCTE9sQmtNeFhmYUlrMjhKdko5ZWVoel9XcTY5dF83QjdUMUdnWDR3bEl5Y21EamxWaVJ6eEo0amIxVU00Ylp5cHkwTW1GSEFCeFV0eXlVTF9RMy1DVGc?oc=5",
+          "ai": "fallback"
+        },
+        {
+          "id": "5ba2d31558ce0d67",
+          "title_pl": "Giełdy w Azji spadają, gdy Trump pozwala na wejście w życie amerykańskiej ustawy o chipach",
+          "title_original": "Asian stocks sink as Trump to allow US chip bill to become law",
+          "summary_pl": "Wiadomość rynkowa (Google News Geopolitics / Yahoo Finance) dotycząca spółek lub nastrojów na giełdzie USA.",
+          "category": "WAŻNE",
+          "impact": 5,
+          "direction": "SPADKOWY",
+          "sentiment_pl": "NIEKORZYSTNA",
+          "published_at": "2026-12-28T03:45+01:00",
+          "datetime_pl": "28.12.2026 03:45",
+          "source": "Google News Geopolitics / Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOLWpBUnZCR3N2bUhPSEtmN3dDMExSOGtjYWNsWDI3dW5yQkhxUVhXWXcySkhRZDhhYmNMQS1MWXFnOEJ0ZnA2M1U3UzdITEJ2Yy16NGpvaVZPZ0Q0dUVZRVNkbEgtUk5wRjV6ZnBNYzVLc3RjZEZ4amJIVDFXTVFkVWhlalhSYWV3MjZsYlRMQUNhdy04MkNVNkhnanlMOVdIWDhv?oc=5",
           "ai": "fallback"
         },
         {
