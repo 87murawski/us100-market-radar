@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-28T16:41:08+01:00",
-  "updated_label": "Historia zaktualizowana: 28.12.2026 16:41 (czas PL)",
+  "updated_at": "2026-12-28T16:46:09+01:00",
+  "updated_label": "Historia zaktualizowana: 28.12.2026 16:46 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-28T15:31:36+00:00",
+  "last_headline_ai_at": "2026-12-28T15:46:09+00:00",
   "items": [
     {
       "id": "ae31db794d936b9e",
@@ -22,9 +22,9 @@
     },
     {
       "id": "8f3a92a2a58a13f8",
-      "title_pl": "Indeks koniunktury w produkcji Fed z Dallas: wynik odczyt -1.9 (prognoza 5, poprzednio 6.80)",
+      "title_pl": "Indeks aktywności biznesowej Fed z Dallas spada do -1.9",
       "title_original": "Dallas Fed Mfg. Bus. Index Actual -1.9 (Forecast 5, Previous 6.80)",
-      "summary_pl": "Informacja makroekonomiczna (FinancialJuice), która może wpłynąć na nastroje na Nasdaq 100.",
+      "summary_pl": "Słabsze dane makroekonomiczne z sektora przemysłowego dodają presji na spadek indeksu.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -33,7 +33,7 @@
       "datetime_pl": "28.12.2026 16:31",
       "source": "FinancialJuice",
       "url": "https://www.financialjuice.com/News/9909436/Dallas-Fed-Mfg-Bus-Index-Actual--19-Forecast-5-Previous-680.aspx?xy=rss",
-      "ai": "fallback",
+      "ai": "gemini",
       "translated_by": "gemini"
     },
     {
@@ -803,9 +803,9 @@
     },
     {
       "id": "2d3a619a3853fa5d",
-      "title_pl": "Kontrakty na Nasdaq 100 spadają po uderzeniu militarnym USA na Kubę",
+      "title_pl": "Kontrakty na Nasdaq 100 spadają o blisko 1,5% po uderzeniu militarnym USA na Kubę",
       "title_original": "Nasdaq 100 Futures Drop Nearly 1.5% After US Launches Military Strike on Cuba",
-      "summary_pl": "Geopolityczna eskalacja uderza w nastroje na Wall Street i wywołuje wyprzedaż kontraktów.",
+      "summary_pl": "Nagła eskalacja geopolityczna wywołuje wyprzedaż na amerykańskim rynku akcji.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "SPADKOWY",
@@ -3310,9 +3310,9 @@
     {
       "date": "2026-12-28",
       "date_pl": "poniedziałek, 28.12.2026",
-      "headline_pl": "Kontrakty na giełdy w USA spadają po ataku na Kubę i restrykcjach chipowych; Lokalne akcje spadły o 2,4% w wyniku amerykańskich ceł",
-      "headline_source": "fallback",
-      "items_sig": "cdc4bd14b2e8",
+      "headline_pl": "Spadek kontraktów i akcji technologicznych po ataku USA na Kubę oraz ograniczeniach eksportu chipów AI",
+      "headline_source": "gemini",
+      "items_sig": "abec58d9fd90",
       "items": [
         {
           "id": "ae31db794d936b9e",
@@ -3331,9 +3331,9 @@
         },
         {
           "id": "8f3a92a2a58a13f8",
-          "title_pl": "Indeks koniunktury w produkcji Fed z Dallas: wynik odczyt -1.9 (prognoza 5, poprzednio 6.80)",
+          "title_pl": "Indeks aktywności biznesowej Fed z Dallas spada do -1.9",
           "title_original": "Dallas Fed Mfg. Bus. Index Actual -1.9 (Forecast 5, Previous 6.80)",
-          "summary_pl": "Informacja makroekonomiczna (FinancialJuice), która może wpłynąć na nastroje na Nasdaq 100.",
+          "summary_pl": "Słabsze dane makroekonomiczne z sektora przemysłowego dodają presji na spadek indeksu.",
           "category": "MAKRO",
           "impact": 3,
           "direction": "NEUTRALNY",
@@ -3342,7 +3342,7 @@
           "datetime_pl": "28.12.2026 16:31",
           "source": "FinancialJuice",
           "url": "https://www.financialjuice.com/News/9909436/Dallas-Fed-Mfg-Bus-Index-Actual--19-Forecast-5-Previous-680.aspx?xy=rss",
-          "ai": "fallback",
+          "ai": "gemini",
           "translated_by": "gemini"
         },
         {
@@ -4112,9 +4112,9 @@
         },
         {
           "id": "2d3a619a3853fa5d",
-          "title_pl": "Kontrakty na Nasdaq 100 spadają po uderzeniu militarnym USA na Kubę",
+          "title_pl": "Kontrakty na Nasdaq 100 spadają o blisko 1,5% po uderzeniu militarnym USA na Kubę",
           "title_original": "Nasdaq 100 Futures Drop Nearly 1.5% After US Launches Military Strike on Cuba",
-          "summary_pl": "Geopolityczna eskalacja uderza w nastroje na Wall Street i wywołuje wyprzedaż kontraktów.",
+          "summary_pl": "Nagła eskalacja geopolityczna wywołuje wyprzedaż na amerykańskim rynku akcji.",
           "category": "WAŻNE",
           "impact": 4,
           "direction": "SPADKOWY",
