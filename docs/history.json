@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-28T15:51:01+01:00",
-  "updated_label": "Historia zaktualizowana: 28.12.2026 15:51 (czas PL)",
+  "updated_at": "2026-12-28T16:01:49+01:00",
+  "updated_label": "Historia zaktualizowana: 28.12.2026 16:01 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2026-12-28T14:51:01+00:00",
   "items": [
@@ -51,6 +51,21 @@
       "ai": "fallback"
     },
     {
+      "id": "3f0e496915a90ac7",
+      "title_pl": "Brutalna druga połowa sektora kosmicznego wymazuje zyski sprzed IPO, ale na Wall Street widać poprawę w przypadku Rocket Lab (NASDAQ: RKLB) i Intuitive Machines (NASDAQ: LUNR)",
+      "title_original": "Space Sector's Brutal Second Half Erases Pre-IPO Gains, But Wall Street Sees Recovery Ahead For Rocket Lab (NASDAQ: RKLB) and Intuitive Machines (NASDAQ: LUNR)",
+      "summary_pl": "Wiadomość rynkowa (Google News Fed / Foreign Policy Journal) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "category": "RYNEK",
+      "impact": 3,
+      "direction": "WZROSTOWY",
+      "sentiment_pl": "KORZYSTNA",
+      "published_at": "2026-12-28T15:22+01:00",
+      "datetime_pl": "28.12.2026 15:22",
+      "source": "Google News Fed / Foreign Policy Journal",
+      "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxQRlZJUVBFMjhvR1dOLVotR2wzNDB1czg3WmV0VXk1aWxfcjZqOFE1WU9ZdWZ2UEVuaVlMelVNWmZ3V29Yd0ladXExZnlHdndJRVhBRmtldjI4Q2QwcWJPYzVqTDJsdXNaRjlYcGhDMVNINHlTTF9ZaHJyMm5jMUZUd3c5S0Z2Yy16YzBVLTBjZVItczdaR0xKWVZZYlF4cXlXYUtUalptamg1d2tTbXl1V0lLOGhtN0VGTTZha01lbWJYQW1MV1RyVE9fS0tHT3BNSkNoQ3pZWkdCX3hueFBBRVkwVUJDRXFPeFpWeFloTGIzMTlrYnV2cjBGWTctNkxOWUtKeXp0ZUViMXNQOGNNQ1RyTjFCWjI4VTV3bHJhTjNJMG9feW9R?oc=5",
+      "ai": "fallback"
+    },
+    {
       "id": "e28bfdfc7f852a6b",
       "title_pl": "Trump: Skontaktowano się z niektórymi przywódcami Kongresu przed strajkami – NBC.",
       "title_original": "Trump: Some Congress leaders were contacted before strikes - NBC.",
@@ -67,9 +82,9 @@
     },
     {
       "id": "8b2b8ae41b254fd3",
-      "title_pl": "Aktualizacja: Spadają akcje amerykańskich producentów chipów, rosną zapasy metali ziem rzadkich przed sesją, gdy Trump pozwala, aby ustawa o modernizacji kontroli eksportu stała się p",
+      "title_pl": "Akcje amerykańskich producentów chipów spadają przed sesją",
       "title_original": "Update: Shares of US Chipmakers Fall, Rare Earth Stocks Rise Premarket as Trump to Allow Export Controls Modernization Act to Become Law",
-      "summary_pl": "Wiadomość rynkowa (Yahoo Finance NVDA) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "summary_pl": "Restriksje eksportowe i obawy o rynek półprzewodników mocno uderzają w sektor technologiczny.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "NEUTRALNY",
@@ -78,13 +93,13 @@
       "datetime_pl": "28.12.2026 15:12",
       "source": "Yahoo Finance NVDA",
       "url": "https://finance.yahoo.com/technology/articles/shares-us-chipmakers-fall-rare-141203027.html?.tsrc=rss",
-      "ai": "fallback"
+      "ai": "gemini"
     },
     {
       "id": "7d533976dd23a42c",
-      "title_pl": "Efektywna stopa funduszy Fed 4,14% 24 grudnia w porównaniu z 4,14% 23 grudnia",
+      "title_pl": "Efektywna stopa funduszy federalnych na poziomie 4,14%",
       "title_original": "Effective Fed funds rate 4.14% Dec. 24 vs 4.14% Dec. 23",
-      "summary_pl": "Informacja makroekonomiczna (FinancialJuice), która może wpłynąć na nastroje na Nasdaq 100.",
+      "summary_pl": "Stabilne koszty pieniądza nie zmieniają na razie oczekiwań wobec polityki monetarnej Fed.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -93,7 +108,7 @@
       "datetime_pl": "28.12.2026 14:59",
       "source": "FinancialJuice",
       "url": "https://www.financialjuice.com/News/9909309/Effective-Fed-funds-rate-414-Dec-24-vs-414-Dec-23.aspx?xy=rss",
-      "ai": "fallback"
+      "ai": "gemini"
     },
     {
       "id": "a1a733382f47d9fd",
@@ -757,9 +772,9 @@
     },
     {
       "id": "2d3a619a3853fa5d",
-      "title_pl": "Kontrakty na Nasdaq 100 spadają o prawie 1,5% po ataku na Kubę",
+      "title_pl": "Kontrakty na Nasdaq 100 spadają po amerykańskim uderzeniu militarnym na Kubę",
       "title_original": "Nasdaq 100 Futures Drop Nearly 1.5% After US Launches Military Strike on Cuba",
-      "summary_pl": "Kontrakty terminowe mocno reagują spadkami na nieoczekiwane wydarzenia polityczne.",
+      "summary_pl": "Geopolityczna eskalacja wywołuje awersję do ryzyka i silną przecenę kontraktów na indeks.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "SPADKOWY",
@@ -3264,9 +3279,9 @@
     {
       "date": "2026-12-28",
       "date_pl": "poniedziałek, 28.12.2026",
-      "headline_pl": "Spadki kontraktów na giełdach w USA po ataku na Kubę i ograniczeniach eksportu chipów",
-      "headline_source": "gemini",
-      "items_sig": "7cefdbec5977",
+      "headline_pl": "Kontrakty na giełdy w USA spadają po ataku na Kubę i restrykcjach chipowych; Lokalne akcje spadły o 2,4% w wyniku amerykańskich ceł",
+      "headline_source": "fallback",
+      "items_sig": "2525b35441b0",
       "items": [
         {
           "id": "55464133a54b995c",
@@ -3314,6 +3329,21 @@
           "ai": "fallback"
         },
         {
+          "id": "3f0e496915a90ac7",
+          "title_pl": "Brutalna druga połowa sektora kosmicznego wymazuje zyski sprzed IPO, ale na Wall Street widać poprawę w przypadku Rocket Lab (NASDAQ: RKLB) i Intuitive Machines (NASDAQ: LUNR)",
+          "title_original": "Space Sector's Brutal Second Half Erases Pre-IPO Gains, But Wall Street Sees Recovery Ahead For Rocket Lab (NASDAQ: RKLB) and Intuitive Machines (NASDAQ: LUNR)",
+          "summary_pl": "Wiadomość rynkowa (Google News Fed / Foreign Policy Journal) dotycząca spółek lub nastrojów na giełdzie USA.",
+          "category": "RYNEK",
+          "impact": 3,
+          "direction": "WZROSTOWY",
+          "sentiment_pl": "KORZYSTNA",
+          "published_at": "2026-12-28T15:22+01:00",
+          "datetime_pl": "28.12.2026 15:22",
+          "source": "Google News Fed / Foreign Policy Journal",
+          "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxQRlZJUVBFMjhvR1dOLVotR2wzNDB1czg3WmV0VXk1aWxfcjZqOFE1WU9ZdWZ2UEVuaVlMelVNWmZ3V29Yd0ladXExZnlHdndJRVhBRmtldjI4Q2QwcWJPYzVqTDJsdXNaRjlYcGhDMVNINHlTTF9ZaHJyMm5jMUZUd3c5S0Z2Yy16YzBVLTBjZVItczdaR0xKWVZZYlF4cXlXYUtUalptamg1d2tTbXl1V0lLOGhtN0VGTTZha01lbWJYQW1MV1RyVE9fS0tHT3BNSkNoQ3pZWkdCX3hueFBBRVkwVUJDRXFPeFpWeFloTGIzMTlrYnV2cjBGWTctNkxOWUtKeXp0ZUViMXNQOGNNQ1RyTjFCWjI4VTV3bHJhTjNJMG9feW9R?oc=5",
+          "ai": "fallback"
+        },
+        {
           "id": "e28bfdfc7f852a6b",
           "title_pl": "Trump: Skontaktowano się z niektórymi przywódcami Kongresu przed strajkami – NBC.",
           "title_original": "Trump: Some Congress leaders were contacted before strikes - NBC.",
@@ -3330,9 +3360,9 @@
         },
         {
           "id": "8b2b8ae41b254fd3",
-          "title_pl": "Aktualizacja: Spadają akcje amerykańskich producentów chipów, rosną zapasy metali ziem rzadkich przed sesją, gdy Trump pozwala, aby ustawa o modernizacji kontroli eksportu stała się p",
+          "title_pl": "Akcje amerykańskich producentów chipów spadają przed sesją",
           "title_original": "Update: Shares of US Chipmakers Fall, Rare Earth Stocks Rise Premarket as Trump to Allow Export Controls Modernization Act to Become Law",
-          "summary_pl": "Wiadomość rynkowa (Yahoo Finance NVDA) dotycząca spółek lub nastrojów na giełdzie USA.",
+          "summary_pl": "Restriksje eksportowe i obawy o rynek półprzewodników mocno uderzają w sektor technologiczny.",
           "category": "WAŻNE",
           "impact": 4,
           "direction": "NEUTRALNY",
@@ -3341,13 +3371,13 @@
           "datetime_pl": "28.12.2026 15:12",
           "source": "Yahoo Finance NVDA",
           "url": "https://finance.yahoo.com/technology/articles/shares-us-chipmakers-fall-rare-141203027.html?.tsrc=rss",
-          "ai": "fallback"
+          "ai": "gemini"
         },
         {
           "id": "7d533976dd23a42c",
-          "title_pl": "Efektywna stopa funduszy Fed 4,14% 24 grudnia w porównaniu z 4,14% 23 grudnia",
+          "title_pl": "Efektywna stopa funduszy federalnych na poziomie 4,14%",
           "title_original": "Effective Fed funds rate 4.14% Dec. 24 vs 4.14% Dec. 23",
-          "summary_pl": "Informacja makroekonomiczna (FinancialJuice), która może wpłynąć na nastroje na Nasdaq 100.",
+          "summary_pl": "Stabilne koszty pieniądza nie zmieniają na razie oczekiwań wobec polityki monetarnej Fed.",
           "category": "MAKRO",
           "impact": 3,
           "direction": "NEUTRALNY",
@@ -3356,7 +3386,7 @@
           "datetime_pl": "28.12.2026 14:59",
           "source": "FinancialJuice",
           "url": "https://www.financialjuice.com/News/9909309/Effective-Fed-funds-rate-414-Dec-24-vs-414-Dec-23.aspx?xy=rss",
-          "ai": "fallback"
+          "ai": "gemini"
         },
         {
           "id": "a1a733382f47d9fd",
@@ -4020,9 +4050,9 @@
         },
         {
           "id": "2d3a619a3853fa5d",
-          "title_pl": "Kontrakty na Nasdaq 100 spadają o prawie 1,5% po ataku na Kubę",
+          "title_pl": "Kontrakty na Nasdaq 100 spadają po amerykańskim uderzeniu militarnym na Kubę",
           "title_original": "Nasdaq 100 Futures Drop Nearly 1.5% After US Launches Military Strike on Cuba",
-          "summary_pl": "Kontrakty terminowe mocno reagują spadkami na nieoczekiwane wydarzenia polityczne.",
+          "summary_pl": "Geopolityczna eskalacja wywołuje awersję do ryzyka i silną przecenę kontraktów na indeks.",
           "category": "WAŻNE",
           "impact": 4,
           "direction": "SPADKOWY",
