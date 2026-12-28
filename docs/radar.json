@@ -1,21 +1,21 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-28T17:11:11+01:00",
-  "updated_time_pl": "17:11",
-  "updated_label": "Aktualizacja: 17:11 (czas PL)",
+  "updated_at": "2026-12-28T17:16:09+01:00",
+  "updated_time_pl": "17:16",
+  "updated_label": "Aktualizacja: 17:16 (czas PL)",
   "market": {
     "symbol": "^NDX",
     "label": "US100 (^NDX · na żywo · nie XTB)",
-    "price": 27739.83,
-    "price_pl": "27 739,8",
+    "price": 27739.51,
+    "price_pl": "27 739,5",
     "prev_close": 28003.51,
-    "change_pct": -0.942,
+    "change_pct": -0.943,
     "change_pl": "-0,94% · dzisiaj",
     "market_open": true,
     "data_stale": false,
     "status": "NA ŻYWO",
-    "last_trade_pl": "28.12.2026 17:11",
-    "last_trade_ts": 1798474270,
+    "last_trade_pl": "28.12.2026 17:16",
+    "last_trade_ts": 1798474568,
     "day_high": 27859.717,
     "day_low": 27651.709,
     "data_ok": true,
@@ -23,27 +23,27 @@
   },
   "trend": {
     "status": "SPADKOWY",
-    "basis": "Trend na żywo: ^NDX 17:11",
+    "basis": "Trend na żywo: ^NDX 17:16",
     "detail": "Cena < EMA20 · RSI 40 (tło: EMA20 > EMA50)",
-    "ema5": 27762.62,
-    "ema20": 27857.92,
-    "ema50": 27822.81,
-    "rsi14": 39.8,
-    "atr14": 64.37,
-    "ema_gap_atr": 0.546,
-    "ema20_slope_1h": -56.0,
-    "close_15m": 27739.83,
-    "strength": 53,
+    "ema5": 27755.34,
+    "ema20": 27846.84,
+    "ema50": 27819.63,
+    "rsi14": 39.9,
+    "atr14": 60.01,
+    "ema_gap_atr": 0.453,
+    "ema20_slope_1h": -51.69,
+    "close_15m": 27739.51,
+    "strength": 51,
     "interval": "15m",
     "source": "^NDX",
-    "source_time_pl": "17:11",
-    "source_change_pct": -0.942,
+    "source_time_pl": "17:16",
+    "source_change_pct": -0.943,
     "move_now": {
       "status": "KONSOLIDACJA",
       "label": "teraz",
       "basis": "1m · ostatnie 25 min",
-      "bar_ts": 1798474261,
-      "range_high": 675.27,
+      "bar_ts": 1798474568,
+      "range_high": 675.22,
       "range_low": 674.0
     }
   },
@@ -64,22 +64,6 @@
       "sentiment_pl": "NEUTRALNA"
     },
     {
-      "id": "b725e29a06456f27",
-      "source": "Google News Nasdaq / The Detroit News",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPc2ZCMDl4UTJLUlRKVlJkMGJPMDM3VWx6eXQzMlRBQmFZSGx5SFpfNnhOQVNRUHB0TDBmNnRrZTRYY19aQmR4RklMajdXMnQtQk9BLXAyS0pqYjBRTThtUlpZRjJJLTlnRDRzSFVtV1NyUXlDS3pxbUZmS2t6aE5PSWdGeFFHRWhUTkFBZEItOUdaTkxuanZaVlEtdlJ3MlYzOEFvazlCck9makg2XzZBUFBZN3pCQUVSbHAyS3F0bzJGemhQMURNMXNpQlAydEVz?oc=5",
-      "title_original": "Wall Street drops on China bill jitters, Cuba strikes; chipmakers fall",
-      "published_at": "2026-12-28T16:44+01:00",
-      "time_pl": "16:44",
-      "title_pl": "Wall Street spada z powodu obaw związanych z ustawą dotyczącą Chin i ataków na Kubie; spadają akcje producentów układów scalonych",
-      "summary_pl": "Wiadomość rynkowa (Google News Nasdaq / The Detroit News) dotycząca spółek lub nastrojów na giełdzie USA.",
-      "category": "WAŻNE",
-      "impact": 4,
-      "direction": "SPADKOWY",
-      "ai": "fallback",
-      "translated_by": "mt",
-      "sentiment_pl": "NIEKORZYSTNA"
-    },
-    {
       "id": "c22940149a6e151d",
       "source": "Investing.com Stocks",
       "url": "https://www.investing.com/news/stock-market-news/crypto-stocks-slide-premarket-as-bitcoin-drops-on-chipcurb-jitters-5104513",
@@ -93,6 +77,21 @@
       "direction": "SPADKOWY",
       "ai": "fallback",
       "translated_by": "mt",
+      "sentiment_pl": "NIEKORZYSTNA"
+    },
+    {
+      "id": "2d3a619a3853fa5d",
+      "source": "Google News Geopolitics / TradingKey",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcTJxZXhkVmgxNmNDOEVmUl9sQnF5UXZDQ1ZxaXdvM2JNRTBuLXo1TS1yalBYQTBjVWg3MXJxaTUzLW4xcTZrLUdINXNmbGtnbVZFWVQ1RzZheUZBZ2JLWTMzOUhES2ZLTWl5TjE5UmY0ZWVhX2ltTVBlMGVpTnFYQTBkTlAtLThrQ1RHd3VYNkNnRXhjWktaak9uOGd0VDBUR0RNY0dqRHlJUER6NndMWHZUVUlvUDJpdDlwLQ?oc=5",
+      "title_original": "Nasdaq 100 Futures Drop Nearly 1.5% After US Launches Military Strike on Cuba",
+      "published_at": "2026-12-28T10:36+01:00",
+      "time_pl": "10:36",
+      "title_pl": "Kontrakty na Nasdaq 100 spadają o blisko 1,5% po uderzeniu militarnym USA na Kubę",
+      "summary_pl": "Wojenne napięcia geopolityczne wywołują gwałtowną wyprzedaż kontraktów na US100.",
+      "category": "WAŻNE",
+      "impact": 4,
+      "direction": "SPADKOWY",
+      "ai": "gemini",
       "sentiment_pl": "NIEKORZYSTNA"
     },
     {
@@ -254,22 +253,6 @@
       "sentiment_pl": "NEUTRALNA"
     },
     {
-      "id": "8f3a92a2a58a13f8",
-      "source": "FinancialJuice",
-      "url": "https://www.financialjuice.com/News/9909436/Dallas-Fed-Mfg-Bus-Index-Actual--19-Forecast-5-Previous-680.aspx?xy=rss",
-      "title_original": "Dallas Fed Mfg. Bus. Index Actual -1.9 (Forecast 5, Previous 6.80)",
-      "published_at": "2026-12-28T16:31+01:00",
-      "time_pl": "16:31",
-      "title_pl": "Autobus Dallas Fed Mfg. Indeks odczyt -1,9 (prognoza 5, poprzednia 6,80)",
-      "summary_pl": "Informacja makroekonomiczna (FinancialJuice), która może wpłynąć na nastroje na Nasdaq 100.",
-      "category": "MAKRO",
-      "impact": 3,
-      "direction": "NEUTRALNY",
-      "ai": "fallback",
-      "translated_by": "mt",
-      "sentiment_pl": "NEUTRALNA"
-    },
-    {
       "id": "66655431a7240fdc",
       "source": "FinancialJuice",
       "url": "https://www.financialjuice.com/News/9909089/Russian-Foreign-Ministry-US-strike-was-irresponsible-and-aimed-at-undermining-stability-and-security-in-Latin-America.aspx?xy=rss",
@@ -350,6 +333,21 @@
       "sentiment_pl": "KORZYSTNA"
     },
     {
+      "id": "8f3a92a2a58a13f8",
+      "source": "FinancialJuice",
+      "url": "https://www.financialjuice.com/News/9909436/Dallas-Fed-Mfg-Bus-Index-Actual--19-Forecast-5-Previous-680.aspx?xy=rss",
+      "title_original": "Dallas Fed Mfg. Bus. Index Actual -1.9 (Forecast 5, Previous 6.80)",
+      "published_at": "2026-12-28T16:31+01:00",
+      "time_pl": "16:31",
+      "title_pl": "Indeks aktywności biznesowej Dallas Fed wyniósł -1.9 wobec prognozy 5",
+      "summary_pl": "Słabsze od oczekiwań dane makroekonomiczne z Teksasu delikatnie ciążą nastrojom.",
+      "category": "MAKRO",
+      "impact": 3,
+      "direction": "NEUTRALNY",
+      "ai": "gemini",
+      "sentiment_pl": "NEUTRALNA"
+    },
+    {
       "id": "bc6d7f112ee19b2e",
       "source": "Google News Fed / Briefs Finance",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONUkxTVluZHdnQlRPV1hMV05LcmJlazlCWll2dFJQTGVfbFo4eFJBQXBRUTh0Y09WY0lNTlJPRU1rSGFWTC1pbExoM1ZYUWgtWVFodEY1MXFYSnN6bVpyNzkxRVhlR21XZmRPNXhXbkhfbHVBM1I2QS1TNmN3ZG5MNXcxVElNYVFFRmc0U0RUeHNMUQ?oc=5",
@@ -367,12 +365,12 @@
     }
   ],
   "analysis": {
-    "text_pl": "Na interwale 15m kontrakt NQ=F pokazuje tendencję spadkową (Cena < EMA20 · RSI 40 (tło: EMA20 > EMA50)), sprzedający mają przewagę. Najważniejsze czynniki: „Wall Street spada z powodu obaw związanych z ustawą dotyczącą Chin i ataków na Kubie; spadają akcje producentów układów scalonych” (wpływ 4/5) oraz „Akcje amerykańskich producentów chipów spadają przed sesją” (wpływ 4/5); kierunek warto potwierdzić na wykresie.",
-    "source": "fallback"
+    "text_pl": "Notowania kontraktów na Nasdaq 100 znajdują się w wyraźnym trendzie spadkowym, notując cenę poniżej EMA20 przy wskaźniku RSI na poziomie 40, co odzwierciedla silną presję sprzedających. Negatywne nastroje na rynkach napędzane są przede wszystkim niespodziewanym atakiem militarnym USA na Kubę oraz nowymi restrykcjami eksportowymi na chipy do Chin.",
+    "source": "gemini"
   },
   "meta": {
-    "ai": "fallback",
-    "ai_note": "gemini-flash-latest: HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n | ponowienie Gemini najwcześniej po 10 min | ponowienie Gemini najwcześniej po 10 min",
+    "ai": "gemini",
+    "ai_note": "gemini-3.5-flash-lite",
     "news_count": 20,
     "feeds": [
       "FinancialJuice: 100",
@@ -385,21 +383,21 @@
       "MarketWatch Bulletins: 10",
       "Yahoo Finance NDX: 20",
       "Yahoo Finance QQQ: 20",
-      "Yahoo Finance NVDA: 18",
+      "Yahoo Finance NVDA: 19",
       "Yahoo Finance AAPL: 20",
       "Yahoo Finance MSFT: 19",
       "Google News Nasdaq: 100",
       "Google News Fed: BLAD HTTPError",
-      "Google News Big Tech: BLAD HTTPError",
+      "Google News Big Tech: 100",
       "Google News Geopolitics: 100",
       "Federal Reserve: 20"
     ],
     "push_sent": [],
     "generator": "us100-market-radar backend",
     "ai_state": {
-      "last_attempt_at": "2026-12-28T16:01:43+00:00",
-      "last_ok": false,
-      "last_success_at": "2026-12-28T15:55:57+00:00"
+      "last_attempt_at": "2026-12-28T16:16:09+00:00",
+      "last_ok": true,
+      "last_success_at": "2026-12-28T16:16:09+00:00"
     }
   }
 }
