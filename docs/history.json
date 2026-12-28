@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-28T17:21:02+01:00",
-  "updated_label": "Historia zaktualizowana: 28.12.2026 17:21 (czas PL)",
+  "updated_at": "2026-12-28T17:46:20+01:00",
+  "updated_label": "Historia zaktualizowana: 28.12.2026 17:46 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-28T16:21:02+00:00",
+  "last_headline_ai_at": "2026-12-28T16:46:20+00:00",
   "items": [
     {
       "id": "afa9744421e96bfa",
@@ -52,9 +52,9 @@
     },
     {
       "id": "8f3a92a2a58a13f8",
-      "title_pl": "Indeks aktywności biznesowej Dallas Fed wyniósł -1.9 wobec prognozy 5",
+      "title_pl": "Indeks aktywności biznesowej Dallas Fed spada do -1.9",
       "title_original": "Dallas Fed Mfg. Bus. Index Actual -1.9 (Forecast 5, Previous 6.80)",
-      "summary_pl": "Słabsze od oczekiwań dane makroekonomiczne z Teksasu delikatnie ciążą nastrojom.",
+      "summary_pl": "Słabsze dane makroekonomiczne znoszą optymizm inwestorów.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -335,6 +335,21 @@
       "source": "Yahoo Finance NVDA",
       "url": "https://www.trefis.com/stock/mu/articles/638921/micron-stock-s-drop-hasn-t-used-up-its-market-risk/2026-12-28?.tsrc=rss",
       "ai": "fallback"
+    },
+    {
+      "id": "86a645bcee801c69",
+      "title_pl": "Nvidia, Intel i Broadcom spadają przez obawy o chipy",
+      "title_original": "US Markets Today: Nvidia, Intel, Broadcom shares fall up to 4% on chip concerns, Cuba strikes rattle Wall Street",
+      "summary_pl": "Osłabienie liderów technologicznych obciąża cały indeks US100.",
+      "category": "WAŻNE",
+      "impact": 4,
+      "direction": "SPADKOWY",
+      "sentiment_pl": "NIEKORZYSTNA",
+      "published_at": "2026-12-28T13:39+01:00",
+      "datetime_pl": "28.12.2026 13:39",
+      "source": "Google News Big Tech / Livemint",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPRnlEQTQwRHo4Z1JfOVA5UTgyN1JCZ0VFX0wwN1dLcDBGSkZRR3VoZ1kxVGl2LXVNN2s4eEw1aWN0NC12Q2QtWlB1eC1lSkUxa0ZlZE1RSmRsdG4tWHVpVGlzN2tyakFrZXlrSGh2cm5TdS1oRGVLSl80WE5IX2JRekZ1Q2szdnJoRjdEQThVUi1iWGNTaHVCRDBDaGFWMEotUGowbzZrQl8tVWl4U0NQWFRZXzBIZ0JiUmpqWVdvS1VQR3R6MWU2d2FPUW9GbXFyaXFmV2ZsTVNSc21KOU43SVVnREV4eHZ6S1hLMmtLWVBwTHQzNlhJWGhZQzZDcVJpTmQ1Rzg4YznSAY4CQVVfeXFMT3JnU01ERDRIVjE5VkRBQ1VZd0RMMGlHTzdmdHc1RWl1RF9QNV9sMjBPYWxrU3Y2RklLNGVBY2tGdnVXQjdDdG9TYWR3MHB3MmFWcC1BLW82b3QxbHA5Zl9ZbzUyNmhSclZSZU9xNVh0VWtMZDBpbkczRnVkbGc2TkxmbEExNjdyd3d3TDVTS1BIS1VYOG9pY3p5RzQ4Smx3SzRvaUlNRDRNVDA0dHRRcTJkT3lHejBuc0U2SEF5aUxXMG5oRmNCZnFhbk1IUVFXb3RwdTY2cW83MWNqS3BIQmpEWXhqWS1kRVQ0bGlyTmZwU3hSdDZXMU5DSjc1ZVpPSWpTNDFnWjhzODBvV1VB?oc=5",
+      "ai": "gemini"
     },
     {
       "id": "5cff1209bc021e0c",
@@ -3340,9 +3355,9 @@
     {
       "date": "2026-12-28",
       "date_pl": "poniedziałek, 28.12.2026",
-      "headline_pl": "Spadki na giełdach w USA po ataku na Kubę i ograniczeniach eksportu chipów",
+      "headline_pl": "Amerykańskie akcje i kontrakty spadają po ataku na Kubę oraz restrykcjach w handlu chipami z Chinami",
       "headline_source": "gemini",
-      "items_sig": "c7910a8f5776",
+      "items_sig": "0a1add2240fc",
       "items": [
         {
           "id": "afa9744421e96bfa",
@@ -3391,9 +3406,9 @@
         },
         {
           "id": "8f3a92a2a58a13f8",
-          "title_pl": "Indeks aktywności biznesowej Dallas Fed wyniósł -1.9 wobec prognozy 5",
+          "title_pl": "Indeks aktywności biznesowej Dallas Fed spada do -1.9",
           "title_original": "Dallas Fed Mfg. Bus. Index Actual -1.9 (Forecast 5, Previous 6.80)",
-          "summary_pl": "Słabsze od oczekiwań dane makroekonomiczne z Teksasu delikatnie ciążą nastrojom.",
+          "summary_pl": "Słabsze dane makroekonomiczne znoszą optymizm inwestorów.",
           "category": "MAKRO",
           "impact": 3,
           "direction": "NEUTRALNY",
@@ -3674,6 +3689,21 @@
           "source": "Yahoo Finance NVDA",
           "url": "https://www.trefis.com/stock/mu/articles/638921/micron-stock-s-drop-hasn-t-used-up-its-market-risk/2026-12-28?.tsrc=rss",
           "ai": "fallback"
+        },
+        {
+          "id": "86a645bcee801c69",
+          "title_pl": "Nvidia, Intel i Broadcom spadają przez obawy o chipy",
+          "title_original": "US Markets Today: Nvidia, Intel, Broadcom shares fall up to 4% on chip concerns, Cuba strikes rattle Wall Street",
+          "summary_pl": "Osłabienie liderów technologicznych obciąża cały indeks US100.",
+          "category": "WAŻNE",
+          "impact": 4,
+          "direction": "SPADKOWY",
+          "sentiment_pl": "NIEKORZYSTNA",
+          "published_at": "2026-12-28T13:39+01:00",
+          "datetime_pl": "28.12.2026 13:39",
+          "source": "Google News Big Tech / Livemint",
+          "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPRnlEQTQwRHo4Z1JfOVA5UTgyN1JCZ0VFX0wwN1dLcDBGSkZRR3VoZ1kxVGl2LXVNN2s4eEw1aWN0NC12Q2QtWlB1eC1lSkUxa0ZlZE1RSmRsdG4tWHVpVGlzN2tyakFrZXlrSGh2cm5TdS1oRGVLSl80WE5IX2JRekZ1Q2szdnJoRjdEQThVUi1iWGNTaHVCRDBDaGFWMEotUGowbzZrQl8tVWl4U0NQWFRZXzBIZ0JiUmpqWVdvS1VQR3R6MWU2d2FPUW9GbXFyaXFmV2ZsTVNSc21KOU43SVVnREV4eHZ6S1hLMmtLWVBwTHQzNlhJWGhZQzZDcVJpTmQ1Rzg4YznSAY4CQVVfeXFMT3JnU01ERDRIVjE5VkRBQ1VZd0RMMGlHTzdmdHc1RWl1RF9QNV9sMjBPYWxrU3Y2RklLNGVBY2tGdnVXQjdDdG9TYWR3MHB3MmFWcC1BLW82b3QxbHA5Zl9ZbzUyNmhSclZSZU9xNVh0VWtMZDBpbkczRnVkbGc2TkxmbEExNjdyd3d3TDVTS1BIS1VYOG9pY3p5RzQ4Smx3SzRvaUlNRDRNVDA0dHRRcTJkT3lHejBuc0U2SEF5aUxXMG5oRmNCZnFhbk1IUVFXb3RwdTY2cW83MWNqS3BIQmpEWXhqWS1kRVQ0bGlyTmZwU3hSdDZXMU5DSjc1ZVpPSWpTNDFnWjhzODBvV1VB?oc=5",
+          "ai": "gemini"
         },
         {
           "id": "5cff1209bc021e0c",
