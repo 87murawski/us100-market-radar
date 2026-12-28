@@ -1,10 +1,25 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-28T15:25:54+01:00",
-  "updated_label": "Historia zaktualizowana: 28.12.2026 15:25 (czas PL)",
+  "updated_at": "2026-12-28T15:36:08+01:00",
+  "updated_label": "Historia zaktualizowana: 28.12.2026 15:36 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-28T14:25:54+00:00",
+  "last_headline_ai_at": "2026-12-28T14:36:08+00:00",
   "items": [
+    {
+      "id": "74d38435c929e99c",
+      "title_pl": "Ograniczenia eksportu chipów i strajki w sprawie Kuby są czynnikami wpływającymi na spadki na giełdach w USA",
+      "title_original": "Chip-export curbs and strikes on Cuba are factors as U.S. stocks open lower",
+      "summary_pl": "Wiadomość rynkowa (MarketWatch Bulletins) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "category": "WAŻNE",
+      "impact": 4,
+      "direction": "SPADKOWY",
+      "sentiment_pl": "NIEKORZYSTNA",
+      "published_at": "2026-12-28T15:35+01:00",
+      "datetime_pl": "28.12.2026 15:35",
+      "source": "MarketWatch Bulletins",
+      "url": "https://www.marketwatch.com/bulletins/redirect/go?g=3da49173-d5ef-492c-9afe-de426ed08723&mod=mw_rss_bulletins",
+      "ai": "fallback"
+    },
     {
       "id": "0bfac38a17ac8e7b",
       "title_pl": "Trump organizuje konferencję prasową na temat Kuby – OBEJRZYJ NA ŻYWO",
@@ -33,6 +48,21 @@
       "datetime_pl": "28.12.2026 15:13",
       "source": "FinancialJuice",
       "url": "https://www.financialjuice.com/News/9909321/Trump-Some-Congress-leaders-were-contacted-before-strikes---NBC.aspx?xy=rss",
+      "ai": "fallback"
+    },
+    {
+      "id": "8b2b8ae41b254fd3",
+      "title_pl": "Aktualizacja: Spadają akcje amerykańskich producentów chipów, rosną zapasy metali ziem rzadkich przed sesją, gdy Trump pozwala, aby ustawa o modernizacji kontroli eksportu stała się p",
+      "title_original": "Update: Shares of US Chipmakers Fall, Rare Earth Stocks Rise Premarket as Trump to Allow Export Controls Modernization Act to Become Law",
+      "summary_pl": "Wiadomość rynkowa (Yahoo Finance NVDA) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "category": "WAŻNE",
+      "impact": 4,
+      "direction": "NEUTRALNY",
+      "sentiment_pl": "NEUTRALNA",
+      "published_at": "2026-12-28T15:12+01:00",
+      "datetime_pl": "28.12.2026 15:12",
+      "source": "Yahoo Finance NVDA",
+      "url": "https://finance.yahoo.com/technology/articles/shares-us-chipmakers-fall-rare-141203027.html?.tsrc=rss",
       "ai": "fallback"
     },
     {
@@ -633,6 +663,21 @@
       "datetime_pl": "28.12.2026 10:56",
       "source": "Google News Big Tech / Seoul Economic Daily",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNWlpU3Zqd1BzVkxSSjJEaFNtMzlfOGQyWUNCQmJMczdLMWNudFB6cEJOWHc4M1RUa1phUzF0MnNNcTB0eVo4QVAyNVZ1UUg0Qi1WRmlSLUpwWWhOOTVTd0lsT3RtQ1RzVHVNM2hLUVUxUENDZVJCVlJhRXJmQmF6OTNvNm5jajlyTjBwY1pGd2pIMTFSZzFVM3hB?oc=5",
+      "ai": "fallback"
+    },
+    {
+      "id": "66655431a7240fdc",
+      "title_pl": "Ministerstwo Spraw Zagranicznych Rosji: Atak USA był nieodpowiedzialny i miał na celu podważenie stabilności i bezpieczeństwa w Ameryce Łacińskiej",
+      "title_original": "Russian Foreign Ministry: US strike was irresponsible and aimed at undermining stability and security in Latin America",
+      "summary_pl": "Wiadomość rynkowa (FinancialJuice) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "category": "WAŻNE",
+      "impact": 4,
+      "direction": "SPADKOWY",
+      "sentiment_pl": "NIEKORZYSTNA",
+      "published_at": "2026-12-28T10:48+01:00",
+      "datetime_pl": "28.12.2026 10:48",
+      "source": "FinancialJuice",
+      "url": "https://www.financialjuice.com/News/9909089/Russian-Foreign-Ministry-US-strike-was-irresponsible-and-aimed-at-undermining-stability-and-security-in-Latin-America.aspx?xy=rss",
       "ai": "fallback"
     },
     {
@@ -3204,10 +3249,25 @@
     {
       "date": "2026-12-28",
       "date_pl": "poniedziałek, 28.12.2026",
-      "headline_pl": "Spadek kontraktów na giełdach w USA po ataku na Kubę i nowych restrykcjach dotyczących chipów",
+      "headline_pl": "Spadki kontraktów na giełdach w USA po ataku na Kubę i ograniczeniach eksportu chipów AI",
       "headline_source": "gemini",
-      "items_sig": "53fd9ebce5a2",
+      "items_sig": "e62f88315675",
       "items": [
+        {
+          "id": "74d38435c929e99c",
+          "title_pl": "Ograniczenia eksportu chipów i strajki w sprawie Kuby są czynnikami wpływającymi na spadki na giełdach w USA",
+          "title_original": "Chip-export curbs and strikes on Cuba are factors as U.S. stocks open lower",
+          "summary_pl": "Wiadomość rynkowa (MarketWatch Bulletins) dotycząca spółek lub nastrojów na giełdzie USA.",
+          "category": "WAŻNE",
+          "impact": 4,
+          "direction": "SPADKOWY",
+          "sentiment_pl": "NIEKORZYSTNA",
+          "published_at": "2026-12-28T15:35+01:00",
+          "datetime_pl": "28.12.2026 15:35",
+          "source": "MarketWatch Bulletins",
+          "url": "https://www.marketwatch.com/bulletins/redirect/go?g=3da49173-d5ef-492c-9afe-de426ed08723&mod=mw_rss_bulletins",
+          "ai": "fallback"
+        },
         {
           "id": "0bfac38a17ac8e7b",
           "title_pl": "Trump organizuje konferencję prasową na temat Kuby – OBEJRZYJ NA ŻYWO",
@@ -3236,6 +3296,21 @@
           "datetime_pl": "28.12.2026 15:13",
           "source": "FinancialJuice",
           "url": "https://www.financialjuice.com/News/9909321/Trump-Some-Congress-leaders-were-contacted-before-strikes---NBC.aspx?xy=rss",
+          "ai": "fallback"
+        },
+        {
+          "id": "8b2b8ae41b254fd3",
+          "title_pl": "Aktualizacja: Spadają akcje amerykańskich producentów chipów, rosną zapasy metali ziem rzadkich przed sesją, gdy Trump pozwala, aby ustawa o modernizacji kontroli eksportu stała się p",
+          "title_original": "Update: Shares of US Chipmakers Fall, Rare Earth Stocks Rise Premarket as Trump to Allow Export Controls Modernization Act to Become Law",
+          "summary_pl": "Wiadomość rynkowa (Yahoo Finance NVDA) dotycząca spółek lub nastrojów na giełdzie USA.",
+          "category": "WAŻNE",
+          "impact": 4,
+          "direction": "NEUTRALNY",
+          "sentiment_pl": "NEUTRALNA",
+          "published_at": "2026-12-28T15:12+01:00",
+          "datetime_pl": "28.12.2026 15:12",
+          "source": "Yahoo Finance NVDA",
+          "url": "https://finance.yahoo.com/technology/articles/shares-us-chipmakers-fall-rare-141203027.html?.tsrc=rss",
           "ai": "fallback"
         },
         {
@@ -3836,6 +3911,21 @@
           "datetime_pl": "28.12.2026 10:56",
           "source": "Google News Big Tech / Seoul Economic Daily",
           "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNWlpU3Zqd1BzVkxSSjJEaFNtMzlfOGQyWUNCQmJMczdLMWNudFB6cEJOWHc4M1RUa1phUzF0MnNNcTB0eVo4QVAyNVZ1UUg0Qi1WRmlSLUpwWWhOOTVTd0lsT3RtQ1RzVHVNM2hLUVUxUENDZVJCVlJhRXJmQmF6OTNvNm5jajlyTjBwY1pGd2pIMTFSZzFVM3hB?oc=5",
+          "ai": "fallback"
+        },
+        {
+          "id": "66655431a7240fdc",
+          "title_pl": "Ministerstwo Spraw Zagranicznych Rosji: Atak USA był nieodpowiedzialny i miał na celu podważenie stabilności i bezpieczeństwa w Ameryce Łacińskiej",
+          "title_original": "Russian Foreign Ministry: US strike was irresponsible and aimed at undermining stability and security in Latin America",
+          "summary_pl": "Wiadomość rynkowa (FinancialJuice) dotycząca spółek lub nastrojów na giełdzie USA.",
+          "category": "WAŻNE",
+          "impact": 4,
+          "direction": "SPADKOWY",
+          "sentiment_pl": "NIEKORZYSTNA",
+          "published_at": "2026-12-28T10:48+01:00",
+          "datetime_pl": "28.12.2026 10:48",
+          "source": "FinancialJuice",
+          "url": "https://www.financialjuice.com/News/9909089/Russian-Foreign-Ministry-US-strike-was-irresponsible-and-aimed-at-undermining-stability-and-security-in-Latin-America.aspx?xy=rss",
           "ai": "fallback"
         },
         {
