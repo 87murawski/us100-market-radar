@@ -1,10 +1,25 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-28T18:41:07+01:00",
-  "updated_label": "Historia zaktualizowana: 28.12.2026 18:41 (czas PL)",
+  "updated_at": "2026-12-28T18:46:09+01:00",
+  "updated_label": "Historia zaktualizowana: 28.12.2026 18:46 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-28T17:41:07+00:00",
+  "last_headline_ai_at": "2026-12-28T17:46:09+00:00",
   "items": [
+    {
+      "id": "20a2460976edde22",
+      "title_pl": "Łączna wartość ofert na 3-miesięczne bony skarbowe złożonych do Fed wynosi 8,9 mld USD.",
+      "title_original": "Fed bids for 3-month bills total $8.9 bln.",
+      "summary_pl": "Informacja makroekonomiczna (FinancialJuice), która może wpłynąć na nastroje na Nasdaq 100.",
+      "category": "MAKRO",
+      "impact": 3,
+      "direction": "NEUTRALNY",
+      "sentiment_pl": "NEUTRALNA",
+      "published_at": "2026-12-28T18:45+01:00",
+      "datetime_pl": "28.12.2026 18:45",
+      "source": "FinancialJuice",
+      "url": "https://www.financialjuice.com/News/9909560/Fed-bids-for-3-month-bills-total-89-bln.aspx?xy=rss",
+      "ai": "fallback"
+    },
     {
       "id": "9820656aff098c56",
       "title_pl": "Spadek cen akcji w USA w związku z atakiem Trumpa na Kubę i nowymi ograniczeniami dotyczącymi chipów",
@@ -3448,8 +3463,23 @@
       "date_pl": "poniedziałek, 28.12.2026",
       "headline_pl": "Spadki na Wall Street po ataku USA na Kubę i nowych ograniczeniach w handlu chipami z Chinami",
       "headline_source": "gemini",
-      "items_sig": "0ba8c2d7ebd4",
+      "items_sig": "dc9ad9b8dc8d",
       "items": [
+        {
+          "id": "20a2460976edde22",
+          "title_pl": "Łączna wartość ofert na 3-miesięczne bony skarbowe złożonych do Fed wynosi 8,9 mld USD.",
+          "title_original": "Fed bids for 3-month bills total $8.9 bln.",
+          "summary_pl": "Informacja makroekonomiczna (FinancialJuice), która może wpłynąć na nastroje na Nasdaq 100.",
+          "category": "MAKRO",
+          "impact": 3,
+          "direction": "NEUTRALNY",
+          "sentiment_pl": "NEUTRALNA",
+          "published_at": "2026-12-28T18:45+01:00",
+          "datetime_pl": "28.12.2026 18:45",
+          "source": "FinancialJuice",
+          "url": "https://www.financialjuice.com/News/9909560/Fed-bids-for-3-month-bills-total-89-bln.aspx?xy=rss",
+          "ai": "fallback"
+        },
         {
           "id": "9820656aff098c56",
           "title_pl": "Spadek cen akcji w USA w związku z atakiem Trumpa na Kubę i nowymi ograniczeniami dotyczącymi chipów",
