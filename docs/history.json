@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-28T11:46:34+01:00",
-  "updated_label": "Historia zaktualizowana: 28.12.2026 11:46 (czas PL)",
+  "updated_at": "2026-12-28T11:54:40+01:00",
+  "updated_label": "Historia zaktualizowana: 28.12.2026 11:54 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-28T10:46:34+00:00",
+  "last_headline_ai_at": "2026-12-28T10:54:40+00:00",
   "items": [
     {
       "id": "0eae436ba1bb9639",
@@ -19,6 +19,36 @@
       "source": "Google News Geopolitics / TipRanks",
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOY3ZZT2JZMjliRlpMUFMzem55RDR6ZG1hUTdxWWs0N0N1Q0VJOWN1ejgzSUNubFlQeGpRdDV2NTMwaDd0eGVfbFJnYzRSd2lERmVKbE5GZDZRZkxndURTVXRBdW1NUE10dERUWE5pdGpZSWZXdlptMFNFMFRyX3A0QWtUWVZoUFE0aC1ka0Z4OHZHVlpFeWlrMkxXb2NWaGJCZmpYQlJ5S2phLVAxV1VOOVZrQXJEa1MtYk1nZnJMLVdVVVgtMEJFY0xST3Q1Q0JfOW9BQUZVUQ?oc=5",
       "ai": "fallback"
+    },
+    {
+      "id": "6998546c2d9fee54",
+      "title_pl": "Kontrakty na amerykańskie indeksy spadają po ataku USA na Kubę i nowych restrykcjach na chipy",
+      "title_original": "Stock Market Today: Dow, S&P 500, Nasdaq Futures Fall as US Strikes Cuba and Trump Lets China Chip Curbs Become Law",
+      "summary_pl": "Geopolityczne napięcia i restrykcje uderzają w nastroje inwestorów na rynkach amerykańskich.",
+      "category": "WAŻNE",
+      "impact": 5,
+      "direction": "SPADKOWY",
+      "sentiment_pl": "NIEKORZYSTNA",
+      "published_at": "2026-12-28T11:39+01:00",
+      "datetime_pl": "28.12.2026 11:39",
+      "source": "Google News Nasdaq / CoinCodex",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQTU5LTi1VbDUwSHNoejFkb1pfSi1ZRnp1Q0wzWGs4TVJUSTNqZ0pCSml0Nnp0ZHNSU2stczdZREpTTGhEWlRMSEQwcENwNllrZS1KR1oydGxkRWp2bUE0SWV6V1FtMjVUbGI0NGtiVTdIUWQ1VzRIX2RnNmlOS0RwcnlfcDFXWHdSOUNmN3BTczB0RHdMLXhUVWZIVXBtWk5VUUVPdHJ3bTNWU0tLd0pNSDdjSmt0V3BtVTZLVXVocVVuM0ZVU0tYVFg0ZEo3LTRHQk1vZVMtVFhjbUFzc0tJd0JR?oc=5",
+      "ai": "gemini"
+    },
+    {
+      "id": "273ff7212d6e4459",
+      "title_pl": "Trump przepuszcza ustawę o chipach i ostrzega przed chińskim rozwojem technologiem",
+      "title_original": "Trump Lets the Chip Bill Pass, Warns China Will “Greatly Accelerate Their Chipmaking.” Nvidia’s China Sales Aren’t Coming Back",
+      "summary_pl": "Trwale zmienia perspektywy sprzedaży kluczowych amerykańskich gigantów półprzewodnikowych w Chinach.",
+      "category": "MAKRO",
+      "impact": 4,
+      "direction": "SPADKOWY",
+      "sentiment_pl": "NIEKORZYSTNA",
+      "published_at": "2026-12-28T11:33+01:00",
+      "datetime_pl": "28.12.2026 11:33",
+      "source": "Yahoo Finance NVDA",
+      "url": "https://www.tikr.com/blog/trump-lets-the-chip-bill-pass-warns-china-will-greatly-accelerate-their-chipmaking-nvidias-china-sales-arent-coming-back?ref=yahoofinance&tlnk=yf-261228-pq7pxh3x&.tsrc=rss",
+      "ai": "gemini"
     },
     {
       "id": "5e2fce5a6615cb73",
@@ -66,6 +96,21 @@
       "ai": "fallback"
     },
     {
+      "id": "f8435845748a024f",
+      "title_pl": "Inwestorzy giełdowi właśnie otrzymali ostrzeżenie o wartości 130 miliardów dolarów dotyczące gospodarki prezydenta Trumpa",
+      "title_original": "Stock Market Investors Just Got a $130 Billion Warning About President Trump's Economy",
+      "summary_pl": "Informacja makroekonomiczna (Google News Nasdaq / Nasdaq), która może wpłynąć na nastroje na Nasdaq 100.",
+      "category": "MAKRO",
+      "impact": 3,
+      "direction": "NEUTRALNY",
+      "sentiment_pl": "NEUTRALNA",
+      "published_at": "2026-12-28T11:08+01:00",
+      "datetime_pl": "28.12.2026 11:08",
+      "source": "Google News Nasdaq / Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeEdpYUZVdVh6U256MGVCeEdSMENxdFE5V2xhamtpeXNDeGdYalpqQUZ5ejdodmUwRmVDSzN6LWswZ2lXZkRWNDVmTWJzMGh0Rm1XTGY0bnpRNkdqc2pZSFpnVXpvZjRXelIwZXNWbmpXWnFWX2NrN25HQlZMbkgxaVdBQ0pOVGluLTRJWmRvZVhYLWNJVy1Uenh1MVoyeTBfQks4dE9rNFVLV1RXU1B6MGFNUEM?oc=5",
+      "ai": "fallback"
+    },
+    {
       "id": "d3acafeb0044a9a6",
       "title_pl": "Giełdy tracą z powodu obaw o chipy; Atak USA na Kubę podnosi dolara",
       "title_original": "Stocks falter on chip worries; US attack on Cuba lifts dollar",
@@ -97,9 +142,9 @@
     },
     {
       "id": "b06a190957904259",
-      "title_pl": "Wyprzedaż chipów: Nvidia, AMD i Micron tracą do 5% po wejściu w życie restrykcji Trumpa",
+      "title_pl": "Spadek akcji spółek technologicznych: Nvidia, AMD i Micron tracą przed sesją",
       "title_original": "Chips Crash Pre-Market: Nvidia, AMD, Micron Slide Up To 5% As Trump Lets China Chip Curbs Become Law",
-      "summary_pl": "Ograniczenia eksportu zaawansowanych chipów do Chin uderzają w wyceny spółek technologicznych.",
+      "summary_pl": "Zaostrzenie przepisów eksportowych wywołuje presję sprzedażową na sektory półprzewodników.",
       "category": "WAŻNE",
       "impact": 5,
       "direction": "SPADKOWY",
@@ -326,7 +371,7 @@
       "title_original": "US: S&P 500 E-mini futures fall 0.5%, Nasdaq 100 futures drop 1.1% and Dow futures lose 0.2%",
       "summary_pl": "Wiadomość rynkowa (Google News Nasdaq / marketscreener.com) dotycząca spółek lub nastrojów na giełdzie USA.",
       "category": "RYNEK",
-      "impact": 3,
+      "impact": 4,
       "direction": "SPADKOWY",
       "sentiment_pl": "NIEKORZYSTNA",
       "published_at": "2026-12-28T09:37+01:00",
@@ -348,6 +393,21 @@
       "datetime_pl": "28.12.2026 09:34",
       "source": "Google News Big Tech / LBC",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBRRXpEaU9PNTlIU3NpR21hWjJ0Z1VtSTI5WGZFLXhTa2xZcTFORThmc3gtOV9Yd3JsRF9kSGxHakx3NXg1Uk9mV3VEdWtINkEtYlpBS0RzTDYxTERiWHUyLWFsZGpWZFlNd3A4LU5TV3JxUFNuREpnX09pckg3Zw?oc=5",
+      "ai": "fallback"
+    },
+    {
+      "id": "4c351a1185e155dd",
+      "title_pl": "ASML i STMicro spadają o 2% na europejskim otwarciu, podczas gdy kontrakty terminowe Nasdaq spadają o 1,2%",
+      "title_original": "ASML and STMicro fall 2% at Europe's open as Nasdaq futures slide 1.2%",
+      "summary_pl": "Wiadomość rynkowa (Google News Geopolitics / MLQ.ai) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "category": "RYNEK",
+      "impact": 4,
+      "direction": "SPADKOWY",
+      "sentiment_pl": "NIEKORZYSTNA",
+      "published_at": "2026-12-28T09:28+01:00",
+      "datetime_pl": "28.12.2026 09:28",
+      "source": "Google News Geopolitics / MLQ.ai",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbU1iS3dYQnQ4ZGJHWDBOOVRvcFhEbGc0WjlfSnZVckgyZ3FvUHZLMV9kenNxZFJUbEJKYnAtQkxVUlpWdmFVVEJIY1VWSXd4eWtnMEcyTVE3UVFveUNQbUJwV1Z4eGZwbDEyejdlX1dTZFV5UjVGTnUzZDhCZm8yZ0dNUnVGc0h4QjNiekRhNjI?oc=5",
       "ai": "fallback"
     },
     {
@@ -457,11 +517,11 @@
     },
     {
       "id": "58a971a055b73eca",
-      "title_pl": "Akcje Nvidii i ustawa o eksporcie chipów, której Trump nie podpisze",
+      "title_pl": "Trump nie podpisze ustawy dotyczącej akcji Nvidii i eksportu chipów",
       "title_original": "Nvidia Stock and the Chip Export Bill Trump Won’t Sign",
       "summary_pl": "Wiadomość rynkowa (Google News Big Tech / FinanceFeeds) dotycząca spółek lub nastrojów na giełdzie USA.",
       "category": "RYNEK",
-      "impact": 3,
+      "impact": 4,
       "direction": "NEUTRALNY",
       "sentiment_pl": "NEUTRALNA",
       "published_at": "2026-12-28T07:57+01:00",
@@ -484,6 +544,21 @@
       "source": "Google News Nasdaq / Nasdaq",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE91aGUtb1RNQ1ZNd1U5YXdfUFNETGVUdzZBbVRJcWgta09zUkxSclR1bGRQcXpDX0RueTNuOGxvTWZVWFdqcERtSUpSUEJERkE3TlR3ZGdhMUxYTHNwdzluSTg1aWZ2U2tYbzBHdmFn?oc=5",
       "ai": "fallback"
+    },
+    {
+      "id": "cb5bb5541518d62b",
+      "title_pl": "Akcje Anthropic spadają o 4,2% podczas pierwszej sesji w indeksie Nasdaq-100",
+      "title_original": "Anthropic Shares Fall 4.2% in First Nasdaq-100 Session After Steeper Midday Drop",
+      "summary_pl": "Nowy składnik indeksu znajduje się pod presją ogólnego pogorszenia rynkowego sentymentu.",
+      "category": "RYNEK",
+      "impact": 4,
+      "direction": "SPADKOWY",
+      "sentiment_pl": "NIEKORZYSTNA",
+      "published_at": "2026-12-28T07:42+01:00",
+      "datetime_pl": "28.12.2026 07:42",
+      "source": "Google News Nasdaq / immigration-analytics.com",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQ0tPdDJ3RXVkaVdULTU2X3BmVU9RRnBaYzVSLXJIRXoxYU1zdXdzZ2t5SG44X1lzSHBtWmlBa0pHeEdkemVhV3prQ203dF9ibl9fRm9YZkdlQXdNendPa3YwNVdYdjNCLVByUHROUUg0Q3RCMkRJWU5hN1dTOGVBTlc1d2lyVnhfaXNfVDBUd1lZQ1hTdFE?oc=5",
+      "ai": "gemini"
     },
     {
       "id": "2561062c2a245554",
@@ -576,6 +651,21 @@
       "ai": "gemini"
     },
     {
+      "id": "cc57ac23e589bc7f",
+      "title_pl": "Akcje Nvidii (NVDA) rosną o 0,7% do 141,83 USD (24 grudnia)",
+      "title_original": "Nvidia Stock (NVDA) Rises 0.7% to $141.83 (Dec 24)",
+      "summary_pl": "Informacja makroekonomiczna (Google News Big Tech / Gotrade), która może wpłynąć na nastroje na Nasdaq 100.",
+      "category": "MAKRO",
+      "impact": 4,
+      "direction": "WZROSTOWY",
+      "sentiment_pl": "KORZYSTNA",
+      "published_at": "2026-12-28T06:35+01:00",
+      "datetime_pl": "28.12.2026 06:35",
+      "source": "Google News Big Tech / Gotrade",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbFVranNwbzZNYTNzUXRKZVhhcmpyaG55ZFNIRkFxYkdJUGlvMWh6YWRRYUVaVnFKb0J1NkxDX1ZMX2dSRVh1LU9fa0dEb3Z5NDROOGhCZjFfbFlsWk1LdU11UjVaZDVURFQ1RWtIUG1YMU1WREFhY3ozSVdfaTBpaA?oc=5",
+      "ai": "fallback"
+    },
+    {
       "id": "71cca1b352ae7144",
       "title_pl": "Giełdy w Azji spadają w obliczu zbliżającego się ograniczenia eksportu chipów z USA",
       "title_original": "Asian Stocks Fall as U.S. Chip-Export Curbs Loom",
@@ -589,6 +679,21 @@
       "source": "Google News Nasdaq / WSJ",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYlY2RFI5TlFhM1BOZXhOWmtKM1pQRU1mVnNhd0d2WnFyekozVm1GT1B6eC04c0E0TGJfX0FCYWpjekRza2locms0enpuUHlfMW5qNWMtSnRoWGNBQkxmSTFRVEs2NGZWRXF3d1R2VE1tN1k2Vk5yb1VEY2J3QW44cWZGQzRySzVoaTdnOXkwTEpJYzAwZndELVhlRWttcm9JYm5PaHpfUmJxZ2VMOEV1UHlB?oc=5",
       "ai": "fallback"
+    },
+    {
+      "id": "a38285b036af150a",
+      "title_pl": "Spółki surowcowe i metali ziem rzadkich zyskują po decyzji Trumpa ws. Chin",
+      "title_original": "USAR, MP, UUUU Stocks Jump Overnight After Trump’s China Chip Move: Retail Traders Speculate Nvidia, Micron, Sandisk, Broadcom Could Back US Suppliers",
+      "summary_pl": "Inwestorzy szukają alternatyw wśród krajowych dostawców surowców krytycznych.",
+      "category": "RYNEK",
+      "impact": 4,
+      "direction": "WZROSTOWY",
+      "sentiment_pl": "KORZYSTNA",
+      "published_at": "2026-12-28T06:02+01:00",
+      "datetime_pl": "28.12.2026 06:02",
+      "source": "Yahoo Finance NVDA",
+      "url": "https://stocktwits.com/news-articles/markets/equity/usar-mp-uuuu-stocks-nvidia-micron-sandisk-broadcom-retail-trump-china-export-bill/cNdM9EuRaB6?.tsrc=rss",
+      "ai": "gemini"
     },
     {
       "id": "3dcce293978f6fb8",
@@ -651,6 +756,21 @@
       "ai": "fallback"
     },
     {
+      "id": "74d34982a45fb6d4",
+      "title_pl": "Megaspeed naliczony w Singapurze: chipy Nvidia, kontrola eksportu i dochodzenie w USA",
+      "title_original": "Megaspeed charged in Singapore: Nvidia chips, export controls and US probe",
+      "summary_pl": "Wiadomość rynkowa (Google News Big Tech / Israel Hayom) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "category": "RYNEK",
+      "impact": 4,
+      "direction": "NEUTRALNY",
+      "sentiment_pl": "NEUTRALNA",
+      "published_at": "2026-12-28T04:46+01:00",
+      "datetime_pl": "28.12.2026 04:46",
+      "source": "Google News Big Tech / Israel Hayom",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONW85VS1OWmZEblZIYjE5emlPalVXU29NU3EwMVRscFVHdHluU3Z0WnZBdTJCZllfRUNHZ2k5TVlsX2RCcUVWbFNrRmdtM01lS0tYMmZGSkJ5Y0xrckV5WW55LUlxeDAtQzRRNy1yTktIbEJwUmtBaG1TUEI4WXNBbU9Nb2NOc190TkUxWkF3?oc=5",
+      "ai": "fallback"
+    },
+    {
       "id": "f77d73eccf5a5a4a",
       "title_pl": "Spadek cen akcji w Azji w związku z amerykańską ustawą ograniczającą dostęp Chin do chipów AI",
       "title_original": "Asia stocks fall on U.S. bill targeting China’s access to AI chips",
@@ -667,10 +787,10 @@
     },
     {
       "id": "c0262849a9f30da6",
-      "title_pl": "Kontrakty na Nasdaq spadają po decyzji Trumpa ws. kontroli eksportu chipów",
+      "title_pl": "Trump pozwala na wejście w życie ostrzeższych kontroli eksportu chipów bez swojego podpisu",
       "title_original": "Dow, S&P 500, Nasdaq Futures Slip Overnight After Trump Lets Tighter Chip Export Controls Move Forward Without His Signature — INTC, USAR, ANT, IREN Stocks In Focus",
-      "summary_pl": "Zaostrzenie restrykcji eksportowych uderza w wyceny spółek półprzewodnikowych i ciąży całemu indeksowi US100.",
-      "category": "RYNEK",
+      "summary_pl": "Nowe przepisy uderzają w globalny łańcuch dostaw zaawansowanych technologii.",
+      "category": "MAKRO",
       "impact": 4,
       "direction": "SPADKOWY",
       "sentiment_pl": "NIEKORZYSTNA",
@@ -679,6 +799,21 @@
       "source": "Google News Nasdaq / TradingView",
       "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxQZzFMSWpURXUyMnlHUG1tOHhSQnhpWG9LRU1feHVqMVpLcURkTjZ3UmpSWng3ZURFOGVrWEd5N1RUaXRRTVlYZmhfcXoxa1d3bkJDTDBDbk1TSEhTMGx5bWFzYkcwR3F4M2xsRnZmYzNqZmJVTlN1bm5kcm04LUZleXRMWWlsQUlJMHV2UzNnbktYR285ZFVER0M3UTFNaXNCVXZUMkNMV096ZmpPaWw3R1pTN1locFZPb0JSQjBVcDg2azJlRnBmSEVUalJqZGhQMWxVeG5TOFR4ZkxRWVpueDBQN3JMTXZVd2h3akZRMHVfSkJ2UE4wcXJvLXN5OGotUkRrS0c1UDJfVWRMcGxUdFpRa1RROVN3UWJ6REpxYWF4dXliWERVc3ZESXZDNk9Ibndfc016X284VlZJeGMw?oc=5",
       "ai": "gemini"
+    },
+    {
+      "id": "0c9be86401279bc6",
+      "title_pl": "ETF o tej samej wadze mógłby zabezpieczyć ryzyko mega-kapitalizacji podczas inwestowania w indeks S&P 500 (GSPC). Oto haczyk.",
+      "title_original": "An Equal-Weight ETF Could Hedge Mega-Cap Risk When Investing in the S&P 500 Index (GSPC). Here's the Catch.",
+      "summary_pl": "Wiadomość rynkowa (Google News Nasdaq / Nasdaq) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "category": "RYNEK",
+      "impact": 4,
+      "direction": "NEUTRALNY",
+      "sentiment_pl": "NEUTRALNA",
+      "published_at": "2026-12-28T04:14+01:00",
+      "datetime_pl": "28.12.2026 04:14",
+      "source": "Google News Nasdaq / Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVFJacVQtdkpXRTVMRS1TajJlVnpKbElob010ZjZHRVBqcmlYVmg1Slc1YkpTWWpzYjZsejUweTNDWXFsMmYxTU04Wlo4X0JhRWhBMEgxbFhUZWxxZHpLcXl0WHZZRDgxb21WZjUzRlNORTlVNWlQYVRqazZYZzhjM1dYd2piX0ZqV0tJckhoYURjWTQxVXVuQWZTQUhuVjdkbzVuOGswNXRCRnpsRFd4cld0Vjd6UjVscmZJ?oc=5",
+      "ai": "fallback"
     },
     {
       "id": "e6619a528ff1f3ea",
@@ -1287,6 +1422,21 @@
       "summary_pl": "Istotna wiadomość rynkowa (Google News Fed) – warto obserwować reakcję US100.",
       "category": "WAŻNE",
       "impact": 5,
+      "direction": "NEUTRALNY",
+      "sentiment_pl": "NEUTRALNA",
+      "published_at": "2026-12-27T20:00+01:00",
+      "datetime_pl": "27.12.2026 20:00",
+      "source": "Google News Fed",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYXJ1UEhkX2dVd3cweEtEWDNwd2pwUXVfWkpSNHhrWkRxclQ0U2ZBeFRPZFBjMkJObkMya0hONTJGQXRiUDdxMG12TjY2bmY3UDVlRmxYYWdoZHI5VmRFdFhNNzlOMVBsQnR1N19haEdKRUhDeFRGeGlraFZ5MHlwbEhlVllHUGprMHctZzJpN3pzTTZuRWxOTFIyMnMxUnFBRHZ3TlR6azFteVRxVVYwd0RhMA?oc=5",
+      "ai": "fallback"
+    },
+    {
+      "id": "1c9c8b8de199bc6f",
+      "title_pl": "Problemy z inflacją i stopami procentowymi „wygenerowane przez sztuczną inteligencję” uderzą w naszą gospodarkę w 2026 r. Nowości i nagłówki ABC – Australian Broadcasting Corporation",
+      "title_original": "'AI generated' inflation and interest rate problems hit our 2026 economy - ABC News & Headlines – Australian Broadcasting Corporation",
+      "summary_pl": "Informacja makroekonomiczna (Google News Fed), która może wpłynąć na nastroje na Nasdaq 100.",
+      "category": "MAKRO",
+      "impact": 3,
       "direction": "NEUTRALNY",
       "sentiment_pl": "NEUTRALNA",
       "published_at": "2026-12-27T20:00+01:00",
@@ -2544,9 +2694,9 @@
     {
       "date": "2026-12-28",
       "date_pl": "poniedziałek, 28.12.2026",
-      "headline_pl": "Spadki na giełdach po amerykańskim ataku na Kubę oraz restrykcjach dotyczących chipów",
+      "headline_pl": "Spadek kontraktów na Nasdaq 100 po amerykańskim uderzeniu na Kubę i nowych restrykcjach na chipy",
       "headline_source": "gemini",
-      "items_sig": "1e0f629db585",
+      "items_sig": "94374dc5cb56",
       "items": [
         {
           "id": "0eae436ba1bb9639",
@@ -2562,6 +2712,36 @@
           "source": "Google News Geopolitics / TipRanks",
           "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOY3ZZT2JZMjliRlpMUFMzem55RDR6ZG1hUTdxWWs0N0N1Q0VJOWN1ejgzSUNubFlQeGpRdDV2NTMwaDd0eGVfbFJnYzRSd2lERmVKbE5GZDZRZkxndURTVXRBdW1NUE10dERUWE5pdGpZSWZXdlptMFNFMFRyX3A0QWtUWVZoUFE0aC1ka0Z4OHZHVlpFeWlrMkxXb2NWaGJCZmpYQlJ5S2phLVAxV1VOOVZrQXJEa1MtYk1nZnJMLVdVVVgtMEJFY0xST3Q1Q0JfOW9BQUZVUQ?oc=5",
           "ai": "fallback"
+        },
+        {
+          "id": "6998546c2d9fee54",
+          "title_pl": "Kontrakty na amerykańskie indeksy spadają po ataku USA na Kubę i nowych restrykcjach na chipy",
+          "title_original": "Stock Market Today: Dow, S&P 500, Nasdaq Futures Fall as US Strikes Cuba and Trump Lets China Chip Curbs Become Law",
+          "summary_pl": "Geopolityczne napięcia i restrykcje uderzają w nastroje inwestorów na rynkach amerykańskich.",
+          "category": "WAŻNE",
+          "impact": 5,
+          "direction": "SPADKOWY",
+          "sentiment_pl": "NIEKORZYSTNA",
+          "published_at": "2026-12-28T11:39+01:00",
+          "datetime_pl": "28.12.2026 11:39",
+          "source": "Google News Nasdaq / CoinCodex",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQTU5LTi1VbDUwSHNoejFkb1pfSi1ZRnp1Q0wzWGs4TVJUSTNqZ0pCSml0Nnp0ZHNSU2stczdZREpTTGhEWlRMSEQwcENwNllrZS1KR1oydGxkRWp2bUE0SWV6V1FtMjVUbGI0NGtiVTdIUWQ1VzRIX2RnNmlOS0RwcnlfcDFXWHdSOUNmN3BTczB0RHdMLXhUVWZIVXBtWk5VUUVPdHJ3bTNWU0tLd0pNSDdjSmt0V3BtVTZLVXVocVVuM0ZVU0tYVFg0ZEo3LTRHQk1vZVMtVFhjbUFzc0tJd0JR?oc=5",
+          "ai": "gemini"
+        },
+        {
+          "id": "273ff7212d6e4459",
+          "title_pl": "Trump przepuszcza ustawę o chipach i ostrzega przed chińskim rozwojem technologiem",
+          "title_original": "Trump Lets the Chip Bill Pass, Warns China Will “Greatly Accelerate Their Chipmaking.” Nvidia’s China Sales Aren’t Coming Back",
+          "summary_pl": "Trwale zmienia perspektywy sprzedaży kluczowych amerykańskich gigantów półprzewodnikowych w Chinach.",
+          "category": "MAKRO",
+          "impact": 4,
+          "direction": "SPADKOWY",
+          "sentiment_pl": "NIEKORZYSTNA",
+          "published_at": "2026-12-28T11:33+01:00",
+          "datetime_pl": "28.12.2026 11:33",
+          "source": "Yahoo Finance NVDA",
+          "url": "https://www.tikr.com/blog/trump-lets-the-chip-bill-pass-warns-china-will-greatly-accelerate-their-chipmaking-nvidias-china-sales-arent-coming-back?ref=yahoofinance&tlnk=yf-261228-pq7pxh3x&.tsrc=rss",
+          "ai": "gemini"
         },
         {
           "id": "5e2fce5a6615cb73",
@@ -2609,6 +2789,21 @@
           "ai": "fallback"
         },
         {
+          "id": "f8435845748a024f",
+          "title_pl": "Inwestorzy giełdowi właśnie otrzymali ostrzeżenie o wartości 130 miliardów dolarów dotyczące gospodarki prezydenta Trumpa",
+          "title_original": "Stock Market Investors Just Got a $130 Billion Warning About President Trump's Economy",
+          "summary_pl": "Informacja makroekonomiczna (Google News Nasdaq / Nasdaq), która może wpłynąć na nastroje na Nasdaq 100.",
+          "category": "MAKRO",
+          "impact": 3,
+          "direction": "NEUTRALNY",
+          "sentiment_pl": "NEUTRALNA",
+          "published_at": "2026-12-28T11:08+01:00",
+          "datetime_pl": "28.12.2026 11:08",
+          "source": "Google News Nasdaq / Nasdaq",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeEdpYUZVdVh6U256MGVCeEdSMENxdFE5V2xhamtpeXNDeGdYalpqQUZ5ejdodmUwRmVDSzN6LWswZ2lXZkRWNDVmTWJzMGh0Rm1XTGY0bnpRNkdqc2pZSFpnVXpvZjRXelIwZXNWbmpXWnFWX2NrN25HQlZMbkgxaVdBQ0pOVGluLTRJWmRvZVhYLWNJVy1Uenh1MVoyeTBfQks4dE9rNFVLV1RXU1B6MGFNUEM?oc=5",
+          "ai": "fallback"
+        },
+        {
           "id": "d3acafeb0044a9a6",
           "title_pl": "Giełdy tracą z powodu obaw o chipy; Atak USA na Kubę podnosi dolara",
           "title_original": "Stocks falter on chip worries; US attack on Cuba lifts dollar",
@@ -2640,9 +2835,9 @@
         },
         {
           "id": "b06a190957904259",
-          "title_pl": "Wyprzedaż chipów: Nvidia, AMD i Micron tracą do 5% po wejściu w życie restrykcji Trumpa",
+          "title_pl": "Spadek akcji spółek technologicznych: Nvidia, AMD i Micron tracą przed sesją",
           "title_original": "Chips Crash Pre-Market: Nvidia, AMD, Micron Slide Up To 5% As Trump Lets China Chip Curbs Become Law",
-          "summary_pl": "Ograniczenia eksportu zaawansowanych chipów do Chin uderzają w wyceny spółek technologicznych.",
+          "summary_pl": "Zaostrzenie przepisów eksportowych wywołuje presję sprzedażową na sektory półprzewodników.",
           "category": "WAŻNE",
           "impact": 5,
           "direction": "SPADKOWY",
@@ -2869,7 +3064,7 @@
           "title_original": "US: S&P 500 E-mini futures fall 0.5%, Nasdaq 100 futures drop 1.1% and Dow futures lose 0.2%",
           "summary_pl": "Wiadomość rynkowa (Google News Nasdaq / marketscreener.com) dotycząca spółek lub nastrojów na giełdzie USA.",
           "category": "RYNEK",
-          "impact": 3,
+          "impact": 4,
           "direction": "SPADKOWY",
           "sentiment_pl": "NIEKORZYSTNA",
           "published_at": "2026-12-28T09:37+01:00",
@@ -2891,6 +3086,21 @@
           "datetime_pl": "28.12.2026 09:34",
           "source": "Google News Big Tech / LBC",
           "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBRRXpEaU9PNTlIU3NpR21hWjJ0Z1VtSTI5WGZFLXhTa2xZcTFORThmc3gtOV9Yd3JsRF9kSGxHakx3NXg1Uk9mV3VEdWtINkEtYlpBS0RzTDYxTERiWHUyLWFsZGpWZFlNd3A4LU5TV3JxUFNuREpnX09pckg3Zw?oc=5",
+          "ai": "fallback"
+        },
+        {
+          "id": "4c351a1185e155dd",
+          "title_pl": "ASML i STMicro spadają o 2% na europejskim otwarciu, podczas gdy kontrakty terminowe Nasdaq spadają o 1,2%",
+          "title_original": "ASML and STMicro fall 2% at Europe's open as Nasdaq futures slide 1.2%",
+          "summary_pl": "Wiadomość rynkowa (Google News Geopolitics / MLQ.ai) dotycząca spółek lub nastrojów na giełdzie USA.",
+          "category": "RYNEK",
+          "impact": 4,
+          "direction": "SPADKOWY",
+          "sentiment_pl": "NIEKORZYSTNA",
+          "published_at": "2026-12-28T09:28+01:00",
+          "datetime_pl": "28.12.2026 09:28",
+          "source": "Google News Geopolitics / MLQ.ai",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbU1iS3dYQnQ4ZGJHWDBOOVRvcFhEbGc0WjlfSnZVckgyZ3FvUHZLMV9kenNxZFJUbEJKYnAtQkxVUlpWdmFVVEJIY1VWSXd4eWtnMEcyTVE3UVFveUNQbUJwV1Z4eGZwbDEyejdlX1dTZFV5UjVGTnUzZDhCZm8yZ0dNUnVGc0h4QjNiekRhNjI?oc=5",
           "ai": "fallback"
         },
         {
@@ -3000,11 +3210,11 @@
         },
         {
           "id": "58a971a055b73eca",
-          "title_pl": "Akcje Nvidii i ustawa o eksporcie chipów, której Trump nie podpisze",
+          "title_pl": "Trump nie podpisze ustawy dotyczącej akcji Nvidii i eksportu chipów",
           "title_original": "Nvidia Stock and the Chip Export Bill Trump Won’t Sign",
           "summary_pl": "Wiadomość rynkowa (Google News Big Tech / FinanceFeeds) dotycząca spółek lub nastrojów na giełdzie USA.",
           "category": "RYNEK",
-          "impact": 3,
+          "impact": 4,
           "direction": "NEUTRALNY",
           "sentiment_pl": "NEUTRALNA",
           "published_at": "2026-12-28T07:57+01:00",
@@ -3027,6 +3237,21 @@
           "source": "Google News Nasdaq / Nasdaq",
           "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE91aGUtb1RNQ1ZNd1U5YXdfUFNETGVUdzZBbVRJcWgta09zUkxSclR1bGRQcXpDX0RueTNuOGxvTWZVWFdqcERtSUpSUEJERkE3TlR3ZGdhMUxYTHNwdzluSTg1aWZ2U2tYbzBHdmFn?oc=5",
           "ai": "fallback"
+        },
+        {
+          "id": "cb5bb5541518d62b",
+          "title_pl": "Akcje Anthropic spadają o 4,2% podczas pierwszej sesji w indeksie Nasdaq-100",
+          "title_original": "Anthropic Shares Fall 4.2% in First Nasdaq-100 Session After Steeper Midday Drop",
+          "summary_pl": "Nowy składnik indeksu znajduje się pod presją ogólnego pogorszenia rynkowego sentymentu.",
+          "category": "RYNEK",
+          "impact": 4,
+          "direction": "SPADKOWY",
+          "sentiment_pl": "NIEKORZYSTNA",
+          "published_at": "2026-12-28T07:42+01:00",
+          "datetime_pl": "28.12.2026 07:42",
+          "source": "Google News Nasdaq / immigration-analytics.com",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQ0tPdDJ3RXVkaVdULTU2X3BmVU9RRnBaYzVSLXJIRXoxYU1zdXdzZ2t5SG44X1lzSHBtWmlBa0pHeEdkemVhV3prQ203dF9ibl9fRm9YZkdlQXdNendPa3YwNVdYdjNCLVByUHROUUg0Q3RCMkRJWU5hN1dTOGVBTlc1d2lyVnhfaXNfVDBUd1lZQ1hTdFE?oc=5",
+          "ai": "gemini"
         },
         {
           "id": "2561062c2a245554",
@@ -3119,6 +3344,21 @@
           "ai": "gemini"
         },
         {
+          "id": "cc57ac23e589bc7f",
+          "title_pl": "Akcje Nvidii (NVDA) rosną o 0,7% do 141,83 USD (24 grudnia)",
+          "title_original": "Nvidia Stock (NVDA) Rises 0.7% to $141.83 (Dec 24)",
+          "summary_pl": "Informacja makroekonomiczna (Google News Big Tech / Gotrade), która może wpłynąć na nastroje na Nasdaq 100.",
+          "category": "MAKRO",
+          "impact": 4,
+          "direction": "WZROSTOWY",
+          "sentiment_pl": "KORZYSTNA",
+          "published_at": "2026-12-28T06:35+01:00",
+          "datetime_pl": "28.12.2026 06:35",
+          "source": "Google News Big Tech / Gotrade",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbFVranNwbzZNYTNzUXRKZVhhcmpyaG55ZFNIRkFxYkdJUGlvMWh6YWRRYUVaVnFKb0J1NkxDX1ZMX2dSRVh1LU9fa0dEb3Z5NDROOGhCZjFfbFlsWk1LdU11UjVaZDVURFQ1RWtIUG1YMU1WREFhY3ozSVdfaTBpaA?oc=5",
+          "ai": "fallback"
+        },
+        {
           "id": "71cca1b352ae7144",
           "title_pl": "Giełdy w Azji spadają w obliczu zbliżającego się ograniczenia eksportu chipów z USA",
           "title_original": "Asian Stocks Fall as U.S. Chip-Export Curbs Loom",
@@ -3132,6 +3372,21 @@
           "source": "Google News Nasdaq / WSJ",
           "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYlY2RFI5TlFhM1BOZXhOWmtKM1pQRU1mVnNhd0d2WnFyekozVm1GT1B6eC04c0E0TGJfX0FCYWpjekRza2locms0enpuUHlfMW5qNWMtSnRoWGNBQkxmSTFRVEs2NGZWRXF3d1R2VE1tN1k2Vk5yb1VEY2J3QW44cWZGQzRySzVoaTdnOXkwTEpJYzAwZndELVhlRWttcm9JYm5PaHpfUmJxZ2VMOEV1UHlB?oc=5",
           "ai": "fallback"
+        },
+        {
+          "id": "a38285b036af150a",
+          "title_pl": "Spółki surowcowe i metali ziem rzadkich zyskują po decyzji Trumpa ws. Chin",
+          "title_original": "USAR, MP, UUUU Stocks Jump Overnight After Trump’s China Chip Move: Retail Traders Speculate Nvidia, Micron, Sandisk, Broadcom Could Back US Suppliers",
+          "summary_pl": "Inwestorzy szukają alternatyw wśród krajowych dostawców surowców krytycznych.",
+          "category": "RYNEK",
+          "impact": 4,
+          "direction": "WZROSTOWY",
+          "sentiment_pl": "KORZYSTNA",
+          "published_at": "2026-12-28T06:02+01:00",
+          "datetime_pl": "28.12.2026 06:02",
+          "source": "Yahoo Finance NVDA",
+          "url": "https://stocktwits.com/news-articles/markets/equity/usar-mp-uuuu-stocks-nvidia-micron-sandisk-broadcom-retail-trump-china-export-bill/cNdM9EuRaB6?.tsrc=rss",
+          "ai": "gemini"
         },
         {
           "id": "3dcce293978f6fb8",
@@ -3194,6 +3449,21 @@
           "ai": "fallback"
         },
         {
+          "id": "74d34982a45fb6d4",
+          "title_pl": "Megaspeed naliczony w Singapurze: chipy Nvidia, kontrola eksportu i dochodzenie w USA",
+          "title_original": "Megaspeed charged in Singapore: Nvidia chips, export controls and US probe",
+          "summary_pl": "Wiadomość rynkowa (Google News Big Tech / Israel Hayom) dotycząca spółek lub nastrojów na giełdzie USA.",
+          "category": "RYNEK",
+          "impact": 4,
+          "direction": "NEUTRALNY",
+          "sentiment_pl": "NEUTRALNA",
+          "published_at": "2026-12-28T04:46+01:00",
+          "datetime_pl": "28.12.2026 04:46",
+          "source": "Google News Big Tech / Israel Hayom",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONW85VS1OWmZEblZIYjE5emlPalVXU29NU3EwMVRscFVHdHluU3Z0WnZBdTJCZllfRUNHZ2k5TVlsX2RCcUVWbFNrRmdtM01lS0tYMmZGSkJ5Y0xrckV5WW55LUlxeDAtQzRRNy1yTktIbEJwUmtBaG1TUEI4WXNBbU9Nb2NOc190TkUxWkF3?oc=5",
+          "ai": "fallback"
+        },
+        {
           "id": "f77d73eccf5a5a4a",
           "title_pl": "Spadek cen akcji w Azji w związku z amerykańską ustawą ograniczającą dostęp Chin do chipów AI",
           "title_original": "Asia stocks fall on U.S. bill targeting China’s access to AI chips",
@@ -3210,10 +3480,10 @@
         },
         {
           "id": "c0262849a9f30da6",
-          "title_pl": "Kontrakty na Nasdaq spadają po decyzji Trumpa ws. kontroli eksportu chipów",
+          "title_pl": "Trump pozwala na wejście w życie ostrzeższych kontroli eksportu chipów bez swojego podpisu",
           "title_original": "Dow, S&P 500, Nasdaq Futures Slip Overnight After Trump Lets Tighter Chip Export Controls Move Forward Without His Signature — INTC, USAR, ANT, IREN Stocks In Focus",
-          "summary_pl": "Zaostrzenie restrykcji eksportowych uderza w wyceny spółek półprzewodnikowych i ciąży całemu indeksowi US100.",
-          "category": "RYNEK",
+          "summary_pl": "Nowe przepisy uderzają w globalny łańcuch dostaw zaawansowanych technologii.",
+          "category": "MAKRO",
           "impact": 4,
           "direction": "SPADKOWY",
           "sentiment_pl": "NIEKORZYSTNA",
@@ -3222,6 +3492,21 @@
           "source": "Google News Nasdaq / TradingView",
           "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxQZzFMSWpURXUyMnlHUG1tOHhSQnhpWG9LRU1feHVqMVpLcURkTjZ3UmpSWng3ZURFOGVrWEd5N1RUaXRRTVlYZmhfcXoxa1d3bkJDTDBDbk1TSEhTMGx5bWFzYkcwR3F4M2xsRnZmYzNqZmJVTlN1bm5kcm04LUZleXRMWWlsQUlJMHV2UzNnbktYR285ZFVER0M3UTFNaXNCVXZUMkNMV096ZmpPaWw3R1pTN1locFZPb0JSQjBVcDg2azJlRnBmSEVUalJqZGhQMWxVeG5TOFR4ZkxRWVpueDBQN3JMTXZVd2h3akZRMHVfSkJ2UE4wcXJvLXN5OGotUkRrS0c1UDJfVWRMcGxUdFpRa1RROVN3UWJ6REpxYWF4dXliWERVc3ZESXZDNk9Ibndfc016X284VlZJeGMw?oc=5",
           "ai": "gemini"
+        },
+        {
+          "id": "0c9be86401279bc6",
+          "title_pl": "ETF o tej samej wadze mógłby zabezpieczyć ryzyko mega-kapitalizacji podczas inwestowania w indeks S&P 500 (GSPC). Oto haczyk.",
+          "title_original": "An Equal-Weight ETF Could Hedge Mega-Cap Risk When Investing in the S&P 500 Index (GSPC). Here's the Catch.",
+          "summary_pl": "Wiadomość rynkowa (Google News Nasdaq / Nasdaq) dotycząca spółek lub nastrojów na giełdzie USA.",
+          "category": "RYNEK",
+          "impact": 4,
+          "direction": "NEUTRALNY",
+          "sentiment_pl": "NEUTRALNA",
+          "published_at": "2026-12-28T04:14+01:00",
+          "datetime_pl": "28.12.2026 04:14",
+          "source": "Google News Nasdaq / Nasdaq",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVFJacVQtdkpXRTVMRS1TajJlVnpKbElob010ZjZHRVBqcmlYVmg1Slc1YkpTWWpzYjZsejUweTNDWXFsMmYxTU04Wlo4X0JhRWhBMEgxbFhUZWxxZHpLcXl0WHZZRDgxb21WZjUzRlNORTlVNWlQYVRqazZYZzhjM1dYd2piX0ZqV0tJckhoYURjWTQxVXVuQWZTQUhuVjdkbzVuOGswNXRCRnpsRFd4cld0Vjd6UjVscmZJ?oc=5",
+          "ai": "fallback"
         },
         {
           "id": "e6619a528ff1f3ea",
@@ -3573,9 +3858,9 @@
     {
       "date": "2026-12-27",
       "date_pl": "niedziela, 27.12.2026",
-      "headline_pl": "Inwestorzy czekają na protokół Fedu, a Nvidia i rynki reagują na restrykcje wokół chipów AI",
+      "headline_pl": "Trump krytykuje Rezerwę Federalną, a rynki czekają na protokół Fedu i śledzą doniesienia o chipach",
       "headline_source": "gemini",
-      "items_sig": "28d0c5743571",
+      "items_sig": "3a36018caaae",
       "items": [
         {
           "id": "024481fdc4396f31",
@@ -3839,6 +4124,21 @@
           "summary_pl": "Istotna wiadomość rynkowa (Google News Fed) – warto obserwować reakcję US100.",
           "category": "WAŻNE",
           "impact": 5,
+          "direction": "NEUTRALNY",
+          "sentiment_pl": "NEUTRALNA",
+          "published_at": "2026-12-27T20:00+01:00",
+          "datetime_pl": "27.12.2026 20:00",
+          "source": "Google News Fed",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOYXJ1UEhkX2dVd3cweEtEWDNwd2pwUXVfWkpSNHhrWkRxclQ0U2ZBeFRPZFBjMkJObkMya0hONTJGQXRiUDdxMG12TjY2bmY3UDVlRmxYYWdoZHI5VmRFdFhNNzlOMVBsQnR1N19haEdKRUhDeFRGeGlraFZ5MHlwbEhlVllHUGprMHctZzJpN3pzTTZuRWxOTFIyMnMxUnFBRHZ3TlR6azFteVRxVVYwd0RhMA?oc=5",
+          "ai": "fallback"
+        },
+        {
+          "id": "1c9c8b8de199bc6f",
+          "title_pl": "Problemy z inflacją i stopami procentowymi „wygenerowane przez sztuczną inteligencję” uderzą w naszą gospodarkę w 2026 r. Nowości i nagłówki ABC – Australian Broadcasting Corporation",
+          "title_original": "'AI generated' inflation and interest rate problems hit our 2026 economy - ABC News & Headlines – Australian Broadcasting Corporation",
+          "summary_pl": "Informacja makroekonomiczna (Google News Fed), która może wpłynąć na nastroje na Nasdaq 100.",
+          "category": "MAKRO",
+          "impact": 3,
           "direction": "NEUTRALNY",
           "sentiment_pl": "NEUTRALNA",
           "published_at": "2026-12-27T20:00+01:00",
