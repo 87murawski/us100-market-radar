@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-28T23:35:53+01:00",
-  "updated_time_pl": "23:35",
-  "updated_label": "Aktualizacja: 23:35 (czas PL)",
+  "updated_at": "2026-12-28T23:36:56+01:00",
+  "updated_time_pl": "23:36",
+  "updated_label": "Aktualizacja: 23:36 (czas PL)",
   "market": {
     "symbol": "^NDX",
     "label": "US100 (^NDX · zamknięcie sesji 22:00 · nie XTB)",
@@ -41,7 +41,7 @@
     "ema50": 677.27,
     "rsi14": 60.6,
     "atr14": 0.74,
-    "ema_gap_atr": 1.084,
+    "ema_gap_atr": 1.085,
     "ema20_slope_1h": 0.37,
     "close_15m": 678.75,
     "strength": 88,
@@ -182,6 +182,36 @@
       "sentiment_pl": "NEUTRALNA"
     },
     {
+      "id": "ae31db794d936b9e",
+      "source": "FinancialJuice",
+      "url": "https://www.financialjuice.com/News/9909450/Trump-ends-news-conference-on-Cuba.aspx?xy=rss",
+      "title_original": "Trump ends news conference on Cuba",
+      "published_at": "2026-12-28T16:40+01:00",
+      "time_pl": "16:40",
+      "title_pl": "Trump zakończył konferencję prasową dotyczącą sytuacji w sprawie Kuby",
+      "summary_pl": "Koniec wystąpienia zmniejsza bieżącą niepewność geopolityczną.",
+      "category": "RYNEK",
+      "impact": 3,
+      "direction": "NEUTRALNY",
+      "ai": "gemini",
+      "sentiment_pl": "NEUTRALNA"
+    },
+    {
+      "id": "8f3a92a2a58a13f8",
+      "source": "FinancialJuice",
+      "url": "https://www.financialjuice.com/News/9909436/Dallas-Fed-Mfg-Bus-Index-Actual--19-Forecast-5-Previous-680.aspx?xy=rss",
+      "title_original": "Dallas Fed Mfg. Bus. Index Actual -1.9 (Forecast 5, Previous 6.80)",
+      "published_at": "2026-12-28T16:31+01:00",
+      "time_pl": "16:31",
+      "title_pl": "Indeks aktywności biznesowej Dallas Fed -1,9",
+      "summary_pl": "Indeks aktywności biznesowej Dallas Fed -1,9",
+      "category": "MAKRO",
+      "impact": 3,
+      "direction": "NEUTRALNY",
+      "ai": "gemini",
+      "sentiment_pl": "NEUTRALNA"
+    },
+    {
       "id": "e28bfdfc7f852a6b",
       "source": "FinancialJuice",
       "url": "https://www.financialjuice.com/News/9909321/Trump-Some-Congress-leaders-were-contacted-before-strikes---NBC.aspx?xy=rss",
@@ -212,36 +242,6 @@
       "ai": "fallback",
       "translated_by": "mt",
       "sentiment_pl": "KORZYSTNA"
-    },
-    {
-      "id": "ae31db794d936b9e",
-      "source": "FinancialJuice",
-      "url": "https://www.financialjuice.com/News/9909450/Trump-ends-news-conference-on-Cuba.aspx?xy=rss",
-      "title_original": "Trump ends news conference on Cuba",
-      "published_at": "2026-12-28T16:40+01:00",
-      "time_pl": "16:40",
-      "title_pl": "Trump zakończył konferencję prasową dotyczącą sytuacji w sprawie Kuby",
-      "summary_pl": "Koniec wystąpienia zmniejsza bieżącą niepewność geopolityczną.",
-      "category": "RYNEK",
-      "impact": 3,
-      "direction": "NEUTRALNY",
-      "ai": "gemini",
-      "sentiment_pl": "NEUTRALNA"
-    },
-    {
-      "id": "8f3a92a2a58a13f8",
-      "source": "FinancialJuice",
-      "url": "https://www.financialjuice.com/News/9909436/Dallas-Fed-Mfg-Bus-Index-Actual--19-Forecast-5-Previous-680.aspx?xy=rss",
-      "title_original": "Dallas Fed Mfg. Bus. Index Actual -1.9 (Forecast 5, Previous 6.80)",
-      "published_at": "2026-12-28T16:31+01:00",
-      "time_pl": "16:31",
-      "title_pl": "Indeks aktywności biznesowej Dallas Fed -1,9",
-      "summary_pl": "Indeks aktywności biznesowej Dallas Fed -1,9",
-      "category": "MAKRO",
-      "impact": 3,
-      "direction": "NEUTRALNY",
-      "ai": "gemini",
-      "sentiment_pl": "NEUTRALNA"
     }
   ],
   "analysis": {
@@ -250,7 +250,7 @@
   },
   "meta": {
     "ai": "gemini",
-    "ai_note": "gemini-3.5-flash-lite",
+    "ai_note": "bez zmian (analiza AI odświeżana najwyżej co ok. 15 min)",
     "news_count": 12,
     "feeds": [
       "FinancialJuice: 100",
@@ -269,7 +269,7 @@
       "Google News Nasdaq: 100",
       "Google News Fed: 100",
       "Google News Big Tech: 100",
-      "Google News Geopolitics: BLAD HTTPError",
+      "Google News Geopolitics: 100",
       "Federal Reserve: 20"
     ],
     "push_sent": [],
