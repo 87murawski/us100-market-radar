@@ -1717,8 +1717,18 @@ def fix_translation_artifacts(text: str) -> str:
 
 def ensure_history_polish(items: list, api_key: str) -> int:
     """Każda pozycja historii ma mieć polski title_pl (także starsze dni spoza bieżących newsów)."""
+    def fix_strikes():
+        for r in items:
+            orig = r.get("title_original") or ""
+            cur = r.get("title_pl") or ""
+            new_t = fix_military_strike_pl(orig, cur)
+            if new_t != cur:
+                r["title_pl"] = new_t
+
     todo = [r for r in items if history_title_needs_polish(r)]
     if not todo:
+        # wersja 1.6.1: także gdy wszystko jest już po polsku, popraw wojskowe „strike” przetłumaczone jako „strajk”
+        fix_strikes()
         return 0
     done = 0
     if api_key:
@@ -1743,12 +1753,7 @@ def ensure_history_polish(items: list, api_key: str) -> int:
                 r["title_pl"] = pl.strip()[:200]
                 r["translated_by"] = "mt"
                 done += 1
-    for r in items:
-        orig = r.get("title_original") or ""
-        cur = r.get("title_pl") or ""
-        new_t = fix_military_strike_pl(orig, cur)
-        if new_t != cur:
-            r["title_pl"] = new_t
+    fix_strikes()
     left = sum(1 for r in items if history_title_needs_polish(r))
     log(f"Historia: przetłumaczono na polski {done} pozycji, pozostało nieprzetłumaczonych: {left}")
     return done
