@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-28T21:41:04+01:00",
-  "updated_label": "Historia zaktualizowana: 28.12.2026 21:41 (czas PL)",
+  "updated_at": "2026-12-28T21:51:05+01:00",
+  "updated_label": "Historia zaktualizowana: 28.12.2026 21:51 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-28T20:41:04+00:00",
+  "last_headline_ai_at": "2026-12-28T20:51:05+00:00",
   "items": [
     {
       "id": "13e3e4a0fe7c28c9",
@@ -220,9 +220,9 @@
     },
     {
       "id": "8f3a92a2a58a13f8",
-      "title_pl": "Indeks aktywności biznesowej Dallas Fed wyniósł -1.9",
+      "title_pl": "Indeks przemysłowy Dallas Fed spada do -1.9",
       "title_original": "Dallas Fed Mfg. Bus. Index Actual -1.9 (Forecast 5, Previous 6.80)",
-      "summary_pl": "Słabsze dane regionalne z przemysłu lekko obciążają sentyment wokół kondycji gospodarki.",
+      "summary_pl": "Słabsze od prognoz dane makroekonomiczne z sektora przemysłowego sygnalizują spowolnienie gospodarcze.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -3583,9 +3583,9 @@
     {
       "date": "2026-12-28",
       "date_pl": "poniedziałek, 28.12.2026",
-      "headline_pl": "Spadki na Wall Street po ataku USA na Kubę i nowych restrykcjach na chipy",
+      "headline_pl": "Spadki na rynkach w USA po ataku na Kubę i nowych restrykcjach dotyczących chipów",
       "headline_source": "gemini",
-      "items_sig": "34a04dad84b2",
+      "items_sig": "5bd1b5d8c48b",
       "items": [
         {
           "id": "13e3e4a0fe7c28c9",
@@ -3802,9 +3802,9 @@
         },
         {
           "id": "8f3a92a2a58a13f8",
-          "title_pl": "Indeks aktywności biznesowej Dallas Fed wyniósł -1.9",
+          "title_pl": "Indeks przemysłowy Dallas Fed spada do -1.9",
           "title_original": "Dallas Fed Mfg. Bus. Index Actual -1.9 (Forecast 5, Previous 6.80)",
-          "summary_pl": "Słabsze dane regionalne z przemysłu lekko obciążają sentyment wokół kondycji gospodarki.",
+          "summary_pl": "Słabsze od prognoz dane makroekonomiczne z sektora przemysłowego sygnalizują spowolnienie gospodarcze.",
           "category": "MAKRO",
           "impact": 3,
           "direction": "NEUTRALNY",
