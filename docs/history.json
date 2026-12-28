@@ -1,15 +1,15 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-28T22:25:52+01:00",
-  "updated_label": "Historia zaktualizowana: 28.12.2026 22:25 (czas PL)",
+  "updated_at": "2026-12-28T22:31:32+01:00",
+  "updated_label": "Historia zaktualizowana: 28.12.2026 22:31 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-28T21:25:52+00:00",
+  "last_headline_ai_at": "2026-12-28T21:31:32+00:00",
   "items": [
     {
       "id": "fb0e3f5b62e6cf86",
-      "title_pl": "Trump chce niższych stóp procentowych, a Wall Street debatuje nad ścieżką Fed",
+      "title_pl": "Trump chce niższych stóp procentowych, a Wall Street debatuje nad ich ścieżką",
       "title_original": "Trump Wants Lower Interest Rates. Wall Street Is Debating How High They’ll Go.",
-      "summary_pl": "Polityczna presja na bank centralny wprowadza niepewność co do przyszłych decyzji o stopach.",
+      "summary_pl": "Debata wokół polityki monetarnej i stóp Fed wpływa na długoterminowe wyceny akcji.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -37,9 +37,9 @@
     },
     {
       "id": "ab7d20d50ec23f87",
-      "title_pl": "Indeksy Dow, S&P 500 i Nasdaq zakończyły sesję na niższych poziomach, ponieważ ustawa ograniczająca eksport chipów uderzyła w akcje spółek technologicznych",
+      "title_pl": "Nasdaq i S&P 500 tracą przez projekt ustawy ograniczającej eksport chipów",
       "title_original": "Dow, S&P 500 and Nasdaq end lower as bill to curb chip exports hurts tech stocks",
-      "summary_pl": "Wiadomość rynkowa (MarketWatch Bulletins) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "summary_pl": "Restrykcje eksportowe uderzają w sektor technologiczny i spółki półprzewodnikowe.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "SPADKOWY",
@@ -48,7 +48,7 @@
       "datetime_pl": "28.12.2026 22:01",
       "source": "MarketWatch Bulletins",
       "url": "https://www.marketwatch.com/bulletins/redirect/go?g=e6250942-67b5-46e0-963d-f95ea32272fe&mod=mw_rss_bulletins",
-      "ai": "fallback"
+      "ai": "gemini"
     },
     {
       "id": "13e3e4a0fe7c28c9",
@@ -3643,15 +3643,15 @@
     {
       "date": "2026-12-28",
       "date_pl": "poniedziałek, 28.12.2026",
-      "headline_pl": "Spadek amerykańskich giełd po ataku na Kubę oraz ograniczeniach w handlu chipami",
+      "headline_pl": "Spadki na giełdach i wzrost dolara po ataku USA na Kubę oraz nowych restrykcjach dotyczących chipów",
       "headline_source": "gemini",
-      "items_sig": "13bd3bfd8eff",
+      "items_sig": "73dd5ef0519d",
       "items": [
         {
           "id": "fb0e3f5b62e6cf86",
-          "title_pl": "Trump chce niższych stóp procentowych, a Wall Street debatuje nad ścieżką Fed",
+          "title_pl": "Trump chce niższych stóp procentowych, a Wall Street debatuje nad ich ścieżką",
           "title_original": "Trump Wants Lower Interest Rates. Wall Street Is Debating How High They’ll Go.",
-          "summary_pl": "Polityczna presja na bank centralny wprowadza niepewność co do przyszłych decyzji o stopach.",
+          "summary_pl": "Debata wokół polityki monetarnej i stóp Fed wpływa na długoterminowe wyceny akcji.",
           "category": "MAKRO",
           "impact": 3,
           "direction": "SPADKOWY",
@@ -3679,9 +3679,9 @@
         },
         {
           "id": "ab7d20d50ec23f87",
-          "title_pl": "Indeksy Dow, S&P 500 i Nasdaq zakończyły sesję na niższych poziomach, ponieważ ustawa ograniczająca eksport chipów uderzyła w akcje spółek technologicznych",
+          "title_pl": "Nasdaq i S&P 500 tracą przez projekt ustawy ograniczającej eksport chipów",
           "title_original": "Dow, S&P 500 and Nasdaq end lower as bill to curb chip exports hurts tech stocks",
-          "summary_pl": "Wiadomość rynkowa (MarketWatch Bulletins) dotycząca spółek lub nastrojów na giełdzie USA.",
+          "summary_pl": "Restrykcje eksportowe uderzają w sektor technologiczny i spółki półprzewodnikowe.",
           "category": "WAŻNE",
           "impact": 4,
           "direction": "SPADKOWY",
@@ -3690,7 +3690,7 @@
           "datetime_pl": "28.12.2026 22:01",
           "source": "MarketWatch Bulletins",
           "url": "https://www.marketwatch.com/bulletins/redirect/go?g=e6250942-67b5-46e0-963d-f95ea32272fe&mod=mw_rss_bulletins",
-          "ai": "fallback"
+          "ai": "gemini"
         },
         {
           "id": "13e3e4a0fe7c28c9",
