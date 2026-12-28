@@ -16,7 +16,10 @@ import androidx.compose.ui.unit.DpSize
 import androidx.compose.ui.unit.TextUnit
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import androidx.glance.ColorFilter
 import androidx.glance.GlanceId
+import androidx.glance.Image
+import androidx.glance.ImageProvider
 import androidx.glance.GlanceModifier
 import androidx.glance.GlanceTheme
 import androidx.glance.LocalSize
@@ -611,9 +614,59 @@ private fun Cards(data: RadarData, w: Dp, compact: Boolean) {
                 style = TextStyle(color = cp(trendColor(data.trendStatus)), fontSize = trendSize, fontWeight = FontWeight.Bold),
                 maxLines = 1
             )
+            if (CurrentMove.isValid(data.moveNowStatus)) {
+                Spacer(GlanceModifier.height(if (compact) 2.dp else 4.dp))
+                MoveNowBadge(data.moveNowStatus, cardWidth)
+            }
             Text(
                 text = if (compact || cardWidth < 140f) data.trendBasis else data.trendBasis + (if (data.trendDetail.isNotBlank()) " · " + data.trendDetail else ""),
                 style = TextStyle(color = cp(TextMuted), fontSize = 10.sp),
+                maxLines = 1
+            )
+        }
+    }
+}
+
+/** Strzałka bieżącego ruchu z podpisem "teraz" (wektor, nie emoji). Najwyżej 3 dzieci. */
+@Composable
+private fun MoveNowBadge(move: String, cardWidth: Float) {
+    val color = when (move) {
+        CurrentMove.UP -> Green
+        CurrentMove.DOWN -> Red
+        else -> Orange
+    }
+    val icon = when (move) {
+        CurrentMove.UP -> R.drawable.ic_move_up
+        CurrentMove.DOWN -> R.drawable.ic_move_down
+        else -> R.drawable.ic_move_flat
+    }
+    val pill = when (move) {
+        CurrentMove.UP -> R.drawable.move_pill_up
+        CurrentMove.DOWN -> R.drawable.move_pill_down
+        else -> R.drawable.move_pill_flat
+    }
+    val desc = when (move) {
+        CurrentMove.UP -> "Teraz: ruch w górę"
+        CurrentMove.DOWN -> "Teraz: ruch w dół"
+        else -> "Teraz: konsolidacja"
+    }
+    val iconSize = if (cardWidth < 115f) 13.dp else 16.dp
+    Row(
+        modifier = GlanceModifier.background(ImageProvider(pill)).cornerRadius(12.dp)
+            .padding(horizontal = if (cardWidth < 115f) 5.dp else 7.dp, vertical = 2.dp),
+        verticalAlignment = Alignment.CenterVertically
+    ) {
+        Image(
+            provider = ImageProvider(icon),
+            contentDescription = desc,
+            modifier = GlanceModifier.size(iconSize),
+            colorFilter = ColorFilter.tint(cp(color))
+        )
+        if (cardWidth >= 100f) {
+            Spacer(GlanceModifier.width(4.dp))
+            Text(
+                text = CurrentMove.LABEL,
+                style = TextStyle(color = cp(color), fontSize = if (cardWidth < 115f) 10.sp else 11.sp, fontWeight = FontWeight.Bold),
                 maxLines = 1
             )
         }

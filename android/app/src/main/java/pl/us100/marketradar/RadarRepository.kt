@@ -144,8 +144,16 @@ object RadarRepository {
     fun lastError(context: Context): String? = prefs(context).getString(KEY_ERROR, null)
 
     /** Szybkie odświeżenie samej ceny i trendu 15m bezpośrednio z Yahoo Finance (co 30 s przy otwartej aplikacji). */
+    /** Gdy świece 5m chwilowo się nie pobrały, zostaw ostatnią znaną strzałkę zamiast ją gubić. */
+    private fun keepPreviousMove(context: Context, snap: LiveMarketSnapshot): LiveMarketSnapshot {
+        if (snap.moveNowStatus != null) return snap
+        val prev = cachedLive(context) ?: return snap
+        val st = prev.moveNowStatus ?: return snap
+        return snap.copy(moveNowStatus = st, moveNowBarSec = prev.moveNowBarSec)
+    }
+
     fun refreshLivePrice(context: Context): Result<RadarData> {
-        val liveRes = LiveMarketClient.fetch()
+        val liveRes = LiveMarketClient.fetch().map { keepPreviousMove(context, it) }
         liveRes.onSuccess { snap ->
             prefs(context).edit()
                 .putString(KEY_LIVE_MARKET_JSON, snap.toJson())
@@ -162,7 +170,7 @@ object RadarRepository {
      * + bezpośrednie nagłówki RSS, gdy radar.json jest starszy niż 10 minut.
      */
     fun refresh(context: Context): Result<RadarData> {
-        val liveRes = LiveMarketClient.fetch()
+        val liveRes = LiveMarketClient.fetch().map { keepPreviousMove(context, it) }
         liveRes.onSuccess { snap ->
             prefs(context).edit().putString(KEY_LIVE_MARKET_JSON, snap.toJson()).apply()
         }

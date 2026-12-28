@@ -21,6 +21,7 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.systemBarsPadding
 import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.shape.CircleShape
@@ -45,6 +46,11 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.Path
+import androidx.compose.ui.graphics.StrokeCap
+import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.semantics.contentDescription
+import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalLifecycleOwner
 import androidx.compose.ui.text.font.FontWeight
@@ -726,6 +732,70 @@ private fun RoundIcon(symbol: String, onClick: () -> Unit) {
     }
 }
 
+/** Strzałka bieżącego ruchu (5m, ok. 90 min) z podpisem "teraz": zielona w górę, pomarańczowa w bok, czerwona w dół. */
+@Composable
+private fun MoveNowBadge(move: String) {
+    val color = when (move) {
+        CurrentMove.UP -> Green
+        CurrentMove.DOWN -> Red
+        else -> Orange
+    }
+    val desc = when (move) {
+        CurrentMove.UP -> "Teraz: ruch w górę"
+        CurrentMove.DOWN -> "Teraz: ruch w dół"
+        else -> "Teraz: konsolidacja"
+    }
+    Row(
+        modifier = Modifier
+            .clip(RoundedCornerShape(50))
+            .background(color.copy(alpha = 0.14f))
+            .padding(start = 7.dp, end = 9.dp, top = 3.dp, bottom = 3.dp),
+        verticalAlignment = Alignment.CenterVertically
+    ) {
+        Canvas(
+            modifier = Modifier
+                .size(18.dp)
+                .semantics { contentDescription = desc }
+        ) {
+            val w = size.width
+            val h = size.height
+            val stroke = w * 0.14f
+            val path = Path()
+            when (move) {
+                CurrentMove.UP -> {
+                    drawLine(color, Offset(w * 0.5f, h * 0.88f), Offset(w * 0.5f, h * 0.30f), stroke, StrokeCap.Round)
+                    path.moveTo(w * 0.5f, h * 0.08f)
+                    path.lineTo(w * 0.88f, h * 0.46f)
+                    path.lineTo(w * 0.12f, h * 0.46f)
+                }
+                CurrentMove.DOWN -> {
+                    drawLine(color, Offset(w * 0.5f, h * 0.12f), Offset(w * 0.5f, h * 0.70f), stroke, StrokeCap.Round)
+                    path.moveTo(w * 0.5f, h * 0.92f)
+                    path.lineTo(w * 0.88f, h * 0.54f)
+                    path.lineTo(w * 0.12f, h * 0.54f)
+                }
+                else -> {
+                    drawLine(color, Offset(w * 0.12f, h * 0.5f), Offset(w * 0.70f, h * 0.5f), stroke, StrokeCap.Round)
+                    path.moveTo(w * 0.92f, h * 0.5f)
+                    path.lineTo(w * 0.54f, h * 0.12f)
+                    path.lineTo(w * 0.54f, h * 0.88f)
+                }
+            }
+            path.close()
+            drawPath(path, color)
+        }
+        Spacer(Modifier.width(5.dp))
+        Text(
+            text = CurrentMove.LABEL,
+            color = color,
+            fontSize = 12.sp,
+            fontWeight = FontWeight.Bold,
+            maxLines = 1,
+            softWrap = false
+        )
+    }
+}
+
 @Composable
 private fun TopCards(data: RadarData?) {
     Row(modifier = Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(10.dp)) {
@@ -795,6 +865,11 @@ private fun TopCards(data: RadarData?) {
                 softWrap = false,
                 overflow = TextOverflow.Clip
             )
+            val moveNow = data?.moveNowStatus ?: ""
+            if (CurrentMove.isValid(moveNow)) {
+                Spacer(Modifier.height(6.dp))
+                MoveNowBadge(moveNow)
+            }
             Spacer(Modifier.height(6.dp))
             val basis = data?.trendBasis ?: "15m · EMA20/50 + RSI"
             val detail = data?.trendDetail ?: ""

@@ -54,6 +54,8 @@ data class RadarData(
     val trendStatus: String,
     val trendBasis: String,
     val trendDetail: String,
+    /** Strzałka bieżącego ruchu "teraz" (5m): WZROSTOWY / SPADKOWY / KONSOLIDACJA, puste = brak danych (starszy JSON). */
+    val moveNowStatus: String = "",
     val news: List<NewsItem>,
     val analysisPl: String,
     val aiSource: String,
@@ -86,6 +88,8 @@ data class RadarData(
         val effectiveTrendStatus = if (useLive) live!!.trendStatus else trendStatus
         val effectiveTrendBasis = if (useLive) live!!.trendBasis else trendBasis
         val effectiveTrendDetail = if (useLive) live!!.trendDetail else trendDetail
+        val liveMove = if (useLive) live!!.moveNowStatus else null
+        val effectiveMove = if (!liveMove.isNullOrBlank()) liveMove else moveNowStatus
         val effectiveTimePl = priceInstant?.let { MarketSchedule.formatShortPl(it, now) } ?: updatedTimePl
         val compactFooter = if (mStatus.open && !mStatus.stale) {
             "Cena " + effectiveTimePl + " · " + newsFresh
@@ -111,11 +115,19 @@ data class RadarData(
             trendStatus = effectiveTrendStatus,
             trendBasis = effectiveTrendBasis,
             trendDetail = effectiveTrendDetail,
+            moveNowStatus = effectiveMove,
             news = mergedNews,
         )
     }
 
     companion object {
+        /** Czyta trend.move_now.status z radar.json; starszy JSON bez tego pola daje pusty tekst. */
+        fun parseMoveNow(trend: JSONObject): String {
+            val mv = trend.optJSONObject("move_now")
+            val st = (mv?.optString("status", "") ?: trend.optString("move_now_status", "")).uppercase().trim()
+            return if (CurrentMove.isValid(st)) st else ""
+        }
+
         /** Scala wiadomości z serwera i pobrane przez telefon, usuwa duplikaty i sortuje od najnowszych. */
         fun mergeNews(server: List<NewsItem>, direct: List<NewsItem>): List<NewsItem> {
             if (direct.isEmpty()) return NewsTextTools.dedupeNews(sortNewest(server)).take(30)
@@ -155,6 +167,7 @@ data class RadarData(
                 trendStatus = live.trendStatus,
                 trendBasis = live.trendBasis,
                 trendDetail = live.trendDetail,
+                moveNowStatus = live.moveNowStatus ?: "",
                 news = NewsTextTools.dedupeNews(directNews),
                 analysisPl = "",
                 aiSource = "",
@@ -207,6 +220,7 @@ data class RadarData(
                 trendStatus = t.optString("status", "KONSOLIDACJA"),
                 trendBasis = t.optString("basis", "15m · EMA20/50 + RSI"),
                 trendDetail = t.optString("detail", ""),
+                moveNowStatus = parseMoveNow(t),
                 news = news,
                 analysisPl = a.optString("text_pl", ""),
                 aiSource = meta.optString("ai", ""),

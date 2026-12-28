@@ -38,6 +38,9 @@ data class LiveMarketSnapshot(
     val trendStatus: String,
     val trendBasis: String,
     val trendDetail: String,
+    /** Strzałka bieżącego ruchu z 5m (null = nie udało się policzyć, użyj radar.json). */
+    val moveNowStatus: String? = null,
+    val moveNowBarSec: Long = 0L,
 ) {
     fun pricePl(): String = formatPlNumber(price, 1)
 
@@ -55,6 +58,10 @@ data class LiveMarketSnapshot(
         put("trend_status", trendStatus)
         put("trend_basis", trendBasis)
         put("trend_detail", trendDetail)
+        if (moveNowStatus != null) {
+            put("move_now_status", moveNowStatus)
+            put("move_now_bar_sec", moveNowBarSec)
+        }
     }.toString()
 
     companion object {
@@ -71,6 +78,8 @@ data class LiveMarketSnapshot(
                 trendStatus = o.optString("trend_status", "KONSOLIDACJA"),
                 trendBasis = o.optString("trend_basis", "15m · EMA5/20/50 + RSI"),
                 trendDetail = o.optString("trend_detail", ""),
+                moveNowStatus = o.optString("move_now_status", "").takeIf { CurrentMove.isValid(it) },
+                moveNowBarSec = o.optLong("move_now_bar_sec", 0L),
             )
         } catch (_: Exception) {
             null
@@ -102,6 +111,11 @@ object LiveMarketClient {
         "https://query2.finance.yahoo.com/v8/finance/chart/NQ=F?interval=15m&range=5d&includePrePost=true",
     )
 
+    private val ENDPOINTS_5M = listOf(
+        "https://query1.finance.yahoo.com/v8/finance/chart/NQ=F?interval=5m&range=5d&includePrePost=true",
+        "https://query2.finance.yahoo.com/v8/finance/chart/NQ=F?interval=5m&range=5d&includePrePost=true",
+    )
+
     private val client: OkHttpClient by lazy {
         OkHttpClient.Builder()
             .connectTimeout(10, TimeUnit.SECONDS)
@@ -110,28 +124,71 @@ object LiveMarketClient {
             .build()
     }
 
+    private fun get(url: String): String {
+        val request = Request.Builder()
+            .url(url)
+            .cacheControl(CacheControl.FORCE_NETWORK)
+            .header("Cache-Control", "no-cache, no-store")
+            .header("Pragma", "no-cache")
+            .header("User-Agent", "Mozilla/5.0 (Linux; Android 14) AppleWebKit/537.36")
+            .build()
+        client.newCall(request).execute().use { resp ->
+            if (!resp.isSuccessful) throw IllegalStateException("Yahoo HTTP " + resp.code)
+            return resp.body?.string() ?: throw IllegalStateException("Pusta odpowiedź Yahoo")
+        }
+    }
+
     fun fetch(nowMillis: Long = System.currentTimeMillis()): Result<LiveMarketSnapshot> {
         var lastError: Exception? = null
         for (baseUrl in ENDPOINTS) {
             try {
-                val url = baseUrl + "&_t=" + nowMillis
-                val request = Request.Builder()
-                    .url(url)
-                    .cacheControl(CacheControl.FORCE_NETWORK)
-                    .header("Cache-Control", "no-cache, no-store")
-                    .header("Pragma", "no-cache")
-                    .header("User-Agent", "Mozilla/5.0 (Linux; Android 14) AppleWebKit/537.36")
-                    .build()
-                client.newCall(request).execute().use { resp ->
-                    if (!resp.isSuccessful) throw IllegalStateException("Yahoo HTTP " + resp.code)
-                    val body = resp.body?.string() ?: throw IllegalStateException("Pusta odpowiedź Yahoo")
-                    return Result.success(parseYahooChart(body, nowMillis))
-                }
+                val snap = parseYahooChart(get(baseUrl + "&_t=" + nowMillis), nowMillis)
+                return Result.success(withMoveNow(snap, nowMillis))
             } catch (e: Exception) {
                 lastError = e
             }
         }
         return Result.failure(lastError ?: IllegalStateException("Nie udało się pobrać NQ=F"))
+    }
+
+    /** Dokłada strzałkę bieżącego ruchu ze świec 5m. Błąd 5m nie psuje ceny ani tendencji 15m. */
+    fun withMoveNow(snap: LiveMarketSnapshot, nowMillis: Long = System.currentTimeMillis()): LiveMarketSnapshot {
+        for (baseUrl in ENDPOINTS_5M) {
+            try {
+                val move = parseMoveNow(get(baseUrl + "&_t=" + nowMillis), snap.lastTradeEpochSec)
+                if (move != null) return snap.copy(moveNowStatus = move.status, moveNowBarSec = move.barSec)
+            } catch (_: Exception) {
+                // spróbuj drugiego serwera
+            }
+        }
+        return snap
+    }
+
+    fun parseMoveNow(json: String, lastTradeSec: Long): CurrentMove.MoveResult? {
+        val root = JSONObject(json)
+        val result = root.getJSONObject("chart").getJSONArray("result").getJSONObject(0)
+        val timestamps = result.optJSONArray("timestamp") ?: return null
+        val quote = result.optJSONObject("indicators")?.optJSONArray("quote")?.optJSONObject(0) ?: return null
+        val opens = quote.optJSONArray("open")
+        val highs = quote.optJSONArray("high")
+        val lows = quote.optJSONArray("low")
+        val closes = quote.optJSONArray("close") ?: return null
+        val bars = ArrayList<CurrentMove.Bar5m>()
+        for (i in 0 until timestamps.length()) {
+            if (closes.isNull(i)) continue
+            val c = closes.optDouble(i, Double.NaN)
+            if (c.isNaN()) continue
+            fun v(arr: org.json.JSONArray?): Double {
+                if (arr == null || arr.isNull(i)) return c
+                val x = arr.optDouble(i, c)
+                return if (x.isNaN()) c else x
+            }
+            val o = v(opens)
+            bars.add(CurrentMove.Bar5m(timestamps.optLong(i, 0L), o, max(v(highs), c), min(v(lows), c), c))
+        }
+        val metaTime = result.optJSONObject("meta")?.optLong("regularMarketTime", 0L) ?: 0L
+        val ref = if (lastTradeSec > 0L) lastTradeSec else metaTime
+        return CurrentMove.computeFromRaw(bars, ref)
     }
 
     fun parseYahooChart(json: String, nowMillis: Long = System.currentTimeMillis()): LiveMarketSnapshot {

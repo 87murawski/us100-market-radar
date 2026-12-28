@@ -353,6 +353,166 @@ def compute_trend(m15, session_change_pct: float = 0.0, live_price: float | None
 
 
 # ----------------------------------------------------------------------------
+# 2b. Strzałka bieżącego ruchu "teraz" (świece 5m, ok. 90 min) - wersja 1.7
+# Ta sama logika co w aplikacji: CurrentMove.kt. Ogólna tendencja 15m pozostaje bez zmian.
+# ----------------------------------------------------------------------------
+
+MOVE_UP = "WZROSTOWY"
+MOVE_DOWN = "SPADKOWY"
+MOVE_FLAT = "KONSOLIDACJA"
+MOVE_WINDOW = 18
+MOVE_MIN_BARS = 8
+MOVE_BAR_SEC = 300
+MOVE_SESSION_GAP_SEC = 2 * 3600
+MOVE_CONFIRM_BARS = 2
+MOVE_MIN_HOLD_BARS = 4
+MOVE_MIN_DIRECTION_RATIO = 0.45
+MOVE_MIN_EFFICIENCY = 0.22
+MOVE_MIN_SLOPE_RATIO = 0.42
+
+
+def move_closed_only(bars: list, last_trade_sec: int) -> list:
+    """bars: lista dict t,o,h,l,c. Zostawia tylko zamknięte świece 5m."""
+    by_t = {}
+    for b in bars:
+        t = int(b["t"])
+        if t > 0 and t % MOVE_BAR_SEC == 0:
+            by_t[t] = b
+    out = [by_t[t] for t in sorted(by_t)]
+    if out and last_trade_sec and last_trade_sec > 0 and last_trade_sec < out[-1]["t"] + MOVE_BAR_SEC:
+        out = out[:-1]
+    return out
+
+
+def move_segment(bars: list) -> list:
+    start = 0
+    for i in range(1, len(bars)):
+        if bars[i]["t"] - bars[i - 1]["t"] > MOVE_SESSION_GAP_SEC:
+            start = i
+    if len(bars) - start >= MOVE_MIN_BARS:
+        return bars[start:]
+    return bars
+
+
+def move_raw_state(seg: list) -> str:
+    hi = max(b["h"] for b in seg)
+    lo = min(b["l"] for b in seg)
+    rng = hi - lo
+    if rng <= 0:
+        return MOVE_FLAT
+    net = seg[-1]["c"] - seg[0]["o"]
+    path = sum(abs(seg[k]["c"] - seg[k - 1]["c"]) for k in range(1, len(seg)))
+    eff = abs(net) / path if path > 0 else 0.0
+    n = len(seg)
+    mx = (n - 1) / 2.0
+    my = sum(b["c"] for b in seg) / n
+    num = sum((x - mx) * (seg[x]["c"] - my) for x in range(n))
+    den = sum((x - mx) * (x - mx) for x in range(n))
+    slope = num / den * (n - 1) if den > 0 else 0.0
+    pos = (seg[-1]["c"] - lo) / rng
+    if (abs(net) / rng >= MOVE_MIN_DIRECTION_RATIO and eff >= MOVE_MIN_EFFICIENCY
+            and abs(slope) / rng >= MOVE_MIN_SLOPE_RATIO):
+        if net > 0 and slope > 0 and pos >= 0.55:
+            return MOVE_UP
+        if net < 0 and slope < 0 and pos <= 0.45:
+            return MOVE_DOWN
+    return MOVE_FLAT
+
+
+def move_breakout(bars: list, i: int):
+    if i < 2:
+        return None
+    frm = max(0, i - 1 - MOVE_WINDOW)
+    if (i - 1) - frm < MOVE_MIN_BARS:
+        return None
+    prior = bars[frm:i - 1]
+    ph = max(b["h"] for b in prior)
+    pl = min(b["l"] for b in prior)
+    c1 = bars[i - 1]["c"]
+    c2 = bars[i]["c"]
+    if c1 > ph and c2 > ph:
+        return MOVE_UP
+    if c1 < pl and c2 < pl:
+        return MOVE_DOWN
+    return None
+
+
+def compute_move_now(closed_bars: list):
+    """Odtwarza stan strzałki świeca po świecy (bez zapamiętywania między uruchomieniami)."""
+    bars = move_segment(closed_bars)
+    if len(bars) < MOVE_MIN_BARS:
+        return None
+    state = None
+    pending = None
+    pending_count = 0
+    held = 999
+    for i in range(len(bars)):
+        if i + 1 < MOVE_MIN_BARS:
+            continue
+        seg = bars[max(0, i - MOVE_WINDOW + 1): i + 1]
+        cand = move_raw_state(seg)
+        breakout_now = False
+        if state == MOVE_FLAT:
+            bo = move_breakout(bars, i)
+            if bo is not None:
+                cand = bo
+                breakout_now = True
+        if state is None:
+            state = cand
+        elif cand == state:
+            pending = None
+            pending_count = 0
+        else:
+            if pending == cand:
+                pending_count += 1
+            else:
+                pending = cand
+                pending_count = 1
+            need = 1 if breakout_now else MOVE_CONFIRM_BARS
+            if pending_count >= need and held >= MOVE_MIN_HOLD_BARS:
+                state = cand
+                pending = None
+                pending_count = 0
+                held = 0
+        held += 1
+    win = bars[max(0, len(bars) - MOVE_WINDOW):]
+    return {
+        "status": state or MOVE_FLAT,
+        "label": "teraz",
+        "basis": "5m · ostatnie 90 min",
+        "bar_ts": int(bars[-1]["t"]),
+        "range_high": round(max(b["h"] for b in win), 2),
+        "range_low": round(min(b["l"] for b in win), 2),
+    }
+
+
+def fetch_bars_5m() -> list:
+    raw = None
+    last_err = None
+    for host in ("query1", "query2"):
+        try:
+            raw = http_get(f"https://{host}.finance.yahoo.com/v8/finance/chart/NQ=F?interval=5m&range=5d&includePrePost=true")
+            break
+        except Exception as e:  # noqa
+            last_err = e
+    if raw is None:
+        raise RuntimeError(f"Brak świec 5m NQ=F: {last_err}")
+    res = json.loads(raw)["chart"]["result"][0]
+    ts = res.get("timestamp") or []
+    q = res["indicators"]["quote"][0]
+    bars = []
+    for i, t in enumerate(ts):
+        c = q["close"][i]
+        if c is None:
+            continue
+        o = q["open"][i] if q["open"][i] is not None else c
+        h = q["high"][i] if q["high"][i] is not None else c
+        l = q["low"][i] if q["low"][i] is not None else c
+        bars.append({"t": int(t), "o": float(o), "h": max(float(h), float(c)), "l": min(float(l), float(c)), "c": float(c)})
+    return bars
+
+
+# ----------------------------------------------------------------------------
 # 3. Newsy RSS
 # ----------------------------------------------------------------------------
 
@@ -1173,6 +1333,14 @@ def main() -> int:
     try:
         market = fetch_market()
         trend = compute_trend(market["m15"], market["change_pct"], market["price"])
+        try:
+            mv = compute_move_now(move_closed_only(fetch_bars_5m(), int(market["last_trade_time"].timestamp())))
+            if mv:
+                trend["move_now"] = mv
+        except Exception as e:  # noqa
+            log("Strzałka 5m niedostępna:", e)
+        if "move_now" not in trend and isinstance((prev.get("trend") or {}).get("move_now"), dict):
+            trend["move_now"] = prev["trend"]["move_now"]
     except Exception as e:  # noqa
         log("Dane rynkowe niedostępne:", e)
         market_ok = False
