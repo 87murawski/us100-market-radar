@@ -1,10 +1,25 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-28T16:31:36+01:00",
-  "updated_label": "Historia zaktualizowana: 28.12.2026 16:31 (czas PL)",
+  "updated_at": "2026-12-28T16:41:08+01:00",
+  "updated_label": "Historia zaktualizowana: 28.12.2026 16:41 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2026-12-28T15:31:36+00:00",
   "items": [
+    {
+      "id": "ae31db794d936b9e",
+      "title_pl": "Trump kończy konferencję prasową na temat Kuby",
+      "title_original": "Trump ends news conference on Cuba",
+      "summary_pl": "Wiadomość rynkowa (FinancialJuice) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "category": "RYNEK",
+      "impact": 3,
+      "direction": "NEUTRALNY",
+      "sentiment_pl": "NEUTRALNA",
+      "published_at": "2026-12-28T16:40+01:00",
+      "datetime_pl": "28.12.2026 16:40",
+      "source": "FinancialJuice",
+      "url": "https://www.financialjuice.com/News/9909450/Trump-ends-news-conference-on-Cuba.aspx?xy=rss",
+      "ai": "fallback"
+    },
     {
       "id": "8f3a92a2a58a13f8",
       "title_pl": "Indeks koniunktury w produkcji Fed z Dallas: wynik odczyt -1.9 (prognoza 5, poprzednio 6.80)",
@@ -3295,10 +3310,25 @@
     {
       "date": "2026-12-28",
       "date_pl": "poniedziałek, 28.12.2026",
-      "headline_pl": "Kontrakty terminowe na amerykańskie akcje spadają po ataku USA na Kubę i w obliczu nowych ograniczeń eksportu chipów",
-      "headline_source": "gemini",
-      "items_sig": "aaab608f8a27",
+      "headline_pl": "Kontrakty na giełdy w USA spadają po ataku na Kubę i restrykcjach chipowych; Lokalne akcje spadły o 2,4% w wyniku amerykańskich ceł",
+      "headline_source": "fallback",
+      "items_sig": "cdc4bd14b2e8",
       "items": [
+        {
+          "id": "ae31db794d936b9e",
+          "title_pl": "Trump kończy konferencję prasową na temat Kuby",
+          "title_original": "Trump ends news conference on Cuba",
+          "summary_pl": "Wiadomość rynkowa (FinancialJuice) dotycząca spółek lub nastrojów na giełdzie USA.",
+          "category": "RYNEK",
+          "impact": 3,
+          "direction": "NEUTRALNY",
+          "sentiment_pl": "NEUTRALNA",
+          "published_at": "2026-12-28T16:40+01:00",
+          "datetime_pl": "28.12.2026 16:40",
+          "source": "FinancialJuice",
+          "url": "https://www.financialjuice.com/News/9909450/Trump-ends-news-conference-on-Cuba.aspx?xy=rss",
+          "ai": "fallback"
+        },
         {
           "id": "8f3a92a2a58a13f8",
           "title_pl": "Indeks koniunktury w produkcji Fed z Dallas: wynik odczyt -1.9 (prognoza 5, poprzednio 6.80)",
