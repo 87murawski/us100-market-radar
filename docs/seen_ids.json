@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-28T22:16:08+00:00",
+  "updated_at": "2026-12-28T22:21:06+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -218,7 +218,8 @@
     "ab7d20d50ec23f87": "2026-12-28T21:05:50+00:00",
     "96527d7d201eeb7e": "2026-12-28T21:05:50+00:00",
     "dc494afb392a2074": "2026-12-28T21:11:07+00:00",
-    "fb0e3f5b62e6cf86": "2026-12-28T21:25:52+00:00"
+    "fb0e3f5b62e6cf86": "2026-12-28T21:25:52+00:00",
+    "6c817ced7d62ec97": "2026-12-28T22:21:06+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -406,7 +407,8 @@
     "US Tech Stocks and China Concept Stocks Fall in Tandem; Nvidia Drops Over 2%, Bilibili Plunges More Than 6%": "Amerykańskie akcje spółek technologicznych i chińskie akcje spółek koncepcyjnych spadają w parze; Nvidia traci ponad 2%, Bilibili ponad 6%",
     "Dow, S&P 500 and Nasdaq end lower as bill to curb chip exports hurts tech stocks": "Indeksy Dow, S&P 500 i Nasdaq zakończyły sesję na niższych poziomach, ponieważ ustawa ograniczająca eksport chipów uderzyła w akcje spółek technologicznych",
     "Trump on Cuba: Can't be confident we got every last drone.": "Trump o Kubie: Nie możemy być pewni, że znaleźliśmy wszystkie drony.",
-    "US markets wrap: Stocks fall after Cuba strike and China chip curb": "Podsumowanie sytuacji na rynkach amerykańskich: spadek cen akcji po ataku na Kubie i ograniczeniach dotyczących chipów w Chinach"
+    "US markets wrap: Stocks fall after Cuba strike and China chip curb": "Podsumowanie sytuacji na rynkach amerykańskich: spadek cen akcji po ataku na Kubie i ograniczeniach dotyczących chipów w Chinach",
+    "Trump on Cuba: Phase one starts now, but it's not the end": "Trump na Kubie: Faza pierwsza zaczyna się teraz, ale to nie koniec"
   },
   "notified_events": [
     {
