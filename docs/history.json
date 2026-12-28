@@ -1,10 +1,25 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-28T21:51:05+01:00",
-  "updated_label": "Historia zaktualizowana: 28.12.2026 21:51 (czas PL)",
+  "updated_at": "2026-12-28T22:05:50+01:00",
+  "updated_label": "Historia zaktualizowana: 28.12.2026 22:05 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-28T20:51:05+00:00",
+  "last_headline_ai_at": "2026-12-28T21:05:50+00:00",
   "items": [
+    {
+      "id": "ab7d20d50ec23f87",
+      "title_pl": "Indeksy Dow, S&P 500 i Nasdaq zakończyły sesję na niższych poziomach, ponieważ ustawa ograniczająca eksport chipów uderzyła w akcje spółek technologicznych",
+      "title_original": "Dow, S&P 500 and Nasdaq end lower as bill to curb chip exports hurts tech stocks",
+      "summary_pl": "Wiadomość rynkowa (MarketWatch Bulletins) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "category": "WAŻNE",
+      "impact": 4,
+      "direction": "SPADKOWY",
+      "sentiment_pl": "NIEKORZYSTNA",
+      "published_at": "2026-12-28T22:01+01:00",
+      "datetime_pl": "28.12.2026 22:01",
+      "source": "MarketWatch Bulletins",
+      "url": "https://www.marketwatch.com/bulletins/redirect/go?g=e6250942-67b5-46e0-963d-f95ea32272fe&mod=mw_rss_bulletins",
+      "ai": "fallback"
+    },
     {
       "id": "13e3e4a0fe7c28c9",
       "title_pl": "Światowe giełdy pod presją, dolar rośnie po amerykańskim ataku na Kubę",
@@ -262,6 +277,21 @@
       "datetime_pl": "28.12.2026 16:20",
       "source": "Google News Fed / Palisadian-Post",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1GbGxQSGZHZkJXdmN0ZFQ0TmpKMF9BZFZEblktSDdlLW53Tm9UMFN5UmNZa0FXZE1oSnZ2eWlqNWdFN1d3bUhMUmhnMVQ1N0U2NUtpTnAwbDFHSWNlYXBwNTFfdkhvMjBTUDFCWmE4UHJHZTlp?oc=5",
+      "ai": "fallback"
+    },
+    {
+      "id": "96527d7d201eeb7e",
+      "title_pl": "Trump w sprawie Kuby: Nie możemy być pewni, że znaleźliśmy wszystkie drony.",
+      "title_original": "Trump on Cuba: Can't be confident we got every last drone.",
+      "summary_pl": "Wiadomość rynkowa (FinancialJuice) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "category": "WAŻNE",
+      "impact": 4,
+      "direction": "NEUTRALNY",
+      "sentiment_pl": "NEUTRALNA",
+      "published_at": "2026-12-28T16:20+01:00",
+      "datetime_pl": "28.12.2026 16:20",
+      "source": "FinancialJuice",
+      "url": "https://www.financialjuice.com/News/9909427/Trump-on-Cuba-Cant-be-confident-we-got-every-last-drone.aspx?xy=rss",
       "ai": "fallback"
     },
     {
@@ -3583,10 +3613,25 @@
     {
       "date": "2026-12-28",
       "date_pl": "poniedziałek, 28.12.2026",
-      "headline_pl": "Spadki na rynkach w USA po ataku na Kubę i nowych restrykcjach dotyczących chipów",
+      "headline_pl": "Spadki na giełdach w USA po ataku na Kubę i ograniczeniach eksportu chipów",
       "headline_source": "gemini",
-      "items_sig": "5bd1b5d8c48b",
+      "items_sig": "f8af2d70e8af",
       "items": [
+        {
+          "id": "ab7d20d50ec23f87",
+          "title_pl": "Indeksy Dow, S&P 500 i Nasdaq zakończyły sesję na niższych poziomach, ponieważ ustawa ograniczająca eksport chipów uderzyła w akcje spółek technologicznych",
+          "title_original": "Dow, S&P 500 and Nasdaq end lower as bill to curb chip exports hurts tech stocks",
+          "summary_pl": "Wiadomość rynkowa (MarketWatch Bulletins) dotycząca spółek lub nastrojów na giełdzie USA.",
+          "category": "WAŻNE",
+          "impact": 4,
+          "direction": "SPADKOWY",
+          "sentiment_pl": "NIEKORZYSTNA",
+          "published_at": "2026-12-28T22:01+01:00",
+          "datetime_pl": "28.12.2026 22:01",
+          "source": "MarketWatch Bulletins",
+          "url": "https://www.marketwatch.com/bulletins/redirect/go?g=e6250942-67b5-46e0-963d-f95ea32272fe&mod=mw_rss_bulletins",
+          "ai": "fallback"
+        },
         {
           "id": "13e3e4a0fe7c28c9",
           "title_pl": "Światowe giełdy pod presją, dolar rośnie po amerykańskim ataku na Kubę",
@@ -3844,6 +3889,21 @@
           "datetime_pl": "28.12.2026 16:20",
           "source": "Google News Fed / Palisadian-Post",
           "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1GbGxQSGZHZkJXdmN0ZFQ0TmpKMF9BZFZEblktSDdlLW53Tm9UMFN5UmNZa0FXZE1oSnZ2eWlqNWdFN1d3bUhMUmhnMVQ1N0U2NUtpTnAwbDFHSWNlYXBwNTFfdkhvMjBTUDFCWmE4UHJHZTlp?oc=5",
+          "ai": "fallback"
+        },
+        {
+          "id": "96527d7d201eeb7e",
+          "title_pl": "Trump w sprawie Kuby: Nie możemy być pewni, że znaleźliśmy wszystkie drony.",
+          "title_original": "Trump on Cuba: Can't be confident we got every last drone.",
+          "summary_pl": "Wiadomość rynkowa (FinancialJuice) dotycząca spółek lub nastrojów na giełdzie USA.",
+          "category": "WAŻNE",
+          "impact": 4,
+          "direction": "NEUTRALNY",
+          "sentiment_pl": "NEUTRALNA",
+          "published_at": "2026-12-28T16:20+01:00",
+          "datetime_pl": "28.12.2026 16:20",
+          "source": "FinancialJuice",
+          "url": "https://www.financialjuice.com/News/9909427/Trump-on-Cuba-Cant-be-confident-we-got-every-last-drone.aspx?xy=rss",
           "ai": "fallback"
         },
         {

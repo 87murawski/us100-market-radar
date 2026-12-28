@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-28T22:01:36+01:00",
-  "updated_time_pl": "22:01",
-  "updated_label": "Aktualizacja: 22:01 (czas PL)",
+  "updated_at": "2026-12-28T22:05:50+01:00",
+  "updated_time_pl": "22:05",
+  "updated_label": "Aktualizacja: 22:05 (czas PL)",
   "market": {
     "symbol": "^NDX",
     "label": "US100 (^NDX · na żywo · nie XTB)",
@@ -14,8 +14,8 @@
     "market_open": true,
     "data_stale": false,
     "status": "NA ŻYWO",
-    "last_trade_pl": "28.12.2026 22:01",
-    "last_trade_ts": 1798491696,
+    "last_trade_pl": "28.12.2026 22:05",
+    "last_trade_ts": 1798491949,
     "day_high": 27949.277,
     "day_low": 27651.709,
     "data_ok": true,
@@ -23,7 +23,7 @@
   },
   "trend": {
     "status": "WZROSTOWY",
-    "basis": "Trend na żywo: ^NDX 22:01",
+    "basis": "Trend na żywo: ^NDX 22:05",
     "detail": "EMA20 > EMA50 · RSI 58",
     "ema5": 27907.77,
     "ema20": 27874.02,
@@ -36,46 +36,32 @@
     "strength": 76,
     "interval": "15m",
     "source": "^NDX",
-    "source_time_pl": "22:01",
+    "source_time_pl": "22:05",
     "source_change_pct": -0.282,
     "move_now": {
       "status": "KONSOLIDACJA",
       "label": "teraz",
       "basis": "1m · ostatnie 25 min",
-      "bar_ts": 1798491695,
-      "range_high": 679.38,
-      "range_low": 677.05
+      "bar_ts": 1798491600,
+      "range_high": 27949.28,
+      "range_low": 27867.71
     }
   },
   "news": [
     {
-      "id": "13e3e4a0fe7c28c9",
-      "source": "Investing.com Economy",
-      "url": "https://www.investing.com/news/economy-news/stocks-hesitant-as-us-bill-to-curb-chinas-chip-access-casts-shadow-5104225",
-      "title_original": "World stocks under pressure, dollar gains after US strike on Cuba",
-      "published_at": "2026-12-28T21:06+01:00",
-      "time_pl": "21:06",
-      "title_pl": "Światowe giełdy pod presją, dolar rośnie po amerykańskim ataku na Kubę",
-      "summary_pl": "Geopolitika i interwencja zbrojna zwiększają awersję do ryzyka na rynkach akcji.",
-      "category": "WAŻNE",
-      "impact": 4,
-      "direction": "WZROSTOWY",
-      "ai": "gemini",
-      "sentiment_pl": "KORZYSTNA"
-    },
-    {
-      "id": "ddaa9711b21f1cb7",
-      "source": "Google News Big Tech / TradingView",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOcjF6OXFjbFZsMkNVZ3RLRkFiSnZuUGZ0ZWtLVm1lVDZhYm5VV0paSXRYNmhPdzNFZnN1STdIbnk2Q1lxMjBUbnZFTk1ySWJ2dzc3RHpVeldDNUdFN19uTjZxcHlQMnp4QWZlZmY4U1RMbm40NWl1WkVpNFdiZUdSeWJ5T0ZmQmtYTU03UndTSVpoaTVzZ0dHb2RUUlByMzFZTW1fUDZfZlgxRDItbS1aT2dtalpJV09CVnpQdjFvY1ZHYjdBX3gxRjBQQ1YzZw?oc=5",
-      "title_original": "Nvidia, AMD and Micron Stocks Leads Chip Sell-Off as U.S. Export Curbs Loom",
-      "published_at": "2026-12-28T19:15+01:00",
-      "time_pl": "19:15",
-      "title_pl": "Nvidia, AMD i Micron prowadzą wyprzedaż chipów w obliczu restrykcji eksportowych",
-      "summary_pl": "Nowe ograniczenia dla procesorów Blackwell w Chinach negatywnie wpływają na sektor półprzewodników.",
+      "id": "ab7d20d50ec23f87",
+      "source": "MarketWatch Bulletins",
+      "url": "https://www.marketwatch.com/bulletins/redirect/go?g=e6250942-67b5-46e0-963d-f95ea32272fe&mod=mw_rss_bulletins",
+      "title_original": "Dow, S&P 500 and Nasdaq end lower as bill to curb chip exports hurts tech stocks",
+      "published_at": "2026-12-28T22:01+01:00",
+      "time_pl": "22:01",
+      "title_pl": "Indeksy Dow, S&P 500 i Nasdaq zakończyły sesję na niższych poziomach, ponieważ ustawa ograniczająca eksport chipów uderzyła w akcje spółek technologicznych",
+      "summary_pl": "Wiadomość rynkowa (MarketWatch Bulletins) dotycząca spółek lub nastrojów na giełdzie USA.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "SPADKOWY",
-      "ai": "gemini",
+      "ai": "fallback",
+      "translated_by": "mt",
       "sentiment_pl": "NIEKORZYSTNA"
     },
     {
@@ -117,12 +103,13 @@
       "title_original": "US Tech Stocks and China Concept Stocks Fall in Tandem; Nvidia Drops Over 2%, Bilibili Plunges More Than 6%",
       "published_at": "2026-12-28T17:55+01:00",
       "time_pl": "17:55",
-      "title_pl": "Amerykańskie techy i spółki chińskie spadają wspólnie, Nvidia traci ponad 2%",
-      "summary_pl": "Sentyment do całego sektora technologicznego pogarsza się przez presję regulacyjną.",
+      "title_pl": "Amerykańskie akcje spółek technologicznych i chińskie akcje spółek koncepcyjnych spadają w parze; Nvidia traci ponad 2%, Bilibili ponad 6%",
+      "summary_pl": "Istotna wiadomość rynkowa (Google News Big Tech / BigGo Finance) – warto obserwować reakcję US100.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "SPADKOWY",
-      "ai": "gemini",
+      "ai": "fallback",
+      "translated_by": "mt",
       "sentiment_pl": "NIEKORZYSTNA"
     },
     {
@@ -253,36 +240,6 @@
       "sentiment_pl": "NIEKORZYSTNA"
     },
     {
-      "id": "e28bfdfc7f852a6b",
-      "source": "FinancialJuice",
-      "url": "https://www.financialjuice.com/News/9909321/Trump-Some-Congress-leaders-were-contacted-before-strikes---NBC.aspx?xy=rss",
-      "title_original": "Trump: Some Congress leaders were contacted before strikes - NBC.",
-      "published_at": "2026-12-28T15:13+01:00",
-      "time_pl": "15:13",
-      "title_pl": "Trump: Lideri Kongresu zostali poinformowani przed uderzeniami",
-      "summary_pl": "Reakcja polityczna w kraju może wpłynąć na stabilność nastrojów wokół akcji.",
-      "category": "WAŻNE",
-      "impact": 4,
-      "direction": "SPADKOWY",
-      "ai": "gemini",
-      "sentiment_pl": "NIEKORZYSTNA"
-    },
-    {
-      "id": "20a2460976edde22",
-      "source": "FinancialJuice",
-      "url": "https://www.financialjuice.com/News/9909560/Fed-bids-for-3-month-bills-total-89-bln.aspx?xy=rss",
-      "title_original": "Fed bids for 3-month bills total $8.9 bln.",
-      "published_at": "2026-12-28T18:45+01:00",
-      "time_pl": "18:45",
-      "title_pl": "Popyt na 3-miesięczne bon skarbowe Fed wyniósł 8,9 mld USD",
-      "summary_pl": "Operacje krótkoterminowe Fed mają neutralny przebieg dla bieżących nastrojów technologicznych.",
-      "category": "MAKRO",
-      "impact": 3,
-      "direction": "NEUTRALNY",
-      "ai": "gemini",
-      "sentiment_pl": "NEUTRALNA"
-    },
-    {
       "id": "96c2226c06ea0386",
       "source": "Google News Fed / Money Talks News",
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQeWRMUnJCYmhNWExkYVh3S2F6clF5enRJTlR1RHNucGo3eFQtSDdqTjR1OU1pNzJ4YkFOWHBMSEdhSWIxNjRYeXVGUTY5Y2tUOHdEczEzT1plVkxZeUIxVlJkZlJsZHRRTGxVUk1tOFhvMGY5aUpuMWlRZDlZbzUwZUJsSENCRW5maGE2b1RlcmNBMjF0Szl1VGpwOURoQVpUaFFUMFRoXzhMX2dMY0VkcTQyUDAxZGtaaWRzdmdvMHpZSUEzblJtYTlzbHloQQ?oc=5",
@@ -298,18 +255,67 @@
       "sentiment_pl": "NEUTRALNA"
     },
     {
+      "id": "20a2460976edde22",
+      "source": "FinancialJuice",
+      "url": "https://www.financialjuice.com/News/9909560/Fed-bids-for-3-month-bills-total-89-bln.aspx?xy=rss",
+      "title_original": "Fed bids for 3-month bills total $8.9 bln.",
+      "published_at": "2026-12-28T18:45+01:00",
+      "time_pl": "18:45",
+      "title_pl": "Łączna wartość ofert na 3-miesięczne bony skarbowe złożonych do Fed wynosi 8,9 mld USD.",
+      "summary_pl": "Informacja makroekonomiczna (FinancialJuice), która może wpłynąć na nastroje na Nasdaq 100.",
+      "category": "MAKRO",
+      "impact": 3,
+      "direction": "NEUTRALNY",
+      "ai": "fallback",
+      "translated_by": "mt",
+      "sentiment_pl": "NEUTRALNA"
+    },
+    {
       "id": "ae31db794d936b9e",
       "source": "FinancialJuice",
       "url": "https://www.financialjuice.com/News/9909450/Trump-ends-news-conference-on-Cuba.aspx?xy=rss",
       "title_original": "Trump ends news conference on Cuba",
       "published_at": "2026-12-28T16:40+01:00",
       "time_pl": "16:40",
-      "title_pl": "Trump zakończył konferencję prasową dotyczącą sytuacji w sprawie Kuby",
-      "summary_pl": "Wypowiedzi polityczne podtrzymują napięcie geopolityczne, osłabiając risk-appetite.",
+      "title_pl": "Trump kończy konferencję prasową na temat Kuby",
+      "summary_pl": "Wiadomość rynkowa (FinancialJuice) dotycząca spółek lub nastrojów na giełdzie USA.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "NEUTRALNY",
-      "ai": "gemini",
+      "ai": "fallback",
+      "translated_by": "mt",
+      "sentiment_pl": "NEUTRALNA"
+    },
+    {
+      "id": "8f3a92a2a58a13f8",
+      "source": "FinancialJuice",
+      "url": "https://www.financialjuice.com/News/9909436/Dallas-Fed-Mfg-Bus-Index-Actual--19-Forecast-5-Previous-680.aspx?xy=rss",
+      "title_original": "Dallas Fed Mfg. Bus. Index Actual -1.9 (Forecast 5, Previous 6.80)",
+      "published_at": "2026-12-28T16:31+01:00",
+      "time_pl": "16:31",
+      "title_pl": "Autobus Dallas Fed Mfg. Indeks odczyt -1,9 (prognoza 5, poprzednia 6,80)",
+      "summary_pl": "Informacja makroekonomiczna (FinancialJuice), która może wpłynąć na nastroje na Nasdaq 100.",
+      "category": "MAKRO",
+      "impact": 3,
+      "direction": "NEUTRALNY",
+      "ai": "fallback",
+      "translated_by": "mt",
+      "sentiment_pl": "NEUTRALNA"
+    },
+    {
+      "id": "96527d7d201eeb7e",
+      "source": "FinancialJuice",
+      "url": "https://www.financialjuice.com/News/9909427/Trump-on-Cuba-Cant-be-confident-we-got-every-last-drone.aspx?xy=rss",
+      "title_original": "Trump on Cuba: Can't be confident we got every last drone.",
+      "published_at": "2026-12-28T16:20+01:00",
+      "time_pl": "16:20",
+      "title_pl": "Trump o Kubie: Nie możemy być pewni, że znaleźliśmy wszystkie drony.",
+      "summary_pl": "Wiadomość rynkowa (FinancialJuice) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "category": "WAŻNE",
+      "impact": 4,
+      "direction": "NEUTRALNY",
+      "ai": "fallback",
+      "translated_by": "mt",
       "sentiment_pl": "NEUTRALNA"
     },
     {
@@ -329,6 +335,22 @@
       "sentiment_pl": "NEUTRALNA"
     },
     {
+      "id": "e28bfdfc7f852a6b",
+      "source": "FinancialJuice",
+      "url": "https://www.financialjuice.com/News/9909321/Trump-Some-Congress-leaders-were-contacted-before-strikes---NBC.aspx?xy=rss",
+      "title_original": "Trump: Some Congress leaders were contacted before strikes - NBC.",
+      "published_at": "2026-12-28T15:13+01:00",
+      "time_pl": "15:13",
+      "title_pl": "Trump: Skontaktowano się z niektórymi przywódcami Kongresu przed strajkami – NBC.",
+      "summary_pl": "Wiadomość rynkowa (FinancialJuice) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "category": "WAŻNE",
+      "impact": 4,
+      "direction": "SPADKOWY",
+      "ai": "fallback",
+      "translated_by": "mt",
+      "sentiment_pl": "NIEKORZYSTNA"
+    },
+    {
       "id": "7d533976dd23a42c",
       "source": "FinancialJuice",
       "url": "https://www.financialjuice.com/News/9909309/Effective-Fed-funds-rate-414-Dec-24-vs-414-Dec-23.aspx?xy=rss",
@@ -343,31 +365,15 @@
       "ai": "fallback",
       "translated_by": "mt",
       "sentiment_pl": "NEUTRALNA"
-    },
-    {
-      "id": "2239e617062a7ad6",
-      "source": "FinancialJuice",
-      "url": "https://www.financialjuice.com/News/9909252/Trump-Cubans-told-Rubio-they-want-peace---Fox-News.aspx?xy=rss",
-      "title_original": "Trump: Cubans told Rubio they want peace - Fox News.",
-      "published_at": "2026-12-28T14:09+01:00",
-      "time_pl": "14:09",
-      "title_pl": "Trump: Kubańczycy powiedzieli Rubio, że chcą pokoju – Fox News.",
-      "summary_pl": "Wiadomość rynkowa (FinancialJuice) dotycząca spółek lub nastrojów na giełdzie USA.",
-      "category": "WAŻNE",
-      "impact": 4,
-      "direction": "WZROSTOWY",
-      "ai": "fallback",
-      "translated_by": "mt",
-      "sentiment_pl": "KORZYSTNA"
     }
   ],
   "analysis": {
-    "text_pl": "Notowania kontraktów NQ=F utrzymują się w krótkoterminowym trendzie wzrostowym powyżej EMA20 przy wskaźniku RSI na poziomie 58. Sytuację techniczną zakłócają jednak nagłe obawy geopolityczne po amerykańskim uderzeniu na Kubę oraz restrykcje eksportowe na chipy.",
-    "source": "gemini"
+    "text_pl": "Na interwale 15m kontrakt NQ=F pokazuje tendencję wzrostową (EMA20 > EMA50 · RSI 58), kupujący mają przewagę. Najważniejsze czynniki: „Indeksy Dow, S&P 500 i Nasdaq zakończyły sesję na niższych poziomach, ponieważ ustawa ograniczająca eksport chipów uderzyła w akcje spółek technologicznych” (wpływ 4/5) oraz „Spadek notowań Micron i SK Hynix po usunięciu przez USA głównego chińskiego producenta układów scalonych z listy firm wojskowych” (wpływ 4/5); kierunek warto potwierdzić na wykresie.",
+    "source": "fallback"
   },
   "meta": {
-    "ai": "gemini",
-    "ai_note": "gemini-3.5-flash-lite",
+    "ai": "fallback",
+    "ai_note": "gemini-flash-latest: HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do",
     "news_count": 20,
     "feeds": [
       "FinancialJuice: 100",
@@ -382,18 +388,21 @@
       "Yahoo Finance QQQ: 20",
       "Yahoo Finance NVDA: 19",
       "Yahoo Finance AAPL: 17",
-      "Yahoo Finance MSFT: 19",
-      "Google News Nasdaq: BLAD HTTPError",
+      "Yahoo Finance MSFT: 20",
+      "Google News Nasdaq: 100",
       "Google News Fed: 100",
       "Google News Big Tech: 100",
       "Google News Geopolitics: 100",
       "Federal Reserve: 20"
     ],
-    "push_sent": [],
+    "push_sent": [
+      "Indeksy Dow, S&P 500 i Nasdaq zakończyły sesję na niższych poziomach, ponieważ ustawa ograniczająca eksport chipów uderzyła w akcje spółek technologicznych",
+      "Trump o Kubie: Nie możemy być pewni, że znaleźliśmy wszystkie drony."
+    ],
     "generator": "us100-market-radar backend",
     "ai_state": {
-      "last_attempt_at": "2026-12-28T21:01:36+00:00",
-      "last_ok": true,
+      "last_attempt_at": "2026-12-28T21:05:50+00:00",
+      "last_ok": false,
       "last_success_at": "2026-12-28T21:01:36+00:00"
     }
   }

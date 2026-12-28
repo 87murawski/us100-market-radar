@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-28T21:01:36+00:00",
+  "updated_at": "2026-12-28T21:05:50+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -214,7 +214,9 @@
     "0a3921a2bfc8ef75": "2026-12-28T18:51:08+00:00",
     "eb9c315c119e5457": "2026-12-28T18:51:08+00:00",
     "96c2226c06ea0386": "2026-12-28T19:41:02+00:00",
-    "13e3e4a0fe7c28c9": "2026-12-28T20:16:06+00:00"
+    "13e3e4a0fe7c28c9": "2026-12-28T20:16:06+00:00",
+    "ab7d20d50ec23f87": "2026-12-28T21:05:50+00:00",
+    "96527d7d201eeb7e": "2026-12-28T21:05:50+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -322,7 +324,9 @@
     "ddaa9711b21f1cb7": "2026-12-28T18:36:07+00:00",
     "0a3921a2bfc8ef75": "2026-12-28T18:51:08+00:00",
     "eb9c315c119e5457": "2026-12-28T18:51:08+00:00",
-    "13e3e4a0fe7c28c9": "2026-12-28T20:16:06+00:00"
+    "13e3e4a0fe7c28c9": "2026-12-28T20:16:06+00:00",
+    "ab7d20d50ec23f87": "2026-12-28T21:05:50+00:00",
+    "96527d7d201eeb7e": "2026-12-28T21:05:50+00:00"
   },
   "translations": {
     "Stock Market Today, Dec. 28: Markets Weigh Cuba Strike and Trump’s Chip Bill Reversal as Final Trading Week Begins": "Giełda dzisiaj, 28 grudnia: Rynki grożą strajkiem Kuby i cofnięciem ustawy o chipach Trumpa wraz z rozpoczęciem ostatniego tygodnia handlowego",
@@ -396,7 +400,9 @@
     "Tech Slips on Cuba Strike, China Chip Curbs; Natural Gas Sinks 15%: Stock Market Today": "Spadek sektora technologicznego po ataku na Kubie, ograniczenia dotyczące chińskich układów scalonych; cena gazu ziemnego spada o 15%: dzisiejsza sesja na giełdzie",
     "AMD CEO Lisa Su Sold $16 Million of Stock Earlier This Month. Shares Are Still Up 120% This Year Despite a 7% Weekly Slide": "Dyrektor generalna AMD, Lisa Su, sprzedała na początku tego miesiąca akcje o wartości 16 milionów dolarów. W tym roku akcje nadal rosną o 120%, pomimo spadku o 7% w ciągu tygodnia",
     "Nvidia, AMD and Micron Stocks Leads Chip Sell-Off as U.S. Export Curbs Loom": "Akcje Nvidia, AMD i Micron na czele wyprzedaży akcji producentów układów scalonych w związku z nadchodzącymi ograniczeniami eksportu w USA",
-    "US Tech Stocks and China Concept Stocks Fall in Tandem; Nvidia Drops Over 2%, Bilibili Plunges More Than 6%": "Amerykańskie akcje spółek technologicznych i chińskie akcje spółek koncepcyjnych spadają w parze; Nvidia traci ponad 2%, Bilibili ponad 6%"
+    "US Tech Stocks and China Concept Stocks Fall in Tandem; Nvidia Drops Over 2%, Bilibili Plunges More Than 6%": "Amerykańskie akcje spółek technologicznych i chińskie akcje spółek koncepcyjnych spadają w parze; Nvidia traci ponad 2%, Bilibili ponad 6%",
+    "Dow, S&P 500 and Nasdaq end lower as bill to curb chip exports hurts tech stocks": "Indeksy Dow, S&P 500 i Nasdaq zakończyły sesję na niższych poziomach, ponieważ ustawa ograniczająca eksport chipów uderzyła w akcje spółek technologicznych",
+    "Trump on Cuba: Can't be confident we got every last drone.": "Trump o Kubie: Nie możemy być pewni, że znaleźliśmy wszystkie drony."
   },
   "notified_events": [
     {
@@ -488,6 +494,16 @@
       "id": "eb9c315c119e5457",
       "title": "US Tech Stocks and China Concept Stocks Fall in Tandem; Nvidia Drops Over 2%, Bilibili Plunges More Than 6%",
       "at": "2026-12-28T18:51:08+00:00"
+    },
+    {
+      "id": "ab7d20d50ec23f87",
+      "title": "Dow, S&P 500 and Nasdaq end lower as bill to curb chip exports hurts tech stocks",
+      "at": "2026-12-28T21:05:50+00:00"
+    },
+    {
+      "id": "96527d7d201eeb7e",
+      "title": "Trump on Cuba: Can't be confident we got every last drone.",
+      "at": "2026-12-28T21:05:50+00:00"
     }
   ]
 }
