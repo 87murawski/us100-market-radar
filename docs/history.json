@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-28T16:05:56+01:00",
-  "updated_label": "Historia zaktualizowana: 28.12.2026 16:05 (czas PL)",
+  "updated_at": "2026-12-28T16:25:52+01:00",
+  "updated_label": "Historia zaktualizowana: 28.12.2026 16:25 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-28T15:05:56+00:00",
+  "last_headline_ai_at": "2026-12-28T15:25:52+00:00",
   "items": [
     {
       "id": "55464133a54b995c",
@@ -97,9 +97,9 @@
     },
     {
       "id": "7d533976dd23a42c",
-      "title_pl": "Efektywna stopa funduszy federalnych na poziomie 4,14%",
+      "title_pl": "Efektywna stawka funduszy Fed na poziomie 4,14%",
       "title_original": "Effective Fed funds rate 4.14% Dec. 24 vs 4.14% Dec. 23",
-      "summary_pl": "Stabilne koszty pieniądza nie zmieniają na razie oczekiwań wobec polityki monetarnej Fed.",
+      "summary_pl": "Stabilne stopy procentowe nie zmieniają bieżącego obrazu polityki monetarnej.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -772,9 +772,9 @@
     },
     {
       "id": "2d3a619a3853fa5d",
-      "title_pl": "Kontrakty na Nasdaq 100 spadają po amerykańskim uderzeniu militarnym na Kubę",
+      "title_pl": "Kontrakty na Nasdaq 100 spadają po uderzeniu militarnym USA na Kubę",
       "title_original": "Nasdaq 100 Futures Drop Nearly 1.5% After US Launches Military Strike on Cuba",
-      "summary_pl": "Geopolityczna eskalacja wywołuje awersję do ryzyka i silną przecenę kontraktów na indeks.",
+      "summary_pl": "Geopolityczna eskalacja uderza w nastroje na Wall Street i wywołuje wyprzedaż kontraktów.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "SPADKOWY",
@@ -3279,9 +3279,9 @@
     {
       "date": "2026-12-28",
       "date_pl": "poniedziałek, 28.12.2026",
-      "headline_pl": "Amerykańskie akcje i kontrakty spadają po ataku na Kubę oraz ograniczeniach eksportu chipów AI",
+      "headline_pl": "Spadek amerykańskich kontraktów terminowych po ataku USA na Kubę i restrykcjach dotyczących chipów",
       "headline_source": "gemini",
-      "items_sig": "2525b35441b0",
+      "items_sig": "a90239e2da0d",
       "items": [
         {
           "id": "55464133a54b995c",
@@ -3375,9 +3375,9 @@
         },
         {
           "id": "7d533976dd23a42c",
-          "title_pl": "Efektywna stopa funduszy federalnych na poziomie 4,14%",
+          "title_pl": "Efektywna stawka funduszy Fed na poziomie 4,14%",
           "title_original": "Effective Fed funds rate 4.14% Dec. 24 vs 4.14% Dec. 23",
-          "summary_pl": "Stabilne koszty pieniądza nie zmieniają na razie oczekiwań wobec polityki monetarnej Fed.",
+          "summary_pl": "Stabilne stopy procentowe nie zmieniają bieżącego obrazu polityki monetarnej.",
           "category": "MAKRO",
           "impact": 3,
           "direction": "NEUTRALNY",
@@ -4050,9 +4050,9 @@
         },
         {
           "id": "2d3a619a3853fa5d",
-          "title_pl": "Kontrakty na Nasdaq 100 spadają po amerykańskim uderzeniu militarnym na Kubę",
+          "title_pl": "Kontrakty na Nasdaq 100 spadają po uderzeniu militarnym USA na Kubę",
           "title_original": "Nasdaq 100 Futures Drop Nearly 1.5% After US Launches Military Strike on Cuba",
-          "summary_pl": "Geopolityczna eskalacja wywołuje awersję do ryzyka i silną przecenę kontraktów na indeks.",
+          "summary_pl": "Geopolityczna eskalacja uderza w nastroje na Wall Street i wywołuje wyprzedaż kontraktów.",
           "category": "WAŻNE",
           "impact": 4,
           "direction": "SPADKOWY",
