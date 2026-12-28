@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-28T23:51:14+01:00",
-  "updated_time_pl": "23:51",
-  "updated_label": "Aktualizacja: 23:51 (czas PL)",
+  "updated_at": "2026-12-28T23:55:54+01:00",
+  "updated_time_pl": "23:55",
+  "updated_label": "Aktualizacja: 23:55 (czas PL)",
   "market": {
     "symbol": "^NDX",
     "label": "US100 (^NDX · zamknięcie sesji 22:00 · nie XTB)",
@@ -19,41 +19,41 @@
     "day_high": 27949.277,
     "day_low": 27651.709,
     "data_ok": true,
-    "note": "Cena zamknięcia indeksu Nasdaq 100 (^NDX) o 22:00 z Yahoo Finance – może różnić się od ceny US100 na XTB. Po sesji QQQ: -0,27% względem zamknięcia; tendencja i strzałka 'teraz' są liczone na żywo z QQQ.",
+    "note": "Cena zamknięcia indeksu Nasdaq 100 (^NDX) o 22:00 z Yahoo Finance – może różnić się od ceny US100 na XTB. Po sesji QQQ: -0,29% względem zamknięcia; tendencja i strzałka 'teraz' są liczone na żywo z QQQ.",
     "live_qqq": {
       "symbol": "QQQ",
-      "price": 678.97,
+      "price": 678.85,
       "prev_close": 680.84,
-      "change_pct": -0.275,
-      "time_pl": "23:50",
-      "time_ts": 1798498215,
-      "label": "QQQ na żywo: -0,27% (23:50) · nie XTB",
-      "change_15m_pct": 0.032,
-      "change_15m_label": "15 min: +0,03%"
+      "change_pct": -0.292,
+      "time_pl": "23:54",
+      "time_ts": 1798498446,
+      "label": "QQQ na żywo: -0,29% (23:54) · nie XTB",
+      "change_15m_pct": -0.019,
+      "change_15m_label": "15 min: -0,02%"
     }
   },
   "trend": {
     "status": "WZROSTOWY",
-    "basis": "Trend na żywo: QQQ 23:50",
-    "detail": "EMA20 > EMA50 · RSI 63 · QQQ -0,27% (po sesji)",
-    "ema5": 678.9,
+    "basis": "Trend na żywo: QQQ 23:54",
+    "detail": "EMA20 > EMA50 · RSI 62 · QQQ -0,29% (po sesji)",
+    "ema5": 678.87,
     "ema20": 678.17,
     "ema50": 677.34,
-    "rsi14": 62.6,
+    "rsi14": 61.7,
     "atr14": 0.71,
-    "ema_gap_atr": 1.166,
+    "ema_gap_atr": 1.165,
     "ema20_slope_1h": 0.35,
-    "close_15m": 678.97,
-    "strength": 92,
+    "close_15m": 678.85,
+    "strength": 91,
     "interval": "15m",
     "source": "QQQ",
-    "source_time_pl": "23:50",
-    "source_change_pct": -0.275,
+    "source_time_pl": "23:54",
+    "source_change_pct": -0.292,
     "move_now": {
       "status": "KONSOLIDACJA",
       "label": "teraz",
       "basis": "1m · ostatnie 25 min",
-      "bar_ts": 1798498215,
+      "bar_ts": 1798498446,
       "range_high": 679.07,
       "range_low": 678.67
     }
@@ -88,6 +88,21 @@
       "direction": "SPADKOWY",
       "ai": "fallback",
       "translated_by": "mt",
+      "sentiment_pl": "NIEKORZYSTNA"
+    },
+    {
+      "id": "145108d0ff934fec",
+      "source": "Google News Geopolitics / Benzinga",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNaHo2NmxYdzdobjJXZDduLUhzS0RoMW9YYTltTXpfa2cxRlV4b0tBNWVraFY3Rm5VZXdfTHh0ZWRaWkU1STZ4SVlxTEM5M1NOeWgyWDNPMFZjeklKdm96cVBUYWdmMWd2aXdYQmxIYnpoT0lqcFdtZHVCeEprZ2pkdmI5SEc5RVhjbUlEcVBXS09VeC1mUDFqZWo4aWNBbkQwU0dQdHpXSzdrY2VfN19uUDFONlVKVThuUlRsQi1hUXFyOVctemRXX2lkbWNvOF9CVkFFT3FqMXVMMHRsWF9XLTJDdW02NUhqRUNWSFprLUJhZmtYeEVQNVpteGhGQQ?oc=5",
+      "title_original": "Stock Market Today: Dow Jones, S&P 500, Nasdaq 100 Futures Fall After Trump Announces US Strike on Cuba",
+      "published_at": "2026-12-28T14:37+01:00",
+      "time_pl": "14:37",
+      "title_pl": "Kontrakty na Nasdaq 100 spadają po ataku USA na Kubę",
+      "summary_pl": "Geopolityczny szok wywołany interwencją w sprawie Kuby wywiera presję spadkową na amerykańskie indeksy.",
+      "category": "WAŻNE",
+      "impact": 4,
+      "direction": "SPADKOWY",
+      "ai": "gemini",
       "sentiment_pl": "NIEKORZYSTNA"
     },
     {
@@ -167,51 +182,6 @@
       "sentiment_pl": "NIEKORZYSTNA"
     },
     {
-      "id": "ae31db794d936b9e",
-      "source": "FinancialJuice",
-      "url": "https://www.financialjuice.com/News/9909450/Trump-ends-news-conference-on-Cuba.aspx?xy=rss",
-      "title_original": "Trump ends news conference on Cuba",
-      "published_at": "2026-12-28T16:40+01:00",
-      "time_pl": "16:40",
-      "title_pl": "Trump zakończył konferencję prasową dotyczącą sytuacji w sprawie Kuby",
-      "summary_pl": "Koniec wystąpienia zmniejsza bieżącą niepewność medialną, choć geopolityczne ryzyko dla rynków akcji pozostaje wysokie.",
-      "category": "RYNEK",
-      "impact": 3,
-      "direction": "NEUTRALNY",
-      "ai": "gemini",
-      "sentiment_pl": "NEUTRALNA"
-    },
-    {
-      "id": "96527d7d201eeb7e",
-      "source": "FinancialJuice",
-      "url": "https://www.financialjuice.com/News/9909427/Trump-on-Cuba-Cant-be-confident-we-got-every-last-drone.aspx?xy=rss",
-      "title_original": "Trump on Cuba: Can't be confident we got every last drone.",
-      "published_at": "2026-12-28T16:20+01:00",
-      "time_pl": "16:20",
-      "title_pl": "Trump w sprawie Kuby: Nie można być pewnym zniszczenia wszystkich dronów",
-      "summary_pl": "Brak pełnej pewności co do skutków operacji militarnej utrzymuje podwyższoną ostrożność inwestorów na kontraktach.",
-      "category": "WAŻNE",
-      "impact": 4,
-      "direction": "NEUTRALNY",
-      "ai": "gemini",
-      "sentiment_pl": "NEUTRALNA"
-    },
-    {
-      "id": "8f3a92a2a58a13f8",
-      "source": "FinancialJuice",
-      "url": "https://www.financialjuice.com/News/9909436/Dallas-Fed-Mfg-Bus-Index-Actual--19-Forecast-5-Previous-680.aspx?xy=rss",
-      "title_original": "Dallas Fed Mfg. Bus. Index Actual -1.9 (Forecast 5, Previous 6.80)",
-      "published_at": "2026-12-28T16:31+01:00",
-      "time_pl": "16:31",
-      "title_pl": "Indeks aktywności biznesowej Dallas Fed -1,9",
-      "summary_pl": "Indeks aktywności biznesowej Dallas Fed -1,9",
-      "category": "MAKRO",
-      "impact": 3,
-      "direction": "NEUTRALNY",
-      "ai": "gemini",
-      "sentiment_pl": "NEUTRALNA"
-    },
-    {
       "id": "e28bfdfc7f852a6b",
       "source": "FinancialJuice",
       "url": "https://www.financialjuice.com/News/9909321/Trump-Some-Congress-leaders-were-contacted-before-strikes---NBC.aspx?xy=rss",
@@ -240,10 +210,40 @@
       "direction": "WZROSTOWY",
       "ai": "gemini",
       "sentiment_pl": "KORZYSTNA"
+    },
+    {
+      "id": "ae31db794d936b9e",
+      "source": "FinancialJuice",
+      "url": "https://www.financialjuice.com/News/9909450/Trump-ends-news-conference-on-Cuba.aspx?xy=rss",
+      "title_original": "Trump ends news conference on Cuba",
+      "published_at": "2026-12-28T16:40+01:00",
+      "time_pl": "16:40",
+      "title_pl": "Trump zakończył konferencję prasową dotyczącą Kuby",
+      "summary_pl": "Wypowiedzi amerykańskiej administracji o możliwych kolejnych działaniach potęgują niepewność.",
+      "category": "RYNEK",
+      "impact": 3,
+      "direction": "NEUTRALNY",
+      "ai": "gemini",
+      "sentiment_pl": "NEUTRALNA"
+    },
+    {
+      "id": "8f3a92a2a58a13f8",
+      "source": "FinancialJuice",
+      "url": "https://www.financialjuice.com/News/9909436/Dallas-Fed-Mfg-Bus-Index-Actual--19-Forecast-5-Previous-680.aspx?xy=rss",
+      "title_original": "Dallas Fed Mfg. Bus. Index Actual -1.9 (Forecast 5, Previous 6.80)",
+      "published_at": "2026-12-28T16:31+01:00",
+      "time_pl": "16:31",
+      "title_pl": "Indeks aktywności biznesowej Dallas Fed -1,9",
+      "summary_pl": "Indeks aktywności biznesowej Dallas Fed -1,9",
+      "category": "MAKRO",
+      "impact": 3,
+      "direction": "NEUTRALNY",
+      "ai": "gemini",
+      "sentiment_pl": "NEUTRALNA"
     }
   ],
   "analysis": {
-    "text_pl": "Notowania QQQ utrzymują techniczną strukturę wzrostową z EMA20 powyżej EMA50 oraz RSI na poziomie 63, pomimo niedawnej sesji zakończonej spadkiem o 0,27% i zamknięcia rynku. Głównymi motorami zmienności ostatnich godzin są nieoczekiwane uderzenie militarne USA na Kubę oraz nowe ograniczenia eksportu chipów do Chin, które wywierają presję na sektory technologiczne.",
+    "text_pl": "Indeks QQQ na interwale 15m utrzymuje się w układzie wzrostowym (EMA20 > EMA50, RSI 62), mimo że notowania pozasesyjne wskazują na lekką korektę o 0,29%. Główne rynkowe obawy napędzane są obecnie przez niespodziewany atak wojskowy USA na Kubę oraz zaostrzające się restrykcje handlowe wobec Chin.",
     "source": "gemini"
   },
   "meta": {
@@ -266,16 +266,16 @@
       "Yahoo Finance MSFT: 20",
       "Google News Nasdaq: 100",
       "Google News Fed: 100",
-      "Google News Big Tech: 100",
+      "Google News Big Tech: BLAD HTTPError",
       "Google News Geopolitics: 100",
       "Federal Reserve: 20"
     ],
     "push_sent": [],
     "generator": "us100-market-radar backend",
     "ai_state": {
-      "last_attempt_at": "2026-12-28T22:51:14+00:00",
+      "last_attempt_at": "2026-12-28T22:55:54+00:00",
       "last_ok": true,
-      "last_success_at": "2026-12-28T22:51:14+00:00"
+      "last_success_at": "2026-12-28T22:55:54+00:00"
     }
   }
 }

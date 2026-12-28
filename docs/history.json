@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-28T23:51:14+01:00",
-  "updated_label": "Historia zaktualizowana: 28.12.2026 23:51 (czas PL)",
+  "updated_at": "2026-12-28T23:55:54+01:00",
+  "updated_label": "Historia zaktualizowana: 28.12.2026 23:55 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-28T22:51:14+00:00",
+  "last_headline_ai_at": "2026-12-28T22:55:54+00:00",
   "items": [
     {
       "id": "fb0e3f5b62e6cf86",
@@ -67,9 +67,9 @@
     },
     {
       "id": "ae31db794d936b9e",
-      "title_pl": "Trump zakończył konferencję prasową dotyczącą sytuacji w sprawie Kuby",
+      "title_pl": "Trump zakończył konferencję prasową dotyczącą Kuby",
       "title_original": "Trump ends news conference on Cuba",
-      "summary_pl": "Koniec wystąpienia zmniejsza bieżącą niepewność medialną, choć geopolityczne ryzyko dla rynków akcji pozostaje wysokie.",
+      "summary_pl": "Wypowiedzi amerykańskiej administracji o możliwych kolejnych działaniach potęgują niepewność.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -1033,9 +1033,9 @@
     {
       "date": "2026-12-28",
       "date_pl": "poniedziałek, 28.12.2026",
-      "headline_pl": "Spadek kontraktów na Nasdaq 100 i spółek technologicznych po działaniach USA wobec Kuby i ustawie o chipach",
+      "headline_pl": "Spadek kontraktów na Nasdaq i akcji technologicznych w obliczu napięć wokół Kuby i nowych przepisów dotyczących chipów",
       "headline_source": "gemini",
-      "items_sig": "d4a80780bed0",
+      "items_sig": "1d38306c0d90",
       "items": [
         {
           "id": "fb0e3f5b62e6cf86",
@@ -1099,9 +1099,9 @@
         },
         {
           "id": "ae31db794d936b9e",
-          "title_pl": "Trump zakończył konferencję prasową dotyczącą sytuacji w sprawie Kuby",
+          "title_pl": "Trump zakończył konferencję prasową dotyczącą Kuby",
           "title_original": "Trump ends news conference on Cuba",
-          "summary_pl": "Koniec wystąpienia zmniejsza bieżącą niepewność medialną, choć geopolityczne ryzyko dla rynków akcji pozostaje wysokie.",
+          "summary_pl": "Wypowiedzi amerykańskiej administracji o możliwych kolejnych działaniach potęgują niepewność.",
           "category": "RYNEK",
           "impact": 3,
           "direction": "NEUTRALNY",
