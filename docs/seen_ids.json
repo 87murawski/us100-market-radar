@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-28T14:36:08+00:00",
+  "updated_at": "2026-12-28T14:41:08+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -284,7 +284,9 @@
     "2239e617062a7ad6": "2026-12-28T13:56:07+00:00",
     "a1a733382f47d9fd": "2026-12-28T14:11:08+00:00",
     "e28bfdfc7f852a6b": "2026-12-28T14:16:02+00:00",
-    "74d38435c929e99c": "2026-12-28T14:36:08+00:00"
+    "74d38435c929e99c": "2026-12-28T14:36:08+00:00",
+    "8b2b8ae41b254fd3": "2026-12-28T14:41:08+00:00",
+    "66655431a7240fdc": "2026-12-28T14:41:08+00:00"
   },
   "translations": {
     "Stock Market Today, Dec. 28: Markets Weigh Cuba Strike and Trump’s Chip Bill Reversal as Final Trading Week Begins": "Giełda dzisiaj, 28 grudnia: Rynki grożą strajkiem Kuby i cofnięciem ustawy o chipach Trumpa wraz z rozpoczęciem ostatniego tygodnia handlowego",
@@ -409,6 +411,16 @@
       "id": "e28bfdfc7f852a6b",
       "title": "Trump: Some Congress leaders were contacted before strikes - NBC.",
       "at": "2026-12-28T14:16:02+00:00"
+    },
+    {
+      "id": "8b2b8ae41b254fd3",
+      "title": "Update: Shares of US Chipmakers Fall, Rare Earth Stocks Rise Premarket as Trump to Allow Export Controls Modernization Act to Become Law",
+      "at": "2026-12-28T14:41:08+00:00"
+    },
+    {
+      "id": "66655431a7240fdc",
+      "title": "Russian Foreign Ministry: US strike was irresponsible and aimed at undermining stability and security in Latin America",
+      "at": "2026-12-28T14:41:08+00:00"
     }
   ]
 }
