@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T00:16:06+01:00",
-  "updated_label": "Historia zaktualizowana: 29.12.2026 00:16 (czas PL)",
+  "updated_at": "2026-12-29T00:25:50+01:00",
+  "updated_label": "Historia zaktualizowana: 29.12.2026 00:25 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-28T23:11:23+00:00",
+  "last_headline_ai_at": "2026-12-28T23:25:50+00:00",
   "items": [
     {
       "id": "fb0e3f5b62e6cf86",
@@ -82,9 +82,9 @@
     },
     {
       "id": "eb9c315c119e5457",
-      "title_pl": "Amerykańskie spółki technologiczne i chińskie akcje tracą w tandemie",
+      "title_pl": "Spółki technologiczne i chińskie notują spadki",
       "title_original": "US Tech Stocks and China Concept Stocks Fall in Tandem; Nvidia Drops Over 2%, Bilibili Plunges More Than 6%",
-      "summary_pl": "Nvidia notuje wyraźny spadek na tle pogarszających się relacji handlowych z Państwem Środka.",
+      "summary_pl": "Szeroka wyprzedaż w sektorze tech dotyka m.in. akcji Nvidia.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "SPADKOWY",
@@ -127,9 +127,9 @@
     },
     {
       "id": "6c817ced7d62ec97",
-      "title_pl": "Trump w sprawie Kuby: faza pierwsza się zaczyna, ale to nie koniec",
+      "title_pl": "Trump w sprawie Kuby: faza pierwsza się zaczyna, to nie koniec",
       "title_original": "Trump on Cuba: Phase one starts now, but it's not the end",
-      "summary_pl": "Zapowiedź dalszych działań podtrzymuje napięcie geopolityczne na rynkach finansowych.",
+      "summary_pl": "Zapowiedź dalszych kroków politycznych utrzymuje podwyższone ryzyko rynkowe.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "SPADKOWY",
@@ -1093,9 +1093,9 @@
     {
       "date": "2026-12-28",
       "date_pl": "poniedziałek, 28.12.2026",
-      "headline_pl": "Kontrakty na Nasdaq 100 spadają po atakach USA na Kubę i słabości spółek technologicznych",
+      "headline_pl": "Spadek kontraktów na Nasdaq 100 i spółek technologicznych po atakach USA na Kubę i nowych przepisach dotyczących chipów",
       "headline_source": "gemini",
-      "items_sig": "fadf2c077b3f",
+      "items_sig": "07c30c7a1ac8",
       "items": [
         {
           "id": "fb0e3f5b62e6cf86",
@@ -1174,9 +1174,9 @@
         },
         {
           "id": "eb9c315c119e5457",
-          "title_pl": "Amerykańskie spółki technologiczne i chińskie akcje tracą w tandemie",
+          "title_pl": "Spółki technologiczne i chińskie notują spadki",
           "title_original": "US Tech Stocks and China Concept Stocks Fall in Tandem; Nvidia Drops Over 2%, Bilibili Plunges More Than 6%",
-          "summary_pl": "Nvidia notuje wyraźny spadek na tle pogarszających się relacji handlowych z Państwem Środka.",
+          "summary_pl": "Szeroka wyprzedaż w sektorze tech dotyka m.in. akcji Nvidia.",
           "category": "WAŻNE",
           "impact": 4,
           "direction": "SPADKOWY",
@@ -1219,9 +1219,9 @@
         },
         {
           "id": "6c817ced7d62ec97",
-          "title_pl": "Trump w sprawie Kuby: faza pierwsza się zaczyna, ale to nie koniec",
+          "title_pl": "Trump w sprawie Kuby: faza pierwsza się zaczyna, to nie koniec",
           "title_original": "Trump on Cuba: Phase one starts now, but it's not the end",
-          "summary_pl": "Zapowiedź dalszych działań podtrzymuje napięcie geopolityczne na rynkach finansowych.",
+          "summary_pl": "Zapowiedź dalszych kroków politycznych utrzymuje podwyższone ryzyko rynkowe.",
           "category": "WAŻNE",
           "impact": 4,
           "direction": "SPADKOWY",
