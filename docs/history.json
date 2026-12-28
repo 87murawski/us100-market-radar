@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-28T19:36:07+01:00",
-  "updated_label": "Historia zaktualizowana: 28.12.2026 19:36 (czas PL)",
+  "updated_at": "2026-12-28T19:41:16+01:00",
+  "updated_label": "Historia zaktualizowana: 28.12.2026 19:41 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-28T18:31:29+00:00",
+  "last_headline_ai_at": "2026-12-28T18:41:16+00:00",
   "items": [
     {
       "id": "ddaa9711b21f1cb7",
@@ -3523,8 +3523,8 @@
     {
       "date": "2026-12-28",
       "date_pl": "poniedziałek, 28.12.2026",
-      "headline_pl": "Kontrakty na giełdy w USA spadają po ataku na Kubę i restrykcjach chipowych; Lokalne akcje spadły o 2,4% w wyniku amerykańskich ceł",
-      "headline_source": "fallback",
+      "headline_pl": "Spadki na Wall Street i wyprzedaż spółek technologicznych po ataku na Kubę oraz ograniczeniach eksportu chipów",
+      "headline_source": "gemini",
       "items_sig": "dfb765f21dee",
       "items": [
         {
