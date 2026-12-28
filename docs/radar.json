@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-28T23:11:03+01:00",
-  "updated_time_pl": "23:11",
-  "updated_label": "Aktualizacja: 23:11 (czas PL)",
+  "updated_at": "2026-12-28T23:16:08+01:00",
+  "updated_time_pl": "23:16",
+  "updated_label": "Aktualizacja: 23:16 (czas PL)",
   "market": {
     "symbol": "^NDX",
     "label": "US100 (^NDX · na żywo · nie XTB)",
@@ -14,8 +14,8 @@
     "market_open": false,
     "data_stale": false,
     "status": "ZAMKNIĘTY",
-    "last_trade_pl": "28.12.2026 23:11",
-    "last_trade_ts": 1798495862,
+    "last_trade_pl": "28.12.2026 23:15",
+    "last_trade_ts": 1798496158,
     "day_high": 27949.277,
     "day_low": 27651.709,
     "data_ok": true,
@@ -23,7 +23,7 @@
   },
   "trend": {
     "status": "WZROSTOWY",
-    "basis": "Trend na żywo: ^NDX 23:11",
+    "basis": "Trend na żywo: ^NDX 23:15",
     "detail": "EMA20 > EMA50 · RSI 58",
     "ema5": 27907.77,
     "ema20": 27874.02,
@@ -36,7 +36,7 @@
     "strength": 76,
     "interval": "15m",
     "source": "^NDX",
-    "source_time_pl": "23:11",
+    "source_time_pl": "23:15",
     "source_change_pct": -0.282,
     "move_now": {
       "status": "KONSOLIDACJA",
@@ -117,8 +117,8 @@
       "title_original": "Trump Wants Lower Interest Rates. Wall Street Is Debating How High They’ll Go.",
       "published_at": "2026-12-28T22:21+01:00",
       "time_pl": "22:21",
-      "title_pl": "Trump chce niższych stóp, a Wall Street debatuje o ich poziomie",
-      "summary_pl": "Dyskusja o ścieżce stóp procentowych Fed wpływa na długoterminową wycenę spółek technologicznych.",
+      "title_pl": "Trump chce niższych stóp procentowych, a Wall Street debatuje nad ich ścieżką",
+      "summary_pl": "Komentarze na temat polityki monetarnej podtrzymują debatę o przyszłych decyzjach Rezerwy Federalnej.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -363,7 +363,7 @@
     }
   ],
   "analysis": {
-    "text_pl": "Notowania kontraktów NQ=F utrzymują się powyżej średnich EMA20 i EMA50 przy RSI na poziomie 58, co wskazuje na techniczną przewagę kupujących mimo zamknięcia głównej sesji. Nastroje są jednak pod presją niedawnego amerykańskiego uderzenia militarnego na Kubę oraz obaw wokół nowych ograniczeń eksportu chipów do Chin.",
+    "text_pl": "Notowania kontraktów na Nasdaq 100 utrzymują się w technicznej strukturze wzrostowej powyżej średnich EMA20 i EMA50 przy RSI na poziomie 58, mimo że rynek pozostaje obecnie zamknięty. Główne czynniki rynkowe z ostatnich godzin to eskalacja napięć geopolitycznych po amerykańskim uderzeniu na Kubę oraz obawy związane z nowymi restrykcjami handlowymi i eksportowymi na chipy.",
     "source": "gemini"
   },
   "meta": {
@@ -393,9 +393,9 @@
     "push_sent": [],
     "generator": "us100-market-radar backend",
     "ai_state": {
-      "last_attempt_at": "2026-12-28T22:11:03+00:00",
+      "last_attempt_at": "2026-12-28T22:16:08+00:00",
       "last_ok": true,
-      "last_success_at": "2026-12-28T22:11:03+00:00"
+      "last_success_at": "2026-12-28T22:16:08+00:00"
     }
   }
 }
