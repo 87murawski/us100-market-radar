@@ -1,10 +1,26 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-28T16:25:52+01:00",
-  "updated_label": "Historia zaktualizowana: 28.12.2026 16:25 (czas PL)",
+  "updated_at": "2026-12-28T16:31:36+01:00",
+  "updated_label": "Historia zaktualizowana: 28.12.2026 16:31 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-28T15:25:52+00:00",
+  "last_headline_ai_at": "2026-12-28T15:31:36+00:00",
   "items": [
+    {
+      "id": "8f3a92a2a58a13f8",
+      "title_pl": "Indeks koniunktury w produkcji Fed z Dallas: wynik odczyt -1.9 (prognoza 5, poprzednio 6.80)",
+      "title_original": "Dallas Fed Mfg. Bus. Index Actual -1.9 (Forecast 5, Previous 6.80)",
+      "summary_pl": "Informacja makroekonomiczna (FinancialJuice), która może wpłynąć na nastroje na Nasdaq 100.",
+      "category": "MAKRO",
+      "impact": 3,
+      "direction": "NEUTRALNY",
+      "sentiment_pl": "NEUTRALNA",
+      "published_at": "2026-12-28T16:31+01:00",
+      "datetime_pl": "28.12.2026 16:31",
+      "source": "FinancialJuice",
+      "url": "https://www.financialjuice.com/News/9909436/Dallas-Fed-Mfg-Bus-Index-Actual--19-Forecast-5-Previous-680.aspx?xy=rss",
+      "ai": "fallback",
+      "translated_by": "gemini"
+    },
     {
       "id": "55464133a54b995c",
       "title_pl": "Trump w sprawie Kuby: Staraliśmy się wyeliminować drony szturmowe i program rakietowy. Ataki zakończyły się pełnym sukcesem.",
@@ -3279,10 +3295,26 @@
     {
       "date": "2026-12-28",
       "date_pl": "poniedziałek, 28.12.2026",
-      "headline_pl": "Spadek amerykańskich kontraktów terminowych po ataku USA na Kubę i restrykcjach dotyczących chipów",
+      "headline_pl": "Kontrakty terminowe na amerykańskie akcje spadają po ataku USA na Kubę i w obliczu nowych ograniczeń eksportu chipów",
       "headline_source": "gemini",
-      "items_sig": "a90239e2da0d",
+      "items_sig": "aaab608f8a27",
       "items": [
+        {
+          "id": "8f3a92a2a58a13f8",
+          "title_pl": "Indeks koniunktury w produkcji Fed z Dallas: wynik odczyt -1.9 (prognoza 5, poprzednio 6.80)",
+          "title_original": "Dallas Fed Mfg. Bus. Index Actual -1.9 (Forecast 5, Previous 6.80)",
+          "summary_pl": "Informacja makroekonomiczna (FinancialJuice), która może wpłynąć na nastroje na Nasdaq 100.",
+          "category": "MAKRO",
+          "impact": 3,
+          "direction": "NEUTRALNY",
+          "sentiment_pl": "NEUTRALNA",
+          "published_at": "2026-12-28T16:31+01:00",
+          "datetime_pl": "28.12.2026 16:31",
+          "source": "FinancialJuice",
+          "url": "https://www.financialjuice.com/News/9909436/Dallas-Fed-Mfg-Bus-Index-Actual--19-Forecast-5-Previous-680.aspx?xy=rss",
+          "ai": "fallback",
+          "translated_by": "gemini"
+        },
         {
           "id": "55464133a54b995c",
           "title_pl": "Trump w sprawie Kuby: Staraliśmy się wyeliminować drony szturmowe i program rakietowy. Ataki zakończyły się pełnym sukcesem.",

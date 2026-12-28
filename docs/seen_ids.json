@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-28T15:25:52+00:00",
+  "updated_at": "2026-12-28T15:31:36+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -194,7 +194,8 @@
     "8b2b8ae41b254fd3": "2026-12-28T14:36:08+00:00",
     "66655431a7240fdc": "2026-12-28T14:36:08+00:00",
     "55464133a54b995c": "2026-12-28T14:51:01+00:00",
-    "3f0e496915a90ac7": "2026-12-28T15:01:49+00:00"
+    "3f0e496915a90ac7": "2026-12-28T15:01:49+00:00",
+    "8f3a92a2a58a13f8": "2026-12-28T15:31:36+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -349,7 +350,8 @@
     "Update: Shares of US Chipmakers Fall, Rare Earth Stocks Rise Premarket as Trump to Allow Export Controls Modernization Act to Become Law": "Aktualizacja: Spadają akcje amerykańskich producentów chipów, rosną zapasy metali ziem rzadkich Przed wprowadzeniem na rynek, gdy Trump pozwala, aby ustawa o modernizacji kontroli eksportu stała się prawem",
     "Russian Foreign Ministry: US strike was irresponsible and aimed at undermining stability and security in Latin America": "Ministerstwo Spraw Zagranicznych Rosji: Atak USA był nieodpowiedzialny i miał na celu podważenie stabilności i bezpieczeństwa w Ameryce Łacińskiej",
     "Trump on Cuba: We sought to eliminate attack drones and the missile program. Strikes were a complete success.": "Trump na Kubie: Staraliśmy się wyeliminować drony szturmowe i program rakietowy. Ataki zakończyły się pełnym sukcesem.",
-    "Space Sector's Brutal Second Half Erases Pre-IPO Gains, But Wall Street Sees Recovery Ahead For Rocket Lab (NASDAQ: RKLB) and Intuitive Machines (NASDAQ: LUNR)": "Brutalna druga połowa sektora kosmicznego wymazuje zyski sprzed IPO, ale na Wall Street widać poprawę w przypadku Rocket Lab (NASDAQ: RKLB) i Intuitive Machines (NASDAQ: LUNR)"
+    "Space Sector's Brutal Second Half Erases Pre-IPO Gains, But Wall Street Sees Recovery Ahead For Rocket Lab (NASDAQ: RKLB) and Intuitive Machines (NASDAQ: LUNR)": "Brutalna druga połowa sektora kosmicznego wymazuje zyski sprzed IPO, ale na Wall Street widać poprawę w przypadku Rocket Lab (NASDAQ: RKLB) i Intuitive Machines (NASDAQ: LUNR)",
+    "Dallas Fed Mfg. Bus. Index Actual -1.9 (Forecast 5, Previous 6.80)": "Autobus Dallas Fed Mfg. Indeks Aktualny -1,9 (prognoza 5, poprzednia 6,80)"
   },
   "notified_events": [
     {
