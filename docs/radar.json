@@ -1,21 +1,21 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-28T17:51:05+01:00",
-  "updated_time_pl": "17:51",
-  "updated_label": "Aktualizacja: 17:51 (czas PL)",
+  "updated_at": "2026-12-28T17:55:52+01:00",
+  "updated_time_pl": "17:55",
+  "updated_label": "Aktualizacja: 17:55 (czas PL)",
   "market": {
     "symbol": "^NDX",
     "label": "US100 (^NDX · na żywo · nie XTB)",
-    "price": 27803.83,
-    "price_pl": "27 803,8",
+    "price": 27807.81,
+    "price_pl": "27 807,8",
     "prev_close": 28003.51,
-    "change_pct": -0.713,
-    "change_pl": "-0,71% · dzisiaj",
+    "change_pct": -0.699,
+    "change_pl": "-0,70% · dzisiaj",
     "market_open": true,
     "data_stale": false,
     "status": "NA ŻYWO",
-    "last_trade_pl": "28.12.2026 17:51",
-    "last_trade_ts": 1798476663,
+    "last_trade_pl": "28.12.2026 17:55",
+    "last_trade_ts": 1798476952,
     "day_high": 27859.717,
     "day_low": 27651.709,
     "data_ok": true,
@@ -23,28 +23,28 @@
   },
   "trend": {
     "status": "SPADKOWY",
-    "basis": "Trend na żywo: ^NDX 17:51",
-    "detail": "Cena < EMA20 · RSI 46 (tło: EMA20 > EMA50)",
-    "ema5": 27790.3,
-    "ema20": 27843.51,
-    "ema50": 27820.52,
-    "rsi14": 45.7,
-    "atr14": 57.87,
-    "ema_gap_atr": 0.397,
-    "ema20_slope_1h": -26.97,
-    "close_15m": 27803.83,
+    "basis": "Trend na żywo: ^NDX 17:55",
+    "detail": "EMA20 > EMA50 · RSI 46",
+    "ema5": 27791.45,
+    "ema20": 27843.82,
+    "ema50": 27820.65,
+    "rsi14": 46.1,
+    "atr14": 58.14,
+    "ema_gap_atr": 0.399,
+    "ema20_slope_1h": -26.66,
+    "close_15m": 27807.81,
     "strength": 56,
     "interval": "15m",
     "source": "^NDX",
-    "source_time_pl": "17:51",
-    "source_change_pct": -0.713,
+    "source_time_pl": "17:55",
+    "source_change_pct": -0.699,
     "move_now": {
       "status": "WZROSTOWY",
       "label": "teraz",
       "basis": "1m · ostatnie 25 min",
-      "bar_ts": 1798476655,
-      "range_high": 676.1,
-      "range_low": 674.13
+      "bar_ts": 1798476952,
+      "range_high": 676.17,
+      "range_low": 674.63
     }
   },
   "news": [
@@ -237,21 +237,6 @@
       "sentiment_pl": "NIEKORZYSTNA"
     },
     {
-      "id": "8f3a92a2a58a13f8",
-      "source": "FinancialJuice",
-      "url": "https://www.financialjuice.com/News/9909436/Dallas-Fed-Mfg-Bus-Index-Actual--19-Forecast-5-Previous-680.aspx?xy=rss",
-      "title_original": "Dallas Fed Mfg. Bus. Index Actual -1.9 (Forecast 5, Previous 6.80)",
-      "published_at": "2026-12-28T16:31+01:00",
-      "time_pl": "16:31",
-      "title_pl": "Indeks przemysłowy Dallas Fed spada do -1.9",
-      "summary_pl": "Gorsze od oczekiwań dane makroekonomiczne osłabiają sentyment inwestorów.",
-      "category": "MAKRO",
-      "impact": 3,
-      "direction": "NEUTRALNY",
-      "ai": "gemini",
-      "sentiment_pl": "NEUTRALNA"
-    },
-    {
       "id": "afa9744421e96bfa",
       "source": "FinancialJuice",
       "url": "https://www.financialjuice.com/News/9909477/Fed-bids-for-2-year-notes-total-68-bln-Fed-bids-for-6-Month-bills-total-77-bln.aspx?xy=rss",
@@ -277,6 +262,22 @@
       "title_pl": "Trump kończy konferencję prasową na temat Kuby",
       "summary_pl": "Wiadomość rynkowa (FinancialJuice) dotycząca spółek lub nastrojów na giełdzie USA.",
       "category": "RYNEK",
+      "impact": 3,
+      "direction": "NEUTRALNY",
+      "ai": "fallback",
+      "translated_by": "mt",
+      "sentiment_pl": "NEUTRALNA"
+    },
+    {
+      "id": "8f3a92a2a58a13f8",
+      "source": "FinancialJuice",
+      "url": "https://www.financialjuice.com/News/9909436/Dallas-Fed-Mfg-Bus-Index-Actual--19-Forecast-5-Previous-680.aspx?xy=rss",
+      "title_original": "Dallas Fed Mfg. Bus. Index Actual -1.9 (Forecast 5, Previous 6.80)",
+      "published_at": "2026-12-28T16:31+01:00",
+      "time_pl": "16:31",
+      "title_pl": "Autobus Dallas Fed Mfg. Indeks odczyt -1,9 (prognoza 5, poprzednia 6,80)",
+      "summary_pl": "Informacja makroekonomiczna (FinancialJuice), która może wpłynąć na nastroje na Nasdaq 100.",
+      "category": "MAKRO",
       "impact": 3,
       "direction": "NEUTRALNY",
       "ai": "fallback",
@@ -365,12 +366,12 @@
     }
   ],
   "analysis": {
-    "text_pl": "Notowania kontraktów na Nasdaq 100 (NQ=F) utrzymują się w trendzie spadkowym poniżej EMA20 przy RSI na poziomie 46, co odzwierciedla przewagę niedźwiedzi. Presję na rynek wywierają przede wszystkim nagły atak USA na Kubę oraz obawy wokół nowych ograniczeń eksportowych chipów do Chin.",
-    "source": "gemini"
+    "text_pl": "Na interwale 15m kontrakt NQ=F pokazuje tendencję spadkową (EMA20 > EMA50 · RSI 46), sprzedający mają przewagę. Najważniejsze czynniki: „Wall Street traci przez obawy o Chiny, Kubę i spółki chipowe” (wpływ 4/5) oraz „Akcje amerykańskich producentów chipów spadają przed sesją” (wpływ 4/5); kierunek warto potwierdzić na wykresie.",
+    "source": "fallback"
   },
   "meta": {
-    "ai": "gemini",
-    "ai_note": "gemini-3.5-flash-lite",
+    "ai": "fallback",
+    "ai_note": "gemini-flash-latest: HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do",
     "news_count": 20,
     "feeds": [
       "FinancialJuice: 100",
@@ -388,15 +389,15 @@
       "Yahoo Finance MSFT: 19",
       "Google News Nasdaq: 100",
       "Google News Fed: 100",
-      "Google News Big Tech: BLAD HTTPError",
+      "Google News Big Tech: 100",
       "Google News Geopolitics: 100",
       "Federal Reserve: 20"
     ],
     "push_sent": [],
     "generator": "us100-market-radar backend",
     "ai_state": {
-      "last_attempt_at": "2026-12-28T16:51:05+00:00",
-      "last_ok": true,
+      "last_attempt_at": "2026-12-28T16:55:52+00:00",
+      "last_ok": false,
       "last_success_at": "2026-12-28T16:51:05+00:00"
     }
   }
