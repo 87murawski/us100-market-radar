@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-28T22:39:40+01:00",
-  "updated_time_pl": "22:39",
-  "updated_label": "Aktualizacja: 22:39 (czas PL)",
+  "updated_at": "2026-12-28T22:46:03+01:00",
+  "updated_time_pl": "22:46",
+  "updated_label": "Aktualizacja: 22:46 (czas PL)",
   "market": {
     "symbol": "^NDX",
     "label": "US100 (^NDX · na żywo · nie XTB)",
@@ -14,8 +14,8 @@
     "market_open": true,
     "data_stale": false,
     "status": "NA ŻYWO",
-    "last_trade_pl": "28.12.2026 22:39",
-    "last_trade_ts": 1798493979,
+    "last_trade_pl": "28.12.2026 22:46",
+    "last_trade_ts": 1798494362,
     "day_high": 27949.277,
     "day_low": 27651.709,
     "data_ok": true,
@@ -23,7 +23,7 @@
   },
   "trend": {
     "status": "WZROSTOWY",
-    "basis": "Trend na żywo: ^NDX 22:39",
+    "basis": "Trend na żywo: ^NDX 22:46",
     "detail": "EMA20 > EMA50 · RSI 58",
     "ema5": 27907.77,
     "ema20": 27874.02,
@@ -36,7 +36,7 @@
     "strength": 76,
     "interval": "15m",
     "source": "^NDX",
-    "source_time_pl": "22:39",
+    "source_time_pl": "22:46",
     "source_change_pct": -0.282,
     "move_now": {
       "status": "KONSOLIDACJA",
@@ -314,21 +314,6 @@
       "sentiment_pl": "NEUTRALNA"
     },
     {
-      "id": "8f3a92a2a58a13f8",
-      "source": "FinancialJuice",
-      "url": "https://www.financialjuice.com/News/9909436/Dallas-Fed-Mfg-Bus-Index-Actual--19-Forecast-5-Previous-680.aspx?xy=rss",
-      "title_original": "Dallas Fed Mfg. Bus. Index Actual -1.9 (Forecast 5, Previous 6.80)",
-      "published_at": "2026-12-28T16:31+01:00",
-      "time_pl": "16:31",
-      "title_pl": "Indeks aktywności biznesowej Dallas Fed spada do -1.9",
-      "summary_pl": "Słabsze od oczekiwań dane makroekonomiczne sygnałem wolniejszego wzrostu w regionie.",
-      "category": "MAKRO",
-      "impact": 3,
-      "direction": "NEUTRALNY",
-      "ai": "gemini",
-      "sentiment_pl": "NEUTRALNA"
-    },
-    {
       "id": "88160f3ce7a0ad9a",
       "source": "Google News Fed / Palisadian-Post",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1GbGxQSGZHZkJXdmN0ZFQ0TmpKMF9BZFZEblktSDdlLW53Tm9UMFN5UmNZa0FXZE1oSnZ2eWlqNWdFN1d3bUhMUmhnMVQ1N0U2NUtpTnAwbDFHSWNlYXBwNTFfdkhvMjBTUDFCWmE4UHJHZTlp?oc=5",
@@ -359,15 +344,31 @@
       "ai": "fallback",
       "translated_by": "mt",
       "sentiment_pl": "NIEKORZYSTNA"
+    },
+    {
+      "id": "7d533976dd23a42c",
+      "source": "FinancialJuice",
+      "url": "https://www.financialjuice.com/News/9909309/Effective-Fed-funds-rate-414-Dec-24-vs-414-Dec-23.aspx?xy=rss",
+      "title_original": "Effective Fed funds rate 4.14% Dec. 24 vs 4.14% Dec. 23",
+      "published_at": "2026-12-28T14:59+01:00",
+      "time_pl": "14:59",
+      "title_pl": "Efektywna stopa funduszy Fed 4,14% 24 grudnia w porównaniu z 4,14% 23 grudnia",
+      "summary_pl": "Informacja makroekonomiczna (FinancialJuice), która może wpłynąć na nastroje na Nasdaq 100.",
+      "category": "MAKRO",
+      "impact": 3,
+      "direction": "NEUTRALNY",
+      "ai": "fallback",
+      "translated_by": "mt",
+      "sentiment_pl": "NEUTRALNA"
     }
   ],
   "analysis": {
-    "text_pl": "Notowania kontraktów NQ=F utrzymują się w krótkoterminowym trendzie wzrostowym (EMA20 > EMA50, RSI na poziomie 58), mimo nocnej presji podażowej. Rynek trawi nagłe doniesienia o amerykańskim uderzeniu militarnym na Kubę oraz nowe restrykcje eksportowe na chipy do Chin.",
+    "text_pl": "Notowania kontraktów NQ=F utrzymują się w krótkoterminowym trendzie wzrostowym nad EMA20 przy wskaźniku RSI na poziomie 58, mimo bieżącej dziennej korekty o 0,28%. Kluczowymi czynnikami kształtującymi nastroje pozostają eskalacja geopolityczna wokół ataku na Kubę oraz obawy o ograniczenia eksportu chipów do Chin.",
     "source": "gemini"
   },
   "meta": {
     "ai": "gemini",
-    "ai_note": "bez zmian (analiza AI odświeżana najwyżej co ok. 15 min)",
+    "ai_note": "gemini-3.5-flash-lite",
     "news_count": 20,
     "feeds": [
       "FinancialJuice: 100",
@@ -392,9 +393,9 @@
     "push_sent": [],
     "generator": "us100-market-radar backend",
     "ai_state": {
-      "last_attempt_at": "2026-12-28T21:35:52+00:00",
+      "last_attempt_at": "2026-12-28T21:46:03+00:00",
       "last_ok": true,
-      "last_success_at": "2026-12-28T21:35:52+00:00"
+      "last_success_at": "2026-12-28T21:46:03+00:00"
     }
   }
 }
