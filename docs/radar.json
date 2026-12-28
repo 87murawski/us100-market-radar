@@ -1,21 +1,21 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-28T21:58:54+01:00",
-  "updated_time_pl": "21:58",
-  "updated_label": "Aktualizacja: 21:58 (czas PL)",
+  "updated_at": "2026-12-28T22:01:36+01:00",
+  "updated_time_pl": "22:01",
+  "updated_label": "Aktualizacja: 22:01 (czas PL)",
   "market": {
     "symbol": "^NDX",
     "label": "US100 (^NDX · na żywo · nie XTB)",
-    "price": 27935.1,
-    "price_pl": "27 935,1",
+    "price": 27924.63,
+    "price_pl": "27 924,6",
     "prev_close": 28003.51,
-    "change_pct": -0.244,
-    "change_pl": "-0,24% · dzisiaj",
+    "change_pct": -0.282,
+    "change_pl": "-0,28% · dzisiaj",
     "market_open": true,
     "data_stale": false,
     "status": "NA ŻYWO",
-    "last_trade_pl": "28.12.2026 21:58",
-    "last_trade_ts": 1798491533,
+    "last_trade_pl": "28.12.2026 22:01",
+    "last_trade_ts": 1798491696,
     "day_high": 27949.277,
     "day_low": 27651.709,
     "data_ok": true,
@@ -23,26 +23,26 @@
   },
   "trend": {
     "status": "WZROSTOWY",
-    "basis": "Trend na żywo: ^NDX 21:58",
-    "detail": "EMA20 > EMA50 · RSI 59",
-    "ema5": 27913.81,
-    "ema20": 27876.01,
-    "ema50": 27845.78,
-    "rsi14": 59.1,
-    "atr14": 40.99,
-    "ema_gap_atr": 0.737,
-    "ema20_slope_1h": 18.9,
-    "close_15m": 27935.1,
-    "strength": 78,
+    "basis": "Trend na żywo: ^NDX 22:01",
+    "detail": "EMA20 > EMA50 · RSI 58",
+    "ema5": 27907.77,
+    "ema20": 27874.02,
+    "ema50": 27844.94,
+    "rsi14": 58.1,
+    "atr14": 40.91,
+    "ema_gap_atr": 0.711,
+    "ema20_slope_1h": 16.91,
+    "close_15m": 27924.63,
+    "strength": 76,
     "interval": "15m",
     "source": "^NDX",
-    "source_time_pl": "21:58",
-    "source_change_pct": -0.244,
+    "source_time_pl": "22:01",
+    "source_change_pct": -0.282,
     "move_now": {
       "status": "KONSOLIDACJA",
       "label": "teraz",
       "basis": "1m · ostatnie 25 min",
-      "bar_ts": 1798491535,
+      "bar_ts": 1798491695,
       "range_high": 679.38,
       "range_low": 677.05
     }
@@ -313,22 +313,6 @@
       "sentiment_pl": "NEUTRALNA"
     },
     {
-      "id": "8f3a92a2a58a13f8",
-      "source": "FinancialJuice",
-      "url": "https://www.financialjuice.com/News/9909436/Dallas-Fed-Mfg-Bus-Index-Actual--19-Forecast-5-Previous-680.aspx?xy=rss",
-      "title_original": "Dallas Fed Mfg. Bus. Index Actual -1.9 (Forecast 5, Previous 6.80)",
-      "published_at": "2026-12-28T16:31+01:00",
-      "time_pl": "16:31",
-      "title_pl": "Autobus Dallas Fed Mfg. Indeks odczyt -1,9 (prognoza 5, poprzednia 6,80)",
-      "summary_pl": "Informacja makroekonomiczna (FinancialJuice), która może wpłynąć na nastroje na Nasdaq 100.",
-      "category": "MAKRO",
-      "impact": 3,
-      "direction": "NEUTRALNY",
-      "ai": "fallback",
-      "translated_by": "mt",
-      "sentiment_pl": "NEUTRALNA"
-    },
-    {
       "id": "88160f3ce7a0ad9a",
       "source": "Google News Fed / Palisadian-Post",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1GbGxQSGZHZkJXdmN0ZFQ0TmpKMF9BZFZEblktSDdlLW53Tm9UMFN5UmNZa0FXZE1oSnZ2eWlqNWdFN1d3bUhMUmhnMVQ1N0U2NUtpTnAwbDFHSWNlYXBwNTFfdkhvMjBTUDFCWmE4UHJHZTlp?oc=5",
@@ -359,15 +343,31 @@
       "ai": "fallback",
       "translated_by": "mt",
       "sentiment_pl": "NEUTRALNA"
+    },
+    {
+      "id": "2239e617062a7ad6",
+      "source": "FinancialJuice",
+      "url": "https://www.financialjuice.com/News/9909252/Trump-Cubans-told-Rubio-they-want-peace---Fox-News.aspx?xy=rss",
+      "title_original": "Trump: Cubans told Rubio they want peace - Fox News.",
+      "published_at": "2026-12-28T14:09+01:00",
+      "time_pl": "14:09",
+      "title_pl": "Trump: Kubańczycy powiedzieli Rubio, że chcą pokoju – Fox News.",
+      "summary_pl": "Wiadomość rynkowa (FinancialJuice) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "category": "WAŻNE",
+      "impact": 4,
+      "direction": "WZROSTOWY",
+      "ai": "fallback",
+      "translated_by": "mt",
+      "sentiment_pl": "KORZYSTNA"
     }
   ],
   "analysis": {
-    "text_pl": "Kontrakty na Nasdaq 100 utrzymują krótkoterminową tendencję wzrostową, gdzie wskaźnik RSI wynosi 59 przy notowaniach powyżej średnich EMA20 i EMA50. Głównymi czynnikami wywołującymi zmienność pozostają jednak napięcia geopolityczne wokół amerykańskiego ataku na Kubę oraz obawy o restrykcje eksportu chipów do Chin.",
+    "text_pl": "Notowania kontraktów NQ=F utrzymują się w krótkoterminowym trendzie wzrostowym powyżej EMA20 przy wskaźniku RSI na poziomie 58. Sytuację techniczną zakłócają jednak nagłe obawy geopolityczne po amerykańskim uderzeniu na Kubę oraz restrykcje eksportowe na chipy.",
     "source": "gemini"
   },
   "meta": {
     "ai": "gemini",
-    "ai_note": "bez zmian (analiza AI odświeżana najwyżej co ok. 15 min)",
+    "ai_note": "gemini-3.5-flash-lite",
     "news_count": 20,
     "feeds": [
       "FinancialJuice: 100",
@@ -383,7 +383,7 @@
       "Yahoo Finance NVDA: 19",
       "Yahoo Finance AAPL: 17",
       "Yahoo Finance MSFT: 19",
-      "Google News Nasdaq: 100",
+      "Google News Nasdaq: BLAD HTTPError",
       "Google News Fed: 100",
       "Google News Big Tech: 100",
       "Google News Geopolitics: 100",
@@ -392,9 +392,9 @@
     "push_sent": [],
     "generator": "us100-market-radar backend",
     "ai_state": {
-      "last_attempt_at": "2026-12-28T20:55:50+00:00",
+      "last_attempt_at": "2026-12-28T21:01:36+00:00",
       "last_ok": true,
-      "last_success_at": "2026-12-28T20:55:50+00:00"
+      "last_success_at": "2026-12-28T21:01:36+00:00"
     }
   }
 }
