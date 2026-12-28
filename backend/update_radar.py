@@ -635,6 +635,8 @@ SOURCE_BONUS = {
     "MarketWatch Bulletins": 3,
     "Google News": 2,
     "Federal Reserve": 1,
+    # wersja 1.9: szybkie depesze; premię dostają tylko te, które przeszły filtr istotności (niżej)
+    "FinancialJuice": 0,
 }
 
 
@@ -1380,7 +1382,11 @@ def main() -> int:
         c = news_filter.classify(it["title"])
         it["_rel"] = c
         if c["keep"]:
+            # wersja 1.9: istotna depesza FinancialJuice ma trafić do kandydatów, nawet gdy nie wymienia Nasdaq ani futures
+            if it["source"] == "FinancialJuice":
+                it["relevance"] = it.get("relevance", 0) + 12
             relevant_raw.append(it)
+    relevant_raw.sort(key=rank, reverse=True)
     log(f"Filtr istotności: zostaje {len(relevant_raw)} z {len(raw_news)} nagłówków")
     candidates = relevant_raw[:35]
     by_id = {it["id"]: it for it in raw_news}

@@ -400,6 +400,8 @@ def fix_market_translation(original: str, polish: str) -> str:
 # --- grupowanie tej samej sprawy (poza podobieństwem słów) -----------------------
 _STORIES = [
     ("megaspeed", _rx(r"megaspeed|singapore (charges|prosecutors)|chip scandal")),
+    ("cuba-press", _rx(r"(press conference|news conference|news briefing|press briefing).*(\bcuba|havana)|(\bcuba|havana).*(press conference|news conference|news briefing|press briefing)")),
+    ("cuba-peace", _rx(r"(\bcuba|havana|cuban).*(" + DEESC.pattern.strip("()") + r")|(" + DEESC.pattern.strip("()") + r").*(\bcuba|havana|cuban)")),
     ("cuba", _rx(r"\bcuba|havana")),
     ("chipbill", _rx(r"chip (bill|curbs?|export)|export (curbs?|controls?|restrictions?|bill)|chips? export|ai chip")),
     ("fedenemy", _rx(r"(fed|federal reserve).{0,40}enemy|enemy.{0,40}(fed|federal reserve)")),

@@ -325,6 +325,8 @@ object NewsRelevance {
 
     private val STORIES = listOf(
         "megaspeed" to rx("megaspeed|singapore (charges|prosecutors)|chip scandal"),
+        "cuba-press" to rx("(press conference|news conference|news briefing|press briefing).*(\\bcuba|havana)|(\\bcuba|havana).*(press conference|news conference|news briefing|press briefing)"),
+        "cuba-peace" to rx("(\\bcuba|havana|cuban).*(" + DEESC.pattern.removePrefix("(").removeSuffix(")") + ")|(" + DEESC.pattern.removePrefix("(").removeSuffix(")") + ").*(\\bcuba|havana|cuban)"),
         "cuba" to rx("\\bcuba|havana"),
         "chipbill" to rx("chip (bill|curbs?|export)|export (curbs?|controls?|restrictions?|bill)|chips? export|ai chip"),
         "fedenemy" to rx("(fed|federal reserve).{0,40}enemy|enemy.{0,40}(fed|federal reserve)"),
