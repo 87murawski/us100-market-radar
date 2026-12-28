@@ -169,7 +169,8 @@ object DirectNewsClient {
         }
 
         // wersja 1.6.1: podobne nagłówki o tym samym wydarzeniu z różnych redakcji -> jeden reprezentant (najwyższy wpływ)
-        val exact = dedupe(raw.sortedByDescending { it.publishedAt })
+        // wersja 1.8: tylko wiadomości, które realnie mogą poruszyć US100
+        val exact = dedupe(raw.sortedByDescending { it.publishedAt }).filter { NewsRelevance.isRelevant(it.title) }
         val deduped = NewsTextTools.cluster(
             exact.map { NewsTextTools.Candidate(it, it.title, it.publishedAt.toEpochMilli(), score(it.title).impact) }
         ).take(maxItems)
@@ -184,7 +185,7 @@ object DirectNewsClient {
                 titlePl = translateToPolish(e.title)
                 if (titlePl != null) cache[e.title] = titlePl
             }
-            out.add(toNewsItem(e, titlePl?.let { NewsTextTools.fixPolishStrike(e.title, it) } ?: e.title, now))
+            out.add(toNewsItem(e, titlePl?.let { NewsTextTools.fixMarketTranslation(e.title, NewsTextTools.fixPolishStrike(e.title, it)) } ?: e.title, now))
         }
         if (context != null) saveTranslationCache(context, cache, deduped.map { it.title })
         return FetchResult(out, ok, failed)
@@ -218,6 +219,10 @@ object DirectNewsClient {
 
     /** Ocena wpływu i kierunku na podstawie słów kluczowych w oryginalnym (angielskim) tytule. */
     fun score(title: String): Score {
+        val rel = NewsRelevance.classify(title)
+        if (rel.keep || !rel.keep) {
+            return Score(rel.impact, rel.direction, NewsRelevance.categoryFor(rel))
+        }
         val t = title.lowercase(Locale.US)
         val evergreen = EVERGREEN.containsMatchIn(title.trim())
         val geo = GEO_PAT.containsMatchIn(t)

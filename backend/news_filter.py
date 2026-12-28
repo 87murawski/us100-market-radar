@@ -1,0 +1,369 @@
+# -*- coding: utf-8 -*-
+"""
+Wersja 1.8: filtr istotności wiadomości dla US100.
+
+Zostawia tylko wydarzenia, które realnie mogą poruszyć Nasdaq 100:
+Fed i stopy, ważne dane makro USA, geopolityka/wojna, cła i ograniczenia eksportu,
+szoki naftowe, megaspółki Nasdaq, półprzewodniki/AI oraz wyraźne ruchy kontraktów na indeksy USA.
+Odrzuca porady, opinie, listy, pytania, prognozy, pojedyncze spółki spoza czołówki Nasdaq 100
+oraz lokalne informacje z zagranicznych rynków.
+
+Ta sama logika jest w aplikacji: NewsRelevance.kt.
+"""
+from __future__ import annotations
+
+import re
+
+MIN_SHOW_IMPACT = 3
+EMPTY_NEWS_PL = "Brak nowych ważnych wydarzeń dla US100."
+
+
+def _rx(p):
+    return re.compile(p, re.I)
+
+
+# --- porady, opinie, listy, pytania, prognozy ---------------------------------
+ADVICE = _rx(
+    r"(\?\s*$|^\s*(should|is|are|will|can|could|did|do|does|why|how|what|where|which|would|want)\b|"
+    r"should (you|i|investors)|here'?s (why|how|what)|\bprediction\b|\bforecast|\boutlook|"
+    r"stocks? to (buy|watch|own)|\b\d+ (\w+ ){0,3}stocks\b|stock picks?|top picks|picks (and|for)|price targets?|"
+    r"history (says|shows|on)|motley fool|\bzacks\b|simply wall|analysts? (say|think|believe|see|expect)|"
+    r"wall street pro|expects? \d+%|could (double|surge|soar|rally|gain|be)|\bin \d+ years\b|by (the end of )?20(2[7-9]|3\d)|"
+    r"what to know|what (it|this) means|things to (know|watch)|\bscenarios?\b|games out|op-ed|commentary|opinion:|"
+    r"reasons (to|why)|better buy|\ba buy\b|investment opportunity|according to (wall street|history)|"
+    r"week ahead|need to know|year in review|\badvice\b|\bmy answer\b|here.s the catch|would recommend|"
+    r"\bexplainer\b|raises fresh|concerns$|what happens|what comes next|what to watch|\bdividend|\betfs?\b.*\b(buy|hedge)|"
+    r"since (the )?dot-com|from (its )?peak|over (the past )?\d+ months|this wall street|top market calls|"
+    r"biggest (stock )?winner|stock winner|could boost|could change|redraw|real story behind|how one trader|"
+    r"\bper [A-Z]|warns? .{0,30}need|questions whether|what you should|"
+    r"santa claus rally or|holiday hype|bull market faces|bull market under pressure|christmas rally shares|"
+    r"made all its|while most investors slept|uncomfortable trait|pattern seen in|could another|experts see|"
+    r"\bwarning about\b|\$\d+ billion warning|heading into 2027|in 2027|for 2027|2027 trades|next year|"
+    r"key facts:|weekly recap|press digest|file photo|top stories this morning|morning business report|"
+    r"analysis-|\banalysis:|three things|what beijing|how has cuba responded|would china|polymarket|"
+    r"why tech stocks were already|on the brink|shape the final trading week|raises fresh|what washington wants|"
+    r"echoes of|strategist sees|jefferies says|mizuho|cramer|dan niles|kiyosaki|buffett)")
+
+# --- lokalne rynki zagraniczne -------------------------------------------------
+FOREIGN_MARKET = _rx(
+    r"(\blocal stocks\b|hong kong|indonesia|singapore stock market|gulf markets|mideast stocks|middle east stocks|"
+    r"asian stocks|asia stocks|asian shares|asia shares|european shares|european markets|europe.s open|"
+    r"\bkospi\b|\bnifty\b|\bsensex\b|\bnikkei\b|shanghai|taiwan index|philippines|manila|\bdax\b|\bftse\b|"
+    r"japan.s|japanese stocks|china stocks|chinese stocks|india.s|indian stocks|\bbse\b|emerging-market stocks|"
+    r"emerging market stocks|world shares|global stocks|global equity|south korea|\basx\b|tsx\b)")
+US_INDEX = _rx(
+    r"(stock futures|equity futures|index futures|futures|nasdaq|s&p|\bspx\b|\bdow\b|wall street|u\.?s\.? stocks|us stocks|"
+    r"american stocks|\bqqq\b|\bspy\b)")
+US_FUTURES_MOVE = _rx(
+    r"((stock|equity|index|nasdaq( 100)?|s&p( 500)?|dow( jones)?|u\.?s\.?) futures|futures|nasdaq( 100)?|s&p 500|dow jones|wall street|"
+    r"u\.?s\.? stocks|us stocks|american stocks)\b.{0,60}\b(fall|falls|fell|drop|drops|slip|slips|dip|dips|slide|slid|sink|sank|plunge|"
+    r"tumble|decline|lower|rise|rises|rose|gain|gains|jump|rally|rebound|higher|climb|falter|weigh)|"
+    r"\b(fall|falls|drop|drops|slip|slips|dip|dips|slide|sink|plunge|rise|rises|gain|gains|jump|rally)\b.{0,40}(futures|nasdaq|s&p|wall street)")
+
+# --- tematy rynkowe --------------------------------------------------------------
+FED = _rx(r"(\bfed\b|federal reserve|\bfomc\b|\bpowell\b|\bwarsh\b|fed chair|rate (cut|hike)s?|interest rates?|fed minutes)")
+FED_DECISION = _rx(r"(fed (cuts|hikes|raises|lowers|holds)|fomc (decision|statement)|rate (cut|hike) (decision|announced)|emergency (rate|meeting)|basis points?|\bbps\b)")
+FOREIGN_CB = _rx(r"(\brbi\b|\becb\b|bank of japan|\bboj\b|bank of england|people.s bank|pboc|reserve bank|japan.s inflation|yen)")
+MACRO = _rx(
+    r"(\bcpi\b|consumer price|\bpce\b|payrolls?|jobs report|nonfarm|unemployment rate|jobless claims|\bgdp\b|\bpmi\b|"
+    r"retail sales|ism\b|consumer confidence|inflation (data|report|gauge|reading)|core inflation)")
+MACRO_SURPRISE = _rx(r"(surprise|hotter|cooler|unexpected|shock|jumps?|soars?|plunges?|much (higher|lower) than)")
+GEO_EVENT = _rx(
+    r"(\bstrikes?\b|\bstruck\b|\battacks?\b|attacked|\bwar\b|invasion|invades?|missiles?|airstrikes?|military action|"
+    r"retaliat\w*|escalat\w*|blockade|nuclear)")
+GEO_MAJOR_PLACE = _rx(
+    r"(\bcuba|havana|iran|israel|taiwan|china|chinese|russia|ukraine|north korea|venezuela|saudi|houthi|middle east|"
+    r"persian gulf|strait of hormuz|greenland|\bu\.?s\.?\b|\bus\b|trump|pentagon)")
+GEO_REACTION = _rx(
+    r"(accuses?|rejects?|responds?|response|condemns?|denounc\w*|says military ready|airspace|closes? .{0,20}airspace|"
+    r"skies over|sovereignty|international law|urges? peace|hold sway|killed|dies|soldiers|terrorist)")
+POLICY = _rx(
+    r"(tariffs?|export (curbs?|controls?|restrictions?|bans?|bill)|chip (curbs?|export|ban|restrictions?|bill|war)|"
+    r"\bcurbs?\b|trade war|trade deal|trade truce|sanctions?|export bill|chip bill|licenses? barred|blacklist)")
+OIL = _rx(r"(\boil\b|crude|brent|\bwti\b|opec)")
+OIL_SHOCK = _rx(r"(jump|jumps|surge|surges|spike|spikes|soar|soars|plunge|plunges|shock|skyrocket|tumble|crash|\bup \d|\bdown \d|\d+%|\$\d+ a barrel)")
+MEGA = _rx(
+    r"(\bnvidia\b|\bnvda\b|\bapple\b|\baapl\b|\bmicrosoft\b|\bmsft\b|\balphabet\b|\bgoogle\b|\bamazon\b|\bmeta\b|facebook|"
+    r"\btesla\b|\btsla\b|\bbroadcom\b|\bavgo\b|\bamd\b|\bmicron\b|\bnetflix\b|\bcostco\b|\bpalantir\b|magnificent (seven|7)|megacaps?|mega-caps?|big tech)")
+SEMIS = _rx(r"(semiconductors?|chip ?(makers?|stocks|shares)|chips?\b|\basml\b|\btsmc\b|\bintel\b|chip sector|ai stocks|ai chip)")
+MOVE = _rx(
+    r"(\bfall|\bfell|\bdrop|slump|\bsink|sank|plunge|tumble|\bslide|slid|sliding|selloff|sell-off|sell off|lower|losses|rout\b|crash|"
+    r"rally|rallies|\bsurge|\bjump|\bgains?\b|\brise|\brose|record high|rebound|slip|dip|decline|soar|climb|weigh|hit|hits)")
+MEGA_EVENT = _rx(
+    r"(earnings|results|guidance|outlook cut|revenue|profit|forecast cuts?|warns|warning|recall|antitrust|lawsuit|probe|investigation|"
+    r"charges?|charged|export|ban|banned|restrict\w*|tariffs?|deal|acquires?|acquisition|merger|layoffs?|cuts \d|ceo|resigns?|steps down|"
+    r"beats?|miss(es)?|shares|stock)")
+PCT = _rx(r"(\d+(?:\.\d+)?)\s?%")
+
+BEAR = _rx(
+    r"(\bfall|\bfell|\bdrop|slump|\bsink|sank|plunge|tumble|\bslide|slid|sliding|selloff|sell-off|sell off|lower|losses|rout\b|crash|"
+    r"slip|slips|dip|dips|decline|falter|weigh|unsettle|jitters|worries|fears?\b|tariffs?|curbs?\b|restrictions?|hotter|hawkish|"
+    r"strikes?\b|struck|attacks?\b|escalat|blockade|rattles?|saps?|sour)")
+BULL = _rx(
+    r"(rally|rallies|\bsurge|\bjump|\bgains?\b|\brise|\brose|rising|higher|record high|all-time high|\bbeats?\b|cool(s|ing)?\b|dovish|"
+    r"rate cuts?|cuts rates|rebound|bounce|climb|ceasefire|truce|deal reached|optimism|settle[sd]? higher)")
+EQUITY_DOWN = _rx(r"(futures|stocks|shares|nasdaq|s&p|dow|equit\w*)\b[^.;]{0,40}\b(fall|fell|drop|slip|dip|slide|sink|plunge|tumble|decline|lower|falter|lose|losses)")
+EQUITY_UP = _rx(r"(futures|stocks|shares|nasdaq|s&p|dow|equit\w*)\b[^.;]{0,40}\b(rise|rose|gain|jump|rally|rebound|higher|climb|surge|soar)")
+
+
+def _pcts(t):
+    out = []
+    for m in PCT.finditer(t):
+        try:
+            out.append(float(m.group(1)))
+        except ValueError:
+            pass
+    return out
+
+
+def _strip_source(title: str) -> str:
+    t = (title or "").strip()
+    t = re.sub(r"\s*\|[^|]{0,60}$", "", t)
+    t = re.sub(r"\s+[-–]\s+[^-–]{2,60}$", "", t)
+    return t.strip()
+
+
+INDEX_PCT = _rx(
+    r"(nasdaq( 100)?|s&p( 500)?|dow( jones)?|futures|stocks)\b[^.;]{0,25}?(\d+(?:\.\d+)?)\s?%|"
+    r"(\d+(?:\.\d+)?)\s?%[^.;]{0,15}?\b(nasdaq|s&p|dow)")
+COMPANY_SUBJECT = _rx(r"^\s*[A-Z][\w.&'-]+( [A-Z][\w.&'-]+)? (shares|stock)\b")
+SIDE_ASSET = _rx(r"^\s*(gold|bitcoin|btc|crypto|dollar|oil|brent|crude|the dollar|ethereum)")
+MINOR_GEO = _rx(
+    r"(study says|review details|shortcomings|weapons stocks|kills two|killed|dies|soldiers|airspace|skies over|"
+    r"nuclear activities|atomic energy|hold sway|recap|suspicious trading|differences between|real estate|modest|taco|"
+    r"bitcoin|btc\b|polymarket|defence stocks|defense stocks|airline stocks)")
+NON_EVENT = _rx(
+    r"(santa claus|anxious|clippers|ballmer|potato|holiday retail|tax cuts|leverage|pasadena|economists|"
+    r"\b2027\b|in focus|could back|speculate|retail traders|reshuffles|euv capacity|cargo thieves|deepseek|"
+    r"own nvidia|watch export|hottest stock|covid-19 darling|accounting risk|file photo|press digest|key facts|"
+    r"weekly recap|\bgold\b.{0,30}(fed|rate)|fed.{0,40}\bgold\b|forget |new worry|dominate|investors eye|minutes dominate)")
+MEGA_MINOR = _rx(r"(rises 0\.\d%|falls 0\.\d%|up 0\.\d%|down 0\.\d%|\(dec \d|reshuffle|organization|euv|capacity)")
+
+
+def _index_pct(t: str) -> float:
+    best = 0.0
+    for m in INDEX_PCT.finditer(t):
+        for g in (m.group(5), m.group(6)):
+            if g:
+                try:
+                    best = max(best, float(g))
+                except ValueError:
+                    pass
+    return best
+
+
+def classify(title: str, desc: str = "") -> dict:
+    """Zwraca {keep, impact, direction, topic, reason}. impact 1-5; keep tylko gdy impact >= 3."""
+    raw = _strip_source(title)
+    t = raw.lower().replace("’", "'").replace("‘", "'")
+    t = t.replace("wall street journal", "wsj")
+    res = {"keep": False, "impact": 1, "direction": "NEUTRALNY", "topic": "", "reason": ""}
+
+    def drop(reason):
+        res["reason"] = reason
+        return res
+
+    if len(t) < 12:
+        return drop("za krótki")
+    if ADVICE.search(raw.replace("’", "'")) or NON_EVENT.search(t) or re.search(r"recap|stabili[sz]", t):
+        return drop("porada/opinia/prognoza/pytanie")
+
+    us_index = bool(US_INDEX.search(t))
+    foreign = bool(FOREIGN_MARKET.search(t))
+    if foreign and not us_index:
+        return drop("lokalny rynek zagraniczny")
+    if SIDE_ASSET.search(t) and not re.search(r"stocks|futures|nasdaq|s&p|wall street|equit", t):
+        # złoto, bitcoin, dolar, ropa bez rynku akcji: tylko prawdziwy szok naftowy
+        if not (OIL.search(t) and OIL_SHOCK.search(t) and not re.search(r"stabil|edge|barely", t)):
+            return drop("złoto/krypto/waluty bez wpływu na US100")
+
+    fed = bool(FED.search(t)) and not (FOREIGN_CB.search(t) and not re.search(r"\bfed\b|federal reserve|fomc|powell|warsh", t))
+    macro = bool(MACRO.search(t)) and not FOREIGN_CB.search(t) and not re.search(r"holiday retail|visa|mastercard", t)
+    military = bool(re.search(
+        r"\bstrikes?\b|\bstruck\b|military|missiles?|airstrikes?|invasion|invades?|\bwar\b|drone|"
+        r"attack(s|ed)? (on|against)|\battack on\b|us attack|u\.s\. attack|strikes on",
+        t))
+    geo = military and bool(GEO_MAJOR_PLACE.search(t))
+    policy = bool(POLICY.search(t))
+    oil = bool(OIL.search(t))
+    mega = bool(MEGA.search(t))
+    semis = bool(SEMIS.search(t))
+    move = bool(MOVE.search(t))
+    fut_move = bool(US_FUTURES_MOVE.search(t)) and us_index and not COMPANY_SUBJECT.search(raw)
+    if COMPANY_SUBJECT.search(raw) and not re.search(r"futures", t):
+        fut_move = False
+    idx_pct = _index_pct(t) if (fut_move or us_index) and not COMPANY_SUBJECT.search(raw) else 0.0
+    pcts = _pcts(t)
+    big_pct = max(pcts) if pcts else 0.0
+
+    impact = 0
+    topic = ""
+    if fut_move:
+        impact, topic = 3, "kontrakty/indeksy USA"
+        if idx_pct >= 2.0:
+            impact = 5
+        elif idx_pct >= 1.0 or geo or policy:
+            impact = 4
+    if geo:
+        if (GEO_REACTION.search(t) or MINOR_GEO.search(t)) and not fut_move:
+            if impact == 0:
+                return drop("reakcja dyplomatyczna lub poboczny temat bez wpływu na rynek")
+        else:
+            gi = 4 if re.search(r"\bu\.?s\.?\b|\bus\b|trump|american", t) or fut_move else 3
+            if re.search(r"invasion|invades?|declares war|nuclear (strike|attack|war)", t):
+                gi = 5
+            if (SIDE_ASSET.search(t) or re.search(r"\boil\b", t)) and not re.search(r"stocks|nasdaq|s&p|wall street|equit", t):
+                gi = min(gi, 3)
+            if gi > impact:
+                impact, topic = gi, "geopolityka"
+    if policy:
+        pi = 3
+        if re.search(r"become law|becomes law|takes? effect|impose|announc|new .{0,20}(curbs|tariffs|restrictions)|strict|loom|retaliat|trade war", t) or fut_move or (semis and move):
+            pi = 4
+        if pi > impact:
+            impact, topic = pi, "cła/eksport"
+    if fed:
+        fi = 3
+        if FED_DECISION.search(t):
+            fi = 5
+        if fi > impact:
+            impact, topic = fi, "Fed/stopy"
+    if macro:
+        mi = 3
+        if MACRO_SURPRISE.search(t) or fut_move:
+            mi = 4
+        if mi > impact:
+            impact, topic = mi, "makro USA"
+    if oil and OIL_SHOCK.search(t) and not re.search(r"stabil|edge|barely|little changed", t):
+        oi = 4 if big_pct >= 4 or re.search(r"shock|soar|plunge|skyrocket", t) else 3
+        if oi > impact:
+            impact, topic = oi, "ropa"
+    if re.search(r"military university|seeks nvidia|despite us export", t) and impact <= 4 and not fut_move:
+            impact = min(impact, 3) if impact else 0
+    if mega and impact < 4:
+        if MEGA_MINOR.search(t):
+            pass
+        elif move or MEGA_EVENT.search(t):
+            mi = 3
+            if move and big_pct >= 3.0 and not re.search(r"in 2026|year|month|week|from", t):
+                mi = 4
+            if mi > impact:
+                impact, topic = mi, "megaspółka"
+    if semis and move and impact < 3 and not foreign:
+        impact, topic = 3, "półprzewodniki"
+    if semis and move and (big_pct >= 3.0 or re.search(r"crash|plunge|selloff|sell-off|rout", t)) and impact < 4:
+        impact, topic = 4, "półprzewodniki"
+
+    if impact < MIN_SHOW_IMPACT:
+        res["reason"] = "brak realnego wpływu na US100"
+        res["impact"] = max(impact, 1)
+        return res
+
+    down = bool(EQUITY_DOWN.search(t))
+    up = bool(EQUITY_UP.search(t))
+    if down and not up:
+        direction = "SPADKOWY"
+    elif up and not down:
+        direction = "WZROSTOWY"
+    elif down and up:
+        direction = "NEUTRALNY"
+    else:
+        bear = len(BEAR.findall(t))
+        bull = len(BULL.findall(t))
+        direction = "SPADKOWY" if bear > bull else ("WZROSTOWY" if bull > bear else "NEUTRALNY")
+    # same wydarzenie geopolityczne bez ruchu rynku: kierunek ostrożnie neutralny, chyba że słowa są jednoznaczne
+    res.update({"keep": True, "impact": min(impact, 5), "direction": direction, "topic": topic, "reason": "ok"})
+    return res
+
+
+def is_relevant(title: str, desc: str = "") -> bool:
+    return classify(title, desc)["keep"]
+
+
+def category_for(c: dict) -> str:
+    if c["impact"] >= 4:
+        return "WAŻNE"
+    if c["topic"] in ("Fed/stopy", "makro USA", "cła/eksport"):
+        return "MAKRO"
+    return "RYNEK"
+
+
+# --- poprawki tłumaczeń ---------------------------------------------------------
+_LEGAL_CHARGE = _rx(r"\b(charg(e|es|ed|ing)|criminal charges)\b")
+_FEE_CONTEXT = _rx(r"\b(fees?|pricing|subscription|cost|costs|billing|tariff rates?|electric|utility)\b")
+
+
+def fix_market_translation(original: str, polish: str) -> str:
+    """Poprawia typowe potknięcia tłumacza: charges -> zarzuty (prawo), premarket, chip crash."""
+    if not polish:
+        return polish
+    o = (original or "")
+    s = polish
+    if _LEGAL_CHARGE.search(o) and not _FEE_CONTEXT.search(o):
+        s = re.sub(r"\bpobiera opłatę od\b", "stawia zarzuty", s, flags=re.I)
+        s = re.sub(r"\bpobieraj[ąa] opłaty od\b", "stawiają zarzuty", s, flags=re.I)
+        s = re.sub(r"\bopłat[aęy]? (karn[aąe]\w*|kryminaln\w*)", lambda m: "zarzuty " + m.group(1), s, flags=re.I)
+        s = re.sub(r"\bopłat(a|y|ę|ami|ach)?\b", "zarzuty", s, flags=re.I)
+        s = re.sub(r"\bobciąż(a|enia|eń|ył|yła)\b", lambda m: {"a": "oskarża", "enia": "zarzuty", "eń": "zarzutów"}.get(m.group(1).lower(), "oskarżył"), s, flags=re.I)
+    if re.search(r"pre-?market|premarket", o, re.I):
+        s = re.sub(r"\b(na |w )?rynku przedrynkow\w*", "przed sesją", s, flags=re.I)
+        s = re.sub(r"\bprzedrynkow\w*", "przed sesją", s, flags=re.I)
+        s = re.sub(r"\bprzed rynkiem\b", "przed sesją", s, flags=re.I)
+        s = re.sub(r"\bprzedpremierow\w*", "przed sesją", s, flags=re.I)
+        s = re.sub(r"\bpre-?market\b", "przed sesją", s, flags=re.I)
+        s = re.sub(r"\bprzed wprowadzeniem na rynek\b", "przed sesją", s, flags=re.I)
+        s = re.sub(r"\bprzed otwarciem rynku\b", "przed sesją", s, flags=re.I)
+    if re.search(r"chips?\b.{0,12}\b(crash|sell-?off|rout)|\b(crash|sell-?off|rout)\b.{0,20}chips?\b", o, re.I):
+        s = re.sub(r"\b(awaria|katastrofa|wypadek|rozbicie) (chipów|półprzewodników|układów)", r"gwałtowny spadek \2", s, flags=re.I)
+        s = re.sub(r"\bchipy (ulegają awarii|się rozbijają)", "akcje spółek chipowych gwałtownie spadają", s, flags=re.I)
+    if re.search(r"\bsell-?off\b", o, re.I):
+        s = re.sub(r"\bwyprzedaż garażowa\b", "wyprzedaż", s, flags=re.I)
+    if re.search(r"\bshort(s|ing|ed)?\b", o, re.I):
+        s = re.sub(r"\bkrótkie spodenki\b", "krótka pozycja", s, flags=re.I)
+    s = re.sub(r"\bDo Jones\b", "Dow Jones", s)
+    return s.replace("\u00a0", " ").strip()
+
+
+# --- grupowanie tej samej sprawy (poza podobieństwem słów) -----------------------
+_STORIES = [
+    ("megaspeed", _rx(r"megaspeed|singapore (charges|prosecutors)|chip scandal")),
+    ("cuba", _rx(r"\bcuba|havana")),
+    ("chipbill", _rx(r"chip (bill|curbs?|export)|export (curbs?|controls?|restrictions?|bill)|chips? export|ai chip")),
+    ("fedenemy", _rx(r"(fed|federal reserve).{0,40}enemy|enemy.{0,40}(fed|federal reserve)")),
+]
+
+
+def story_key(title: str) -> str:
+    t = (title or "").lower().replace("’", "'")
+    for key, rx in _STORIES:
+        if rx.search(t):
+            return key
+    return ""
+
+
+def collapse_stories(news: list, title_of, impact_of, window_h: float = 24.0, time_of=None) -> list:
+    """Zostawia jeden nagłówek na sprawę (np. zarzuty wobec Megaspeed, ustawa o chipach) w oknie czasowym.
+    Wybiera najwyższy wpływ, potem wcześniejszą pozycję na liście (lepiej ocenioną)."""
+    best = {}
+    for i, n in enumerate(news):
+        k = story_key(title_of(n))
+        if not k:
+            continue
+        cur = best.get(k)
+        if cur is None or impact_of(n) > impact_of(news[cur]):
+            best[k] = i
+    keep = []
+    for i, n in enumerate(news):
+        k = story_key(title_of(n))
+        if k and best.get(k) != i:
+            if time_of is not None:
+                try:
+                    dt = abs((time_of(n) - time_of(news[best[k]])).total_seconds()) / 3600.0
+                    if dt > window_h:
+                        keep.append(n)
+                        continue
+                except Exception:
+                    pass
+            continue
+        keep.append(n)
+    return keep

@@ -38,6 +38,8 @@ from email.utils import parsedate_to_datetime
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
+import news_filter
+
 ROOT = Path(__file__).resolve().parent.parent
 DOCS = ROOT / "docs"
 RADAR_PATH = DOCS / "radar.json"
@@ -1366,9 +1368,16 @@ def main() -> int:
     log(f"Unikalne newsy z ostatnich 72h: {len(raw_news)}")
 
     raw_news.sort(key=rank, reverse=True)
-    candidates = [it for it in raw_news if it["relevance"] >= 2][:35]
-    if len(candidates) < 8:
-        candidates = raw_news[:20]
+    # wersja 1.8: tylko wiadomości, które realnie mogą poruszyć US100
+    feeds_ok = any("BLAD" not in s for s in feed_status)
+    relevant_raw = []
+    for it in raw_news:
+        c = news_filter.classify(it["title"])
+        it["_rel"] = c
+        if c["keep"]:
+            relevant_raw.append(it)
+    log(f"Filtr istotności: zostaje {len(relevant_raw)} z {len(raw_news)} nagłówków")
+    candidates = relevant_raw[:35]
     by_id = {it["id"]: it for it in raw_news}
 
     prev_news = {n.get("id"): n for n in (prev.get("news") or []) if isinstance(n, dict)}
@@ -1515,10 +1524,34 @@ def main() -> int:
     news_out = cluster_similar_news(news_out)
     if len(news_out) < before_cluster:
         log(f"Podobne nagłówki: pominięto {before_cluster - len(news_out)} powtórzeń tego samego wydarzenia")
+    # wersja 1.8: filtr istotności także dla newsów przeniesionych z poprzedniej aktualizacji;
+    # ocena wpływu i kierunek według reguł (5/5 tylko dla naprawdę dużych wydarzeń)
+    kept = []
+    dropped_prev = 0
+    for n in news_out:
+        t = n.get("title_original") or n.get("title_pl") or ""
+        c = news_filter.classify(t)
+        if not c["keep"]:
+            dropped_prev += 1
+            continue
+        n["impact"] = c["impact"]
+        n["direction"] = c["direction"]
+        n["category"] = news_filter.category_for(c)
+        n.pop("_evergreen", None)
+        kept.append(n)
+    news_out = kept
+    if dropped_prev:
+        log(f"Filtr istotności: pominięto {dropped_prev} mniej ważnych wiadomości")
+    news_out = news_filter.collapse_stories(
+        news_out,
+        lambda n: n.get("title_original") or n.get("title_pl") or "",
+        lambda n: int(n.get("impact") or 0),
+        time_of=lambda n: n["_published"],
+    )
     news_out = news_out[:MAX_NEWS]
 
-    # jeśli wszystkie kanały padły i nie ma nic - zostaw poprzednią listę
-    if not news_out and prev.get("news"):
+    # jeśli wszystkie kanały padły i nie ma nic - zostaw poprzednią listę (też po filtrze)
+    if not news_out and not feeds_ok and prev.get("news"):
         news_out = []
         for p in prev["news"]:
             q = dict(p)
@@ -1546,6 +1579,11 @@ def main() -> int:
     if translated:
         log(f"Tłumaczenie zapasowe: {translated} nagłówków po polsku")
     fixed_strike = fix_news_strike_translations(news_out)
+    for n in news_out:
+        orig = n.get("title_original") or ""
+        for key in ("title_pl", "summary_pl"):
+            if n.get(key):
+                n[key] = news_filter.fix_market_translation(orig, n[key])
     if fixed_strike:
         log(f"Poprawiono tłumaczenie wojskowego 'strike': {fixed_strike}")
 
@@ -2079,12 +2117,19 @@ def update_history(radar: dict, prev_radar: dict, now: datetime) -> dict:
     candidates.extend([n for n in (prev_radar.get("news") or []) if isinstance(n, dict)])
     candidates.extend([n for n in (radar.get("news") or []) if isinstance(n, dict)])
 
+    current_ids = {n.get("id") for n in (radar.get("news") or []) if isinstance(n, dict)}
     for n in candidates:
         rec = _history_record(n)
         if rec is None:
             continue
         old = known.get(rec["id"])
         if old is None:
+            # wersja 1.8: nowe wpisy historii tylko dla wiadomości istotnych dla US100; wcześniejsze wpisy zostają
+            title = rec.get("title_original") or rec.get("title_pl") or ""
+            if rec["id"] not in current_ids and not news_filter.is_relevant(title):
+                continue
+            if not news_filter.is_relevant(title) and not news_filter.is_relevant(rec.get("title_pl") or ""):
+                continue
             known[rec["id"]] = rec
         else:
             # aktualizuj tłumaczenie/ocenę, jeśli nowa wersja pochodzi z Gemini, a stara nie
@@ -2112,6 +2157,7 @@ def update_history(radar: dict, prev_radar: dict, now: datetime) -> dict:
     ensure_history_polish(items, api_key)
     for rec in items:
         rec["title_pl"] = fix_translation_artifacts(rec.get("title_pl") or "")
+        rec["title_pl"] = news_filter.fix_market_translation(rec.get("title_original") or "", rec["title_pl"])
         rec["sentiment_pl"] = sentiment_label(rec.get("direction"))
 
     by_day: dict = {}

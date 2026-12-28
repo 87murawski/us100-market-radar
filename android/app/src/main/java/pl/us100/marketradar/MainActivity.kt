@@ -302,7 +302,7 @@ fun RadarScreen() {
                             text = when {
                                 loading -> "Pobieranie danych…"
                                 (data?.news?.isNotEmpty() == true) -> "Wszystkie wiadomości zostały ukryte. Użyj „Przywróć ukryte”, aby je zobaczyć."
-                                else -> "Brak informacji do wyświetlenia."
+                                else -> "Brak nowych ważnych wydarzeń dla US100."
                             },
                             color = TextMuted,
                             fontSize = 13.sp,

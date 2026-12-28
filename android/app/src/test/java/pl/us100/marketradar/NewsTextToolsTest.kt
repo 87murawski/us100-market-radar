@@ -60,8 +60,9 @@ class NewsTextToolsTest {
         val ids = merged.map { it.id }
         assertTrue(ids.contains("srv"))
         assertTrue(phone.none { it.id in ids })
-        assertTrue(ids.containsAll(listOf("chip", "uni", "bill")))
-        assertEquals(4, merged.size)
+        // wersja 1.8: nagłówki o tej samej sprawie (chipy/ustawa eksportowa) są łączone w jeden
+        assertEquals(1, listOf("chip", "uni", "bill").count { it in ids })
+        assertEquals(2, merged.size)
     }
 
     @Test

@@ -348,7 +348,7 @@ private fun WidgetContent(
                     NewsPagerHeader(news.size, slice, compact, data.news.isNotEmpty(), showAnalysisButton = toggleMode)
                     if (news.isEmpty()) {
                         Text(
-                            text = if (data.news.isEmpty()) "Brak informacji." else "Wszystkie wiadomości przeczytane. Przywrócisz je w aplikacji.",
+                            text = if (data.news.isEmpty()) "Brak nowych ważnych wydarzeń dla US100." else "Wszystkie wiadomości przeczytane. Przywrócisz je w aplikacji.",
                             style = TextStyle(color = cp(TextMuted), fontSize = 12.sp),
                             modifier = GlanceModifier.padding(vertical = 6.dp).clickable(actionStartActivity<MainActivity>())
                         )

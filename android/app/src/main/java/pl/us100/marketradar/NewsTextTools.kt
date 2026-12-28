@@ -82,6 +82,35 @@ object NewsTextTools {
         return s
     }
 
+    private val LEGAL_CHARGE = Regex("\\b(charg(e|es|ed|ing)|criminal charges)\\b", RegexOption.IGNORE_CASE)
+    private val FEE_CONTEXT = Regex("\\b(fees?|pricing|subscription|cost|costs|billing|electric|utility)\\b", RegexOption.IGNORE_CASE)
+
+    /** Wersja 1.8: poprawia typowe potknięcia tłumacza (charges -> zarzuty, premarket -> przed sesją, chip crash). */
+    fun fixMarketTranslation(original: String?, polish: String): String {
+        if (polish.isBlank()) return polish
+        val o = original ?: ""
+        var s = polish
+        if (LEGAL_CHARGE.containsMatchIn(o) && !FEE_CONTEXT.containsMatchIn(o)) {
+            s = Regex("\\bpobiera opłatę od\\b", RegexOption.IGNORE_CASE).replace(s, "stawia zarzuty")
+            s = Regex("\\bpobieraj[ąa] opłaty od\\b", RegexOption.IGNORE_CASE).replace(s, "stawiają zarzuty")
+            s = Regex("\\bopłat(a|y|ę|ami|ach)?\\b", RegexOption.IGNORE_CASE).replace(s, "zarzuty")
+        }
+        if (Regex("pre-?market|premarket", RegexOption.IGNORE_CASE).containsMatchIn(o)) {
+            s = Regex("\\b(na |w )?rynku przedrynkow\\w*", RegexOption.IGNORE_CASE).replace(s, "przed sesją")
+            s = Regex("\\bprzedrynkow\\w*", RegexOption.IGNORE_CASE).replace(s, "przed sesją")
+            s = Regex("\\bprzed rynkiem\\b", RegexOption.IGNORE_CASE).replace(s, "przed sesją")
+            s = Regex("\\bprzedpremierow\\w*", RegexOption.IGNORE_CASE).replace(s, "przed sesją")
+            s = Regex("\\bprzed wprowadzeniem na rynek\\b", RegexOption.IGNORE_CASE).replace(s, "przed sesją")
+            s = Regex("\\bpre-?market\\b", RegexOption.IGNORE_CASE).replace(s, "przed sesją")
+        }
+        if (Regex("chips?\\b.{0,12}\\b(crash|sell-?off|rout)|\\b(crash|sell-?off|rout)\\b.{0,20}chips?\\b", RegexOption.IGNORE_CASE).containsMatchIn(o)) {
+            s = Regex("\\b(awaria|katastrofa|wypadek|rozbicie) (chipów|półprzewodników|układów)", RegexOption.IGNORE_CASE)
+                .replace(s) { m -> "gwałtowny spadek " + m.groupValues[2] }
+        }
+        s = Regex("\\bDo Jones\\b").replace(s, "Dow Jones")
+        return s.replace("\u00a0", " ").trim()
+    }
+
     // ------------------------------------------------------------------
     // Grupowanie podobnych nagłówków
     // ------------------------------------------------------------------
@@ -209,7 +238,7 @@ object NewsTextTools {
     /** Scala podobne wiadomości w liście wyświetlanej w aplikacji i poprawia tłumaczenie „strike”. */
     fun dedupeNews(items: List<NewsItem>): List<NewsItem> {
         val fixed = items.map { n ->
-            val t = fixPolishStrike(n.titleOriginal, n.titlePl)
+            val t = fixMarketTranslation(n.titleOriginal, fixPolishStrike(n.titleOriginal, n.titlePl))
             if (t == n.titlePl) n else n.copy(titlePl = t)
         }
         return cluster(fixed.map { Candidate(it, it.titleOriginal ?: it.titlePl, it.publishedAtMs, priorityOf(it)) })
