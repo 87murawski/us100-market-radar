@@ -199,7 +199,7 @@ object RadarRepository {
                         (it.publishedAtMs ?: 0L) >= cutoffMs && it.id !in ids &&
                             DirectNewsClient.normTitle(it.titleOriginal ?: it.titlePl) !in titles
                     }
-                    val combined = (res.items + kept).sortedByDescending { it.publishedAtMs ?: 0L }.take(30)
+                    val combined = NewsTextTools.dedupeNews((res.items + kept).sortedByDescending { it.publishedAtMs ?: 0L }).take(30)
                     prefs(context).edit()
                         .putString(KEY_DIRECT_NEWS_JSON, DirectNewsClient.toJson(combined))
                         .putLong(KEY_DIRECT_NEWS_AT, System.currentTimeMillis())

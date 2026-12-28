@@ -168,7 +168,11 @@ object DirectNewsClient {
             pool.shutdownNow()
         }
 
-        val deduped = dedupe(raw.sortedByDescending { it.publishedAt }).take(maxItems)
+        // wersja 1.6.1: podobne nagłówki o tym samym wydarzeniu z różnych redakcji -> jeden reprezentant (najwyższy wpływ)
+        val exact = dedupe(raw.sortedByDescending { it.publishedAt })
+        val deduped = NewsTextTools.cluster(
+            exact.map { NewsTextTools.Candidate(it, it.title, it.publishedAt.toEpochMilli(), score(it.title).impact) }
+        ).take(maxItems)
         val cache = loadTranslationCache(context)
         var translatedNow = 0
         val out = ArrayList<NewsItem>()
@@ -180,7 +184,7 @@ object DirectNewsClient {
                 titlePl = translateToPolish(e.title)
                 if (titlePl != null) cache[e.title] = titlePl
             }
-            out.add(toNewsItem(e, titlePl ?: e.title, now))
+            out.add(toNewsItem(e, titlePl?.let { NewsTextTools.fixPolishStrike(e.title, it) } ?: e.title, now))
         }
         if (context != null) saveTranslationCache(context, cache, deduped.map { it.title })
         return FetchResult(out, ok, failed)
@@ -291,7 +295,8 @@ object DirectNewsClient {
             .trim()
 
     private fun translateToPolish(text: String): String? = try {
-        val q = URLEncoder.encode(text, "UTF-8")
+        // wojskowe „strike” -> „attack”, żeby tłumacz nie zwracał „strajk”
+        val q = URLEncoder.encode(NewsTextTools.prepareForTranslation(text), "UTF-8")
         val url = "https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=pl&dt=t&q=" + q
         val req = Request.Builder().url(url).header("User-Agent", UA).build()
         translateClient.newCall(req).execute().use { resp ->
@@ -304,7 +309,7 @@ object DirectNewsClient {
                 val seg = segs.optJSONArray(i)?.optString(0) ?: continue
                 sb.append(seg)
             }
-            sb.toString().trim().ifEmpty { null }
+            sb.toString().trim().ifEmpty { null }?.let { NewsTextTools.fixPolishStrike(text, it) }
         }
     } catch (_: Exception) {
         null

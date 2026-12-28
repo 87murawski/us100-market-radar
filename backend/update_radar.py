@@ -536,6 +536,209 @@ def fetch_news():
 
 
 # ----------------------------------------------------------------------------
+# Wersja 1.6.1: wojskowe "strike" w tłumaczeniu maszynowym oraz podobne nagłówki
+# ----------------------------------------------------------------------------
+
+_STRIKE_PLACES = (
+    "cuba|havana|iran|tehran|israel|gaza|lebanon|beirut|syria|damascus|yemen|houthi|houthis|iraq|baghdad|ukraine|kyiv|kiev|"
+    "russia|moscow|taiwan|venezuela|caracas|korea|afghanistan|pakistan|india|libya|sudan|somalia|qatar|saudi|targets|target|"
+    "sites|site|facilities|facility|bases|base|positions|ships|vessels|refinery|nuclear|port|capital|rebels|militants|forces|"
+    "troops|infrastructure"
+)
+_STRIKE_COUNTRIES = _STRIKE_PLACES.split("|targets")[0]
+_STRIKE_ACTORS = r"u\.?s\.?|us|american|israeli|russian|ukrainian|iranian|military|drone|missile|air|precision|retaliatory|deadly|joint"
+_LABOR_STRIKE_PAT = re.compile(
+    r"(\bworkers?\b|\bunions?\b|\blabou?r\b|\bemployees\b|walkout|\bwages?\b|\bpay\b|pickett?|\bcontract\b|industrial action|"
+    r"\bon strike\b|strike action|\bstriking\b|\bstrikes? over\b|teachers|pilots|nurses|dockworkers|autoworkers|\buaw\b|teamsters|"
+    r"rail|writers|actors|staff|\bjobs? action\b|general strike|nationwide strike|strike vote|threaten(s|ed)? to strike|plan(s|ned)? to strike)",
+    re.I,
+)
+_MILITARY_WORD_PAT = re.compile(
+    r"(\bmilitary\b|\bmissile|\bdrones?\b|\bairstrikes?\b|air strikes?|\battack|\bwar\b|\bnavy\b|pentagon|\bbombs?\b|\btroops\b|\barmy\b|retaliat)",
+    re.I,
+)
+_PLACE_STRIKE_PAT = re.compile(r"\b(" + _STRIKE_PLACES + r")\s+(strikes?|struck)\b", re.I)
+_STRIKE_ON_PLACE_PAT = re.compile(r"\b(strikes?|struck)\s+(on|against)\s+(the\s+)?(" + _STRIKE_PLACES + r")\b", re.I)
+_ACTOR_STRIKE_PAT = re.compile(r"\b(" + _STRIKE_ACTORS + r")\s+(strikes?|struck)\b", re.I)
+_STRUCK_PLACE_PAT = re.compile(r"\bstruck\s+(the\s+)?(" + _STRIKE_PLACES + r")\b", re.I)
+_AIRSTRIKE_PAT = re.compile(r"\bair[ -]?strikes?\b", re.I)
+
+
+def is_military_strike(text: str) -> bool:
+    """Czy 'strike' w tekście oznacza uderzenie wojskowe (a nie strajk pracowniczy)."""
+    t = (text or "").lower()
+    if not re.search(r"\b(strikes?|struck|airstrikes?)\b", t):
+        return False
+    if _AIRSTRIKE_PAT.search(t):
+        return True
+    anchored = bool(_PLACE_STRIKE_PAT.search(t) or _STRIKE_ON_PLACE_PAT.search(t) or _ACTOR_STRIKE_PAT.search(t)
+                    or _STRUCK_PLACE_PAT.search(t))
+    if _LABOR_STRIKE_PAT.search(t) and not _MILITARY_WORD_PAT.search(t):
+        return False
+    if anchored:
+        return True
+    return bool(re.search(r"\b(" + _STRIKE_COUNTRIES + r")\b", t) and _MILITARY_WORD_PAT.search(t))
+
+
+def _keep_case(original: str, replacement: str) -> str:
+    return replacement[:1].upper() + replacement[1:] if original[:1].isupper() else replacement
+
+
+def prepare_for_translation(text: str) -> str:
+    """Tekst dla tłumacza: wojskowe strike/strikes/struck -> attack/attacks/attacked (strajki pracownicze bez zmian)."""
+    if not is_military_strike(text):
+        return text
+    s = re.sub(r"\bair[ -]?strikes\b", "air attacks", text, flags=re.I)
+    s = re.sub(r"\bair[ -]?strike\b", "air attack", s, flags=re.I)
+    s = re.sub(r"\bstrikes\b", lambda m: _keep_case(m.group(0), "attacks"), s, flags=re.I)
+    s = re.sub(r"\bstrike\b", lambda m: _keep_case(m.group(0), "attack"), s, flags=re.I)
+    s = re.sub(r"\bstruck\b", lambda m: _keep_case(m.group(0), "attacked"), s, flags=re.I)
+    return s
+
+
+_STRAJK_FORMS = [
+    ("strajkami", "atakami"), ("strajkach", "atakach"), ("strajkiem", "atakiem"), ("strajków", "ataków"),
+    ("strajkom", "atakom"), ("strajku", "ataku"), ("strajki", "ataki"), ("strajk", "atak"),
+]
+
+
+def fix_military_strike_pl(original: str, polish: str) -> str:
+    """Poprawia polskie tłumaczenie, jeśli wojskowe 'strike' zostało przetłumaczone jako 'strajk'."""
+    if not polish or "strajk" not in polish.lower() or not is_military_strike(original or ""):
+        return polish
+    s = polish
+    for bad, good in _STRAJK_FORMS:
+        s = re.sub(r"\b" + bad + r"\b", lambda m, g=good: _keep_case(m.group(0), g), s, flags=re.I)
+    return s
+
+
+_EVENT_STOP = set(
+    "the a an of to in on after as and for with from by at is are was were be been that this its it their about into over up "
+    "down nearly almost today says said say stock stocks future futures market markets nasdaq dow jones wall street share shares "
+    "investor investors trader traders premarket pre index indices us american trading week session open close fall falls falling "
+    "fell drop drops slide slides sliding lower higher gain gains rise rises rising extend extends loss losses weigh weighs hit hits "
+    "sentiment jitters worries worry falter falters deepen deepens unsettle unsettles amid following statement announces announced "
+    "launch launches than more how why what will could can may new news live update updates report reports exclusive dec december "
+    "day morning ahead before while but not has have had his her who which when off out all top big here you your".split()
+)
+_EVENT_SYNONYMS = {
+    "struck": "strike", "strikes": "strike", "attack": "strike", "attacks": "strike", "attacked": "strike",
+    "airstrike": "strike", "airstrikes": "strike", "tension": "strike", "tensions": "strike",
+    "havana": "cuba", "cuban": "cuba", "curbs": "curb", "restrictions": "curb", "restriction": "curb",
+    "controls": "curb", "chips": "chip",
+}
+_GEO_ANCHORS = {
+    "cuba", "iran", "israel", "gaza", "lebanon", "syria", "yemen", "houthi", "iraq", "ukraine", "russia", "taiwan",
+    "venezuela", "korea", "afghanistan", "pakistan", "india", "libya", "sudan", "somalia", "qatar", "saudi", "greenland",
+    "canada", "mexico", "europe",
+}
+_MILITARY_FAMILY = {"strike", "military", "missile", "drone", "war", "invasion", "bomb", "bombing", "retaliation"}
+_PL_EVENT_SYNONYMS = {
+    "kubę": "cuba", "kuby": "cuba", "kubie": "cuba", "kuba": "cuba", "kubą": "cuba", "hawanie": "cuba",
+    "atak": "strike", "ataku": "strike", "ataki": "strike", "ataków": "strike", "uderzenie": "strike",
+    "uderzeniu": "strike", "uderzenia": "strike", "uderzył": "strike", "uderzyły": "strike", "strajk": "strike",
+    "strajku": "strike", "strajkiem": "strike", "napięcia": "strike",
+}
+EVENT_WINDOW_H = 18.0
+
+
+def event_keywords(title: str) -> set:
+    t = (title or "").lower().replace("’", "'")
+    t = t.replace("u.s.", "us").replace("air strike", "airstrike").replace("air-strike", "airstrike")
+    out = set()
+    for raw in re.findall(r"[a-ząćęłńóśźż]+", t):
+        w = _PL_EVENT_SYNONYMS.get(raw, raw)
+        w = _EVENT_SYNONYMS.get(w, w)
+        if w in _EVENT_STOP or len(w) < 3:
+            continue
+        if len(w) > 4 and w.endswith("s") and w.isascii() and not w.endswith("ss"):
+            w = w[:-1]
+        w = _EVENT_SYNONYMS.get(w, w)
+        if w in _EVENT_STOP:
+            continue
+        out.add(w)
+    return out
+
+
+def same_event(a: str, b: str) -> bool:
+    """Czy dwa nagłówki opisują to samo wydarzenie (na podstawie słów kluczowych)."""
+    ka, kb = event_keywords(a), event_keywords(b)
+    if not ka or not kb:
+        return False
+    if ka == kb:
+        return True
+    ga = {w for w in ka if w in _GEO_ANCHORS}
+    gb = {w for w in kb if w in _GEO_ANCHORS}
+    # różne miejsca albo miejsce tylko w jednym nagłówku: nie łączymy (np. atak na Kubę vs ograniczenia chipów)
+    inter = ka & kb
+    # to samo miejsce + to samo działanie wojskowe (np. Kuba + atak), nawet jeśli jeden nagłówek wspomina też inny kraj
+    if (ga & gb & inter) and (inter & _MILITARY_FAMILY):
+        return True
+    if ga != gb:
+        return False
+    if len(inter) < 3:
+        return False
+    jaccard = len(inter) / len(ka | kb)
+    overlap = len(inter) / min(len(ka), len(kb))
+    return jaccard >= 0.5 or overlap >= 0.8
+
+
+def _news_title_for_match(n: dict) -> str:
+    return n.get("title_original") or n.get("title_pl") or ""
+
+
+def _news_time(n: dict):
+    t = n.get("_published")
+    if isinstance(t, datetime):
+        return t if t.tzinfo else t.replace(tzinfo=WARSAW)
+    try:
+        t = datetime.fromisoformat(str(n.get("published_at")))
+        return t if t.tzinfo else t.replace(tzinfo=WARSAW)
+    except Exception:
+        return None
+
+
+def _representative_priority(n: dict) -> tuple:
+    gemini = 1 if n.get("ai") == "gemini" else 0
+    bad = 1 if ("strajk" in (n.get("title_pl") or "").lower() and is_military_strike(_news_title_for_match(n))) else 0
+    t = _news_time(n)
+    return (gemini, -bad, int(n.get("impact") or 0), t.timestamp() if t else 0.0)
+
+
+def cluster_similar_news(news: list, window_h: float = EVENT_WINDOW_H) -> list:
+    """Zostawia po jednym reprezentancie z grupy podobnych nagłówków o tym samym wydarzeniu.
+    Reprezentant: tłumaczenie Gemini, potem poprawne tłumaczenie, wyższy wpływ, nowszy. Kolejność listy bez zmian."""
+    order = sorted(range(len(news)), key=lambda i: _representative_priority(news[i]), reverse=True)
+    reps = []
+    for i in order:
+        ti = _news_time(news[i])
+        matched = False
+        for r in reps:
+            tr = _news_time(news[r])
+            if ti is not None and tr is not None and abs((ti - tr).total_seconds()) > window_h * 3600:
+                continue
+            if same_event(_news_title_for_match(news[i]), _news_title_for_match(news[r])):
+                matched = True
+                break
+        if not matched:
+            reps.append(i)
+    keep = set(reps)
+    return [n for i, n in enumerate(news) if i in keep]
+
+
+def fix_news_strike_translations(news: list) -> int:
+    fixed = 0
+    for n in news:
+        orig = n.get("title_original") or ""
+        for key in ("title_pl", "summary_pl"):
+            cur = n.get(key) or ""
+            new = fix_military_strike_pl(orig, cur)
+            if new != cur:
+                n[key] = new
+                fixed += 1
+    return fixed
+
+# ----------------------------------------------------------------------------
 # 4a. Tryb zapasowy (bez AI)
 # ----------------------------------------------------------------------------
 
@@ -576,7 +779,7 @@ def _looks_polish(text: str) -> bool:
 
 def _translate_google(text: str) -> str | None:
     url = ("https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=pl&dt=t&q="
-           + urllib.parse.quote(text))
+           + urllib.parse.quote(prepare_for_translation(text)))
     try:
         raw = http_get(url, timeout=6).decode("utf-8", errors="ignore")
         data = json.loads(raw)
@@ -588,7 +791,7 @@ def _translate_google(text: str) -> str | None:
 
 
 def _translate_mymemory(text: str) -> str | None:
-    url = ("https://api.mymemory.translated.net/get?langpair=en%7Cpl&q=" + urllib.parse.quote(text))
+    url = ("https://api.mymemory.translated.net/get?langpair=en%7Cpl&q=" + urllib.parse.quote(prepare_for_translation(text)))
     try:
         raw = http_get(url, timeout=8).decode("utf-8", errors="ignore")
         data = json.loads(raw)
@@ -612,7 +815,7 @@ def translate_to_polish(text: str) -> str:
     if not text or _looks_polish(text):
         return text
     if text in _TRANSLATE_CACHE:
-        return _TRANSLATE_CACHE[text]
+        return fix_military_strike_pl(text, _TRANSLATE_CACHE[text])
     out = None
     # Google bywa chwilowo niedostępny dla pojedynczych zapytań, więc wyłączamy go dopiero po 3 porażkach z rzędu.
     if _TRANSLATE_STATE["google_fails"] < 3:
@@ -627,7 +830,7 @@ def translate_to_polish(text: str) -> str:
             out = _translate_mymemory(text)
             _TRANSLATE_STATE["mm_fails"] = 0 if out else _TRANSLATE_STATE["mm_fails"] + 1
     if out:
-        out = out.replace(" ,", ",").strip()
+        out = fix_military_strike_pl(text, out.replace(" ,", ",").strip())
         _TRANSLATE_CACHE[text] = out
         return out
     return text
@@ -962,6 +1165,7 @@ def main() -> int:
     seen: dict = seen_doc.get("seen", {}) or {}
     _TRANSLATE_CACHE.update({k: v for k, v in (seen_doc.get("translations") or {}).items() if isinstance(v, str)})
     notified: dict = seen_doc.get("notified", {}) or {}
+    notified_events: list = [e for e in (seen_doc.get("notified_events") or []) if isinstance(e, dict)]
     first_run = not bool(seen_doc.get("initialized"))
 
     # --- rynek ---
@@ -1138,6 +1342,11 @@ def main() -> int:
         return n.get("impact", 2) * 1.2 + max(0.0, 6.0 - age_h / 4.0) + (0.5 if n.get("ai") == "gemini" else 0) - evergreen_penalty + driver_bonus
 
     news_out.sort(key=final_rank, reverse=True)
+    # wersja 1.6.1: podobne nagłówki o tym samym wydarzeniu z różnych redakcji -> jeden reprezentant
+    before_cluster = len(news_out)
+    news_out = cluster_similar_news(news_out)
+    if len(news_out) < before_cluster:
+        log(f"Podobne nagłówki: pominięto {before_cluster - len(news_out)} powtórzeń tego samego wydarzenia")
     news_out = news_out[:MAX_NEWS]
 
     # jeśli wszystkie kanały padły i nie ma nic - zostaw poprzednią listę
@@ -1168,6 +1377,9 @@ def main() -> int:
             translated += 1
     if translated:
         log(f"Tłumaczenie zapasowe: {translated} nagłówków po polsku")
+    fixed_strike = fix_news_strike_translations(news_out)
+    if fixed_strike:
+        log(f"Poprawiono tłumaczenie wojskowego 'strike': {fixed_strike}")
 
     # --- analiza ---
     if ai_analysis:
@@ -1183,15 +1395,60 @@ def main() -> int:
     stamp = now.isoformat(timespec="seconds")
     # Po dłuższej przerwie (np. pominięte uruchomienia GitHuba) nie zasypuj telefonu wieloma pushami naraz:
     # wyślij najwyżej 3 najważniejsze, pozostałe oznacz jako znane.
+    # wersja 1.6.1: nie wysyłaj kolejnego pusha o wydarzeniu, o którym już powiadomiono (inny nagłówek tej samej sprawy)
+    known_events = list(notified_events)
+    if not notified_events:
+        try:
+            hist_items = (load_json(DOCS / "history.json", {}) or {}).get("items") or []
+            known_events = [{"id": h.get("id"), "title": h.get("title_original") or h.get("title_pl"), "at": notified[h.get("id")]}
+                            for h in hist_items if isinstance(h, dict) and h.get("id") in notified]
+        except Exception:
+            known_events = []
+    # wpisy sprzed tej wersji: tytuły poprzednich newsów o znanych id
+    for pid, p in prev_news.items():
+        if pid in notified and not any(e.get("id") == pid for e in known_events):
+            known_events.append({"id": pid, "title": _news_title_for_match(p), "at": notified[pid]})
+
+    def already_notified_event(n) -> bool:
+        title = _news_title_for_match(n)
+        t = n["_published"]
+        for e in known_events:
+            try:
+                at = datetime.fromisoformat(str(e.get("at")))
+            except Exception:
+                continue
+            if (now - at).total_seconds() > EVENT_WINDOW_H * 3600:
+                continue
+            if same_event(title, e.get("title") or ""):
+                return True
+        return False
+
     eligible = []
+    skipped_same_event = 0
     for n in news_out:
         age_h = (now - n["_published"]).total_seconds() / 3600.0
         if (n.get("impact") or 0) >= NOTIFY_MIN_IMPACT and n["id"] not in notified and not first_run and age_h <= NOTIFY_MAX_AGE_H and not n.get("_evergreen"):
+            if already_notified_event(n):
+                notified[n["id"]] = stamp
+                skipped_same_event += 1
+                continue
             eligible.append(n)
+    if skipped_same_event:
+        log(f"Push: pominięto {skipped_same_event} powtórzeń wydarzeń, o których już powiadomiono")
     eligible.sort(key=lambda n: (n.get("impact", 0), n.get("_driver", 0), n["_published"].timestamp()), reverse=True)
-    push_ids = {n["id"] for n in eligible[:3]}
-    for n in eligible[3:]:
-        notified[n["id"]] = stamp
+    # najwyżej 3 pushe na uruchomienie i najwyżej jeden na wydarzenie w ramach jednego uruchomienia
+    chosen = []
+    for n in eligible:
+        if len(chosen) >= 3:
+            break
+        if any(same_event(_news_title_for_match(n), _news_title_for_match(c)) for c in chosen):
+            notified[n["id"]] = stamp
+            continue
+        chosen.append(n)
+    push_ids = {n["id"] for n in chosen}
+    for n in eligible:
+        if n["id"] not in push_ids:
+            notified.setdefault(n["id"], stamp)
     for n in news_out:
         nid = n["id"]
         seen.setdefault(nid, stamp)
@@ -1200,9 +1457,11 @@ def main() -> int:
             if topic and not dry:
                 if send_ntfy(topic, n):
                     notified[nid] = stamp
+                    notified_events.append({"id": nid, "title": _news_title_for_match(n), "at": stamp})
                     pushed.append(n["title_pl"])
             else:
                 notified[nid] = stamp
+                notified_events.append({"id": nid, "title": _news_title_for_match(n), "at": stamp})
                 pushed.append("(bez wysyłki) " + n["title_pl"])
     if first_run:
         for n in news_out:
@@ -1277,7 +1536,15 @@ def main() -> int:
         log("Historia: błąd, pomijam:", repr(e))
     if not dry:
         tr = dict(list(_TRANSLATE_CACHE.items())[-600:])
-        save_json(SEEN_PATH, {"initialized": True, "updated_at": stamp, "seen": seen, "notified": notified, "translations": tr})
+        ev_keep = []
+        for e in notified_events:
+            try:
+                if datetime.fromisoformat(str(e.get("at"))) >= now - timedelta(days=3):
+                    ev_keep.append(e)
+            except Exception:
+                pass
+        save_json(SEEN_PATH, {"initialized": True, "updated_at": stamp, "seen": seen, "notified": notified, "translations": tr,
+                              "notified_events": ev_keep[-300:]})
     write_index(radar)
 
     try:
@@ -1476,6 +1743,12 @@ def ensure_history_polish(items: list, api_key: str) -> int:
                 r["title_pl"] = pl.strip()[:200]
                 r["translated_by"] = "mt"
                 done += 1
+    for r in items:
+        orig = r.get("title_original") or ""
+        cur = r.get("title_pl") or ""
+        new_t = fix_military_strike_pl(orig, cur)
+        if new_t != cur:
+            r["title_pl"] = new_t
     left = sum(1 for r in items if history_title_needs_polish(r))
     log(f"Historia: przetłumaczono na polski {done} pozycji, pozostało nieprzetłumaczonych: {left}")
     return done

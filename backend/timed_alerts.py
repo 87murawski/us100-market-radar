@@ -54,7 +54,8 @@ REMIND_LATE_MIN = 5        # przypomnienie najpóźniej 5 min przed publikacją;
 
 MAX_SCHEDULE_AHEAD = timedelta(hours=71)   # limit ntfy to 3 dni; zapas na opóźnienia zegara
 MIN_SCHEDULE_AHEAD = timedelta(seconds=30)  # limit ntfy to 10 s
-REFRESH_WINDOW = timedelta(hours=3)  # podsumowanie dostaje świeżą treść z ostatnich 3 h
+REFRESH_WINDOW = timedelta(hours=3)  # w ostatnich 3 h przed 15:15 treść jest odświeżana częściej
+REFRESH_EARLY_EVERY = timedelta(minutes=30)  # wcześniej (np. od rana) odświeżamy najwyżej co 30 min
 REFRESH_STOP_SEC = 120     # nie podmieniaj zaplanowanego podsumowania później niż 2 min przed dostawą
 KEEP_DAYS = 21
 
@@ -428,10 +429,12 @@ class Planner:
             if sched:
                 if (target - self.now).total_seconds() < REFRESH_STOP_SEC:
                     return
-                if target - self.now > REFRESH_WINDOW:
-                    return  # treść odświeżamy dopiero w ostatnich godzinach przed 15:15 (limit wiadomości ntfy)
+                # Wersja 1.6.1: treść odświeżają też wcześniejsze uruchomienia (rano), żeby podsumowanie nie zostało
+                # z treścią z chwili pierwszego zaplanowania (np. z poprzedniego wieczoru). Wcześniej najwyżej co 30 min,
+                # w ostatnich 3 h co 8 min (limit wiadomości ntfy).
                 prev = _parse(sched.get("updated_at")) if isinstance(sched, dict) else None
-                if prev is not None and self.now - prev < timedelta(minutes=8):
+                min_gap = timedelta(minutes=8) if target - self.now <= REFRESH_WINDOW else REFRESH_EARLY_EVERY
+                if prev is not None and self.now - prev < min_gap:
                     return
                 # podmień treść świeższymi danymi (ten sam Sequence-ID zastępuje zaplanowaną wiadomość)
                 radar = refresh_radar_snapshot() if not self.dry else (ur.load_json(ur.RADAR_PATH, {}) or {})

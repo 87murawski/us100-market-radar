@@ -118,7 +118,7 @@ data class RadarData(
     companion object {
         /** Scala wiadomości z serwera i pobrane przez telefon, usuwa duplikaty i sortuje od najnowszych. */
         fun mergeNews(server: List<NewsItem>, direct: List<NewsItem>): List<NewsItem> {
-            if (direct.isEmpty()) return sortNewest(server)
+            if (direct.isEmpty()) return NewsTextTools.dedupeNews(sortNewest(server)).take(30)
             val urls = server.map { DirectNewsClient.normalizeUrl(it.url) }.filter { it.isNotEmpty() }.toHashSet()
             val titles = HashSet<String>()
             for (n in server) {
@@ -131,7 +131,8 @@ data class RadarData(
                 val tOrig = it.titleOriginal?.let { o -> DirectNewsClient.normTitle(o) }
                 (u.isEmpty() || u !in urls) && tPl !in titles && (tOrig == null || tOrig !in titles)
             }
-            return sortNewest(extras + server).take(30)
+            // wersja 1.6.1: podobne nagłówki o tym samym wydarzeniu -> jeden reprezentant (preferuj serwer/Gemini, potem wpływ)
+            return NewsTextTools.dedupeNews(sortNewest(extras + server)).take(30)
         }
 
         private fun sortNewest(list: List<NewsItem>): List<NewsItem> {
@@ -154,7 +155,7 @@ data class RadarData(
                 trendStatus = live.trendStatus,
                 trendBasis = live.trendBasis,
                 trendDetail = live.trendDetail,
-                news = directNews,
+                news = NewsTextTools.dedupeNews(directNews),
                 analysisPl = "",
                 aiSource = "",
             )
