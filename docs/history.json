@@ -1,15 +1,15 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-28T19:51:08+01:00",
-  "updated_label": "Historia zaktualizowana: 28.12.2026 19:51 (czas PL)",
+  "updated_at": "2026-12-28T19:55:53+01:00",
+  "updated_label": "Historia zaktualizowana: 28.12.2026 19:55 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-28T18:51:08+00:00",
+  "last_headline_ai_at": "2026-12-28T18:55:53+00:00",
   "items": [
     {
       "id": "ddaa9711b21f1cb7",
-      "title_pl": "Akcje Nvidia, AMD i Micron na czele wyprzedaży akcji producentów układów scalonych w związku z nadchodzącymi ograniczeniami eksportu w USA",
+      "title_pl": "Nvidia, AMD i Micron liderami wyprzedaży chipów przed nowymi restrykcjami",
       "title_original": "Nvidia, AMD and Micron Stocks Leads Chip Sell-Off as U.S. Export Curbs Loom",
-      "summary_pl": "Istotna wiadomość rynkowa (Yahoo Finance NVDA) – warto obserwować reakcję US100.",
+      "summary_pl": "Nadchodzący zakaz sprzedaży zaawansowanych procesorów do Chin mocno uderza w liderów AI.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "SPADKOWY",
@@ -18,7 +18,7 @@
       "datetime_pl": "28.12.2026 19:15",
       "source": "Yahoo Finance NVDA",
       "url": "https://finance.yahoo.com/technology/articles/nvidia-amd-micron-stocks-leads-181511186.html?.tsrc=rss",
-      "ai": "fallback",
+      "ai": "gemini",
       "translated_by": "gemini"
     },
     {
@@ -175,9 +175,9 @@
     },
     {
       "id": "ae31db794d936b9e",
-      "title_pl": "Trump zakończył konferencję prasową dotyczącą sytuacji w sprawie Kuby",
+      "title_pl": "Trump zakończył konferencję prasową poświęconą sytuacji w sprawie Kuby",
       "title_original": "Trump ends news conference on Cuba",
-      "summary_pl": "Wypowiedzi prezydenta USA na temat celów militarnych zwiększają krótkoterminową niepewność.",
+      "summary_pl": "Komunikat administracji USA podtrzymuje napięcia geopolityczne w regionie.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -461,9 +461,9 @@
     },
     {
       "id": "2239e617062a7ad6",
-      "title_pl": "Trump: Kubańczycy powiedzieli Rubio, że chcą pokoju – Fox News.",
+      "title_pl": "Trump: Kubańczycy przekazali przez Rubio, że pragną pokoju",
       "title_original": "Trump: Cubans told Rubio they want peace - Fox News.",
-      "summary_pl": "Wiadomość rynkowa (FinancialJuice) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "summary_pl": "Sygnały o potencjalnej gotowości do rozmów dyplomatycznych ograniczają niepewność.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "WZROSTOWY",
@@ -472,7 +472,7 @@
       "datetime_pl": "28.12.2026 14:09",
       "source": "FinancialJuice",
       "url": "https://www.financialjuice.com/News/9909252/Trump-Cubans-told-Rubio-they-want-peace---Fox-News.aspx?xy=rss",
-      "ai": "fallback"
+      "ai": "gemini"
     },
     {
       "id": "e07d70452a18f72f",
@@ -626,9 +626,9 @@
     },
     {
       "id": "bf31db4e283035d5",
-      "title_pl": "Dolar rośnie, a akcje słabną po amerykańskim uderzeniu na Kubę",
+      "title_pl": "Dolar zyskuje, a akcje słabną po uderzeniu USA w Kubę",
       "title_original": "Dollar gains and stocks falter as US strike on Cuba rattles investor sentiment",
-      "summary_pl": "Odpływ kapitału do bezpiecznych przystani osłabia nastroje na Wall Street.",
+      "summary_pl": "Wzrost awersji do ryzyka umacnia dolara kosztem akcji technologicznych.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "SPADKOWY",
@@ -3553,15 +3553,15 @@
     {
       "date": "2026-12-28",
       "date_pl": "poniedziałek, 28.12.2026",
-      "headline_pl": "Spadek amerykańskich akcji i spółek technologicznych po ataku na Kubę oraz nowych ograniczeniach chipowych",
+      "headline_pl": "Kontrakty terminowe na amerykańskie akcje spadają po ataku USA na Kubę i restrykcjach dotyczących chipów",
       "headline_source": "gemini",
-      "items_sig": "c6468b7a0b19",
+      "items_sig": "2b391afc583b",
       "items": [
         {
           "id": "ddaa9711b21f1cb7",
-          "title_pl": "Akcje Nvidia, AMD i Micron na czele wyprzedaży akcji producentów układów scalonych w związku z nadchodzącymi ograniczeniami eksportu w USA",
+          "title_pl": "Nvidia, AMD i Micron liderami wyprzedaży chipów przed nowymi restrykcjami",
           "title_original": "Nvidia, AMD and Micron Stocks Leads Chip Sell-Off as U.S. Export Curbs Loom",
-          "summary_pl": "Istotna wiadomość rynkowa (Yahoo Finance NVDA) – warto obserwować reakcję US100.",
+          "summary_pl": "Nadchodzący zakaz sprzedaży zaawansowanych procesorów do Chin mocno uderza w liderów AI.",
           "category": "WAŻNE",
           "impact": 4,
           "direction": "SPADKOWY",
@@ -3570,7 +3570,7 @@
           "datetime_pl": "28.12.2026 19:15",
           "source": "Yahoo Finance NVDA",
           "url": "https://finance.yahoo.com/technology/articles/nvidia-amd-micron-stocks-leads-181511186.html?.tsrc=rss",
-          "ai": "fallback",
+          "ai": "gemini",
           "translated_by": "gemini"
         },
         {
@@ -3727,9 +3727,9 @@
         },
         {
           "id": "ae31db794d936b9e",
-          "title_pl": "Trump zakończył konferencję prasową dotyczącą sytuacji w sprawie Kuby",
+          "title_pl": "Trump zakończył konferencję prasową poświęconą sytuacji w sprawie Kuby",
           "title_original": "Trump ends news conference on Cuba",
-          "summary_pl": "Wypowiedzi prezydenta USA na temat celów militarnych zwiększają krótkoterminową niepewność.",
+          "summary_pl": "Komunikat administracji USA podtrzymuje napięcia geopolityczne w regionie.",
           "category": "RYNEK",
           "impact": 3,
           "direction": "NEUTRALNY",
@@ -4013,9 +4013,9 @@
         },
         {
           "id": "2239e617062a7ad6",
-          "title_pl": "Trump: Kubańczycy powiedzieli Rubio, że chcą pokoju – Fox News.",
+          "title_pl": "Trump: Kubańczycy przekazali przez Rubio, że pragną pokoju",
           "title_original": "Trump: Cubans told Rubio they want peace - Fox News.",
-          "summary_pl": "Wiadomość rynkowa (FinancialJuice) dotycząca spółek lub nastrojów na giełdzie USA.",
+          "summary_pl": "Sygnały o potencjalnej gotowości do rozmów dyplomatycznych ograniczają niepewność.",
           "category": "WAŻNE",
           "impact": 4,
           "direction": "WZROSTOWY",
@@ -4024,7 +4024,7 @@
           "datetime_pl": "28.12.2026 14:09",
           "source": "FinancialJuice",
           "url": "https://www.financialjuice.com/News/9909252/Trump-Cubans-told-Rubio-they-want-peace---Fox-News.aspx?xy=rss",
-          "ai": "fallback"
+          "ai": "gemini"
         },
         {
           "id": "e07d70452a18f72f",
@@ -4178,9 +4178,9 @@
         },
         {
           "id": "bf31db4e283035d5",
-          "title_pl": "Dolar rośnie, a akcje słabną po amerykańskim uderzeniu na Kubę",
+          "title_pl": "Dolar zyskuje, a akcje słabną po uderzeniu USA w Kubę",
           "title_original": "Dollar gains and stocks falter as US strike on Cuba rattles investor sentiment",
-          "summary_pl": "Odpływ kapitału do bezpiecznych przystani osłabia nastroje na Wall Street.",
+          "summary_pl": "Wzrost awersji do ryzyka umacnia dolara kosztem akcji technologicznych.",
           "category": "WAŻNE",
           "impact": 4,
           "direction": "SPADKOWY",
