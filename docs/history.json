@@ -1,10 +1,25 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-28T22:05:50+01:00",
-  "updated_label": "Historia zaktualizowana: 28.12.2026 22:05 (czas PL)",
+  "updated_at": "2026-12-28T22:11:07+01:00",
+  "updated_label": "Historia zaktualizowana: 28.12.2026 22:11 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-28T21:05:50+00:00",
+  "last_headline_ai_at": "2026-12-28T21:11:07+00:00",
   "items": [
+    {
+      "id": "dc494afb392a2074",
+      "title_pl": "Podsumowanie sytuacji na rynkach amerykańskich: spadek cen akcji po ataku na Kubie i ograniczeniach dotyczących chipów w Chinach",
+      "title_original": "US markets wrap: Stocks fall after Cuba strike and China chip curb",
+      "summary_pl": "Wiadomość rynkowa (Google News Geopolitics / Business Post) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "category": "WAŻNE",
+      "impact": 4,
+      "direction": "SPADKOWY",
+      "sentiment_pl": "NIEKORZYSTNA",
+      "published_at": "2026-12-28T22:09+01:00",
+      "datetime_pl": "28.12.2026 22:09",
+      "source": "Google News Geopolitics / Business Post",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObDZpbG5EZTBrTUhxS2ZlejlVeTJPS3FROVZrcnpIMEZZUW9oVUxNa0pZVm1sNnYxSlNLZU1ESHlQZnY4cDdiY3Z6UmZ5aXJZd1lWb25FcGYtV09uVjNEbmdXb01TWFMwN09DYmpCbXhXX180QWExdm51eC1INHVMV0ZLbXZIeDZDMi1fdWwwRXJJVmRLYXVqNUNxelFyTW40MVF3Zw?oc=5",
+      "ai": "fallback"
+    },
     {
       "id": "ab7d20d50ec23f87",
       "title_pl": "Indeksy Dow, S&P 500 i Nasdaq zakończyły sesję na niższych poziomach, ponieważ ustawa ograniczająca eksport chipów uderzyła w akcje spółek technologicznych",
@@ -3613,10 +3628,25 @@
     {
       "date": "2026-12-28",
       "date_pl": "poniedziałek, 28.12.2026",
-      "headline_pl": "Spadki na giełdach w USA po ataku na Kubę i ograniczeniach eksportu chipów",
+      "headline_pl": "Spadek amerykańskich giełd i akcji technologicznych po ataku na Kubę oraz ograniczeniach eksportu chipów",
       "headline_source": "gemini",
-      "items_sig": "f8af2d70e8af",
+      "items_sig": "43eb72d31351",
       "items": [
+        {
+          "id": "dc494afb392a2074",
+          "title_pl": "Podsumowanie sytuacji na rynkach amerykańskich: spadek cen akcji po ataku na Kubie i ograniczeniach dotyczących chipów w Chinach",
+          "title_original": "US markets wrap: Stocks fall after Cuba strike and China chip curb",
+          "summary_pl": "Wiadomość rynkowa (Google News Geopolitics / Business Post) dotycząca spółek lub nastrojów na giełdzie USA.",
+          "category": "WAŻNE",
+          "impact": 4,
+          "direction": "SPADKOWY",
+          "sentiment_pl": "NIEKORZYSTNA",
+          "published_at": "2026-12-28T22:09+01:00",
+          "datetime_pl": "28.12.2026 22:09",
+          "source": "Google News Geopolitics / Business Post",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObDZpbG5EZTBrTUhxS2ZlejlVeTJPS3FROVZrcnpIMEZZUW9oVUxNa0pZVm1sNnYxSlNLZU1ESHlQZnY4cDdiY3Z6UmZ5aXJZd1lWb25FcGYtV09uVjNEbmdXb01TWFMwN09DYmpCbXhXX180QWExdm51eC1INHVMV0ZLbXZIeDZDMi1fdWwwRXJJVmRLYXVqNUNxelFyTW40MVF3Zw?oc=5",
+          "ai": "fallback"
+        },
         {
           "id": "ab7d20d50ec23f87",
           "title_pl": "Indeksy Dow, S&P 500 i Nasdaq zakończyły sesję na niższych poziomach, ponieważ ustawa ograniczająca eksport chipów uderzyła w akcje spółek technologicznych",

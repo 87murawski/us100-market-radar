@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-28T22:05:50+01:00",
-  "updated_time_pl": "22:05",
-  "updated_label": "Aktualizacja: 22:05 (czas PL)",
+  "updated_at": "2026-12-28T22:11:07+01:00",
+  "updated_time_pl": "22:11",
+  "updated_label": "Aktualizacja: 22:11 (czas PL)",
   "market": {
     "symbol": "^NDX",
     "label": "US100 (^NDX · na żywo · nie XTB)",
@@ -14,8 +14,8 @@
     "market_open": true,
     "data_stale": false,
     "status": "NA ŻYWO",
-    "last_trade_pl": "28.12.2026 22:05",
-    "last_trade_ts": 1798491949,
+    "last_trade_pl": "28.12.2026 22:11",
+    "last_trade_ts": 1798492267,
     "day_high": 27949.277,
     "day_low": 27651.709,
     "data_ok": true,
@@ -23,7 +23,7 @@
   },
   "trend": {
     "status": "WZROSTOWY",
-    "basis": "Trend na żywo: ^NDX 22:05",
+    "basis": "Trend na żywo: ^NDX 22:11",
     "detail": "EMA20 > EMA50 · RSI 58",
     "ema5": 27907.77,
     "ema20": 27874.02,
@@ -36,7 +36,7 @@
     "strength": 76,
     "interval": "15m",
     "source": "^NDX",
-    "source_time_pl": "22:05",
+    "source_time_pl": "22:11",
     "source_change_pct": -0.282,
     "move_now": {
       "status": "KONSOLIDACJA",
@@ -48,6 +48,22 @@
     }
   },
   "news": [
+    {
+      "id": "dc494afb392a2074",
+      "source": "Google News Geopolitics / Business Post",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObDZpbG5EZTBrTUhxS2ZlejlVeTJPS3FROVZrcnpIMEZZUW9oVUxNa0pZVm1sNnYxSlNLZU1ESHlQZnY4cDdiY3Z6UmZ5aXJZd1lWb25FcGYtV09uVjNEbmdXb01TWFMwN09DYmpCbXhXX180QWExdm51eC1INHVMV0ZLbXZIeDZDMi1fdWwwRXJJVmRLYXVqNUNxelFyTW40MVF3Zw?oc=5",
+      "title_original": "US markets wrap: Stocks fall after Cuba strike and China chip curb",
+      "published_at": "2026-12-28T22:09+01:00",
+      "time_pl": "22:09",
+      "title_pl": "Podsumowanie sytuacji na rynkach amerykańskich: spadek cen akcji po ataku na Kubie i ograniczeniach dotyczących chipów w Chinach",
+      "summary_pl": "Wiadomość rynkowa (Google News Geopolitics / Business Post) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "category": "WAŻNE",
+      "impact": 4,
+      "direction": "SPADKOWY",
+      "ai": "fallback",
+      "translated_by": "mt",
+      "sentiment_pl": "NIEKORZYSTNA"
+    },
     {
       "id": "ab7d20d50ec23f87",
       "source": "MarketWatch Bulletins",
@@ -303,22 +319,6 @@
       "sentiment_pl": "NEUTRALNA"
     },
     {
-      "id": "96527d7d201eeb7e",
-      "source": "FinancialJuice",
-      "url": "https://www.financialjuice.com/News/9909427/Trump-on-Cuba-Cant-be-confident-we-got-every-last-drone.aspx?xy=rss",
-      "title_original": "Trump on Cuba: Can't be confident we got every last drone.",
-      "published_at": "2026-12-28T16:20+01:00",
-      "time_pl": "16:20",
-      "title_pl": "Trump o Kubie: Nie możemy być pewni, że znaleźliśmy wszystkie drony.",
-      "summary_pl": "Wiadomość rynkowa (FinancialJuice) dotycząca spółek lub nastrojów na giełdzie USA.",
-      "category": "WAŻNE",
-      "impact": 4,
-      "direction": "NEUTRALNY",
-      "ai": "fallback",
-      "translated_by": "mt",
-      "sentiment_pl": "NEUTRALNA"
-    },
-    {
       "id": "88160f3ce7a0ad9a",
       "source": "Google News Fed / Palisadian-Post",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1GbGxQSGZHZkJXdmN0ZFQ0TmpKMF9BZFZEblktSDdlLW53Tm9UMFN5UmNZa0FXZE1oSnZ2eWlqNWdFN1d3bUhMUmhnMVQ1N0U2NUtpTnAwbDFHSWNlYXBwNTFfdkhvMjBTUDFCWmE4UHJHZTlp?oc=5",
@@ -368,12 +368,12 @@
     }
   ],
   "analysis": {
-    "text_pl": "Na interwale 15m kontrakt NQ=F pokazuje tendencję wzrostową (EMA20 > EMA50 · RSI 58), kupujący mają przewagę. Najważniejsze czynniki: „Indeksy Dow, S&P 500 i Nasdaq zakończyły sesję na niższych poziomach, ponieważ ustawa ograniczająca eksport chipów uderzyła w akcje spółek technologicznych” (wpływ 4/5) oraz „Spadek notowań Micron i SK Hynix po usunięciu przez USA głównego chińskiego producenta układów scalonych z listy firm wojskowych” (wpływ 4/5); kierunek warto potwierdzić na wykresie.",
+    "text_pl": "Na interwale 15m kontrakt NQ=F pokazuje tendencję wzrostową (EMA20 > EMA50 · RSI 58), kupujący mają przewagę. Najważniejsze czynniki: „Podsumowanie sytuacji na rynkach amerykańskich: spadek cen akcji po ataku na Kubie i ograniczeniach dotyczących chipów w Chinach” (wpływ 4/5) oraz „Indeksy Dow, S&P 500 i Nasdaq zakończyły sesję na niższych poziomach, ponieważ ustawa ograniczająca eksport chipów uderzyła w akcje spółek technologicznych” (wpływ 4/5); kierunek warto potwierdzić na wykresie.",
     "source": "fallback"
   },
   "meta": {
     "ai": "fallback",
-    "ai_note": "gemini-flash-latest: HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do",
+    "ai_note": "gemini-flash-latest: HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do | ponowienie Gemini najwcześniej po 10 min",
     "news_count": 20,
     "feeds": [
       "FinancialJuice: 100",
@@ -396,8 +396,7 @@
       "Federal Reserve: 20"
     ],
     "push_sent": [
-      "Indeksy Dow, S&P 500 i Nasdaq zakończyły sesję na niższych poziomach, ponieważ ustawa ograniczająca eksport chipów uderzyła w akcje spółek technologicznych",
-      "Trump o Kubie: Nie możemy być pewni, że znaleźliśmy wszystkie drony."
+      "Podsumowanie sytuacji na rynkach amerykańskich: spadek cen akcji po ataku na Kubie i ograniczeniach dotyczących chipów w Chinach"
     ],
     "generator": "us100-market-radar backend",
     "ai_state": {
