@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-28T23:05:54+01:00",
-  "updated_time_pl": "23:05",
-  "updated_label": "Aktualizacja: 23:05 (czas PL)",
+  "updated_at": "2026-12-28T23:11:03+01:00",
+  "updated_time_pl": "23:11",
+  "updated_label": "Aktualizacja: 23:11 (czas PL)",
   "market": {
     "symbol": "^NDX",
     "label": "US100 (^NDX · na żywo · nie XTB)",
@@ -14,8 +14,8 @@
     "market_open": false,
     "data_stale": false,
     "status": "ZAMKNIĘTY",
-    "last_trade_pl": "28.12.2026 23:05",
-    "last_trade_ts": 1798495552,
+    "last_trade_pl": "28.12.2026 23:11",
+    "last_trade_ts": 1798495862,
     "day_high": 27949.277,
     "day_low": 27651.709,
     "data_ok": true,
@@ -23,7 +23,7 @@
   },
   "trend": {
     "status": "WZROSTOWY",
-    "basis": "Trend na żywo: ^NDX 23:05",
+    "basis": "Trend na żywo: ^NDX 23:11",
     "detail": "EMA20 > EMA50 · RSI 58",
     "ema5": 27907.77,
     "ema20": 27874.02,
@@ -36,7 +36,7 @@
     "strength": 76,
     "interval": "15m",
     "source": "^NDX",
-    "source_time_pl": "23:05",
+    "source_time_pl": "23:11",
     "source_change_pct": -0.282,
     "move_now": {
       "status": "KONSOLIDACJA",
@@ -363,7 +363,7 @@
     }
   ],
   "analysis": {
-    "text_pl": "Kontrakty na US100 poruszają się w krótkoterminowym trendzie wzrostowym przy zachowaniu układu EMA20 powyżej EMA50 oraz RSI na poziomie 58. Rynek pozostaje jednak pod presją ostatnich wydarzeń geopolitycznych, w tym uderzenia wojskowego USA na Kubę oraz zaostrzenia restrykcji eksportowych na chipy do Chin.",
+    "text_pl": "Notowania kontraktów NQ=F utrzymują się powyżej średnich EMA20 i EMA50 przy RSI na poziomie 58, co wskazuje na techniczną przewagę kupujących mimo zamknięcia głównej sesji. Nastroje są jednak pod presją niedawnego amerykańskiego uderzenia militarnego na Kubę oraz obaw wokół nowych ograniczeń eksportu chipów do Chin.",
     "source": "gemini"
   },
   "meta": {
@@ -393,9 +393,9 @@
     "push_sent": [],
     "generator": "us100-market-radar backend",
     "ai_state": {
-      "last_attempt_at": "2026-12-28T22:05:54+00:00",
+      "last_attempt_at": "2026-12-28T22:11:03+00:00",
       "last_ok": true,
-      "last_success_at": "2026-12-28T22:05:54+00:00"
+      "last_success_at": "2026-12-28T22:11:03+00:00"
     }
   }
 }
