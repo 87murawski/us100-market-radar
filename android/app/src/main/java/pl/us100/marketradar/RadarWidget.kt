@@ -583,7 +583,11 @@ private fun Cards(data: RadarData, w: Dp, compact: Boolean) {
             modifier = GlanceModifier.defaultWeight().background(cp(Card)).cornerRadius(14.dp).padding(pad)
         ) {
             Text(
-                text = if (cardWidth >= 150f) data.priceLabel else "US100 (NQ=F)",
+                text = if (cardWidth >= 150f) data.priceLabel else when {
+                    data.priceLabel.contains("NDX") -> "US100 (^NDX)"
+                    data.priceLabel.contains("opóźn") -> "US100 (NQ=F · opóźn.)"
+                    else -> "US100 (NQ=F)"
+                },
                 style = TextStyle(color = cp(TextMuted), fontSize = 11.sp, fontWeight = FontWeight.Medium),
                 maxLines = 1
             )

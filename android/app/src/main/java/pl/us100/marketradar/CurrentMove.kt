@@ -2,40 +2,39 @@ package pl.us100.marketradar
 
 import kotlin.math.abs
 import kotlin.math.max
-import kotlin.math.min
 
 /**
- * Wersja 1.7: strzałka bieżącego ruchu ("teraz") na świecach 5m NQ=F.
+ * Wersja 1.10: strzałka bieżącego ruchu ("teraz") na świecach 1m ze źródła na żywo
+ * (QQQ w pre-markecie, sesji i po sesji; ^NDX gdy QQQ niedostępne; NQ=F tylko w nocy).
  *
- * - Okno: ostatnie 18 zamkniętych świec 5m (ok. 90 min, czyli 1-2 h).
- * - Ruch kierunkowy, gdy zmiana netto obejmuje większość zakresu okna (|netto| / zakres >= 0,45),
- *   droga ceny jest w miarę prosta (efektywność >= 0,22), nachylenie regresji jest wyraźne
- *   (|nachylenie| / zakres >= 0,42), a zamknięcie leży w skrajnej części zakresu.
- *   W przeciwnym razie konsolidacja (ruch w bok).
- * - Wybicie: w konsolidacji dwie kolejne zamknięte świece 5m zamknięte powyżej szczytu
- *   (poniżej dołka) wcześniejszych świec okna -> od razu ruch w górę (w dół).
- * - Potwierdzenie: inna zmiana dopiero, gdy nowy stan utrzyma się na 2 kolejnych zamkniętych świecach.
- * - Minimalny czas: po zmianie strzałka zostaje co najmniej 4 zamknięte świece (20 min).
- * - Liczona jest wyłącznie na zamkniętych świecach, więc odświeżanie co 30 s jej nie zmienia.
+ * - Okno: ostatnie 25 świec 1m (ok. 25 min), razem z bieżącą, jeszcze niezamkniętą świecą.
+ * - Ruch kierunkowy, gdy zmiana netto obejmuje większość zakresu okna, droga ceny jest w miarę prosta,
+ *   nachylenie regresji jest wyraźne, a zamknięcie leży w skrajnej części zakresu. Inaczej konsolidacja.
+ * - Potwierdzenie: zwykła zmiana dopiero, gdy nowy stan utrzyma się na 2 kolejnych świecach 1m.
+ * - Minimalny czas: po zmianie strzałka zostaje ok. 6 min, żeby nie mrugała przy drobnych ruchach.
+ * - Ostry ruch: gdy cena zmieniła się o co najmniej 0,25% w ostatnich 10 min, strzałka zmienia się od razu
+ *   (bez potwierdzenia i bez minimalnego czasu), więc zjazd po 15:30 jest widoczny w ciągu 1-2 minut.
  *
- * Ta sama logika jest w backend/update_radar.py (compute_move_now), żeby radar.json dawał ten sam wynik.
+ * Ta sama logika jest w backend/update_radar.py (compute_move_now).
  */
 object CurrentMove {
     const val UP = "WZROSTOWY"
     const val DOWN = "SPADKOWY"
     const val FLAT = "KONSOLIDACJA"
     const val LABEL = "teraz"
-    const val BASIS = "5m · ostatnie 90 min"
+    const val BASIS = "1m · ostatnie 25 min"
 
-    const val WINDOW = 18
+    const val WINDOW = 25
     const val MIN_BARS = 8
-    const val BAR_SEC = 300L
+    const val BAR_SEC = 60L
     const val SESSION_GAP_SEC = 2 * 3600L
     const val CONFIRM_BARS = 2
-    const val MIN_HOLD_BARS = 4
-    const val MIN_DIRECTION_RATIO = 0.45
-    const val MIN_EFFICIENCY = 0.22
-    const val MIN_SLOPE_RATIO = 0.42
+    const val MIN_HOLD_BARS = 6
+    const val SHARP_PCT = 0.25
+    const val SHARP_LOOKBACK_MIN = 10
+    const val MIN_DIRECTION_RATIO = 0.40
+    const val MIN_EFFICIENCY = 0.20
+    const val MIN_SLOPE_RATIO = 0.35
 
     data class Bar5m(
         val timestampSec: Long,
@@ -54,17 +53,13 @@ object CurrentMove {
 
     fun isValid(status: String?): Boolean = status == UP || status == DOWN || status == FLAT
 
-    /** Zostawia tylko zamknięte świece 5m (świeca zaczynająca się o t jest zamknięta o t + 5 min). */
+    /** Wersja 1.10: zostawia także bieżącą świecę, żeby nagły ruch był widoczny od razu. */
     fun closedOnly(bars: List<Bar5m>, lastTradeSec: Long): List<Bar5m> {
-        val sorted = bars.filter { it.timestampSec > 0L && it.timestampSec % BAR_SEC == 0L }
+        return bars.filter { it.timestampSec > 0L }
             .sortedBy { it.timestampSec }
             .distinctBy { it.timestampSec }
-        if (sorted.isEmpty() || lastTradeSec <= 0L) return sorted
-        val last = sorted.last()
-        return if (lastTradeSec < last.timestampSec + BAR_SEC) sorted.dropLast(1) else sorted
     }
 
-    /** Po przerwie dłuższej niż 2 h (weekend, święto) liczy tylko świece po przerwie, jeśli jest ich co najmniej 8. */
     fun segment(bars: List<Bar5m>): List<Bar5m> {
         var start = 0
         for (i in 1 until bars.size) {
@@ -78,7 +73,7 @@ object CurrentMove {
         var lo = Double.POSITIVE_INFINITY
         for (b in seg) {
             hi = max(hi, b.high)
-            lo = min(lo, b.low)
+            lo = kotlin.math.min(lo, b.low)
         }
         val rng = hi - lo
         if (rng <= 0.0) return FLAT
@@ -106,27 +101,24 @@ object CurrentMove {
         return FLAT
     }
 
-    /** Wybicie z zakresu: świece i-1 oraz i zamknięte poza zakresem wcześniejszych świec okna. */
-    fun breakout(bars: List<Bar5m>, i: Int): String? {
-        if (i < 2) return null
-        val from = max(0, i - 1 - WINDOW)
-        if (i - 1 - from < MIN_BARS) return null
-        var ph = Double.NEGATIVE_INFINITY
-        var pl = Double.POSITIVE_INFINITY
-        for (k in from until i - 1) {
-            ph = max(ph, bars[k].high)
-            pl = min(pl, bars[k].low)
+    /** Zmiana ceny w % od świecy sprzed ok. [minutes] minut do świecy [i]. */
+    fun changePct(bars: List<Bar5m>, i: Int, minutes: Int = SHARP_LOOKBACK_MIN): Double {
+        val tRef = bars[i].timestampSec - minutes * 60L
+        var ref: Bar5m? = null
+        for (k in i downTo 0) {
+            if (bars[k].timestampSec <= tRef) {
+                ref = bars[k]
+                break
+            }
         }
-        val c1 = bars[i - 1].close
-        val c2 = bars[i].close
-        if (c1 > ph && c2 > ph) return UP
-        if (c1 < pl && c2 < pl) return DOWN
-        return null
+        if (ref == null || ref.close <= 0.0) return 0.0
+        return (bars[i].close - ref.close) / ref.close * 100.0
     }
 
-    /** Odtwarza stan strzałki świeca po świecy, więc telefon i serwer dostają ten sam wynik bez zapamiętywania. */
-    fun compute(closedBars: List<Bar5m>): MoveResult? {
-        val bars = segment(closedBars)
+    fun breakout(bars: List<Bar5m>, i: Int): String? = null
+
+    fun compute(input: List<Bar5m>): MoveResult? {
+        val bars = segment(closedOnly(input, 0L))
         if (bars.size < MIN_BARS) return null
         var state: String? = null
         var pending: String? = null
@@ -136,13 +128,14 @@ object CurrentMove {
             if (i + 1 < MIN_BARS) continue
             val seg = bars.subList(max(0, i - WINDOW + 1), i + 1)
             var cand = rawState(seg)
-            var breakoutNow = false
-            if (state == FLAT) {
-                val bo = breakout(bars, i)
-                if (bo != null) {
-                    cand = bo
-                    breakoutNow = true
-                }
+            val sharp = changePct(bars, i)
+            var override = false
+            if (sharp <= -SHARP_PCT) {
+                cand = DOWN
+                override = true
+            } else if (sharp >= SHARP_PCT) {
+                cand = UP
+                override = true
             }
             if (state == null) {
                 state = cand
@@ -154,8 +147,9 @@ object CurrentMove {
                     pending = cand
                     pendingCount = 1
                 }
-                val need = if (breakoutNow) 1 else CONFIRM_BARS
-                if (pendingCount >= need && held >= MIN_HOLD_BARS) {
+                val need = if (override) 1 else CONFIRM_BARS
+                val hold = if (override) 0 else MIN_HOLD_BARS
+                if (pendingCount >= need && held >= hold) {
                     state = cand
                     pending = null
                     pendingCount = 0

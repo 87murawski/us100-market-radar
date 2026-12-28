@@ -370,7 +370,7 @@ object NewsRelevance {
                 }
                 continue
             }
-            val title = NewsTextTools.fixMarketTranslation(orig, n.titlePl)
+            val title = NewsTextTools.fixMarketTranslation(orig, NewsTextTools.fixPolishStrike(orig, n.titlePl))
             out.add(
                 n.copy(
                     titlePl = title,

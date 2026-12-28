@@ -72,9 +72,23 @@ object NewsTextTools {
     )
 
     /** Poprawia polskie tłumaczenie, jeśli wojskowe „strike” zostało przetłumaczone jako „strajk”. */
+    private val PL_GEO = Regex(
+        "\\b(kub[aiyęą]?|kubań\\w*|iran\\w*|izrael\\w*|gaz[aęyie]|ukrain\\w*|rosj\\w*|rosyj\\w*|tajwan\\w*|" +
+            "wenezuel\\w*|jemen\\w*|syri\\w*|liban\\w*|irak\\w*)\\b",
+        RegexOption.IGNORE_CASE,
+    )
+    private val PL_LABOR = Regex(
+        "(pracown|związk|zwiazk|wynagrodz|\\bpłac|protest pracown|strajk\\w* (generaln|pracownicz)|związki zawodowe)",
+        RegexOption.IGNORE_CASE,
+    )
+
     fun fixPolishStrike(original: String?, polish: String): String {
-        if (original.isNullOrBlank() || !polish.contains("strajk", ignoreCase = true)) return polish
-        if (!isMilitaryStrike(original)) return polish
+        if (!polish.contains("strajk", ignoreCase = true)) return polish
+        val orig = original ?: ""
+        val military = orig.isNotBlank() && isMilitaryStrike(orig)
+        if (orig.isNotBlank() && LABOR.containsMatchIn(orig) && !military) return polish
+        val geoPl = PL_GEO.containsMatchIn(polish) && !PL_LABOR.containsMatchIn(polish)
+        if (!military && !geoPl) return polish
         var s = polish
         for ((bad, good) in STRAJK_FORMS) {
             s = Regex("\\b" + bad + "\\b", RegexOption.IGNORE_CASE).replace(s) { m -> keepCase(m.value, good) }

@@ -41,6 +41,10 @@ data class LiveMarketSnapshot(
     /** Strzałka bieżącego ruchu z 5m (null = nie udało się policzyć, użyj radar.json). */
     val moveNowStatus: String? = null,
     val moveNowBarSec: Long = 0L,
+    /** Etykieta wyświetlanej ceny, np. US100 (^NDX · na żywo · nie XTB). */
+    val priceLabel: String = "US100 (NQ=F · nie XTB)",
+    /** Źródło tendencji i strzałki: ^NDX, QQQ albo NQ=F. */
+    val trendSource: String = "NQ=F",
 ) {
     fun pricePl(): String = formatPlNumber(price, 1)
 
@@ -62,6 +66,8 @@ data class LiveMarketSnapshot(
             put("move_now_status", moveNowStatus)
             put("move_now_bar_sec", moveNowBarSec)
         }
+        put("price_label", priceLabel)
+        put("trend_source", trendSource)
     }.toString()
 
     companion object {
@@ -80,6 +86,8 @@ data class LiveMarketSnapshot(
                 trendDetail = o.optString("trend_detail", ""),
                 moveNowStatus = o.optString("move_now_status", "").takeIf { CurrentMove.isValid(it) },
                 moveNowBarSec = o.optLong("move_now_bar_sec", 0L),
+                priceLabel = o.optString("price_label", "US100 (NQ=F · nie XTB)").ifBlank { "US100 (NQ=F · nie XTB)" },
+                trendSource = o.optString("trend_source", "NQ=F").ifBlank { "NQ=F" },
             )
         } catch (_: Exception) {
             null
@@ -138,31 +146,151 @@ object LiveMarketClient {
         }
     }
 
+    private fun chartUrl(symbol: String, interval: String, range: String): List<String> {
+        val sym = java.net.URLEncoder.encode(symbol, "UTF-8")
+        return listOf("query1", "query2").map {
+            "https://$it.finance.yahoo.com/v8/finance/chart/$sym?interval=$interval&range=$range&includePrePost=true"
+        }
+    }
+
+    private fun getAny(urls: List<String>, nowMillis: Long): String {
+        var last: Exception? = null
+        for (u in urls) {
+            try {
+                return get(u + "&_t=" + nowMillis)
+            } catch (e: Exception) {
+                last = e
+            }
+        }
+        throw last ?: IllegalStateException("Brak odpowiedzi Yahoo")
+    }
+
+    data class ChartMeta(val price: Double, val timeSec: Long, val prevClose: Double, val changePct: Double)
+
+    fun chartMeta(json: String): ChartMeta? {
+        return try {
+            val meta = JSONObject(json).getJSONObject("chart").getJSONArray("result").getJSONObject(0).getJSONObject("meta")
+            val price = meta.optDouble("regularMarketPrice", Double.NaN)
+            val time = meta.optLong("regularMarketTime", 0L)
+            val prev = meta.optDouble("previousClose", Double.NaN).let {
+                if (!it.isNaN() && it > 0.0) it else meta.optDouble("chartPreviousClose", Double.NaN)
+            }
+            if (price.isNaN() || price <= 0.0 || time <= 0L) null
+            else {
+                val chg = if (!prev.isNaN() && prev > 0.0) (price - prev) / prev * 100.0 else 0.0
+                ChartMeta(price, time, if (prev.isNaN()) price else prev, chg)
+            }
+        } catch (_: Exception) {
+            null
+        }
+    }
+
+    fun parseBars1m(json: String): List<CurrentMove.Bar5m> {
+        val result = JSONObject(json).getJSONObject("chart").getJSONArray("result").getJSONObject(0)
+        val timestamps = result.optJSONArray("timestamp") ?: return emptyList()
+        val quote = result.optJSONObject("indicators")?.optJSONArray("quote")?.optJSONObject(0) ?: return emptyList()
+        val opens = quote.optJSONArray("open")
+        val highs = quote.optJSONArray("high")
+        val lows = quote.optJSONArray("low")
+        val closes = quote.optJSONArray("close") ?: return emptyList()
+        val bars = ArrayList<CurrentMove.Bar5m>()
+        for (i in 0 until timestamps.length()) {
+            if (closes.isNull(i)) continue
+            val c = closes.optDouble(i, Double.NaN)
+            if (c.isNaN()) continue
+            fun v(arr: org.json.JSONArray?): Double {
+                if (arr == null || arr.isNull(i)) return c
+                val x = arr.optDouble(i, c)
+                return if (x.isNaN()) c else x
+            }
+            bars.add(CurrentMove.Bar5m(timestamps.optLong(i, 0L), v(opens), max(v(highs), c), min(v(lows), c), c))
+        }
+        return bars
+    }
+
+    private fun hhmm(epochSec: Long): String {
+        val z = java.time.Instant.ofEpochSecond(epochSec).atZone(java.time.ZoneId.of("Europe/Warsaw"))
+        return "%02d:%02d".format(z.hour, z.minute)
+    }
+
+    /**
+     * Wersja 1.10:
+     * - sesja USA, gdy ^NDX jest świeży (do 3 min): cena, tendencja i strzałka z ^NDX/^QQQ na żywo,
+     * - pre-market i po sesji, gdy QQQ jest świeże (do 5 min): tendencja i strzałka z QQQ na żywo,
+     *   a wyświetlana cena zostaje NQ=F z uczciwą etykietą opóźnienia,
+     * - w nocy, gdy QQQ nie handluje: NQ=F jak dotychczas.
+     */
     fun fetch(nowMillis: Long = System.currentTimeMillis()): Result<LiveMarketSnapshot> {
         var lastError: Exception? = null
+        var nq: LiveMarketSnapshot? = null
         for (baseUrl in ENDPOINTS) {
             try {
-                val snap = parseYahooChart(get(baseUrl + "&_t=" + nowMillis), nowMillis)
-                return Result.success(withMoveNow(snap, nowMillis))
+                nq = parseYahooChart(get(baseUrl + "&_t=" + nowMillis), nowMillis)
+                break
             } catch (e: Exception) {
                 lastError = e
             }
         }
-        return Result.failure(lastError ?: IllegalStateException("Nie udało się pobrać NQ=F"))
-    }
+        if (nq == null) return Result.failure(lastError ?: IllegalStateException("Nie udało się pobrać NQ=F"))
 
-    /** Dokłada strzałkę bieżącego ruchu ze świec 5m. Błąd 5m nie psuje ceny ani tendencji 15m. */
-    fun withMoveNow(snap: LiveMarketSnapshot, nowMillis: Long = System.currentTimeMillis()): LiveMarketSnapshot {
-        for (baseUrl in ENDPOINTS_5M) {
+        val nowSec = nowMillis / 1000L
+        var qqq1: String? = null
+        var ndx1: String? = null
+        try { qqq1 = getAny(chartUrl("QQQ", "1m", "1d"), nowMillis) } catch (_: Exception) {}
+        try { ndx1 = getAny(chartUrl("^NDX", "1m", "1d"), nowMillis) } catch (_: Exception) {}
+        val qqqMeta = qqq1?.let { chartMeta(it) }
+        val ndxMeta = ndx1?.let { chartMeta(it) }
+        val qqqLive = qqqMeta != null && nowSec - qqqMeta.timeSec <= 5 * 60
+        val ndxLive = ndxMeta != null && nowSec - ndxMeta.timeSec <= 3 * 60
+
+        var snap = nq
+        var moveBars: List<CurrentMove.Bar5m>? = null
+        try {
+            if (ndxLive && ndxMeta != null) {
+                val ndx15 = getAny(chartUrl("^NDX", "15m", "5d"), nowMillis)
+                val trendSnap = parseYahooChart(ndx15, nowMillis)
+                val bars = if (qqqLive && qqq1 != null) parseBars1m(qqq1) else parseBars1m(ndx1!!)
+                moveBars = bars
+                snap = trendSnap.copy(
+                    price = ndxMeta.price,
+                    prevClose = ndxMeta.prevClose,
+                    changePct = ndxMeta.changePct,
+                    lastTradeEpochSec = ndxMeta.timeSec,
+                    trendBasis = "Trend na żywo: ^NDX " + hhmm(ndxMeta.timeSec),
+                    priceLabel = "US100 (^NDX · na żywo · nie XTB)",
+                    trendSource = "^NDX",
+                )
+            } else if (qqqLive && qqqMeta != null && qqq1 != null) {
+                val qqq15 = getAny(chartUrl("QQQ", "15m", "5d"), nowMillis)
+                val trendSnap = parseYahooChart(qqq15, nowMillis)
+                moveBars = parseBars1m(qqq1)
+                snap = nq.copy(
+                    trendStatus = trendSnap.trendStatus,
+                    trendDetail = trendSnap.trendDetail + " · QQQ " + formatPlPct(qqqMeta.changePct),
+                    trendBasis = "Trend na żywo: QQQ " + hhmm(qqqMeta.timeSec),
+                    priceLabel = "US100 (NQ=F · opóźn. ~10 min)",
+                    trendSource = "QQQ",
+                )
+            }
+        } catch (_: Exception) {
+            snap = nq
+            moveBars = null
+        }
+
+        if (moveBars == null) {
             try {
-                val move = parseMoveNow(get(baseUrl + "&_t=" + nowMillis), snap.lastTradeEpochSec)
-                if (move != null) return snap.copy(moveNowStatus = move.status, moveNowBarSec = move.barSec)
+                moveBars = parseBars1m(getAny(chartUrl("NQ=F", "1m", "1d"), nowMillis))
             } catch (_: Exception) {
-                // spróbuj drugiego serwera
+                moveBars = null
             }
         }
-        return snap
+        val move = moveBars?.let { CurrentMove.compute(it) }
+        if (move != null) snap = snap.copy(moveNowStatus = move.status, moveNowBarSec = move.barSec)
+        return Result.success(snap)
     }
+
+    /** Zgodność: strzałka jest już liczona w fetch(). */
+    fun withMoveNow(snap: LiveMarketSnapshot, nowMillis: Long = System.currentTimeMillis()): LiveMarketSnapshot = snap
 
     fun parseMoveNow(json: String, lastTradeSec: Long): CurrentMove.MoveResult? {
         val root = JSONObject(json)
@@ -308,13 +436,16 @@ object LiveMarketClient {
         val fastDown = cVsEma20Atr <= -0.35 && vrsi <= 46.0 && (sessionChangePct <= -0.20 || slopeAtr <= -0.25 || e5VsEma20Atr <= -0.25)
         val fastUp = cVsEma20Atr >= 0.35 && vrsi >= 54.0 && (sessionChangePct >= 0.20 || slopeAtr >= 0.25 || e5VsEma20Atr >= 0.25)
 
-        val status = when {
-            fastDown -> "SPADKOWY"
-            fastUp -> "WZROSTOWY"
-            up -> "WZROSTOWY"
-            down -> "SPADKOWY"
-            else -> "KONSOLIDACJA"
-        }
+        val status = guardTrendStatus(
+            when {
+                fastDown -> "SPADKOWY"
+                fastUp -> "WZROSTOWY"
+                up -> "WZROSTOWY"
+                down -> "SPADKOWY"
+                else -> "KONSOLIDACJA"
+            },
+            v20, v50, c, vrsi, sessionChangePct,
+        )
         val rel = when {
             gap > 0.0 -> ">"
             gap < 0.0 -> "<"
@@ -326,6 +457,34 @@ object LiveMarketClient {
             else -> "EMA20 " + rel + " EMA50 · RSI " + vrsi.roundToInt()
         }
         return TrendResult(status, "15m · EMA5/20/50 + RSI", detail, v5, v20, v50, vrsi, vatr)
+    }
+
+
+    /**
+     * Wersja 1.10: nie pokazuj WZROSTOWY w wyraźnie spadkowy dzień tylko dlatego, że cena wyszła nad EMA20.
+     */
+    fun guardTrendStatus(
+        status: String,
+        ema20: Double,
+        ema50: Double,
+        close: Double,
+        rsi14: Double,
+        sessionChangePct: Double,
+    ): String {
+        var st = status
+        if (ema20 < ema50 && sessionChangePct <= -0.3 && st == "WZROSTOWY") {
+            st = if (close < ema20 || rsi14 <= 46.0) "SPADKOWY" else "KONSOLIDACJA"
+        }
+        if (ema20 > ema50 && sessionChangePct >= 0.3 && st == "SPADKOWY") {
+            st = "KONSOLIDACJA"
+        }
+        if (sessionChangePct <= -0.5 && close < ema20) {
+            st = "SPADKOWY"
+        }
+        if (sessionChangePct >= 0.5 && close > ema20 && st == "SPADKOWY" && ema20 > ema50) {
+            st = "KONSOLIDACJA"
+        }
+        return st
     }
 
     private fun ema(values: List<Double>, span: Int): DoubleArray {

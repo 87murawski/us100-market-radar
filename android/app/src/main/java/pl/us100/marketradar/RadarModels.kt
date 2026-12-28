@@ -83,6 +83,7 @@ data class RadarData(
         val mergedNews = mergeNews(news, directNews)
 
         val effectivePricePl = if (useLive) live!!.pricePl() else pricePl
+        val effectivePriceLabel = if (useLive && live!!.priceLabel.isNotBlank()) live.priceLabel else priceLabel
         val effectiveChangePct = if (useLive) live!!.changePct else changePct
         val effectiveChangePl = if (useLive) live!!.changePl(mStatus.open) else changePl
         val effectiveTrendStatus = if (useLive) live!!.trendStatus else trendStatus
@@ -100,6 +101,7 @@ data class RadarData(
         return copy(
             updatedLabel = compactFooter,
             updatedTimePl = effectiveTimePl,
+            priceLabel = effectivePriceLabel,
             pricePl = effectivePricePl,
             changePl = effectiveChangePl,
             changePct = effectiveChangePct,
@@ -157,7 +159,7 @@ data class RadarData(
                 updatedAtIso = "",
                 updatedLabel = "",
                 updatedTimePl = "",
-                priceLabel = "US100 (NQ=F · nie XTB)",
+                priceLabel = live.priceLabel,
                 pricePl = live.pricePl(),
                 changePl = live.changePl(true),
                 changePct = live.changePct,

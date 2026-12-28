@@ -276,6 +276,26 @@ def atr(df, period=14):
     return tr.ewm(alpha=1.0 / period, adjust=False, min_periods=period).mean()
 
 
+
+def guard_trend_status(status: str, ema20: float, ema50: float, close: float, rsi14: float, session_change_pct: float) -> str:
+    """Wersja 1.10: nie pokazuj WZROSTOWY w wyraźnie spadkowy dzień tylko dlatego, że cena wyszła nad EMA20.
+
+    - EMA20 < EMA50 i zmiana sesji <= -0,3%: WZROSTOWY najwyżej KONSOLIDACJA (odbicie w spadkowym dniu),
+      a SPADKOWY, gdy cena wróciła pod EMA20 albo RSI <= 46.
+    - EMA20 > EMA50 i zmiana sesji >= +0,3%: SPADKOWY najwyżej KONSOLIDACJA.
+    - Ostry spadek: zmiana sesji <= -0,5% i cena pod EMA20 -> od razu SPADKOWY.
+    """
+    if ema20 < ema50 and session_change_pct <= -0.3 and status == "WZROSTOWY":
+        status = "SPADKOWY" if (close < ema20 or rsi14 <= 46.0) else "KONSOLIDACJA"
+    if ema20 > ema50 and session_change_pct >= 0.3 and status == "SPADKOWY":
+        status = "KONSOLIDACJA"
+    if session_change_pct <= -0.5 and close < ema20:
+        status = "SPADKOWY"
+    if session_change_pct >= 0.5 and close > ema20 and status == "SPADKOWY" and ema20 > ema50:
+        status = "KONSOLIDACJA"
+    return status
+
+
 def compute_trend(m15, session_change_pct: float = 0.0, live_price: float | None = None) -> dict:
     m15 = m15.copy()
     for col in ("High", "Low", "Close"):
@@ -328,6 +348,7 @@ def compute_trend(m15, session_change_pct: float = 0.0, live_price: float | None
         status = "SPADKOWY"
     else:
         status = "KONSOLIDACJA"
+    status = guard_trend_status(status, v20, v50, c, vrsi, session_change_pct)
 
     rel = ">" if gap > 0 else ("<" if gap < 0 else "=")
     if fast_down and gap > 0:
@@ -356,35 +377,34 @@ def compute_trend(m15, session_change_pct: float = 0.0, live_price: float | None
 
 
 # ----------------------------------------------------------------------------
-# 2b. Strzałka bieżącego ruchu "teraz" (świece 5m, ok. 90 min) - wersja 1.7
-# Ta sama logika co w aplikacji: CurrentMove.kt. Ogólna tendencja 15m pozostaje bez zmian.
+# 2b. Strzałka bieżącego ruchu "teraz" (wersja 1.10: świece 1m, ostatnie ok. 25 min, także bieżąca świeca)
+# Ta sama logika co w aplikacji: CurrentMove.kt. Ogólna tendencja 15m pozostaje osobno.
 # ----------------------------------------------------------------------------
 
 MOVE_UP = "WZROSTOWY"
 MOVE_DOWN = "SPADKOWY"
 MOVE_FLAT = "KONSOLIDACJA"
-MOVE_WINDOW = 18
+MOVE_WINDOW = 25          # świece 1m, ok. 25 min
 MOVE_MIN_BARS = 8
-MOVE_BAR_SEC = 300
+MOVE_BAR_SEC = 60
 MOVE_SESSION_GAP_SEC = 2 * 3600
 MOVE_CONFIRM_BARS = 2
-MOVE_MIN_HOLD_BARS = 4
-MOVE_MIN_DIRECTION_RATIO = 0.45
-MOVE_MIN_EFFICIENCY = 0.22
-MOVE_MIN_SLOPE_RATIO = 0.42
+MOVE_MIN_HOLD_BARS = 6   # ok. 6 min, żeby nie mrugała przy drobnych ruchach
+MOVE_SHARP_PCT = 0.25    # ruch >= 0,25% w ostatnich 10 min zmienia strzałkę od razu
+MOVE_SHARP_LOOKBACK_MIN = 10
+MOVE_MIN_DIRECTION_RATIO = 0.40
+MOVE_MIN_EFFICIENCY = 0.20
+MOVE_MIN_SLOPE_RATIO = 0.35
 
 
 def move_closed_only(bars: list, last_trade_sec: int) -> list:
-    """bars: lista dict t,o,h,l,c. Zostawia tylko zamknięte świece 5m."""
+    """Wersja 1.10: zostawia także bieżącą (tworzącą się) świecę, żeby nagły ruch był widoczny od razu."""
     by_t = {}
     for b in bars:
         t = int(b["t"])
-        if t > 0 and t % MOVE_BAR_SEC == 0:
+        if t > 0:
             by_t[t] = b
-    out = [by_t[t] for t in sorted(by_t)]
-    if out and last_trade_sec and last_trade_sec > 0 and last_trade_sec < out[-1]["t"] + MOVE_BAR_SEC:
-        out = out[:-1]
-    return out
+    return [by_t[t] for t in sorted(by_t)]
 
 
 def move_segment(bars: list) -> list:
@@ -422,27 +442,26 @@ def move_raw_state(seg: list) -> str:
     return MOVE_FLAT
 
 
+def move_change_pct(bars: list, i: int, minutes: int = MOVE_SHARP_LOOKBACK_MIN) -> float:
+    """Zmiana ceny w % od świecy sprzed ok. `minutes` minut do świecy i."""
+    t_ref = bars[i]["t"] - minutes * 60
+    ref = None
+    for k in range(i, -1, -1):
+        if bars[k]["t"] <= t_ref:
+            ref = bars[k]
+            break
+    if ref is None or ref["c"] <= 0:
+        return 0.0
+    return (bars[i]["c"] - ref["c"]) / ref["c"] * 100.0
+
+
 def move_breakout(bars: list, i: int):
-    if i < 2:
-        return None
-    frm = max(0, i - 1 - MOVE_WINDOW)
-    if (i - 1) - frm < MOVE_MIN_BARS:
-        return None
-    prior = bars[frm:i - 1]
-    ph = max(b["h"] for b in prior)
-    pl = min(b["l"] for b in prior)
-    c1 = bars[i - 1]["c"]
-    c2 = bars[i]["c"]
-    if c1 > ph and c2 > ph:
-        return MOVE_UP
-    if c1 < pl and c2 < pl:
-        return MOVE_DOWN
     return None
 
 
-def compute_move_now(closed_bars: list):
-    """Odtwarza stan strzałki świeca po świecy (bez zapamiętywania między uruchomieniami)."""
-    bars = move_segment(closed_bars)
+def compute_move_now(bars_in: list):
+    """Strzałka 'teraz' na świecach 1m (włącznie z bieżącą). Odtwarza stan świeca po świecy."""
+    bars = move_segment(move_closed_only(bars_in, 0))
     if len(bars) < MOVE_MIN_BARS:
         return None
     state = None
@@ -454,12 +473,14 @@ def compute_move_now(closed_bars: list):
             continue
         seg = bars[max(0, i - MOVE_WINDOW + 1): i + 1]
         cand = move_raw_state(seg)
-        breakout_now = False
-        if state == MOVE_FLAT:
-            bo = move_breakout(bars, i)
-            if bo is not None:
-                cand = bo
-                breakout_now = True
+        sharp = move_change_pct(bars, i)
+        override = False
+        if sharp <= -MOVE_SHARP_PCT:
+            cand = MOVE_DOWN
+            override = True
+        elif sharp >= MOVE_SHARP_PCT:
+            cand = MOVE_UP
+            override = True
         if state is None:
             state = cand
         elif cand == state:
@@ -471,8 +492,9 @@ def compute_move_now(closed_bars: list):
             else:
                 pending = cand
                 pending_count = 1
-            need = 1 if breakout_now else MOVE_CONFIRM_BARS
-            if pending_count >= need and held >= MOVE_MIN_HOLD_BARS:
+            need = 1 if override else MOVE_CONFIRM_BARS
+            hold = 0 if override else MOVE_MIN_HOLD_BARS
+            if pending_count >= need and held >= hold:
                 state = cand
                 pending = None
                 pending_count = 0
@@ -482,7 +504,7 @@ def compute_move_now(closed_bars: list):
     return {
         "status": state or MOVE_FLAT,
         "label": "teraz",
-        "basis": "5m · ostatnie 90 min",
+        "basis": "1m · ostatnie 25 min",
         "bar_ts": int(bars[-1]["t"]),
         "range_high": round(max(b["h"] for b in win), 2),
         "range_low": round(min(b["l"] for b in win), 2),
@@ -514,6 +536,89 @@ def fetch_bars_5m() -> list:
         bars.append({"t": int(t), "o": float(o), "h": max(float(h), float(c)), "l": min(float(l), float(c)), "c": float(c)})
     return bars
 
+
+
+
+# ----------------------------------------------------------------------------
+# Wersja 1.10: źródła na żywo QQQ (pre-market, sesja, after-hours) i ^NDX (sesja USA).
+# NQ=F z Yahoo ma ok. 10 min opóźnienia, więc zostaje tylko ceną w pre-markecie i zapasem w nocy.
+# ----------------------------------------------------------------------------
+
+QQQ_FRESH_SEC = 5 * 60
+NDX_FRESH_SEC = 3 * 60
+
+
+def fetch_chart(symbol: str, interval: str, range_: str) -> dict:
+    raw = None
+    last_err = None
+    sym = urllib.parse.quote(symbol, safe="")
+    for host in ("query1", "query2"):
+        try:
+            raw = http_get(f"https://{host}.finance.yahoo.com/v8/finance/chart/{sym}?interval={interval}&range={range_}&includePrePost=true")
+            break
+        except Exception as e:  # noqa
+            last_err = e
+    if raw is None:
+        raise RuntimeError(f"Brak danych {symbol} {interval}: {last_err}")
+    res = json.loads(raw)["chart"]["result"][0]
+    ts = res.get("timestamp") or []
+    q = res["indicators"]["quote"][0]
+    bars = []
+    rows = []
+    for i, t in enumerate(ts):
+        c = q["close"][i]
+        if c is None:
+            continue
+        o = q["open"][i] if q["open"][i] is not None else c
+        h = q["high"][i] if q["high"][i] is not None else c
+        l = q["low"][i] if q["low"][i] is not None else c
+        bars.append({"t": int(t), "o": float(o), "h": max(float(h), float(c)), "l": min(float(l), float(c)), "c": float(c)})
+        rows.append((datetime.fromtimestamp(int(t), tz=timezone.utc), float(o), max(float(h), float(c)), min(float(l), float(c)), float(c)))
+    meta = res.get("meta") or {}
+    price = meta.get("regularMarketPrice")
+    tsec = meta.get("regularMarketTime")
+    if price is None and bars:
+        price = bars[-1]["c"]
+    if not tsec and bars:
+        tsec = bars[-1]["t"]
+    prev = meta.get("previousClose") or meta.get("chartPreviousClose")
+    change = None
+    if price and prev:
+        change = (float(price) - float(prev)) / float(prev) * 100.0
+    if meta.get("regularMarketChangePercent") is not None and interval == "1d":
+        change = float(meta["regularMarketChangePercent"])
+    frame = None
+    if rows:
+        import pandas as pd
+        frame = pd.DataFrame(rows, columns=["t", "Open", "High", "Low", "Close"]).set_index("t")
+    return {
+        "symbol": symbol,
+        "bars": bars,
+        "frame": frame,
+        "price": float(price) if price else None,
+        "time": int(tsec) if tsec else 0,
+        "prev_close": float(prev) if prev else None,
+        "change_pct": change,
+        "day_high": meta.get("regularMarketDayHigh"),
+        "day_low": meta.get("regularMarketDayLow"),
+    }
+
+
+def chart_age_sec(chart: dict | None, now: datetime) -> float:
+    if not chart or not chart.get("time"):
+        return 1e9
+    return max(0.0, now.timestamp() - float(chart["time"]))
+
+
+def choose_live_sources(qqq: dict | None, ndx: dict | None, now: datetime) -> dict:
+    """Zwraca źródło trendu/strzałki i źródło wyświetlanej ceny."""
+    qqq_live = qqq is not None and chart_age_sec(qqq, now) <= QQQ_FRESH_SEC
+    ndx_live = ndx is not None and chart_age_sec(ndx, now) <= NDX_FRESH_SEC
+    if ndx_live:
+        return {"trend": "^NDX", "price": "^NDX", "qqq_live": qqq_live, "ndx_live": True}
+    if qqq_live:
+        return {"trend": "QQQ", "price": "NQ=F", "qqq_live": True, "ndx_live": False}
+    return {"trend": "NQ=F", "price": "NQ=F", "qqq_live": False, "ndx_live": False}
 
 # ----------------------------------------------------------------------------
 # 3. Newsy RSS
@@ -771,9 +876,31 @@ _STRAJK_FORMS = [
 ]
 
 
+_PL_GEO_PAT = re.compile(
+    r"\b(kub[aiyęą]?|kubań\w*|iran\w*|izrael\w*|gaz[aęyie]|ukrain\w*|rosj\w*|rosyj\w*|tajwan\w*|"
+    r"wenezuel\w*|jemen\w*|syri\w*|liban\w*|irak\w*)\b",
+    re.I,
+)
+_PL_LABOR_PAT = re.compile(
+    r"(pracown|związk|zwiazk|wynagrodz|\bpłac|protest pracown|strajk\w* (generaln|pracownicz)|związki zawodowe)",
+    re.I,
+)
+
+
 def fix_military_strike_pl(original: str, polish: str) -> str:
-    """Poprawia polskie tłumaczenie, jeśli wojskowe 'strike' zostało przetłumaczone jako 'strajk'."""
-    if not polish or "strajk" not in polish.lower() or not is_military_strike(original or ""):
+    """Poprawia polskie tłumaczenie, jeśli wojskowe 'strike' zostało przetłumaczone jako 'strajk'.
+
+    Wersja 1.10: także liczba mnoga 'strajki'/'strajków' w kontekście geopolitycznym (np. 'strajki w sprawie Kuby'),
+    nawet gdy brak oryginalnego angielskiego tytułu.
+    """
+    if not polish or "strajk" not in polish.lower():
+        return polish
+    orig = original or ""
+    military = bool(orig) and is_military_strike(orig)
+    if orig and _LABOR_STRIKE_PAT.search(orig) and not military:
+        return polish
+    geo_pl = bool(_PL_GEO_PAT.search(polish)) and not _PL_LABOR_PAT.search(polish)
+    if not military and not geo_pl:
         return polish
     s = polish
     for bad, good in _STRAJK_FORMS:
@@ -1313,6 +1440,88 @@ def rank(it) -> float:
     return it["relevance"] + 4.0 * fresh
 
 
+
+def apply_realtime_sources(market: dict, now: datetime) -> dict:
+    """Wersja 1.10: trend i strzałka z QQQ/^NDX na żywo; cena ^NDX w sesji USA, NQ=F poza nią."""
+    out = {"trend_obj": None, "move_bars": None, "source": "NQ=F"}
+    qqq = ndx = None
+    try:
+        qqq = fetch_chart("QQQ", "1m", "1d")
+    except Exception as e:  # noqa
+        log("QQQ 1m niedostępne:", e)
+    try:
+        ndx = fetch_chart("^NDX", "1m", "1d")
+    except Exception as e:  # noqa
+        log("^NDX 1m niedostępne:", e)
+    choice = choose_live_sources(qqq, ndx, now)
+    out["source"] = choice["trend"]
+    log(f"Źródła na żywo: trend {choice['trend']}, cena {choice['price']}, QQQ wiek {chart_age_sec(qqq, now):.0f}s, ^NDX wiek {chart_age_sec(ndx, now):.0f}s")
+
+    trend_chart_15 = None
+    if choice["trend"] == "^NDX":
+        try:
+            trend_chart_15 = fetch_chart("^NDX", "15m", "5d")
+        except Exception as e:  # noqa
+            log("^NDX 15m niedostępne:", e)
+    elif choice["trend"] == "QQQ":
+        try:
+            trend_chart_15 = fetch_chart("QQQ", "15m", "5d")
+        except Exception as e:  # noqa
+            log("QQQ 15m niedostępne:", e)
+
+    if choice["trend"] == "QQQ" and qqq is not None:
+        out["move_bars"] = qqq["bars"]
+    elif choice["trend"] == "^NDX":
+        # QQQ też jest na żywo w sesji i ma ciągłą historię 1m od pre-marketu (NDX startuje dopiero o 15:30).
+        if choice["qqq_live"] and qqq is not None:
+            out["move_bars"] = qqq["bars"]
+        elif ndx is not None:
+            out["move_bars"] = ndx["bars"]
+
+    if trend_chart_15 is not None and trend_chart_15.get("frame") is not None and len(trend_chart_15["frame"]) >= 30:
+        src = choice["trend"]
+        live_price = (ndx if src == "^NDX" else qqq)["price"]
+        chg = (ndx if src == "^NDX" else qqq).get("change_pct")
+        if chg is None:
+            chg = market.get("change_pct") or 0.0
+        tr = compute_trend(trend_chart_15["frame"], float(chg), live_price)
+        tsec = (ndx if src == "^NDX" else qqq)["time"]
+        hhmm = datetime.fromtimestamp(int(tsec), tz=timezone.utc).astimezone(WARSAW).strftime("%H:%M")
+        tr["basis"] = f"Trend na żywo: {src} {hhmm}"
+        tr["source"] = src
+        tr["source_time_pl"] = hhmm
+        tr["source_change_pct"] = round(float(chg), 3)
+        if src == "QQQ":
+            tr["detail"] = (tr.get("detail") or "") + f" · QQQ {pl_pct(float(chg))}"
+        out["trend_obj"] = tr
+    else:
+        # zapas: NQ=F, z uczciwą etykietą opóźnienia
+        pass
+
+    if choice["price"] == "^NDX" and ndx is not None and ndx.get("price"):
+        market["symbol"] = "^NDX"
+        market["label"] = "US100 (^NDX · na żywo · nie XTB)"
+        market["note"] = "Cena indeksu Nasdaq 100 (^NDX) z Yahoo Finance na żywo – może różnić się od ceny US100 na XTB."
+        market["price"] = float(ndx["price"])
+        if ndx.get("prev_close"):
+            market["prev_close"] = float(ndx["prev_close"])
+        if ndx.get("change_pct") is not None:
+            market["change_pct"] = float(ndx["change_pct"])
+        market["last_trade_time"] = datetime.fromtimestamp(int(ndx["time"]), tz=timezone.utc)
+        market["day_high"] = ndx.get("day_high")
+        market["day_low"] = ndx.get("day_low")
+        market["data_stale"] = False
+    elif choice["trend"] == "QQQ":
+        age_min = max(0.0, (now - market["last_trade_time"]).total_seconds() / 60.0)
+        market["label"] = "US100 (NQ=F · opóźn. ~10 min)"
+        market["note"] = (
+            "Cena kontraktu futures NQ=F z Yahoo Finance jest opóźniona o ok. 10 min i może różnić się od XTB. "
+            "Tendencja i strzałka 'teraz' są liczone na żywo z QQQ."
+        )
+        market["price_delay_note"] = f"opóźn. ~{age_min:.0f} min"
+    return out
+
+
 def main() -> int:
     DOCS.mkdir(parents=True, exist_ok=True)
     dry = os.environ.get("RADAR_DRY_RUN") == "1"
@@ -1341,13 +1550,23 @@ def main() -> int:
     market_ok = True
     try:
         market = fetch_market()
+        market["symbol"] = "NQ=F"
+        market["label"] = "US100 (NQ=F · nie XTB)"
+        market["note"] = "Cena kontraktu futures NQ=F z Yahoo Finance – może różnić się od ceny US100 na XTB."
         trend = compute_trend(market["m15"], market["change_pct"], market["price"])
+        live_info = apply_realtime_sources(market, now)
+        if live_info.get("trend_obj") is not None:
+            trend = live_info["trend_obj"]
         try:
-            mv = compute_move_now(move_closed_only(fetch_bars_5m(), int(market["last_trade_time"].timestamp())))
+            mv = None
+            if live_info.get("move_bars"):
+                mv = compute_move_now(live_info["move_bars"])
+            if mv is None:
+                mv = compute_move_now(fetch_chart("NQ=F", "1m", "1d")["bars"])
             if mv:
                 trend["move_now"] = mv
         except Exception as e:  # noqa
-            log("Strzałka 5m niedostępna:", e)
+            log("Strzałka 1m niedostępna:", e)
         if "move_now" not in trend and isinstance((prev.get("trend") or {}).get("move_now"), dict):
             trend["move_now"] = prev["trend"]["move_now"]
     except Exception as e:  # noqa
@@ -1712,8 +1931,8 @@ def main() -> int:
         "updated_time_pl": pl_time(now),
         "updated_label": f"Aktualizacja: {pl_time(now)} (czas PL)",
         "market": {
-            "symbol": "NQ=F",
-            "label": "US100 (NQ=F · nie XTB)",
+            "symbol": market.get("symbol") or "NQ=F",
+            "label": market.get("label") or "US100 (NQ=F · nie XTB)",
             "price": round(price, 2),
             "price_pl": pl_number(price, 1) if price else "—",
             "prev_close": round(market.get("prev_close") or 0.0, 2),
@@ -1727,7 +1946,7 @@ def main() -> int:
             "day_high": market.get("day_high"),
             "day_low": market.get("day_low"),
             "data_ok": market_ok,
-            "note": "Cena kontraktu futures NQ=F z Yahoo Finance – może różnić się od ceny US100 na XTB.",
+            "note": market.get("note") or "Cena kontraktu futures NQ=F z Yahoo Finance – może różnić się od ceny US100 na XTB.",
         },
         "trend": trend,
         "news": [{k: v for k, v in n.items() if not k.startswith("_")} for n in news_out],
@@ -2314,7 +2533,7 @@ INDEX_TEMPLATE = r"""<!DOCTYPE html>
     <div class="right"><span id="status" class="pill">…</span><button class="refresh" onclick="load()" title="Odśwież">⟳</button></div>
   </div>
   <div class="cards">
-    <div class="card"><div class="label">US100 (NQ=F · nie XTB)</div><div class="price" id="price">—</div><div class="chg" id="chg"></div></div>
+    <div class="card"><div class="label" id="pricelabel">US100 (NQ=F · nie XTB)</div><div class="price" id="price">—</div><div class="chg" id="chg"></div></div>
     <div class="card"><div class="label">TENDENCJA</div><div class="trend" id="trend">—</div><div class="basis" id="basis"></div></div>
   </div>
   <h2>NAJWAŻNIEJSZE INFORMACJE</h2>
@@ -2333,6 +2552,7 @@ function render(d){
   st.textContent = m.status || (m.market_open ? 'NA ŻYWO' : 'ZAMKNIĘTY');
   st.className = 'pill' + (m.market_open ? ' open' : '');
   document.getElementById('price').textContent = m.price_pl || '—';
+  if (m.label) document.getElementById('pricelabel').textContent = m.label;
   var chg = document.getElementById('chg');
   chg.textContent = m.change_pl || '';
   chg.className = 'chg ' + ((m.change_pct||0) > 0 ? 'up' : ((m.change_pct||0) < 0 ? 'down' : 'flat'));

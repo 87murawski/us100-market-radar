@@ -71,4 +71,19 @@ class NewsTextToolsTest {
         assertFalse(NewsTextTools.sameEvent("US strikes Cuba", "Asian Stocks Fall as U.S. Chip-Export Curbs Loom"))
         assertTrue(NewsTextTools.sameEvent("US stocks fall as traders weigh Cuba strike", "Airline, cruise stocks fall premarket after U.S. attacks Cuba"))
     }
+
+    @Test
+    fun pluralStrajkiWithCubaBecomesAtaki() {
+        assertEquals(
+            "Ograniczenia eksportu chipów i ataki w sprawie Kuby",
+            NewsTextTools.fixPolishStrike("", "Ograniczenia eksportu chipów i strajki w sprawie Kuby"),
+        )
+        assertEquals(
+            "Ograniczenia eksportu chipów i ataki w sprawie Kuby",
+            NewsTextTools.fixPolishStrike(
+                "US stock futures fall as China chip curbs and Cuba strikes unsettle investors",
+                "Ograniczenia eksportu chipów i strajki w sprawie Kuby",
+            ),
+        )
+    }
 }
