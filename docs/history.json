@@ -1,10 +1,25 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-28T16:55:57+01:00",
-  "updated_label": "Historia zaktualizowana: 28.12.2026 16:55 (czas PL)",
+  "updated_at": "2026-12-28T17:01:43+01:00",
+  "updated_label": "Historia zaktualizowana: 28.12.2026 17:01 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-28T15:55:57+00:00",
+  "last_headline_ai_at": "2026-12-28T16:01:43+00:00",
   "items": [
+    {
+      "id": "b725e29a06456f27",
+      "title_pl": "Wall Street spada z powodu obaw związanych z ustawą dotyczącą Chin i ataków na Kubie; spadają akcje producentów układów scalonych",
+      "title_original": "Wall Street drops on China bill jitters, Cuba strikes; chipmakers fall",
+      "summary_pl": "Wiadomość rynkowa (Google News Nasdaq / The Detroit News) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "category": "WAŻNE",
+      "impact": 4,
+      "direction": "SPADKOWY",
+      "sentiment_pl": "NIEKORZYSTNA",
+      "published_at": "2026-12-28T16:44+01:00",
+      "datetime_pl": "28.12.2026 16:44",
+      "source": "Google News Nasdaq / The Detroit News",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPc2ZCMDl4UTJLUlRKVlJkMGJPMDM3VWx6eXQzMlRBQmFZSGx5SFpfNnhOQVNRUHB0TDBmNnRrZTRYY19aQmR4RklMajdXMnQtQk9BLXAyS0pqYjBRTThtUlpZRjJJLTlnRDRzSFVtV1NyUXlDS3pxbUZmS2t6aE5PSWdGeFFHRWhUTkFBZEItOUdaTkxuanZaVlEtdlJ3MlYzOEFvazlCck9makg2XzZBUFBZN3pCQUVSbHAyS3F0bzJGemhQMURNMXNpQlAydEVz?oc=5",
+      "ai": "fallback"
+    },
     {
       "id": "ae31db794d936b9e",
       "title_pl": "Trump kończy konferencję prasową na temat Kuby",
@@ -3310,10 +3325,25 @@
     {
       "date": "2026-12-28",
       "date_pl": "poniedziałek, 28.12.2026",
-      "headline_pl": "Amerykańskie akcje i kontrakty spadają po ataku na Kubę oraz ograniczeniach eksportu chipów AI",
+      "headline_pl": "Spadki na Wall Street i silny dolar w reakcji na atak USA na Kubę oraz ograniczenia eksportu chipów",
       "headline_source": "gemini",
-      "items_sig": "2d54fb8a59e7",
+      "items_sig": "57127a9ccd63",
       "items": [
+        {
+          "id": "b725e29a06456f27",
+          "title_pl": "Wall Street spada z powodu obaw związanych z ustawą dotyczącą Chin i ataków na Kubie; spadają akcje producentów układów scalonych",
+          "title_original": "Wall Street drops on China bill jitters, Cuba strikes; chipmakers fall",
+          "summary_pl": "Wiadomość rynkowa (Google News Nasdaq / The Detroit News) dotycząca spółek lub nastrojów na giełdzie USA.",
+          "category": "WAŻNE",
+          "impact": 4,
+          "direction": "SPADKOWY",
+          "sentiment_pl": "NIEKORZYSTNA",
+          "published_at": "2026-12-28T16:44+01:00",
+          "datetime_pl": "28.12.2026 16:44",
+          "source": "Google News Nasdaq / The Detroit News",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPc2ZCMDl4UTJLUlRKVlJkMGJPMDM3VWx6eXQzMlRBQmFZSGx5SFpfNnhOQVNRUHB0TDBmNnRrZTRYY19aQmR4RklMajdXMnQtQk9BLXAyS0pqYjBRTThtUlpZRjJJLTlnRDRzSFVtV1NyUXlDS3pxbUZmS2t6aE5PSWdGeFFHRWhUTkFBZEItOUdaTkxuanZaVlEtdlJ3MlYzOEFvazlCck9makg2XzZBUFBZN3pCQUVSbHAyS3F0bzJGemhQMURNMXNpQlAydEVz?oc=5",
+          "ai": "fallback"
+        },
         {
           "id": "ae31db794d936b9e",
           "title_pl": "Trump kończy konferencję prasową na temat Kuby",
