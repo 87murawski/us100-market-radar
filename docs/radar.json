@@ -1,39 +1,39 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-28T12:01:17+01:00",
-  "updated_time_pl": "12:01",
-  "updated_label": "Aktualizacja: 12:01 (czas PL)",
+  "updated_at": "2026-12-28T12:20:57+01:00",
+  "updated_time_pl": "12:20",
+  "updated_label": "Aktualizacja: 12:20 (czas PL)",
   "market": {
     "symbol": "NQ=F",
     "label": "US100 (NQ=F · nie XTB)",
-    "price": 27988.5,
-    "price_pl": "27 988,5",
+    "price": 28013.5,
+    "price_pl": "28 013,5",
     "prev_close": 28272.5,
-    "change_pct": -1.005,
-    "change_pl": "-1,00% · dzisiaj",
+    "change_pct": -0.916,
+    "change_pl": "-0,92% · dzisiaj",
     "market_open": true,
     "data_stale": false,
     "status": "NA ŻYWO",
-    "last_trade_pl": "28.12.2026 11:51",
-    "last_trade_ts": 1798455074,
+    "last_trade_pl": "28.12.2026 12:10",
+    "last_trade_ts": 1798456253,
     "day_high": 28283.0,
-    "day_low": 27861.0,
+    "day_low": 27862.25,
     "data_ok": true,
     "note": "Cena kontraktu futures NQ=F z Yahoo Finance – może różnić się od ceny US100 na XTB."
   },
   "trend": {
-    "status": "SPADKOWY",
+    "status": "KONSOLIDACJA",
     "basis": "15m · EMA5/20/50 + RSI",
-    "detail": "EMA20 < EMA50 · RSI 46",
-    "ema5": 27985.84,
-    "ema20": 27998.57,
-    "ema50": 28046.63,
-    "rsi14": 45.7,
-    "atr14": 42.45,
-    "ema_gap_atr": -1.132,
-    "ema20_slope_1h": -4.84,
-    "close_15m": 27988.5,
-    "strength": 17,
+    "detail": "EMA20 < EMA50 · RSI 50",
+    "ema5": 27997.56,
+    "ema20": 28000.95,
+    "ema50": 28045.73,
+    "rsi14": 50.1,
+    "atr14": 43.63,
+    "ema_gap_atr": -1.026,
+    "ema20_slope_1h": -2.31,
+    "close_15m": 28013.5,
+    "strength": 24,
     "interval": "15m"
   },
   "news": [
@@ -44,8 +44,8 @@
       "title_original": "Stock Market Today: Dow, S&P 500, Nasdaq Futures Fall as US Strikes Cuba and Trump Lets China Chip Curbs Become Law",
       "published_at": "2026-12-28T11:39+01:00",
       "time_pl": "11:39",
-      "title_pl": "Kontrakty na amerykańskie indeksy spadają po ataku USA na Kubę i nowych restrykcjach na chipy",
-      "summary_pl": "Geopolityczne napięcia i restrykcje uderzają w nastroje inwestorów na rynkach amerykańskich.",
+      "title_pl": "Kontrakty na US100 spadają po ataku USA na Kubę i przepisach o chipach",
+      "summary_pl": "Geopolitika i ograniczenia eksportu chipów wywołują presję spadkową na indeks.",
       "category": "WAŻNE",
       "impact": 5,
       "direction": "SPADKOWY",
@@ -69,6 +69,22 @@
       "sentiment_pl": "NIEKORZYSTNA"
     },
     {
+      "id": "ca6057db2986aa49",
+      "source": "Google News Nasdaq / Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNR0htWE4zaGJ0V292a1pHTktOZG9zUXlHMEFqVmZMSlRIRTZ4Y2FBYUd4dllBWnJuWnFKXzdydGlRdldqVlhreTNWd1J2OVUxRzFoLWlxeHFHNTN1WEpaNTEtVmtOcDFBTHBzX0c2eWFhbU01RlpMeEd0My15b1pGVmpLb2VrRW0tUlROUDVLRnU1VFhyUlpsM0JaUEp5cHFFelNMbTFEUlFTTXpGLVFBTFhpYw?oc=5",
+      "title_original": "Dollar Gains, Equity Futures Fall as US Hits Cuba: Markets Wrap",
+      "published_at": "2026-12-28T10:41+01:00",
+      "time_pl": "10:41",
+      "title_pl": "Zyski dolara, spadki kontraktów terminowych na akcje po uderzeniu USA w Kubę: zamknięcie rynków",
+      "summary_pl": "Wiadomość rynkowa (Google News Nasdaq / Bloomberg.com) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "category": "WAŻNE",
+      "impact": 5,
+      "direction": "NEUTRALNY",
+      "ai": "fallback",
+      "translated_by": "mt",
+      "sentiment_pl": "NEUTRALNA"
+    },
+    {
       "id": "4cdcb3d375b404f0",
       "source": "Google News Geopolitics / Manila Standard",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1sUXBnSEg3ckJEUW8wNkRPQ012bXJha2NTRGFIYnU2d2lDOUNmUGpLSmFmeXVDdWF2MUItZWV6V29fZ0h0d2FnY2tZZlU2WEsybllyUlJlaVZOX3FUdEZqT3NuQUljOFFWUVhpTGFDbnpYTW5fLXM1VmQ1ZjRSdw?oc=5",
@@ -86,18 +102,17 @@
     },
     {
       "id": "71cca1b352ae7144",
-      "source": "Google News Fed / WSJ",
+      "source": "Google News Nasdaq / WSJ",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNYlY2RFI5TlFhM1BOZXhOWmtKM1pQRU1mVnNhd0d2WnFyekozVm1GT1B6eC04c0E0TGJfX0FCYWpjekRza2locms0enpuUHlfMW5qNWMtSnRoWGNBQkxmSTFRVEs2NGZWRXF3d1R2VE1tN1k2Vk5yb1VEY2J3QW44cWZGQzRySzVoaTdnOXkwTEpJYzAwZndELVhlRWttcm9JYm5PaHpfUmJxZ2VMOEV1UHlB?oc=5",
       "title_original": "Asian Stocks Fall as U.S. Chip-Export Curbs Loom",
       "published_at": "2026-12-28T06:12+01:00",
       "time_pl": "06:12",
-      "title_pl": "Giełdy w Azji spadają w obliczu zbliżającego się ograniczenia eksportu chipów z USA",
-      "summary_pl": "Wiadomość rynkowa (Google News Fed / WSJ) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "title_pl": "Azjatyckie giełdy spadają w obliczu nadchodzących ograniczeń eksportu chipów",
+      "summary_pl": "Sektor półprzewodników znajduje się pod presją nowych barier handlowych.",
       "category": "WAŻNE",
       "impact": 5,
       "direction": "SPADKOWY",
-      "ai": "fallback",
-      "translated_by": "mt",
+      "ai": "gemini",
       "sentiment_pl": "NIEKORZYSTNA"
     },
     {
@@ -133,6 +148,21 @@
       "sentiment_pl": "NIEKORZYSTNA"
     },
     {
+      "id": "273ff7212d6e4459",
+      "source": "Yahoo Finance NVDA",
+      "url": "https://www.tikr.com/blog/trump-lets-the-chip-bill-pass-warns-china-will-greatly-accelerate-their-chipmaking-nvidias-china-sales-arent-coming-back?ref=yahoofinance&tlnk=yf-261228-pq7pxh3x&.tsrc=rss",
+      "title_original": "Trump Lets the Chip Bill Pass, Warns China Will “Greatly Accelerate Their Chipmaking.” Nvidia’s China Sales Aren’t Coming Back",
+      "published_at": "2026-12-28T11:33+01:00",
+      "time_pl": "11:33",
+      "title_pl": "Trump pozwala wejść w życie ustawie o chipach; Nvidia traci rynek w Chinach",
+      "summary_pl": "Ograniczenia eksportu technologii AI do Chin uderzają w długoterminowe perspektywy spółki.",
+      "category": "RYNEK",
+      "impact": 4,
+      "direction": "SPADKOWY",
+      "ai": "gemini",
+      "sentiment_pl": "NIEKORZYSTNA"
+    },
+    {
       "id": "e547067028441913",
       "source": "Google News Big Tech / Crypto Briefing",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBFUUU4WjB1LU1RdzB1RHFSVkFZOUZFZHpGMGNTMG56TC1UMW9adTZmTUJPbk1iVjdXcndRZjhEd3VJR0hqWEVlNkUtdnRRN1A5TnNxU3JxRGNBQ2ctRjM4Vlg1ZU9HLUNTVnBUZU9vcEpQQW9Zc25JVk44Vmh4MGM?oc=5",
@@ -141,22 +171,6 @@
       "time_pl": "11:56",
       "title_pl": "Akcje Nvidii spadają o 3% przed wprowadzeniem na rynek po tym, jak Singapur obciążył byłego klienta Megaspeed",
       "summary_pl": "Wiadomość rynkowa (Google News Big Tech / Crypto Briefing) dotycząca spółek lub nastrojów na giełdzie USA.",
-      "category": "RYNEK",
-      "impact": 4,
-      "direction": "SPADKOWY",
-      "ai": "fallback",
-      "translated_by": "mt",
-      "sentiment_pl": "NIEKORZYSTNA"
-    },
-    {
-      "id": "273ff7212d6e4459",
-      "source": "Yahoo Finance NVDA",
-      "url": "https://www.tikr.com/blog/trump-lets-the-chip-bill-pass-warns-china-will-greatly-accelerate-their-chipmaking-nvidias-china-sales-arent-coming-back?ref=yahoofinance&tlnk=yf-261228-pq7pxh3x&.tsrc=rss",
-      "title_original": "Trump Lets the Chip Bill Pass, Warns China Will “Greatly Accelerate Their Chipmaking.” Nvidia’s China Sales Aren’t Coming Back",
-      "published_at": "2026-12-28T11:33+01:00",
-      "time_pl": "11:33",
-      "title_pl": "Trump pozwala na uchwalenie ustawy o chipach i ostrzega, że ​​Chiny „znacznie przyspieszą produkcję chipów”. Sprzedaż Nvidii w Chinach nie wraca",
-      "summary_pl": "Wiadomość rynkowa (Yahoo Finance NVDA) dotycząca spółek lub nastrojów na giełdzie USA.",
       "category": "RYNEK",
       "impact": 4,
       "direction": "SPADKOWY",
@@ -337,31 +351,15 @@
       "ai": "fallback",
       "translated_by": "mt",
       "sentiment_pl": "NEUTRALNA"
-    },
-    {
-      "id": "0c9be86401279bc6",
-      "source": "Google News Nasdaq / Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVFJacVQtdkpXRTVMRS1TajJlVnpKbElob010ZjZHRVBqcmlYVmg1Slc1YkpTWWpzYjZsejUweTNDWXFsMmYxTU04Wlo4X0JhRWhBMEgxbFhUZWxxZHpLcXl0WHZZRDgxb21WZjUzRlNORTlVNWlQYVRqazZYZzhjM1dYd2piX0ZqV0tJckhoYURjWTQxVXVuQWZTQUhuVjdkbzVuOGswNXRCRnpsRFd4cld0Vjd6UjVscmZJ?oc=5",
-      "title_original": "An Equal-Weight ETF Could Hedge Mega-Cap Risk When Investing in the S&P 500 Index (GSPC). Here's the Catch.",
-      "published_at": "2026-12-28T04:14+01:00",
-      "time_pl": "04:14",
-      "title_pl": "Fundusz ETF o tej samej wadze mógłby zabezpieczyć ryzyko mega-kapitalizacji podczas inwestowania w indeks S&P 500 (GSPC). Oto haczyk.",
-      "summary_pl": "Wiadomość rynkowa (Google News Nasdaq / Nasdaq) dotycząca spółek lub nastrojów na giełdzie USA.",
-      "category": "RYNEK",
-      "impact": 4,
-      "direction": "NEUTRALNY",
-      "ai": "fallback",
-      "translated_by": "mt",
-      "sentiment_pl": "NEUTRALNA"
     }
   ],
   "analysis": {
-    "text_pl": "Na interwale 15m kontrakt NQ=F pokazuje tendencję spadkową (EMA20 < EMA50 · RSI 46), sprzedający mają przewagę. Najważniejsze czynniki: „Kontrakty na amerykańskie indeksy spadają po ataku USA na Kubę i nowych restrykcjach na chipy” (wpływ 5/5) oraz „Awaria chipów przed wprowadzeniem na rynek: Nvidia, AMD, Micron spadły do ​​5%, gdy Trump pozwolił, aby chińskie ograniczenia chipów stały się prawem” (wpływ 5/5); kierunek warto potwierdzić na wykresie.",
-    "source": "fallback"
+    "text_pl": "Notowania kontraktów na Nasdaq (NQ=F) znajdują się w fazie konsolidacji poniżej średnich EMA20 i EMA50 przy wskaźniku RSI na poziomie 50. Nastroje na rynku pozostają pod silną presją spadkową wywołaną niespodziewanym uderzeniem militarnym USA na Kubę oraz wejściem w życie nowych restrykcji na eksport chipów AI do Chin.",
+    "source": "gemini"
   },
   "meta": {
-    "ai": "fallback",
-    "ai_note": "gemini-flash-latest: HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+    "ai": "gemini",
+    "ai_note": "gemini-3.5-flash-lite",
     "news_count": 20,
     "feeds": [
       "Investing.com Economy: 10",
@@ -376,22 +374,20 @@
       "Yahoo Finance NVDA: 18",
       "Yahoo Finance AAPL: 20",
       "Yahoo Finance MSFT: 19",
-      "Google News Nasdaq: BLAD HTTPError",
+      "Google News Nasdaq: 100",
       "Google News Fed: 100",
-      "Google News Big Tech: 100",
-      "Google News Geopolitics: 57",
+      "Google News Big Tech: BLAD HTTPError",
+      "Google News Geopolitics: 65",
       "Federal Reserve: 20"
     ],
     "push_sent": [
-      "Lokalne akcje spadły o 2,4% w wyniku amerykańskich ceł",
-      "Akcje Nvidii spadają o 3% przed wprowadzeniem na rynek po tym, jak Singapur obciążył byłego klienta Megaspeed",
-      "Trump pozwala na uchwalenie ustawy o chipach i ostrzega, że ​​Chiny „znacznie przyspieszą produkcję chipów”. Sprzedaż Nvidii w Chinach nie wraca"
+      "Zyski dolara, spadki kontraktów terminowych na akcje po uderzeniu USA w Kubę: zamknięcie rynków"
     ],
     "generator": "us100-market-radar backend",
     "ai_state": {
-      "last_attempt_at": "2026-12-28T11:01:17+00:00",
-      "last_ok": false,
-      "last_success_at": "2026-12-28T10:54:40+00:00"
+      "last_attempt_at": "2026-12-28T11:20:57+00:00",
+      "last_ok": true,
+      "last_success_at": "2026-12-28T11:20:57+00:00"
     }
   }
 }
