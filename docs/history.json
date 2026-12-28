@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-28T13:01:39+01:00",
-  "updated_label": "Historia zaktualizowana: 28.12.2026 13:01 (czas PL)",
+  "updated_at": "2026-12-28T13:05:59+01:00",
+  "updated_label": "Historia zaktualizowana: 28.12.2026 13:05 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-28T12:01:39+00:00",
+  "last_headline_ai_at": "2026-12-28T12:05:59+00:00",
   "items": [
     {
       "id": "b98445863877634a",
@@ -112,9 +112,9 @@
     },
     {
       "id": "273ff7212d6e4459",
-      "title_pl": "Trump pozwala wejść w życie ustawie o chipach, ostrzegając przed rozwojem technologii w Chinach",
+      "title_pl": "Trump przepuszcza ustawę o chipach i ostrzega przed działaniami Chin",
       "title_original": "Trump Lets the Chip Bill Pass, Warns China Will “Greatly Accelerate Their Chipmaking.” Nvidia’s China Sales Aren’t Coming Back",
-      "summary_pl": "Formalne zaostrzenie restrykcji trwale ogranicza perspektywy sprzedaży chipów AI w Chinach.",
+      "summary_pl": "Oficjalne wejście w życie restrykcji przekreśla szanse na powrót chińskich zysków Nvidii.",
       "category": "MAKRO",
       "impact": 4,
       "direction": "SPADKOWY",
@@ -217,9 +217,9 @@
     },
     {
       "id": "b06a190957904259",
-      "title_pl": "Akcje półprzewodników nurkują w handlu przedsesyjnym: Nvidia, AMD i Micron tracą do 5%",
+      "title_pl": "Spadek akcji producentów chipów przed sesją przez ograniczenia z Chin",
       "title_original": "Chips Crash Pre-Market: Nvidia, AMD, Micron Slide Up To 5% As Trump Lets China Chip Curbs Become Law",
-      "summary_pl": "Ograniczenia eksportu chipów do Chin uderzają w wyceny kluczowych gigantów technologicznych.",
+      "summary_pl": "Nowe restrykcje uderzają w Nvidię, AMD i Microna, ciążąc całemu sektorowi półprzewodników.",
       "category": "WAŻNE",
       "impact": 5,
       "direction": "SPADKOWY",
@@ -367,9 +367,9 @@
     },
     {
       "id": "ea88bc6d357f729a",
-      "title_pl": "Chiński uniwersytet wojskowy poszukuje chipów Nvidia pomimo amerykańskich sankcji",
+      "title_pl": "Chiński uniwersytet wojskowy poszukuje chipów Nvidia pomimo zakazów",
       "title_original": "EXCLUSIVE: Chinese military university seeks Nvidia chips despite US export curbs",
-      "summary_pl": "Doniesienia o omijaniu embarga mogą skłonić USA do jeszcze ostrzejszych regulacji.",
+      "summary_pl": "Informacje o obchodzeniu sankcji mogą wywołać dodatkową presję regulacyjną na spółkę.",
       "category": "RYNEK",
       "impact": 4,
       "direction": "SPADKOWY",
@@ -2844,9 +2844,9 @@
     {
       "date": "2026-12-28",
       "date_pl": "poniedziałek, 28.12.2026",
-      "headline_pl": "Amerykańskie akcje i kontrakty spadają po ataku na Kubę oraz restrykcjach dotyczących chipów",
+      "headline_pl": "Spadek amerykańskich kontraktów terminowych w reakcji na atak na Kubę i ograniczenia eksportu chipów",
       "headline_source": "gemini",
-      "items_sig": "9fb40fe2db70",
+      "items_sig": "2d6d17322d29",
       "items": [
         {
           "id": "b98445863877634a",
@@ -2955,9 +2955,9 @@
         },
         {
           "id": "273ff7212d6e4459",
-          "title_pl": "Trump pozwala wejść w życie ustawie o chipach, ostrzegając przed rozwojem technologii w Chinach",
+          "title_pl": "Trump przepuszcza ustawę o chipach i ostrzega przed działaniami Chin",
           "title_original": "Trump Lets the Chip Bill Pass, Warns China Will “Greatly Accelerate Their Chipmaking.” Nvidia’s China Sales Aren’t Coming Back",
-          "summary_pl": "Formalne zaostrzenie restrykcji trwale ogranicza perspektywy sprzedaży chipów AI w Chinach.",
+          "summary_pl": "Oficjalne wejście w życie restrykcji przekreśla szanse na powrót chińskich zysków Nvidii.",
           "category": "MAKRO",
           "impact": 4,
           "direction": "SPADKOWY",
@@ -3060,9 +3060,9 @@
         },
         {
           "id": "b06a190957904259",
-          "title_pl": "Akcje półprzewodników nurkują w handlu przedsesyjnym: Nvidia, AMD i Micron tracą do 5%",
+          "title_pl": "Spadek akcji producentów chipów przed sesją przez ograniczenia z Chin",
           "title_original": "Chips Crash Pre-Market: Nvidia, AMD, Micron Slide Up To 5% As Trump Lets China Chip Curbs Become Law",
-          "summary_pl": "Ograniczenia eksportu chipów do Chin uderzają w wyceny kluczowych gigantów technologicznych.",
+          "summary_pl": "Nowe restrykcje uderzają w Nvidię, AMD i Microna, ciążąc całemu sektorowi półprzewodników.",
           "category": "WAŻNE",
           "impact": 5,
           "direction": "SPADKOWY",
@@ -3210,9 +3210,9 @@
         },
         {
           "id": "ea88bc6d357f729a",
-          "title_pl": "Chiński uniwersytet wojskowy poszukuje chipów Nvidia pomimo amerykańskich sankcji",
+          "title_pl": "Chiński uniwersytet wojskowy poszukuje chipów Nvidia pomimo zakazów",
           "title_original": "EXCLUSIVE: Chinese military university seeks Nvidia chips despite US export curbs",
-          "summary_pl": "Doniesienia o omijaniu embarga mogą skłonić USA do jeszcze ostrzejszych regulacji.",
+          "summary_pl": "Informacje o obchodzeniu sankcji mogą wywołać dodatkową presję regulacyjną na spółkę.",
           "category": "RYNEK",
           "impact": 4,
           "direction": "SPADKOWY",
