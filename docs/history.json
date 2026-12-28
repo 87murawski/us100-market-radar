@@ -1,10 +1,40 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-28T14:21:11+01:00",
-  "updated_label": "Historia zaktualizowana: 28.12.2026 14:21 (czas PL)",
+  "updated_at": "2026-12-28T14:31:24+01:00",
+  "updated_label": "Historia zaktualizowana: 28.12.2026 14:31 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-28T13:21:11+00:00",
+  "last_headline_ai_at": "2026-12-28T13:31:24+00:00",
   "items": [
+    {
+      "id": "3934a717aff29dba",
+      "title_pl": "Trump nazywa Rezerwę Federalną „największym i najgroźniejszym wrogiem” USA",
+      "title_original": "Trump calls Federal Reserve the ‘biggest and most dangerous enemy’ of the US",
+      "summary_pl": "Informacja makroekonomiczna (Google News Fed / Brussels Signal), która może wpłynąć na nastroje na Nasdaq 100.",
+      "category": "MAKRO",
+      "impact": 3,
+      "direction": "NEUTRALNY",
+      "sentiment_pl": "NEUTRALNA",
+      "published_at": "2026-12-28T14:24+01:00",
+      "datetime_pl": "28.12.2026 14:24",
+      "source": "Google News Fed / Brussels Signal",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONlZYLXhfcmMxTHBOOHVUa0FLV0t5WEFCelNHa3J1Snl5RUVDcENQcEZqZzBnYjFUTUFQQmdfVl9ZVTMyVmhzVVB3UlFVVW5tRkpxWjJuRHNLelNfWWhVdC02Q2lCSEhUTm92S1RGdmVhSTkxNzBNZ1BwRG4ydF9XZjJlcUk3UXpKdVg5aWtrUWNpZzYyeUpfRU5MakxZZ0hzcE1LYU9YTlpSdU5VUFE?oc=5",
+      "ai": "fallback"
+    },
+    {
+      "id": "92517a5b63ff7b34",
+      "title_pl": "Fundusze inwestycyjne notowane na giełdzie, kontrakty terminowe na akcje spadają w poniedziałek przed otwarciem sesji, gdy Trump zapowiada atak USA na Kubę",
+      "title_original": "Exchange-Traded Funds, Equity Futures Lower Pre-Bell Monday as Trump Announces US Strike on Cuba",
+      "summary_pl": "Informacja makroekonomiczna (Yahoo Finance QQQ), która może wpłynąć na nastroje na Nasdaq 100.",
+      "category": "WAŻNE",
+      "impact": 4,
+      "direction": "SPADKOWY",
+      "sentiment_pl": "NIEKORZYSTNA",
+      "published_at": "2026-12-28T14:23+01:00",
+      "datetime_pl": "28.12.2026 14:23",
+      "source": "Yahoo Finance QQQ",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-132342864.html?.tsrc=rss",
+      "ai": "fallback"
+    },
     {
       "id": "fb0d1b13610a7873",
       "title_pl": "Atak na Kubie powoduje spadek kontraktów terminowych na akcje w USA przed otwarciem sesji",
@@ -66,6 +96,21 @@
       "ai": "fallback"
     },
     {
+      "id": "5cff1209bc021e0c",
+      "title_pl": "Spadek kontraktów futures na indeks S&P 500 w handlu przedsesyjnym; na czele Public Storage i Liberty Live Holdings A",
+      "title_original": "S&P 500 Futures Drop in Premarket Trading; Public Storage, Liberty Live Holdings A Lead",
+      "summary_pl": "Wiadomość rynkowa (Google News Nasdaq / Barron's) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "category": "RYNEK",
+      "impact": 3,
+      "direction": "SPADKOWY",
+      "sentiment_pl": "NIEKORZYSTNA",
+      "published_at": "2026-12-28T13:30+01:00",
+      "datetime_pl": "28.12.2026 13:30",
+      "source": "Google News Nasdaq / Barron's",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNcHNsX2twTzZYaXh4SzNjV2w5QlZvd2ZyRkRFUldlZXJhZFF6QUh3Q0JRZ3Uzc1dCWmNjVUIxZS1sOVoyQVBOS3BoeWNod3hsa2NkdDhwLTBLU0pTc0k5UDFpeTBuZFY1cFhBc3pma2JUNGpGTWctMzlOVEppS2s1THliLXdtSXd6TDg2R0xodWRWTjA3R2Z5SS1wNkdZQkRaX0RGWEszZUNrbkFOd1I1MFlXcUdvN201eFQ3VVJaMWl1RVhXZ3c?oc=5",
+      "ai": "fallback"
+    },
+    {
       "id": "3396b8418cc1bcc8",
       "title_pl": "Podsumowanie rynku: Trump eskaluje, Wall Street spada",
       "title_original": "Market Wrap: Trump escalates, the Wall Street declines",
@@ -108,6 +153,21 @@
       "datetime_pl": "28.12.2026 13:18",
       "source": "Google News Geopolitics / The Edge Singapore",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSFJRTVJ1ZWVjZUF6eVRjZlJEYzhKVEhMclNMNXhuMTJRSVdtOUFhWWRvanpERzlrX3JOWVczdjlTYzRKVDEyaDJwdnVKMFgxc2ZtOEttVzh2Q05YNVk0ZU80Y2JxakJsaFBMdUhRaDNBMy1NaTBjV0IyRml5WF92VTl0WC1TdjJLdWRIWTd0RHQwQ1VBQlJvM3FvQ0djRWRTc2ZXV3NtemVlZE9rTUh0ejFpd0I?oc=5",
+      "ai": "fallback"
+    },
+    {
+      "id": "327b3324613df558",
+      "title_pl": "Kurs akcji Nvidii spada po tym, jak Singapur oskarżył byłego klienta w sprawie dotyczącej układów scalonych o wartości 162 milionów dolarów",
+      "title_original": "Nvidia Stock Falls as Singapore Charges Former Customer in $162 Million Chip Case",
+      "summary_pl": "Wiadomość rynkowa (Yahoo Finance NVDA) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "category": "RYNEK",
+      "impact": 3,
+      "direction": "SPADKOWY",
+      "sentiment_pl": "NIEKORZYSTNA",
+      "published_at": "2026-12-28T13:15+01:00",
+      "datetime_pl": "28.12.2026 13:15",
+      "source": "Yahoo Finance NVDA",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-falls-singapore-charges-121553427.html?.tsrc=rss",
       "ai": "fallback"
     },
     {
@@ -199,6 +259,21 @@
       "source": "Google News Big Tech / TVP World",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcy1BUTVNQUN4Wk0yQV9TQ2hUTVNTZ3NOdEJCSl9XRkxUT0x0OGd4NFBVVjJZcUszTU1VTXJlVGl3b2prSEdDVmZpQ3FaYXJsenRZeGhWaVFHNHZkLWxvVU9McjlVYlgwQi1kSHZtWl9HUV9UUnRSNGRwM1lNa1pzVlIzYTVoSnIwUzFGX0RGRmdiYWM?oc=5",
       "ai": "gemini"
+    },
+    {
+      "id": "bc6d7f112ee19b2e",
+      "title_pl": "Trump nazywa Fed „najbardziej niebezpiecznym” i domaga się obniżek stóp procentowych",
+      "title_original": "Trump Calls Fed 'Most Dangerous' and Seeks Rate Cuts",
+      "summary_pl": "Informacja makroekonomiczna (Google News Fed / Briefs Finance), która może wpłynąć na nastroje na Nasdaq 100.",
+      "category": "MAKRO",
+      "impact": 3,
+      "direction": "WZROSTOWY",
+      "sentiment_pl": "KORZYSTNA",
+      "published_at": "2026-12-28T12:00+01:00",
+      "datetime_pl": "28.12.2026 12:00",
+      "source": "Google News Fed / Briefs Finance",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONUkxTVluZHdnQlRPV1hMV05LcmJlazlCWll2dFJQTGVfbFo4eFJBQXBRUTh0Y09WY0lNTlJPRU1rSGFWTC1pbExoM1ZYUWgtWVFodEY1MXFYSnN6bVpyNzkxRVhlR21XZmRPNXhXbkhfbHVBM1I2QS1TNmN3ZG5MNXcxVElNYVFFRmc0U0RUeHNMUQ?oc=5",
+      "ai": "fallback"
     },
     {
       "id": "e547067028441913",
@@ -3009,10 +3084,40 @@
     {
       "date": "2026-12-28",
       "date_pl": "poniedziałek, 28.12.2026",
-      "headline_pl": "Kontrakty na amerykańskie akcje spadają po ataku USA na Kubę oraz w obliczu nowych ograniczeń dotyczących chipów",
+      "headline_pl": "Kontrakty na Nasdaq 100 spadają w reakcji na amerykański atak na Kubę i ograniczenia chipowe",
       "headline_source": "gemini",
-      "items_sig": "c0a260557d47",
+      "items_sig": "04acffe6db60",
       "items": [
+        {
+          "id": "3934a717aff29dba",
+          "title_pl": "Trump nazywa Rezerwę Federalną „największym i najgroźniejszym wrogiem” USA",
+          "title_original": "Trump calls Federal Reserve the ‘biggest and most dangerous enemy’ of the US",
+          "summary_pl": "Informacja makroekonomiczna (Google News Fed / Brussels Signal), która może wpłynąć na nastroje na Nasdaq 100.",
+          "category": "MAKRO",
+          "impact": 3,
+          "direction": "NEUTRALNY",
+          "sentiment_pl": "NEUTRALNA",
+          "published_at": "2026-12-28T14:24+01:00",
+          "datetime_pl": "28.12.2026 14:24",
+          "source": "Google News Fed / Brussels Signal",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONlZYLXhfcmMxTHBOOHVUa0FLV0t5WEFCelNHa3J1Snl5RUVDcENQcEZqZzBnYjFUTUFQQmdfVl9ZVTMyVmhzVVB3UlFVVW5tRkpxWjJuRHNLelNfWWhVdC02Q2lCSEhUTm92S1RGdmVhSTkxNzBNZ1BwRG4ydF9XZjJlcUk3UXpKdVg5aWtrUWNpZzYyeUpfRU5MakxZZ0hzcE1LYU9YTlpSdU5VUFE?oc=5",
+          "ai": "fallback"
+        },
+        {
+          "id": "92517a5b63ff7b34",
+          "title_pl": "Fundusze inwestycyjne notowane na giełdzie, kontrakty terminowe na akcje spadają w poniedziałek przed otwarciem sesji, gdy Trump zapowiada atak USA na Kubę",
+          "title_original": "Exchange-Traded Funds, Equity Futures Lower Pre-Bell Monday as Trump Announces US Strike on Cuba",
+          "summary_pl": "Informacja makroekonomiczna (Yahoo Finance QQQ), która może wpłynąć na nastroje na Nasdaq 100.",
+          "category": "WAŻNE",
+          "impact": 4,
+          "direction": "SPADKOWY",
+          "sentiment_pl": "NIEKORZYSTNA",
+          "published_at": "2026-12-28T14:23+01:00",
+          "datetime_pl": "28.12.2026 14:23",
+          "source": "Yahoo Finance QQQ",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-132342864.html?.tsrc=rss",
+          "ai": "fallback"
+        },
         {
           "id": "fb0d1b13610a7873",
           "title_pl": "Atak na Kubie powoduje spadek kontraktów terminowych na akcje w USA przed otwarciem sesji",
@@ -3074,6 +3179,21 @@
           "ai": "fallback"
         },
         {
+          "id": "5cff1209bc021e0c",
+          "title_pl": "Spadek kontraktów futures na indeks S&P 500 w handlu przedsesyjnym; na czele Public Storage i Liberty Live Holdings A",
+          "title_original": "S&P 500 Futures Drop in Premarket Trading; Public Storage, Liberty Live Holdings A Lead",
+          "summary_pl": "Wiadomość rynkowa (Google News Nasdaq / Barron's) dotycząca spółek lub nastrojów na giełdzie USA.",
+          "category": "RYNEK",
+          "impact": 3,
+          "direction": "SPADKOWY",
+          "sentiment_pl": "NIEKORZYSTNA",
+          "published_at": "2026-12-28T13:30+01:00",
+          "datetime_pl": "28.12.2026 13:30",
+          "source": "Google News Nasdaq / Barron's",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNcHNsX2twTzZYaXh4SzNjV2w5QlZvd2ZyRkRFUldlZXJhZFF6QUh3Q0JRZ3Uzc1dCWmNjVUIxZS1sOVoyQVBOS3BoeWNod3hsa2NkdDhwLTBLU0pTc0k5UDFpeTBuZFY1cFhBc3pma2JUNGpGTWctMzlOVEppS2s1THliLXdtSXd6TDg2R0xodWRWTjA3R2Z5SS1wNkdZQkRaX0RGWEszZUNrbkFOd1I1MFlXcUdvN201eFQ3VVJaMWl1RVhXZ3c?oc=5",
+          "ai": "fallback"
+        },
+        {
           "id": "3396b8418cc1bcc8",
           "title_pl": "Podsumowanie rynku: Trump eskaluje, Wall Street spada",
           "title_original": "Market Wrap: Trump escalates, the Wall Street declines",
@@ -3116,6 +3236,21 @@
           "datetime_pl": "28.12.2026 13:18",
           "source": "Google News Geopolitics / The Edge Singapore",
           "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSFJRTVJ1ZWVjZUF6eVRjZlJEYzhKVEhMclNMNXhuMTJRSVdtOUFhWWRvanpERzlrX3JOWVczdjlTYzRKVDEyaDJwdnVKMFgxc2ZtOEttVzh2Q05YNVk0ZU80Y2JxakJsaFBMdUhRaDNBMy1NaTBjV0IyRml5WF92VTl0WC1TdjJLdWRIWTd0RHQwQ1VBQlJvM3FvQ0djRWRTc2ZXV3NtemVlZE9rTUh0ejFpd0I?oc=5",
+          "ai": "fallback"
+        },
+        {
+          "id": "327b3324613df558",
+          "title_pl": "Kurs akcji Nvidii spada po tym, jak Singapur oskarżył byłego klienta w sprawie dotyczącej układów scalonych o wartości 162 milionów dolarów",
+          "title_original": "Nvidia Stock Falls as Singapore Charges Former Customer in $162 Million Chip Case",
+          "summary_pl": "Wiadomość rynkowa (Yahoo Finance NVDA) dotycząca spółek lub nastrojów na giełdzie USA.",
+          "category": "RYNEK",
+          "impact": 3,
+          "direction": "SPADKOWY",
+          "sentiment_pl": "NIEKORZYSTNA",
+          "published_at": "2026-12-28T13:15+01:00",
+          "datetime_pl": "28.12.2026 13:15",
+          "source": "Yahoo Finance NVDA",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-falls-singapore-charges-121553427.html?.tsrc=rss",
           "ai": "fallback"
         },
         {
@@ -3207,6 +3342,21 @@
           "source": "Google News Big Tech / TVP World",
           "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcy1BUTVNQUN4Wk0yQV9TQ2hUTVNTZ3NOdEJCSl9XRkxUT0x0OGd4NFBVVjJZcUszTU1VTXJlVGl3b2prSEdDVmZpQ3FaYXJsenRZeGhWaVFHNHZkLWxvVU9McjlVYlgwQi1kSHZtWl9HUV9UUnRSNGRwM1lNa1pzVlIzYTVoSnIwUzFGX0RGRmdiYWM?oc=5",
           "ai": "gemini"
+        },
+        {
+          "id": "bc6d7f112ee19b2e",
+          "title_pl": "Trump nazywa Fed „najbardziej niebezpiecznym” i domaga się obniżek stóp procentowych",
+          "title_original": "Trump Calls Fed 'Most Dangerous' and Seeks Rate Cuts",
+          "summary_pl": "Informacja makroekonomiczna (Google News Fed / Briefs Finance), która może wpłynąć na nastroje na Nasdaq 100.",
+          "category": "MAKRO",
+          "impact": 3,
+          "direction": "WZROSTOWY",
+          "sentiment_pl": "KORZYSTNA",
+          "published_at": "2026-12-28T12:00+01:00",
+          "datetime_pl": "28.12.2026 12:00",
+          "source": "Google News Fed / Briefs Finance",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONUkxTVluZHdnQlRPV1hMV05LcmJlazlCWll2dFJQTGVfbFo4eFJBQXBRUTh0Y09WY0lNTlJPRU1rSGFWTC1pbExoM1ZYUWgtWVFodEY1MXFYSnN6bVpyNzkxRVhlR21XZmRPNXhXbkhfbHVBM1I2QS1TNmN3ZG5MNXcxVElNYVFFRmc0U0RUeHNMUQ?oc=5",
+          "ai": "fallback"
         },
         {
           "id": "e547067028441913",

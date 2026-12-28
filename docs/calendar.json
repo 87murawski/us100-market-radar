@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-28T14:25:58+01:00",
-  "updated_label": "Kalendarz zaktualizowany: 28.12.2026 14:25 (czas PL)",
+  "updated_at": "2026-12-28T14:31:24+01:00",
+  "updated_label": "Kalendarz zaktualizowany: 28.12.2026 14:31 (czas PL)",
   "timezone": "Europe/Warsaw",
   "note": "Godziny w czasie polskim. Przypomnienie ok. 15 minut przed wydarzeniami o wysokiej ważności.",
   "sources": [
@@ -291,6 +291,34 @@
       "forecast": "",
       "previous": "",
       "source": "BLS (harmonogram 2027)"
+    },
+    {
+      "id": "05e8b37783d1",
+      "title_pl": "Inflacja CPI",
+      "time_utc": "2027-02-11T13:30+00:00",
+      "time_pl": "2027-02-11T14:30+01:00",
+      "date": "2027-02-11",
+      "hour_pl": "14:30",
+      "date_pl": "czwartek, 11.02.2027",
+      "importance": "wysoka",
+      "reminder": true,
+      "forecast": "",
+      "previous": "",
+      "source": "BLS (harmonogram 2027)"
+    },
+    {
+      "id": "b00f8114ea55",
+      "title_pl": "Wnioski o zasiłek dla bezrobotnych",
+      "time_utc": "2027-02-11T13:30+00:00",
+      "time_pl": "2027-02-11T14:30+01:00",
+      "date": "2027-02-11",
+      "hour_pl": "14:30",
+      "date_pl": "czwartek, 11.02.2027",
+      "importance": "średnia",
+      "reminder": false,
+      "forecast": "",
+      "previous": "",
+      "source": "Departament Pracy USA (publikacja co czwartek)"
     }
   ]
 }
