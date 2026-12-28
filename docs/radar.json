@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T00:01:45+01:00",
-  "updated_time_pl": "00:01",
-  "updated_label": "Aktualizacja: 00:01 (czas PL)",
+  "updated_at": "2026-12-29T00:06:03+01:00",
+  "updated_time_pl": "00:06",
+  "updated_label": "Aktualizacja: 00:06 (czas PL)",
   "market": {
     "symbol": "^NDX",
     "label": "US100 (^NDX · zamknięcie sesji 22:00 · nie XTB)",
@@ -19,43 +19,43 @@
     "day_high": 27949.277,
     "day_low": 27651.709,
     "data_ok": true,
-    "note": "Cena zamknięcia indeksu Nasdaq 100 (^NDX) o 22:00 z Yahoo Finance – może różnić się od ceny US100 na XTB. Po sesji QQQ: -0,38% względem zamknięcia; tendencja i strzałka 'teraz' są liczone na żywo z QQQ.",
+    "note": "Cena zamknięcia indeksu Nasdaq 100 (^NDX) o 22:00 z Yahoo Finance – może różnić się od ceny US100 na XTB. Po sesji QQQ: -0,39% względem zamknięcia; tendencja i strzałka 'teraz' są liczone na żywo z QQQ.",
     "live_qqq": {
       "symbol": "QQQ",
-      "price": 678.25,
+      "price": 678.16,
       "prev_close": 680.84,
-      "change_pct": -0.38,
-      "time_pl": "00:01",
-      "time_ts": 1798498904,
-      "label": "QQQ na żywo: -0,38% (00:01) · nie XTB",
-      "change_15m_pct": -0.084,
-      "change_15m_label": "15 min: -0,08%"
+      "change_pct": -0.394,
+      "time_pl": "00:05",
+      "time_ts": 1798499153,
+      "label": "QQQ na żywo: -0,39% (00:05) · nie XTB",
+      "change_15m_pct": -0.106,
+      "change_15m_label": "15 min: -0,11%"
     }
   },
   "trend": {
     "status": "KONSOLIDACJA",
-    "basis": "Trend na żywo: QQQ 00:01",
-    "detail": "EMA20 > EMA50 · RSI 55 · QQQ -0,38% (po sesji)",
-    "ema5": 678.56,
+    "basis": "Trend na żywo: QQQ 00:05",
+    "detail": "EMA20 > EMA50 · RSI 53 · QQQ -0,39% (po sesji)",
+    "ema5": 678.55,
     "ema20": 678.14,
     "ema50": 677.36,
-    "rsi14": 54.5,
-    "atr14": 0.72,
-    "ema_gap_atr": 1.075,
+    "rsi14": 53.5,
+    "atr14": 0.76,
+    "ema_gap_atr": 1.02,
     "ema20_slope_1h": 0.21,
-    "close_15m": 678.25,
-    "strength": 81,
+    "close_15m": 678.16,
+    "strength": 79,
     "interval": "15m",
     "source": "QQQ",
-    "source_time_pl": "00:01",
-    "source_change_pct": -0.38,
+    "source_time_pl": "00:05",
+    "source_change_pct": -0.394,
     "move_now": {
       "status": "KONSOLIDACJA",
       "label": "teraz",
       "basis": "1m · ostatnie 25 min",
-      "bar_ts": 1798498904,
+      "bar_ts": 1798499153,
       "range_high": 679.19,
-      "range_low": 678.25
+      "range_low": 678.0
     }
   },
   "news": [
@@ -81,13 +81,12 @@
       "title_original": "Micron, SK Hynix slide as US removes major Chinese chipmaker from military companies list",
       "published_at": "2026-12-28T17:05+01:00",
       "time_pl": "28.12 17:05",
-      "title_pl": "Spadek notowań Micron i SK Hynix po usunięciu przez USA głównego chińskiego producenta układów scalonych z listy firm wojskowych",
-      "summary_pl": "Wiadomość rynkowa (Yahoo Finance AAPL) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "title_pl": "Micron i SK Hynix tracą po usunięciu chińskiego CXMT z listy wojskowej",
+      "summary_pl": "Zmiany w amerykańskich restrykcjach handlowych wprowadzają zamieszanie w globalnym łańcuchu dostaw pamięci.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "SPADKOWY",
-      "ai": "fallback",
-      "translated_by": "mt",
+      "ai": "gemini",
       "sentiment_pl": "NIEKORZYSTNA"
     },
     {
@@ -106,6 +105,21 @@
       "sentiment_pl": "NIEKORZYSTNA"
     },
     {
+      "id": "fe4404097e9d5ce8",
+      "source": "Yahoo Finance MSFT",
+      "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-corp-msft-surged-azure-193848264.html?.tsrc=rss",
+      "title_original": "Microsoft Corp. (MSFT) Surged as Azure Acceleration Calms AI Spending Fears",
+      "published_at": "2026-12-28T20:38+01:00",
+      "time_pl": "28.12 20:38",
+      "title_pl": "Microsoft rośnie dzięki przyspieszeniu usługi Azure i mniejszym obawom o wydatki na AI",
+      "summary_pl": "Silne wyniki chmurowe giganta technologicznego wspierają nastroje wokół inwestycji w sztuczną inteligencję.",
+      "category": "RYNEK",
+      "impact": 3,
+      "direction": "NEUTRALNY",
+      "ai": "gemini",
+      "sentiment_pl": "NEUTRALNA"
+    },
+    {
       "id": "eb9c315c119e5457",
       "source": "Google News Big Tech / BigGo Finance",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1NZ0J5NHhoZnAzV21ucEpvN1liTXJqeUN1MGR2QUxwOFRqLU1KY1NQSG4xLUU1QlpWYVllU0RZb1o1Sm1jUkl6WGlZYmN1WU1HdEJYT1FIbjROV3Z1Q3F4UlRZTURGbVdlQlM1OTllM0QzMXpfMmc?oc=5",
@@ -119,21 +133,6 @@
       "direction": "SPADKOWY",
       "ai": "gemini",
       "sentiment_pl": "NIEKORZYSTNA"
-    },
-    {
-      "id": "15489c9d92a9725f",
-      "source": "Google News Big Tech / TVP World",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcy1BUTVNQUN4Wk0yQV9TQ2hUTVNTZ3NOdEJCSl9XRkxUT0x0OGd4NFBVVjJZcUszTU1VTXJlVGl3b2prSEdDVmZpQ3FaYXJsenRZeGhWaVFHNHZkLWxvVU9McjlVYlgwQi1kSHZtWl9HUV9UUnRSNGRwM1lNa1pzVlIzYTVoSnIwUzFGX0RGRmdiYWM?oc=5",
-      "title_original": "Singapore charges tech firm at the heart of Nvidia chip export case",
-      "published_at": "2026-12-28T12:05+01:00",
-      "time_pl": "28.12 12:05",
-      "title_pl": "Singapur stawia zarzuty firmie technologicznej powiązanej ze sprawą chipów Nvidii",
-      "summary_pl": "Kłopoty wokół nielegalnego obrotu technologiami AI zwiększają presję regulacyjną.",
-      "category": "MAKRO",
-      "impact": 3,
-      "direction": "NEUTRALNY",
-      "ai": "gemini",
-      "sentiment_pl": "NEUTRALNA"
     },
     {
       "id": "3396b8418cc1bcc8",
@@ -212,6 +211,22 @@
       "sentiment_pl": "KORZYSTNA"
     },
     {
+      "id": "3df07cea4bc9cdcd",
+      "source": "FinancialJuice",
+      "url": "https://www.financialjuice.com/News/9909594/Cubas-Diaz-Canel-Cuba-willing-to-establish-constructive-dialogue-with-US.aspx?xy=rss",
+      "title_original": "Cuba's Diaz-Canel: Cuba willing to establish constructive dialogue with US",
+      "published_at": "2026-12-28T19:28+01:00",
+      "time_pl": "28.12 19:28",
+      "title_pl": "Kuba Diaz-Canel: Kuba gotowa nawiązać konstruktywny dialog z USA",
+      "summary_pl": "Wiadomość rynkowa (FinancialJuice) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "category": "WAŻNE",
+      "impact": 4,
+      "direction": "WZROSTOWY",
+      "ai": "fallback",
+      "translated_by": "mt",
+      "sentiment_pl": "KORZYSTNA"
+    },
+    {
       "id": "ae31db794d936b9e",
       "source": "FinancialJuice",
       "url": "https://www.financialjuice.com/News/9909450/Trump-ends-news-conference-on-Cuba.aspx?xy=rss",
@@ -240,16 +255,109 @@
       "direction": "NEUTRALNY",
       "ai": "gemini",
       "sentiment_pl": "NEUTRALNA"
+    },
+    {
+      "id": "a47e4ee4f8b88824",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
+      "title_original": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
+      "published_at": "2026-12-28T15:33+01:00",
+      "time_pl": "28.12 15:33",
+      "title_pl": "Trump: Rezerwa Federalna jest najniebezpieczniejszym wrogiem USA, czas na niższe stopy",
+      "summary_pl": "Krytyka Fed przez prezydenta zwiększa presję polityczną na bank centralny w sprawie luzowania polityki.",
+      "category": "MAKRO",
+      "impact": 3,
+      "direction": "SPADKOWY",
+      "ai": "gemini",
+      "sentiment_pl": "NIEKORZYSTNA"
+    },
+    {
+      "id": "6c2fd7c6ead586a0",
+      "source": "FinancialJuice",
+      "url": "https://www.financialjuice.com/News/9909312/Cubas-foreign-minister-Rodriguez-Cuba-severs-diplomatic-ties-with-US.aspx?xy=rss",
+      "title_original": "Cuba's foreign minister Rodriguez: Cuba severs diplomatic ties with US.",
+      "published_at": "2026-12-28T15:01+01:00",
+      "time_pl": "28.12 15:01",
+      "title_pl": "Kuba zrywa stosunki dyplomatyczne z USA po atakach",
+      "summary_pl": "Pogłębienie konfliktu dyplomatycznego podnosi premię za ryzyko geopolityczne na rynkach.",
+      "category": "WAŻNE",
+      "impact": 4,
+      "direction": "SPADKOWY",
+      "ai": "gemini",
+      "sentiment_pl": "NIEKORZYSTNA"
+    },
+    {
+      "id": "146cce5728b4e484",
+      "source": "FinancialJuice",
+      "url": "https://www.financialjuice.com/News/9909403/US-General-Caine-At-157-AM-ET-the-US-conducted-strikes.aspx?xy=rss",
+      "title_original": "US General Caine: At 1:57 AM ET, the US conducted strikes.",
+      "published_at": "2026-12-28T16:08+01:00",
+      "time_pl": "28.12 16:08",
+      "title_pl": "Generał USA Caine: O godzinie 1:57 czasu wschodniego Stany Zjednoczone przeprowadziły ataki.",
+      "summary_pl": "Wiadomość rynkowa (FinancialJuice) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "category": "WAŻNE",
+      "impact": 4,
+      "direction": "SPADKOWY",
+      "ai": "fallback",
+      "translated_by": "mt",
+      "sentiment_pl": "NIEKORZYSTNA"
+    },
+    {
+      "id": "e720d0b9bece37af",
+      "source": "FinancialJuice",
+      "url": "https://www.financialjuice.com/News/9909647/Brent-crude-futures-settle-at-9015bbl-down-65-cents-072.aspx?xy=rss",
+      "title_original": "Brent crude futures settle at $90.15/bbl, down 65 cents, 0.72%",
+      "published_at": "2026-12-28T20:53+01:00",
+      "time_pl": "28.12 20:53",
+      "title_pl": "Kontrakty terminowe na ropę Brent ustalają się na poziomie 90,15 USD/bbl, co oznacza spadek o 65 centów, 0,72%",
+      "summary_pl": "Wiadomość rynkowa (FinancialJuice) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "category": "RYNEK",
+      "impact": 3,
+      "direction": "NEUTRALNY",
+      "ai": "fallback",
+      "translated_by": "mt",
+      "sentiment_pl": "NEUTRALNA"
+    },
+    {
+      "id": "f712332791f24c69",
+      "source": "FinancialJuice",
+      "url": "https://www.financialjuice.com/News/9909632/NYMEX-WTI-crude-futures-settle-at-7989-a-barrel-down-104-129.aspx?xy=rss",
+      "title_original": "NYMEX WTI crude futures settle at $79.89 a barrel, down $1.04, 1.29%",
+      "published_at": "2026-12-28T20:31+01:00",
+      "time_pl": "28.12 20:31",
+      "title_pl": "Kontrakty terminowe na ropę NYMEX WTI ustalają się na poziomie 79,89 dolarów za baryłkę, co oznacza spadek o 1,04 dolarów, 1,29%",
+      "summary_pl": "Wiadomość rynkowa (FinancialJuice) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "category": "RYNEK",
+      "impact": 3,
+      "direction": "NEUTRALNY",
+      "ai": "fallback",
+      "translated_by": "mt",
+      "sentiment_pl": "NEUTRALNA"
+    },
+    {
+      "id": "15489c9d92a9725f",
+      "source": "Google News Big Tech / TVP World",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcy1BUTVNQUN4Wk0yQV9TQ2hUTVNTZ3NOdEJCSl9XRkxUT0x0OGd4NFBVVjJZcUszTU1VTXJlVGl3b2prSEdDVmZpQ3FaYXJsenRZeGhWaVFHNHZkLWxvVU9McjlVYlgwQi1kSHZtWl9HUV9UUnRSNGRwM1lNa1pzVlIzYTVoSnIwUzFGX0RGRmdiYWM?oc=5",
+      "title_original": "Singapore charges tech firm at the heart of Nvidia chip export case",
+      "published_at": "2026-12-28T12:05+01:00",
+      "time_pl": "28.12 12:05",
+      "title_pl": "Singapur stawia zarzuty firmie technologicznej powiązanej ze sprawą chipów Nvidii",
+      "summary_pl": "Kłopoty wokół nielegalnego obrotu technologiami AI zwiększają presję regulacyjną.",
+      "category": "MAKRO",
+      "impact": 3,
+      "direction": "NEUTRALNY",
+      "ai": "gemini",
+      "sentiment_pl": "NEUTRALNA"
     }
   ],
   "analysis": {
-    "text_pl": "Wskaźnik QQQ porusza się w konsolidacji przy wskaźniku RSI na poziomie 55, co odzwierciedla wahania po sesji i obronę średnich kroczących. Rynkiem w ostatnich godzinach rządzą obawy związane z amerykańskim atakiem na Kubę oraz nowe restrykcje eksportowe na chipy do Chin.",
+    "text_pl": "Wykres QQQ na interwale 15m utrzymuje się w konsolidacji przy wskaźniku RSI na poziomie 53, a układ średnich EMA20 powyżej EMA50 sygnalizuje lekką przewagę kupujących. Nastroje na indeksie są jednak hamowane przez eskalację napięć geopolitycznych wokół Kuby oraz nowe ograniczenia eksportu chipów do Chin.",
     "source": "gemini"
   },
   "meta": {
     "ai": "gemini",
     "ai_note": "gemini-3.5-flash-lite",
-    "news_count": 12,
+    "news_count": 19,
     "feeds": [
       "FinancialJuice: 100",
       "Investing.com Economy: 10",
@@ -264,18 +372,20 @@
       "Yahoo Finance NVDA: 19",
       "Yahoo Finance AAPL: 17",
       "Yahoo Finance MSFT: 20",
-      "Google News Nasdaq: 100",
-      "Google News Fed: 100",
-      "Google News Big Tech: 100",
-      "Google News Geopolitics: 100",
+      "Google News Nasdaq: BLAD HTTPError",
+      "Google News Fed: BLAD HTTPError",
+      "Google News Big Tech: BLAD HTTPError",
+      "Google News Geopolitics: BLAD HTTPError",
       "Federal Reserve: 20"
     ],
-    "push_sent": [],
+    "push_sent": [
+      "Kuba Diaz-Canel: Kuba gotowa nawiązać konstruktywny dialog z USA"
+    ],
     "generator": "us100-market-radar backend",
     "ai_state": {
-      "last_attempt_at": "2026-12-28T23:01:45+00:00",
+      "last_attempt_at": "2026-12-28T23:06:03+00:00",
       "last_ok": true,
-      "last_success_at": "2026-12-28T23:01:45+00:00"
+      "last_success_at": "2026-12-28T23:06:03+00:00"
     }
   }
 }
