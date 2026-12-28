@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-28T21:01:37+01:00",
-  "updated_label": "Historia zaktualizowana: 28.12.2026 21:01 (czas PL)",
+  "updated_at": "2026-12-28T21:05:53+01:00",
+  "updated_label": "Historia zaktualizowana: 28.12.2026 21:05 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-28T20:01:37+00:00",
+  "last_headline_ai_at": "2026-12-28T20:05:53+00:00",
   "items": [
     {
       "id": "ddaa9711b21f1cb7",
@@ -190,9 +190,9 @@
     },
     {
       "id": "ae31db794d936b9e",
-      "title_pl": "Trump zakończył konferencję prasową na temat sytuacji w sprawie Kuby",
+      "title_pl": "Trump kończy konferencję prasową dotyczącą sytuacji w sprawie Kuby",
       "title_original": "Trump ends news conference on Cuba",
-      "summary_pl": "Wypowiedzi amerykańskiej administracji podtrzymują podwyższoną niepewność polityczną.",
+      "summary_pl": "Wypowiedzi administracji USA na temat operacji militarnej zwiększają niepewność inwestorów.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -3568,9 +3568,9 @@
     {
       "date": "2026-12-28",
       "date_pl": "poniedziałek, 28.12.2026",
-      "headline_pl": "Spadki na Wall Street po ataku USA na Kubę i nowych restrykcjach na chipy",
+      "headline_pl": "Amerykańskie akcje spadają po ataku na Kubę i restrykcjach dotyczących chipów",
       "headline_source": "gemini",
-      "items_sig": "f23e1cabc343",
+      "items_sig": "3c2d25422309",
       "items": [
         {
           "id": "ddaa9711b21f1cb7",
@@ -3757,9 +3757,9 @@
         },
         {
           "id": "ae31db794d936b9e",
-          "title_pl": "Trump zakończył konferencję prasową na temat sytuacji w sprawie Kuby",
+          "title_pl": "Trump kończy konferencję prasową dotyczącą sytuacji w sprawie Kuby",
           "title_original": "Trump ends news conference on Cuba",
-          "summary_pl": "Wypowiedzi amerykańskiej administracji podtrzymują podwyższoną niepewność polityczną.",
+          "summary_pl": "Wypowiedzi administracji USA na temat operacji militarnej zwiększają niepewność inwestorów.",
           "category": "RYNEK",
           "impact": 3,
           "direction": "NEUTRALNY",
