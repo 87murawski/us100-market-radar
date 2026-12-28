@@ -1,21 +1,21 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-28T20:11:04+01:00",
-  "updated_time_pl": "20:11",
-  "updated_label": "Aktualizacja: 20:11 (czas PL)",
+  "updated_at": "2026-12-28T20:16:00+01:00",
+  "updated_time_pl": "20:16",
+  "updated_label": "Aktualizacja: 20:16 (czas PL)",
   "market": {
     "symbol": "^NDX",
     "label": "US100 (^NDX · na żywo · nie XTB)",
-    "price": 27848.56,
-    "price_pl": "27 848,6",
+    "price": 27862.53,
+    "price_pl": "27 862,5",
     "prev_close": 28003.51,
-    "change_pct": -0.553,
-    "change_pl": "-0,55% · dzisiaj",
+    "change_pct": -0.503,
+    "change_pl": "-0,50% · dzisiaj",
     "market_open": true,
     "data_stale": false,
     "status": "NA ŻYWO",
-    "last_trade_pl": "28.12.2026 20:11",
-    "last_trade_ts": 1798485062,
+    "last_trade_pl": "28.12.2026 20:16",
+    "last_trade_ts": 1798485361,
     "day_high": 27885.56,
     "day_low": 27651.709,
     "data_ok": true,
@@ -23,27 +23,27 @@
   },
   "trend": {
     "status": "KONSOLIDACJA",
-    "basis": "Trend na żywo: ^NDX 20:11",
-    "detail": "EMA20 > EMA50 · RSI 51",
-    "ema5": 27846.63,
-    "ema20": 27839.55,
-    "ema50": 27824.51,
-    "rsi14": 50.8,
-    "atr14": 43.27,
-    "ema_gap_atr": 0.347,
-    "ema20_slope_1h": 10.11,
-    "close_15m": 27848.56,
-    "strength": 60,
+    "basis": "Trend na żywo: ^NDX 20:16",
+    "detail": "EMA20 > EMA50 · RSI 52",
+    "ema5": 27857.54,
+    "ema20": 27844.23,
+    "ema50": 27827.13,
+    "rsi14": 52.4,
+    "atr14": 40.42,
+    "ema_gap_atr": 0.423,
+    "ema20_slope_1h": 9.58,
+    "close_15m": 27862.53,
+    "strength": 63,
     "interval": "15m",
     "source": "^NDX",
-    "source_time_pl": "20:11",
-    "source_change_pct": -0.553,
+    "source_time_pl": "20:16",
+    "source_change_pct": -0.503,
     "move_now": {
-      "status": "SPADKOWY",
+      "status": "KONSOLIDACJA",
       "label": "teraz",
       "basis": "1m · ostatnie 25 min",
-      "bar_ts": 1798485058,
-      "range_high": 677.87,
+      "bar_ts": 1798485359,
+      "range_high": 677.48,
       "range_low": 676.7
     }
   },
@@ -55,8 +55,8 @@
       "title_original": "Nvidia, AMD and Micron Stocks Leads Chip Sell-Off as U.S. Export Curbs Loom",
       "published_at": "2026-12-28T19:15+01:00",
       "time_pl": "19:15",
-      "title_pl": "Nvidia, AMD i Micron na czele wyprzedaży chipów w obliczu restrykcji",
-      "summary_pl": "Silne spadki liderów technologicznych obciążają cały indeks US100.",
+      "title_pl": "Nvidia, AMD i Micron liderami wyprzedaży w sektorze półprzewodników",
+      "summary_pl": "Nadchodzące zaostrzenie zakazu sprzedaży zaawansowanych chipów do Chin uderza w wyceny gigantów.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "SPADKOWY",
@@ -331,21 +331,6 @@
       "sentiment_pl": "NEUTRALNA"
     },
     {
-      "id": "8f3a92a2a58a13f8",
-      "source": "FinancialJuice",
-      "url": "https://www.financialjuice.com/News/9909436/Dallas-Fed-Mfg-Bus-Index-Actual--19-Forecast-5-Previous-680.aspx?xy=rss",
-      "title_original": "Dallas Fed Mfg. Bus. Index Actual -1.9 (Forecast 5, Previous 6.80)",
-      "published_at": "2026-12-28T16:31+01:00",
-      "time_pl": "16:31",
-      "title_pl": "Indeks aktywności przetwórczej Fed z Dallas spada do -1.9",
-      "summary_pl": "Słabsze dane regionalne sygnalizują spowolnienie w sektorze przemysłowym.",
-      "category": "MAKRO",
-      "impact": 3,
-      "direction": "NEUTRALNY",
-      "ai": "gemini",
-      "sentiment_pl": "NEUTRALNA"
-    },
-    {
       "id": "88160f3ce7a0ad9a",
       "source": "Google News Fed / Palisadian-Post",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1GbGxQSGZHZkJXdmN0ZFQ0TmpKMF9BZFZEblktSDdlLW53Tm9UMFN5UmNZa0FXZE1oSnZ2eWlqNWdFN1d3bUhMUmhnMVQ1N0U2NUtpTnAwbDFHSWNlYXBwNTFfdkhvMjBTUDFCWmE4UHJHZTlp?oc=5",
@@ -360,10 +345,25 @@
       "ai": "fallback",
       "translated_by": "mt",
       "sentiment_pl": "NEUTRALNA"
+    },
+    {
+      "id": "8f3a92a2a58a13f8",
+      "source": "FinancialJuice",
+      "url": "https://www.financialjuice.com/News/9909436/Dallas-Fed-Mfg-Bus-Index-Actual--19-Forecast-5-Previous-680.aspx?xy=rss",
+      "title_original": "Dallas Fed Mfg. Bus. Index Actual -1.9 (Forecast 5, Previous 6.80)",
+      "published_at": "2026-12-28T16:31+01:00",
+      "time_pl": "16:31",
+      "title_pl": "Indeks aktywności biznesowej Dallas Fed spada poniżej prognoz",
+      "summary_pl": "Gorsze dane makroekonomiczne z regionu Dallas sygnalizują spowolnienie w sektorze wytwórczym.",
+      "category": "MAKRO",
+      "impact": 3,
+      "direction": "NEUTRALNY",
+      "ai": "gemini",
+      "sentiment_pl": "NEUTRALNA"
     }
   ],
   "analysis": {
-    "text_pl": "Kontrakty na Nasdaq 100 poruszają się w strefie konsolidacji tuż nad liniami EMA20 i EMA50, przy neutralnym wskaźniku RSI na poziomie 50. Ostatnie spadki na indeksie wynikają głównie z narastających napięć geopolitycznych po amerykańskim uderzeniu na Kubę oraz obaw o nowe ograniczenia eksportu chipów do Chin.",
+    "text_pl": "Na 15-minutowym wykresie kontraktów NQ=F dominuje konsolidacja przy cenie 27862 pkt, gdzie EMA20 utrzymuje się delikatnie nad EMA50, a wskaźnik RSI na poziomie 52 wskazuje na równowagę sił. Kluczowymi czynnikami napędzającymi rynkową niepewność w ostatnich godzinach są militarny atak USA na Kubę oraz nowe restrykcje eksportowe uderzające w spółki półprzewodnikowe.",
     "source": "gemini"
   },
   "meta": {
@@ -385,7 +385,7 @@
       "Yahoo Finance AAPL: 18",
       "Yahoo Finance MSFT: 19",
       "Google News Nasdaq: 100",
-      "Google News Fed: 100",
+      "Google News Fed: BLAD HTTPError",
       "Google News Big Tech: 100",
       "Google News Geopolitics: 100",
       "Federal Reserve: 20"
@@ -393,9 +393,9 @@
     "push_sent": [],
     "generator": "us100-market-radar backend",
     "ai_state": {
-      "last_attempt_at": "2026-12-28T19:11:04+00:00",
+      "last_attempt_at": "2026-12-28T19:16:00+00:00",
       "last_ok": true,
-      "last_success_at": "2026-12-28T19:11:04+00:00"
+      "last_success_at": "2026-12-28T19:16:00+00:00"
     }
   }
 }
