@@ -3,7 +3,7 @@ package pl.us100.marketradar
 import java.util.Locale
 
 /**
- * Wersja 1.8: filtr istotności wiadomości dla US100 (ta sama logika co backend/news_filter.py).
+ * Wersja 1.9: filtr istotności wiadomości dla US100 (ta sama logika co backend/news_filter.py).
  * Zostawia tylko wydarzenia, które realnie mogą poruszyć Nasdaq 100, i odrzuca porady, opinie, listy,
  * pytania, prognozy, pojedyncze spółki spoza czołówki oraz lokalne informacje z zagranicznych rynków.
  */
@@ -135,6 +135,39 @@ object NewsRelevance {
     private val EQUITY_DOWN = rx("(futures|stocks|shares|nasdaq|s&p|dow|equit\\w*)\\b[^.;]{0,40}\\b(fall|fell|drop|slip|dip|slide|sink|plunge|tumble|decline|lower|falter|lose|losses)")
     private val EQUITY_UP = rx("(futures|stocks|shares|nasdaq|s&p|dow|equit\\w*)\\b[^.;]{0,40}\\b(rise|rose|gain|jump|rally|rebound|higher|climb|surge|soar)")
 
+    // --- wersja 1.9: depesze (FinancialJuice) ---
+    private val DATA_PRINT = rx("\\bactual\\b.{0,40}\\b(forecast|previous|prior)\\b|\\bactual\\b\\s*[-+]?\\d")
+    private val US_MARK = rx("(^|\\b)(us|u\\.s\\.|united states|american)\\b|\\bfed\\b|federal reserve|fomc|powell|warsh")
+    private val FOREIGN_ECON = rx(
+        "(\\buk\\b|u\\.k\\.|britain|british|euro ?zone|euro area|\\beu\\b|german|germany|france|french|ital(y|ian)|spain|spanish|" +
+            "japan|japanese|canada|canadian|australia|australian|china|chinese|swiss|switzerland|\\bsnb\\b|\\brbnz\\b|\\brba\\b|\\bboc\\b|" +
+            "\\bboe\\b|\\becb\\b|\\bboj\\b|pboc|new zealand|sweden|norway|korea|india|brazil|mexico|turkey)"
+    )
+    private val MAJOR_US_PRINT = rx(
+        "(\\bcpi\\b|consumer price|\\bpce\\b|payrolls?|nonfarm|non-farm|\\bnfp\\b|unemployment rate|jobless claims|initial claims|" +
+            "\\bgdp\\b|retail sales|\\bism\\b|\\bpmi\\b|consumer confidence|consumer sentiment|jolts|durable goods|ppi\\b|producer price|" +
+            "fomc|fed (rate )?decision|rate decision)"
+    )
+    private val FJ_PRODUCT = rx(
+        "(interest rate probabil|implied volatil|correlation matrix|currency strength|fjelite|economic outlook -|" +
+            "\\bauction\\b.*\\b(bond|note|bill|treasury|bund|gilt|jgb)|\\b(bond|note|bill|treasury)s? auction)"
+    )
+    private val DEESC = rx(
+        "(want(s)? peace|peace talks|peace deal|peace agreement|peace plan|cease-?fire|\\btruce\\b|de-?escalat\\w*|" +
+            "ready to talk|engage in talks|talks with (cuba|iran|china|russia|ukraine)|spoke with (cuba|iran|china|russia)|" +
+            "talking to (cuban|iranian|chinese|russian)|negotiations? (will )?begin|tariff pause|pause[sd]? (on )?(the )?tariffs?|" +
+            "suspend(s|ed)? (the )?tariffs?|tariffs? (paused|suspended|delayed)|trade truce|deal reached)"
+    )
+    private val DEESC_WEAK = rx("(urges? peace|calls? on|preserve international peace|no extraordinary)")
+    private val PRESSER = rx("(press conference|news conference|news briefing|press briefing|to speak at|remarks at)")
+    private val MAJOR_ACTOR = rx(
+        "(trump|white house|\\bcuba|cuban|havana|rubio|pentagon|china|chinese|iran|russia|ukraine|israel|taiwan|" +
+            "\\bfed\\b|federal reserve|powell|warsh|\\bu\\.?s\\.?\\b|\\bus\\b)"
+    )
+
+    fun stripWirePrefix(title: String): String =
+        Regex("^\\s*financialjuice\\s*:\\s*", RegexOption.IGNORE_CASE).replace(title, "").trim()
+
     private fun stripSource(title: String): String {
         var t = title.trim()
         t = t.replace(Regex("\\s*\\|[^|]{0,60}$"), "")
@@ -155,12 +188,21 @@ object NewsRelevance {
     }
 
     fun classify(title: String?): Result {
-        val raw = stripSource(title ?: "")
+        val raw = Regex("\\s+").replace(stripSource(stripWirePrefix(title ?: "")), " ").trim()
         val t = raw.lowercase(Locale.US).replace("’", "'").replace("‘", "'").replace("wall street journal", "wsj")
         fun drop(reason: String, impact: Int = 1) = Result(false, impact, "NEUTRALNY", "", reason)
         if (t.length < 12) return drop("za krótki")
-        val adviceInput = raw.replace("’", "'")
+        var adviceInput = raw.replace("’", "'")
+        val dataPrint = DATA_PRINT.containsMatchIn(t)
+        if (dataPrint) adviceInput = Regex("\\bforecast\\b", RegexOption.IGNORE_CASE).replace(adviceInput, "prognoza-odczytu")
         if (ADVICE.containsMatchIn(adviceInput) || NON_EVENT.containsMatchIn(t)) return drop("porada/opinia/prognoza/pytanie")
+
+        if (FJ_PRODUCT.containsMatchIn(t)) return drop("wykres/aukcja/produkt bez wpływu na US100")
+        val usMark = US_MARK.containsMatchIn(t)
+        if (FOREIGN_ECON.containsMatchIn(t) && !usMark &&
+            (dataPrint || MACRO.containsMatchIn(t) || rx("interest rate|rate (cut|hike)|inflation|retail sales|\bgdp\b|\bcpi\b|\bpmi\b").containsMatchIn(t))
+        ) return drop("drobne dane makro spoza USA")
+        if (dataPrint && !usMark) return drop("odczyt danych spoza USA")
 
         val usIndex = US_INDEX.containsMatchIn(t)
         val foreign = FOREIGN_MARKET.containsMatchIn(t)
@@ -238,11 +280,26 @@ object NewsRelevance {
             impact = 4; topic = "półprzewodniki"
         }
 
+        val deesc = DEESC.containsMatchIn(t) && MAJOR_ACTOR.containsMatchIn(t) && !DEESC_WEAK.containsMatchIn(t)
+        if (deesc && impact < 4) {
+            impact = if (rx("trump|\\bu\\.?s\\.?\\b|\\bus\\b|rubio|white house|cuba|iran|china|russia").containsMatchIn(t)) 4 else 3
+            topic = "deeskalacja"
+        }
+        val presser = PRESSER.containsMatchIn(t) && MAJOR_ACTOR.containsMatchIn(t)
+        if (presser && impact < 3) { impact = 3; topic = "zapowiedź/konferencja" }
+        if (dataPrint && usMark && MAJOR_US_PRINT.containsMatchIn(t) && impact < 3) { impact = 3; topic = "makro USA" }
+        if (usMark && MAJOR_US_PRINT.containsMatchIn(t) && !FOREIGN_ECON.containsMatchIn(t) && impact < 3 &&
+            !rx("holiday retail").containsMatchIn(t)
+        ) { impact = 3; topic = "makro USA" }
+        val fedSpeech = rx("(powell|warsh|fed chair|fomc minutes|fed minutes)").containsMatchIn(t) &&
+            rx("\\b(says|said|speech|speaks|remarks|minutes|testimony|warns|signals)\\b").containsMatchIn(t)
+        if (fedSpeech && impact < 3) { impact = 3; topic = "Fed/stopy" }
+
         if (impact < MIN_SHOW_IMPACT) return drop("brak realnego wpływu na US100", maxOf(impact, 1))
 
         val down = EQUITY_DOWN.containsMatchIn(t)
         val up = EQUITY_UP.containsMatchIn(t)
-        val direction = when {
+        var direction = when {
             down && !up -> "SPADKOWY"
             up && !down -> "WZROSTOWY"
             down && up -> "NEUTRALNY"
@@ -252,6 +309,9 @@ object NewsRelevance {
                 if (bear > bull) "SPADKOWY" else if (bull > bear) "WZROSTOWY" else "NEUTRALNY"
             }
         }
+        // wersja 1.9: deeskalacja, pokój i wstrzymanie ceł są korzystne dla US100, chyba że indeksy wyraźnie spadają
+        if (deesc && !down) direction = "WZROSTOWY"
+        if (presser && !deesc && !down && !up) direction = "NEUTRALNY"
         return Result(true, minOf(impact, 5), direction, topic, "ok")
     }
 

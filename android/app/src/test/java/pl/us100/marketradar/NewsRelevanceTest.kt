@@ -51,4 +51,28 @@ class NewsRelevanceTest {
         )
         assertTrue(RadarData.mergeNews(server, emptyList()).isEmpty())
     }
+
+    @Test
+    fun v19DeescalationPressConferenceAndMacroPrints() {
+        val peace = NewsRelevance.classify("TRUMP: CUBANS TOLD RUBIO THEY WANT PEACE")
+        assertTrue(peace.keep)
+        assertEquals(4, peace.impact)
+        assertEquals("WZROSTOWY", peace.direction)
+        assertEquals("KORZYSTNA", sentimentLabel(null, peace.direction))
+        val wire = NewsRelevance.classify("FinancialJuice: Trump: Cubans told Rubio they want peace - Fox News.")
+        assertTrue(wire.keep)
+        val press = NewsRelevance.classify("Trump: Press conference at Mar-A-Lago, on Cuba, at 09:30 ET")
+        assertTrue(press.keep)
+        assertTrue(press.impact in 3..4)
+        assertEquals("NEUTRALNY", press.direction)
+        assertTrue(NewsRelevance.isRelevant("US CPI MoM Actual 0.3% (Forecast 0.2%, Previous 0.2%)"))
+        assertTrue(NewsRelevance.isRelevant("US Nonfarm Payrolls Actual 180K (Forecast 150K, Previous 120K)"))
+        assertFalse(NewsRelevance.isRelevant("Germany CPI MoM Actual 0.2% (Forecast 0.1%, Previous 0.3%)"))
+        assertFalse(NewsRelevance.isRelevant("Japan November retail sales rise 2.2% year/year: govt (Poll: +2.4%)"))
+        assertFalse(NewsRelevance.isRelevant("SNB Interest Rate Probabilities"))
+        assertFalse(NewsRelevance.isRelevant("US Treasury sells 10-year notes at auction, high yield 4.2%"))
+        assertEquals("w sprawie Kuby", NewsTextTools.fixMarketTranslation(
+            "Trump: Press conference at Mar-A-Lago, on Cuba, at 09:30 ET",
+            "Trump: Konferencja prasowa w Mar-A-Lago na Kubie o godz. 09:30 ET").substringAfter("Mar-A-Lago ").substringBefore(" o godz"))
+    }
 }

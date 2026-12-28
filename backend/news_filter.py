@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """
-Wersja 1.8: filtr istotności wiadomości dla US100.
+Wersja 1.9: filtr istotności wiadomości dla US100 (deeskalacja, rozmowy pokojowe, konferencje, odczyty makro USA z depesz).
 
 Zostawia tylko wydarzenia, które realnie mogą poruszyć Nasdaq 100:
 Fed i stopy, ważne dane makro USA, geopolityka/wojna, cła i ograniczenia eksportu,
@@ -105,6 +105,31 @@ BULL = _rx(
 EQUITY_DOWN = _rx(r"(futures|stocks|shares|nasdaq|s&p|dow|equit\w*)\b[^.;]{0,40}\b(fall|fell|drop|slip|dip|slide|sink|plunge|tumble|decline|lower|falter|lose|losses)")
 EQUITY_UP = _rx(r"(futures|stocks|shares|nasdaq|s&p|dow|equit\w*)\b[^.;]{0,40}\b(rise|rose|gain|jump|rally|rebound|higher|climb|surge|soar)")
 
+# --- wersja 1.9: depesze (FinancialJuice) ---------------------------------------
+DATA_PRINT = _rx(r"\bactual\b.{0,40}\b(forecast|previous|prior)\b|\bactual\b\s*[-+]?\d")
+US_MARK = _rx(r"(^|\b)(us|u\.s\.|united states|american)\b|\bfed\b|federal reserve|fomc|powell|warsh")
+FOREIGN_ECON = _rx(
+    r"(\buk\b|u\.k\.|britain|british|euro ?zone|euro area|\beu\b|german|germany|france|french|ital(y|ian)|spain|spanish|"
+    r"japan|japanese|canada|canadian|australia|australian|china|chinese|swiss|switzerland|\bsnb\b|\brbnz\b|\brba\b|\bboc\b|"
+    r"\bboe\b|\becb\b|\bboj\b|pboc|new zealand|sweden|norway|korea|india|brazil|mexico|turkey)")
+MAJOR_US_PRINT = _rx(
+    r"(\bcpi\b|consumer price|\bpce\b|payrolls?|nonfarm|non-farm|\bnfp\b|unemployment rate|jobless claims|initial claims|"
+    r"\bgdp\b|retail sales|\bism\b|\bpmi\b|consumer confidence|consumer sentiment|jolts|durable goods|ppi\b|producer price|"
+    r"fomc|fed (rate )?decision|rate decision)")
+FJ_PRODUCT = _rx(
+    r"(interest rate probabil|implied volatil|correlation matrix|currency strength|fjelite|economic outlook -|"
+    r"\bauction\b.*\b(bond|note|bill|treasury|bund|gilt|jgb)|\b(bond|note|bill|treasury)s? auction)")
+DEESC = _rx(
+    r"(want(s)? peace|peace talks|peace deal|peace agreement|peace plan|cease-?fire|\btruce\b|de-?escalat\w*|"
+    r"ready to talk|engage in talks|talks with (cuba|iran|china|russia|ukraine)|spoke with (cuba|iran|china|russia)|"
+    r"talking to (cuban|iranian|chinese|russian)|negotiations? (will )?begin|tariff pause|pause[sd]? (on )?(the )?tariffs?|"
+    r"suspend(s|ed)? (the )?tariffs?|tariffs? (paused|suspended|delayed)|trade truce|deal reached)")
+DEESC_WEAK = _rx(r"(urges? peace|calls? on|preserve international peace|no extraordinary)")
+PRESSER = _rx(r"(press conference|news conference|news briefing|press briefing|to speak at|remarks at)")
+MAJOR_ACTOR = _rx(
+    r"(trump|white house|\bcuba|cuban|havana|rubio|pentagon|china|chinese|iran|russia|ukraine|israel|taiwan|"
+    r"\bfed\b|federal reserve|powell|warsh|\bu\.?s\.?\b|\bus\b)")
+
 
 def _pcts(t):
     out = []
@@ -114,6 +139,11 @@ def _pcts(t):
         except ValueError:
             pass
     return out
+
+
+def strip_wire_prefix(title: str) -> str:
+    """Usuwa przedrostek depeszy 'FinancialJuice: ' z tytułu."""
+    return re.sub(r"^\s*financialjuice\s*:\s*", "", title or "", flags=re.I).strip()
 
 
 def _strip_source(title: str) -> str:
@@ -154,7 +184,8 @@ def _index_pct(t: str) -> float:
 
 def classify(title: str, desc: str = "") -> dict:
     """Zwraca {keep, impact, direction, topic, reason}. impact 1-5; keep tylko gdy impact >= 3."""
-    raw = _strip_source(title)
+    raw = _strip_source(strip_wire_prefix(title))
+    raw = re.sub(r"\s+", " ", raw).strip()
     t = raw.lower().replace("’", "'").replace("‘", "'")
     t = t.replace("wall street journal", "wsj")
     res = {"keep": False, "impact": 1, "direction": "NEUTRALNY", "topic": "", "reason": ""}
@@ -165,8 +196,20 @@ def classify(title: str, desc: str = "") -> dict:
 
     if len(t) < 12:
         return drop("za krótki")
-    if ADVICE.search(raw.replace("’", "'")) or NON_EVENT.search(t) or re.search(r"recap|stabili[sz]", t):
+    advice_input = raw.replace("’", "'")
+    data_print = bool(DATA_PRINT.search(t))
+    if data_print:
+        advice_input = re.sub(r"\bforecast\b", "prognoza-odczytu", advice_input, flags=re.I)
+    if ADVICE.search(advice_input) or NON_EVENT.search(t) or re.search(r"recap|stabili[sz]", t):
         return drop("porada/opinia/prognoza/pytanie")
+
+    if FJ_PRODUCT.search(t):
+        return drop("wykres/aukcja/produkt bez wpływu na US100")
+    us_mark = bool(US_MARK.search(t))
+    if FOREIGN_ECON.search(t) and not us_mark and (data_print or MACRO.search(t) or re.search(r"interest rate|rate (cut|hike)|inflation|retail sales|\bgdp\b|\bcpi\b|\bpmi\b", t)):
+        return drop("drobne dane makro spoza USA")
+    if data_print and not us_mark:
+        return drop("odczyt danych spoza USA")
 
     us_index = bool(US_INDEX.search(t))
     foreign = bool(FOREIGN_MARKET.search(t))
@@ -254,6 +297,20 @@ def classify(title: str, desc: str = "") -> dict:
     if semis and move and (big_pct >= 3.0 or re.search(r"crash|plunge|selloff|sell-off|rout", t)) and impact < 4:
         impact, topic = 4, "półprzewodniki"
 
+    deesc = bool(DEESC.search(t)) and bool(MAJOR_ACTOR.search(t)) and not DEESC_WEAK.search(t)
+    if deesc and impact < 4:
+        impact, topic = (4 if re.search(r"trump|\bu\.?s\.?\b|\bus\b|rubio|white house|cuba|iran|china|russia", t) else 3), "deeskalacja"
+    presser = bool(PRESSER.search(t)) and bool(MAJOR_ACTOR.search(t))
+    if presser and impact < 3:
+        impact, topic = 3, "zapowiedź/konferencja"
+    if data_print and us_mark and MAJOR_US_PRINT.search(t) and impact < 3:
+        impact, topic = 3, "makro USA"
+    if us_mark and MAJOR_US_PRINT.search(t) and not FOREIGN_ECON.search(t) and impact < 3 and not re.search(r"holiday retail", t):
+        impact, topic = 3, "makro USA"
+    fed_speech = bool(re.search(r"(powell|warsh|fed chair|fomc minutes|fed minutes)", t)) and bool(re.search(r"\b(says|said|speech|speaks|remarks|minutes|testimony|warns|signals)\b", t))
+    if fed_speech and impact < 3:
+        impact, topic = 3, "Fed/stopy"
+
     if impact < MIN_SHOW_IMPACT:
         res["reason"] = "brak realnego wpływu na US100"
         res["impact"] = max(impact, 1)
@@ -271,7 +328,11 @@ def classify(title: str, desc: str = "") -> dict:
         bear = len(BEAR.findall(t))
         bull = len(BULL.findall(t))
         direction = "SPADKOWY" if bear > bull else ("WZROSTOWY" if bull > bear else "NEUTRALNY")
-    # same wydarzenie geopolityczne bez ruchu rynku: kierunek ostrożnie neutralny, chyba że słowa są jednoznaczne
+    # wersja 1.9: deeskalacja, pokój i wstrzymanie ceł są korzystne dla US100, chyba że indeksy wyraźnie spadają
+    if deesc and not down:
+        direction = "WZROSTOWY"
+    if presser and not deesc and not down and not up:
+        direction = "NEUTRALNY"
     res.update({"keep": True, "impact": min(impact, 5), "direction": direction, "topic": topic, "reason": "ok"})
     return res
 
@@ -321,6 +382,18 @@ def fix_market_translation(original: str, polish: str) -> str:
     if re.search(r"\bshort(s|ing|ed)?\b", o, re.I):
         s = re.sub(r"\bkrótkie spodenki\b", "krótka pozycja", s, flags=re.I)
     s = re.sub(r"\bDo Jones\b", "Dow Jones", s)
+    s = strip_wire_prefix(s)
+    if re.search(r"\bon cuba\b", o, re.I):
+        s = re.sub(r"\bna Kubie\b", "w sprawie Kuby", s)
+        s = re.sub(r"\bo Kubie\b", "w sprawie Kuby", s)
+    if re.search(r"\bcubans\b", o, re.I):
+        s = re.sub(r"\bKUBAŃCY\b", "KUBAŃCZYCY", s)
+        s = re.sub(r"\bKubańcy\b", "Kubańczycy", s)
+    if re.search(r"\bactual\b", o, re.I):
+        s = re.sub(r"\bRzeczywist(e|a|y)\b", "odczyt", s, flags=re.I)
+        s = re.sub(r"\bAktualn(e|a|y)\b", "odczyt", s, flags=re.I)
+    if re.search(r"\bpress conference\b", o, re.I):
+        s = re.sub(r"\bkonferencja prasowa\b", "konferencja prasowa", s, flags=re.I)
     return s.replace("\u00a0", " ").strip()
 
 

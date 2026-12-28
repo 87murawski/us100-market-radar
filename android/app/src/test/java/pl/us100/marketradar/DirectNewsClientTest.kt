@@ -48,4 +48,20 @@ class DirectNewsClientTest {
         val merged = RadarData.mergeNews(server, direct)
         assertEquals(listOf("live_2", "s1"), merged.map { it.id })
     }
+
+    @Test
+    fun financialJuiceIsAFeedAndPrefixIsStripped() {
+        assertTrue(DirectNewsClient.FEEDS.any { it.first == "FinancialJuice" && it.second == "https://www.financialjuice.com/feed.ashx?xy=rss" })
+        assertEquals(8, DirectNewsClient.FEEDS.size)
+        val now = Instant.parse("2026-12-28T13:40:00Z")
+        val xml = """
+            <rss><channel>
+            <item><title>FinancialJuice: Trump: Cubans told Rubio they want peace - Fox News.</title><link>https://www.financialjuice.com/News/1</link><pubDate>Mon, 28 Dec 2026 13:09:19 GMT</pubDate></item>
+            </channel></rss>
+        """.trimIndent()
+        val items = DirectNewsClient.parseRss("FinancialJuice", xml, now.minusSeconds(20 * 3600), now)
+        assertEquals(1, items.size)
+        assertEquals("Trump: Cubans told Rubio they want peace - Fox News.", items[0].title)
+        assertEquals("FinancialJuice", items[0].source)
+    }
 }

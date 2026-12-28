@@ -51,12 +51,17 @@ jobs:
           else
             cp android/app/build/outputs/apk/debug/app-debug.apk US100-Market-Radar.apk
           fi
+          VERSION=$(grep -m1 'versionName' android/app/build.gradle.kts | sed -E 's/.*versionName *= *"([^"]+)".*/\1/')
+          echo "Wersja APK: ${VERSION}"
+          cp US100-Market-Radar.apk "US100-Market-Radar-v${VERSION}.apk"
 
       - name: Zapis APK jako artefakt
         uses: actions/upload-artifact@v4
         with:
           name: US100-Market-Radar
-          path: US100-Market-Radar.apk
+          path: |
+            US100-Market-Radar.apk
+            US100-Market-Radar-v*.apk
           if-no-files-found: error
 
       - name: Sprawdzenie podpisu (musi pasować do zainstalowanej aplikacji)
@@ -80,9 +85,9 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           if gh release view latest-apk >/dev/null 2>&1; then
-            gh release upload latest-apk US100-Market-Radar.apk --clobber
+            gh release upload latest-apk US100-Market-Radar.apk US100-Market-Radar-v*.apk --clobber
           else
-            gh release create latest-apk US100-Market-Radar.apk \
+            gh release create latest-apk US100-Market-Radar.apk US100-Market-Radar-v*.apk \
               --title "US100 Market Radar - najnowszy APK" \
               --notes "Pobierz plik US100-Market-Radar.apk i zainstaluj go na telefonie z Androidem." \
               --latest=false

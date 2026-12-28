@@ -76,6 +76,58 @@ class NewsFilterTest(unittest.TestCase):
         out = nf.collapse_stories(news, lambda n: n["t"], lambda n: n["i"])
         self.assertEqual(len(out), 2)
 
+    def test_v19_deescalation_and_press_conference(self):
+        peace = nf.classify("TRUMP: CUBANS TOLD RUBIO THEY WANT PEACE")
+        self.assertTrue(peace["keep"])
+        self.assertEqual(peace["impact"], 4)
+        self.assertEqual(peace["direction"], "WZROSTOWY")
+        wire = nf.classify("FinancialJuice: Trump: Cubans told Rubio they want peace - Fox News.")
+        self.assertTrue(wire["keep"])
+        self.assertEqual(wire["direction"], "WZROSTOWY")
+        press = nf.classify("Trump: Press conference at Mar-A-Lago, on Cuba, at 09:30 ET")
+        self.assertTrue(press["keep"])
+        self.assertIn(press["impact"], (3, 4))
+        self.assertEqual(press["direction"], "NEUTRALNY")
+        pause = nf.classify("Trump announces tariff pause on China for 90 days")
+        self.assertTrue(pause["keep"])
+        self.assertEqual(pause["direction"], "WZROSTOWY")
+
+    def test_v19_us_macro_prints_pass_and_foreign_noise_dropped(self):
+        for t in [
+            "US CPI MoM Actual 0.3% (Forecast 0.2%, Previous 0.2%)",
+            "US Core PCE Price Index MoM Actual 0.2% (Forecast 0.2%, Previous 0.3%)",
+            "US Nonfarm Payrolls Actual 180K (Forecast 150K, Previous 120K)",
+            "US GDP QoQ Final Actual 2.8% (Forecast 2.8%, Previous 2.8%)",
+            "US Retail Sales MoM Actual 0.5% (Forecast 0.3%, Previous 0.1%)",
+            "US Initial Jobless Claims Actual 220K (Forecast 215K, Previous 218K)",
+            "US ISM Manufacturing PMI Actual 49.1 (Forecast 48.5, Previous 48.2)",
+            "Powell says inflation remains elevated",
+        ]:
+            c = nf.classify(t)
+            self.assertTrue(c["keep"], t)
+            self.assertGreaterEqual(c["impact"], 3, t)
+        for t in [
+            "Germany CPI MoM Actual 0.2% (Forecast 0.1%, Previous 0.3%)",
+            "UK Retail Sales MoM Actual -0.3% (Forecast 0.2%, Previous 0.5%)",
+            "Japan November retail sales rise 2.2% year/year: govt (Poll: +2.4%)",
+            "Eurozone flash PMI Actual 49.5",
+            "US Treasury sells 10-year notes at auction, high yield 4.2%",
+            "SNB Interest Rate Probabilities",
+            "Fed Interest Rate Probabilties",
+            "30-Day Correlation Matrix",
+            "US Retail Inventories Ex-Auto Adv. Actual -0.3% (Forecast -, Previous 0.6%)",
+            "Pfizer Fell 5% Over 3 Months: This Wall Street Pro Expects 27% Gains Moving Forward",
+        ]:
+            self.assertFalse(nf.classify(t)["keep"], t)
+
+    def test_v19_wire_prefix_and_translation(self):
+        self.assertEqual(nf.strip_wire_prefix("FinancialJuice: Trump: Cubans told Rubio they want peace"), "Trump: Cubans told Rubio they want peace")
+        fixed = nf.fix_market_translation(
+            "Trump: Press conference at Mar-A-Lago, on Cuba, at 09:30 ET",
+            "Trump: Konferencja prasowa w Mar-A-Lago na Kubie o godz. 09:30 ET")
+        self.assertIn("w sprawie Kuby", fixed)
+        self.assertNotIn("na Kubie", fixed)
+
 
 if __name__ == "__main__":
     unittest.main()

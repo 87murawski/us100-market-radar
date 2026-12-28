@@ -108,6 +108,19 @@ object NewsTextTools {
                 .replace(s) { m -> "gwałtowny spadek " + m.groupValues[2] }
         }
         s = Regex("\\bDo Jones\\b").replace(s, "Dow Jones")
+        s = NewsRelevance.stripWirePrefix(s)
+        if (Regex("\\bon cuba\\b", RegexOption.IGNORE_CASE).containsMatchIn(o)) {
+            s = Regex("\\bna Kubie\\b").replace(s, "w sprawie Kuby")
+            s = Regex("\\bo Kubie\\b").replace(s, "w sprawie Kuby")
+        }
+        if (Regex("\\bcubans\\b", RegexOption.IGNORE_CASE).containsMatchIn(o)) {
+            s = Regex("\\bKUBAŃCY\\b").replace(s, "KUBAŃCZYCY")
+            s = Regex("\\bKubańcy\\b").replace(s, "Kubańczycy")
+        }
+        if (Regex("\\bactual\\b", RegexOption.IGNORE_CASE).containsMatchIn(o)) {
+            s = Regex("\\bRzeczywist(e|a|y)\\b", RegexOption.IGNORE_CASE).replace(s, "odczyt")
+            s = Regex("\\bAktualn(e|a|y)\\b", RegexOption.IGNORE_CASE).replace(s, "odczyt")
+        }
         return s.replace("\u00a0", " ").trim()
     }
 

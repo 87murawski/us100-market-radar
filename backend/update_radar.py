@@ -59,6 +59,7 @@ NOTIFY_MAX_AGE_H = 6
 SEEN_KEEP_DAYS = 10
 
 RSS_FEEDS = [
+    ("FinancialJuice", "https://www.financialjuice.com/feed.ashx?xy=rss"),
     ("Investing.com Economy", "https://www.investing.com/rss/news_14.rss"),
     ("Investing.com Stocks", "https://www.investing.com/rss/news_25.rss"),
     ("CNBC Top News", "https://www.cnbc.com/id/100003114/device/rss/rss.html"),
@@ -579,6 +580,10 @@ def parse_feed(source: str, xml_bytes: bytes) -> list:
                 date = ch.text
         if not title or not link:
             continue
+        if source == "FinancialJuice":
+            title = news_filter.strip_wire_prefix(title)
+            if not title:
+                continue
         if item_source.startswith("Google News") and " - " in title:
             head, _, tail = title.rpartition(" - ")
             if head and len(tail) < 40:

@@ -27,6 +27,7 @@ import java.util.concurrent.TimeUnit
 object DirectNewsClient {
     /** Źródła sprawdzone 28.12.2026 ok. 11:41 (czas PL) klientem z nagłówkiem telefonu z Androidem. */
     val FEEDS = listOf(
+        "FinancialJuice" to "https://www.financialjuice.com/feed.ashx?xy=rss",
         "CNBC Top News" to "https://www.cnbc.com/id/100003114/device/rss/rss.html",
         "Investing.com Economy" to "https://www.investing.com/rss/news_14.rss",
         "Investing.com Stocks" to "https://www.investing.com/rss/news_25.rss",
@@ -42,7 +43,7 @@ object DirectNewsClient {
     private const val MAX_TRANSLATIONS_PER_REFRESH = 14
 
     private val RELEVANT = Regex(
-        "(\\bnasdaq\\b|\\bndx\\b|us100|s&p|\\bdow\\b|futures|wall street|stocks?\\b|equit|\\bfed\\b|federal reserve|fomc|powell|warsh|\\bcpi\\b|inflation|\\bpce\\b|jobs|payroll|treasury|yield|tariffs?|nvidia|apple|microsoft|alphabet|google|amazon|\\bmeta\\b|tesla|\\bai\\b|chips?\\b|semiconductor|\\boil\\b|iran|trump|economy|economic|recession|rates?\\b|strike|attack|\\bwar\\b|sanction|cuba|china|export|military|missile|geopolit|shutdown|default)",
+        "(\\bnasdaq\\b|\\bndx\\b|us100|s&p|\\bdow\\b|futures|wall street|stocks?\\b|equit|\\bfed\\b|federal reserve|fomc|powell|warsh|\\bcpi\\b|inflation|\\bpce\\b|jobs|payroll|treasury|yield|tariffs?|nvidia|apple|microsoft|alphabet|google|amazon|\\bmeta\\b|tesla|\\bai\\b|chips?\\b|semiconductor|\\boil\\b|iran|trump|economy|economic|recession|rates?\\b|strike|attack|\\bwar\\b|sanction|cuba|china|export|military|missile|geopolit|shutdown|default|peace|ceasefire|truce|talks|rubio|press conference|briefing|payrolls?|jobless|retail sales|\bgdp\b|\bpmi\b|\bism\b)",
         RegexOption.IGNORE_CASE
     )
 
@@ -259,6 +260,7 @@ object DirectNewsClient {
         for (m in ITEM_RE.findAll(xml)) {
             val block = m.groupValues[1]
             var title = cleanXml(TAG_TITLE.find(block)?.groupValues?.get(1) ?: "")
+            if (source == "FinancialJuice") title = NewsRelevance.stripWirePrefix(title)
             var src = source
             if (source.startsWith("Google News")) {
                 val idx = title.lastIndexOf(" - ")
