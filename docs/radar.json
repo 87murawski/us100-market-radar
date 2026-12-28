@@ -1,21 +1,21 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-28T19:55:53+01:00",
-  "updated_time_pl": "19:55",
-  "updated_label": "Aktualizacja: 19:55 (czas PL)",
+  "updated_at": "2026-12-28T20:01:35+01:00",
+  "updated_time_pl": "20:01",
+  "updated_label": "Aktualizacja: 20:01 (czas PL)",
   "market": {
     "symbol": "^NDX",
     "label": "US100 (^NDX · na żywo · nie XTB)",
-    "price": 27862.74,
-    "price_pl": "27 862,7",
+    "price": 27857.38,
+    "price_pl": "27 857,4",
     "prev_close": 28003.51,
-    "change_pct": -0.503,
-    "change_pl": "-0,50% · dzisiaj",
+    "change_pct": -0.522,
+    "change_pl": "-0,52% · dzisiaj",
     "market_open": true,
     "data_stale": false,
     "status": "NA ŻYWO",
-    "last_trade_pl": "28.12.2026 19:55",
-    "last_trade_ts": 1798484153,
+    "last_trade_pl": "28.12.2026 20:01",
+    "last_trade_ts": 1798484495,
     "day_high": 27885.56,
     "day_low": 27651.709,
     "data_ok": true,
@@ -23,28 +23,28 @@
   },
   "trend": {
     "status": "KONSOLIDACJA",
-    "basis": "Trend na żywo: ^NDX 19:55",
+    "basis": "Trend na żywo: ^NDX 20:01",
     "detail": "EMA20 > EMA50 · RSI 52",
-    "ema5": 27849.81,
-    "ema20": 27839.72,
-    "ema50": 27823.99,
-    "rsi14": 52.4,
-    "atr14": 44.68,
-    "ema_gap_atr": 0.352,
-    "ema20_slope_1h": 10.71,
-    "close_15m": 27862.74,
+    "ema5": 27851.34,
+    "ema20": 27841.07,
+    "ema50": 27825.16,
+    "rsi14": 51.8,
+    "atr14": 42.3,
+    "ema_gap_atr": 0.376,
+    "ema20_slope_1h": 11.64,
+    "close_15m": 27857.38,
     "strength": 61,
     "interval": "15m",
     "source": "^NDX",
-    "source_time_pl": "19:55",
-    "source_change_pct": -0.503,
+    "source_time_pl": "20:01",
+    "source_change_pct": -0.522,
     "move_now": {
       "status": "KONSOLIDACJA",
       "label": "teraz",
       "basis": "1m · ostatnie 25 min",
-      "bar_ts": 1798484153,
+      "bar_ts": 1798484489,
       "range_high": 677.91,
-      "range_low": 676.95
+      "range_low": 677.07
     }
   },
   "news": [
@@ -55,8 +55,8 @@
       "title_original": "Nvidia, AMD and Micron Stocks Leads Chip Sell-Off as U.S. Export Curbs Loom",
       "published_at": "2026-12-28T19:15+01:00",
       "time_pl": "19:15",
-      "title_pl": "Nvidia, AMD i Micron liderami wyprzedaży chipów przed nowymi restrykcjami",
-      "summary_pl": "Nadchodzący zakaz sprzedaży zaawansowanych procesorów do Chin mocno uderza w liderów AI.",
+      "title_pl": "Nvidia, AMD i Micron na czele wyprzedaży chipów w obliczu restrykcji",
+      "summary_pl": "Silne spadki liderów technologicznych obciążają cały indeks US100.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "SPADKOWY",
@@ -70,8 +70,8 @@
       "title_original": "Dollar gains and stocks falter as US strike on Cuba rattles investor sentiment",
       "published_at": "2026-12-28T19:11+01:00",
       "time_pl": "19:11",
-      "title_pl": "Dolar zyskuje, a akcje słabną po uderzeniu USA w Kubę",
-      "summary_pl": "Wzrost awersji do ryzyka umacnia dolara kosztem akcji technologicznych.",
+      "title_pl": "Dolar zyskuje, a akcje słabną po amerykańskim uderzeniu na Kubę",
+      "summary_pl": "Przepływ kapitału do bezpiecznych przystani obciąża indeksy akcji.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "SPADKOWY",
@@ -269,6 +269,21 @@
       "sentiment_pl": "NIEKORZYSTNA"
     },
     {
+      "id": "2239e617062a7ad6",
+      "source": "FinancialJuice",
+      "url": "https://www.financialjuice.com/News/9909252/Trump-Cubans-told-Rubio-they-want-peace---Fox-News.aspx?xy=rss",
+      "title_original": "Trump: Cubans told Rubio they want peace - Fox News.",
+      "published_at": "2026-12-28T14:09+01:00",
+      "time_pl": "14:09",
+      "title_pl": "Trump: Kubańczycy przekazali przez Rubio, że pragną pokoju",
+      "summary_pl": "Sygnały o potencjalnej gotowości do rozmów dyplomatycznych ograniczają niepewność.",
+      "category": "WAŻNE",
+      "impact": 4,
+      "direction": "WZROSTOWY",
+      "ai": "gemini",
+      "sentiment_pl": "KORZYSTNA"
+    },
+    {
       "id": "978c1b7bd4c49e41",
       "source": "Google News Nasdaq / marketscreener.com",
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNcXZ3YlpaLXlWVUl4anZkVkxvLUNEQ3p2Z2dJMUpMbnhPMThCaXNrSTlNa2I1aHdpeUZVU05XeEtMbS11bF9FYWFuUnpPUjFueDVaYzdKYWpQTGNfNE1XMndFUlN6MDRKeXVXNU1tcVRDSjBGWTk5LWpuMFhZT2dYNXFDaDZucWtERTR2MTVRSldOck93MGNFcFZudlc2N3B4aWxXNEx4NUVkRDVfQTJPVHFBRTIxb1ZlNGpSOEo3My1pb3Y4UWZYYUMxTFE4d1dqb0NSbVZ5MA?oc=5",
@@ -346,25 +361,10 @@
       "ai": "fallback",
       "translated_by": "mt",
       "sentiment_pl": "NEUTRALNA"
-    },
-    {
-      "id": "2239e617062a7ad6",
-      "source": "FinancialJuice",
-      "url": "https://www.financialjuice.com/News/9909252/Trump-Cubans-told-Rubio-they-want-peace---Fox-News.aspx?xy=rss",
-      "title_original": "Trump: Cubans told Rubio they want peace - Fox News.",
-      "published_at": "2026-12-28T14:09+01:00",
-      "time_pl": "14:09",
-      "title_pl": "Trump: Kubańczycy przekazali przez Rubio, że pragną pokoju",
-      "summary_pl": "Sygnały o potencjalnej gotowości do rozmów dyplomatycznych ograniczają niepewność.",
-      "category": "WAŻNE",
-      "impact": 4,
-      "direction": "WZROSTOWY",
-      "ai": "gemini",
-      "sentiment_pl": "KORZYSTNA"
     }
   ],
   "analysis": {
-    "text_pl": "Notowania kontraktów NQ=F na interwale 15m poruszają się w strefie konsolidacji tuż powyżej EMA20 i EMA50 przy wskaźniku RSI na poziomie 52, co odzwierciedla krótkoterminową równowagę sił. Kluczowymi czynnikami wywołującymi dzisiejszą presję podażową na rynku są nagły atak militarny USA na Kubę oraz zaostrzenie restrykcji eksportowych na chipy do Chin.",
+    "text_pl": "Notowania kontraktów NQ=F na interwale 15m poruszają się w konsolidacji (EMA20 nad EMA50, RSI 52), co odzwierciedla niezdecydowanie inwestorów w obliczu świątecznego okresu. Nastroje studzą jednak doniesienia o amerykańskim uderzeniu na Kubę oraz nowe restrykcje eksportowe na chińskie chipy, wywołując presję spadkową na sektor technologiczny.",
     "source": "gemini"
   },
   "meta": {
@@ -386,7 +386,7 @@
       "Yahoo Finance AAPL: 18",
       "Yahoo Finance MSFT: 19",
       "Google News Nasdaq: 100",
-      "Google News Fed: 100",
+      "Google News Fed: BLAD HTTPError",
       "Google News Big Tech: 100",
       "Google News Geopolitics: 100",
       "Federal Reserve: 20"
@@ -394,9 +394,9 @@
     "push_sent": [],
     "generator": "us100-market-radar backend",
     "ai_state": {
-      "last_attempt_at": "2026-12-28T18:55:53+00:00",
+      "last_attempt_at": "2026-12-28T19:01:35+00:00",
       "last_ok": true,
-      "last_success_at": "2026-12-28T18:55:53+00:00"
+      "last_success_at": "2026-12-28T19:01:35+00:00"
     }
   }
 }
