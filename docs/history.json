@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-28T19:06:11+01:00",
-  "updated_label": "Historia zaktualizowana: 28.12.2026 19:06 (czas PL)",
+  "updated_at": "2026-12-28T19:11:06+01:00",
+  "updated_label": "Historia zaktualizowana: 28.12.2026 19:11 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-28T18:06:11+00:00",
+  "last_headline_ai_at": "2026-12-28T18:11:06+00:00",
   "items": [
     {
       "id": "b8c46e6d7f8e3954",
-      "title_pl": "Dyrektor generalna AMD Lisa Su sprzedała na początku tego miesiąca akcje o wartości 16 milionów dolarów. Akcje wciąż zyskują 120% w tym roku pomimo 7-procentowego spadku w ujęciu tygodniowym",
+      "title_pl": "Dyrektor generalna AMD, Lisa Su, sprzedała na początku tego miesiąca akcje o wartości 16 milionów dolarów. W tym roku akcje nadal rosną o 120%, pomimo spadku o 7% w ciągu tygodnia",
       "title_original": "AMD CEO Lisa Su Sold $16 Million of Stock Earlier This Month. Shares Are Still Up 120% This Year Despite a 7% Weekly Slide",
       "summary_pl": "Istotna wiadomość rynkowa (Yahoo Finance NVDA) – warto obserwować reakcję US100.",
       "category": "RYNEK",
@@ -3492,13 +3492,13 @@
     {
       "date": "2026-12-28",
       "date_pl": "poniedziałek, 28.12.2026",
-      "headline_pl": "Spadek amerykańskich akcji w reakcji na atak USA na Kubę oraz ograniczenia w handlu chipami AI",
+      "headline_pl": "Spadki na Wall Street i giełdach w Azji po ataku USA na Kubę oraz restrykcjach dotyczących chipów",
       "headline_source": "gemini",
-      "items_sig": "d83f964f0fae",
+      "items_sig": "018331d0861d",
       "items": [
         {
           "id": "b8c46e6d7f8e3954",
-          "title_pl": "Dyrektor generalna AMD Lisa Su sprzedała na początku tego miesiąca akcje o wartości 16 milionów dolarów. Akcje wciąż zyskują 120% w tym roku pomimo 7-procentowego spadku w ujęciu tygodniowym",
+          "title_pl": "Dyrektor generalna AMD, Lisa Su, sprzedała na początku tego miesiąca akcje o wartości 16 milionów dolarów. W tym roku akcje nadal rosną o 120%, pomimo spadku o 7% w ciągu tygodnia",
           "title_original": "AMD CEO Lisa Su Sold $16 Million of Stock Earlier This Month. Shares Are Still Up 120% This Year Despite a 7% Weekly Slide",
           "summary_pl": "Istotna wiadomość rynkowa (Yahoo Finance NVDA) – warto obserwować reakcję US100.",
           "category": "RYNEK",
