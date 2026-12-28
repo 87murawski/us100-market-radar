@@ -1,21 +1,21 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-28T17:46:20+01:00",
-  "updated_time_pl": "17:46",
-  "updated_label": "Aktualizacja: 17:46 (czas PL)",
+  "updated_at": "2026-12-28T17:51:05+01:00",
+  "updated_time_pl": "17:51",
+  "updated_label": "Aktualizacja: 17:51 (czas PL)",
   "market": {
     "symbol": "^NDX",
     "label": "US100 (^NDX · na żywo · nie XTB)",
-    "price": 27779.06,
-    "price_pl": "27 779,1",
+    "price": 27803.83,
+    "price_pl": "27 803,8",
     "prev_close": 28003.51,
-    "change_pct": -0.802,
-    "change_pl": "-0,80% · dzisiaj",
+    "change_pct": -0.713,
+    "change_pl": "-0,71% · dzisiaj",
     "market_open": true,
     "data_stale": false,
     "status": "NA ŻYWO",
-    "last_trade_pl": "28.12.2026 17:46",
-    "last_trade_ts": 1798476378,
+    "last_trade_pl": "28.12.2026 17:51",
+    "last_trade_ts": 1798476663,
     "day_high": 27859.717,
     "day_low": 27651.709,
     "data_ok": true,
@@ -23,31 +23,46 @@
   },
   "trend": {
     "status": "SPADKOWY",
-    "basis": "Trend na żywo: ^NDX 17:46",
-    "detail": "Cena < EMA20 · RSI 44 (tło: EMA20 > EMA50)",
-    "ema5": 27775.48,
-    "ema20": 27838.6,
-    "ema50": 27818.44,
-    "rsi14": 43.5,
-    "atr14": 55.95,
-    "ema_gap_atr": 0.36,
-    "ema20_slope_1h": -31.88,
-    "close_15m": 27779.06,
-    "strength": 53,
+    "basis": "Trend na żywo: ^NDX 17:51",
+    "detail": "Cena < EMA20 · RSI 46 (tło: EMA20 > EMA50)",
+    "ema5": 27790.3,
+    "ema20": 27843.51,
+    "ema50": 27820.52,
+    "rsi14": 45.7,
+    "atr14": 57.87,
+    "ema_gap_atr": 0.397,
+    "ema20_slope_1h": -26.97,
+    "close_15m": 27803.83,
+    "strength": 56,
     "interval": "15m",
     "source": "^NDX",
-    "source_time_pl": "17:46",
-    "source_change_pct": -0.802,
+    "source_time_pl": "17:51",
+    "source_change_pct": -0.713,
     "move_now": {
-      "status": "KONSOLIDACJA",
+      "status": "WZROSTOWY",
       "label": "teraz",
       "basis": "1m · ostatnie 25 min",
-      "bar_ts": 1798476379,
-      "range_high": 675.56,
-      "range_low": 674.1
+      "bar_ts": 1798476655,
+      "range_high": 676.1,
+      "range_low": 674.13
     }
   },
   "news": [
+    {
+      "id": "b725e29a06456f27",
+      "source": "Google News Nasdaq / The Detroit News",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPc2ZCMDl4UTJLUlRKVlJkMGJPMDM3VWx6eXQzMlRBQmFZSGx5SFpfNnhOQVNRUHB0TDBmNnRrZTRYY19aQmR4RklMajdXMnQtQk9BLXAyS0pqYjBRTThtUlpZRjJJLTlnRDRzSFVtV1NyUXlDS3pxbUZmS2t6aE5PSWdGeFFHRWhUTkFBZEItOUdaTkxuanZaVlEtdlJ3MlYzOEFvazlCck9makg2XzZBUFBZN3pCQUVSbHAyS3F0bzJGemhQMURNMXNpQlAydEVz?oc=5",
+      "title_original": "Wall Street drops on China bill jitters, Cuba strikes; chipmakers fall",
+      "published_at": "2026-12-28T16:44+01:00",
+      "time_pl": "16:44",
+      "title_pl": "Wall Street traci przez obawy o Chiny, Kubę i spółki chipowe",
+      "summary_pl": "Sektor technologiczny i półprzewodniki mocno tracą na wartości w obliczu nowych ryzyk.",
+      "category": "WAŻNE",
+      "impact": 4,
+      "direction": "SPADKOWY",
+      "ai": "gemini",
+      "sentiment_pl": "NIEKORZYSTNA"
+    },
     {
       "id": "8b2b8ae41b254fd3",
       "source": "Yahoo Finance NVDA",
@@ -62,21 +77,6 @@
       "direction": "NEUTRALNY",
       "ai": "gemini",
       "sentiment_pl": "NEUTRALNA"
-    },
-    {
-      "id": "86a645bcee801c69",
-      "source": "Google News Big Tech / Livemint",
-      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPRnlEQTQwRHo4Z1JfOVA5UTgyN1JCZ0VFX0wwN1dLcDBGSkZRR3VoZ1kxVGl2LXVNN2s4eEw1aWN0NC12Q2QtWlB1eC1lSkUxa0ZlZE1RSmRsdG4tWHVpVGlzN2tyakFrZXlrSGh2cm5TdS1oRGVLSl80WE5IX2JRekZ1Q2szdnJoRjdEQThVUi1iWGNTaHVCRDBDaGFWMEotUGowbzZrQl8tVWl4U0NQWFRZXzBIZ0JiUmpqWVdvS1VQR3R6MWU2d2FPUW9GbXFyaXFmV2ZsTVNSc21KOU43SVVnREV4eHZ6S1hLMmtLWVBwTHQzNlhJWGhZQzZDcVJpTmQ1Rzg4YznSAY4CQVVfeXFMT3JnU01ERDRIVjE5VkRBQ1VZd0RMMGlHTzdmdHc1RWl1RF9QNV9sMjBPYWxrU3Y2RklLNGVBY2tGdnVXQjdDdG9TYWR3MHB3MmFWcC1BLW82b3QxbHA5Zl9ZbzUyNmhSclZSZU9xNVh0VWtMZDBpbkczRnVkbGc2TkxmbEExNjdyd3d3TDVTS1BIS1VYOG9pY3p5RzQ4Smx3SzRvaUlNRDRNVDA0dHRRcTJkT3lHejBuc0U2SEF5aUxXMG5oRmNCZnFhbk1IUVFXb3RwdTY2cW83MWNqS3BIQmpEWXhqWS1kRVQ0bGlyTmZwU3hSdDZXMU5DSjc1ZVpPSWpTNDFnWjhzODBvV1VB?oc=5",
-      "title_original": "US Markets Today: Nvidia, Intel, Broadcom shares fall up to 4% on chip concerns, Cuba strikes rattle Wall Street",
-      "published_at": "2026-12-28T13:39+01:00",
-      "time_pl": "13:39",
-      "title_pl": "Nvidia, Intel i Broadcom spadają przez obawy o chipy",
-      "summary_pl": "Osłabienie liderów technologicznych obciąża cały indeks US100.",
-      "category": "WAŻNE",
-      "impact": 4,
-      "direction": "SPADKOWY",
-      "ai": "gemini",
-      "sentiment_pl": "NIEKORZYSTNA"
     },
     {
       "id": "c22940149a6e151d",
@@ -237,6 +237,21 @@
       "sentiment_pl": "NIEKORZYSTNA"
     },
     {
+      "id": "8f3a92a2a58a13f8",
+      "source": "FinancialJuice",
+      "url": "https://www.financialjuice.com/News/9909436/Dallas-Fed-Mfg-Bus-Index-Actual--19-Forecast-5-Previous-680.aspx?xy=rss",
+      "title_original": "Dallas Fed Mfg. Bus. Index Actual -1.9 (Forecast 5, Previous 6.80)",
+      "published_at": "2026-12-28T16:31+01:00",
+      "time_pl": "16:31",
+      "title_pl": "Indeks przemysłowy Dallas Fed spada do -1.9",
+      "summary_pl": "Gorsze od oczekiwań dane makroekonomiczne osłabiają sentyment inwestorów.",
+      "category": "MAKRO",
+      "impact": 3,
+      "direction": "NEUTRALNY",
+      "ai": "gemini",
+      "sentiment_pl": "NEUTRALNA"
+    },
+    {
       "id": "afa9744421e96bfa",
       "source": "FinancialJuice",
       "url": "https://www.financialjuice.com/News/9909477/Fed-bids-for-2-year-notes-total-68-bln-Fed-bids-for-6-Month-bills-total-77-bln.aspx?xy=rss",
@@ -347,25 +362,10 @@
       "ai": "fallback",
       "translated_by": "mt",
       "sentiment_pl": "KORZYSTNA"
-    },
-    {
-      "id": "8f3a92a2a58a13f8",
-      "source": "FinancialJuice",
-      "url": "https://www.financialjuice.com/News/9909436/Dallas-Fed-Mfg-Bus-Index-Actual--19-Forecast-5-Previous-680.aspx?xy=rss",
-      "title_original": "Dallas Fed Mfg. Bus. Index Actual -1.9 (Forecast 5, Previous 6.80)",
-      "published_at": "2026-12-28T16:31+01:00",
-      "time_pl": "16:31",
-      "title_pl": "Indeks aktywności biznesowej Dallas Fed spada do -1.9",
-      "summary_pl": "Słabsze dane makroekonomiczne znoszą optymizm inwestorów.",
-      "category": "MAKRO",
-      "impact": 3,
-      "direction": "NEUTRALNY",
-      "ai": "gemini",
-      "sentiment_pl": "NEUTRALNA"
     }
   ],
   "analysis": {
-    "text_pl": "Notowania kontraktów na US100 utrzymują się w trendzie spadkowym, a cena poniżej EMA20 przy RSI na poziomie 44 wskazuje na przewagę podaży. Presję na rynek wywierają obawy wokół nowych ograniczeń eksportu chipów do Chin oraz eskalacja napięć geopolitycznych po amerykańskim ataku na Kubę.",
+    "text_pl": "Notowania kontraktów na Nasdaq 100 (NQ=F) utrzymują się w trendzie spadkowym poniżej EMA20 przy RSI na poziomie 46, co odzwierciedla przewagę niedźwiedzi. Presję na rynek wywierają przede wszystkim nagły atak USA na Kubę oraz obawy wokół nowych ograniczeń eksportowych chipów do Chin.",
     "source": "gemini"
   },
   "meta": {
@@ -388,16 +388,16 @@
       "Yahoo Finance MSFT: 19",
       "Google News Nasdaq: 100",
       "Google News Fed: 100",
-      "Google News Big Tech: 100",
+      "Google News Big Tech: BLAD HTTPError",
       "Google News Geopolitics: 100",
       "Federal Reserve: 20"
     ],
     "push_sent": [],
     "generator": "us100-market-radar backend",
     "ai_state": {
-      "last_attempt_at": "2026-12-28T16:46:20+00:00",
+      "last_attempt_at": "2026-12-28T16:51:05+00:00",
       "last_ok": true,
-      "last_success_at": "2026-12-28T16:46:20+00:00"
+      "last_success_at": "2026-12-28T16:51:05+00:00"
     }
   }
 }

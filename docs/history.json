@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-28T17:46:20+01:00",
-  "updated_label": "Historia zaktualizowana: 28.12.2026 17:46 (czas PL)",
+  "updated_at": "2026-12-28T17:51:05+01:00",
+  "updated_label": "Historia zaktualizowana: 28.12.2026 17:51 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-28T16:46:20+00:00",
+  "last_headline_ai_at": "2026-12-28T16:51:05+00:00",
   "items": [
     {
       "id": "afa9744421e96bfa",
@@ -22,9 +22,9 @@
     },
     {
       "id": "b725e29a06456f27",
-      "title_pl": "Wall Street spada z powodu obaw związanych z ustawą dotyczącą Chin i ataków na Kubie; spadają akcje producentów układów scalonych",
+      "title_pl": "Wall Street traci przez obawy o Chiny, Kubę i spółki chipowe",
       "title_original": "Wall Street drops on China bill jitters, Cuba strikes; chipmakers fall",
-      "summary_pl": "Wiadomość rynkowa (Google News Nasdaq / The Detroit News) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "summary_pl": "Sektor technologiczny i półprzewodniki mocno tracą na wartości w obliczu nowych ryzyk.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "SPADKOWY",
@@ -33,7 +33,7 @@
       "datetime_pl": "28.12.2026 16:44",
       "source": "Google News Nasdaq / The Detroit News",
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPc2ZCMDl4UTJLUlRKVlJkMGJPMDM3VWx6eXQzMlRBQmFZSGx5SFpfNnhOQVNRUHB0TDBmNnRrZTRYY19aQmR4RklMajdXMnQtQk9BLXAyS0pqYjBRTThtUlpZRjJJLTlnRDRzSFVtV1NyUXlDS3pxbUZmS2t6aE5PSWdGeFFHRWhUTkFBZEItOUdaTkxuanZaVlEtdlJ3MlYzOEFvazlCck9makg2XzZBUFBZN3pCQUVSbHAyS3F0bzJGemhQMURNMXNpQlAydEVz?oc=5",
-      "ai": "fallback"
+      "ai": "gemini"
     },
     {
       "id": "ae31db794d936b9e",
@@ -52,9 +52,9 @@
     },
     {
       "id": "8f3a92a2a58a13f8",
-      "title_pl": "Indeks aktywności biznesowej Dallas Fed spada do -1.9",
+      "title_pl": "Indeks przemysłowy Dallas Fed spada do -1.9",
       "title_original": "Dallas Fed Mfg. Bus. Index Actual -1.9 (Forecast 5, Previous 6.80)",
-      "summary_pl": "Słabsze dane makroekonomiczne znoszą optymizm inwestorów.",
+      "summary_pl": "Gorsze od oczekiwań dane makroekonomiczne osłabiają sentyment inwestorów.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -3355,9 +3355,9 @@
     {
       "date": "2026-12-28",
       "date_pl": "poniedziałek, 28.12.2026",
-      "headline_pl": "Amerykańskie akcje i kontrakty spadają po ataku na Kubę oraz restrykcjach w handlu chipami z Chinami",
+      "headline_pl": "Spadki na giełdach w USA po ataku na Kubę i ograniczeniach eksportu chipów AI",
       "headline_source": "gemini",
-      "items_sig": "0a1add2240fc",
+      "items_sig": "31b3fb7cdee0",
       "items": [
         {
           "id": "afa9744421e96bfa",
@@ -3376,9 +3376,9 @@
         },
         {
           "id": "b725e29a06456f27",
-          "title_pl": "Wall Street spada z powodu obaw związanych z ustawą dotyczącą Chin i ataków na Kubie; spadają akcje producentów układów scalonych",
+          "title_pl": "Wall Street traci przez obawy o Chiny, Kubę i spółki chipowe",
           "title_original": "Wall Street drops on China bill jitters, Cuba strikes; chipmakers fall",
-          "summary_pl": "Wiadomość rynkowa (Google News Nasdaq / The Detroit News) dotycząca spółek lub nastrojów na giełdzie USA.",
+          "summary_pl": "Sektor technologiczny i półprzewodniki mocno tracą na wartości w obliczu nowych ryzyk.",
           "category": "WAŻNE",
           "impact": 4,
           "direction": "SPADKOWY",
@@ -3387,7 +3387,7 @@
           "datetime_pl": "28.12.2026 16:44",
           "source": "Google News Nasdaq / The Detroit News",
           "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPc2ZCMDl4UTJLUlRKVlJkMGJPMDM3VWx6eXQzMlRBQmFZSGx5SFpfNnhOQVNRUHB0TDBmNnRrZTRYY19aQmR4RklMajdXMnQtQk9BLXAyS0pqYjBRTThtUlpZRjJJLTlnRDRzSFVtV1NyUXlDS3pxbUZmS2t6aE5PSWdGeFFHRWhUTkFBZEItOUdaTkxuanZaVlEtdlJ3MlYzOEFvazlCck9makg2XzZBUFBZN3pCQUVSbHAyS3F0bzJGemhQMURNMXNpQlAydEVz?oc=5",
-          "ai": "fallback"
+          "ai": "gemini"
         },
         {
           "id": "ae31db794d936b9e",
@@ -3406,9 +3406,9 @@
         },
         {
           "id": "8f3a92a2a58a13f8",
-          "title_pl": "Indeks aktywności biznesowej Dallas Fed spada do -1.9",
+          "title_pl": "Indeks przemysłowy Dallas Fed spada do -1.9",
           "title_original": "Dallas Fed Mfg. Bus. Index Actual -1.9 (Forecast 5, Previous 6.80)",
-          "summary_pl": "Słabsze dane makroekonomiczne znoszą optymizm inwestorów.",
+          "summary_pl": "Gorsze od oczekiwań dane makroekonomiczne osłabiają sentyment inwestorów.",
           "category": "MAKRO",
           "impact": 3,
           "direction": "NEUTRALNY",
