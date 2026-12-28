@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-28T18:31:42+01:00",
-  "updated_label": "Historia zaktualizowana: 28.12.2026 18:31 (czas PL)",
+  "updated_at": "2026-12-28T18:36:11+01:00",
+  "updated_label": "Historia zaktualizowana: 28.12.2026 18:36 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-28T17:25:47+00:00",
+  "last_headline_ai_at": "2026-12-28T17:36:11+00:00",
   "items": [
     {
       "id": "9820656aff098c56",
-      "title_pl": "U.S. Stocks Fall amid Trump’s Strike on Cuba and New Chip Restrictions",
+      "title_pl": "Amerykańskie akcje spadają w obliczu ataku Trumpa na Kubę i nowych ograniczeń dotyczących chipów",
       "title_original": "U.S. Stocks Fall amid Trump’s Strike on Cuba and New Chip Restrictions",
       "summary_pl": "Wiadomość rynkowa (Google News Geopolitics / TipRanks) dotycząca spółek lub nastrojów na giełdzie USA.",
       "category": "WAŻNE",
@@ -18,7 +18,8 @@
       "datetime_pl": "28.12.2026 18:25",
       "source": "Google News Geopolitics / TipRanks",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNN1FWekpwUmppWGxwQWN6NXpLa0tkWnhlbkxJSGlLbTFTNTNUbmZZUmZVdHJ0ekRxZllGaTJZeEJ2T3lMUUx2UEdndzFBUXBJcGJSOFZvWXlEZ2FqU2FZckk3M0NzdHhYYVNKTjJNeFRFZ093ZXptMzhNTlAzQXRVdS1SWnpQM0lQY0UydHZ1NkM2bVNObHB4OVFWOWhCbkU?oc=5",
-      "ai": "fallback"
+      "ai": "fallback",
+      "translated_by": "gemini"
     },
     {
       "id": "2164a3760ca7ce41",
@@ -3445,13 +3446,13 @@
     {
       "date": "2026-12-28",
       "date_pl": "poniedziałek, 28.12.2026",
-      "headline_pl": "Kontrakty na giełdy w USA spadają po ataku na Kubę i restrykcjach chipowych; Lokalne akcje spadły o 2,4% w wyniku amerykańskich ceł",
-      "headline_source": "fallback",
-      "items_sig": "be81390119e6",
+      "headline_pl": "Spadki na Wall Street po ataku USA na Kubę i nowych ograniczeniach w handlu chipami z Chinami",
+      "headline_source": "gemini",
+      "items_sig": "70153b1afb6e",
       "items": [
         {
           "id": "9820656aff098c56",
-          "title_pl": "U.S. Stocks Fall amid Trump’s Strike on Cuba and New Chip Restrictions",
+          "title_pl": "Amerykańskie akcje spadają w obliczu ataku Trumpa na Kubę i nowych ograniczeń dotyczących chipów",
           "title_original": "U.S. Stocks Fall amid Trump’s Strike on Cuba and New Chip Restrictions",
           "summary_pl": "Wiadomość rynkowa (Google News Geopolitics / TipRanks) dotycząca spółek lub nastrojów na giełdzie USA.",
           "category": "WAŻNE",
@@ -3462,7 +3463,8 @@
           "datetime_pl": "28.12.2026 18:25",
           "source": "Google News Geopolitics / TipRanks",
           "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNN1FWekpwUmppWGxwQWN6NXpLa0tkWnhlbkxJSGlLbTFTNTNUbmZZUmZVdHJ0ekRxZllGaTJZeEJ2T3lMUUx2UEdndzFBUXBJcGJSOFZvWXlEZ2FqU2FZckk3M0NzdHhYYVNKTjJNeFRFZ093ZXptMzhNTlAzQXRVdS1SWnpQM0lQY0UydHZ1NkM2bVNObHB4OVFWOWhCbkU?oc=5",
-          "ai": "fallback"
+          "ai": "fallback",
+          "translated_by": "gemini"
         },
         {
           "id": "2164a3760ca7ce41",
