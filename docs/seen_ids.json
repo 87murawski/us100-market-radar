@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-28T13:21:11+00:00",
+  "updated_at": "2026-12-28T13:25:58+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -303,7 +303,8 @@
     "Crypto stocks slide premarket as Bitcoin drops on chip-curb jitters": "Spadek akcji kryptowalutowych przed sesją giełdową, gdy Bitcoin traci na wartości z powodu obaw związanych z ograniczeniem produkcji chipów",
     "Chip shares fall as strict new U.S. chip export curbs loom": "Spadek cen akcji producentów układów scalonych w związku z nadchodzącymi surowymi ograniczeniami eksportu układów scalonych z USA",
     "Stocks dip on chip worries; US attack on Cuba boosts dollar": "Spadek kursów akcji z powodu obaw związanych z półprzewodnikami; atak USA na Kubę wzmacnia dolara",
-    "Cuba Strike Pushes US Stock Futures Lower Before Opening": "Atak na Kubie powoduje spadek kontraktów terminowych na akcje w USA przed otwarciem sesji"
+    "Cuba Strike Pushes US Stock Futures Lower Before Opening": "Atak na Kubie powoduje spadek kontraktów terminowych na akcje w USA przed otwarciem sesji",
+    "Chip Stocks Broadly Weaker in US Premarket; Arm Leads Declines Down 3.9%, Nvidia Falls 2.8%": "Akcje producentów chipów ogólnie słabsze na amerykańskim rynku przedsesyjnym; Arm na czele spadków – spadek o 3,9%, Nvidia traci 2,8%"
   },
   "notified_events": [
     {
