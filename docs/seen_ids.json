@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-28T16:16:09+00:00",
+  "updated_at": "2026-12-28T16:21:02+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -197,7 +197,8 @@
     "3f0e496915a90ac7": "2026-12-28T15:01:49+00:00",
     "8f3a92a2a58a13f8": "2026-12-28T15:31:36+00:00",
     "ae31db794d936b9e": "2026-12-28T15:41:08+00:00",
-    "b725e29a06456f27": "2026-12-28T16:01:43+00:00"
+    "b725e29a06456f27": "2026-12-28T16:01:43+00:00",
+    "afa9744421e96bfa": "2026-12-28T16:21:02+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -356,7 +357,8 @@
     "Space Sector's Brutal Second Half Erases Pre-IPO Gains, But Wall Street Sees Recovery Ahead For Rocket Lab (NASDAQ: RKLB) and Intuitive Machines (NASDAQ: LUNR)": "Brutalna druga połowa sektora kosmicznego wymazuje zyski sprzed IPO, ale na Wall Street widać poprawę w przypadku Rocket Lab (NASDAQ: RKLB) i Intuitive Machines (NASDAQ: LUNR)",
     "Dallas Fed Mfg. Bus. Index Actual -1.9 (Forecast 5, Previous 6.80)": "Autobus Dallas Fed Mfg. Indeks Aktualny -1,9 (prognoza 5, poprzednia 6,80)",
     "Trump ends news conference on Cuba": "Trump kończy konferencję prasową na temat Kuby",
-    "Wall Street drops on China bill jitters, Cuba strikes; chipmakers fall": "Wall Street spada z powodu obaw związanych z ustawą dotyczącą Chin i ataków na Kubie; spadają akcje producentów układów scalonych"
+    "Wall Street drops on China bill jitters, Cuba strikes; chipmakers fall": "Wall Street spada z powodu obaw związanych z ustawą dotyczącą Chin i ataków na Kubie; spadają akcje producentów układów scalonych",
+    "Fed bids for 2-year notes total $6.8 bln. Fed bids for 6-Month bills total $7.7 bln": "Oferty Fed na 2-letnie bony skarbowe wynoszą łącznie 6,8 mld USD. Oferty Fed na 6-miesięczne bony skarbowe wynoszą łącznie 7,7 mld USD"
   },
   "notified_events": [
     {

@@ -1,10 +1,25 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-28T17:16:09+01:00",
-  "updated_label": "Historia zaktualizowana: 28.12.2026 17:16 (czas PL)",
+  "updated_at": "2026-12-28T17:21:02+01:00",
+  "updated_label": "Historia zaktualizowana: 28.12.2026 17:21 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-28T16:16:09+00:00",
+  "last_headline_ai_at": "2026-12-28T16:21:02+00:00",
   "items": [
+    {
+      "id": "afa9744421e96bfa",
+      "title_pl": "Oferty Fed na 2-letnie bony skarbowe wynoszą łącznie 6,8 mld USD. Oferty Fed na 6-miesięczne bony skarbowe wynoszą łącznie 7,7 mld USD",
+      "title_original": "Fed bids for 2-year notes total $6.8 bln. Fed bids for 6-Month bills total $7.7 bln",
+      "summary_pl": "Informacja makroekonomiczna (FinancialJuice), która może wpłynąć na nastroje na Nasdaq 100.",
+      "category": "MAKRO",
+      "impact": 3,
+      "direction": "NEUTRALNY",
+      "sentiment_pl": "NEUTRALNA",
+      "published_at": "2026-12-28T17:16+01:00",
+      "datetime_pl": "28.12.2026 17:16",
+      "source": "FinancialJuice",
+      "url": "https://www.financialjuice.com/News/9909477/Fed-bids-for-2-year-notes-total-68-bln-Fed-bids-for-6-Month-bills-total-77-bln.aspx?xy=rss",
+      "ai": "fallback"
+    },
     {
       "id": "b725e29a06456f27",
       "title_pl": "Wall Street spada z powodu obaw związanych z ustawą dotyczącą Chin i ataków na Kubie; spadają akcje producentów układów scalonych",
@@ -3325,10 +3340,25 @@
     {
       "date": "2026-12-28",
       "date_pl": "poniedziałek, 28.12.2026",
-      "headline_pl": "Spadek amerykańskich giełd i wzrost dolara po ataku na Kubę oraz ograniczeniach eksportu chipów",
+      "headline_pl": "Spadki na giełdach w USA po ataku na Kubę i ograniczeniach eksportu chipów",
       "headline_source": "gemini",
-      "items_sig": "e7f66e0c91db",
+      "items_sig": "c7910a8f5776",
       "items": [
+        {
+          "id": "afa9744421e96bfa",
+          "title_pl": "Oferty Fed na 2-letnie bony skarbowe wynoszą łącznie 6,8 mld USD. Oferty Fed na 6-miesięczne bony skarbowe wynoszą łącznie 7,7 mld USD",
+          "title_original": "Fed bids for 2-year notes total $6.8 bln. Fed bids for 6-Month bills total $7.7 bln",
+          "summary_pl": "Informacja makroekonomiczna (FinancialJuice), która może wpłynąć na nastroje na Nasdaq 100.",
+          "category": "MAKRO",
+          "impact": 3,
+          "direction": "NEUTRALNY",
+          "sentiment_pl": "NEUTRALNA",
+          "published_at": "2026-12-28T17:16+01:00",
+          "datetime_pl": "28.12.2026 17:16",
+          "source": "FinancialJuice",
+          "url": "https://www.financialjuice.com/News/9909477/Fed-bids-for-2-year-notes-total-68-bln-Fed-bids-for-6-Month-bills-total-77-bln.aspx?xy=rss",
+          "ai": "fallback"
+        },
         {
           "id": "b725e29a06456f27",
           "title_pl": "Wall Street spada z powodu obaw związanych z ustawą dotyczącą Chin i ataków na Kubie; spadają akcje producentów układów scalonych",
