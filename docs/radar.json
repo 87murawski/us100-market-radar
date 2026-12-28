@@ -1,21 +1,21 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-28T15:21:09+01:00",
-  "updated_time_pl": "15:21",
-  "updated_label": "Aktualizacja: 15:21 (czas PL)",
+  "updated_at": "2026-12-28T15:25:54+01:00",
+  "updated_time_pl": "15:25",
+  "updated_label": "Aktualizacja: 15:25 (czas PL)",
   "market": {
     "symbol": "NQ=F",
     "label": "US100 (NQ=F · nie XTB)",
-    "price": 28098.0,
-    "price_pl": "28 098,0",
+    "price": 28109.0,
+    "price_pl": "28 109,0",
     "prev_close": 28272.5,
-    "change_pct": -0.617,
-    "change_pl": "-0,62% · dzisiaj",
+    "change_pct": -0.578,
+    "change_pl": "-0,58% · dzisiaj",
     "market_open": true,
     "data_stale": false,
     "status": "NA ŻYWO",
-    "last_trade_pl": "28.12.2026 15:11",
-    "last_trade_ts": 1798467069,
+    "last_trade_pl": "28.12.2026 15:15",
+    "last_trade_ts": 1798467354,
     "day_high": 28283.0,
     "day_low": 27861.0,
     "data_ok": true,
@@ -24,27 +24,42 @@
   "trend": {
     "status": "WZROSTOWY",
     "basis": "15m · EMA5/20/50 + RSI",
-    "detail": "Cena > EMA20 · RSI 66 (tło: EMA20 < EMA50)",
-    "ema5": 28063.83,
-    "ema20": 28018.95,
-    "ema50": 28035.02,
-    "rsi14": 66.4,
-    "atr14": 41.25,
-    "ema_gap_atr": -0.39,
-    "ema20_slope_1h": 26.77,
-    "close_15m": 28098.0,
-    "strength": 57,
+    "detail": "Cena > EMA20 · RSI 68 (tło: EMA20 < EMA50)",
+    "ema5": 28081.0,
+    "ema20": 28028.34,
+    "ema50": 28038.28,
+    "rsi14": 67.8,
+    "atr14": 39.63,
+    "ema_gap_atr": -0.251,
+    "ema20_slope_1h": 32.47,
+    "close_15m": 28109.0,
+    "strength": 62,
     "interval": "15m",
     "move_now": {
       "status": "WZROSTOWY",
       "label": "teraz",
       "basis": "5m · ostatnie 90 min",
-      "bar_ts": 1798466700,
-      "range_high": 28103.0,
+      "bar_ts": 1798467000,
+      "range_high": 28109.0,
       "range_low": 27954.5
     }
   },
   "news": [
+    {
+      "id": "bf31db4e283035d5",
+      "source": "Google News Geopolitics / The National",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPaXVval9wVGZmNll0Qy1Ib2RZOUxlbm1qcDVVYUpjWTczUUE5ZjFVbzQ0dHVveVB5ZGlONlAzeWNuMkRHX3JacHk0MmtmdHZQN2R2MEdyMy1IRjZlVVdIaEhoY0haVy1kcTl3V3lLdnR5LTFFSHpUWU1lWkhaMXFOTGhMNDIwTFpoX3AyMXlUQmtrWUVHaGlHZnppd2pkVE9qYmh4M2JfLTc4ekp0RUUwU1lMRnlRYjdFZEhnX0IxZmRVX0VzOXRXU2lPeVVrcXFVU3dFdTN3?oc=5",
+      "title_original": "Dollar gains and stocks falter as US strike on Cuba rattles investor sentiment",
+      "published_at": "2026-12-28T13:11+01:00",
+      "time_pl": "13:11",
+      "title_pl": "Dolar zyskuje, a akcje spadają po amerykańskim ataku na Kubę",
+      "summary_pl": "Nagłe pogorszenie nastrojów inwestycyjnych wspiera bezpieczne aktywa kosztem rynków akcji.",
+      "category": "WAŻNE",
+      "impact": 4,
+      "direction": "SPADKOWY",
+      "ai": "gemini",
+      "sentiment_pl": "NIEKORZYSTNA"
+    },
     {
       "id": "ed5e0bcd464c89c7",
       "source": "Yahoo Finance NDX",
@@ -74,21 +89,6 @@
       "direction": "SPADKOWY",
       "ai": "fallback",
       "translated_by": "mt",
-      "sentiment_pl": "NIEKORZYSTNA"
-    },
-    {
-      "id": "2d3a619a3853fa5d",
-      "source": "Google News Nasdaq / NewsBreak: Local News & Alerts",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOLWRibXlhT3ZGWE9CTDh1OVdLLTVYbjh5MzByLVJhMk9wckg3ZjhOdWZKWkZieHZsTW8zM0FJWmpOeHQtcm4zazJEWnlfQzBlVXFkd3ZjS0t5YWxjMmFGWXE3dDY1ak9xU1dhVFVzekJ6dGhZUG12X3J6S3VGaTR2NlA1VU9rU25pWi00QlJZTVp3RW1uZTNLTmpocHBCTndtcUVfdTBZUXZvbDNuQVRzZjRaWFprMFk1RktXLXRiSlJocGl3MmtscWF0U1pNUVJmVTNr?oc=5",
-      "title_original": "Nasdaq 100 Futures Drop Nearly 1.5% After US Launches Military Strike on Cuba",
-      "published_at": "2026-12-28T10:28+01:00",
-      "time_pl": "10:28",
-      "title_pl": "Kontrakty na Nasdaq 100 spadają o prawie 1,5% po ataku na Kubę",
-      "summary_pl": "Kontrakty terminowe mocno reagują spadkami na nieoczekiwane wydarzenia polityczne.",
-      "category": "WAŻNE",
-      "impact": 4,
-      "direction": "SPADKOWY",
-      "ai": "gemini",
       "sentiment_pl": "NIEKORZYSTNA"
     },
     {
@@ -217,6 +217,22 @@
       "sentiment_pl": "NIEKORZYSTNA"
     },
     {
+      "id": "0bfac38a17ac8e7b",
+      "source": "FinancialJuice",
+      "url": "https://www.financialjuice.com/News/9909341/Trump-Hosts-a-Press-Conference-on-Cuba---WATCH-LIVE.aspx?xy=rss",
+      "title_original": "Trump Hosts a Press Conference on Cuba - WATCH LIVE",
+      "published_at": "2026-12-28T15:24+01:00",
+      "time_pl": "15:24",
+      "title_pl": "Trump organizuje konferencję prasową na temat Kuby – OBEJRZYJ NA ŻYWO",
+      "summary_pl": "Wiadomość rynkowa (FinancialJuice) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "category": "RYNEK",
+      "impact": 3,
+      "direction": "NEUTRALNY",
+      "ai": "fallback",
+      "translated_by": "mt",
+      "sentiment_pl": "NEUTRALNA"
+    },
+    {
       "id": "e28bfdfc7f852a6b",
       "source": "FinancialJuice",
       "url": "https://www.financialjuice.com/News/9909321/Trump-Some-Congress-leaders-were-contacted-before-strikes---NBC.aspx?xy=rss",
@@ -242,22 +258,6 @@
       "title_pl": "Efektywna stopa funduszy Fed 4,14% 24 grudnia w porównaniu z 4,14% 23 grudnia",
       "summary_pl": "Informacja makroekonomiczna (FinancialJuice), która może wpłynąć na nastroje na Nasdaq 100.",
       "category": "MAKRO",
-      "impact": 3,
-      "direction": "NEUTRALNY",
-      "ai": "fallback",
-      "translated_by": "mt",
-      "sentiment_pl": "NEUTRALNA"
-    },
-    {
-      "id": "ffa260f29abe9377",
-      "source": "FinancialJuice",
-      "url": "https://www.financialjuice.com/News/9909274/Trump-Press-conference-at-Mar-A-Lago-on-Cuba-at-0930-ET.aspx?xy=rss",
-      "title_original": "Trump: Press conference at Mar-A-Lago, on Cuba, at 09:30 ET",
-      "published_at": "2026-12-28T14:29+01:00",
-      "time_pl": "14:29",
-      "title_pl": "Trump: konferencja prasowa w Mar-A-Lago w sprawie Kuby o godz. 09:30 ET",
-      "summary_pl": "Wiadomość rynkowa (FinancialJuice) dotycząca spółek lub nastrojów na giełdzie USA.",
-      "category": "RYNEK",
       "impact": 3,
       "direction": "NEUTRALNY",
       "ai": "fallback",
@@ -314,7 +314,7 @@
     }
   ],
   "analysis": {
-    "text_pl": "Wykres kontraktów NQ=F na interwale 15m pokazuje układ z ceną powyżej EMA20 przy RSI na poziomie 66, choć tło średnich EMA pozostaje spadkowe. Presję na indeks wywierają przede wszystkim nagły atak wojskowy USA na Kubę oraz wdrożenie restrykcji eksportowych na chipy do Chin.",
+    "text_pl": "Notowania kontraktów na Nasdaq 100 (NQ=F) utrzymują się powyżej EMA20 przy RSI na poziomie 68, co wskazuje na trwającą próbę obrony krótkoterminowej tendencji wzrostowej mimo wyraźnej presji podażowej. Głównymi czynnikami napędzającymi rynkową zmienność w ostatnich godzinach są niespodziewany atak militarny USA na Kubę oraz wejście w życie restrykcji eksportowych na chipy do Chin.",
     "source": "gemini"
   },
   "meta": {
@@ -344,9 +344,9 @@
     "push_sent": [],
     "generator": "us100-market-radar backend",
     "ai_state": {
-      "last_attempt_at": "2026-12-28T14:21:09+00:00",
+      "last_attempt_at": "2026-12-28T14:25:54+00:00",
       "last_ok": true,
-      "last_success_at": "2026-12-28T14:21:09+00:00"
+      "last_success_at": "2026-12-28T14:25:54+00:00"
     }
   }
 }
