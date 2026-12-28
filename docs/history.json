@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-28T19:46:05+01:00",
-  "updated_label": "Historia zaktualizowana: 28.12.2026 19:46 (czas PL)",
+  "updated_at": "2026-12-28T19:51:08+01:00",
+  "updated_label": "Historia zaktualizowana: 28.12.2026 19:51 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-28T18:46:05+00:00",
+  "last_headline_ai_at": "2026-12-28T18:51:08+00:00",
   "items": [
     {
       "id": "ddaa9711b21f1cb7",
@@ -96,6 +96,21 @@
       "datetime_pl": "28.12.2026 18:00",
       "source": "Investing.com Economy",
       "url": "https://www.investing.com/news/economy-news/us-stock-futures-fall-as-cuba-strikes-looming-chip-curbs-sap-risk-appetite-5104335",
+      "ai": "fallback"
+    },
+    {
+      "id": "eb9c315c119e5457",
+      "title_pl": "Amerykańskie akcje spółek technologicznych i chińskie akcje spółek koncepcyjnych spadają w parze; Nvidia traci ponad 2%, Bilibili ponad 6%",
+      "title_original": "US Tech Stocks and China Concept Stocks Fall in Tandem; Nvidia Drops Over 2%, Bilibili Plunges More Than 6%",
+      "summary_pl": "Istotna wiadomość rynkowa (Google News Big Tech / BigGo Finance) – warto obserwować reakcję US100.",
+      "category": "WAŻNE",
+      "impact": 4,
+      "direction": "SPADKOWY",
+      "sentiment_pl": "NIEKORZYSTNA",
+      "published_at": "2026-12-28T17:55+01:00",
+      "datetime_pl": "28.12.2026 17:55",
+      "source": "Google News Big Tech / BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1NZ0J5NHhoZnAzV21ucEpvN1liTXJqeUN1MGR2QUxwOFRqLU1KY1NQSG4xLUU1QlpWYVllU0RZb1o1Sm1jUkl6WGlZYmN1WU1HdEJYT1FIbjROV3Z1Q3F4UlRZTURGbVdlQlM1OTllM0QzMXpfMmc?oc=5",
       "ai": "fallback"
     },
     {
@@ -413,6 +428,21 @@
       "source": "Google News Geopolitics / Limapagi",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA2SWRzcDJPNDB4czFlYXIzWGVkUDFrTXhoVFZadG9NdmZ1cTkwNGl6aXBRWEZXYTgxQW5NSGwtM3NUV3hHU0kzenlJbW5UallSZGZHbFZ6enJNbW1ySlpYMXJmZDl3dWcw?oc=5",
       "ai": "fallback"
+    },
+    {
+      "id": "0a3921a2bfc8ef75",
+      "title_pl": "Atak USA na Kubę wywołuje spadek kontraktów terminowych",
+      "title_original": "Dow Jones Futures Fall As Trump Launches 'Precision Strike' Vs. Cuba; Amazon, SpaceX, Visa Near Buy Points",
+      "summary_pl": "Precyzyjny atak USA na Kubę drastycznie obniżył nastroje i wywołał presję spadkową na indeksy.",
+      "category": "WAŻNE",
+      "impact": 4,
+      "direction": "SPADKOWY",
+      "sentiment_pl": "NIEKORZYSTNA",
+      "published_at": "2026-12-28T14:11+01:00",
+      "datetime_pl": "28.12.2026 14:11",
+      "source": "Google News Geopolitics / Investor's Business Daily",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONFFNQmhlTkw4ODJmaGU2aEs4ekd4Rk5lTnVWX2xRU3F2ZENHeHNZa21TeTE0Q01ydnBNTkFhaElYQXlSQnEyeDBCU0VialBxa3ZXUlhTQ1VDVTR0c1hQSWE4OHRTbUdnN2k5SUVtLWlQazE5a29rR2RBLURjOFhUZXNTalRTNXZXUVcxVWZ5TTlHU1BoTWwtRzlzelBNYzJ1YkU1TDZHUDZWcElsMk5rNGg4d284cDl0T3l5NVltdkhfMDZnUmc?oc=5",
+      "ai": "gemini"
     },
     {
       "id": "67dea11c257e1ebb",
@@ -3523,9 +3553,9 @@
     {
       "date": "2026-12-28",
       "date_pl": "poniedziałek, 28.12.2026",
-      "headline_pl": "Spadki na rynkach po ataku USA na Kubę i nowych ograniczeniach eksportu chipów",
+      "headline_pl": "Spadek amerykańskich akcji i spółek technologicznych po ataku na Kubę oraz nowych ograniczeniach chipowych",
       "headline_source": "gemini",
-      "items_sig": "a1537f86c022",
+      "items_sig": "c6468b7a0b19",
       "items": [
         {
           "id": "ddaa9711b21f1cb7",
@@ -3618,6 +3648,21 @@
           "datetime_pl": "28.12.2026 18:00",
           "source": "Investing.com Economy",
           "url": "https://www.investing.com/news/economy-news/us-stock-futures-fall-as-cuba-strikes-looming-chip-curbs-sap-risk-appetite-5104335",
+          "ai": "fallback"
+        },
+        {
+          "id": "eb9c315c119e5457",
+          "title_pl": "Amerykańskie akcje spółek technologicznych i chińskie akcje spółek koncepcyjnych spadają w parze; Nvidia traci ponad 2%, Bilibili ponad 6%",
+          "title_original": "US Tech Stocks and China Concept Stocks Fall in Tandem; Nvidia Drops Over 2%, Bilibili Plunges More Than 6%",
+          "summary_pl": "Istotna wiadomość rynkowa (Google News Big Tech / BigGo Finance) – warto obserwować reakcję US100.",
+          "category": "WAŻNE",
+          "impact": 4,
+          "direction": "SPADKOWY",
+          "sentiment_pl": "NIEKORZYSTNA",
+          "published_at": "2026-12-28T17:55+01:00",
+          "datetime_pl": "28.12.2026 17:55",
+          "source": "Google News Big Tech / BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1NZ0J5NHhoZnAzV21ucEpvN1liTXJqeUN1MGR2QUxwOFRqLU1KY1NQSG4xLUU1QlpWYVllU0RZb1o1Sm1jUkl6WGlZYmN1WU1HdEJYT1FIbjROV3Z1Q3F4UlRZTURGbVdlQlM1OTllM0QzMXpfMmc?oc=5",
           "ai": "fallback"
         },
         {
@@ -3935,6 +3980,21 @@
           "source": "Google News Geopolitics / Limapagi",
           "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA2SWRzcDJPNDB4czFlYXIzWGVkUDFrTXhoVFZadG9NdmZ1cTkwNGl6aXBRWEZXYTgxQW5NSGwtM3NUV3hHU0kzenlJbW5UallSZGZHbFZ6enJNbW1ySlpYMXJmZDl3dWcw?oc=5",
           "ai": "fallback"
+        },
+        {
+          "id": "0a3921a2bfc8ef75",
+          "title_pl": "Atak USA na Kubę wywołuje spadek kontraktów terminowych",
+          "title_original": "Dow Jones Futures Fall As Trump Launches 'Precision Strike' Vs. Cuba; Amazon, SpaceX, Visa Near Buy Points",
+          "summary_pl": "Precyzyjny atak USA na Kubę drastycznie obniżył nastroje i wywołał presję spadkową na indeksy.",
+          "category": "WAŻNE",
+          "impact": 4,
+          "direction": "SPADKOWY",
+          "sentiment_pl": "NIEKORZYSTNA",
+          "published_at": "2026-12-28T14:11+01:00",
+          "datetime_pl": "28.12.2026 14:11",
+          "source": "Google News Geopolitics / Investor's Business Daily",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONFFNQmhlTkw4ODJmaGU2aEs4ekd4Rk5lTnVWX2xRU3F2ZENHeHNZa21TeTE0Q01ydnBNTkFhaElYQXlSQnEyeDBCU0VialBxa3ZXUlhTQ1VDVTR0c1hQSWE4OHRTbUdnN2k5SUVtLWlQazE5a29rR2RBLURjOFhUZXNTalRTNXZXUVcxVWZ5TTlHU1BoTWwtRzlzelBNYzJ1YkU1TDZHUDZWcElsMk5rNGg4d284cDl0T3l5NVltdkhfMDZnUmc?oc=5",
+          "ai": "gemini"
         },
         {
           "id": "67dea11c257e1ebb",
