@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-28T20:41:02+01:00",
-  "updated_label": "Historia zaktualizowana: 28.12.2026 20:41 (czas PL)",
+  "updated_at": "2026-12-28T20:46:05+01:00",
+  "updated_label": "Historia zaktualizowana: 28.12.2026 20:46 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-28T19:41:02+00:00",
+  "last_headline_ai_at": "2026-12-28T19:46:05+00:00",
   "items": [
     {
       "id": "ddaa9711b21f1cb7",
@@ -192,7 +192,7 @@
       "id": "ae31db794d936b9e",
       "title_pl": "Trump zakończył konferencję prasową na temat sytuacji w sprawie Kuby",
       "title_original": "Trump ends news conference on Cuba",
-      "summary_pl": "Wypowiedzi prezydenta USA na temat celów militarnych utrzymują podwyższoną niepewność rynkową.",
+      "summary_pl": "Wypowiedzi amerykańskiej administracji podtrzymują podwyższoną niepewność polityczną.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -641,9 +641,9 @@
     },
     {
       "id": "bf31db4e283035d5",
-      "title_pl": "Dolar rośnie, a akcje słabną po amerykańskim uderzeniu na Kubę",
+      "title_pl": "Dolar zyskuje, a akcje słabną po amerykańskim uderzeniu na Kubę",
       "title_original": "Dollar gains and stocks falter as US strike on Cuba rattles investor sentiment",
-      "summary_pl": "Wzrost awersji do ryzyka wspiera walutę USA kosztem ryzykownych aktywów technologicznych.",
+      "summary_pl": "Inwestorzy masowo uciekają w bezpieczne przystanie, wyprzedzając ryzykowne aktywa.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "SPADKOWY",
@@ -3568,9 +3568,9 @@
     {
       "date": "2026-12-28",
       "date_pl": "poniedziałek, 28.12.2026",
-      "headline_pl": "Spadki na Wall Street i wyprzedaż technologiczna po ataku USA na Kubę oraz restrykcjach na chipy",
+      "headline_pl": "Spadki na Wall Street po ataku USA na Kubę i nowych restrykcjach dotyczących chipów",
       "headline_source": "gemini",
-      "items_sig": "689aac04911b",
+      "items_sig": "a562169941b4",
       "items": [
         {
           "id": "ddaa9711b21f1cb7",
@@ -3759,7 +3759,7 @@
           "id": "ae31db794d936b9e",
           "title_pl": "Trump zakończył konferencję prasową na temat sytuacji w sprawie Kuby",
           "title_original": "Trump ends news conference on Cuba",
-          "summary_pl": "Wypowiedzi prezydenta USA na temat celów militarnych utrzymują podwyższoną niepewność rynkową.",
+          "summary_pl": "Wypowiedzi amerykańskiej administracji podtrzymują podwyższoną niepewność polityczną.",
           "category": "RYNEK",
           "impact": 3,
           "direction": "NEUTRALNY",
@@ -4208,9 +4208,9 @@
         },
         {
           "id": "bf31db4e283035d5",
-          "title_pl": "Dolar rośnie, a akcje słabną po amerykańskim uderzeniu na Kubę",
+          "title_pl": "Dolar zyskuje, a akcje słabną po amerykańskim uderzeniu na Kubę",
           "title_original": "Dollar gains and stocks falter as US strike on Cuba rattles investor sentiment",
-          "summary_pl": "Wzrost awersji do ryzyka wspiera walutę USA kosztem ryzykownych aktywów technologicznych.",
+          "summary_pl": "Inwestorzy masowo uciekają w bezpieczne przystanie, wyprzedzając ryzykowne aktywa.",
           "category": "WAŻNE",
           "impact": 4,
           "direction": "SPADKOWY",
