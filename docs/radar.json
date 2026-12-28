@@ -1,21 +1,21 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-28T14:56:07+01:00",
-  "updated_time_pl": "14:56",
-  "updated_label": "Aktualizacja: 14:56 (czas PL)",
+  "updated_at": "2026-12-28T15:01:36+01:00",
+  "updated_time_pl": "15:01",
+  "updated_label": "Aktualizacja: 15:01 (czas PL)",
   "market": {
     "symbol": "NQ=F",
     "label": "US100 (NQ=F · nie XTB)",
-    "price": 28067.75,
-    "price_pl": "28 067,8",
+    "price": 28038.0,
+    "price_pl": "28 038,0",
     "prev_close": 28272.5,
-    "change_pct": -0.724,
-    "change_pl": "-0,72% · dzisiaj",
+    "change_pct": -0.829,
+    "change_pl": "-0,83% · dzisiaj",
     "market_open": true,
     "data_stale": false,
     "status": "NA ŻYWO",
-    "last_trade_pl": "28.12.2026 14:46",
-    "last_trade_ts": 1798465566,
+    "last_trade_pl": "28.12.2026 14:51",
+    "last_trade_ts": 1798465895,
     "day_high": 28283.0,
     "day_low": 27861.0,
     "data_ok": true,
@@ -24,24 +24,24 @@
   "trend": {
     "status": "WZROSTOWY",
     "basis": "15m · EMA5/20/50 + RSI",
-    "detail": "Cena > EMA20 · RSI 62 (tło: EMA20 < EMA50)",
-    "ema5": 28042.32,
-    "ema20": 28009.36,
-    "ema50": 28031.93,
-    "rsi14": 61.7,
-    "atr14": 39.28,
-    "ema_gap_atr": -0.574,
-    "ema20_slope_1h": 20.64,
-    "close_15m": 28067.75,
-    "strength": 47,
+    "detail": "Cena > EMA20 · RSI 55 (tło: EMA20 < EMA50)",
+    "ema5": 28032.41,
+    "ema20": 28006.53,
+    "ema50": 28030.76,
+    "rsi14": 55.3,
+    "atr14": 42.03,
+    "ema_gap_atr": -0.577,
+    "ema20_slope_1h": 17.81,
+    "close_15m": 28038.0,
+    "strength": 41,
     "interval": "15m",
     "move_now": {
       "status": "WZROSTOWY",
       "label": "teraz",
       "basis": "5m · ostatnie 90 min",
-      "bar_ts": 1798465200,
+      "bar_ts": 1798465500,
       "range_high": 28082.0,
-      "range_low": 27946.25
+      "range_low": 27947.75
     }
   },
   "news": [
@@ -219,6 +219,22 @@
       "sentiment_pl": "NIEKORZYSTNA"
     },
     {
+      "id": "7d533976dd23a42c",
+      "source": "FinancialJuice",
+      "url": "https://www.financialjuice.com/News/9909309/Effective-Fed-funds-rate-414-Dec-24-vs-414-Dec-23.aspx?xy=rss",
+      "title_original": "Effective Fed funds rate 4.14% Dec. 24 vs 4.14% Dec. 23",
+      "published_at": "2026-12-28T14:59+01:00",
+      "time_pl": "14:59",
+      "title_pl": "Efektywna stopa funduszy Fed 4,14% 24 grudnia w porównaniu z 4,14% 23 grudnia",
+      "summary_pl": "Informacja makroekonomiczna (FinancialJuice), która może wpłynąć na nastroje na Nasdaq 100.",
+      "category": "MAKRO",
+      "impact": 3,
+      "direction": "NEUTRALNY",
+      "ai": "fallback",
+      "translated_by": "mt",
+      "sentiment_pl": "NEUTRALNA"
+    },
+    {
       "id": "ffa260f29abe9377",
       "source": "FinancialJuice",
       "url": "https://www.financialjuice.com/News/9909274/Trump-Press-conference-at-Mar-A-Lago-on-Cuba-at-0930-ET.aspx?xy=rss",
@@ -284,13 +300,13 @@
     }
   ],
   "analysis": {
-    "text_pl": "Na interwale 15m kontrakt NQ=F pokazuje tendencję wzrostową (Cena > EMA20 · RSI 62 (tło: EMA20 < EMA50)), kupujący mają przewagę. Najważniejsze czynniki: „Kontrakty terminowe Dow spadają o 218 punktów po tym, jak Trump oznajmił, że Stany Zjednoczone rozpoczęły atak na Kubę” (wpływ 4/5) oraz „Spadek akcji kryptowalutowych przed sesją giełdową, gdy Bitcoin traci na wartości z powodu obaw związanych z ograniczeniem produkcji chipów” (wpływ 4/5); kierunek warto potwierdzić na wykresie.",
+    "text_pl": "Na interwale 15m kontrakt NQ=F pokazuje tendencję wzrostową (Cena > EMA20 · RSI 55 (tło: EMA20 < EMA50)), kupujący mają przewagę. Najważniejsze czynniki: „Kontrakty terminowe Dow spadają o 218 punktów po tym, jak Trump oznajmił, że Stany Zjednoczone rozpoczęły atak na Kubę” (wpływ 4/5) oraz „Spadek akcji kryptowalutowych przed sesją giełdową, gdy Bitcoin traci na wartości z powodu obaw związanych z ograniczeniem produkcji chipów” (wpływ 4/5); kierunek warto potwierdzić na wykresie.",
     "source": "fallback"
   },
   "meta": {
     "ai": "fallback",
-    "ai_note": "gemini-flash-latest: HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
-    "news_count": 15,
+    "ai_note": "gemini-flash-latest: HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n | ponowienie Gemini najwcześniej po 10 min",
+    "news_count": 16,
     "feeds": [
       "FinancialJuice: 100",
       "Investing.com Economy: 10",
@@ -305,15 +321,13 @@
       "Yahoo Finance NVDA: 19",
       "Yahoo Finance AAPL: 20",
       "Yahoo Finance MSFT: 19",
-      "Google News Nasdaq: BLAD HTTPError",
+      "Google News Nasdaq: 100",
       "Google News Fed: 100",
-      "Google News Big Tech: 100",
+      "Google News Big Tech: BLAD HTTPError",
       "Google News Geopolitics: 100",
       "Federal Reserve: 20"
     ],
-    "push_sent": [
-      "Trump: Kubańczycy powiedzieli Rubio, że chcą pokoju – Fox News."
-    ],
+    "push_sent": [],
     "generator": "us100-market-radar backend",
     "ai_state": {
       "last_attempt_at": "2026-12-28T13:56:07+00:00",

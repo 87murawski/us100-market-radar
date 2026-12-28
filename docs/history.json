@@ -1,10 +1,25 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-28T14:56:07+01:00",
-  "updated_label": "Historia zaktualizowana: 28.12.2026 14:56 (czas PL)",
+  "updated_at": "2026-12-28T15:01:36+01:00",
+  "updated_label": "Historia zaktualizowana: 28.12.2026 15:01 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-28T13:56:07+00:00",
+  "last_headline_ai_at": "2026-12-28T14:01:36+00:00",
   "items": [
+    {
+      "id": "7d533976dd23a42c",
+      "title_pl": "Efektywna stopa funduszy Fed 4,14% 24 grudnia w porównaniu z 4,14% 23 grudnia",
+      "title_original": "Effective Fed funds rate 4.14% Dec. 24 vs 4.14% Dec. 23",
+      "summary_pl": "Informacja makroekonomiczna (FinancialJuice), która może wpłynąć na nastroje na Nasdaq 100.",
+      "category": "MAKRO",
+      "impact": 3,
+      "direction": "NEUTRALNY",
+      "sentiment_pl": "NEUTRALNA",
+      "published_at": "2026-12-28T14:59+01:00",
+      "datetime_pl": "28.12.2026 14:59",
+      "source": "FinancialJuice",
+      "url": "https://www.financialjuice.com/News/9909309/Effective-Fed-funds-rate-414-Dec-24-vs-414-Dec-23.aspx?xy=rss",
+      "ai": "fallback"
+    },
     {
       "id": "ffa260f29abe9377",
       "title_pl": "Trump: konferencja prasowa w Mar-A-Lago w sprawie Kuby o godz. 09:30 ET",
@@ -3144,10 +3159,25 @@
     {
       "date": "2026-12-28",
       "date_pl": "poniedziałek, 28.12.2026",
-      "headline_pl": "Kontrakty na amerykańskie akcje spadają po ataku USA na Kubę i w obliczu nowych ograniczeń na chipy",
+      "headline_pl": "Kontrakty na amerykańskie akcje spadają po ataku USA na Kubę i ograniczeniach w obrocie chipami",
       "headline_source": "gemini",
-      "items_sig": "0c6866839363",
+      "items_sig": "03282ba77fb0",
       "items": [
+        {
+          "id": "7d533976dd23a42c",
+          "title_pl": "Efektywna stopa funduszy Fed 4,14% 24 grudnia w porównaniu z 4,14% 23 grudnia",
+          "title_original": "Effective Fed funds rate 4.14% Dec. 24 vs 4.14% Dec. 23",
+          "summary_pl": "Informacja makroekonomiczna (FinancialJuice), która może wpłynąć na nastroje na Nasdaq 100.",
+          "category": "MAKRO",
+          "impact": 3,
+          "direction": "NEUTRALNY",
+          "sentiment_pl": "NEUTRALNA",
+          "published_at": "2026-12-28T14:59+01:00",
+          "datetime_pl": "28.12.2026 14:59",
+          "source": "FinancialJuice",
+          "url": "https://www.financialjuice.com/News/9909309/Effective-Fed-funds-rate-414-Dec-24-vs-414-Dec-23.aspx?xy=rss",
+          "ai": "fallback"
+        },
         {
           "id": "ffa260f29abe9377",
           "title_pl": "Trump: konferencja prasowa w Mar-A-Lago w sprawie Kuby o godz. 09:30 ET",

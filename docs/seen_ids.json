@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-28T13:56:07+00:00",
+  "updated_at": "2026-12-28T14:01:36+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -185,7 +185,8 @@
     "637ef3749ebc261d": "2026-12-28T13:46:11+00:00",
     "67dea11c257e1ebb": "2026-12-28T13:56:07+00:00",
     "ffa260f29abe9377": "2026-12-28T13:56:07+00:00",
-    "2239e617062a7ad6": "2026-12-28T13:56:07+00:00"
+    "2239e617062a7ad6": "2026-12-28T13:56:07+00:00",
+    "7d533976dd23a42c": "2026-12-28T14:01:36+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -325,7 +326,8 @@
     "Trump Calls Fed 'Most Dangerous' and Seeks Rate Cuts": "Trump nazywa Fed „najbardziej niebezpiecznym” i domaga się obniżek stóp procentowych",
     "Dow futures fall 218 points after Trump says the U.S. launched a strike on Cuba": "Kontrakty terminowe Dow spadają o 218 punktów po tym, jak Trump oznajmił, że Stany Zjednoczone rozpoczęły atak na Kubę",
     "Trump: Press conference at Mar-A-Lago, on Cuba, at 09:30 ET": "Trump: Konferencja prasowa w Mar-A-Lago na Kubie o godz. 09:30 ET",
-    "Trump: Cubans told Rubio they want peace - Fox News.": "Trump: Kubańczycy powiedzieli Rubio, że chcą pokoju – Fox News."
+    "Trump: Cubans told Rubio they want peace - Fox News.": "Trump: Kubańczycy powiedzieli Rubio, że chcą pokoju – Fox News.",
+    "Effective Fed funds rate 4.14% Dec. 24 vs 4.14% Dec. 23": "Efektywna stopa funduszy Fed 4,14% 24 grudnia w porównaniu z 4,14% 23 grudnia"
   },
   "notified_events": [
     {
