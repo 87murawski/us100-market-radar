@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-28T10:27:29+00:00",
+  "updated_at": "2026-12-28T10:46:34+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -132,7 +132,22 @@
     "641328a849e4b620": "2026-12-28T10:27:29+00:00",
     "cabad68670ff6985": "2026-12-28T10:27:29+00:00",
     "9717c40b81d9259b": "2026-12-28T10:27:29+00:00",
-    "2d3a619a3853fa5d": "2026-12-28T10:27:29+00:00"
+    "2d3a619a3853fa5d": "2026-12-28T10:27:29+00:00",
+    "0eae436ba1bb9639": "2026-12-28T10:46:34+00:00",
+    "5e2fce5a6615cb73": "2026-12-28T10:46:34+00:00",
+    "83229cfd82d702ac": "2026-12-28T10:46:34+00:00",
+    "6569f33af1ae8aa4": "2026-12-28T10:46:34+00:00",
+    "b0954ef436f424d6": "2026-12-28T10:46:34+00:00",
+    "ebbc1174e73cb77c": "2026-12-28T10:46:34+00:00",
+    "fdf7709c6d53c16a": "2026-12-28T10:46:34+00:00",
+    "a45e7ac53e065467": "2026-12-28T10:46:34+00:00",
+    "ccf1e62ba6b62cb7": "2026-12-28T10:46:34+00:00",
+    "386af1ad21e63bce": "2026-12-28T10:46:34+00:00",
+    "28c3b25f459398bc": "2026-12-28T10:46:34+00:00",
+    "71cca1b352ae7144": "2026-12-28T10:46:34+00:00",
+    "ea88bc6d357f729a": "2026-12-28T10:46:34+00:00",
+    "addb710105ec079a": "2026-12-28T10:46:34+00:00",
+    "b8d711262978a8b0": "2026-12-28T10:46:34+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -176,6 +191,40 @@
     "c0262849a9f30da6": "2026-12-28T08:15:40+00:00",
     "d3acafeb0044a9a6": "2026-12-28T10:27:29+00:00",
     "b06a190957904259": "2026-12-28T10:27:29+00:00",
-    "7add0730cb52f60a": "2026-12-28T10:27:29+00:00"
+    "7add0730cb52f60a": "2026-12-28T10:27:29+00:00",
+    "641328a849e4b620": "2026-12-28T10:46:34+00:00",
+    "6569f33af1ae8aa4": "2026-12-28T10:46:34+00:00",
+    "b0954ef436f424d6": "2026-12-28T10:46:34+00:00",
+    "ebbc1174e73cb77c": "2026-12-28T10:46:34+00:00",
+    "fdf7709c6d53c16a": "2026-12-28T10:46:34+00:00",
+    "2d3a619a3853fa5d": "2026-12-28T10:46:34+00:00",
+    "a45e7ac53e065467": "2026-12-28T10:46:34+00:00",
+    "ccf1e62ba6b62cb7": "2026-12-28T10:46:34+00:00",
+    "386af1ad21e63bce": "2026-12-28T10:46:34+00:00",
+    "28c3b25f459398bc": "2026-12-28T10:46:34+00:00",
+    "71cca1b352ae7144": "2026-12-28T10:46:34+00:00",
+    "b8d711262978a8b0": "2026-12-28T10:46:34+00:00",
+    "ea88bc6d357f729a": "2026-12-28T10:46:34+00:00",
+    "0eae436ba1bb9639": "2026-12-28T10:46:34+00:00",
+    "5e2fce5a6615cb73": "2026-12-28T10:46:34+00:00",
+    "83229cfd82d702ac": "2026-12-28T10:46:34+00:00"
+  },
+  "translations": {
+    "Stock Market Today, Dec. 28: Markets Weigh Cuba Strike and Trump’s Chip Bill Reversal as Final Trading Week Begins": "Giełda dzisiaj, 28 grudnia: Rynki grożą strajkiem Kuby i cofnięciem ustawy o chipach Trumpa wraz z rozpoczęciem ostatniego tygodnia handlowego",
+    "US Markets today: Nasdaq Futures down 1%; Nvidia, Anthropic, Micron fall up to 4%; can Cuba tensions spoil Santa Rally?": "Rynki amerykańskie dzisiaj: kontrakty terminowe Nasdaq spadły o 1%; Nvidia, Anthropic, Micron spadek do 4%; czy napięcia na Kubie mogą zepsuć Rajd Świętego Mikołaja?",
+    "Stock Market Today: Dow Jones, S&P 500 Futures Fall After Trump Announces US Strike on Cuba— SMCI, RKLB": "Dzisiejsza giełda: Spadek kontraktów terminowych na Dow Jones i S&P 500 po ogłoszeniu przez Trumpa amerykańskiego strajku na Kubie — SMCI, RKLB",
+    "US stock futures fall as China chip curbs and Cuba strikes unsettle investors": "Kontrakty terminowe na amerykańskie akcje spadają, gdy Chiny ograniczają obroty chipami, a ataki na Kubie niepokoją inwestorów",
+    "Airline, cruise stocks fall premarket after U.S. attacks Cuba": "Akcje linii lotniczych i statków wycieczkowych spadają przed otwarciem sesji po ataku USA na Kubę",
+    "US Stock Futures Drop as China Curbs, Cuba Strike Hit Sentiment": "Kontrakty terminowe na amerykańskie akcje spadają, gdy Chiny ograniczają siły, a Kuba uderza w nastroje",
+    "U.S. Stock Futures Fall After Trump Says U.S. Struck Cuba": "Kontrakty terminowe na amerykańskie akcje spadają po tym, jak Trump stwierdził, że USA uderzyły w Kubę",
+    "US stocks fall as traders weigh Cuba strike": "Giełdy w USA spadają, gdy inwestorzy rozważają strajk na Kubie",
+    "Stock futures fall after U.S. strikes Cuba (SPX)": "Kontrakty terminowe na akcje spadają po ataku USA na Kubę (SPX)",
+    "Stock futures fall after U.S. strikes Cuba": "Kontrakty terminowe na akcje spadają po ataku USA na Kubę",
+    "Hong Kong stocks deepen losses as US strike on Cuba compounds AI chip-curb jitters": "Giełdy w Hongkongu pogłębiają straty, gdy amerykański atak na Kubę pogłębia wątpliwości związane z ograniczeniami chipów AI",
+    "The dollar is rising, and U.S. stocks are falling following Trump's statement about a strike on Cuba": "Dolar rośnie, a amerykańskie akcje spadają po oświadczeniu Trumpa o strajku na Kubie",
+    "Asian Stocks Fall as U.S. Chip-Export Curbs Loom": "Giełdy w Azji spadają w obliczu zbliżającego się ograniczenia eksportu chipów z USA",
+    "Stocks falter on chip worries; US attack on Cuba lifts dollar": "Giełdy tracą z powodu obaw o chipy; Atak USA na Kubę podnosi dolara",
+    "U.S. stock futures fall as Trump lets China AI chip bill become law": "Kontrakty terminowe na amerykańskie akcje spadają, gdy Trump pozwala, aby chińska ustawa o chipach AI stała się prawem",
+    "Trump Rips Chip Bill, Veers From Taiwan Policy | The Wall Street Journal - newspaper": "Trump zrywa rachunek za chipy, odchodzi od polityki Tajwanu | The Wall Street Journal – gazeta"
   }
 }
