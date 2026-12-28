@@ -1,10 +1,25 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-28T15:01:36+01:00",
-  "updated_label": "Historia zaktualizowana: 28.12.2026 15:01 (czas PL)",
+  "updated_at": "2026-12-28T15:16:02+01:00",
+  "updated_label": "Historia zaktualizowana: 28.12.2026 15:16 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-28T14:01:36+00:00",
+  "last_headline_ai_at": "2026-12-28T14:16:02+00:00",
   "items": [
+    {
+      "id": "e28bfdfc7f852a6b",
+      "title_pl": "Trump: Skontaktowano się z niektórymi przywódcami Kongresu przed strajkami – NBC.",
+      "title_original": "Trump: Some Congress leaders were contacted before strikes - NBC.",
+      "summary_pl": "Wiadomość rynkowa (FinancialJuice) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "category": "WAŻNE",
+      "impact": 4,
+      "direction": "SPADKOWY",
+      "sentiment_pl": "NIEKORZYSTNA",
+      "published_at": "2026-12-28T15:13+01:00",
+      "datetime_pl": "28.12.2026 15:13",
+      "source": "FinancialJuice",
+      "url": "https://www.financialjuice.com/News/9909321/Trump-Some-Congress-leaders-were-contacted-before-strikes---NBC.aspx?xy=rss",
+      "ai": "fallback"
+    },
     {
       "id": "7d533976dd23a42c",
       "title_pl": "Efektywna stopa funduszy Fed 4,14% 24 grudnia w porównaniu z 4,14% 23 grudnia",
@@ -18,6 +33,21 @@
       "datetime_pl": "28.12.2026 14:59",
       "source": "FinancialJuice",
       "url": "https://www.financialjuice.com/News/9909309/Effective-Fed-funds-rate-414-Dec-24-vs-414-Dec-23.aspx?xy=rss",
+      "ai": "fallback"
+    },
+    {
+      "id": "a1a733382f47d9fd",
+      "title_pl": "Kontrakty terminowe na amerykańskie akcje spadają po atakach Kuby, a ograniczenia chipów AI wywierają wpływ na akcje spółek technologicznych",
+      "title_original": "U.S. stock futures fall as Cuba strikes, AI chip curbs weigh on tech shares",
+      "summary_pl": "Wiadomość rynkowa (Investing.com Stocks) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "category": "WAŻNE",
+      "impact": 4,
+      "direction": "SPADKOWY",
+      "sentiment_pl": "NIEKORZYSTNA",
+      "published_at": "2026-12-28T14:53+01:00",
+      "datetime_pl": "28.12.2026 14:53",
+      "source": "Investing.com Stocks",
+      "url": "https://www.investing.com/news/stock-market-news/premarket-movers--nvidia-micron-fall-usa-rare-earth-jumps-5104498",
       "ai": "fallback"
     },
     {
@@ -3159,10 +3189,25 @@
     {
       "date": "2026-12-28",
       "date_pl": "poniedziałek, 28.12.2026",
-      "headline_pl": "Kontrakty na amerykańskie akcje spadają po ataku USA na Kubę i ograniczeniach w obrocie chipami",
+      "headline_pl": "Kontrakty na Nasdaq 100 spadają w reakcji na atak USA na Kubę i restrykcje chipowe",
       "headline_source": "gemini",
-      "items_sig": "03282ba77fb0",
+      "items_sig": "303b67adb16c",
       "items": [
+        {
+          "id": "e28bfdfc7f852a6b",
+          "title_pl": "Trump: Skontaktowano się z niektórymi przywódcami Kongresu przed strajkami – NBC.",
+          "title_original": "Trump: Some Congress leaders were contacted before strikes - NBC.",
+          "summary_pl": "Wiadomość rynkowa (FinancialJuice) dotycząca spółek lub nastrojów na giełdzie USA.",
+          "category": "WAŻNE",
+          "impact": 4,
+          "direction": "SPADKOWY",
+          "sentiment_pl": "NIEKORZYSTNA",
+          "published_at": "2026-12-28T15:13+01:00",
+          "datetime_pl": "28.12.2026 15:13",
+          "source": "FinancialJuice",
+          "url": "https://www.financialjuice.com/News/9909321/Trump-Some-Congress-leaders-were-contacted-before-strikes---NBC.aspx?xy=rss",
+          "ai": "fallback"
+        },
         {
           "id": "7d533976dd23a42c",
           "title_pl": "Efektywna stopa funduszy Fed 4,14% 24 grudnia w porównaniu z 4,14% 23 grudnia",
@@ -3176,6 +3221,21 @@
           "datetime_pl": "28.12.2026 14:59",
           "source": "FinancialJuice",
           "url": "https://www.financialjuice.com/News/9909309/Effective-Fed-funds-rate-414-Dec-24-vs-414-Dec-23.aspx?xy=rss",
+          "ai": "fallback"
+        },
+        {
+          "id": "a1a733382f47d9fd",
+          "title_pl": "Kontrakty terminowe na amerykańskie akcje spadają po atakach Kuby, a ograniczenia chipów AI wywierają wpływ na akcje spółek technologicznych",
+          "title_original": "U.S. stock futures fall as Cuba strikes, AI chip curbs weigh on tech shares",
+          "summary_pl": "Wiadomość rynkowa (Investing.com Stocks) dotycząca spółek lub nastrojów na giełdzie USA.",
+          "category": "WAŻNE",
+          "impact": 4,
+          "direction": "SPADKOWY",
+          "sentiment_pl": "NIEKORZYSTNA",
+          "published_at": "2026-12-28T14:53+01:00",
+          "datetime_pl": "28.12.2026 14:53",
+          "source": "Investing.com Stocks",
+          "url": "https://www.investing.com/news/stock-market-news/premarket-movers--nvidia-micron-fall-usa-rare-earth-jumps-5104498",
           "ai": "fallback"
         },
         {

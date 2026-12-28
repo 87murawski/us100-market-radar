@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-28T14:11:08+00:00",
+  "updated_at": "2026-12-28T14:16:02+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -187,7 +187,8 @@
     "ffa260f29abe9377": "2026-12-28T13:56:07+00:00",
     "2239e617062a7ad6": "2026-12-28T13:56:07+00:00",
     "7d533976dd23a42c": "2026-12-28T14:01:36+00:00",
-    "a1a733382f47d9fd": "2026-12-28T14:11:08+00:00"
+    "a1a733382f47d9fd": "2026-12-28T14:11:08+00:00",
+    "e28bfdfc7f852a6b": "2026-12-28T14:16:02+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -277,7 +278,8 @@
     "637ef3749ebc261d": "2026-12-28T13:46:11+00:00",
     "67dea11c257e1ebb": "2026-12-28T13:56:07+00:00",
     "2239e617062a7ad6": "2026-12-28T13:56:07+00:00",
-    "a1a733382f47d9fd": "2026-12-28T14:11:08+00:00"
+    "a1a733382f47d9fd": "2026-12-28T14:11:08+00:00",
+    "e28bfdfc7f852a6b": "2026-12-28T14:16:02+00:00"
   },
   "translations": {
     "Stock Market Today, Dec. 28: Markets Weigh Cuba Strike and Trump’s Chip Bill Reversal as Final Trading Week Begins": "Giełda dzisiaj, 28 grudnia: Rynki grożą strajkiem Kuby i cofnięciem ustawy o chipach Trumpa wraz z rozpoczęciem ostatniego tygodnia handlowego",
@@ -330,7 +332,8 @@
     "Trump: Press conference at Mar-A-Lago, on Cuba, at 09:30 ET": "Trump: Konferencja prasowa w Mar-A-Lago na Kubie o godz. 09:30 ET",
     "Trump: Cubans told Rubio they want peace - Fox News.": "Trump: Kubańczycy powiedzieli Rubio, że chcą pokoju – Fox News.",
     "Effective Fed funds rate 4.14% Dec. 24 vs 4.14% Dec. 23": "Efektywna stopa funduszy Fed 4,14% 24 grudnia w porównaniu z 4,14% 23 grudnia",
-    "U.S. stock futures fall as Cuba strikes, AI chip curbs weigh on tech shares": "Kontrakty terminowe na amerykańskie akcje spadają po atakach Kuby, a ograniczenia chipów AI wywierają wpływ na akcje spółek technologicznych"
+    "U.S. stock futures fall as Cuba strikes, AI chip curbs weigh on tech shares": "Kontrakty terminowe na amerykańskie akcje spadają po atakach Kuby, a ograniczenia chipów AI wywierają wpływ na akcje spółek technologicznych",
+    "Trump: Some Congress leaders were contacted before strikes - NBC.": "Trump: Skontaktowano się z niektórymi przywódcami Kongresu przed strajkami – NBC."
   },
   "notified_events": [
     {
@@ -392,6 +395,11 @@
       "id": "2239e617062a7ad6",
       "title": "Trump: Cubans told Rubio they want peace - Fox News.",
       "at": "2026-12-28T13:56:07+00:00"
+    },
+    {
+      "id": "e28bfdfc7f852a6b",
+      "title": "Trump: Some Congress leaders were contacted before strikes - NBC.",
+      "at": "2026-12-28T14:16:02+00:00"
     }
   ]
 }

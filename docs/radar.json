@@ -1,47 +1,47 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-28T15:11:08+01:00",
-  "updated_time_pl": "15:11",
-  "updated_label": "Aktualizacja: 15:11 (czas PL)",
+  "updated_at": "2026-12-28T15:16:02+01:00",
+  "updated_time_pl": "15:16",
+  "updated_label": "Aktualizacja: 15:16 (czas PL)",
   "market": {
     "symbol": "NQ=F",
     "label": "US100 (NQ=F · nie XTB)",
-    "price": 28089.5,
-    "price_pl": "28 089,5",
+    "price": 28096.75,
+    "price_pl": "28 096,8",
     "prev_close": 28272.5,
-    "change_pct": -0.647,
-    "change_pl": "-0,65% · dzisiaj",
+    "change_pct": -0.622,
+    "change_pl": "-0,62% · dzisiaj",
     "market_open": true,
     "data_stale": false,
     "status": "NA ŻYWO",
-    "last_trade_pl": "28.12.2026 15:01",
-    "last_trade_ts": 1798466469,
+    "last_trade_pl": "28.12.2026 15:06",
+    "last_trade_ts": 1798466761,
     "day_high": 28283.0,
-    "day_low": 27862.25,
+    "day_low": 27861.0,
     "data_ok": true,
     "note": "Cena kontraktu futures NQ=F z Yahoo Finance – może różnić się od ceny US100 na XTB."
   },
   "trend": {
     "status": "WZROSTOWY",
     "basis": "15m · EMA5/20/50 + RSI",
-    "detail": "Cena > EMA20 · RSI 65 (tło: EMA20 < EMA50)",
-    "ema5": 28060.94,
-    "ema20": 28018.07,
-    "ema50": 28034.64,
-    "rsi14": 65.3,
-    "atr14": 40.64,
-    "ema_gap_atr": -0.408,
-    "ema20_slope_1h": 25.92,
-    "close_15m": 28089.5,
-    "strength": 55,
+    "detail": "Cena > EMA20 · RSI 66 (tło: EMA20 < EMA50)",
+    "ema5": 28063.41,
+    "ema20": 28018.83,
+    "ema50": 28034.97,
+    "rsi14": 66.3,
+    "atr14": 41.25,
+    "ema_gap_atr": -0.391,
+    "ema20_slope_1h": 26.65,
+    "close_15m": 28096.75,
+    "strength": 56,
     "interval": "15m",
     "move_now": {
       "status": "WZROSTOWY",
       "label": "teraz",
       "basis": "5m · ostatnie 90 min",
-      "bar_ts": 1798466100,
-      "range_high": 28082.0,
-      "range_low": 27948.25
+      "bar_ts": 1798466400,
+      "range_high": 28097.5,
+      "range_low": 27951.25
     }
   },
   "news": [
@@ -219,6 +219,22 @@
       "sentiment_pl": "NIEKORZYSTNA"
     },
     {
+      "id": "e28bfdfc7f852a6b",
+      "source": "FinancialJuice",
+      "url": "https://www.financialjuice.com/News/9909321/Trump-Some-Congress-leaders-were-contacted-before-strikes---NBC.aspx?xy=rss",
+      "title_original": "Trump: Some Congress leaders were contacted before strikes - NBC.",
+      "published_at": "2026-12-28T15:13+01:00",
+      "time_pl": "15:13",
+      "title_pl": "Trump: Skontaktowano się z niektórymi przywódcami Kongresu przed strajkami – NBC.",
+      "summary_pl": "Wiadomość rynkowa (FinancialJuice) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "category": "WAŻNE",
+      "impact": 4,
+      "direction": "SPADKOWY",
+      "ai": "fallback",
+      "translated_by": "mt",
+      "sentiment_pl": "NIEKORZYSTNA"
+    },
+    {
       "id": "7d533976dd23a42c",
       "source": "FinancialJuice",
       "url": "https://www.financialjuice.com/News/9909309/Effective-Fed-funds-rate-414-Dec-24-vs-414-Dec-23.aspx?xy=rss",
@@ -300,13 +316,13 @@
     }
   ],
   "analysis": {
-    "text_pl": "Na interwale 15m kontrakt NQ=F pokazuje tendencję wzrostową (Cena > EMA20 · RSI 65 (tło: EMA20 < EMA50)), kupujący mają przewagę. Najważniejsze czynniki: „Kontrakty terminowe na amerykańskie akcje spadają po atakach Kuby, a ograniczenia chipów AI wywierają wpływ na akcje spółek technologicznych” (wpływ 4/5) oraz „Spadek akcji kryptowalutowych przed sesją giełdową, gdy Bitcoin traci na wartości z powodu obaw związanych z ograniczeniem produkcji chipów” (wpływ 4/5); kierunek warto potwierdzić na wykresie.",
+    "text_pl": "Na interwale 15m kontrakt NQ=F pokazuje tendencję wzrostową (Cena > EMA20 · RSI 66 (tło: EMA20 < EMA50)), kupujący mają przewagę. Najważniejsze czynniki: „Kontrakty terminowe na amerykańskie akcje spadają po atakach Kuby, a ograniczenia chipów AI wywierają wpływ na akcje spółek technologicznych” (wpływ 4/5) oraz „Spadek akcji kryptowalutowych przed sesją giełdową, gdy Bitcoin traci na wartości z powodu obaw związanych z ograniczeniem produkcji chipów” (wpływ 4/5); kierunek warto potwierdzić na wykresie.",
     "source": "fallback"
   },
   "meta": {
     "ai": "fallback",
-    "ai_note": "gemini-flash-latest: HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do",
-    "news_count": 16,
+    "ai_note": "gemini-flash-latest: HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do | ponowienie Gemini najwcześniej po 10 min",
+    "news_count": 17,
     "feeds": [
       "FinancialJuice: 100",
       "Investing.com Economy: 10",
@@ -321,13 +337,15 @@
       "Yahoo Finance NVDA: 19",
       "Yahoo Finance AAPL: 20",
       "Yahoo Finance MSFT: 19",
-      "Google News Nasdaq: 100",
+      "Google News Nasdaq: BLAD HTTPError",
       "Google News Fed: 100",
       "Google News Big Tech: 100",
       "Google News Geopolitics: 100",
-      "Federal Reserve: 20"
+      "Federal Reserve: BLAD HTTPError"
     ],
-    "push_sent": [],
+    "push_sent": [
+      "Trump: Skontaktowano się z niektórymi przywódcami Kongresu przed strajkami – NBC."
+    ],
     "generator": "us100-market-radar backend",
     "ai_state": {
       "last_attempt_at": "2026-12-28T14:11:08+00:00",
