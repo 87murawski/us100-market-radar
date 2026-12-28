@@ -1,21 +1,21 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-28T20:30:10+01:00",
-  "updated_time_pl": "20:30",
-  "updated_label": "Aktualizacja: 20:30 (czas PL)",
+  "updated_at": "2026-12-28T20:35:55+01:00",
+  "updated_time_pl": "20:35",
+  "updated_label": "Aktualizacja: 20:35 (czas PL)",
   "market": {
     "symbol": "^NDX",
     "label": "US100 (^NDX · na żywo · nie XTB)",
-    "price": 27889.4,
-    "price_pl": "27 889,4",
+    "price": 27901.01,
+    "price_pl": "27 901,0",
     "prev_close": 28003.51,
-    "change_pct": -0.408,
-    "change_pl": "-0,41% · dzisiaj",
+    "change_pct": -0.366,
+    "change_pl": "-0,37% · dzisiaj",
     "market_open": true,
     "data_stale": false,
     "status": "NA ŻYWO",
-    "last_trade_pl": "28.12.2026 20:30",
-    "last_trade_ts": 1798486212,
+    "last_trade_pl": "28.12.2026 20:35",
+    "last_trade_ts": 1798486555,
     "day_high": 27901.818,
     "day_low": 27651.709,
     "data_ok": true,
@@ -23,28 +23,28 @@
   },
   "trend": {
     "status": "WZROSTOWY",
-    "basis": "Trend na żywo: ^NDX 20:30",
-    "detail": "EMA20 > EMA50 · RSI 55",
-    "ema5": 27872.98,
-    "ema20": 27849.31,
-    "ema50": 27829.28,
-    "rsi14": 55.2,
-    "atr14": 43.01,
-    "ema_gap_atr": 0.466,
-    "ema20_slope_1h": 14.66,
-    "close_15m": 27889.4,
-    "strength": 67,
+    "basis": "Trend na żywo: ^NDX 20:35",
+    "detail": "EMA20 > EMA50 · RSI 57",
+    "ema5": 27884.31,
+    "ema20": 27855.0,
+    "ema50": 27832.43,
+    "rsi14": 56.5,
+    "atr14": 40.81,
+    "ema_gap_atr": 0.553,
+    "ema20_slope_1h": 17.45,
+    "close_15m": 27901.01,
+    "strength": 70,
     "interval": "15m",
     "source": "^NDX",
-    "source_time_pl": "20:30",
-    "source_change_pct": -0.408,
+    "source_time_pl": "20:35",
+    "source_change_pct": -0.366,
     "move_now": {
       "status": "WZROSTOWY",
       "label": "teraz",
       "basis": "1m · ostatnie 25 min",
-      "bar_ts": 1798486210,
+      "bar_ts": 1798486547,
       "range_high": 678.29,
-      "range_low": 676.7
+      "range_low": 676.84
     }
   },
   "news": [
@@ -55,13 +55,12 @@
       "title_original": "Nvidia, AMD and Micron Stocks Leads Chip Sell-Off as U.S. Export Curbs Loom",
       "published_at": "2026-12-28T19:15+01:00",
       "time_pl": "19:15",
-      "title_pl": "Akcje Nvidia, AMD i Micron na czele wyprzedaży akcji producentów układów scalonych w związku z nadchodzącymi ograniczeniami eksportu w USA",
-      "summary_pl": "Istotna wiadomość rynkowa (Yahoo Finance NVDA) – warto obserwować reakcję US100.",
+      "title_pl": "Nvidia, AMD i Micron liderami wyprzedaży chipów z powodu restrykcji",
+      "summary_pl": "Nadchodzący zakaz sprzedaży chipów Blackwell do Chin negatywnie wpływa na perspektywy półprzewodników.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "SPADKOWY",
-      "ai": "fallback",
-      "translated_by": "mt",
+      "ai": "gemini",
       "sentiment_pl": "NIEKORZYSTNA"
     },
     {
@@ -71,13 +70,12 @@
       "title_original": "Dollar gains and stocks falter as US strike on Cuba rattles investor sentiment",
       "published_at": "2026-12-28T19:11+01:00",
       "time_pl": "19:11",
-      "title_pl": "Dolar zyskuje, a giełdy tracą, gdy amerykański atak na Kubę pogarsza nastroje inwestorów",
-      "summary_pl": "Wiadomość rynkowa (Google News Geopolitics / The National) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "title_pl": "Dolar rośnie, a akcje słabną po amerykańskim uderzeniu na Kubę",
+      "summary_pl": "Wzrost awersji do ryzyka wspiera walutę USA kosztem ryzykownych aktywów technologicznych.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "SPADKOWY",
-      "ai": "fallback",
-      "translated_by": "mt",
+      "ai": "gemini",
       "sentiment_pl": "NIEKORZYSTNA"
     },
     {
@@ -287,6 +285,22 @@
       "sentiment_pl": "NIEKORZYSTNA"
     },
     {
+      "id": "e28bfdfc7f852a6b",
+      "source": "FinancialJuice",
+      "url": "https://www.financialjuice.com/News/9909321/Trump-Some-Congress-leaders-were-contacted-before-strikes---NBC.aspx?xy=rss",
+      "title_original": "Trump: Some Congress leaders were contacted before strikes - NBC.",
+      "published_at": "2026-12-28T15:13+01:00",
+      "time_pl": "15:13",
+      "title_pl": "Trump: Skontaktowano się z niektórymi przywódcami Kongresu przed strajkami – NBC.",
+      "summary_pl": "Wiadomość rynkowa (FinancialJuice) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "category": "WAŻNE",
+      "impact": 4,
+      "direction": "SPADKOWY",
+      "ai": "fallback",
+      "translated_by": "mt",
+      "sentiment_pl": "NIEKORZYSTNA"
+    },
+    {
       "id": "20a2460976edde22",
       "source": "FinancialJuice",
       "url": "https://www.financialjuice.com/News/9909560/Fed-bids-for-3-month-bills-total-89-bln.aspx?xy=rss",
@@ -309,29 +323,12 @@
       "title_original": "Trump ends news conference on Cuba",
       "published_at": "2026-12-28T16:40+01:00",
       "time_pl": "16:40",
-      "title_pl": "Trump kończy konferencję prasową na temat Kuby",
-      "summary_pl": "Wiadomość rynkowa (FinancialJuice) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "title_pl": "Trump zakończył konferencję prasową na temat sytuacji w sprawie Kuby",
+      "summary_pl": "Wypowiedzi prezydenta USA na temat celów militarnych utrzymują podwyższoną niepewność rynkową.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "NEUTRALNY",
-      "ai": "fallback",
-      "translated_by": "mt",
-      "sentiment_pl": "NEUTRALNA"
-    },
-    {
-      "id": "8f3a92a2a58a13f8",
-      "source": "FinancialJuice",
-      "url": "https://www.financialjuice.com/News/9909436/Dallas-Fed-Mfg-Bus-Index-Actual--19-Forecast-5-Previous-680.aspx?xy=rss",
-      "title_original": "Dallas Fed Mfg. Bus. Index Actual -1.9 (Forecast 5, Previous 6.80)",
-      "published_at": "2026-12-28T16:31+01:00",
-      "time_pl": "16:31",
-      "title_pl": "Autobus Dallas Fed Mfg. Indeks odczyt -1,9 (prognoza 5, poprzednia 6,80)",
-      "summary_pl": "Informacja makroekonomiczna (FinancialJuice), która może wpłynąć na nastroje na Nasdaq 100.",
-      "category": "MAKRO",
-      "impact": 3,
-      "direction": "NEUTRALNY",
-      "ai": "fallback",
-      "translated_by": "mt",
+      "ai": "gemini",
       "sentiment_pl": "NEUTRALNA"
     },
     {
@@ -351,29 +348,28 @@
       "sentiment_pl": "NEUTRALNA"
     },
     {
-      "id": "e28bfdfc7f852a6b",
+      "id": "8f3a92a2a58a13f8",
       "source": "FinancialJuice",
-      "url": "https://www.financialjuice.com/News/9909321/Trump-Some-Congress-leaders-were-contacted-before-strikes---NBC.aspx?xy=rss",
-      "title_original": "Trump: Some Congress leaders were contacted before strikes - NBC.",
-      "published_at": "2026-12-28T15:13+01:00",
-      "time_pl": "15:13",
-      "title_pl": "Trump: Skontaktowano się z niektórymi przywódcami Kongresu przed strajkami – NBC.",
-      "summary_pl": "Wiadomość rynkowa (FinancialJuice) dotycząca spółek lub nastrojów na giełdzie USA.",
-      "category": "WAŻNE",
-      "impact": 4,
-      "direction": "SPADKOWY",
-      "ai": "fallback",
-      "translated_by": "mt",
-      "sentiment_pl": "NIEKORZYSTNA"
+      "url": "https://www.financialjuice.com/News/9909436/Dallas-Fed-Mfg-Bus-Index-Actual--19-Forecast-5-Previous-680.aspx?xy=rss",
+      "title_original": "Dallas Fed Mfg. Bus. Index Actual -1.9 (Forecast 5, Previous 6.80)",
+      "published_at": "2026-12-28T16:31+01:00",
+      "time_pl": "16:31",
+      "title_pl": "Indeks przemysłowy Dallas Fed spada do -1.9",
+      "summary_pl": "Słabsze od oczekiwań dane makroekonomiczne z Teksasu sygnalizują spowolnienie w sektorze wytwórczym.",
+      "category": "MAKRO",
+      "impact": 3,
+      "direction": "NEUTRALNY",
+      "ai": "gemini",
+      "sentiment_pl": "NEUTRALNA"
     }
   ],
   "analysis": {
-    "text_pl": "Na interwale 15m kontrakt NQ=F pokazuje tendencję wzrostową (EMA20 > EMA50 · RSI 55), kupujący mają przewagę. Najważniejsze czynniki: „Akcje Nvidia, AMD i Micron na czele wyprzedaży akcji producentów układów scalonych w związku z nadchodzącymi ograniczeniami eksportu w USA” (wpływ 4/5) oraz „Dolar zyskuje, a giełdy tracą, gdy amerykański atak na Kubę pogarsza nastroje inwestorów” (wpływ 4/5); kierunek warto potwierdzić na wykresie.",
-    "source": "fallback"
+    "text_pl": "Notowania kontraktów NQ=F na 15-minutowym wykresie utrzymują się powyżej średnich EMA20 i EMA50 przy RSI na poziomie 57, co wskazuje na wciąż widoczną bazową siłę popytu pomimo dziennego cofnięcia. Kluczowymi czynnikami presji na giełdę pozostają nagłe uderzenie militarne USA na Kubę oraz zaostrzenie restrykcji eksportowych na chipy AI do Chin.",
+    "source": "gemini"
   },
   "meta": {
-    "ai": "fallback",
-    "ai_note": "gemini-flash-latest: HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do | ponowienie Gemini najwcześniej po 10 min",
+    "ai": "gemini",
+    "ai_note": "gemini-3.5-flash-lite",
     "news_count": 20,
     "feeds": [
       "FinancialJuice: 100",
@@ -398,9 +394,9 @@
     "push_sent": [],
     "generator": "us100-market-radar backend",
     "ai_state": {
-      "last_attempt_at": "2026-12-28T19:25:52+00:00",
-      "last_ok": false,
-      "last_success_at": "2026-12-28T19:21:05+00:00"
+      "last_attempt_at": "2026-12-28T19:35:55+00:00",
+      "last_ok": true,
+      "last_success_at": "2026-12-28T19:35:55+00:00"
     }
   }
 }
