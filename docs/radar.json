@@ -1,49 +1,49 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-28T20:16:00+01:00",
-  "updated_time_pl": "20:16",
-  "updated_label": "Aktualizacja: 20:16 (czas PL)",
+  "updated_at": "2026-12-28T20:21:05+01:00",
+  "updated_time_pl": "20:21",
+  "updated_label": "Aktualizacja: 20:21 (czas PL)",
   "market": {
     "symbol": "^NDX",
     "label": "US100 (^NDX · na żywo · nie XTB)",
-    "price": 27862.53,
-    "price_pl": "27 862,5",
+    "price": 27885.38,
+    "price_pl": "27 885,4",
     "prev_close": 28003.51,
-    "change_pct": -0.503,
-    "change_pl": "-0,50% · dzisiaj",
+    "change_pct": -0.422,
+    "change_pl": "-0,42% · dzisiaj",
     "market_open": true,
     "data_stale": false,
     "status": "NA ŻYWO",
-    "last_trade_pl": "28.12.2026 20:16",
-    "last_trade_ts": 1798485361,
-    "day_high": 27885.56,
+    "last_trade_pl": "28.12.2026 20:21",
+    "last_trade_ts": 1798485662,
+    "day_high": 27887.756,
     "day_low": 27651.709,
     "data_ok": true,
     "note": "Cena indeksu Nasdaq 100 (^NDX) z Yahoo Finance na żywo – może różnić się od ceny US100 na XTB."
   },
   "trend": {
-    "status": "KONSOLIDACJA",
-    "basis": "Trend na żywo: ^NDX 20:16",
-    "detail": "EMA20 > EMA50 · RSI 52",
-    "ema5": 27857.54,
-    "ema20": 27844.23,
-    "ema50": 27827.13,
-    "rsi14": 52.4,
-    "atr14": 40.42,
-    "ema_gap_atr": 0.423,
-    "ema20_slope_1h": 9.58,
-    "close_15m": 27862.53,
-    "strength": 63,
+    "status": "WZROSTOWY",
+    "basis": "Trend na żywo: ^NDX 20:21",
+    "detail": "EMA20 > EMA50 · RSI 55",
+    "ema5": 27869.93,
+    "ema20": 27848.26,
+    "ema50": 27828.83,
+    "rsi14": 54.9,
+    "atr14": 41.89,
+    "ema_gap_atr": 0.464,
+    "ema20_slope_1h": 13.61,
+    "close_15m": 27885.38,
+    "strength": 66,
     "interval": "15m",
     "source": "^NDX",
-    "source_time_pl": "20:16",
-    "source_change_pct": -0.503,
+    "source_time_pl": "20:21",
+    "source_change_pct": -0.422,
     "move_now": {
       "status": "KONSOLIDACJA",
       "label": "teraz",
       "basis": "1m · ostatnie 25 min",
-      "bar_ts": 1798485359,
-      "range_high": 677.48,
+      "bar_ts": 1798485657,
+      "range_high": 677.98,
       "range_low": 676.7
     }
   },
@@ -271,7 +271,7 @@
     {
       "id": "2239e617062a7ad6",
       "source": "FinancialJuice",
-      "url": "https://www.financialjuice.com/News/9909252/Trump-Cubans-told-Rubio-they-want-peace---Fox-News.aspx?xy=rss",
+      "url": "https://www.financialjuice.com/News/9909252/Trump-Cubans-told-Rubio-they-want-peace---Fox-News.aspx",
       "title_original": "Trump: Cubans told Rubio they want peace - Fox News.",
       "published_at": "2026-12-28T14:09+01:00",
       "time_pl": "14:09",
@@ -302,7 +302,7 @@
     {
       "id": "20a2460976edde22",
       "source": "FinancialJuice",
-      "url": "https://www.financialjuice.com/News/9909560/Fed-bids-for-3-month-bills-total-89-bln.aspx?xy=rss",
+      "url": "https://www.financialjuice.com/News/9909560/Fed-bids-for-3-month-bills-total-89-bln.aspx",
       "title_original": "Fed bids for 3-month bills total $8.9 bln.",
       "published_at": "2026-12-28T18:45+01:00",
       "time_pl": "18:45",
@@ -318,7 +318,7 @@
     {
       "id": "ae31db794d936b9e",
       "source": "FinancialJuice",
-      "url": "https://www.financialjuice.com/News/9909450/Trump-ends-news-conference-on-Cuba.aspx?xy=rss",
+      "url": "https://www.financialjuice.com/News/9909450/Trump-ends-news-conference-on-Cuba.aspx",
       "title_original": "Trump ends news conference on Cuba",
       "published_at": "2026-12-28T16:40+01:00",
       "time_pl": "16:40",
@@ -347,23 +347,24 @@
       "sentiment_pl": "NEUTRALNA"
     },
     {
-      "id": "8f3a92a2a58a13f8",
+      "id": "e28bfdfc7f852a6b",
       "source": "FinancialJuice",
-      "url": "https://www.financialjuice.com/News/9909436/Dallas-Fed-Mfg-Bus-Index-Actual--19-Forecast-5-Previous-680.aspx?xy=rss",
-      "title_original": "Dallas Fed Mfg. Bus. Index Actual -1.9 (Forecast 5, Previous 6.80)",
-      "published_at": "2026-12-28T16:31+01:00",
-      "time_pl": "16:31",
-      "title_pl": "Indeks aktywności biznesowej Dallas Fed spada poniżej prognoz",
-      "summary_pl": "Gorsze dane makroekonomiczne z regionu Dallas sygnalizują spowolnienie w sektorze wytwórczym.",
-      "category": "MAKRO",
-      "impact": 3,
-      "direction": "NEUTRALNY",
-      "ai": "gemini",
-      "sentiment_pl": "NEUTRALNA"
+      "url": "https://www.financialjuice.com/News/9909321/Trump-Some-Congress-leaders-were-contacted-before-strikes---NBC.aspx",
+      "title_original": "Trump: Some Congress leaders were contacted before strikes - NBC.",
+      "published_at": "2026-12-28T15:13+01:00",
+      "time_pl": "15:13",
+      "title_pl": "Trump: Skontaktowano się z niektórymi przywódcami Kongresu przed strajkami – NBC.",
+      "summary_pl": "Wiadomość rynkowa (FinancialJuice) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "category": "WAŻNE",
+      "impact": 4,
+      "direction": "SPADKOWY",
+      "ai": "fallback",
+      "translated_by": "mt",
+      "sentiment_pl": "NIEKORZYSTNA"
     }
   ],
   "analysis": {
-    "text_pl": "Na 15-minutowym wykresie kontraktów NQ=F dominuje konsolidacja przy cenie 27862 pkt, gdzie EMA20 utrzymuje się delikatnie nad EMA50, a wskaźnik RSI na poziomie 52 wskazuje na równowagę sił. Kluczowymi czynnikami napędzającymi rynkową niepewność w ostatnich godzinach są militarny atak USA na Kubę oraz nowe restrykcje eksportowe uderzające w spółki półprzewodnikowe.",
+    "text_pl": "Notowania kontraktów na Nasdaq (NQ=F) utrzymują się powyżej średnich EMA20 i EMA50 przy wskaźniku RSI na poziomie 55, co wskazuje na dotychczasową techniczną przewagę kupujących. Jednak nastroje na rynku pozostają pod silną presją niedawnego ataku militarnego USA na Kubę oraz nowych ograniczeń w eksporcie zaawansowanych chipów do Chin.",
     "source": "gemini"
   },
   "meta": {
@@ -385,7 +386,7 @@
       "Yahoo Finance AAPL: 18",
       "Yahoo Finance MSFT: 19",
       "Google News Nasdaq: 100",
-      "Google News Fed: BLAD HTTPError",
+      "Google News Fed: 100",
       "Google News Big Tech: 100",
       "Google News Geopolitics: 100",
       "Federal Reserve: 20"
@@ -393,9 +394,9 @@
     "push_sent": [],
     "generator": "us100-market-radar backend",
     "ai_state": {
-      "last_attempt_at": "2026-12-28T19:16:00+00:00",
+      "last_attempt_at": "2026-12-28T19:21:05+00:00",
       "last_ok": true,
-      "last_success_at": "2026-12-28T19:16:00+00:00"
+      "last_success_at": "2026-12-28T19:21:05+00:00"
     }
   }
 }
