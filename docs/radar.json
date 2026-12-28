@@ -1,21 +1,21 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-28T15:16:02+01:00",
-  "updated_time_pl": "15:16",
-  "updated_label": "Aktualizacja: 15:16 (czas PL)",
+  "updated_at": "2026-12-28T15:21:09+01:00",
+  "updated_time_pl": "15:21",
+  "updated_label": "Aktualizacja: 15:21 (czas PL)",
   "market": {
     "symbol": "NQ=F",
     "label": "US100 (NQ=F · nie XTB)",
-    "price": 28096.75,
-    "price_pl": "28 096,8",
+    "price": 28098.0,
+    "price_pl": "28 098,0",
     "prev_close": 28272.5,
-    "change_pct": -0.622,
+    "change_pct": -0.617,
     "change_pl": "-0,62% · dzisiaj",
     "market_open": true,
     "data_stale": false,
     "status": "NA ŻYWO",
-    "last_trade_pl": "28.12.2026 15:06",
-    "last_trade_ts": 1798466761,
+    "last_trade_pl": "28.12.2026 15:11",
+    "last_trade_ts": 1798467069,
     "day_high": 28283.0,
     "day_low": 27861.0,
     "data_ok": true,
@@ -25,23 +25,23 @@
     "status": "WZROSTOWY",
     "basis": "15m · EMA5/20/50 + RSI",
     "detail": "Cena > EMA20 · RSI 66 (tło: EMA20 < EMA50)",
-    "ema5": 28063.41,
-    "ema20": 28018.83,
-    "ema50": 28034.97,
-    "rsi14": 66.3,
+    "ema5": 28063.83,
+    "ema20": 28018.95,
+    "ema50": 28035.02,
+    "rsi14": 66.4,
     "atr14": 41.25,
-    "ema_gap_atr": -0.391,
-    "ema20_slope_1h": 26.65,
-    "close_15m": 28096.75,
-    "strength": 56,
+    "ema_gap_atr": -0.39,
+    "ema20_slope_1h": 26.77,
+    "close_15m": 28098.0,
+    "strength": 57,
     "interval": "15m",
     "move_now": {
       "status": "WZROSTOWY",
       "label": "teraz",
       "basis": "5m · ostatnie 90 min",
-      "bar_ts": 1798466400,
-      "range_high": 28097.5,
-      "range_low": 27951.25
+      "bar_ts": 1798466700,
+      "range_high": 28103.0,
+      "range_low": 27954.5
     }
   },
   "news": [
@@ -61,22 +61,6 @@
       "sentiment_pl": "NIEKORZYSTNA"
     },
     {
-      "id": "a1a733382f47d9fd",
-      "source": "Investing.com Stocks",
-      "url": "https://www.investing.com/news/stock-market-news/premarket-movers--nvidia-micron-fall-usa-rare-earth-jumps-5104498",
-      "title_original": "U.S. stock futures fall as Cuba strikes, AI chip curbs weigh on tech shares",
-      "published_at": "2026-12-28T14:53+01:00",
-      "time_pl": "14:53",
-      "title_pl": "Kontrakty terminowe na amerykańskie akcje spadają po atakach Kuby, a ograniczenia chipów AI wywierają wpływ na akcje spółek technologicznych",
-      "summary_pl": "Wiadomość rynkowa (Investing.com Stocks) dotycząca spółek lub nastrojów na giełdzie USA.",
-      "category": "WAŻNE",
-      "impact": 4,
-      "direction": "SPADKOWY",
-      "ai": "fallback",
-      "translated_by": "mt",
-      "sentiment_pl": "NIEKORZYSTNA"
-    },
-    {
       "id": "c22940149a6e151d",
       "source": "Investing.com Stocks",
       "url": "https://www.investing.com/news/stock-market-news/crypto-stocks-slide-premarket-as-bitcoin-drops-on-chipcurb-jitters-5104513",
@@ -93,19 +77,33 @@
       "sentiment_pl": "NIEKORZYSTNA"
     },
     {
+      "id": "2d3a619a3853fa5d",
+      "source": "Google News Nasdaq / NewsBreak: Local News & Alerts",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOLWRibXlhT3ZGWE9CTDh1OVdLLTVYbjh5MzByLVJhMk9wckg3ZjhOdWZKWkZieHZsTW8zM0FJWmpOeHQtcm4zazJEWnlfQzBlVXFkd3ZjS0t5YWxjMmFGWXE3dDY1ak9xU1dhVFVzekJ6dGhZUG12X3J6S3VGaTR2NlA1VU9rU25pWi00QlJZTVp3RW1uZTNLTmpocHBCTndtcUVfdTBZUXZvbDNuQVRzZjRaWFprMFk1RktXLXRiSlJocGl3MmtscWF0U1pNUVJmVTNr?oc=5",
+      "title_original": "Nasdaq 100 Futures Drop Nearly 1.5% After US Launches Military Strike on Cuba",
+      "published_at": "2026-12-28T10:28+01:00",
+      "time_pl": "10:28",
+      "title_pl": "Kontrakty na Nasdaq 100 spadają o prawie 1,5% po ataku na Kubę",
+      "summary_pl": "Kontrakty terminowe mocno reagują spadkami na nieoczekiwane wydarzenia polityczne.",
+      "category": "WAŻNE",
+      "impact": 4,
+      "direction": "SPADKOWY",
+      "ai": "gemini",
+      "sentiment_pl": "NIEKORZYSTNA"
+    },
+    {
       "id": "d024dd2b08e8d0bf",
       "source": "Yahoo Finance NDX",
       "url": "https://finance.yahoo.com/markets/stocks/articles/premarket-movers-nvidia-micron-fall-125729311.html?.tsrc=rss",
       "title_original": "Premarket movers: Nvidia, Micron fall; USA Rare Earth jumps",
       "published_at": "2026-12-28T13:57+01:00",
       "time_pl": "13:57",
-      "title_pl": "Zmiany przed otwarciem sesji: spadki Nvidia, Micron; wzrost USA Rare Earth",
-      "summary_pl": "Istotna wiadomość rynkowa (Yahoo Finance NDX) – warto obserwować reakcję US100.",
+      "title_pl": "Ruchy przed sesją: Nvidia i Micron w dół, USA Rare Earth w górę",
+      "summary_pl": "Sektor półprzewodników znajduje się pod presją nowych restrykcji i geopolityki.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "NEUTRALNY",
-      "ai": "fallback",
-      "translated_by": "mt",
+      "ai": "gemini",
       "sentiment_pl": "NEUTRALNA"
     },
     {
@@ -316,12 +314,12 @@
     }
   ],
   "analysis": {
-    "text_pl": "Na interwale 15m kontrakt NQ=F pokazuje tendencję wzrostową (Cena > EMA20 · RSI 66 (tło: EMA20 < EMA50)), kupujący mają przewagę. Najważniejsze czynniki: „Kontrakty terminowe na amerykańskie akcje spadają po atakach Kuby, a ograniczenia chipów AI wywierają wpływ na akcje spółek technologicznych” (wpływ 4/5) oraz „Spadek akcji kryptowalutowych przed sesją giełdową, gdy Bitcoin traci na wartości z powodu obaw związanych z ograniczeniem produkcji chipów” (wpływ 4/5); kierunek warto potwierdzić na wykresie.",
-    "source": "fallback"
+    "text_pl": "Wykres kontraktów NQ=F na interwale 15m pokazuje układ z ceną powyżej EMA20 przy RSI na poziomie 66, choć tło średnich EMA pozostaje spadkowe. Presję na indeks wywierają przede wszystkim nagły atak wojskowy USA na Kubę oraz wdrożenie restrykcji eksportowych na chipy do Chin.",
+    "source": "gemini"
   },
   "meta": {
-    "ai": "fallback",
-    "ai_note": "gemini-flash-latest: HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do | ponowienie Gemini najwcześniej po 10 min",
+    "ai": "gemini",
+    "ai_note": "gemini-3.5-flash-lite",
     "news_count": 17,
     "feeds": [
       "FinancialJuice: 100",
@@ -337,20 +335,18 @@
       "Yahoo Finance NVDA: 19",
       "Yahoo Finance AAPL: 20",
       "Yahoo Finance MSFT: 19",
-      "Google News Nasdaq: BLAD HTTPError",
+      "Google News Nasdaq: 100",
       "Google News Fed: 100",
       "Google News Big Tech: 100",
       "Google News Geopolitics: 100",
-      "Federal Reserve: BLAD HTTPError"
+      "Federal Reserve: 20"
     ],
-    "push_sent": [
-      "Trump: Skontaktowano się z niektórymi przywódcami Kongresu przed strajkami – NBC."
-    ],
+    "push_sent": [],
     "generator": "us100-market-radar backend",
     "ai_state": {
-      "last_attempt_at": "2026-12-28T14:11:08+00:00",
-      "last_ok": false,
-      "last_success_at": "2026-12-28T13:51:08+00:00"
+      "last_attempt_at": "2026-12-28T14:21:09+00:00",
+      "last_ok": true,
+      "last_success_at": "2026-12-28T14:21:09+00:00"
     }
   }
 }
