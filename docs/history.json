@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T00:11:23+01:00",
-  "updated_label": "Historia zaktualizowana: 29.12.2026 00:11 (czas PL)",
+  "updated_at": "2026-12-29T00:16:06+01:00",
+  "updated_label": "Historia zaktualizowana: 29.12.2026 00:16 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2026-12-28T23:11:23+00:00",
   "items": [
@@ -84,7 +84,7 @@
       "id": "eb9c315c119e5457",
       "title_pl": "Amerykańskie spółki technologiczne i chińskie akcje tracą w tandemie",
       "title_original": "US Tech Stocks and China Concept Stocks Fall in Tandem; Nvidia Drops Over 2%, Bilibili Plunges More Than 6%",
-      "summary_pl": "Negatywne nastroje wokół relacji US-Chiny wyprzedają papiery technologiczne o dużym udziale w indeksie.",
+      "summary_pl": "Nvidia notuje wyraźny spadek na tle pogarszających się relacji handlowych z Państwem Środka.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "SPADKOWY",
@@ -1176,7 +1176,7 @@
           "id": "eb9c315c119e5457",
           "title_pl": "Amerykańskie spółki technologiczne i chińskie akcje tracą w tandemie",
           "title_original": "US Tech Stocks and China Concept Stocks Fall in Tandem; Nvidia Drops Over 2%, Bilibili Plunges More Than 6%",
-          "summary_pl": "Negatywne nastroje wokół relacji US-Chiny wyprzedają papiery technologiczne o dużym udziale w indeksie.",
+          "summary_pl": "Nvidia notuje wyraźny spadek na tle pogarszających się relacji handlowych z Państwem Środka.",
           "category": "WAŻNE",
           "impact": 4,
           "direction": "SPADKOWY",
