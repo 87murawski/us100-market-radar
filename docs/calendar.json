@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-28T21:21:32+01:00",
-  "updated_label": "Kalendarz zaktualizowany: 28.12.2026 21:21 (czas PL)",
+  "updated_at": "2026-12-28T21:25:53+01:00",
+  "updated_label": "Kalendarz zaktualizowany: 28.12.2026 21:25 (czas PL)",
   "timezone": "Europe/Warsaw",
   "note": "Godziny w czasie polskim. Przypomnienie ok. 15 minut przed wydarzeniami o wysokiej ważności.",
   "sources": [
-    "ForexFactory thisweek: błąd HTTPError",
+    "ForexFactory thisweek: 38",
     "ForexFactory nextweek: błąd HTTPError",
     "BEA: ok",
     "Census: ok",
@@ -24,7 +24,7 @@
       "reminder": true,
       "forecast": "",
       "previous": "",
-      "source": "Rezerwa Federalna (3 tygodnie po posiedzeniu)"
+      "source": "Forex Factory"
     },
     {
       "id": "ccaf9187ee04",
@@ -39,6 +39,20 @@
       "forecast": "",
       "previous": "",
       "source": "Departament Pracy USA (publikacja co czwartek)"
+    },
+    {
+      "id": "1ea47c1d9e41",
+      "title_pl": "Święto w USA: dzień wolny od handlu",
+      "time_utc": "2027-01-01T13:00+00:00",
+      "time_pl": "2027-01-01T14:00+01:00",
+      "date": "2027-01-01",
+      "hour_pl": "14:00",
+      "date_pl": "piątek, 01.01.2027",
+      "importance": "święto",
+      "reminder": false,
+      "forecast": "",
+      "previous": "",
+      "source": "Forex Factory"
     },
     {
       "id": "9aecfce3b66f",

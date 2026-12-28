@@ -1,50 +1,50 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-28T21:21:32+01:00",
-  "updated_time_pl": "21:21",
-  "updated_label": "Aktualizacja: 21:21 (czas PL)",
+  "updated_at": "2026-12-28T21:25:53+01:00",
+  "updated_time_pl": "21:25",
+  "updated_label": "Aktualizacja: 21:25 (czas PL)",
   "market": {
     "symbol": "^NDX",
     "label": "US100 (^NDX · na żywo · nie XTB)",
-    "price": 27899.4,
-    "price_pl": "27 899,4",
+    "price": 27909.91,
+    "price_pl": "27 909,9",
     "prev_close": 28003.51,
-    "change_pct": -0.372,
-    "change_pl": "-0,37% · dzisiaj",
+    "change_pct": -0.334,
+    "change_pl": "-0,33% · dzisiaj",
     "market_open": true,
     "data_stale": false,
     "status": "NA ŻYWO",
-    "last_trade_pl": "28.12.2026 21:21",
-    "last_trade_ts": 1798489291,
-    "day_high": 27909.518,
+    "last_trade_pl": "28.12.2026 21:25",
+    "last_trade_ts": 1798489552,
+    "day_high": 27913.623,
     "day_low": 27651.709,
     "data_ok": true,
     "note": "Cena indeksu Nasdaq 100 (^NDX) z Yahoo Finance na żywo – może różnić się od ceny US100 na XTB."
   },
   "trend": {
     "status": "WZROSTOWY",
-    "basis": "Trend na żywo: ^NDX 21:21",
-    "detail": "EMA20 > EMA50 · RSI 56",
-    "ema5": 27892.18,
-    "ema20": 27864.55,
-    "ema50": 27839.03,
-    "rsi14": 55.7,
-    "atr14": 38.1,
-    "ema_gap_atr": 0.67,
-    "ema20_slope_1h": 14.71,
-    "close_15m": 27899.4,
-    "strength": 72,
+    "basis": "Trend na żywo: ^NDX 21:25",
+    "detail": "EMA20 > EMA50 · RSI 57",
+    "ema5": 27899.22,
+    "ema20": 27866.92,
+    "ema50": 27840.04,
+    "rsi14": 57.0,
+    "atr14": 38.37,
+    "ema_gap_atr": 0.7,
+    "ema20_slope_1h": 17.08,
+    "close_15m": 27909.91,
+    "strength": 74,
     "interval": "15m",
     "source": "^NDX",
-    "source_time_pl": "21:21",
-    "source_change_pct": -0.372,
+    "source_time_pl": "21:25",
+    "source_change_pct": -0.334,
     "move_now": {
       "status": "WZROSTOWY",
       "label": "teraz",
       "basis": "1m · ostatnie 25 min",
-      "bar_ts": 1798489289,
-      "range_high": 678.47,
-      "range_low": 677.42
+      "bar_ts": 1798489553,
+      "range_high": 678.57,
+      "range_low": 677.54
     }
   },
   "news": [
@@ -53,8 +53,8 @@
       "source": "Investing.com Economy",
       "url": "https://www.investing.com/news/economy-news/stocks-hesitant-as-us-bill-to-curb-chinas-chip-access-casts-shadow-5104225",
       "title_original": "World stocks under pressure, dollar gains after US strike on Cuba",
-      "published_at": "2026-12-28T21:00+01:00",
-      "time_pl": "21:00",
+      "published_at": "2026-12-28T21:06+01:00",
+      "time_pl": "21:06",
       "title_pl": "Światowe giełdy pod presją, dolar rośnie po uderzeniu USA w Kubę",
       "summary_pl": "Wzrost awersji do ryzyka wspiera walutę USA kosztem ryzykownych aktywów.",
       "category": "WAŻNE",
@@ -363,7 +363,7 @@
     }
   ],
   "analysis": {
-    "text_pl": "Notowania kontraktów na Nasdaq 100 utrzymują krótkoterminową tendencję wzrostową na 15-minutowym interwale, gdzie EMA20 pozostaje powyżej EMA50 przy wskaźniku RSI na poziomie 56. Niemniej jednak presję na rynki wywierają ostatnie doniesienia o amerykańskim uderzeniu militarnym na Kubę oraz nowe restrykcje eksportowe na chipy.",
+    "text_pl": "Notowania kontraktów NQ=F na interwale 15m utrzymują się powyżej linii EMA20 i EMA50 przy RSI na poziomie 57, co technicznie wskazuje na panującą strukturę wzrostową. Jednak rynkowe nastroje pozostają pod silną presją niedawnego ataku militarnego USA na Kubę oraz nowych obostrzeń wokół eksportu chipów do Chin.",
     "source": "gemini"
   },
   "meta": {
@@ -393,9 +393,9 @@
     "push_sent": [],
     "generator": "us100-market-radar backend",
     "ai_state": {
-      "last_attempt_at": "2026-12-28T20:21:32+00:00",
+      "last_attempt_at": "2026-12-28T20:25:53+00:00",
       "last_ok": true,
-      "last_success_at": "2026-12-28T20:21:32+00:00"
+      "last_success_at": "2026-12-28T20:25:53+00:00"
     }
   }
 }
