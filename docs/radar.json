@@ -1,21 +1,21 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-28T21:31:30+01:00",
-  "updated_time_pl": "21:31",
-  "updated_label": "Aktualizacja: 21:31 (czas PL)",
+  "updated_at": "2026-12-28T21:36:01+01:00",
+  "updated_time_pl": "21:36",
+  "updated_label": "Aktualizacja: 21:36 (czas PL)",
   "market": {
     "symbol": "^NDX",
     "label": "US100 (^NDX · na żywo · nie XTB)",
-    "price": 27895.55,
-    "price_pl": "27 895,5",
+    "price": 27903.18,
+    "price_pl": "27 903,2",
     "prev_close": 28003.51,
-    "change_pct": -0.386,
-    "change_pl": "-0,39% · dzisiaj",
+    "change_pct": -0.358,
+    "change_pl": "-0,36% · dzisiaj",
     "market_open": true,
     "data_stale": false,
     "status": "NA ŻYWO",
-    "last_trade_pl": "28.12.2026 21:31",
-    "last_trade_ts": 1798489890,
+    "last_trade_pl": "28.12.2026 21:35",
+    "last_trade_ts": 1798490159,
     "day_high": 27913.623,
     "day_low": 27651.709,
     "data_ok": true,
@@ -23,28 +23,28 @@
   },
   "trend": {
     "status": "WZROSTOWY",
-    "basis": "Trend na żywo: ^NDX 21:31",
-    "detail": "EMA20 > EMA50 · RSI 55",
-    "ema5": 27891.79,
-    "ema20": 27866.87,
-    "ema50": 27840.97,
-    "rsi14": 55.2,
-    "atr14": 35.98,
-    "ema_gap_atr": 0.72,
-    "ema20_slope_1h": 14.77,
-    "close_15m": 27895.55,
-    "strength": 73,
+    "basis": "Trend na żywo: ^NDX 21:35",
+    "detail": "EMA20 > EMA50 · RSI 56",
+    "ema5": 27896.38,
+    "ema20": 27868.39,
+    "ema50": 27841.61,
+    "rsi14": 56.1,
+    "atr14": 36.67,
+    "ema_gap_atr": 0.73,
+    "ema20_slope_1h": 16.29,
+    "close_15m": 27903.18,
+    "strength": 74,
     "interval": "15m",
     "source": "^NDX",
-    "source_time_pl": "21:31",
-    "source_change_pct": -0.386,
+    "source_time_pl": "21:35",
+    "source_change_pct": -0.358,
     "move_now": {
       "status": "KONSOLIDACJA",
       "label": "teraz",
       "basis": "1m · ostatnie 25 min",
-      "bar_ts": 1798489888,
+      "bar_ts": 1798490161,
       "range_high": 678.57,
-      "range_low": 677.74
+      "range_low": 677.94
     }
   },
   "news": [
@@ -253,6 +253,21 @@
       "sentiment_pl": "NIEKORZYSTNA"
     },
     {
+      "id": "e28bfdfc7f852a6b",
+      "source": "FinancialJuice",
+      "url": "https://www.financialjuice.com/News/9909321/Trump-Some-Congress-leaders-were-contacted-before-strikes---NBC.aspx?xy=rss",
+      "title_original": "Trump: Some Congress leaders were contacted before strikes - NBC.",
+      "published_at": "2026-12-28T15:13+01:00",
+      "time_pl": "15:13",
+      "title_pl": "Trump: Lideri Kongresu zostali poinformowani przed uderzeniami",
+      "summary_pl": "Reakcja polityczna w kraju może wpłynąć na stabilność nastrojów wokół akcji.",
+      "category": "WAŻNE",
+      "impact": 4,
+      "direction": "SPADKOWY",
+      "ai": "gemini",
+      "sentiment_pl": "NIEKORZYSTNA"
+    },
+    {
       "id": "978c1b7bd4c49e41",
       "source": "Google News Nasdaq / marketscreener.com",
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNcXZ3YlpaLXlWVUl4anZkVkxvLUNEQ3p2Z2dJMUpMbnhPMThCaXNrSTlNa2I1aHdpeUZVU05XeEtMbS11bF9FYWFuUnpPUjFueDVaYzdKYWpQTGNfNE1XMndFUlN6MDRKeXVXNU1tcVRDSjBGWTk5LWpuMFhZT2dYNXFDaDZucWtERTR2MTVRSldOck93MGNFcFZudlc2N3B4aWxXNEx4NUVkRDVfQTJPVHFBRTIxb1ZlNGpSOEo3My1pb3Y4UWZYYUMxTFE4d1dqb0NSbVZ5MA?oc=5",
@@ -331,38 +346,24 @@
       "sentiment_pl": "NEUTRALNA"
     },
     {
-      "id": "8f3a92a2a58a13f8",
+      "id": "7d533976dd23a42c",
       "source": "FinancialJuice",
-      "url": "https://www.financialjuice.com/News/9909436/Dallas-Fed-Mfg-Bus-Index-Actual--19-Forecast-5-Previous-680.aspx?xy=rss",
-      "title_original": "Dallas Fed Mfg. Bus. Index Actual -1.9 (Forecast 5, Previous 6.80)",
-      "published_at": "2026-12-28T16:31+01:00",
-      "time_pl": "16:31",
-      "title_pl": "Indeks aktywności biznesowej Dallas Fed spada do -1.9",
-      "summary_pl": "Słabsze dane makroekonomiczne z przemysłu mogą wpływać na nastroje inwestorów na Wall Street.",
+      "url": "https://www.financialjuice.com/News/9909309/Effective-Fed-funds-rate-414-Dec-24-vs-414-Dec-23.aspx?xy=rss",
+      "title_original": "Effective Fed funds rate 4.14% Dec. 24 vs 4.14% Dec. 23",
+      "published_at": "2026-12-28T14:59+01:00",
+      "time_pl": "14:59",
+      "title_pl": "Efektywna stopa funduszy Fed 4,14% 24 grudnia w porównaniu z 4,14% 23 grudnia",
+      "summary_pl": "Informacja makroekonomiczna (FinancialJuice), która może wpłynąć na nastroje na Nasdaq 100.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "NEUTRALNY",
-      "ai": "gemini",
+      "ai": "fallback",
+      "translated_by": "mt",
       "sentiment_pl": "NEUTRALNA"
-    },
-    {
-      "id": "e28bfdfc7f852a6b",
-      "source": "FinancialJuice",
-      "url": "https://www.financialjuice.com/News/9909321/Trump-Some-Congress-leaders-were-contacted-before-strikes---NBC.aspx?xy=rss",
-      "title_original": "Trump: Some Congress leaders were contacted before strikes - NBC.",
-      "published_at": "2026-12-28T15:13+01:00",
-      "time_pl": "15:13",
-      "title_pl": "Trump: Lideri Kongresu zostali poinformowani przed uderzeniami",
-      "summary_pl": "Reakcja polityczna w kraju może wpłynąć na stabilność nastrojów wokół akcji.",
-      "category": "WAŻNE",
-      "impact": 4,
-      "direction": "SPADKOWY",
-      "ai": "gemini",
-      "sentiment_pl": "NIEKORZYSTNA"
     }
   ],
   "analysis": {
-    "text_pl": "Notowania kontraktów NQ=F na interwale 15-minutowym utrzymują układ wzrostowy powyżej EMA20 i EMA50 przy RSI na poziomie 55, mimo dzisiejszej dziennej korekty o 0.39%. Głównym czynnikiem determinującym nastroje pozostaje nagła eskalacja geopolityczna wokół amerykańskiego uderzenia militarnego na Kubę oraz nowe restrykcje eksportowe na chipy do Chin.",
+    "text_pl": "Notowania kontraktów NQ=F utrzymują się powyżej EMA20 i EMA50 przy RSI na poziomie 56, co wskazuje na dotychczasową obronę trendu wzrostowego na interwale 15m pomimo dzisiejszej korekty. Presję wywołują jednak nagłe napięcia geopolityczne wokół ataku USA na Kubę oraz obawy o nowe ograniczenia eksportu chipów do Chin.",
     "source": "gemini"
   },
   "meta": {
@@ -392,9 +393,9 @@
     "push_sent": [],
     "generator": "us100-market-radar backend",
     "ai_state": {
-      "last_attempt_at": "2026-12-28T20:31:30+00:00",
+      "last_attempt_at": "2026-12-28T20:36:01+00:00",
       "last_ok": true,
-      "last_success_at": "2026-12-28T20:31:30+00:00"
+      "last_success_at": "2026-12-28T20:36:01+00:00"
     }
   }
 }
