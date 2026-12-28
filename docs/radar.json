@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-28T23:41:06+01:00",
-  "updated_time_pl": "23:41",
-  "updated_label": "Aktualizacja: 23:41 (czas PL)",
+  "updated_at": "2026-12-28T23:46:07+01:00",
+  "updated_time_pl": "23:46",
+  "updated_label": "Aktualizacja: 23:46 (czas PL)",
   "market": {
     "symbol": "^NDX",
     "label": "US100 (^NDX · zamknięcie sesji 22:00 · nie XTB)",
@@ -19,41 +19,41 @@
     "day_high": 27949.277,
     "day_low": 27651.709,
     "data_ok": true,
-    "note": "Cena zamknięcia indeksu Nasdaq 100 (^NDX) o 22:00 z Yahoo Finance – może różnić się od ceny US100 na XTB. Po sesji QQQ: -0,26% względem zamknięcia; tendencja i strzałka 'teraz' są liczone na żywo z QQQ.",
+    "note": "Cena zamknięcia indeksu Nasdaq 100 (^NDX) o 22:00 z Yahoo Finance – może różnić się od ceny US100 na XTB. Po sesji QQQ: -0,29% względem zamknięcia; tendencja i strzałka 'teraz' są liczone na żywo z QQQ.",
     "live_qqq": {
       "symbol": "QQQ",
-      "price": 679.07,
+      "price": 678.88,
       "prev_close": 680.84,
-      "change_pct": -0.26,
-      "time_pl": "23:41",
-      "time_ts": 1798497660,
-      "label": "QQQ na żywo: -0,26% (23:41) · nie XTB",
-      "change_15m_pct": 0.047,
-      "change_15m_label": "15 min: +0,05%"
+      "change_pct": -0.288,
+      "time_pl": "23:44",
+      "time_ts": 1798497864,
+      "label": "QQQ na żywo: -0,29% (23:44) · nie XTB",
+      "change_15m_pct": -0.003,
+      "change_15m_label": "15 min: -0,00%"
     }
   },
   "trend": {
     "status": "WZROSTOWY",
-    "basis": "Trend na żywo: QQQ 23:41",
-    "detail": "EMA20 > EMA50 · RSI 64 · QQQ -0,26% (po sesji)",
-    "ema5": 678.96,
-    "ema20": 678.12,
-    "ema50": 677.29,
-    "rsi14": 63.6,
+    "basis": "Trend na żywo: QQQ 23:44",
+    "detail": "EMA20 > EMA50 · RSI 62 · QQQ -0,29% (po sesji)",
+    "ema5": 678.87,
+    "ema20": 678.09,
+    "ema50": 677.28,
+    "rsi14": 62.0,
     "atr14": 0.75,
-    "ema_gap_atr": 1.107,
-    "ema20_slope_1h": 0.42,
-    "close_15m": 679.07,
-    "strength": 91,
+    "ema_gap_atr": 1.081,
+    "ema20_slope_1h": 0.39,
+    "close_15m": 678.88,
+    "strength": 89,
     "interval": "15m",
     "source": "QQQ",
-    "source_time_pl": "23:41",
-    "source_change_pct": -0.26,
+    "source_time_pl": "23:44",
+    "source_change_pct": -0.288,
     "move_now": {
       "status": "KONSOLIDACJA",
       "label": "teraz",
       "basis": "1m · ostatnie 25 min",
-      "bar_ts": 1798497660,
+      "bar_ts": 1798497864,
       "range_high": 679.07,
       "range_low": 678.67
     }
@@ -173,45 +173,13 @@
       "title_original": "Trump on Cuba: Phase one starts now, but it's not the end",
       "published_at": "2026-12-28T16:35+01:00",
       "time_pl": "16:35",
-      "title_pl": "Trump w sprawie Kuby: pierwsza faza się zaczyna, ale to nie koniec",
-      "summary_pl": "Zapowiedź dalszych potencjalnych działań utrzymuje niepewność polityczną.",
+      "title_pl": "Trump w sprawie Kuby: faza pierwsza się zaczyna, ale to nie koniec",
+      "summary_pl": "Groźba eskalacji konfliktu ogranicza apetyt inwestorów na ryzykowne aktywa.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "SPADKOWY",
       "ai": "gemini",
       "sentiment_pl": "NIEKORZYSTNA"
-    },
-    {
-      "id": "e28bfdfc7f852a6b",
-      "source": "FinancialJuice",
-      "url": "https://www.financialjuice.com/News/9909321/Trump-Some-Congress-leaders-were-contacted-before-strikes---NBC.aspx?xy=rss",
-      "title_original": "Trump: Some Congress leaders were contacted before strikes - NBC.",
-      "published_at": "2026-12-28T15:13+01:00",
-      "time_pl": "15:13",
-      "title_pl": "Trump: Skontaktowano się z niektórymi przywódcami Kongresu przed atakami – NBC.",
-      "summary_pl": "Wiadomość rynkowa (FinancialJuice) dotycząca spółek lub nastrojów na giełdzie USA.",
-      "category": "WAŻNE",
-      "impact": 4,
-      "direction": "SPADKOWY",
-      "ai": "fallback",
-      "translated_by": "mt",
-      "sentiment_pl": "NIEKORZYSTNA"
-    },
-    {
-      "id": "2239e617062a7ad6",
-      "source": "FinancialJuice",
-      "url": "https://www.financialjuice.com/News/9909252/Trump-Cubans-told-Rubio-they-want-peace---Fox-News.aspx?xy=rss",
-      "title_original": "Trump: Cubans told Rubio they want peace - Fox News.",
-      "published_at": "2026-12-28T14:09+01:00",
-      "time_pl": "14:09",
-      "title_pl": "Trump: Kubańczycy powiedzieli Rubio, że chcą pokoju – Fox News.",
-      "summary_pl": "Wiadomość rynkowa (FinancialJuice) dotycząca spółek lub nastrojów na giełdzie USA.",
-      "category": "WAŻNE",
-      "impact": 4,
-      "direction": "WZROSTOWY",
-      "ai": "fallback",
-      "translated_by": "mt",
-      "sentiment_pl": "KORZYSTNA"
     },
     {
       "id": "ae31db794d936b9e",
@@ -221,12 +189,27 @@
       "published_at": "2026-12-28T16:40+01:00",
       "time_pl": "16:40",
       "title_pl": "Trump kończy konferencję prasową poświęconą sytuacji w sprawie Kuby",
-      "summary_pl": "Wypowiedzi amerykańskiego przywódcy podtrzymują obawy o dalszą eskalację konfliktu.",
+      "summary_pl": "Wypowiedzi polityczne zwiększają niepewność rynkową i napędzają zmienność giełdową.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "NEUTRALNY",
       "ai": "gemini",
       "sentiment_pl": "NEUTRALNA"
+    },
+    {
+      "id": "2239e617062a7ad6",
+      "source": "FinancialJuice",
+      "url": "https://www.financialjuice.com/News/9909252/Trump-Cubans-told-Rubio-they-want-peace---Fox-News.aspx?xy=rss",
+      "title_original": "Trump: Cubans told Rubio they want peace - Fox News.",
+      "published_at": "2026-12-28T14:09+01:00",
+      "time_pl": "14:09",
+      "title_pl": "Trump: Kubańczycy przekazali przez Rubio, że pragną pokoju",
+      "summary_pl": "Sygnały o potencjalnej dyplomatycznej deeskalacji mogą ograniczyć spadki akcji.",
+      "category": "WAŻNE",
+      "impact": 4,
+      "direction": "WZROSTOWY",
+      "ai": "gemini",
+      "sentiment_pl": "KORZYSTNA"
     },
     {
       "id": "8f3a92a2a58a13f8",
@@ -242,10 +225,25 @@
       "direction": "NEUTRALNY",
       "ai": "gemini",
       "sentiment_pl": "NEUTRALNA"
+    },
+    {
+      "id": "e28bfdfc7f852a6b",
+      "source": "FinancialJuice",
+      "url": "https://www.financialjuice.com/News/9909321/Trump-Some-Congress-leaders-were-contacted-before-strikes---NBC.aspx?xy=rss",
+      "title_original": "Trump: Some Congress leaders were contacted before strikes - NBC.",
+      "published_at": "2026-12-28T15:13+01:00",
+      "time_pl": "15:13",
+      "title_pl": "Trump: niektórzy liderzy Kongresu zostali poinformowani przed atakiem",
+      "summary_pl": "Kwestie polityczne wokół decyzji USA dodają element niepewności regulacyjnej.",
+      "category": "WAŻNE",
+      "impact": 4,
+      "direction": "SPADKOWY",
+      "ai": "gemini",
+      "sentiment_pl": "NIEKORZYSTNA"
     }
   ],
   "analysis": {
-    "text_pl": "Wskaźnik QQQ porusza się w krótkoterminowym trendzie wzrostowym (EMA20 > EMA50, RSI na poziomie 64), choć po sesji notuje lekką stratę -0,26% przy zamkniętym rynku. Głównymi czynnikami napędzającymi nastroje pozostają nagły amerykański atak militarny na Kubę oraz zaostrzenie restrykcji eksportowych na chipy do Chin.",
+    "text_pl": "Fundusz QQQ odnotował spadek o 0,28% po sesji, utrzymując jednak techniczną przewagę kupujących dzięki wskaźnikowi RSI na poziomie 62 oraz układowi EMA20 powyżej EMA50. Głównymi czynnikami determinującymi nastroje rynkowe w ostatnich godzinach są nagły atak wojskowy USA na Kubę oraz nowe obawy wokół ograniczeń eksportu chipów do Chin.",
     "source": "gemini"
   },
   "meta": {
@@ -275,9 +273,9 @@
     "push_sent": [],
     "generator": "us100-market-radar backend",
     "ai_state": {
-      "last_attempt_at": "2026-12-28T22:41:06+00:00",
+      "last_attempt_at": "2026-12-28T22:46:07+00:00",
       "last_ok": true,
-      "last_success_at": "2026-12-28T22:41:06+00:00"
+      "last_success_at": "2026-12-28T22:46:07+00:00"
     }
   }
 }
