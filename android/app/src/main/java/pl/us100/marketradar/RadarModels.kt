@@ -30,6 +30,8 @@ data class NewsItem(
     val timePl: String,
     val source: String,
     val url: String,
+    val publishedAtMs: Long? = null,
+    val titleOriginal: String? = null,
 )
 
 data class RadarData(
@@ -55,7 +57,10 @@ data class RadarData(
     val news: List<NewsItem>,
     val analysisPl: String,
     val aiSource: String,
+    val phoneNewsLabel: String = "",
 ) {
+    fun withPhoneLabel(label: String): RadarData = if (label.isBlank()) this else copy(phoneNewsLabel = label)
+
     /** Łączy dane z radar.json z bezpośrednim notowaniem z telefonu oraz aktualnym zegarem CME. */
     fun withLiveAndSchedule(
         live: LiveMarketSnapshot?,
@@ -73,15 +78,7 @@ data class RadarData(
         val newsInstant = MarketSchedule.parseIsoInstant(updatedAtIso)
         val (newsFresh, isNewsStale) = MarketSchedule.formatNewsFreshnessPl(now, newsInstant, mStatus.open)
 
-        val mergedNews = if (directNews.isEmpty()) news else {
-            val existingUrls = news.map { DirectNewsClient.normalizeUrl(it.url) }.toHashSet()
-            val existingTitles = news.map { it.titlePl.lowercase().trim() }.toHashSet()
-            val extras = directNews.filter {
-                DirectNewsClient.normalizeUrl(it.url) !in existingUrls &&
-                    it.titlePl.lowercase().trim() !in existingTitles
-            }
-            (extras + news).take(20)
-        }
+        val mergedNews = mergeNews(news, directNews)
 
         val effectivePricePl = if (useLive) live!!.pricePl() else pricePl
         val effectiveChangePct = if (useLive) live!!.changePct else changePct
@@ -119,6 +116,29 @@ data class RadarData(
     }
 
     companion object {
+        /** Scala wiadomości z serwera i pobrane przez telefon, usuwa duplikaty i sortuje od najnowszych. */
+        fun mergeNews(server: List<NewsItem>, direct: List<NewsItem>): List<NewsItem> {
+            if (direct.isEmpty()) return sortNewest(server)
+            val urls = server.map { DirectNewsClient.normalizeUrl(it.url) }.filter { it.isNotEmpty() }.toHashSet()
+            val titles = HashSet<String>()
+            for (n in server) {
+                titles.add(DirectNewsClient.normTitle(n.titlePl))
+                n.titleOriginal?.let { titles.add(DirectNewsClient.normTitle(it)) }
+            }
+            val extras = direct.filter {
+                val u = DirectNewsClient.normalizeUrl(it.url)
+                val tPl = DirectNewsClient.normTitle(it.titlePl)
+                val tOrig = it.titleOriginal?.let { o -> DirectNewsClient.normTitle(o) }
+                (u.isEmpty() || u !in urls) && tPl !in titles && (tOrig == null || tOrig !in titles)
+            }
+            return sortNewest(extras + server).take(30)
+        }
+
+        private fun sortNewest(list: List<NewsItem>): List<NewsItem> {
+            // stabilne sortowanie: bez daty zostają na końcu w dotychczasowej kolejności
+            return list.sortedByDescending { it.publishedAtMs ?: 0L }
+        }
+
         fun fromLiveOnly(live: LiveMarketSnapshot, directNews: List<NewsItem>, now: Instant = Instant.now()): RadarData {
             val base = RadarData(
                 updatedAtIso = "",
@@ -164,6 +184,8 @@ data class RadarData(
                             timePl = n.optString("time_pl"),
                             source = n.optString("source"),
                             url = n.optString("url"),
+                            publishedAtMs = MarketSchedule.parseIsoInstant(n.optString("published_at"))?.toEpochMilli(),
+                            titleOriginal = n.optString("title_original").ifBlank { null },
                         )
                     )
                 }

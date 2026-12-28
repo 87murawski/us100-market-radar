@@ -72,6 +72,7 @@ RSS_FEEDS = [
     ("Google News Nasdaq", "https://news.google.com/rss/search?q=(%22Nasdaq%20100%22%20OR%20%22stock%20futures%22%20OR%20%22Wall%20Street%22%20OR%20%22S%26P%20500%22)%20when%3A1d&hl=en-US&gl=US&ceid=US:en"),
     ("Google News Fed", "https://news.google.com/rss/search?q=%22Federal%20Reserve%22%20OR%20inflation%20OR%20%22Wall%20Street%22%20when%3A1d&hl=en-US&gl=US&ceid=US:en"),
     ("Google News Big Tech", "https://news.google.com/rss/search?q=(Nvidia%20OR%20Apple%20OR%20Microsoft)%20(shares%20OR%20stocks%20OR%20chips)%20when%3A1d&hl=en-US&gl=US&ceid=US:en"),
+    ("Google News Geopolitics", "https://news.google.com/rss/search?q=(stocks%20OR%20markets%20OR%20futures)%20(tariffs%20OR%20sanctions%20OR%20attack%20OR%20war%20OR%20strike)%20when%3A1d&hl=en-US&gl=US&ceid=US:en"),
     ("Federal Reserve", "https://www.federalreserve.gov/feeds/press_all.xml"),
 ]
 
@@ -482,9 +483,10 @@ def relevance(it: dict) -> int:
             break
     if it["source"].startswith("Yahoo Finance"):
         score -= 1
+    score += 3 * driver_score(it)
     if re.search(CLICKBAIT, it["title"].lower()):
         score -= 6
-    if re.search(EVERGREEN_PAT, it["title"].lower()):
+    if is_evergreen(it["title"]):
         score -= 10
     if re.search(NOISE, text):
         score -= 8
@@ -498,14 +500,20 @@ def relevance(it: dict) -> int:
 def fetch_news():
     all_items = []
     status = []
-    for source, url in RSS_FEEDS:
+    def _one(pair):
+        source, url = pair
         try:
-            data = http_get(url, timeout=15)
+            data = http_get(url, timeout=12)
             items = parse_feed(source, data)
-            status.append(f"{source}: {len(items)}")
-            all_items.extend(items)
+            return source, items, f"{source}: {len(items)}"
         except Exception as e:  # noqa
-            status.append(f"{source}: BLAD {type(e).__name__}")
+            return source, [], f"{source}: BLAD {type(e).__name__}"
+
+    from concurrent.futures import ThreadPoolExecutor
+    with ThreadPoolExecutor(max_workers=8) as pool:
+        for source, items, st in pool.map(_one, RSS_FEEDS):
+            status.append(st)
+            all_items.extend(items)
     now = now_utc()
     seen_urls, seen_titles = set(), set()
     uniq = []
@@ -631,16 +639,76 @@ def rule_translate(title: str) -> str:
     return title.strip()
 
 
-EVERGREEN_PAT = r"(history says|if a crash|usually costs|analytics: price dynamics|historical data for|price dynamics|quarterly returns|stock forum|i asked chatgpt|in decades|over the past|what happens next|tend to)"
+EVERGREEN_PAT = (
+    r"(history says|if an? (\w+ ){0,3}crash|usually costs|analytics: price dynamics|historical data for|price dynamics|"
+    r"quarterly returns|stock forum|i asked chatgpt|in decades|over the past|what happens next|tend to|"
+    r"history on (their|its) side|\bstocks? to (buy|watch|own)|\b\d+ (\w+ ){0,3}stocks\b|best \d+ stocks|"
+    r"reasons to buy|should you buy|better buy|\bis .{0,40} a buy\b|prediction:|could double|could surge|could soar|"
+    r"investment opportunity|what a \$|here.s (why|what)|in \d+ years|by the end of|motley fool|zacks|simply wall st|"
+    r"analysts? (think|believe)|price target|how the world.s super rich|why is .{0,40} stock (sliding|moving|falling|rising|up|down)|"
+    r"viral .{0,20}forecast|could gain \d|experts?:|forecast puts|what.s moving markets|stocks making|"
+    r"(\w+ )?stocks? (to buy|that could)|top \d+ |dividend)"
+)
+
+# Wydarzenia, które realnie ruszają US100.
+DRIVER_GEO_PAT = r"(\bstrikes?\b|\bstruck\b|\battacks?\b|attacked|\bwar\b|invasion|missiles?|air ?strikes?|military|sanctions?|retaliat\w*|escalat\w*|blockade|cuba|iran|taiwan)"
+DRIVER_POLICY_PAT = r"(tariffs?|export (curbs?|controls?|restrictions?|bans?)|chip (curbs?|export|ban|restrictions?|bill)|\bcurbs?\b|trade war|trade deal)"
+DRIVER_MACRO_PAT = r"(\bfed\b|federal reserve|\bfomc\b|powell|\bcpi\b|inflation|\bpce\b|payrolls?|jobs report|unemployment|\bgdp\b|\bpmi\b|retail sales|rate (cut|hike)s?|interest rates?)"
+DRIVER_MEGA_PAT = r"(\bnvidia\b|\bapple\b|\bmicrosoft\b|\balphabet\b|\bgoogle\b|\bamazon\b|\bmeta\b|\btesla\b|\bbroadcom\b|\bamd\b|\bmicron\b)"
+DRIVER_MARKET_PAT = r"(futures|nasdaq|s&p|\bdow\b|stocks?\b|wall street|shares|markets?\b|equit)"
+DRIVER_MOVE_PAT = r"(\bfall|\bdrop|slump|\bsink|plunge|tumble|\bslide|sliding|selloff|sell-off|sell off|lower|losses|rout\b|rally|rallies|\bsurge|\bjump|\bgains?\b|\brise|record high|rebound|unsettle|weigh)"
+
+
+def is_evergreen(title: str) -> bool:
+    t = (title or "").lower().strip()
+    if not t:
+        return False
+    if re.search(EVERGREEN_PAT, t):
+        return True
+    # poradnikowe pytania bez konkretnego wydarzenia
+    if t.endswith("?") and not re.search(DRIVER_GEO_PAT, t):
+        return True
+    return False
+
+
+def driver_score(it: dict) -> int:
+    """0 = brak, 1 = słaby, 2 = istotny, 3 = główny czynnik rynkowy."""
+    title = (it.get("title") or it.get("title_original") or "")
+    t = title.lower()
+    if is_evergreen(title):
+        return 0
+    geo = bool(re.search(DRIVER_GEO_PAT, t))
+    policy = bool(re.search(DRIVER_POLICY_PAT, t))
+    macro = bool(re.search(DRIVER_MACRO_PAT, t))
+    mega = bool(re.search(DRIVER_MEGA_PAT, t))
+    market = bool(re.search(DRIVER_MARKET_PAT, t))
+    move = bool(re.search(DRIVER_MOVE_PAT, t))
+    score = 0
+    if (geo or policy) and (market or mega) and move:
+        score = 3
+    elif (geo or policy) and (market or mega or move):
+        score = 2
+    elif geo or policy:
+        score = 1
+    if macro and market and move:
+        score = max(score, 2)
+    elif macro:
+        score = max(score, 1)
+    if mega and move:
+        score = max(score, 2)
+    if market and move and re.search(r"(futures|nasdaq|s&p 500)", t):
+        score = max(score, 2)
+    return score
 
 
 def rule_classify(it: dict) -> dict:
     text = (it["title"] + " " + it.get("desc", "")).lower()
     is_macro = bool(re.search(MACRO_PAT, text))
     is_important = bool(re.search(IMPORTANT_PAT, text))
-    evergreen = bool(re.search(EVERGREEN_PAT, it["title"].lower()))
+    evergreen = is_evergreen(it["title"])
     if evergreen:
         is_important = False
+    drv = driver_score(it)
     rel = it.get("relevance", 0)
     impact = 2
     if rel >= 5:
@@ -649,8 +717,16 @@ def rule_classify(it: dict) -> dict:
         impact = 4
     if is_important and rel >= 8:
         impact = 5
+    if drv >= 3:
+        impact = max(impact, 5)
+    elif drv == 2:
+        impact = max(impact, 4)
     if it.get("age_h", 0) > 24:
         impact = min(impact, 3)
+    if it.get("age_h", 0) > 12:
+        impact = min(impact, 4)
+    if evergreen:
+        impact = min(impact, 2)
     if is_important and impact >= 4:
         cat = "WAŻNE"
     elif is_macro:
@@ -741,6 +817,11 @@ def build_prompt(candidates: list, trend: dict, market: dict) -> str:
     return f"""Jesteś analitykiem rynku Nasdaq 100 (US100). Piszesz po polsku, naturalnie i zwięźle.
 Poniżej lista nagłówków (JSON per linia). Wybierz maksymalnie {MAX_NEWS} najważniejszych dla indeksu US100 / Nasdaq 100
 (pomijaj tematy niezwiązane z rynkiem, np. lifestyle, sport). Nie powtarzaj tej samej informacji z różnych źródeł.
+Priorytet mają wydarzenia, które realnie ruszają US100 dzisiaj: geopolityka i działania wojenne (np. ataki, uderzenia, sankcje),
+decyzje i wypowiedzi Fed, zaskoczenia w danych makro, cła i ograniczenia eksportu (np. chipów), ważne informacje o megaspółkach
+(Nvidia, Apple, Microsoft, Alphabet, Amazon, Meta, Tesla) oraz wyraźne ruchy kontraktów terminowych.
+Obniżaj artykuły poradnikowe i ponadczasowe (np. "jeśli dojdzie do krachu", "akcje, które warto kupić", listy, prognozy na kolejne lata,
+"dlaczego akcje X dziś spadają"): impact najwyżej 2, nawet jeśli w tytule jest słowo "krach".
 
 Dla każdej wybranej pozycji zwróć:
 - id: dokładnie to samo id co w danych wejściowych
@@ -751,6 +832,7 @@ Dla każdej wybranej pozycji zwróć:
 - direction: "WZROSTOWY", "SPADKOWY" albo "NEUTRALNY" - prawdopodobny kierunek wpływu na US100
 
 Dodatkowo napisz "analysis_pl": dokładnie 2 zwięzłe zdania po polsku łączące techniczną tendencję (NQ=F, interwał 15m, EMA20/50, RSI) z najważniejszymi newsami.
+Drugie zdanie analizy ma wymieniać 1-2 najważniejsze aktualne czynniki rynkowe z ostatnich godzin (np. atak, cła, Fed, dane makro), a nie artykuły poradnikowe.
 Nie podawaj rekomendacji kupna/sprzedaży. Jeśli rynek jest zamknięty, możesz to zaznaczyć.
 
 DANE TECHNICZNE:
@@ -796,8 +878,20 @@ def fallback_analysis(trend: dict, market: dict, news: list) -> str:
         s1 = f"Na interwale 15m kontrakt NQ=F pokazuje tendencję spadkową ({detail}), sprzedający mają przewagę."
     else:
         s1 = f"Na interwale 15m kontrakt NQ=F jest w konsolidacji ({detail}), bez wyraźnej przewagi żadnej ze stron."
-    top = news[0] if news else None
-    if top:
+    now = now_utc()
+    drivers = [n for n in news if not n.get("_evergreen") and (n.get("_driver", 0) >= 2 or (n.get("impact") or 0) >= 4)]
+    drivers.sort(key=lambda n: (n.get("_driver", 0), n.get("impact", 0), n["_published"].timestamp()), reverse=True)
+    recent = [n for n in drivers if (now - n["_published"]).total_seconds() <= 18 * 3600]
+    drivers = recent or drivers
+    if len(drivers) >= 2:
+        a, b = drivers[0], drivers[1]
+        s2 = (f"Najważniejsze czynniki: „{a['title_pl']}” (wpływ {a['impact']}/5) oraz „{b['title_pl']}” "
+              f"(wpływ {b['impact']}/5); kierunek warto potwierdzić na wykresie.")
+    elif drivers:
+        top = drivers[0]
+        s2 = f"Najważniejszy czynnik: „{top['title_pl']}” (wpływ {top['impact']}/5); kierunek warto potwierdzić na wykresie."
+    elif news:
+        top = next((n for n in news if not n.get("_evergreen")), news[0])
         s2 = f"Wśród informacji wyróżnia się: „{top['title_pl']}” (wpływ {top['impact']}/5); kierunek warto potwierdzić na wykresie."
     else:
         s2 = "Brak świeżych istotnych informacji; kierunek warto potwierdzić na wykresie."
@@ -852,10 +946,21 @@ def main() -> int:
     dry = os.environ.get("RADAR_DRY_RUN") == "1"
     now = now_utc()
     prev = load_json(RADAR_PATH, {}) or {}
+    # Zewnętrzny harmonogram i harmonogram GitHuba mogą uruchomić workflow prawie jednocześnie.
+    # Jeśli poprzednia aktualizacja była mniej niż 2 minuty temu, pomiń to uruchomienie.
+    try:
+        min_gap = float(os.environ.get("RADAR_MIN_GAP_SEC") or "120")
+        prev_upd = datetime.fromisoformat(prev.get("updated_at")) if prev.get("updated_at") else None
+        if not dry and prev_upd is not None and 0 <= (now - prev_upd).total_seconds() < min_gap:
+            log(f"Poprzednia aktualizacja {prev.get('updated_at')} była mniej niż {int(min_gap)} s temu - pomijam.")
+            return 0
+    except Exception:
+        pass
     seen_doc = load_json(SEEN_PATH, {}) or {}
     if not isinstance(seen_doc, dict):
         seen_doc = {}
     seen: dict = seen_doc.get("seen", {}) or {}
+    _TRANSLATE_CACHE.update({k: v for k, v in (seen_doc.get("translations") or {}).items() if isinstance(v, str)})
     notified: dict = seen_doc.get("notified", {}) or {}
     first_run = not bool(seen_doc.get("initialized"))
 
@@ -904,8 +1009,31 @@ def main() -> int:
 
     new_for_ai = [it for it in candidates
                   if it["id"] not in prev_news or prev_news[it["id"]].get("ai") != "gemini"]
+    prev_meta = prev.get("meta") or {}
+    ai_state = dict(prev_meta.get("ai_state") or {})
+    meaningful_new = [it for it in new_for_ai if driver_score(it) >= 2 or it.get("relevance", 0) >= 12]
+
+    def _age_min(iso):
+        try:
+            return (now - datetime.fromisoformat(iso)).total_seconds() / 60.0
+        except Exception:
+            return 1e9
+
+    since_ok = _age_min(ai_state.get("last_success_at"))
+    since_try = _age_min(ai_state.get("last_attempt_at"))
+    prev_is_gemini = (prev.get("analysis") or {}).get("source") == "gemini"
+    # Gemini najwyżej raz na ~15 min, chyba że pojawiła się istotna nowa wiadomość (wtedy nie częściej niż co 4 min).
+    # Po błędzie (np. HTTP 503) ponawiamy najwcześniej po 10 min, żeby nie wydłużać każdego uruchomienia.
+    want_ai = bool(meaningful_new) or since_ok >= 15 or not prev_is_gemini
+    if meaningful_new and since_try < 4:
+        want_ai = False
+    if not meaningful_new and since_ok < 15 and prev_is_gemini:
+        want_ai = False
+    if since_try < 10 and ai_state.get("last_ok") is False:
+        want_ai = False
     if api_key and candidates:
-        if new_for_ai or (prev.get("analysis") or {}).get("source") != "gemini":
+        if want_ai:
+            ai_state["last_attempt_at"] = now.isoformat(timespec="seconds")
             result, info = gemini_generate(build_prompt(candidates, trend, market), api_key)
             if result and isinstance(result.get("items"), list):
                 ai_used = "gemini"
@@ -915,11 +1043,17 @@ def main() -> int:
                         ai_items[rr["id"]] = rr
                 if isinstance(result.get("analysis_pl"), str) and len(result["analysis_pl"].strip()) > 20:
                     ai_analysis = result["analysis_pl"].strip()
+                ai_state["last_ok"] = True
+                ai_state["last_success_at"] = now.isoformat(timespec="seconds")
             else:
                 ai_note = info or "brak odpowiedzi"
+                ai_state["last_ok"] = False
         else:
-            ai_used = "gemini"
-            ai_note = "bez zmian"
+            if prev_is_gemini:
+                ai_used = "gemini"
+                ai_note = "bez zmian (analiza AI odświeżana najwyżej co ok. 15 min)"
+            else:
+                ai_note = (prev_meta.get("ai_note") or "pominięto") + " | ponowienie Gemini najwcześniej po 10 min"
     elif not api_key:
         ai_note = "brak GEMINI_API_KEY"
 
@@ -978,17 +1112,30 @@ def main() -> int:
         news_out.append(q)
 
     for n in news_out:
-        t = (n.get("title_original") or "").lower()
-        if t and re.search(EVERGREEN_PAT, t):
+        t = n.get("title_original") or ""
+        if t and is_evergreen(t):
             n["impact"] = min(int(n.get("impact") or 2), 2)
             if n.get("category") == "WAŻNE":
                 n["category"] = "RYNEK"
             n["_evergreen"] = True
+            continue
+        drv = driver_score({"title": t})
+        try:
+            age_h = (now - n["_published"]).total_seconds() / 3600.0
+        except Exception:
+            age_h = 0.0
+        if drv >= 3 and age_h <= 12:
+            n["impact"] = max(int(n.get("impact") or 2), 5)
+            n["category"] = "WAŻNE"
+        elif drv == 2 and age_h <= 12:
+            n["impact"] = max(int(n.get("impact") or 2), 4)
+        n["_driver"] = drv
 
     def final_rank(n):
         age_h = (now - n["_published"]).total_seconds() / 3600.0
         evergreen_penalty = 6.0 if n.get("_evergreen") else 0.0
-        return n.get("impact", 2) * 1.2 + max(0.0, 6.0 - age_h / 4.0) + (0.5 if n.get("ai") == "gemini" else 0) - evergreen_penalty
+        driver_bonus = 1.5 * n.get("_driver", 0) if age_h <= 12 else 0.0
+        return n.get("impact", 2) * 1.2 + max(0.0, 6.0 - age_h / 4.0) + (0.5 if n.get("ai") == "gemini" else 0) - evergreen_penalty + driver_bonus
 
     news_out.sort(key=final_rank, reverse=True)
     news_out = news_out[:MAX_NEWS]
@@ -1025,7 +1172,7 @@ def main() -> int:
     # --- analiza ---
     if ai_analysis:
         analysis = {"text_pl": ai_analysis, "source": "gemini"}
-    elif ai_used == "gemini" and (prev.get("analysis") or {}).get("source") == "gemini" and not new_for_ai:
+    elif ai_used == "gemini" and prev_is_gemini:
         analysis = prev["analysis"]
     else:
         analysis = {"text_pl": fallback_analysis(trend, market, news_out), "source": "fallback"}
@@ -1034,11 +1181,22 @@ def main() -> int:
     topic = (os.environ.get("NTFY_TOPIC") or "").strip()
     pushed = []
     stamp = now.isoformat(timespec="seconds")
+    # Po dłuższej przerwie (np. pominięte uruchomienia GitHuba) nie zasypuj telefonu wieloma pushami naraz:
+    # wyślij najwyżej 3 najważniejsze, pozostałe oznacz jako znane.
+    eligible = []
+    for n in news_out:
+        age_h = (now - n["_published"]).total_seconds() / 3600.0
+        if (n.get("impact") or 0) >= NOTIFY_MIN_IMPACT and n["id"] not in notified and not first_run and age_h <= NOTIFY_MAX_AGE_H and not n.get("_evergreen"):
+            eligible.append(n)
+    eligible.sort(key=lambda n: (n.get("impact", 0), n.get("_driver", 0), n["_published"].timestamp()), reverse=True)
+    push_ids = {n["id"] for n in eligible[:3]}
+    for n in eligible[3:]:
+        notified[n["id"]] = stamp
     for n in news_out:
         nid = n["id"]
         seen.setdefault(nid, stamp)
         age_h = (now - n["_published"]).total_seconds() / 3600.0
-        if (n.get("impact") or 0) >= NOTIFY_MIN_IMPACT and nid not in notified and not first_run and age_h <= NOTIFY_MAX_AGE_H:
+        if nid in push_ids and nid not in notified:
             if topic and not dry:
                 if send_ntfy(topic, n):
                     notified[nid] = stamp
@@ -1105,6 +1263,7 @@ def main() -> int:
             "feeds": feed_status,
             "push_sent": pushed,
             "generator": "us100-market-radar backend",
+            "ai_state": ai_state,
         },
     }
     for n in news_out:
@@ -1117,7 +1276,8 @@ def main() -> int:
     except Exception as e:  # noqa
         log("Historia: błąd, pomijam:", repr(e))
     if not dry:
-        save_json(SEEN_PATH, {"initialized": True, "updated_at": stamp, "seen": seen, "notified": notified})
+        tr = dict(list(_TRANSLATE_CACHE.items())[-600:])
+        save_json(SEEN_PATH, {"initialized": True, "updated_at": stamp, "seen": seen, "notified": notified, "translations": tr})
     write_index(radar)
 
     try:
@@ -1585,6 +1745,11 @@ def update_history(radar: dict, prev_radar: dict, now: datetime) -> dict:
         "items": items,
         "days": days_out,
     }
+    # mniej commitów: jeśli zmieniły się tylko znaczniki czasu, zostaw poprzedni plik historii bez zmian
+    if isinstance(stored, dict):
+        strip = lambda d: {k: v for k, v in d.items() if k not in ("updated_at", "updated_label")}
+        if strip(stored) == strip(doc):
+            doc = stored
     save_json(HISTORY_PATH, doc)
     log(f"Historia: {len(items)} wiadomości, {len(days_out)} dni" + (" (pierwsze utworzenie)" if first else ""))
     return doc

@@ -330,6 +330,13 @@ fun RadarScreen() {
                                     fontSize = 11.sp
                                 )
                             }
+                            if (!data?.phoneNewsLabel.isNullOrBlank()) {
+                                Text(
+                                    text = data?.phoneNewsLabel ?: "",
+                                    color = TextMuted,
+                                    fontSize = 11.sp
+                                )
+                            }
                         }
                         Text(
                             text = if (loading) "Odświeżanie…" else "⟳ Odśwież",

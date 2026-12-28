@@ -21,6 +21,7 @@ object RadarRepository {
     const val KEY_LIVE_MARKET_JSON = "cached_live_market_json"
     const val KEY_DIRECT_NEWS_JSON = "cached_direct_news_json"
     const val KEY_DIRECT_NEWS_AT = "cached_direct_news_at"
+    const val KEY_DIRECT_NEWS_OK = "cached_direct_news_ok"
     const val KEY_FETCHED_AT = "fetched_at"
     const val KEY_ERROR = "last_error"
     const val KEY_HISTORY_JSON = "cached_history_json"
@@ -75,7 +76,15 @@ object RadarRepository {
             base != null -> base.withLiveAndSchedule(live, directNews, now)
             live != null -> RadarData.fromLiveOnly(live, directNews, now)
             else -> null
-        }
+        }?.withPhoneLabel(phoneNewsLabel(context))
+    }
+
+    fun phoneNewsLabel(context: Context): String {
+        val at = prefs(context).getLong(KEY_DIRECT_NEWS_AT, 0L)
+        if (at <= 0L) return ""
+        val ok = prefs(context).getInt(KEY_DIRECT_NEWS_OK, 0)
+        return "Telefon pobrał wiadomości: " + MarketSchedule.formatShortPl(Instant.ofEpochMilli(at)) +
+            (if (ok > 0) " (" + ok + "/" + DirectNewsClient.FEEDS.size + " źródeł)" else "")
     }
 
     fun cachedHistory(context: Context): HistoryData? {
@@ -175,21 +184,28 @@ object RadarRepository {
             serverErr = "Ustaw adres radar.json w Ustawieniach aplikacji."
         }
 
-        // Gdy serwerowy radar.json ma >10 min opóźnienia, dociągnij najnowsze nagłówki RSS bezpośrednio na telefon.
+        // Wersja 1.6: telefon zawsze sam pobiera najnowsze nagłówki RSS (równolegle, krótkie limity czasu),
+        // niezależnie od tego, czy serwer GitHub Actions jest aktualny. Najwyżej raz na 45 s.
         try {
-            val now = Instant.now()
-            val json = prefs(context).getString(KEY_JSON, null)
-            val serverUpdated = json?.let { RadarData.parse(it).updatedAtIso }?.let { MarketSchedule.parseIsoInstant(it) }
-            val serverAgeMin = serverUpdated?.let { Duration.between(it, now).toMinutes() } ?: 999L
             val lastDirectAt = prefs(context).getLong(KEY_DIRECT_NEWS_AT, 0L)
-            if (serverAgeMin >= 10L && System.currentTimeMillis() - lastDirectAt >= 90_000L) {
-                val fresh = DirectNewsClient.fetchNewerThan(serverUpdated, now, maxItems = 5)
-                prefs(context).edit()
-                    .putString(KEY_DIRECT_NEWS_JSON, DirectNewsClient.toJson(fresh))
-                    .putLong(KEY_DIRECT_NEWS_AT, System.currentTimeMillis())
-                    .apply()
-            } else if (serverAgeMin < 10L) {
-                prefs(context).edit().remove(KEY_DIRECT_NEWS_JSON).apply()
+            if (System.currentTimeMillis() - lastDirectAt >= 45_000L) {
+                val res = DirectNewsClient.fetchLatest(context, Instant.now(), maxItems = 25)
+                if (res.okFeeds > 0) {
+                    // zachowaj wcześniejsze pozycje z telefonu (do 20 h), gdy któryś kanał chwilowo nie odpowiedział
+                    val cutoffMs = System.currentTimeMillis() - 20L * 3600_000L
+                    val ids = res.items.map { it.id }.toHashSet()
+                    val titles = res.items.map { DirectNewsClient.normTitle(it.titleOriginal ?: it.titlePl) }.toHashSet()
+                    val kept = cachedDirectNews(context).filter {
+                        (it.publishedAtMs ?: 0L) >= cutoffMs && it.id !in ids &&
+                            DirectNewsClient.normTitle(it.titleOriginal ?: it.titlePl) !in titles
+                    }
+                    val combined = (res.items + kept).sortedByDescending { it.publishedAtMs ?: 0L }.take(30)
+                    prefs(context).edit()
+                        .putString(KEY_DIRECT_NEWS_JSON, DirectNewsClient.toJson(combined))
+                        .putLong(KEY_DIRECT_NEWS_AT, System.currentTimeMillis())
+                        .putInt(KEY_DIRECT_NEWS_OK, res.okFeeds)
+                        .apply()
+                }
             }
         } catch (_: Exception) {
         }

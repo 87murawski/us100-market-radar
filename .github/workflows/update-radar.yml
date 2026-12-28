@@ -2,10 +2,13 @@ name: Aktualizacja US100 Market Radar
 
 on:
   schedule:
-    # Co 10 minut, poniedziałek-piątek (czas UTC). GitHub może czasem opóźnić start o kilka minut.
+    # Zapasowo co 5 minut, poniedziałek-piątek (czas UTC). GitHub często pomija te uruchomienia (bywa raz na godzinę),
+    # dlatego główny harmonogram to zewnętrzny cron-job.org, który co 5 minut wywołuje workflow_dispatch.
     - cron: "*/5 * * * 1-5"
     # Niedziela wieczorem (otwarcie kontraktów CME o 18:00 czasu Nowy Jork)
     - cron: "*/5 22-23 * * 0"
+  # Wywołanie z zewnątrz (np. cron-job.org): POST /repos/87murawski/us100-market-radar/actions/workflows/update-radar.yml/dispatches
+  # z body {"ref":"main"}. Uruchomienie w ciągu 2 minut od poprzedniej aktualizacji jest pomijane.
   workflow_dispatch:
     inputs:
       dry_run:
