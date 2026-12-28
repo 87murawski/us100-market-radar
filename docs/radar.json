@@ -1,21 +1,21 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-28T15:25:54+01:00",
-  "updated_time_pl": "15:25",
-  "updated_label": "Aktualizacja: 15:25 (czas PL)",
+  "updated_at": "2026-12-28T15:31:35+01:00",
+  "updated_time_pl": "15:31",
+  "updated_label": "Aktualizacja: 15:31 (czas PL)",
   "market": {
     "symbol": "NQ=F",
     "label": "US100 (NQ=F · nie XTB)",
-    "price": 28109.0,
-    "price_pl": "28 109,0",
+    "price": 28088.0,
+    "price_pl": "28 088,0",
     "prev_close": 28272.5,
-    "change_pct": -0.578,
-    "change_pl": "-0,58% · dzisiaj",
+    "change_pct": -0.653,
+    "change_pl": "-0,65% · dzisiaj",
     "market_open": true,
     "data_stale": false,
     "status": "NA ŻYWO",
-    "last_trade_pl": "28.12.2026 15:15",
-    "last_trade_ts": 1798467354,
+    "last_trade_pl": "28.12.2026 15:21",
+    "last_trade_ts": 1798467692,
     "day_high": 28283.0,
     "day_low": 27861.0,
     "data_ok": true,
@@ -24,42 +24,27 @@
   "trend": {
     "status": "WZROSTOWY",
     "basis": "15m · EMA5/20/50 + RSI",
-    "detail": "Cena > EMA20 · RSI 68 (tło: EMA20 < EMA50)",
-    "ema5": 28081.0,
-    "ema20": 28028.34,
-    "ema50": 28038.28,
-    "rsi14": 67.8,
-    "atr14": 39.63,
-    "ema_gap_atr": -0.251,
-    "ema20_slope_1h": 32.47,
-    "close_15m": 28109.0,
-    "strength": 62,
+    "detail": "Cena > EMA20 · RSI 63 (tło: EMA20 < EMA50)",
+    "ema5": 28074.0,
+    "ema20": 28026.34,
+    "ema50": 28037.46,
+    "rsi14": 62.7,
+    "atr14": 40.63,
+    "ema_gap_atr": -0.274,
+    "ema20_slope_1h": 30.47,
+    "close_15m": 28088.0,
+    "strength": 56,
     "interval": "15m",
     "move_now": {
       "status": "WZROSTOWY",
       "label": "teraz",
       "basis": "5m · ostatnie 90 min",
-      "bar_ts": 1798467000,
-      "range_high": 28109.0,
-      "range_low": 27954.5
+      "bar_ts": 1798467300,
+      "range_high": 28112.25,
+      "range_low": 27976.0
     }
   },
   "news": [
-    {
-      "id": "bf31db4e283035d5",
-      "source": "Google News Geopolitics / The National",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPaXVval9wVGZmNll0Qy1Ib2RZOUxlbm1qcDVVYUpjWTczUUE5ZjFVbzQ0dHVveVB5ZGlONlAzeWNuMkRHX3JacHk0MmtmdHZQN2R2MEdyMy1IRjZlVVdIaEhoY0haVy1kcTl3V3lLdnR5LTFFSHpUWU1lWkhaMXFOTGhMNDIwTFpoX3AyMXlUQmtrWUVHaGlHZnppd2pkVE9qYmh4M2JfLTc4ekp0RUUwU1lMRnlRYjdFZEhnX0IxZmRVX0VzOXRXU2lPeVVrcXFVU3dFdTN3?oc=5",
-      "title_original": "Dollar gains and stocks falter as US strike on Cuba rattles investor sentiment",
-      "published_at": "2026-12-28T13:11+01:00",
-      "time_pl": "13:11",
-      "title_pl": "Dolar zyskuje, a akcje spadają po amerykańskim ataku na Kubę",
-      "summary_pl": "Nagłe pogorszenie nastrojów inwestycyjnych wspiera bezpieczne aktywa kosztem rynków akcji.",
-      "category": "WAŻNE",
-      "impact": 4,
-      "direction": "SPADKOWY",
-      "ai": "gemini",
-      "sentiment_pl": "NIEKORZYSTNA"
-    },
     {
       "id": "ed5e0bcd464c89c7",
       "source": "Yahoo Finance NDX",
@@ -73,6 +58,22 @@
       "impact": 4,
       "direction": "SPADKOWY",
       "ai": "gemini",
+      "sentiment_pl": "NIEKORZYSTNA"
+    },
+    {
+      "id": "a1a733382f47d9fd",
+      "source": "Investing.com Stocks",
+      "url": "https://www.investing.com/news/stock-market-news/premarket-movers--nvidia-micron-fall-usa-rare-earth-jumps-5104498",
+      "title_original": "U.S. stock futures fall as Cuba strikes, AI chip curbs weigh on tech shares",
+      "published_at": "2026-12-28T14:53+01:00",
+      "time_pl": "14:53",
+      "title_pl": "Kontrakty terminowe na amerykańskie akcje spadają po atakach Kuby, a ograniczenia chipów AI wywierają wpływ na akcje spółek technologicznych",
+      "summary_pl": "Wiadomość rynkowa (Investing.com Stocks) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "category": "WAŻNE",
+      "impact": 4,
+      "direction": "SPADKOWY",
+      "ai": "fallback",
+      "translated_by": "mt",
       "sentiment_pl": "NIEKORZYSTNA"
     },
     {
@@ -98,12 +99,13 @@
       "title_original": "Premarket movers: Nvidia, Micron fall; USA Rare Earth jumps",
       "published_at": "2026-12-28T13:57+01:00",
       "time_pl": "13:57",
-      "title_pl": "Ruchy przed sesją: Nvidia i Micron w dół, USA Rare Earth w górę",
-      "summary_pl": "Sektor półprzewodników znajduje się pod presją nowych restrykcji i geopolityki.",
+      "title_pl": "Zmiany przed otwarciem sesji: spadki Nvidia, Micron; wzrost USA Rare Earth",
+      "summary_pl": "Istotna wiadomość rynkowa (Yahoo Finance NDX) – warto obserwować reakcję US100.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "NEUTRALNY",
-      "ai": "gemini",
+      "ai": "fallback",
+      "translated_by": "mt",
       "sentiment_pl": "NEUTRALNA"
     },
     {
@@ -314,12 +316,12 @@
     }
   ],
   "analysis": {
-    "text_pl": "Notowania kontraktów na Nasdaq 100 (NQ=F) utrzymują się powyżej EMA20 przy RSI na poziomie 68, co wskazuje na trwającą próbę obrony krótkoterminowej tendencji wzrostowej mimo wyraźnej presji podażowej. Głównymi czynnikami napędzającymi rynkową zmienność w ostatnich godzinach są niespodziewany atak militarny USA na Kubę oraz wejście w życie restrykcji eksportowych na chipy do Chin.",
-    "source": "gemini"
+    "text_pl": "Na interwale 15m kontrakt NQ=F pokazuje tendencję wzrostową (Cena > EMA20 · RSI 63 (tło: EMA20 < EMA50)), kupujący mają przewagę. Najważniejsze czynniki: „Kontrakty terminowe na amerykańskie akcje spadają po atakach Kuby, a ograniczenia chipów AI wywierają wpływ na akcje spółek technologicznych” (wpływ 4/5) oraz „Spadek akcji kryptowalutowych przed sesją giełdową, gdy Bitcoin traci na wartości z powodu obaw związanych z ograniczeniem produkcji chipów” (wpływ 4/5); kierunek warto potwierdzić na wykresie.",
+    "source": "fallback"
   },
   "meta": {
-    "ai": "gemini",
-    "ai_note": "gemini-3.5-flash-lite",
+    "ai": "fallback",
+    "ai_note": "gemini-flash-latest: HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
     "news_count": 17,
     "feeds": [
       "FinancialJuice: 100",
@@ -335,17 +337,17 @@
       "Yahoo Finance NVDA: 19",
       "Yahoo Finance AAPL: 20",
       "Yahoo Finance MSFT: 19",
-      "Google News Nasdaq: 100",
+      "Google News Nasdaq: BLAD HTTPError",
       "Google News Fed: 100",
-      "Google News Big Tech: 100",
+      "Google News Big Tech: BLAD HTTPError",
       "Google News Geopolitics: 100",
       "Federal Reserve: 20"
     ],
     "push_sent": [],
     "generator": "us100-market-radar backend",
     "ai_state": {
-      "last_attempt_at": "2026-12-28T14:25:54+00:00",
-      "last_ok": true,
+      "last_attempt_at": "2026-12-28T14:31:35+00:00",
+      "last_ok": false,
       "last_success_at": "2026-12-28T14:25:54+00:00"
     }
   }
