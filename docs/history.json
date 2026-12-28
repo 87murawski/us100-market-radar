@@ -1,10 +1,25 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-28T18:05:56+01:00",
-  "updated_label": "Historia zaktualizowana: 28.12.2026 18:05 (czas PL)",
+  "updated_at": "2026-12-28T18:25:47+01:00",
+  "updated_label": "Historia zaktualizowana: 28.12.2026 18:25 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-28T17:05:56+00:00",
+  "last_headline_ai_at": "2026-12-28T17:25:47+00:00",
   "items": [
+    {
+      "id": "2164a3760ca7ce41",
+      "title_pl": "Wall Street spada w związku z chińską ustawą dotyczącą półprzewodników i atakami na Kubie, które wstrząsnęły rynkami",
+      "title_original": "Wall St falls as China chip bill, Cuba strikes rattle markets",
+      "summary_pl": "Wiadomość rynkowa (Investing.com Economy) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "category": "WAŻNE",
+      "impact": 4,
+      "direction": "SPADKOWY",
+      "sentiment_pl": "NIEKORZYSTNA",
+      "published_at": "2026-12-28T18:00+01:00",
+      "datetime_pl": "28.12.2026 18:00",
+      "source": "Investing.com Economy",
+      "url": "https://www.investing.com/news/economy-news/us-stock-futures-fall-as-cuba-strikes-looming-chip-curbs-sap-risk-appetite-5104335",
+      "ai": "fallback"
+    },
     {
       "id": "b52376c9009d317a",
       "title_pl": "Kontrakty terminowe na ropę naftową spadają, gdy rynek ignoruje atak USA na Kubę",
@@ -3415,10 +3430,25 @@
     {
       "date": "2026-12-28",
       "date_pl": "poniedziałek, 28.12.2026",
-      "headline_pl": "Spadek amerykańskich kontraktów terminowych po ataku USA na Kubę i restrykcjach dotyczących chipów",
+      "headline_pl": "Spadki na Wall Street po ataku USA na Kubę i nowych restrykcjach dotyczących chipów",
       "headline_source": "gemini",
-      "items_sig": "4286381331a5",
+      "items_sig": "8860966dd6c2",
       "items": [
+        {
+          "id": "2164a3760ca7ce41",
+          "title_pl": "Wall Street spada w związku z chińską ustawą dotyczącą półprzewodników i atakami na Kubie, które wstrząsnęły rynkami",
+          "title_original": "Wall St falls as China chip bill, Cuba strikes rattle markets",
+          "summary_pl": "Wiadomość rynkowa (Investing.com Economy) dotycząca spółek lub nastrojów na giełdzie USA.",
+          "category": "WAŻNE",
+          "impact": 4,
+          "direction": "SPADKOWY",
+          "sentiment_pl": "NIEKORZYSTNA",
+          "published_at": "2026-12-28T18:00+01:00",
+          "datetime_pl": "28.12.2026 18:00",
+          "source": "Investing.com Economy",
+          "url": "https://www.investing.com/news/economy-news/us-stock-futures-fall-as-cuba-strikes-looming-chip-curbs-sap-risk-appetite-5104335",
+          "ai": "fallback"
+        },
         {
           "id": "b52376c9009d317a",
           "title_pl": "Kontrakty terminowe na ropę naftową spadają, gdy rynek ignoruje atak USA na Kubę",

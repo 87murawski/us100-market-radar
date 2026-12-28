@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-28T17:21:10+00:00",
+  "updated_at": "2026-12-28T17:25:47+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -203,7 +203,8 @@
     "b52376c9009d317a": "2026-12-28T17:01:41+00:00",
     "56c616a0327d32bf": "2026-12-28T17:01:41+00:00",
     "88160f3ce7a0ad9a": "2026-12-28T17:01:41+00:00",
-    "04dbaebb3c0272d4": "2026-12-28T17:05:56+00:00"
+    "04dbaebb3c0272d4": "2026-12-28T17:05:56+00:00",
+    "2164a3760ca7ce41": "2026-12-28T17:25:47+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -303,7 +304,8 @@
     "86a645bcee801c69": "2026-12-28T16:46:20+00:00",
     "b52376c9009d317a": "2026-12-28T17:01:41+00:00",
     "56c616a0327d32bf": "2026-12-28T17:01:41+00:00",
-    "04dbaebb3c0272d4": "2026-12-28T17:05:56+00:00"
+    "04dbaebb3c0272d4": "2026-12-28T17:05:56+00:00",
+    "2164a3760ca7ce41": "2026-12-28T17:25:47+00:00"
   },
   "translations": {
     "Stock Market Today, Dec. 28: Markets Weigh Cuba Strike and Trump’s Chip Bill Reversal as Final Trading Week Begins": "Giełda dzisiaj, 28 grudnia: Rynki grożą strajkiem Kuby i cofnięciem ustawy o chipach Trumpa wraz z rozpoczęciem ostatniego tygodnia handlowego",
@@ -370,7 +372,8 @@
     "Fed bids for 2-year notes total $6.8 bln. Fed bids for 6-Month bills total $7.7 bln": "Oferty Fed na 2-letnie bony skarbowe wynoszą łącznie 6,8 mld USD. Oferty Fed na 6-miesięczne bony skarbowe wynoszą łącznie 7,7 mld USD",
     "Oil Futures Fall as Market Shrugs Off U.S. Strike on Cuba": "Kontrakty terminowe na ropę naftową spadają, gdy rynek ignoruje atak USA na Kubę",
     "Micron, SK Hynix slide as US removes major Chinese chipmaker from military companies list": "Spadek notowań Micron i SK Hynix po usunięciu przez USA głównego chińskiego producenta układów scalonych z listy firm wojskowych",
-    "Fed’s Inflation Dilemma: Economics vs. Politics": "Dylemat inflacyjny Fed: ekonomia kontra polityka"
+    "Fed’s Inflation Dilemma: Economics vs. Politics": "Dylemat inflacyjny Fed: ekonomia kontra polityka",
+    "Wall St falls as China chip bill, Cuba strikes rattle markets": "Wall Street spada w związku z chińską ustawą dotyczącą półprzewodników i atakami na Kubie, które wstrząsnęły rynkami"
   },
   "notified_events": [
     {
