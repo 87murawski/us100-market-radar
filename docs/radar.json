@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-28T23:01:31+01:00",
-  "updated_time_pl": "23:01",
-  "updated_label": "Aktualizacja: 23:01 (czas PL)",
+  "updated_at": "2026-12-28T23:05:54+01:00",
+  "updated_time_pl": "23:05",
+  "updated_label": "Aktualizacja: 23:05 (czas PL)",
   "market": {
     "symbol": "^NDX",
     "label": "US100 (^NDX · na żywo · nie XTB)",
@@ -14,8 +14,8 @@
     "market_open": false,
     "data_stale": false,
     "status": "ZAMKNIĘTY",
-    "last_trade_pl": "28.12.2026 23:01",
-    "last_trade_ts": 1798495291,
+    "last_trade_pl": "28.12.2026 23:05",
+    "last_trade_ts": 1798495552,
     "day_high": 27949.277,
     "day_low": 27651.709,
     "data_ok": true,
@@ -23,7 +23,7 @@
   },
   "trend": {
     "status": "WZROSTOWY",
-    "basis": "Trend na żywo: ^NDX 23:01",
+    "basis": "Trend na żywo: ^NDX 23:05",
     "detail": "EMA20 > EMA50 · RSI 58",
     "ema5": 27907.77,
     "ema20": 27874.02,
@@ -36,7 +36,7 @@
     "strength": 76,
     "interval": "15m",
     "source": "^NDX",
-    "source_time_pl": "23:01",
+    "source_time_pl": "23:05",
     "source_change_pct": -0.282,
     "move_now": {
       "status": "KONSOLIDACJA",
@@ -268,22 +268,6 @@
       "sentiment_pl": "NIEKORZYSTNA"
     },
     {
-      "id": "e28bfdfc7f852a6b",
-      "source": "FinancialJuice",
-      "url": "https://www.financialjuice.com/News/9909321/Trump-Some-Congress-leaders-were-contacted-before-strikes---NBC.aspx?xy=rss",
-      "title_original": "Trump: Some Congress leaders were contacted before strikes - NBC.",
-      "published_at": "2026-12-28T15:13+01:00",
-      "time_pl": "15:13",
-      "title_pl": "Trump: Skontaktowano się z niektórymi przywódcami Kongresu przed strajkami – NBC.",
-      "summary_pl": "Wiadomość rynkowa (FinancialJuice) dotycząca spółek lub nastrojów na giełdzie USA.",
-      "category": "WAŻNE",
-      "impact": 4,
-      "direction": "SPADKOWY",
-      "ai": "fallback",
-      "translated_by": "mt",
-      "sentiment_pl": "NIEKORZYSTNA"
-    },
-    {
       "id": "96c2226c06ea0386",
       "source": "Google News Fed / Money Talks News",
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQeWRMUnJCYmhNWExkYVh3S2F6clF5enRJTlR1RHNucGo3eFQtSDdqTjR1OU1pNzJ4YkFOWHBMSEdhSWIxNjRYeXVGUTY5Y2tUOHdEczEzT1plVkxZeUIxVlJkZlJsZHRRTGxVUk1tOFhvMGY5aUpuMWlRZDlZbzUwZUJsSENCRW5maGE2b1RlcmNBMjF0Szl1VGpwOURoQVpUaFFUMFRoXzhMX2dMY0VkcTQyUDAxZGtaaWRzdmdvMHpZSUEzblJtYTlzbHloQQ?oc=5",
@@ -346,6 +330,22 @@
       "sentiment_pl": "NEUTRALNA"
     },
     {
+      "id": "e28bfdfc7f852a6b",
+      "source": "FinancialJuice",
+      "url": "https://www.financialjuice.com/News/9909321/Trump-Some-Congress-leaders-were-contacted-before-strikes---NBC.aspx?xy=rss",
+      "title_original": "Trump: Some Congress leaders were contacted before strikes - NBC.",
+      "published_at": "2026-12-28T15:13+01:00",
+      "time_pl": "15:13",
+      "title_pl": "Trump: Skontaktowano się z niektórymi przywódcami Kongresu przed strajkami – NBC.",
+      "summary_pl": "Wiadomość rynkowa (FinancialJuice) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "category": "WAŻNE",
+      "impact": 4,
+      "direction": "SPADKOWY",
+      "ai": "fallback",
+      "translated_by": "mt",
+      "sentiment_pl": "NIEKORZYSTNA"
+    },
+    {
       "id": "7d533976dd23a42c",
       "source": "FinancialJuice",
       "url": "https://www.financialjuice.com/News/9909309/Effective-Fed-funds-rate-414-Dec-24-vs-414-Dec-23.aspx?xy=rss",
@@ -363,7 +363,7 @@
     }
   ],
   "analysis": {
-    "text_pl": "Technicznie indeks NQ=F na interwale 15m utrzymuje układ wzrostowy z liniami EMA20 powyżej EMA50 oraz RSI na poziomie 58, mimo trwającej sesji zamkniętej. Kluczowymi czynnikami rynkowymi wywołującymi presję w ostatnich godzinach są nagła eskalacja geopolityczna wokół ataku na Kubę oraz nowe restrykcje eksportowe na chipy do Chin.",
+    "text_pl": "Kontrakty na US100 poruszają się w krótkoterminowym trendzie wzrostowym przy zachowaniu układu EMA20 powyżej EMA50 oraz RSI na poziomie 58. Rynek pozostaje jednak pod presją ostatnich wydarzeń geopolitycznych, w tym uderzenia wojskowego USA na Kubę oraz zaostrzenia restrykcji eksportowych na chipy do Chin.",
     "source": "gemini"
   },
   "meta": {
@@ -387,15 +387,15 @@
       "Google News Nasdaq: 100",
       "Google News Fed: 100",
       "Google News Big Tech: 100",
-      "Google News Geopolitics: BLAD HTTPError",
+      "Google News Geopolitics: 100",
       "Federal Reserve: 20"
     ],
     "push_sent": [],
     "generator": "us100-market-radar backend",
     "ai_state": {
-      "last_attempt_at": "2026-12-28T22:01:31+00:00",
+      "last_attempt_at": "2026-12-28T22:05:54+00:00",
       "last_ok": true,
-      "last_success_at": "2026-12-28T22:01:31+00:00"
+      "last_success_at": "2026-12-28T22:05:54+00:00"
     }
   }
 }
