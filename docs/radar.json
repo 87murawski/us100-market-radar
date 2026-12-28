@@ -1,23 +1,23 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-28T13:51:11+01:00",
-  "updated_time_pl": "13:51",
-  "updated_label": "Aktualizacja: 13:51 (czas PL)",
+  "updated_at": "2026-12-28T13:55:54+01:00",
+  "updated_time_pl": "13:55",
+  "updated_label": "Aktualizacja: 13:55 (czas PL)",
   "market": {
     "symbol": "NQ=F",
     "label": "US100 (NQ=F · nie XTB)",
-    "price": 27958.25,
-    "price_pl": "27 958,2",
+    "price": 27956.25,
+    "price_pl": "27 956,2",
     "prev_close": 28272.5,
-    "change_pct": -1.112,
-    "change_pl": "-1,11% · dzisiaj",
+    "change_pct": -1.119,
+    "change_pl": "-1,12% · dzisiaj",
     "market_open": true,
     "data_stale": false,
     "status": "NA ŻYWO",
-    "last_trade_pl": "28.12.2026 13:41",
-    "last_trade_ts": 1798461664,
+    "last_trade_pl": "28.12.2026 13:45",
+    "last_trade_ts": 1798461953,
     "day_high": 28283.0,
-    "day_low": 27862.25,
+    "day_low": 27861.0,
     "data_ok": true,
     "note": "Cena kontraktu futures NQ=F z Yahoo Finance – może różnić się od ceny US100 na XTB."
   },
@@ -25,22 +25,22 @@
     "status": "SPADKOWY",
     "basis": "15m · EMA5/20/50 + RSI",
     "detail": "EMA20 < EMA50 · RSI 41",
-    "ema5": 27965.46,
-    "ema20": 27985.87,
-    "ema50": 28029.3,
-    "rsi14": 41.0,
-    "atr14": 37.46,
-    "ema_gap_atr": -1.159,
-    "ema20_slope_1h": -12.43,
-    "close_15m": 27958.25,
-    "strength": 12,
+    "ema5": 27962.48,
+    "ema20": 27983.12,
+    "ema50": 28026.48,
+    "rsi14": 40.6,
+    "atr14": 35.45,
+    "ema_gap_atr": -1.223,
+    "ema20_slope_1h": -12.81,
+    "close_15m": 27956.25,
+    "strength": 10,
     "interval": "15m",
     "move_now": {
       "status": "SPADKOWY",
       "label": "teraz",
       "basis": "5m · ostatnie 90 min",
-      "bar_ts": 1798461300,
-      "range_high": 28022.25,
+      "bar_ts": 1798461600,
+      "range_high": 28018.25,
       "range_low": 27942.0
     }
   },
@@ -76,6 +76,21 @@
       "sentiment_pl": "NIEKORZYSTNA"
     },
     {
+      "id": "d024dd2b08e8d0bf",
+      "source": "Investing.com Stocks",
+      "url": "https://www.investing.com/news/stock-market-news/premarket-movers--nvidia-micron-fall-usa-rare-earth-jumps-5104498",
+      "title_original": "Premarket movers: Nvidia, Micron fall; USA Rare Earth jumps",
+      "published_at": "2026-12-28T13:27+01:00",
+      "time_pl": "13:27",
+      "title_pl": "Ruchy przedsesyjne: Nvidia i Micron spadają, USA Rare Earth rośnie",
+      "summary_pl": "Słabe nastroje przed otwarciem giełdy ciągną w dół liderów technologicznych wchodzących w skład indeksu.",
+      "category": "RYNEK",
+      "impact": 3,
+      "direction": "NEUTRALNY",
+      "ai": "gemini",
+      "sentiment_pl": "NEUTRALNA"
+    },
+    {
       "id": "e547067028441913",
       "source": "Google News Big Tech / Cryptonews.net",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBrOHRZeXAxRUxPNTRKZEMxQWNlS2JrN0NzOXVkM1g5SGtKWHBZTE84aWVfcF9GYUFFcVpzQ3U3ZmRJX19LOXJWMUx5cVdBR2liNTdkRHFB?oc=5",
@@ -105,22 +120,6 @@
       "ai": "fallback",
       "translated_by": "mt",
       "sentiment_pl": "NIEKORZYSTNA"
-    },
-    {
-      "id": "d024dd2b08e8d0bf",
-      "source": "Investing.com Stocks",
-      "url": "https://www.investing.com/news/stock-market-news/premarket-movers--nvidia-micron-fall-usa-rare-earth-jumps-5104498",
-      "title_original": "Premarket movers: Nvidia, Micron fall; USA Rare Earth jumps",
-      "published_at": "2026-12-28T13:27+01:00",
-      "time_pl": "13:27",
-      "title_pl": "Zmiany przed otwarciem sesji: spadki Nvidia, Micron; wzrost USA Rare Earth",
-      "summary_pl": "Wiadomość rynkowa (Investing.com Stocks) dotycząca spółek lub nastrojów na giełdzie USA.",
-      "category": "RYNEK",
-      "impact": 3,
-      "direction": "NEUTRALNY",
-      "ai": "fallback",
-      "translated_by": "mt",
-      "sentiment_pl": "NEUTRALNA"
     },
     {
       "id": "978c1b7bd4c49e41",
@@ -156,7 +155,7 @@
     }
   ],
   "analysis": {
-    "text_pl": "Notowania kontraktów na Nasdaq 100 (NQ=F) kontynuują ruch spadkowy, co potwierdza układ poniżej średnich kroczących EMA20 i EMA50 oraz wskaźnik RSI na poziomie 41. Presję na indeks wywierają przede wszystkim nagły atak wojskowy USA na Kubę oraz nowe restrykcje eksportowe na chipy do Chin.",
+    "text_pl": "Notowania kontraktów na Nasdaq 100 utrzymują się w negatywnym trendzie, co potwierdza układ poniżej średnich kroczących EMA20 i EMA50 przy RSI na poziomie 41. Presję na spadek indeksu wywołuje narastająca napięcie geopolityczne po ataku USA na Kubę oraz nowe restrykcje eksportowe na chipy do Chin.",
     "source": "gemini"
   },
   "meta": {
@@ -173,23 +172,21 @@
       "MarketWatch Bulletins: 10",
       "Yahoo Finance NDX: 20",
       "Yahoo Finance QQQ: 20",
-      "Yahoo Finance NVDA: 20",
+      "Yahoo Finance NVDA: 19",
       "Yahoo Finance AAPL: 20",
       "Yahoo Finance MSFT: 19",
       "Google News Nasdaq: 100",
       "Google News Fed: 100",
       "Google News Big Tech: 100",
-      "Google News Geopolitics: 93",
+      "Google News Geopolitics: 88",
       "Federal Reserve: 20"
     ],
-    "push_sent": [
-      "Akcje spółek technologicznych spadają w obliczu nowych ograniczeń eksportowych"
-    ],
+    "push_sent": [],
     "generator": "us100-market-radar backend",
     "ai_state": {
-      "last_attempt_at": "2026-12-28T12:51:11+00:00",
+      "last_attempt_at": "2026-12-28T12:55:54+00:00",
       "last_ok": true,
-      "last_success_at": "2026-12-28T12:51:11+00:00"
+      "last_success_at": "2026-12-28T12:55:54+00:00"
     }
   }
 }

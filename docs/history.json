@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-28T13:51:11+01:00",
-  "updated_label": "Historia zaktualizowana: 28.12.2026 13:51 (czas PL)",
+  "updated_at": "2026-12-28T13:55:54+01:00",
+  "updated_label": "Historia zaktualizowana: 28.12.2026 13:55 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2026-12-28T12:51:11+00:00",
   "items": [
@@ -22,9 +22,9 @@
     },
     {
       "id": "d024dd2b08e8d0bf",
-      "title_pl": "Zmiany przed otwarciem sesji: spadki Nvidia, Micron; wzrost USA Rare Earth",
+      "title_pl": "Ruchy przedsesyjne: Nvidia i Micron spadają, USA Rare Earth rośnie",
       "title_original": "Premarket movers: Nvidia, Micron fall; USA Rare Earth jumps",
-      "summary_pl": "Wiadomość rynkowa (Investing.com Stocks) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "summary_pl": "Słabe nastroje przed otwarciem giełdy ciągną w dół liderów technologicznych wchodzących w skład indeksu.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -33,7 +33,7 @@
       "datetime_pl": "28.12.2026 13:27",
       "source": "Investing.com Stocks",
       "url": "https://www.investing.com/news/stock-market-news/premarket-movers--nvidia-micron-fall-usa-rare-earth-jumps-5104498",
-      "ai": "fallback"
+      "ai": "gemini"
     },
     {
       "id": "aaf9be21e019b3bd",
@@ -2934,9 +2934,9 @@
     {
       "date": "2026-12-28",
       "date_pl": "poniedziałek, 28.12.2026",
-      "headline_pl": "Kontrakty na amerykańskie akcje spadają po ataku na Kubę i w obliczu ograniczeń eksportu chipów",
-      "headline_source": "gemini",
-      "items_sig": "4417d357ebeb",
+      "headline_pl": "Kontrakty na giełdy w USA spadają po ataku na Kubę i restrykcjach chipowych",
+      "headline_source": "fallback",
+      "items_sig": "f03265050294",
       "items": [
         {
           "id": "3396b8418cc1bcc8",
@@ -2955,9 +2955,9 @@
         },
         {
           "id": "d024dd2b08e8d0bf",
-          "title_pl": "Zmiany przed otwarciem sesji: spadki Nvidia, Micron; wzrost USA Rare Earth",
+          "title_pl": "Ruchy przedsesyjne: Nvidia i Micron spadają, USA Rare Earth rośnie",
           "title_original": "Premarket movers: Nvidia, Micron fall; USA Rare Earth jumps",
-          "summary_pl": "Wiadomość rynkowa (Investing.com Stocks) dotycząca spółek lub nastrojów na giełdzie USA.",
+          "summary_pl": "Słabe nastroje przed otwarciem giełdy ciągną w dół liderów technologicznych wchodzących w skład indeksu.",
           "category": "RYNEK",
           "impact": 3,
           "direction": "NEUTRALNY",
@@ -2966,7 +2966,7 @@
           "datetime_pl": "28.12.2026 13:27",
           "source": "Investing.com Stocks",
           "url": "https://www.investing.com/news/stock-market-news/premarket-movers--nvidia-micron-fall-usa-rare-earth-jumps-5104498",
-          "ai": "fallback"
+          "ai": "gemini"
         },
         {
           "id": "aaf9be21e019b3bd",
