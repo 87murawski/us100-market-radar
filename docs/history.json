@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-28T22:16:20+01:00",
-  "updated_label": "Historia zaktualizowana: 28.12.2026 22:16 (czas PL)",
+  "updated_at": "2026-12-28T22:21:10+01:00",
+  "updated_label": "Historia zaktualizowana: 28.12.2026 22:21 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-28T21:16:20+00:00",
+  "last_headline_ai_at": "2026-12-28T21:21:10+00:00",
   "items": [
     {
       "id": "dc494afb392a2074",
@@ -250,9 +250,9 @@
     },
     {
       "id": "8f3a92a2a58a13f8",
-      "title_pl": "Indeks aktywności biznesowej Fed z Dallas spada do -1.9",
+      "title_pl": "Indeks przemysłowy Fed z Dallas spada do -1.9",
       "title_original": "Dallas Fed Mfg. Bus. Index Actual -1.9 (Forecast 5, Previous 6.80)",
-      "summary_pl": "Słabsze od oczekiwań dane makroekonomiczne sygnałem schłodzenia regionalnej gospodarki.",
+      "summary_pl": "Słabsze dane makroekonomiczne z regionu sygnalizują spowolnienie w amerykańskim przemyśle.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -3628,9 +3628,9 @@
     {
       "date": "2026-12-28",
       "date_pl": "poniedziałek, 28.12.2026",
-      "headline_pl": "Spadek amerykańskich indeksów po ataku USA na Kubę i nowych restrykcjach na eksport chipów",
+      "headline_pl": "Spadek amerykańskich giełd po ataku na Kubę oraz ograniczeniach w handlu chipami z Chinami",
       "headline_source": "gemini",
-      "items_sig": "c769ab7f767e",
+      "items_sig": "6d17548dfce7",
       "items": [
         {
           "id": "dc494afb392a2074",
@@ -3877,9 +3877,9 @@
         },
         {
           "id": "8f3a92a2a58a13f8",
-          "title_pl": "Indeks aktywności biznesowej Fed z Dallas spada do -1.9",
+          "title_pl": "Indeks przemysłowy Fed z Dallas spada do -1.9",
           "title_original": "Dallas Fed Mfg. Bus. Index Actual -1.9 (Forecast 5, Previous 6.80)",
-          "summary_pl": "Słabsze od oczekiwań dane makroekonomiczne sygnałem schłodzenia regionalnej gospodarki.",
+          "summary_pl": "Słabsze dane makroekonomiczne z regionu sygnalizują spowolnienie w amerykańskim przemyśle.",
           "category": "MAKRO",
           "impact": 3,
           "direction": "NEUTRALNY",
