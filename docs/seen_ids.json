@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-29T13:41:07+00:00",
+  "updated_at": "2026-12-29T13:46:05+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -524,7 +524,8 @@
     "Wall Street Futures Slip As Bond Yields Rise": "Spadek kontraktów futures na Wall Street wraz ze wzrostem rentowności obligacji",
     "Nvidia shares slide sharply as Jensen Huang scandal and federal probes rattle investors": "Kurs akcji Nvidii gwałtownie spada w związku ze skandalem z udziałem Jensena Huanga i federalnymi dochodzeniami, które zaniepokoiły inwestorów",
     "Jensen Huang Transfers 933,000 Nvidia Shares for No Consideration at Year-End; Family Trust Holdings Rise by 32.96 Million Shares": "Jensen Huang przekazał 933 000 akcji Nvidii bez wynagrodzenia pod koniec roku; liczba akcji posiadanych przez fundusz powierniczy rodziny wzrosła o 32,96 miliona",
-    "Nvidia Stock Faces Bigger Threat Than Jensen Huang Scandal - NVIDIA (NASDAQ:NVDA)": "Akcje Nvidii stoją w obliczu większego zagrożenia niż skandal z udziałem Jensena Huanga – NVIDIA (NASDAQ:NVDA)"
+    "Nvidia Stock Faces Bigger Threat Than Jensen Huang Scandal - NVIDIA (NASDAQ:NVDA)": "Akcje Nvidii stoją w obliczu większego zagrożenia niż skandal z udziałem Jensena Huanga – NVIDIA (NASDAQ:NVDA)",
+    "Treasury yields rise, leaving 10-year yield above 5%, as investors look ahead to Fed minutes": "Rentowności obligacji skarbowych rosną, pozostawiając rentowność 10-letnich obligacji powyżej 5% w oczekiwaniu na protokoły Fed"
   },
   "notified_events": [
     {
