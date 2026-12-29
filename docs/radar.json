@@ -1,22 +1,22 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T04:51:06+01:00",
-  "updated_time_pl": "04:51",
-  "updated_label": "Aktualizacja: 04:51 (czas PL)",
+  "updated_at": "2026-12-29T04:56:00+01:00",
+  "updated_time_pl": "04:56",
+  "updated_label": "Aktualizacja: 04:56 (czas PL)",
   "market": {
     "symbol": "NQ=F",
     "label": "US100 (NQ=F · opóźnienie ok. 10 min · nie XTB)",
-    "price": 28254.0,
-    "price_pl": "28 254,0",
+    "price": 28245.75,
+    "price_pl": "28 245,8",
     "prev_close": 28184.75,
-    "change_pct": 0.246,
-    "change_pl": "+0,25% · vs poprzednie rozliczenie NQ=F",
+    "change_pct": 0.216,
+    "change_pl": "+0,22% · vs poprzednie rozliczenie NQ=F",
     "market_open": true,
     "data_stale": false,
     "status": "OTWARTY",
-    "last_trade_pl": "29.12.2026 04:41",
-    "last_trade_ts": 1798515664,
-    "day_high": 28258.5,
+    "last_trade_pl": "29.12.2026 04:45",
+    "last_trade_ts": 1798515958,
+    "day_high": 28257.75,
     "day_low": 28130.25,
     "data_ok": true,
     "note": "Cena kontraktu futures NQ=F z Yahoo Finance jest opóźniona o ok. 10 min i może różnić się od XTB. Tendencja i strzałka 'teraz' są liczone z NQ=F. Zmiana vs poprzednie rozliczenie NQ=F: 28 184,75.",
@@ -27,15 +27,15 @@
   "trend": {
     "status": "WZROSTOWY",
     "basis": "Trend: NQ=F (opóźnienie ok. 10 min) · 15m",
-    "detail": "EMA20 > EMA50 · RSI 64",
-    "ema5": 28231.59,
-    "ema20": 28197.22,
-    "ema50": 28153.66,
-    "rsi14": 63.6,
-    "atr14": 40.2,
-    "ema_gap_atr": 1.084,
-    "ema20_slope_1h": 19.34,
-    "close_15m": 28254.0,
+    "detail": "EMA20 > EMA50 · RSI 62",
+    "ema5": 28235.53,
+    "ema20": 28201.53,
+    "ema50": 28157.12,
+    "rsi14": 62.0,
+    "atr14": 37.93,
+    "ema_gap_atr": 1.171,
+    "ema20_slope_1h": 20.59,
+    "close_15m": 28245.75,
     "strength": 91,
     "interval": "15m",
     "source": "NQ=F",
@@ -43,9 +43,9 @@
       "status": "KONSOLIDACJA",
       "label": "teraz",
       "basis": "1m · ostatnie 25 min",
-      "bar_ts": 1798515664,
+      "bar_ts": 1798515961,
       "range_high": 28258.5,
-      "range_low": 28226.0
+      "range_low": 28228.0
     }
   },
   "news": [
@@ -56,8 +56,8 @@
       "title_original": "US markets today: USA Rare Earth, MP Materials and other rare earth stocks jump after escalation in US-China trade war",
       "published_at": "2026-12-29T03:31+01:00",
       "time_pl": "03:31",
-      "title_pl": "Akcje metali ziem rzadkich mocno w górę",
-      "summary_pl": "Napięcia handlowe na linii USA-Chiny napędzają gwałtowne wzrosty w sektorze surowcowym.",
+      "title_pl": "Akcje spółek surowcowych rosną po eskalacji wojny handlowej USA-Chiny",
+      "summary_pl": "Zmiany w łańcuchach dostaw wspierają wybrane sektory surowcowe kosztem spółek technologicznych.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "WZROSTOWY",
@@ -71,8 +71,8 @@
       "title_original": "Nasdaq 100 Futures Slide 1% as Cuba Strikes and Looming China Chip Restrictions Rattle Tech Stocks",
       "published_at": "2026-12-29T03:15+01:00",
       "time_pl": "03:15",
-      "title_pl": "Kontrakty na Nasdaq 100 spadają o 1%",
-      "summary_pl": "Atak na Kubę i obawy o restrykcje na chipy wywołują presję spadkową na indeks.",
+      "title_pl": "Kontrakty na Nasdaq 100 spadają o 1% z powodu ataków na Kubę i restrykcji na chipy",
+      "summary_pl": "Geopolitika i obawy o restrykcje eksportowe wywierają silną presję spadkową na technologiczny indeks.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "SPADKOWY",
@@ -146,8 +146,8 @@
       "title_original": "Trump Wants Lower Interest Rates. Wall Street Is Debating How High They’ll Go.",
       "published_at": "2026-12-28T22:21+01:00",
       "time_pl": "28.12 22:21",
-      "title_pl": "Wall Street debatuje nad przyszłą ścieżką stóp procentowych",
-      "summary_pl": "Presja polityczna na obniżki stóp zderza się z realiami inflacyjnymi i gospodarczymi.",
+      "title_pl": "Trump chce niższych stóp procentowych, a Wall Street debatuje nad ich poziomem",
+      "summary_pl": "Dyskusja o przyszłej ścieżce stóp Fed wpływa na wycenę akcji wzrostowych w US100.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -356,7 +356,7 @@
     }
   ],
   "analysis": {
-    "text_pl": "Wykres ^NDX na interwale 15m utrzymuje układ wzrostowy (EMA20 > EMA50, RSI na poziomie 64), mimo że rynki fizyczne pozostają pod presją. Głównymi czynnikami obciążającymi nastroje w ostatnich godzinach są niespodziewane uderzenie militarne USA na Kubę oraz zaostrzające się ograniczenia eksportu chipów do Chin.",
+    "text_pl": "Notowania kontraktów na Nasdaq 100 utrzymują się w krótkoterminowym trendzie wzrostowym (EMA20 > EMA50, RSI na poziomie 62), pomimo nocnego pogorszenia nastrojów. Głównymi czynnikami wywołującymi presję na rynki w ostatnich godzinach są amerykański atak militarny na Kubę oraz obawy przed nowymi restrykcjami handlowymi i eksportowymi na chipy.",
     "source": "gemini"
   },
   "meta": {
@@ -386,9 +386,9 @@
     "push_sent": [],
     "generator": "us100-market-radar backend",
     "ai_state": {
-      "last_attempt_at": "2026-12-29T03:51:06+00:00",
+      "last_attempt_at": "2026-12-29T03:56:00+00:00",
       "last_ok": true,
-      "last_success_at": "2026-12-29T03:51:06+00:00"
+      "last_success_at": "2026-12-29T03:56:00+00:00"
     }
   }
 }
