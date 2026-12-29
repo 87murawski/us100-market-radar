@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T21:51:00+01:00",
-  "updated_label": "Historia zaktualizowana: 29.12.2026 21:51 (czas PL)",
+  "updated_at": "2026-12-29T22:01:43+01:00",
+  "updated_label": "Historia zaktualizowana: 29.12.2026 22:01 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-29T20:51:00+00:00",
+  "last_headline_ai_at": "2026-12-29T21:01:43+00:00",
   "items": [
     {
       "id": "4da795d290eebdf4",
@@ -36,6 +36,21 @@
       "ai": "gemini"
     },
     {
+      "id": "d00ac73b6914c72d",
+      "title_pl": "„NVIDIA rygorystycznie przestrzega stałych cen” – mówi Elon Musk, wycofując się z rozmów o rabacie SpaceX. Akcje NVDA straciły w tym roku 25%.",
+      "title_original": "‘NVIDIA Is Rigorous About Consistent Pricing,’ Says Elon Musk, Pushing Back on Talk of a SpaceX Discount. NVDA Stock Has Lost 25% This Year",
+      "summary_pl": "Wiadomość rynkowa (Yahoo Finance NVDA) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "category": "RYNEK",
+      "impact": 3,
+      "direction": "NEUTRALNY",
+      "sentiment_pl": "NEUTRALNA",
+      "published_at": "2026-12-29T20:55+01:00",
+      "datetime_pl": "29.12.2026 20:55",
+      "source": "Yahoo Finance NVDA",
+      "url": "https://247wallst.com/investing/2026/12/29/nvidia-is-rigorous-about-consistent-pricing-says-elon-musk-pushing-back-on-talk-of-a-spacex-discount-nvda-stock-has-lost-25-this-year/?.tsrc=rss",
+      "ai": "fallback"
+    },
+    {
       "id": "2781a00dd5908995",
       "title_pl": "Kontrakty na ropę Brent zamykają się na poziomie 89,37 USD za baryłkę",
       "title_original": "Brent crude futures settle at $89.37/bbl, down 78 cents, 0.87%",
@@ -52,9 +67,9 @@
     },
     {
       "id": "5f7bee0a0b6a2211",
-      "title_pl": "Google i AMD zyskują kosztem Nvidii",
+      "title_pl": "Google i AMD zyskują przewagę nad Nvidią w obliczu nacisków Waszyngtonu",
       "title_original": "Google, AMD Reportedly Gain Ground On Nvidia As Huang Faces Washington Fallout",
-      "summary_pl": "Rosnąca konkurencja w segmencie AI i polityczna presja na Nvidię ważą na sentymentach w US100.",
+      "summary_pl": "Polityczna presja na Nvidię skłania gigantów technologicznych do poszukiwania alternatywnych dostawców procesorów AI.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -141,6 +156,21 @@
       "ai": "fallback"
     },
     {
+      "id": "49acfae0fe76184e",
+      "title_pl": "Gospodarka zerowa netto? PKB może nie wykazywać wzrostu na koniec 2026 r. – ale nie dajcie się zwieść.",
+      "title_original": "Net-zero economy? GDP could show no growth at the end of 2026 — but don’t be fooled.",
+      "summary_pl": "Informacja makroekonomiczna (MarketWatch), która może wpłynąć na nastroje na Nasdaq 100.",
+      "category": "MAKRO",
+      "impact": 3,
+      "direction": "NEUTRALNY",
+      "sentiment_pl": "NEUTRALNA",
+      "published_at": "2026-12-29T19:43+01:00",
+      "datetime_pl": "29.12.2026 19:43",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/net-zero-economy-gdp-could-show-no-growth-at-the-end-of-2026-but-dont-be-fooled-19fd449b?mod=mw_rss_topstories",
+      "ai": "fallback"
+    },
+    {
       "id": "e8710d753502a103",
       "title_pl": "Spadek indeksu S&P 500 IonQ oznacza 10% wzrost zamiast wyprzedaży",
       "title_original": "IonQ's S&P 500 demotion lands as a 10% rally instead of a selloff",
@@ -187,9 +217,9 @@
     },
     {
       "id": "76cb3271fc9cf5a8",
-      "title_pl": "Wall Street spada przez obawy o AI i rosnące rentowności",
+      "title_pl": "Wall Street słabnie pod wpływem obaw o AI i rosnących rentowności obligacji",
       "title_original": "Wall St slips as AI jitters, rising yields curb risk appetite",
-      "summary_pl": "Wyższe rentowności obligacji oraz nerwowość wokół sektora AI napędzają wyprzedaż w US100.",
+      "summary_pl": "Wzrost rentowności długu i niepokój wokół sektora sztucznej inteligencji redukują apetyt na ryzyko w indeksie.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -279,7 +309,7 @@
       "id": "e48c649af52fc560",
       "title_pl": "USA zakazują sprzedaży chipów Nvidia Blackwell do Chin",
       "title_original": "U.S. Bans Nvidia Blackwell Chip Sales to China",
-      "summary_pl": "Oficjalny zakaz eksportu kluczowych procesorów uderza w wyniki finansowe gigantów z US100.",
+      "summary_pl": "Ograniczenia eksportowe uderzają w przychody Nvidii w Chinach i ciążą całemu sektorowi półprzewodników.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -1700,9 +1730,9 @@
     {
       "date": "2026-12-29",
       "date_pl": "wtorek, 29.12.2026",
-      "headline_pl": "Wall Street pod presją ograniczeń chipowych dla Chin i rentowności obligacji",
+      "headline_pl": "Wall Street pod presją zakazu chipów dla Chin i rosnących rentowności obligacji",
       "headline_source": "gemini",
-      "items_sig": "1ec8e277242d",
+      "items_sig": "403278c466bb",
       "items": [
         {
           "id": "4da795d290eebdf4",
@@ -1735,6 +1765,21 @@
           "ai": "gemini"
         },
         {
+          "id": "d00ac73b6914c72d",
+          "title_pl": "„NVIDIA rygorystycznie przestrzega stałych cen” – mówi Elon Musk, wycofując się z rozmów o rabacie SpaceX. Akcje NVDA straciły w tym roku 25%.",
+          "title_original": "‘NVIDIA Is Rigorous About Consistent Pricing,’ Says Elon Musk, Pushing Back on Talk of a SpaceX Discount. NVDA Stock Has Lost 25% This Year",
+          "summary_pl": "Wiadomość rynkowa (Yahoo Finance NVDA) dotycząca spółek lub nastrojów na giełdzie USA.",
+          "category": "RYNEK",
+          "impact": 3,
+          "direction": "NEUTRALNY",
+          "sentiment_pl": "NEUTRALNA",
+          "published_at": "2026-12-29T20:55+01:00",
+          "datetime_pl": "29.12.2026 20:55",
+          "source": "Yahoo Finance NVDA",
+          "url": "https://247wallst.com/investing/2026/12/29/nvidia-is-rigorous-about-consistent-pricing-says-elon-musk-pushing-back-on-talk-of-a-spacex-discount-nvda-stock-has-lost-25-this-year/?.tsrc=rss",
+          "ai": "fallback"
+        },
+        {
           "id": "2781a00dd5908995",
           "title_pl": "Kontrakty na ropę Brent zamykają się na poziomie 89,37 USD za baryłkę",
           "title_original": "Brent crude futures settle at $89.37/bbl, down 78 cents, 0.87%",
@@ -1751,9 +1796,9 @@
         },
         {
           "id": "5f7bee0a0b6a2211",
-          "title_pl": "Google i AMD zyskują kosztem Nvidii",
+          "title_pl": "Google i AMD zyskują przewagę nad Nvidią w obliczu nacisków Waszyngtonu",
           "title_original": "Google, AMD Reportedly Gain Ground On Nvidia As Huang Faces Washington Fallout",
-          "summary_pl": "Rosnąca konkurencja w segmencie AI i polityczna presja na Nvidię ważą na sentymentach w US100.",
+          "summary_pl": "Polityczna presja na Nvidię skłania gigantów technologicznych do poszukiwania alternatywnych dostawców procesorów AI.",
           "category": "RYNEK",
           "impact": 3,
           "direction": "NEUTRALNY",
@@ -1840,6 +1885,21 @@
           "ai": "fallback"
         },
         {
+          "id": "49acfae0fe76184e",
+          "title_pl": "Gospodarka zerowa netto? PKB może nie wykazywać wzrostu na koniec 2026 r. – ale nie dajcie się zwieść.",
+          "title_original": "Net-zero economy? GDP could show no growth at the end of 2026 — but don’t be fooled.",
+          "summary_pl": "Informacja makroekonomiczna (MarketWatch), która może wpłynąć na nastroje na Nasdaq 100.",
+          "category": "MAKRO",
+          "impact": 3,
+          "direction": "NEUTRALNY",
+          "sentiment_pl": "NEUTRALNA",
+          "published_at": "2026-12-29T19:43+01:00",
+          "datetime_pl": "29.12.2026 19:43",
+          "source": "MarketWatch",
+          "url": "https://www.marketwatch.com/story/net-zero-economy-gdp-could-show-no-growth-at-the-end-of-2026-but-dont-be-fooled-19fd449b?mod=mw_rss_topstories",
+          "ai": "fallback"
+        },
+        {
           "id": "e8710d753502a103",
           "title_pl": "Spadek indeksu S&P 500 IonQ oznacza 10% wzrost zamiast wyprzedaży",
           "title_original": "IonQ's S&P 500 demotion lands as a 10% rally instead of a selloff",
@@ -1886,9 +1946,9 @@
         },
         {
           "id": "76cb3271fc9cf5a8",
-          "title_pl": "Wall Street spada przez obawy o AI i rosnące rentowności",
+          "title_pl": "Wall Street słabnie pod wpływem obaw o AI i rosnących rentowności obligacji",
           "title_original": "Wall St slips as AI jitters, rising yields curb risk appetite",
-          "summary_pl": "Wyższe rentowności obligacji oraz nerwowość wokół sektora AI napędzają wyprzedaż w US100.",
+          "summary_pl": "Wzrost rentowności długu i niepokój wokół sektora sztucznej inteligencji redukują apetyt na ryzyko w indeksie.",
           "category": "MAKRO",
           "impact": 3,
           "direction": "SPADKOWY",
@@ -1978,7 +2038,7 @@
           "id": "e48c649af52fc560",
           "title_pl": "USA zakazują sprzedaży chipów Nvidia Blackwell do Chin",
           "title_original": "U.S. Bans Nvidia Blackwell Chip Sales to China",
-          "summary_pl": "Oficjalny zakaz eksportu kluczowych procesorów uderza w wyniki finansowe gigantów z US100.",
+          "summary_pl": "Ograniczenia eksportowe uderzają w przychody Nvidii w Chinach i ciążą całemu sektorowi półprzewodników.",
           "category": "RYNEK",
           "impact": 3,
           "direction": "NEUTRALNY",
