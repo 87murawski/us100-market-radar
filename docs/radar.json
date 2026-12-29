@@ -1,21 +1,21 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T03:31:21+01:00",
-  "updated_time_pl": "03:31",
-  "updated_label": "Aktualizacja: 03:31 (czas PL)",
+  "updated_at": "2026-12-29T03:35:52+01:00",
+  "updated_time_pl": "03:35",
+  "updated_label": "Aktualizacja: 03:35 (czas PL)",
   "market": {
     "symbol": "NQ=F",
     "label": "US100 (NQ=F · opóźnienie ok. 10 min · nie XTB)",
-    "price": 28157.25,
-    "price_pl": "28 157,2",
+    "price": 28158.5,
+    "price_pl": "28 158,5",
     "prev_close": 28184.75,
-    "change_pct": -0.098,
-    "change_pl": "-0,10% · vs poprzednie rozliczenie NQ=F",
+    "change_pct": -0.093,
+    "change_pl": "-0,09% · vs poprzednie rozliczenie NQ=F",
     "market_open": true,
     "data_stale": false,
     "status": "OTWARTY",
-    "last_trade_pl": "29.12.2026 03:21",
-    "last_trade_ts": 1798510882,
+    "last_trade_pl": "29.12.2026 03:25",
+    "last_trade_ts": 1798511150,
     "day_high": 28238.5,
     "day_low": 28130.25,
     "data_ok": true,
@@ -28,23 +28,23 @@
     "status": "KONSOLIDACJA",
     "basis": "Trend: NQ=F (opóźnienie ok. 10 min) · 15m",
     "detail": "EMA20 > EMA50 · RSI 49",
-    "ema5": 28166.2,
-    "ema20": 28169.66,
-    "ema50": 28134.59,
-    "rsi14": 49.2,
+    "ema5": 28166.62,
+    "ema20": 28169.78,
+    "ema50": 28134.64,
+    "rsi14": 49.4,
     "atr14": 39.84,
-    "ema_gap_atr": 0.88,
-    "ema20_slope_1h": -1.44,
-    "close_15m": 28157.25,
+    "ema_gap_atr": 0.882,
+    "ema20_slope_1h": -1.32,
+    "close_15m": 28158.5,
     "strength": 71,
     "interval": "15m",
     "source": "NQ=F",
     "move_now": {
-      "status": "SPADKOWY",
+      "status": "KONSOLIDACJA",
       "label": "teraz",
       "basis": "1m · ostatnie 25 min",
-      "bar_ts": 1798510882,
-      "range_high": 28210.5,
+      "bar_ts": 1798511150,
+      "range_high": 28194.25,
       "range_low": 28143.5
     }
   },
@@ -56,8 +56,8 @@
       "title_original": "Nasdaq 100 Futures Slide 1% as Cuba Strikes and Looming China Chip Restrictions Rattle Tech Stocks",
       "published_at": "2026-12-29T03:15+01:00",
       "time_pl": "03:15",
-      "title_pl": "Kontrakty na Nasdaq 100 spadają o 1% z powodu sytuacji na Kubie i chipów",
-      "summary_pl": "Pogorszenie nastrojów geopolitycznych i handlowych wywołuje silną presję podażową na rynkach futures.",
+      "title_pl": "Kontrakty na Nasdaq 100 spadają o 1%",
+      "summary_pl": "Geopolitika i obawy o restrykcje handlowe wywołują presję spadkową na indeks.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "SPADKOWY",
@@ -101,8 +101,8 @@
       "title_original": "Trump Wants Lower Interest Rates. Wall Street Is Debating How High They’ll Go.",
       "published_at": "2026-12-28T22:21+01:00",
       "time_pl": "28.12 22:21",
-      "title_pl": "Wall Street debatuje nad przyszłością stóp procentowych",
-      "summary_pl": "Rozbieżności wokół polityki monetarnej i oczekiwań względem stóp Fed generują niepewność na giełdzie.",
+      "title_pl": "Debata na Wall Street wokół stóp procentowych",
+      "summary_pl": "Rynki analizują perspektywy polityki monetarnej w obliczu żądań niższych stóp.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -218,21 +218,6 @@
       "sentiment_pl": "NEUTRALNA"
     },
     {
-      "id": "a47e4ee4f8b88824",
-      "source": "CNBC Top News",
-      "url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
-      "title_original": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
-      "published_at": "2026-12-28T15:33+01:00",
-      "time_pl": "28.12 15:33",
-      "title_pl": "Trump: Rezerwa Federalna jest najniebezpieczniejszym wrogiem USA, czas na niższe stopy",
-      "summary_pl": "Krytyka Fed przez prezydenta zwiększa presję polityczną na bank centralny w sprawie luzowania polityki.",
-      "category": "MAKRO",
-      "impact": 3,
-      "direction": "SPADKOWY",
-      "ai": "gemini",
-      "sentiment_pl": "NIEKORZYSTNA"
-    },
-    {
       "id": "e28bfdfc7f852a6b",
       "source": "FinancialJuice",
       "url": "https://www.financialjuice.com/News/9909321/Trump-Some-Congress-leaders-were-contacted-before-strikes---NBC.aspx?xy=rss",
@@ -312,7 +297,7 @@
     {
       "id": "8f3a92a2a58a13f8",
       "source": "FinancialJuice",
-      "url": "https://www.financialjuice.com/News/9909436/Dallas-Fed-Mfg-Bus-Index-Actual--19-Forecast-5-Previous-680.aspx",
+      "url": "https://www.financialjuice.com/News/9909436/Dallas-Fed-Mfg-Bus-Index-Actual--19-Forecast-5-Previous-680.aspx?xy=rss",
       "title_original": "Dallas Fed Mfg. Bus. Index Actual -1.9 (Forecast 5, Previous 6.80)",
       "published_at": "2026-12-28T16:31+01:00",
       "time_pl": "28.12 16:31",
@@ -323,6 +308,21 @@
       "direction": "NEUTRALNY",
       "ai": "gemini",
       "sentiment_pl": "NEUTRALNA"
+    },
+    {
+      "id": "a47e4ee4f8b88824",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
+      "title_original": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
+      "published_at": "2026-12-28T15:33+01:00",
+      "time_pl": "28.12 15:33",
+      "title_pl": "Trump: Rezerwa Federalna jest najniebezpieczniejszym wrogiem USA, czas na niższe stopy",
+      "summary_pl": "Krytyka Fed przez prezydenta zwiększa presję polityczną na bank centralny w sprawie luzowania polityki.",
+      "category": "MAKRO",
+      "impact": 3,
+      "direction": "SPADKOWY",
+      "ai": "gemini",
+      "sentiment_pl": "NIEKORZYSTNA"
     },
     {
       "id": "15489c9d92a9725f",
@@ -357,7 +357,7 @@
     }
   ],
   "analysis": {
-    "text_pl": "Indeks ^NDX znajduje się w fazie konsolidacji przy wskaźniku RSI na poziomie 49 i linii EMA20 powyżej EMA50. Głównymi czynnikami wywołującymi presję spadkową na rynkach pozostają amerykańskie ataki militarne na Kubę oraz zaostrzenie ograniczeń eksportu chipów do Chin.",
+    "text_pl": "Indeks ^NDX porusza się w strefie konsolidacji, utrzymując średnią EMA20 powyżej EMA50 przy wskaźniku RSI na poziomie 49. Kluczowymi czynnikami kształtującymi obecne nastroje rynkowe są niespodziewany atak militarny USA na Kubę oraz zaostrzenie restrykcji eksportowych na chipy do Chin.",
     "source": "gemini"
   },
   "meta": {
@@ -387,9 +387,9 @@
     "push_sent": [],
     "generator": "us100-market-radar backend",
     "ai_state": {
-      "last_attempt_at": "2026-12-29T02:31:21+00:00",
+      "last_attempt_at": "2026-12-29T02:35:52+00:00",
       "last_ok": true,
-      "last_success_at": "2026-12-29T02:31:21+00:00"
+      "last_success_at": "2026-12-29T02:35:52+00:00"
     }
   }
 }
