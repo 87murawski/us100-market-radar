@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T02:31:25+01:00",
-  "updated_label": "Historia zaktualizowana: 29.12.2026 02:31 (czas PL)",
+  "updated_at": "2026-12-29T02:35:50+01:00",
+  "updated_label": "Historia zaktualizowana: 29.12.2026 02:35 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2026-12-29T01:31:25+00:00",
   "items": [
@@ -9,7 +9,7 @@
       "id": "8f379868b2294460",
       "title_pl": "Wall Street spada w cieniu nalotów na Kubę i restrykcji technologicznych",
       "title_original": "Wall Street — US Stocks Fall Amid Cuba Airstrikes & China Tech Curbs",
-      "summary_pl": "Globalne rynki akcji trawią negatywne wieści geopolityczne i handlowe.",
+      "summary_pl": "Napięcia wokół Kuby oraz restrykcje technologiczne wobec Chin wywołują falę spadkową.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "SPADKOWY",
@@ -1132,7 +1132,7 @@
           "id": "8f379868b2294460",
           "title_pl": "Wall Street spada w cieniu nalotów na Kubę i restrykcji technologicznych",
           "title_original": "Wall Street — US Stocks Fall Amid Cuba Airstrikes & China Tech Curbs",
-          "summary_pl": "Globalne rynki akcji trawią negatywne wieści geopolityczne i handlowe.",
+          "summary_pl": "Napięcia wokół Kuby oraz restrykcje technologiczne wobec Chin wywołują falę spadkową.",
           "category": "WAŻNE",
           "impact": 4,
           "direction": "SPADKOWY",
