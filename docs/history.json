@@ -1,10 +1,25 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T20:16:06+01:00",
-  "updated_label": "Historia zaktualizowana: 29.12.2026 20:16 (czas PL)",
+  "updated_at": "2026-12-29T20:31:20+01:00",
+  "updated_label": "Historia zaktualizowana: 29.12.2026 20:31 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2026-12-29T19:16:06+00:00",
   "items": [
+    {
+      "id": "9014ec42fedc1b23",
+      "title_pl": "Kontrakty terminowe na ropę NYMEX WTI ustalają się na poziomie 78,93 dolarów za baryłkę, co oznacza spadek o 96 centów, 1,20%",
+      "title_original": "NYMEX WTI crude futures settle at $78.93 a barrel, down 96 cents, 1.20%",
+      "summary_pl": "Wiadomość rynkowa (FinancialJuice) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "category": "RYNEK",
+      "impact": 3,
+      "direction": "NEUTRALNY",
+      "sentiment_pl": "NEUTRALNA",
+      "published_at": "2026-12-29T20:30+01:00",
+      "datetime_pl": "29.12.2026 20:30",
+      "source": "FinancialJuice",
+      "url": "https://www.financialjuice.com/News/9910823/NYMEX-WTI-crude-futures-settle-at-7893-a-barrel-down-96-cents-120.aspx?xy=rss",
+      "ai": "fallback"
+    },
     {
       "id": "ded5e865ecff2d5c",
       "title_pl": "Micron i Arm wśród osób zmieniających akcje spółek o kapitalizację rynkową we wtorek",
@@ -37,9 +52,9 @@
     },
     {
       "id": "76cb3271fc9cf5a8",
-      "title_pl": "Wall Street spada przez obawy o AI i rosnące rentowności",
+      "title_pl": "Wall Street w dół z powodu obaw o sztuczną inteligencję i wzrostu rentowności",
       "title_original": "Wall St slips as AI jitters, rising yields curb risk appetite",
-      "summary_pl": "Wzrost rentowności obligacji oraz obawy wokół branży sztucznej inteligencji ograniczają apetyt inwestorów na ryzyko.",
+      "summary_pl": "Wzrost rentowności obligacji obniża wyceny technologicznych gigantów.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -1565,10 +1580,25 @@
     {
       "date": "2026-12-29",
       "date_pl": "wtorek, 29.12.2026",
-      "headline_pl": "Wall Street pod presją ograniczeń chipów dla Chin, spadków Nvidii i rosnących rentowności obligacji przed protokołem Fed",
-      "headline_source": "gemini",
-      "items_sig": "e1c1191663c6",
+      "headline_pl": "Akcje spółek surowcowych rosną po eskalacji wojny handlowej USA-Chiny; Wall Street w dół z powodu obaw o sztuczną inteligencję i wzrostu rentowności",
+      "headline_source": "fallback",
+      "items_sig": "282cfa44b291",
       "items": [
+        {
+          "id": "9014ec42fedc1b23",
+          "title_pl": "Kontrakty terminowe na ropę NYMEX WTI ustalają się na poziomie 78,93 dolarów za baryłkę, co oznacza spadek o 96 centów, 1,20%",
+          "title_original": "NYMEX WTI crude futures settle at $78.93 a barrel, down 96 cents, 1.20%",
+          "summary_pl": "Wiadomość rynkowa (FinancialJuice) dotycząca spółek lub nastrojów na giełdzie USA.",
+          "category": "RYNEK",
+          "impact": 3,
+          "direction": "NEUTRALNY",
+          "sentiment_pl": "NEUTRALNA",
+          "published_at": "2026-12-29T20:30+01:00",
+          "datetime_pl": "29.12.2026 20:30",
+          "source": "FinancialJuice",
+          "url": "https://www.financialjuice.com/News/9910823/NYMEX-WTI-crude-futures-settle-at-7893-a-barrel-down-96-cents-120.aspx?xy=rss",
+          "ai": "fallback"
+        },
         {
           "id": "ded5e865ecff2d5c",
           "title_pl": "Micron i Arm wśród osób zmieniających akcje spółek o kapitalizację rynkową we wtorek",
@@ -1601,9 +1631,9 @@
         },
         {
           "id": "76cb3271fc9cf5a8",
-          "title_pl": "Wall Street spada przez obawy o AI i rosnące rentowności",
+          "title_pl": "Wall Street w dół z powodu obaw o sztuczną inteligencję i wzrostu rentowności",
           "title_original": "Wall St slips as AI jitters, rising yields curb risk appetite",
-          "summary_pl": "Wzrost rentowności obligacji oraz obawy wokół branży sztucznej inteligencji ograniczają apetyt inwestorów na ryzyko.",
+          "summary_pl": "Wzrost rentowności obligacji obniża wyceny technologicznych gigantów.",
           "category": "MAKRO",
           "impact": 3,
           "direction": "SPADKOWY",
