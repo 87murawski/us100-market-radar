@@ -39,6 +39,7 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 import news_filter
+import analysis_concrete
 
 ROOT = Path(__file__).resolve().parent.parent
 DOCS = ROOT / "docs"
@@ -1572,6 +1573,9 @@ def fallback_analysis(trend: dict, market: dict, news: list) -> str:
 # 6. ntfy push
 # ----------------------------------------------------------------------------
 
+analysis_concrete.init(WARSAW, pl_number, pl_pct)
+
+
 def align_analysis_source(analysis: dict, trend: dict, market: dict, news: list) -> dict:
     text = analysis.get("text_pl") if isinstance(analysis, dict) else None
     if not isinstance(text, str) or not text.strip():
@@ -1705,6 +1709,7 @@ def apply_realtime_sources(market: dict, now: datetime) -> dict:
         log("^NDX 1m niedostępne:", e)
     choice = choose_live_sources(qqq, ndx, now)
     out["qqq"] = qqq
+    out["ndx"] = ndx
     out["source"] = choice["trend"]
     out["phase"] = choice.get("phase")
     log(f"Źródła na żywo: faza {choice.get('phase')}, trend {choice['trend']}, cena {choice['price']}, "
@@ -1753,6 +1758,7 @@ def apply_realtime_sources(market: dict, now: datetime) -> dict:
             phase_pl = {"pre": "przed sesją", "post": "po sesji"}.get(choice.get("phase"), "")
             tr["detail"] = (tr.get("detail") or "") + f" · QQQ {pl_pct(float(chg))}" + (f" ({phase_pl})" if phase_pl else "")
         out["trend_obj"] = tr
+        out["trend_chart_15"] = trend_chart_15
     else:
         # zapas: NQ=F, z uczciwą etykietą opóźnienia
         pass
@@ -2105,23 +2111,109 @@ def main() -> int:
     if fixed_strike:
         log(f"Poprawiono tłumaczenie wojskowego 'strike': {fixed_strike}")
 
+    # wersja 1.12: żywa zmiana QQQ obok ceny, gdy wyświetlana cena nie jest na żywo
+    live_qqq = None
+    try:
+        if market_ok and not displayed_price_is_live(market):
+            live_qqq = qqq_live_change(live_info.get("qqq") if isinstance(live_info, dict) else None, now)
+    except Exception as e:  # noqa
+        log("Żywa zmiana QQQ niedostępna:", repr(e))
+        live_qqq = None
+
     # --- analiza ---
-    if ai_analysis:
-        analysis = {"text_pl": ai_analysis, "source": "gemini"}
-    elif ai_used == "gemini" and prev_is_gemini:
-        analysis = prev["analysis"]
-    else:
-        analysis = {"text_pl": fallback_analysis(trend, market, news_out), "source": "fallback"}
+    # Konkretna analiza: liczby liczone w kodzie, osobne zapytanie do Gemini tylko dla analizy,
+    # walidacja odpowiedzi i konkretna analiza zapasowa.
+    prev_analysis = prev.get("analysis") if isinstance(prev.get("analysis"), dict) else {}
+    facts = None
+    try:
+        li = live_info if isinstance(live_info, dict) else {}
+        psym = market.get("symbol") or "NQ=F"
+        if psym == "^NDX" and isinstance(li.get("ndx"), dict):
+            price_1m = li["ndx"].get("bars") or []
+        else:
+            price_1m = []
+        price_15m = analysis_concrete.frame_bars(market.get("m15")) if market.get("m15") is not None else []
+        tchart = li.get("trend_chart_15")
+        if isinstance(tchart, dict) and tchart.get("bars"):
+            level_15m = tchart["bars"]
+        elif (trend.get("source") or "NQ=F") == "NQ=F":
+            level_15m = price_15m
+        else:
+            level_15m = price_15m
+        qqq_1m = (li.get("qqq") or {}).get("bars") if isinstance(li.get("qqq"), dict) else None
+        try:
+            cal = load_json(DOCS / "calendar.json", {}) or {}
+        except Exception:
+            cal = {}
+        m_for_facts = dict(market)
+        m_for_facts["live_qqq"] = live_qqq
+        facts = analysis_concrete.build_facts(
+            m_for_facts, trend, news_out, now,
+            price_bars_1m=price_1m, price_bars_15m=price_15m,
+            level_bars_15m=level_15m, level_last_price=trend.get("close_15m"),
+            qqq_bars_1m=qqq_1m, calendar=cal, prev_analysis=prev_analysis)
+    except Exception as e:  # noqa
+        log("Analiza: nie udało się policzyć faktów:", repr(e))
+        facts = None
 
-    # wersja 1.11: analiza nie może nazywać źródła NQ=F, gdy tendencja pochodzi z ^NDX lub QQQ
-    src_now = trend.get("source") or "NQ=F"
-    if src_now in ("^NDX", "QQQ") and isinstance(analysis.get("text_pl"), str) and "NQ=F" in analysis["text_pl"]:
-        repl = "indeks Nasdaq 100 (^NDX)" if src_now == "^NDX" else "fundusz QQQ"
-        analysis = dict(analysis)
-        analysis["text_pl"] = analysis["text_pl"].replace("kontraktów NQ=F", repl).replace("kontraktu NQ=F", repl).replace("kontrakt NQ=F", repl).replace("NQ=F", repl)
+    analysis = None
+    if facts and facts.get("price"):
+        changed, why = analysis_concrete.material_change(prev_analysis, facts, now)
+        if not changed:
+            analysis = dict(prev_analysis)
+            log("Analiza: bez istotnych zmian, zostaje poprzednia (", why, ")")
+        else:
+            text = None
+            src = "fallback"
+            if api_key:
+                prev_text = prev_analysis.get("text_pl") if isinstance(prev_analysis, dict) else None
+                prompt = analysis_concrete.build_analysis_prompt(facts, prev_text)
+                for attempt in range(2):
+                    res_a, info_a = gemini_generate(prompt, api_key)
+                    cand = res_a.get("analysis_pl") if isinstance(res_a, dict) else None
+                    if isinstance(cand, str):
+                        cand = analysis_concrete.normalize_pl_numbers(analysis_concrete.strip_time_prefix(cand.strip()))
+                        ok, reason = analysis_concrete.validate_analysis(cand, facts)
+                        if ok:
+                            text, src = cand, "gemini"
+                            break
+                        log("Analiza Gemini odrzucona:", reason, "|", cand[:200])
+                        prompt = prompt + "\nPoprzednia odpowiedź została odrzucona (" + reason + \
+                            "). Napisz ponownie, używając konkretnych poziomów z danych i zgodnie z etykietą tendencji."
+                    else:
+                        log("Analiza Gemini niedostępna:", info_a)
+                        break
+            if not text:
+                text = analysis_concrete.fallback_concrete(facts)
+                src = "fallback"
+            gen_pl = pl_time(now)
+            analysis = {
+                "text_pl": f"({gen_pl}) {text}",
+                "source": src,
+                "generated_at_pl": gen_pl,
+                "generated_at": now.isoformat(timespec="seconds"),
+                "concrete": True,
+                "facts_sig": analysis_concrete.facts_sig(facts),
+                "refresh_reason": why,
+            }
+            log("Analiza odświeżona (", why, ",", src, ")")
+    if analysis is None:
+        if ai_analysis:
+            analysis = {"text_pl": ai_analysis, "source": "gemini"}
+        elif ai_used == "gemini" and prev_is_gemini:
+            analysis = prev["analysis"]
+        else:
+            analysis = {"text_pl": fallback_analysis(trend, market, news_out), "source": "fallback"}
 
-    # Jeśli analiza (także zapisana wcześniej) wskazuje inne źródło trendu, zastąp techniczne zdanie.
-    analysis = align_analysis_source(analysis, trend, market, news_out)
+    if not analysis.get("concrete"):
+        # wersja 1.11: analiza nie może nazywać źródła NQ=F, gdy tendencja pochodzi z ^NDX lub QQQ
+        src_now = trend.get("source") or "NQ=F"
+        if src_now in ("^NDX", "QQQ") and isinstance(analysis.get("text_pl"), str) and "NQ=F" in analysis["text_pl"]:
+            repl = "indeks Nasdaq 100 (^NDX)" if src_now == "^NDX" else "fundusz QQQ"
+            analysis = dict(analysis)
+            analysis["text_pl"] = analysis["text_pl"].replace("kontraktów NQ=F", repl).replace("kontraktu NQ=F", repl).replace("kontrakt NQ=F", repl).replace("NQ=F", repl)
+        # Jeśli analiza (także zapisana wcześniej) wskazuje inne źródło trendu, zastąp techniczne zdanie.
+        analysis = align_analysis_source(analysis, trend, market, news_out)
 
     # --- push ntfy ---
     topic = (os.environ.get("NTFY_TOPIC") or "").strip()
@@ -2225,14 +2317,6 @@ def main() -> int:
     if market.get("change_reference"):
         change_suffix = market["change_reference"]
     lt_pl = market.get("last_trade_pl_prev") or market["last_trade_time"].astimezone(WARSAW).strftime("%d.%m.%Y %H:%M")
-    # wersja 1.12: żywa zmiana QQQ obok ceny, gdy wyświetlana cena nie jest na żywo
-    live_qqq = None
-    try:
-        if market_ok and not displayed_price_is_live(market):
-            live_qqq = qqq_live_change(live_info.get("qqq") if isinstance(live_info, dict) else None, now)
-    except Exception as e:  # noqa
-        log("Żywa zmiana QQQ niedostępna:", repr(e))
-        live_qqq = None
     radar = {
         "schema": 1,
         "updated_at": now.astimezone(WARSAW).isoformat(timespec="seconds"),
