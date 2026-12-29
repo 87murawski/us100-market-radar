@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-29T23:25:56+00:00",
+  "updated_at": "2026-12-29T23:31:27+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -325,7 +325,8 @@
     "567a4fbd3093a076": "2026-12-29T22:35:52+00:00",
     "8b10862547c22686": "2026-12-29T22:51:00+00:00",
     "cec5aac68a3ea260": "2026-12-29T23:05:58+00:00",
-    "903f2499c8c193ff": "2026-12-29T23:25:56+00:00"
+    "903f2499c8c193ff": "2026-12-29T23:25:56+00:00",
+    "10d01aee912c579a": "2026-12-29T23:31:27+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -467,7 +468,8 @@
     "f8ea91e1410b7fd7": "2026-12-29T20:05:50+00:00",
     "e8710d753502a103": "2026-12-29T20:31:37+00:00",
     "49dc53897f6b658c": "2026-12-29T21:41:07+00:00",
-    "903f2499c8c193ff": "2026-12-29T23:25:56+00:00"
+    "903f2499c8c193ff": "2026-12-29T23:25:56+00:00",
+    "10d01aee912c579a": "2026-12-29T23:31:27+00:00"
   },
   "translations": {
     "Stock Market Today, Dec. 28: Markets Weigh Cuba Strike and Trump’s Chip Bill Reversal as Final Trading Week Begins": "Giełda dzisiaj, 28 grudnia: Rynki grożą strajkiem Kuby i cofnięciem ustawy o chipach Trumpa wraz z rozpoczęciem ostatniego tygodnia handlowego",
@@ -626,7 +628,8 @@
     "Nvidia faces rising chip competition as customers weigh Google and AMD - Reuters": "Nvidia stoi w obliczu rosnącej konkurencji w zakresie chipów, gdy klienci oceniają Google i AMD – Reuters",
     "S&P 500, Nasdaq end lower as AI worries, rising yields stir caution": "S&P 500 i Nasdaq kończą spadki w związku z obawami AI, a rosnące rentowności budzą ostrożność",
     "Yemen's Houthi-run humanitarian operations coordination centre: these ports will become a 'military operations zone' by Houthis": "Centrum koordynacji operacji humanitarnych w Jemenie kierowane przez Houthi: porty te staną się przez Houthi „strefą działań wojskowych”",
-    "Trump likely violating constitution with Truth Social posts fed to Wall Street, judge finds": "Sędzia stwierdza, że ​​Trump prawdopodobnie naruszył konstytucję za pomocą postów Truth Social przekazywanych na Wall Street"
+    "Trump likely violating constitution with Truth Social posts fed to Wall Street, judge finds": "Sędzia stwierdza, że ​​Trump prawdopodobnie naruszył konstytucję za pomocą postów Truth Social przekazywanych na Wall Street",
+    "Bank Of Montreal (BMO): Notes offer up to 62% return if S&P 500 rises through 2032": "Bank Of Montreal (BMO): Obligacje oferują do 62% zwrotu, jeśli S&P 500 wzrośnie do 2032 r."
   },
   "notified_events": [
     {
@@ -798,6 +801,11 @@
       "id": "e8710d753502a103",
       "title": "IonQ's S&P 500 demotion lands as a 10% rally instead of a selloff",
       "at": "2026-12-29T20:31:37+00:00"
+    },
+    {
+      "id": "10d01aee912c579a",
+      "title": "Bank Of Montreal (BMO): Notes offer up to 62% return if S&P 500 rises through 2032",
+      "at": "2026-12-29T23:31:27+00:00"
     }
   ]
 }

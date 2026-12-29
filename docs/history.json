@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T00:25:56+01:00",
-  "updated_label": "Historia zaktualizowana: 30.12.2026 00:25 (czas PL)",
+  "updated_at": "2026-12-30T00:31:27+01:00",
+  "updated_label": "Historia zaktualizowana: 30.12.2026 00:31 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-29T23:21:01+00:00",
+  "last_headline_ai_at": "2026-12-29T23:31:27+00:00",
   "items": [
     {
       "id": "8b10862547c22686",
@@ -19,6 +19,21 @@
       "source": "Google News Fed / SBS 뉴스",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1tTmJCbGJtX1hvMWQ2WjZLYVctbG5YcXhPNFJuYWpfbEhBWmM0dm1rNjJmdE54amdwWWtPN2FUNHBuRFBXWWtSYXdBRnJJMzZicGxXRkRzTjY3eFRNVlkyV2FJaW1NVkN2N0VoaEd30gFmQVVfeXFMT1JjQUtkOGtlVjhBOEtRajZTWU9RVW9YQTgxS1lhbXNXbERUZmkxMXpfb3F5UkhOSE9kR2JKTEFWQUEzVXlWLVRVVGZYVTJqeE40dG9tUHJUYlFEbWRaQWRNbmxnWHVR?oc=5",
       "ai": "gemini"
+    },
+    {
+      "id": "10d01aee912c579a",
+      "title_pl": "Bank Of Montreal (BMO): Obligacje oferują do 62% zwrotu, jeśli S&P 500 wzrośnie do 2032 r.",
+      "title_original": "Bank Of Montreal (BMO): Notes offer up to 62% return if S&P 500 rises through 2032",
+      "summary_pl": "Wiadomość rynkowa (Google News Nasdaq / Quantisnow) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "category": "WAŻNE",
+      "impact": 5,
+      "direction": "WZROSTOWY",
+      "sentiment_pl": "KORZYSTNA",
+      "published_at": "2026-12-29T23:24+01:00",
+      "datetime_pl": "29.12.2026 23:24",
+      "source": "Google News Nasdaq / Quantisnow",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOFc1b01Vb2F2cjYwVGRNamdKWmVjd0NKYzIxV2Qydm5uS0ZkeE1ZUHBmNVNqYnd2Yk9UNDFEd0NFZFNzajZYWEN3RUJHbmhNenVwSU96YmFxYTdSdVF4RktnMzhzeXlmZk5XMEM2cEJ1WnNTN3pLbTNnYVNMWjhfZk5Jd0MyQ0Rs?oc=5",
+      "ai": "fallback"
     },
     {
       "id": "903f2499c8c193ff",
@@ -1820,9 +1835,9 @@
     {
       "date": "2026-12-29",
       "date_pl": "wtorek, 29.12.2026",
-      "headline_pl": "Spadek indeksu S&P 500 IonQ oznacza 10% wzrost zamiast wyprzedaży",
-      "headline_source": "fallback",
-      "items_sig": "209329eff289",
+      "headline_pl": "Spadki na Wall Street w obliczu obaw o sztuczną inteligencję, ograniczeń dla chipów i protokołu Fed",
+      "headline_source": "gemini",
+      "items_sig": "df0c2740d782",
       "items": [
         {
           "id": "8b10862547c22686",
@@ -1838,6 +1853,21 @@
           "source": "Google News Fed / SBS 뉴스",
           "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1tTmJCbGJtX1hvMWQ2WjZLYVctbG5YcXhPNFJuYWpfbEhBWmM0dm1rNjJmdE54amdwWWtPN2FUNHBuRFBXWWtSYXdBRnJJMzZicGxXRkRzTjY3eFRNVlkyV2FJaW1NVkN2N0VoaEd30gFmQVVfeXFMT1JjQUtkOGtlVjhBOEtRajZTWU9RVW9YQTgxS1lhbXNXbERUZmkxMXpfb3F5UkhOSE9kR2JKTEFWQUEzVXlWLVRVVGZYVTJqeE40dG9tUHJUYlFEbWRaQWRNbmxnWHVR?oc=5",
           "ai": "gemini"
+        },
+        {
+          "id": "10d01aee912c579a",
+          "title_pl": "Bank Of Montreal (BMO): Obligacje oferują do 62% zwrotu, jeśli S&P 500 wzrośnie do 2032 r.",
+          "title_original": "Bank Of Montreal (BMO): Notes offer up to 62% return if S&P 500 rises through 2032",
+          "summary_pl": "Wiadomość rynkowa (Google News Nasdaq / Quantisnow) dotycząca spółek lub nastrojów na giełdzie USA.",
+          "category": "WAŻNE",
+          "impact": 5,
+          "direction": "WZROSTOWY",
+          "sentiment_pl": "KORZYSTNA",
+          "published_at": "2026-12-29T23:24+01:00",
+          "datetime_pl": "29.12.2026 23:24",
+          "source": "Google News Nasdaq / Quantisnow",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOFc1b01Vb2F2cjYwVGRNamdKWmVjd0NKYzIxV2Qydm5uS0ZkeE1ZUHBmNVNqYnd2Yk9UNDFEd0NFZFNzajZYWEN3RUJHbmhNenVwSU96YmFxYTdSdVF4RktnMzhzeXlmZk5XMEM2cEJ1WnNTN3pLbTNnYVNMWjhfZk5Jd0MyQ0Rs?oc=5",
+          "ai": "fallback"
         },
         {
           "id": "903f2499c8c193ff",
