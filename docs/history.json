@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T05:11:07+01:00",
-  "updated_label": "Historia zaktualizowana: 29.12.2026 05:11 (czas PL)",
+  "updated_at": "2026-12-29T05:16:12+01:00",
+  "updated_label": "Historia zaktualizowana: 29.12.2026 05:16 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-29T04:11:07+00:00",
+  "last_headline_ai_at": "2026-12-29T04:16:12+00:00",
   "items": [
     {
       "id": "6aa9ee4e931412a7",
@@ -24,7 +24,7 @@
       "id": "712bfffb8d089d38",
       "title_pl": "Akcje metali ziem rzadkich w górę po eskalacji wojny handlowej USA-Chiny",
       "title_original": "US markets today: USA Rare Earth, MP Materials and other rare earth stocks jump after escalation in US-China trade war",
-      "summary_pl": "Napięcia na linii Waszyngton-Pekin napędzają nagły wzrost wycen surowców strategicznych.",
+      "summary_pl": "Napięcia handlowe napędzają popyt na alternatywne surowce technologiczne i strategiczne.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "WZROSTOWY",
@@ -52,9 +52,9 @@
     },
     {
       "id": "30f7a86365ec2359",
-      "title_pl": "Kontrakty na Nasdaq 100 spadają o 1% po atakach na Kubę i ograniczeniach eksportu chipów do Chin",
+      "title_pl": "Kontrakty na Nasdaq 100 spadają o 1% po atakach na Kubę i restrykcjach na chipy",
       "title_original": "Nasdaq 100 Futures Slide 1% as Cuba Strikes and Looming China Chip Restrictions Rattle Tech Stocks",
-      "summary_pl": "Wzrost napięć geopolitycznych i restrykcje technologiczne wywołują wyprzedaż kontraktów na US100.",
+      "summary_pl": "Geopolityczne napięcia i ograniczenia eksportu chipów wywołują presję spadkową na technologiczny indeks.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "SPADKOWY",
@@ -1183,9 +1183,9 @@
     {
       "date": "2026-12-29",
       "date_pl": "wtorek, 29.12.2026",
-      "headline_pl": "Spadek kontraktów na Nasdaq 100 po atakach na Kubę i obawach o ograniczenia eksportu chipów do Chin",
+      "headline_pl": "Spadek kontraktów na Nasdaq 100 o 1% w obliczu restrykcji na chipy, konfliktów oraz sytuacji spółek technologicznych",
       "headline_source": "gemini",
-      "items_sig": "0cd97d4d032d",
+      "items_sig": "5e45001b9c94",
       "items": [
         {
           "id": "6aa9ee4e931412a7",
@@ -1206,7 +1206,7 @@
           "id": "712bfffb8d089d38",
           "title_pl": "Akcje metali ziem rzadkich w górę po eskalacji wojny handlowej USA-Chiny",
           "title_original": "US markets today: USA Rare Earth, MP Materials and other rare earth stocks jump after escalation in US-China trade war",
-          "summary_pl": "Napięcia na linii Waszyngton-Pekin napędzają nagły wzrost wycen surowców strategicznych.",
+          "summary_pl": "Napięcia handlowe napędzają popyt na alternatywne surowce technologiczne i strategiczne.",
           "category": "WAŻNE",
           "impact": 4,
           "direction": "WZROSTOWY",
@@ -1234,9 +1234,9 @@
         },
         {
           "id": "30f7a86365ec2359",
-          "title_pl": "Kontrakty na Nasdaq 100 spadają o 1% po atakach na Kubę i ograniczeniach eksportu chipów do Chin",
+          "title_pl": "Kontrakty na Nasdaq 100 spadają o 1% po atakach na Kubę i restrykcjach na chipy",
           "title_original": "Nasdaq 100 Futures Slide 1% as Cuba Strikes and Looming China Chip Restrictions Rattle Tech Stocks",
-          "summary_pl": "Wzrost napięć geopolitycznych i restrykcje technologiczne wywołują wyprzedaż kontraktów na US100.",
+          "summary_pl": "Geopolityczne napięcia i ograniczenia eksportu chipów wywołują presję spadkową na technologiczny indeks.",
           "category": "WAŻNE",
           "impact": 4,
           "direction": "SPADKOWY",

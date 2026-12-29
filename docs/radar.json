@@ -1,22 +1,22 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T05:11:07+01:00",
-  "updated_time_pl": "05:11",
-  "updated_label": "Aktualizacja: 05:11 (czas PL)",
+  "updated_at": "2026-12-29T05:16:12+01:00",
+  "updated_time_pl": "05:16",
+  "updated_label": "Aktualizacja: 05:16 (czas PL)",
   "market": {
     "symbol": "NQ=F",
     "label": "US100 (NQ=F · opóźnienie ok. 10 min · nie XTB)",
-    "price": 28215.5,
-    "price_pl": "28 215,5",
+    "price": 28231.0,
+    "price_pl": "28 231,0",
     "prev_close": 28184.75,
-    "change_pct": 0.109,
-    "change_pl": "+0,11% · vs poprzednie rozliczenie NQ=F",
+    "change_pct": 0.164,
+    "change_pl": "+0,16% · vs poprzednie rozliczenie NQ=F",
     "market_open": true,
     "data_stale": false,
     "status": "OTWARTY",
-    "last_trade_pl": "29.12.2026 05:01",
-    "last_trade_ts": 1798516867,
-    "day_high": 28257.75,
+    "last_trade_pl": "29.12.2026 05:06",
+    "last_trade_ts": 1798517166,
+    "day_high": 28258.5,
     "day_low": 28130.25,
     "data_ok": true,
     "note": "Cena kontraktu futures NQ=F z Yahoo Finance jest opóźniona o ok. 10 min i może różnić się od XTB. Tendencja i strzałka 'teraz' są liczone z NQ=F. Zmiana vs poprzednie rozliczenie NQ=F: 28 184,75.",
@@ -27,24 +27,24 @@
   "trend": {
     "status": "WZROSTOWY",
     "basis": "Trend: NQ=F (opóźnienie ok. 10 min) · 15m",
-    "detail": "EMA20 > EMA50 · RSI 55",
-    "ema5": 28224.41,
-    "ema20": 28201.13,
-    "ema50": 28158.66,
-    "rsi14": 55.2,
-    "atr14": 37.93,
-    "ema_gap_atr": 1.12,
-    "ema20_slope_1h": 15.07,
-    "close_15m": 28215.5,
-    "strength": 83,
+    "detail": "EMA20 > EMA50 · RSI 58",
+    "ema5": 28229.5,
+    "ema20": 28202.58,
+    "ema50": 28159.26,
+    "rsi14": 58.3,
+    "atr14": 38.45,
+    "ema_gap_atr": 1.127,
+    "ema20_slope_1h": 16.5,
+    "close_15m": 28231.0,
+    "strength": 86,
     "interval": "15m",
     "source": "NQ=F",
     "move_now": {
       "status": "KONSOLIDACJA",
       "label": "teraz",
       "basis": "1m · ostatnie 25 min",
-      "bar_ts": 1798516867,
-      "range_high": 28258.5,
+      "bar_ts": 1798517172,
+      "range_high": 28257.25,
       "range_low": 28211.25
     }
   },
@@ -57,7 +57,7 @@
       "published_at": "2026-12-29T03:31+01:00",
       "time_pl": "03:31",
       "title_pl": "Akcje metali ziem rzadkich w górę po eskalacji wojny handlowej USA-Chiny",
-      "summary_pl": "Napięcia na linii Waszyngton-Pekin napędzają nagły wzrost wycen surowców strategicznych.",
+      "summary_pl": "Napięcia handlowe napędzają popyt na alternatywne surowce technologiczne i strategiczne.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "WZROSTOWY",
@@ -71,8 +71,8 @@
       "title_original": "Nasdaq 100 Futures Slide 1% as Cuba Strikes and Looming China Chip Restrictions Rattle Tech Stocks",
       "published_at": "2026-12-29T03:15+01:00",
       "time_pl": "03:15",
-      "title_pl": "Kontrakty na Nasdaq 100 spadają o 1% po atakach na Kubę i ograniczeniach eksportu chipów do Chin",
-      "summary_pl": "Wzrost napięć geopolitycznych i restrykcje technologiczne wywołują wyprzedaż kontraktów na US100.",
+      "title_pl": "Kontrakty na Nasdaq 100 spadają o 1% po atakach na Kubę i restrykcjach na chipy",
+      "summary_pl": "Geopolityczne napięcia i ograniczenia eksportu chipów wywołują presję spadkową na technologiczny indeks.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "SPADKOWY",
@@ -355,7 +355,7 @@
     }
   ],
   "analysis": {
-    "text_pl": "Na wykresie 15-minutowym indeksu ^NDX utrzymuje się krótkoterminowa tendencja wzrostowa, wspierana przez układ średnich EMA20 powyżej EMA50 oraz wskaźnik RSI na poziomie 55. Jednak nastroje rynkowe są mocno obciążone nagłą eskalacją geopolityczną po ataku USA na Kubę oraz nowymi ograniczeniami eksportu chipów do Chin.",
+    "text_pl": "Indeks Nasdaq 100 utrzymuje krótkoterminową tendencję wzrostową, wspieraną przez układ średnich kroczących EMA20 powyżej EMA50 oraz wskaźnik RSI na poziomie 58. Rynki pozostają jednak pod silnym wpływem obaw geopolitycznych po amerykańskim ataku na Kubę oraz nowych ograniczeniach eksportu chipów do Chin.",
     "source": "gemini"
   },
   "meta": {
@@ -385,9 +385,9 @@
     "push_sent": [],
     "generator": "us100-market-radar backend",
     "ai_state": {
-      "last_attempt_at": "2026-12-29T04:11:07+00:00",
+      "last_attempt_at": "2026-12-29T04:16:12+00:00",
       "last_ok": true,
-      "last_success_at": "2026-12-29T04:11:07+00:00"
+      "last_success_at": "2026-12-29T04:16:12+00:00"
     }
   }
 }
