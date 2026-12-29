@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-29T04:21:10+00:00",
+  "updated_at": "2026-12-29T04:25:55+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -237,7 +237,8 @@
     "712bfffb8d089d38": "2026-12-29T02:46:05+00:00",
     "6aa9ee4e931412a7": "2026-12-29T03:16:07+00:00",
     "2d3b44f44206e164": "2026-12-29T03:16:07+00:00",
-    "37f238256503655c": "2026-12-29T03:16:07+00:00"
+    "37f238256503655c": "2026-12-29T03:16:07+00:00",
+    "580102c380a3effd": "2026-12-29T04:25:55+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -356,7 +357,8 @@
     "dbc7240a4a691b55": "2026-12-29T02:01:39+00:00",
     "30f7a86365ec2359": "2026-12-29T02:21:08+00:00",
     "712bfffb8d089d38": "2026-12-29T02:46:05+00:00",
-    "37f238256503655c": "2026-12-29T03:16:07+00:00"
+    "37f238256503655c": "2026-12-29T03:16:07+00:00",
+    "580102c380a3effd": "2026-12-29T04:25:55+00:00"
   },
   "translations": {
     "Stock Market Today, Dec. 28: Markets Weigh Cuba Strike and Trump’s Chip Bill Reversal as Final Trading Week Begins": "Giełda dzisiaj, 28 grudnia: Rynki grożą strajkiem Kuby i cofnięciem ustawy o chipach Trumpa wraz z rozpoczęciem ostatniego tygodnia handlowego",
@@ -441,7 +443,9 @@
     "NYMEX WTI crude futures settle at $79.89 a barrel, down $1.04, 1.29%": "Kontrakty terminowe na ropę NYMEX WTI ustalają się na poziomie 79,89 dolarów za baryłkę, co oznacza spadek o 1,04 dolarów, 1,29%",
     "Trump Wants Lower Interest Rates. Wall Street Is Debating How High They’ll Go.": "Trump chce niższych stóp procentowych. Wall Street debatuje, jak wysoko pójdą.",
     "World stocks under pressure, dollar gains after US strike on Cuba": "Światowe giełdy pod presją, dolar zyskuje po ataku USA na Kubę",
-    "Dow Drops 57, Nasdaq Slides 97, S&P 500 Loses 12": "Dow spada 57, Nasdaq spada 97, S&P 500 traci 12"
+    "Dow Drops 57, Nasdaq Slides 97, S&P 500 Loses 12": "Dow spada 57, Nasdaq spada 97, S&P 500 traci 12",
+    "Dow Jones Futures: Trump's Cuba Airstrikes Spark Stock Market Losses": "Dow Jones Futures: Ataki powietrzne Trumpa na Kubie powodują straty na giełdzie",
+    "US markets today: USA Rare Earth, MP Materials and other rare earth stocks jump after escalation in US-China trade war": "Dzisiejsze rynki w USA: Akcje giełdowe USA Rare Earth, MP Materials i innych metali ziem rzadkich rosną po eskalacji wojny handlowej między USA a Chinami"
   },
   "notified_events": [
     {

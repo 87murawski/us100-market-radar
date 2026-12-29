@@ -1,10 +1,25 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T05:21:10+01:00",
-  "updated_label": "Historia zaktualizowana: 29.12.2026 05:21 (czas PL)",
+  "updated_at": "2026-12-29T05:25:55+01:00",
+  "updated_label": "Historia zaktualizowana: 29.12.2026 05:25 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-29T04:21:10+00:00",
+  "last_headline_ai_at": "2026-12-29T04:25:55+00:00",
   "items": [
+    {
+      "id": "580102c380a3effd",
+      "title_pl": "Dow Jones Futures: Ataki powietrzne Trumpa na Kubie powodują straty na giełdzie",
+      "title_original": "Dow Jones Futures: Trump's Cuba Airstrikes Spark Stock Market Losses",
+      "summary_pl": "Wiadomość rynkowa (Google News Geopolitics / Investor's Business Daily) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "category": "WAŻNE",
+      "impact": 4,
+      "direction": "SPADKOWY",
+      "sentiment_pl": "NIEKORZYSTNA",
+      "published_at": "2026-12-29T04:52+01:00",
+      "datetime_pl": "29.12.2026 04:52",
+      "source": "Google News Geopolitics / Investor's Business Daily",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObHBzdXBOQVZRZThVYmVqZFBxY3hpS1ZaU0ZXMkx2ZDdHNGtuRU53UVlCdnBHaTduVlpIcHZVWlFSN1NhRTIwN0swamZVNzBxbFhxb2Vmdi1LR1lUaG02NmFzLXNpekRZUHNVNUZ5aHRubEFGanY1REwtNnM2OU14S3JkRTdSQkhUUkFhZjRHUkkwaDladEFjRmtYRnAtb0xmZ2c?oc=5",
+      "ai": "fallback"
+    },
     {
       "id": "6aa9ee4e931412a7",
       "title_pl": "Jak radzą sobie spółki AI w obliczu spadków na kontraktach",
@@ -48,21 +63,6 @@
       "datetime_pl": "29.12.2026 03:21",
       "source": "Yahoo Finance AAPL",
       "url": "https://stocktwits.com/news-articles/markets/equity/pressure-for-micron-and-sk-hynix-but-a-boon-for-apple-pentagon-removes-china-s-biggest-dram-supplier-from-military-blacklist/cNdwXGDRaaF?.tsrc=rss",
-      "ai": "gemini"
-    },
-    {
-      "id": "30f7a86365ec2359",
-      "title_pl": "Kontrakty na Nasdaq 100 spadają o 1% po atakach na Kubę i restrykcjach na chipy",
-      "title_original": "Nasdaq 100 Futures Slide 1% as Cuba Strikes and Looming China Chip Restrictions Rattle Tech Stocks",
-      "summary_pl": "Geopolityka i ograniczenia eksportu chipów do Chin wywołują presję spadkową na indeks.",
-      "category": "WAŻNE",
-      "impact": 4,
-      "direction": "SPADKOWY",
-      "sentiment_pl": "NIEKORZYSTNA",
-      "published_at": "2026-12-29T03:15+01:00",
-      "datetime_pl": "29.12.2026 03:15",
-      "source": "Google News Nasdaq / Latin Times",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdExIdm92LXI0LXlJQ3RBNHIzemJLQWduV3dyRTBlR19QdldmMnF2NTJXa2dyeHdJVnpiU1oxMl9qZzkxbEgyZGpNcFgxTldwcXBpSDlMa1FUbHpMemdscG0waU9xRVdkV3FJRGE4Z2VxbkpMbHN6MndEQ0VodURXYXpMd2t2TGs4ODZjQUJn?oc=5",
       "ai": "gemini"
     },
     {
@@ -1183,10 +1183,25 @@
     {
       "date": "2026-12-29",
       "date_pl": "wtorek, 29.12.2026",
-      "headline_pl": "Spadki na kontraktach Nasdaq 100 po atakach na Kubę i restrykcjach na chipy",
+      "headline_pl": "Spadki na giełdzie po atakach wójsk USA na Kubie oraz napięcia w relacjach USA-Chiny",
       "headline_source": "gemini",
-      "items_sig": "e74f35d140c9",
+      "items_sig": "85cb50045bd5",
       "items": [
+        {
+          "id": "580102c380a3effd",
+          "title_pl": "Dow Jones Futures: Ataki powietrzne Trumpa na Kubie powodują straty na giełdzie",
+          "title_original": "Dow Jones Futures: Trump's Cuba Airstrikes Spark Stock Market Losses",
+          "summary_pl": "Wiadomość rynkowa (Google News Geopolitics / Investor's Business Daily) dotycząca spółek lub nastrojów na giełdzie USA.",
+          "category": "WAŻNE",
+          "impact": 4,
+          "direction": "SPADKOWY",
+          "sentiment_pl": "NIEKORZYSTNA",
+          "published_at": "2026-12-29T04:52+01:00",
+          "datetime_pl": "29.12.2026 04:52",
+          "source": "Google News Geopolitics / Investor's Business Daily",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObHBzdXBOQVZRZThVYmVqZFBxY3hpS1ZaU0ZXMkx2ZDdHNGtuRU53UVlCdnBHaTduVlpIcHZVWlFSN1NhRTIwN0swamZVNzBxbFhxb2Vmdi1LR1lUaG02NmFzLXNpekRZUHNVNUZ5aHRubEFGanY1REwtNnM2OU14S3JkRTdSQkhUUkFhZjRHUkkwaDladEFjRmtYRnAtb0xmZ2c?oc=5",
+          "ai": "fallback"
+        },
         {
           "id": "6aa9ee4e931412a7",
           "title_pl": "Jak radzą sobie spółki AI w obliczu spadków na kontraktach",
@@ -1230,21 +1245,6 @@
           "datetime_pl": "29.12.2026 03:21",
           "source": "Yahoo Finance AAPL",
           "url": "https://stocktwits.com/news-articles/markets/equity/pressure-for-micron-and-sk-hynix-but-a-boon-for-apple-pentagon-removes-china-s-biggest-dram-supplier-from-military-blacklist/cNdwXGDRaaF?.tsrc=rss",
-          "ai": "gemini"
-        },
-        {
-          "id": "30f7a86365ec2359",
-          "title_pl": "Kontrakty na Nasdaq 100 spadają o 1% po atakach na Kubę i restrykcjach na chipy",
-          "title_original": "Nasdaq 100 Futures Slide 1% as Cuba Strikes and Looming China Chip Restrictions Rattle Tech Stocks",
-          "summary_pl": "Geopolityka i ograniczenia eksportu chipów do Chin wywołują presję spadkową na indeks.",
-          "category": "WAŻNE",
-          "impact": 4,
-          "direction": "SPADKOWY",
-          "sentiment_pl": "NIEKORZYSTNA",
-          "published_at": "2026-12-29T03:15+01:00",
-          "datetime_pl": "29.12.2026 03:15",
-          "source": "Google News Nasdaq / Latin Times",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdExIdm92LXI0LXlJQ3RBNHIzemJLQWduV3dyRTBlR19QdldmMnF2NTJXa2dyeHdJVnpiU1oxMl9qZzkxbEgyZGpNcFgxTldwcXBpSDlMa1FUbHpMemdscG0waU9xRVdkV3FJRGE4Z2VxbkpMbHN6MndEQ0VodURXYXpMd2t2TGs4ODZjQUJn?oc=5",
           "ai": "gemini"
         },
         {
