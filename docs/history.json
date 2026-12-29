@@ -1,10 +1,25 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T22:11:04+01:00",
-  "updated_label": "Historia zaktualizowana: 29.12.2026 22:11 (czas PL)",
+  "updated_at": "2026-12-29T22:16:05+01:00",
+  "updated_label": "Historia zaktualizowana: 29.12.2026 22:16 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-29T21:06:06+00:00",
+  "last_headline_ai_at": "2026-12-29T21:16:05+00:00",
   "items": [
+    {
+      "id": "03cd988b619346a1",
+      "title_pl": "S&P 500 i Nasdaq niżej z powodu obaw o sztuczną inteligencję i rentowność",
+      "title_original": "S&P 500, Nasdaq end lower as AI worries, rising yields stir caution",
+      "summary_pl": "Rosnące rentowności obligacji i obawy o rynek AI negatywnie wpływają na indeks.",
+      "category": "RYNEK",
+      "impact": 3,
+      "direction": "SPADKOWY",
+      "sentiment_pl": "NIEKORZYSTNA",
+      "published_at": "2026-12-29T22:06+01:00",
+      "datetime_pl": "29.12.2026 22:06",
+      "source": "Investing.com Economy",
+      "url": "https://www.investing.com/news/economy-news/us-stock-futures-slip-as-ai-trade-and-cuba-jitters-persist-yields-jump-5105892",
+      "ai": "gemini"
+    },
     {
       "id": "aa40ce195f51e27a",
       "title_pl": "Sędzia: Wpisy Trumpa na Truth Social naruszają konstytucję",
@@ -18,6 +33,21 @@
       "datetime_pl": "29.12.2026 22:02",
       "source": "Google News Fed / MyNorthwest.com",
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOTEJ4OC1mTXJqSnV1VGpZN0piaFE5VDk2enJXWUFOLTlFZzZ5YXBiZVA0VmFGanJDNmFEOEpYeERKMllZQnZPek43YVVtYmRkYlowbnI5VExZVXJlTElnS1JmVE8wQkI2NS1RVXU5Y1BCY0ZybVJnZ2F1aW5mYl82TnR0QTl5S0puY3JUaXgwYXJxMEs2X21ENkFfeHVsY0R1d1lXc251b251aGNSUVBrbGpBSFoyVjdrWDRIQjY3R21RN2NVUVRTZS1tWXFPWl9uT1l5bEdGTQ?oc=5",
+      "ai": "gemini"
+    },
+    {
+      "id": "49c515e7fb5570aa",
+      "title_pl": "Nvidia w obliczu rosnącej konkurencji ze strony Google i AMD",
+      "title_original": "Nvidia faces rising chip competition as customers weigh Google and AMD - Reuters",
+      "summary_pl": "Rosnąca rywalizacja w segmętów chipów AI może ograniczyć dominację lidera rynku.",
+      "category": "RYNEK",
+      "impact": 3,
+      "direction": "NEUTRALNY",
+      "sentiment_pl": "NEUTRALNA",
+      "published_at": "2026-12-29T22:00+01:00",
+      "datetime_pl": "29.12.2026 22:00",
+      "source": "Investing.com Stocks",
+      "url": "https://www.investing.com/news/stock-market-news/nvidia-faces-rising-chip-competition-as-customers-weigh-google-and-amd--reuters-5106477",
       "ai": "gemini"
     },
     {
@@ -37,9 +67,9 @@
     },
     {
       "id": "f8ea91e1410b7fd7",
-      "title_pl": "Metale krytyczne rosną, gdy zakaz eksportu chipów z Chin staje się prawem",
+      "title_pl": "Metale krytyczne drożeją po wejściu w życie zakazu chipów",
       "title_original": "Critical Metals Jumps 17% as Trump Lets a China Chip Ban Become Law and Rare-Earth Fears Rise. The Stock Is Still Down 41% This Year",
-      "summary_pl": "Ograniczenia technologiczne podnoszą koszty i ryzyko dla amerykańskich gigantów technologicznych.",
+      "summary_pl": "Problemy z dostawami surowców rzutują na łańcuchy dostaw sektora technologicznego.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "WZROSTOWY",
@@ -1745,10 +1775,25 @@
     {
       "date": "2026-12-29",
       "date_pl": "wtorek, 29.12.2026",
-      "headline_pl": "Spadek indeksu S&P 500 IonQ oznacza 10% wzrost zamiast wyprzedaży; Metale krytyczne rosną, gdy zakaz eksportu chipów z Chin staje się prawem",
-      "headline_source": "fallback",
-      "items_sig": "cf19142c60e3",
+      "headline_pl": "Nasdaq i S&P 500 spadają pod presją obaw o sztuczną inteligencję, restrykcji chipowych i rentowności obligacji",
+      "headline_source": "gemini",
+      "items_sig": "44d1630c47f2",
       "items": [
+        {
+          "id": "03cd988b619346a1",
+          "title_pl": "S&P 500 i Nasdaq niżej z powodu obaw o sztuczną inteligencję i rentowność",
+          "title_original": "S&P 500, Nasdaq end lower as AI worries, rising yields stir caution",
+          "summary_pl": "Rosnące rentowności obligacji i obawy o rynek AI negatywnie wpływają na indeks.",
+          "category": "RYNEK",
+          "impact": 3,
+          "direction": "SPADKOWY",
+          "sentiment_pl": "NIEKORZYSTNA",
+          "published_at": "2026-12-29T22:06+01:00",
+          "datetime_pl": "29.12.2026 22:06",
+          "source": "Investing.com Economy",
+          "url": "https://www.investing.com/news/economy-news/us-stock-futures-slip-as-ai-trade-and-cuba-jitters-persist-yields-jump-5105892",
+          "ai": "gemini"
+        },
         {
           "id": "aa40ce195f51e27a",
           "title_pl": "Sędzia: Wpisy Trumpa na Truth Social naruszają konstytucję",
@@ -1762,6 +1807,21 @@
           "datetime_pl": "29.12.2026 22:02",
           "source": "Google News Fed / MyNorthwest.com",
           "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOTEJ4OC1mTXJqSnV1VGpZN0piaFE5VDk2enJXWUFOLTlFZzZ5YXBiZVA0VmFGanJDNmFEOEpYeERKMllZQnZPek43YVVtYmRkYlowbnI5VExZVXJlTElnS1JmVE8wQkI2NS1RVXU5Y1BCY0ZybVJnZ2F1aW5mYl82TnR0QTl5S0puY3JUaXgwYXJxMEs2X21ENkFfeHVsY0R1d1lXc251b251aGNSUVBrbGpBSFoyVjdrWDRIQjY3R21RN2NVUVRTZS1tWXFPWl9uT1l5bEdGTQ?oc=5",
+          "ai": "gemini"
+        },
+        {
+          "id": "49c515e7fb5570aa",
+          "title_pl": "Nvidia w obliczu rosnącej konkurencji ze strony Google i AMD",
+          "title_original": "Nvidia faces rising chip competition as customers weigh Google and AMD - Reuters",
+          "summary_pl": "Rosnąca rywalizacja w segmętów chipów AI może ograniczyć dominację lidera rynku.",
+          "category": "RYNEK",
+          "impact": 3,
+          "direction": "NEUTRALNY",
+          "sentiment_pl": "NEUTRALNA",
+          "published_at": "2026-12-29T22:00+01:00",
+          "datetime_pl": "29.12.2026 22:00",
+          "source": "Investing.com Stocks",
+          "url": "https://www.investing.com/news/stock-market-news/nvidia-faces-rising-chip-competition-as-customers-weigh-google-and-amd--reuters-5106477",
           "ai": "gemini"
         },
         {
@@ -1781,9 +1841,9 @@
         },
         {
           "id": "f8ea91e1410b7fd7",
-          "title_pl": "Metale krytyczne rosną, gdy zakaz eksportu chipów z Chin staje się prawem",
+          "title_pl": "Metale krytyczne drożeją po wejściu w życie zakazu chipów",
           "title_original": "Critical Metals Jumps 17% as Trump Lets a China Chip Ban Become Law and Rare-Earth Fears Rise. The Stock Is Still Down 41% This Year",
-          "summary_pl": "Ograniczenia technologiczne podnoszą koszty i ryzyko dla amerykańskich gigantów technologicznych.",
+          "summary_pl": "Problemy z dostawami surowców rzutują na łańcuchy dostaw sektora technologicznego.",
           "category": "WAŻNE",
           "impact": 4,
           "direction": "WZROSTOWY",
