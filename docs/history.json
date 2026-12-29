@@ -1,15 +1,15 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T13:35:51+01:00",
-  "updated_label": "Historia zaktualizowana: 29.12.2026 13:35 (czas PL)",
+  "updated_at": "2026-12-29T13:41:26+01:00",
+  "updated_label": "Historia zaktualizowana: 29.12.2026 13:41 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-29T12:35:51+00:00",
+  "last_headline_ai_at": "2026-12-29T12:41:26+00:00",
   "items": [
     {
       "id": "9bd34afd73bba172",
-      "title_pl": "Spadek kontraktów futures na Wall Street wraz ze wzrostem rentowności obligacji",
+      "title_pl": "Kontrakty na Wall Street spadają wraz ze wzrostem rentowności obligacji",
       "title_original": "Wall Street Futures Slip As Bond Yields Rise",
-      "summary_pl": "Informacja makroekonomiczna (Google News Fed / Finimize), która może wpłynąć na nastroje na Nasdaq 100.",
+      "summary_pl": "Wyższy koszt kapitału wywołuje presję sprzedażową na akcje spółek z sektora Big Tech.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -18,14 +18,14 @@
       "datetime_pl": "29.12.2026 13:21",
       "source": "Google News Fed / Finimize",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1BT05NV0V0UV9jMnFsdDNzbWh0UGF0dGFib1IwYnVZeHpoaXJXSWt2ZDJ3T0lSTXVqODRnSTQxcktLd2ZzSjNjbmNPekdsRVA0NERCMmtLNHN2SVUtQjl6X0NyTEozQ0xmSjVoOHRxWUYxTXNCRmJRY01LMXFPdw?oc=5",
-      "ai": "fallback",
+      "ai": "gemini",
       "translated_by": "gemini"
     },
     {
       "id": "10a55a736f4fe2d7",
-      "title_pl": "Spadek kursów akcji na Wall Street po amerykańskich atakach wojskowych na Kubę",
+      "title_pl": "Wyprzedaż na Wall Street po amerykańskich uderzeniach militarnych na Kubę",
       "title_original": "Stocks slide on Wall Street following US military strikes on Cuba",
-      "summary_pl": "Wiadomość rynkowa (Google News Fed / KOAA News 5) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "summary_pl": "Niestabilność geopolityczna skłania inwestorów do redukcji pozycji ryzykownych.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "SPADKOWY",
@@ -34,14 +34,14 @@
       "datetime_pl": "29.12.2026 13:20",
       "source": "Google News Fed / KOAA News 5",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSTdja3oxVzZxMURLdzRyLWNDeWV0bVRGeHF4eGE4ejViVGw3ME9jSUNha2c5aFV4S1JwQnJ3Zno2MnZsVDlfZ0x4eVVsS3hnQmRJWWVHM0JuUjFJZ05DWGVYSWE1dDVfY25hVHRqNmxRQTRzbWhRQkpyVjlaWmZsYThnOVltNkpKSmtLTndDNlpHa1VKTUQyUjI4Nl9CYkdJSUZBbjQ3XzdodUdNdmRTdS1B?oc=5",
-      "ai": "fallback",
+      "ai": "gemini",
       "translated_by": "gemini"
     },
     {
       "id": "fd5ad7bc9eca8a29",
-      "title_pl": "Kontrakty futures na Wall Street spadają w związku z wyższymi rentownościami obligacji",
+      "title_pl": "Kontrakty na Wall Street niżej w obliczu wyższych rentowności obligacji",
       "title_original": "Wall Street Futures Lean Lower Amid Higher Bond Yields",
-      "summary_pl": "Informacja makroekonomiczna (Google News Nasdaq / marketscreener.com), która może wpłynąć na nastroje na Nasdaq 100.",
+      "summary_pl": "Rosnące rentowności obligacji skarbowych negatywnie wpływają na wyceny spółek wzrostowych.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -50,13 +50,13 @@
       "datetime_pl": "29.12.2026 13:17",
       "source": "Google News Nasdaq / www.marketscreener.com",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPT1QyaTR6SGhJYzRQS3RKT0E0N0l5TFc5cWlpVS1ON01iYTVIQ2lJUFFkZlZwaGNzak9tbVZuWGRVRlBwMGJEZFozd3BsTHJlZG13ajJjZ251QVN2cWFZbEdnWk5NUzR3ZFB0SGVRVmY4MDczNnRDWU0ySDN0Q2dDTGxyVGFfRkRmYjFjX3JXVTVlek5Wa2tXTHNnNDEzTWVGY3RGdmdDbnBMRUE?oc=5",
-      "ai": "fallback"
+      "ai": "gemini"
     },
     {
       "id": "64055f43437f4270",
-      "title_pl": "Kurs akcji Nvidii gwałtownie spada w związku ze skandalem z udziałem Jensena Huanga i federalnymi dochodzeniami, które zaniepokoiły inwestorów",
+      "title_pl": "Akcje Nvidii mocno w dół po skandalu z Jensenem Huangiem i federalnych dochodzeniach",
       "title_original": "Nvidia shares slide sharply as Jensen Huang scandal and federal probes rattle investors",
-      "summary_pl": "Wiadomość rynkowa (Google News Big Tech / Crypto Briefing) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "summary_pl": "Problemy regulacyjne i wizerunkowe wokół kluczowego producenta chipów obciążają cały indeks.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -65,7 +65,7 @@
       "datetime_pl": "29.12.2026 13:17",
       "source": "Google News Big Tech / Crypto Briefing",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8yRWJTaVBiZVAwOURKenlQcXhLV083eG81aTVrWDkwbmhacF8yaFpZM2dmR2duWlpEOUJHZU1jOW9GSU40aFNvMFhaem5Xc2JkZmtieWM0aTZnR3o2aU1IZGxHaU9VNlFfQXlqVHBOMFd0dWFFN3V3?oc=5",
-      "ai": "fallback",
+      "ai": "gemini",
       "translated_by": "gemini"
     },
     {
@@ -83,6 +83,21 @@
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcUU2WEhDM0FTak9DcENXOHBtTGNTQktCTW14di04YXpRSEN4QllIOGsyMWFVV0FTZ0tIVEJrRFRxT2RqQ3F5U1RMMUZ4OWJaU1cyQUN1QkJTdXlWdFVkWW9ONS1wZEp6SlVfY3BIbTlfYmlFNmxPdGJFZTZnVXJDTVJSSDZMWmx5WjE1Rm5IME9GVFc1a05zV2s5REo1TWlSY3pZb0xPVkRkQQ?oc=5",
       "ai": "fallback",
       "translated_by": "gemini"
+    },
+    {
+      "id": "7b4ac7029d3c0b56",
+      "title_pl": "Amerykańskie kontrakty spadają, a rentowności obligacji osiągają czterotygodniowe maksima",
+      "title_original": "U.S. Futures Fall as Treasury Yields Hit Four-Week High",
+      "summary_pl": "Droższy dług publiczny ogranicza napływ kapitału na rynek akcji o wysokiej kapitalizacji.",
+      "category": "RYNEK",
+      "impact": 3,
+      "direction": "SPADKOWY",
+      "sentiment_pl": "NIEKORZYSTNA",
+      "published_at": "2026-12-29T12:49+01:00",
+      "datetime_pl": "29.12.2026 12:49",
+      "source": "Google News Nasdaq / WSJ",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYVlnQW1NeUZKOGkxeWExQlgxX0JDZ1oyVDZZVXpHX010RGFJdEN2TzlkNFhOckZlWFVpZUs0R0hCUlctNVJYMjkxU3Y1emgtNFhSbk1iQVh6SGMyTEp6bnVEcGJidFpYT0c1YzlrS21hbGVjSElrWElsdmNTZ3VIdnZKb2ZGSTNRaDdkUg?oc=5",
+      "ai": "gemini"
     },
     {
       "id": "a871689e2e18cace",
@@ -133,9 +148,9 @@
     },
     {
       "id": "69f01e09e2f73547",
-      "title_pl": "Akcje Nvidii stoją w obliczu większego zagrożenia niż skandal z udziałem Jensena Huanga – NVIDIA (NASDAQ:NVDA)",
+      "title_pl": "Akcje Nvidii stawiają czoła większemu zagrożeniu niż skandal z udziałem szefa spółki",
       "title_original": "Nvidia Stock Faces Bigger Threat Than Jensen Huang Scandal - NVIDIA (NASDAQ:NVDA)",
-      "summary_pl": "Wiadomość rynkowa (Google News Big Tech / Benzinga) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "summary_pl": "Szersze ryzyka rynkowe i geopolityczne przeważają nad problemami wewnętrznymi zarządu.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -144,7 +159,7 @@
       "datetime_pl": "29.12.2026 11:45",
       "source": "Google News Big Tech / Benzinga",
       "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPWmdQSUx3N0w0akJYdHZ1MWw0NWQtLXVUYko1cmdvaXFvVU0zeG5zalpRaFJndHpmMl9pUHdMWFZhN0hUUFRwenRqalhfLTE0VzM2NUNQdnZ6UHowRDgtSXRlZGMzYmJhanRMUEE1N3RLM2R4NHIxU3ZNWXNOLVdrUW1CWXk0V3RlQ0oxcnFweC1icTgyZnphV2NiMjJlX2JkSGRYenZoQnBuN29hUUx2ZUpOSm5TM2xmNlFnRmp6UW8wWUtMNnV6c0VlTVpESjNZb2FiNDNsSklKYmMwNnJXWmN4eFFUemZjNE5VM0paZndROEZDdFF0X0ZLZlVlUllrX281UEhjamJKalJjdzNz?oc=5",
-      "ai": "fallback",
+      "ai": "gemini",
       "translated_by": "gemini"
     },
     {
@@ -180,9 +195,9 @@
     },
     {
       "id": "9cdb9feaa8c3cb8b",
-      "title_pl": "Jensen Huang przekazał 933 000 akcji Nvidii bez wynagrodzenia pod koniec roku; liczba akcji posiadanych przez fundusz powierniczy rodziny wzrosła o 32,96 miliona",
+      "title_pl": "Jensen Huang przekazuje akcje Nvidii pod koniec roku, zwiększając udziały trustu",
       "title_original": "Jensen Huang Transfers 933,000 Nvidia Shares for No Consideration at Year-End; Family Trust Holdings Rise by 32.96 Million Shares",
-      "summary_pl": "Wiadomość rynkowa (Google News Big Tech / BigGo Finance) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "summary_pl": "Wewnętrzne przesunięcia akcji przez dyrektorów rzadko zmieniają długoterminowy trend indeksu.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "WZROSTOWY",
@@ -191,14 +206,14 @@
       "datetime_pl": "29.12.2026 10:25",
       "source": "Google News Big Tech / BigGo Finance",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1YVGI1OGVXZ2QwRWZtLTkzYnZ4cjBYNVBrNG5OZkk5OFBkaklvZVlZb21iOW53Q20ydjY2NVRQR1d1WUtOXzFITGJVZ0FSTkJ4ZFpIeGhYY3c3SWlOdHZlWGo3UWZLU2hGUlN0T0tCWHVCTDF0UlE?oc=5",
-      "ai": "fallback",
+      "ai": "gemini",
       "translated_by": "gemini"
     },
     {
       "id": "68a45e60d16f62f1",
-      "title_pl": "Rentowności obligacji rosną w oczekiwaniu na protokół z posiedzenia Fed",
+      "title_pl": "Rentowności obligacji skarbowych rosną w oczekiwaniu na protokół Fedu",
       "title_original": "Treasury yields rise as investors await Fed Minutes",
-      "summary_pl": "Wyższe rentowności obligacji mogą stanowić obciążenie dla wycen spółek wzrostowych z indeksu.",
+      "summary_pl": "Wyższe stopy zwrotu z obligacji redukują atrakcyjność akcji technologicznych.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -1479,15 +1494,15 @@
     {
       "date": "2026-12-29",
       "date_pl": "wtorek, 29.12.2026",
-      "headline_pl": "Spadki na Wall Street po atakach na Kubę, zaostrzeniu restrykcji chipowych wobec Chin i problemach Nvidii",
+      "headline_pl": "Wyprzedaż na Wall Street, spadki akcji Nvidii i rosnące rentowności obligacji w obliczu napięć handlowych i geopolitycznych",
       "headline_source": "gemini",
-      "items_sig": "86aa3f78c8fd",
+      "items_sig": "22b9f8ab6bfc",
       "items": [
         {
           "id": "9bd34afd73bba172",
-          "title_pl": "Spadek kontraktów futures na Wall Street wraz ze wzrostem rentowności obligacji",
+          "title_pl": "Kontrakty na Wall Street spadają wraz ze wzrostem rentowności obligacji",
           "title_original": "Wall Street Futures Slip As Bond Yields Rise",
-          "summary_pl": "Informacja makroekonomiczna (Google News Fed / Finimize), która może wpłynąć na nastroje na Nasdaq 100.",
+          "summary_pl": "Wyższy koszt kapitału wywołuje presję sprzedażową na akcje spółek z sektora Big Tech.",
           "category": "RYNEK",
           "impact": 3,
           "direction": "SPADKOWY",
@@ -1496,14 +1511,14 @@
           "datetime_pl": "29.12.2026 13:21",
           "source": "Google News Fed / Finimize",
           "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1BT05NV0V0UV9jMnFsdDNzbWh0UGF0dGFib1IwYnVZeHpoaXJXSWt2ZDJ3T0lSTXVqODRnSTQxcktLd2ZzSjNjbmNPekdsRVA0NERCMmtLNHN2SVUtQjl6X0NyTEozQ0xmSjVoOHRxWUYxTXNCRmJRY01LMXFPdw?oc=5",
-          "ai": "fallback",
+          "ai": "gemini",
           "translated_by": "gemini"
         },
         {
           "id": "10a55a736f4fe2d7",
-          "title_pl": "Spadek kursów akcji na Wall Street po amerykańskich atakach wojskowych na Kubę",
+          "title_pl": "Wyprzedaż na Wall Street po amerykańskich uderzeniach militarnych na Kubę",
           "title_original": "Stocks slide on Wall Street following US military strikes on Cuba",
-          "summary_pl": "Wiadomość rynkowa (Google News Fed / KOAA News 5) dotycząca spółek lub nastrojów na giełdzie USA.",
+          "summary_pl": "Niestabilność geopolityczna skłania inwestorów do redukcji pozycji ryzykownych.",
           "category": "WAŻNE",
           "impact": 4,
           "direction": "SPADKOWY",
@@ -1512,14 +1527,14 @@
           "datetime_pl": "29.12.2026 13:20",
           "source": "Google News Fed / KOAA News 5",
           "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSTdja3oxVzZxMURLdzRyLWNDeWV0bVRGeHF4eGE4ejViVGw3ME9jSUNha2c5aFV4S1JwQnJ3Zno2MnZsVDlfZ0x4eVVsS3hnQmRJWWVHM0JuUjFJZ05DWGVYSWE1dDVfY25hVHRqNmxRQTRzbWhRQkpyVjlaWmZsYThnOVltNkpKSmtLTndDNlpHa1VKTUQyUjI4Nl9CYkdJSUZBbjQ3XzdodUdNdmRTdS1B?oc=5",
-          "ai": "fallback",
+          "ai": "gemini",
           "translated_by": "gemini"
         },
         {
           "id": "fd5ad7bc9eca8a29",
-          "title_pl": "Kontrakty futures na Wall Street spadają w związku z wyższymi rentownościami obligacji",
+          "title_pl": "Kontrakty na Wall Street niżej w obliczu wyższych rentowności obligacji",
           "title_original": "Wall Street Futures Lean Lower Amid Higher Bond Yields",
-          "summary_pl": "Informacja makroekonomiczna (Google News Nasdaq / marketscreener.com), która może wpłynąć na nastroje na Nasdaq 100.",
+          "summary_pl": "Rosnące rentowności obligacji skarbowych negatywnie wpływają na wyceny spółek wzrostowych.",
           "category": "RYNEK",
           "impact": 3,
           "direction": "SPADKOWY",
@@ -1528,13 +1543,13 @@
           "datetime_pl": "29.12.2026 13:17",
           "source": "Google News Nasdaq / www.marketscreener.com",
           "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPT1QyaTR6SGhJYzRQS3RKT0E0N0l5TFc5cWlpVS1ON01iYTVIQ2lJUFFkZlZwaGNzak9tbVZuWGRVRlBwMGJEZFozd3BsTHJlZG13ajJjZ251QVN2cWFZbEdnWk5NUzR3ZFB0SGVRVmY4MDczNnRDWU0ySDN0Q2dDTGxyVGFfRkRmYjFjX3JXVTVlek5Wa2tXTHNnNDEzTWVGY3RGdmdDbnBMRUE?oc=5",
-          "ai": "fallback"
+          "ai": "gemini"
         },
         {
           "id": "64055f43437f4270",
-          "title_pl": "Kurs akcji Nvidii gwałtownie spada w związku ze skandalem z udziałem Jensena Huanga i federalnymi dochodzeniami, które zaniepokoiły inwestorów",
+          "title_pl": "Akcje Nvidii mocno w dół po skandalu z Jensenem Huangiem i federalnych dochodzeniach",
           "title_original": "Nvidia shares slide sharply as Jensen Huang scandal and federal probes rattle investors",
-          "summary_pl": "Wiadomość rynkowa (Google News Big Tech / Crypto Briefing) dotycząca spółek lub nastrojów na giełdzie USA.",
+          "summary_pl": "Problemy regulacyjne i wizerunkowe wokół kluczowego producenta chipów obciążają cały indeks.",
           "category": "RYNEK",
           "impact": 3,
           "direction": "SPADKOWY",
@@ -1543,7 +1558,7 @@
           "datetime_pl": "29.12.2026 13:17",
           "source": "Google News Big Tech / Crypto Briefing",
           "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8yRWJTaVBiZVAwOURKenlQcXhLV083eG81aTVrWDkwbmhacF8yaFpZM2dmR2duWlpEOUJHZU1jOW9GSU40aFNvMFhaem5Xc2JkZmtieWM0aTZnR3o2aU1IZGxHaU9VNlFfQXlqVHBOMFd0dWFFN3V3?oc=5",
-          "ai": "fallback",
+          "ai": "gemini",
           "translated_by": "gemini"
         },
         {
@@ -1561,6 +1576,21 @@
           "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcUU2WEhDM0FTak9DcENXOHBtTGNTQktCTW14di04YXpRSEN4QllIOGsyMWFVV0FTZ0tIVEJrRFRxT2RqQ3F5U1RMMUZ4OWJaU1cyQUN1QkJTdXlWdFVkWW9ONS1wZEp6SlVfY3BIbTlfYmlFNmxPdGJFZTZnVXJDTVJSSDZMWmx5WjE1Rm5IME9GVFc1a05zV2s5REo1TWlSY3pZb0xPVkRkQQ?oc=5",
           "ai": "fallback",
           "translated_by": "gemini"
+        },
+        {
+          "id": "7b4ac7029d3c0b56",
+          "title_pl": "Amerykańskie kontrakty spadają, a rentowności obligacji osiągają czterotygodniowe maksima",
+          "title_original": "U.S. Futures Fall as Treasury Yields Hit Four-Week High",
+          "summary_pl": "Droższy dług publiczny ogranicza napływ kapitału na rynek akcji o wysokiej kapitalizacji.",
+          "category": "RYNEK",
+          "impact": 3,
+          "direction": "SPADKOWY",
+          "sentiment_pl": "NIEKORZYSTNA",
+          "published_at": "2026-12-29T12:49+01:00",
+          "datetime_pl": "29.12.2026 12:49",
+          "source": "Google News Nasdaq / WSJ",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYVlnQW1NeUZKOGkxeWExQlgxX0JDZ1oyVDZZVXpHX010RGFJdEN2TzlkNFhOckZlWFVpZUs0R0hCUlctNVJYMjkxU3Y1emgtNFhSbk1iQVh6SGMyTEp6bnVEcGJidFpYT0c1YzlrS21hbGVjSElrWElsdmNTZ3VIdnZKb2ZGSTNRaDdkUg?oc=5",
+          "ai": "gemini"
         },
         {
           "id": "a871689e2e18cace",
@@ -1611,9 +1641,9 @@
         },
         {
           "id": "69f01e09e2f73547",
-          "title_pl": "Akcje Nvidii stoją w obliczu większego zagrożenia niż skandal z udziałem Jensena Huanga – NVIDIA (NASDAQ:NVDA)",
+          "title_pl": "Akcje Nvidii stawiają czoła większemu zagrożeniu niż skandal z udziałem szefa spółki",
           "title_original": "Nvidia Stock Faces Bigger Threat Than Jensen Huang Scandal - NVIDIA (NASDAQ:NVDA)",
-          "summary_pl": "Wiadomość rynkowa (Google News Big Tech / Benzinga) dotycząca spółek lub nastrojów na giełdzie USA.",
+          "summary_pl": "Szersze ryzyka rynkowe i geopolityczne przeważają nad problemami wewnętrznymi zarządu.",
           "category": "RYNEK",
           "impact": 3,
           "direction": "NEUTRALNY",
@@ -1622,7 +1652,7 @@
           "datetime_pl": "29.12.2026 11:45",
           "source": "Google News Big Tech / Benzinga",
           "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPWmdQSUx3N0w0akJYdHZ1MWw0NWQtLXVUYko1cmdvaXFvVU0zeG5zalpRaFJndHpmMl9pUHdMWFZhN0hUUFRwenRqalhfLTE0VzM2NUNQdnZ6UHowRDgtSXRlZGMzYmJhanRMUEE1N3RLM2R4NHIxU3ZNWXNOLVdrUW1CWXk0V3RlQ0oxcnFweC1icTgyZnphV2NiMjJlX2JkSGRYenZoQnBuN29hUUx2ZUpOSm5TM2xmNlFnRmp6UW8wWUtMNnV6c0VlTVpESjNZb2FiNDNsSklKYmMwNnJXWmN4eFFUemZjNE5VM0paZndROEZDdFF0X0ZLZlVlUllrX281UEhjamJKalJjdzNz?oc=5",
-          "ai": "fallback",
+          "ai": "gemini",
           "translated_by": "gemini"
         },
         {
@@ -1658,9 +1688,9 @@
         },
         {
           "id": "9cdb9feaa8c3cb8b",
-          "title_pl": "Jensen Huang przekazał 933 000 akcji Nvidii bez wynagrodzenia pod koniec roku; liczba akcji posiadanych przez fundusz powierniczy rodziny wzrosła o 32,96 miliona",
+          "title_pl": "Jensen Huang przekazuje akcje Nvidii pod koniec roku, zwiększając udziały trustu",
           "title_original": "Jensen Huang Transfers 933,000 Nvidia Shares for No Consideration at Year-End; Family Trust Holdings Rise by 32.96 Million Shares",
-          "summary_pl": "Wiadomość rynkowa (Google News Big Tech / BigGo Finance) dotycząca spółek lub nastrojów na giełdzie USA.",
+          "summary_pl": "Wewnętrzne przesunięcia akcji przez dyrektorów rzadko zmieniają długoterminowy trend indeksu.",
           "category": "RYNEK",
           "impact": 3,
           "direction": "WZROSTOWY",
@@ -1669,14 +1699,14 @@
           "datetime_pl": "29.12.2026 10:25",
           "source": "Google News Big Tech / BigGo Finance",
           "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1YVGI1OGVXZ2QwRWZtLTkzYnZ4cjBYNVBrNG5OZkk5OFBkaklvZVlZb21iOW53Q20ydjY2NVRQR1d1WUtOXzFITGJVZ0FSTkJ4ZFpIeGhYY3c3SWlOdHZlWGo3UWZLU2hGUlN0T0tCWHVCTDF0UlE?oc=5",
-          "ai": "fallback",
+          "ai": "gemini",
           "translated_by": "gemini"
         },
         {
           "id": "68a45e60d16f62f1",
-          "title_pl": "Rentowności obligacji rosną w oczekiwaniu na protokół z posiedzenia Fed",
+          "title_pl": "Rentowności obligacji skarbowych rosną w oczekiwaniu na protokół Fedu",
           "title_original": "Treasury yields rise as investors await Fed Minutes",
-          "summary_pl": "Wyższe rentowności obligacji mogą stanowić obciążenie dla wycen spółek wzrostowych z indeksu.",
+          "summary_pl": "Wyższe stopy zwrotu z obligacji redukują atrakcyjność akcji technologicznych.",
           "category": "MAKRO",
           "impact": 3,
           "direction": "SPADKOWY",
