@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T14:41:07+01:00",
-  "updated_label": "Historia zaktualizowana: 29.12.2026 14:41 (czas PL)",
+  "updated_at": "2026-12-29T14:55:56+01:00",
+  "updated_label": "Historia zaktualizowana: 29.12.2026 14:55 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-29T13:41:07+00:00",
+  "last_headline_ai_at": "2026-12-29T13:55:56+00:00",
   "items": [
     {
       "id": "8f52ffd66d10384d",
@@ -19,6 +19,21 @@
       "source": "CNBC Top News",
       "url": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html",
       "ai": "gemini"
+    },
+    {
+      "id": "b2fb14efdefb2239",
+      "title_pl": "Usunięcie CXMT z czarnej listy ułatwia Apple’owi zakup pamięci chińskiej produkcji. Wycofanie się firmy Micron z rynku telefonów wydaje się być działaniem podjętym w odpowiednim momencie",
+      "title_original": "Dropping CXMT From the Blacklist Makes It Easier for Apple to Buy Chinese Memory. Micron’s Phone Pullback Looks Timely",
+      "summary_pl": "Wiadomość rynkowa (Yahoo Finance AAPL) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "category": "MAKRO",
+      "impact": 3,
+      "direction": "SPADKOWY",
+      "sentiment_pl": "NIEKORZYSTNA",
+      "published_at": "2026-12-29T13:50+01:00",
+      "datetime_pl": "29.12.2026 13:50",
+      "source": "Yahoo Finance AAPL",
+      "url": "https://www.tikr.com/blog/apple-cxmt-chinese-memory-micron-stock?ref=yahoofinance&tlnk=yf-261229-f3c2rchw&.tsrc=rss",
+      "ai": "fallback"
     },
     {
       "id": "0cfe5a83e67562d8",
@@ -1493,9 +1508,9 @@
     {
       "date": "2026-12-29",
       "date_pl": "wtorek, 29.12.2026",
-      "headline_pl": "Spadki na Wall Street w obliczu rosnących rentowności obligacji oraz presji na akcje Nvidii",
+      "headline_pl": "Spadki na Wall Street w obliczu rosnących rentowności obligacji oraz napięć handlowych i problemów Nvidii",
       "headline_source": "gemini",
-      "items_sig": "ab4ec9520436",
+      "items_sig": "789eae5ae305",
       "items": [
         {
           "id": "8f52ffd66d10384d",
@@ -1511,6 +1526,21 @@
           "source": "CNBC Top News",
           "url": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html",
           "ai": "gemini"
+        },
+        {
+          "id": "b2fb14efdefb2239",
+          "title_pl": "Usunięcie CXMT z czarnej listy ułatwia Apple’owi zakup pamięci chińskiej produkcji. Wycofanie się firmy Micron z rynku telefonów wydaje się być działaniem podjętym w odpowiednim momencie",
+          "title_original": "Dropping CXMT From the Blacklist Makes It Easier for Apple to Buy Chinese Memory. Micron’s Phone Pullback Looks Timely",
+          "summary_pl": "Wiadomość rynkowa (Yahoo Finance AAPL) dotycząca spółek lub nastrojów na giełdzie USA.",
+          "category": "MAKRO",
+          "impact": 3,
+          "direction": "SPADKOWY",
+          "sentiment_pl": "NIEKORZYSTNA",
+          "published_at": "2026-12-29T13:50+01:00",
+          "datetime_pl": "29.12.2026 13:50",
+          "source": "Yahoo Finance AAPL",
+          "url": "https://www.tikr.com/blog/apple-cxmt-chinese-memory-micron-stock?ref=yahoofinance&tlnk=yf-261229-f3c2rchw&.tsrc=rss",
+          "ai": "fallback"
         },
         {
           "id": "0cfe5a83e67562d8",
