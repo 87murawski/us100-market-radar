@@ -1,21 +1,21 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T07:55:52+01:00",
-  "updated_time_pl": "07:55",
-  "updated_label": "Aktualizacja: 07:55 (czas PL)",
+  "updated_at": "2026-12-29T08:01:46+01:00",
+  "updated_time_pl": "08:01",
+  "updated_label": "Aktualizacja: 08:01 (czas PL)",
   "market": {
     "symbol": "NQ=F",
     "label": "US100 (NQ=F · opóźnienie ok. 10 min · nie XTB)",
-    "price": 28231.0,
-    "price_pl": "28 231,0",
+    "price": 28221.5,
+    "price_pl": "28 221,5",
     "prev_close": 28184.75,
-    "change_pct": 0.164,
-    "change_pl": "+0,16% · vs poprzednie rozliczenie NQ=F",
+    "change_pct": 0.13,
+    "change_pl": "+0,13% · vs poprzednie rozliczenie NQ=F",
     "market_open": true,
     "data_stale": false,
     "status": "OTWARTY",
-    "last_trade_pl": "29.12.2026 07:45",
-    "last_trade_ts": 1798526751,
+    "last_trade_pl": "29.12.2026 07:51",
+    "last_trade_ts": 1798527103,
     "day_high": 28257.75,
     "day_low": 28130.25,
     "data_ok": true,
@@ -27,44 +27,28 @@
   "trend": {
     "status": "WZROSTOWY",
     "basis": "Trend: NQ=F (opóźnienie ok. 10 min) · 15m",
-    "detail": "EMA20 > EMA50 · RSI 57",
-    "ema5": 28230.66,
-    "ema20": 28215.5,
-    "ema50": 28176.0,
-    "rsi14": 56.9,
-    "atr14": 30.71,
-    "ema_gap_atr": 1.286,
-    "ema20_slope_1h": 8.85,
-    "close_15m": 28231.0,
-    "strength": 89,
+    "detail": "EMA20 > EMA50 · RSI 54",
+    "ema5": 28227.49,
+    "ema20": 28214.6,
+    "ema50": 28175.63,
+    "rsi14": 54.2,
+    "atr14": 31.53,
+    "ema_gap_atr": 1.236,
+    "ema20_slope_1h": 7.94,
+    "close_15m": 28221.5,
+    "strength": 85,
     "interval": "15m",
     "source": "NQ=F",
     "move_now": {
       "status": "KONSOLIDACJA",
       "label": "teraz",
       "basis": "1m · ostatnie 25 min",
-      "bar_ts": 1798526751,
-      "range_high": 28249.0,
-      "range_low": 28231.0
+      "bar_ts": 1798527103,
+      "range_high": 28244.5,
+      "range_low": 28220.5
     }
   },
   "news": [
-    {
-      "id": "24425fb38db971c1",
-      "source": "Google News Geopolitics / Benzinga",
-      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxON2FwcTlxaWdhS21zMElsbjNWUXM5UjM5UnEzdXJOVTFSMzRjMFlPMjdEN1ViSjhmaUxTY0FQblU3dWp6a2ZiajJlMm1EdE16VnRSYVBKeWZTUW5OaW1ZVkVoTXpzQ2tyeDFLU20xN0pqUVNiQkhHQ0RTU1ZQNGg1SDR3WWxkZE1JWFZ4Z05lMUt2LWJnaDBQZmNkNU9aU0o4NzduWWFBdHdpVnRFQUtlRWREVEsxM0tobk1hMldZeHR6QjlBU2hDVDB0clBnYWhsc0tvSTkwd3JEWE5xMGI5cTZpbm4xcUNGVXRTaE9iNGd5anJFSXFNUVQ0c05mZy04MHhFSnhfUDNBelc0?oc=5",
-      "title_original": "Oil Futures, ETFs Rise As Zohran Mamdani Joins Kamala Harris, Gavin Newsom to Slam Trump's Attack on Cuba",
-      "published_at": "2026-12-29T07:47+01:00",
-      "time_pl": "07:47",
-      "title_pl": "Rośnie cena kontraktów terminowych na ropę naftową i funduszy ETF, gdy Zohran Mamdani dołącza do Kamali Harris i Gavina Newsoma, aby odeprzeć atak Trumpa na Kubę",
-      "summary_pl": "Istotna wiadomość rynkowa (Google News Geopolitics / Benzinga) – warto obserwować reakcję US100.",
-      "category": "WAŻNE",
-      "impact": 4,
-      "direction": "WZROSTOWY",
-      "ai": "fallback",
-      "translated_by": "mt",
-      "sentiment_pl": "KORZYSTNA"
-    },
     {
       "id": "e115b76ab63ef96b",
       "source": "Investing.com Stocks",
@@ -118,8 +102,8 @@
       "title_original": "Pressure For Micron And SK Hynix, But A Boon For Apple? Pentagon Removes China’s Biggest DRAM Supplier From Military Blacklist",
       "published_at": "2026-12-29T03:21+01:00",
       "time_pl": "03:21",
-      "title_pl": "Pentagon usuwa CXMT z czarnej listy",
-      "summary_pl": "Decyzja otwiera drogę dla Apple do testowania chińskich pamięci DRAM.",
+      "title_pl": "Pentagon usuwa chińskiego dostawcę DRAM z czarnej listy, co sprzyja Apple",
+      "summary_pl": "Potencjalne testy nowych pamięci dla urządzeń w Chinach mogą poprawić łańcuch dostaw i marże amerykańskiego giganta.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -158,6 +142,21 @@
       "sentiment_pl": "NIEKORZYSTNA"
     },
     {
+      "id": "34217f9bff4d9439",
+      "source": "FinancialJuice",
+      "url": "https://www.financialjuice.com/News/9909690/Cuba-Strike-and-China-Trade-Tensions-Rattle-Markets---US-Market-Wrap.aspx?xy=rss",
+      "title_original": "Cuba Strike and China Trade Tensions Rattle Markets - US Market Wrap",
+      "published_at": "2026-12-28T22:07+01:00",
+      "time_pl": "28.12 22:07",
+      "title_pl": "Atak na Kubę i napięcia handlowe z Chinami uderzają w rynki",
+      "summary_pl": "Eskalacja napięć geopolitycznych wywołuje awersję do ryzyka i wywiera krótkoterminową presję spadkową na indeks US100.",
+      "category": "RYNEK",
+      "impact": 3,
+      "direction": "SPADKOWY",
+      "ai": "gemini",
+      "sentiment_pl": "NIEKORZYSTNA"
+    },
+    {
       "id": "fe4404097e9d5ce8",
       "source": "Yahoo Finance MSFT",
       "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-corp-msft-surged-azure-193848264.html?.tsrc=rss",
@@ -174,19 +173,34 @@
     },
     {
       "id": "fb0e3f5b62e6cf86",
-      "source": "Google News Nasdaq / Barron's",
+      "source": "Google News Fed / Barron's",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZHV2ZnBLV2NpaExLUkJnaEFGUUpNNnQzdmhRZzNTY3F1SXp4S015ZkxRSWlvVVhZelJSZjNSV2RGbVJKMUZhV0VJRlZVb2Q1V0hrZGg0SHBobTJNYWotM1dzeDFKZ2QzSElsemdHRVV4aFFVV2tBRXhWT2h2ZUxfQUNGRWprdw?oc=5",
       "title_original": "Trump Wants Lower Interest Rates. Wall Street Is Debating How High They’ll Go.",
       "published_at": "2026-12-28T22:21+01:00",
       "time_pl": "28.12 22:21",
       "title_pl": "Trump chce niższych stóp procentowych. Wall Street debatuje, jak wysoko pójdą.",
-      "summary_pl": "Informacja makroekonomiczna (Google News Nasdaq / Barron's), która może wpłynąć na nastroje na Nasdaq 100.",
+      "summary_pl": "Informacja makroekonomiczna (Google News Fed / Barron's), która może wpłynąć na nastroje na Nasdaq 100.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "SPADKOWY",
       "ai": "fallback",
       "translated_by": "mt",
       "sentiment_pl": "NIEKORZYSTNA"
+    },
+    {
+      "id": "37983f9be9fce60e",
+      "source": "Google News Fed / Durango Herald",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNWUctX2xWT05Qd1F1YU9sejkxNnc5d3hSUVBsSkp6SHlfd1lJOU53UWZRQjVsZjBuTTFpWmhRSGVWU3JSbU5rZjhjbkJpWmY1TWtSclNhNVg4X0Z2SWFBQ3oxTE93RlptR1g3a3ZMT19mdjdqdExMMHFBV0VaNEpCYXZiVUtIMnc5aVlDcEo2RVp1TkdpYVJoZGlxbjJ2R3BuY3JDRHc0bEtPLTVjZ3VLT1lha3p0cEp4ZENNeWJILXB6b0E2WlV0YVNSQU80cUxYYmNKWEx3QQ?oc=5",
+      "title_original": "Fed’s favored inflation measure shows prices climbed 3.8% last month, above central bank’s target",
+      "published_at": "2026-12-28T20:47+01:00",
+      "time_pl": "28.12 20:47",
+      "title_pl": "Preferowany przez Fed wskaźnik inflacji wzrosł o 3,8% r/r",
+      "summary_pl": "Inflacja utrzymująca się powyżej celu Fed ogranicza nadzieje na szybkie obniżki stóp procentowych, co obciąża technologie.",
+      "category": "MAKRO",
+      "impact": 3,
+      "direction": "WZROSTOWY",
+      "ai": "gemini",
+      "sentiment_pl": "KORZYSTNA"
     },
     {
       "id": "97c79f82a7acc251",
@@ -236,22 +250,6 @@
       "sentiment_pl": "NEUTRALNA"
     },
     {
-      "id": "80baaf167fbc72a0",
-      "source": "FinancialJuice",
-      "url": "https://www.financialjuice.com/News/9909921/Chinas-foreign-minister-we-continue-advancing-peace-talks-and-political-resolution-of-hotspot-issues.aspx?xy=rss",
-      "title_original": "China's foreign minister: we continue advancing peace talks and political resolution of hotspot issues",
-      "published_at": "2026-12-29T03:01+01:00",
-      "time_pl": "03:01",
-      "title_pl": "Minister spraw zagranicznych Chin: kontynuujemy rozmowy pokojowe i polityczne rozwiązywanie problemów związanych z hotspotami",
-      "summary_pl": "Wiadomość rynkowa (FinancialJuice) dotycząca spółek lub nastrojów na giełdzie USA.",
-      "category": "WAŻNE",
-      "impact": 4,
-      "direction": "WZROSTOWY",
-      "ai": "fallback",
-      "translated_by": "mt",
-      "sentiment_pl": "KORZYSTNA"
-    },
-    {
       "id": "59ba34098f2c66d7",
       "source": "FinancialJuice",
       "url": "https://www.financialjuice.com/News/9910075/Kingdom-Holding-disposed-shares-in-Citigroup-Meta-Platforms-Uber-Lyft-JDcom-Alibaba-Baidu-Tencent-Didi-Rio-Tinto-BHP-Telefonica.aspx?xy=rss",
@@ -266,6 +264,22 @@
       "ai": "fallback",
       "translated_by": "mt",
       "sentiment_pl": "NEUTRALNA"
+    },
+    {
+      "id": "80baaf167fbc72a0",
+      "source": "FinancialJuice",
+      "url": "https://www.financialjuice.com/News/9909921/Chinas-foreign-minister-we-continue-advancing-peace-talks-and-political-resolution-of-hotspot-issues.aspx?xy=rss",
+      "title_original": "China's foreign minister: we continue advancing peace talks and political resolution of hotspot issues",
+      "published_at": "2026-12-29T03:01+01:00",
+      "time_pl": "03:01",
+      "title_pl": "Minister spraw zagranicznych Chin: kontynuujemy rozmowy pokojowe i polityczne rozwiązywanie problemów związanych z hotspotami",
+      "summary_pl": "Wiadomość rynkowa (FinancialJuice) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "category": "WAŻNE",
+      "impact": 4,
+      "direction": "WZROSTOWY",
+      "ai": "fallback",
+      "translated_by": "mt",
+      "sentiment_pl": "KORZYSTNA"
     },
     {
       "id": "eb9c315c119e5457",
@@ -341,31 +355,15 @@
       "direction": "WZROSTOWY",
       "ai": "gemini",
       "sentiment_pl": "KORZYSTNA"
-    },
-    {
-      "id": "146cce5728b4e484",
-      "source": "FinancialJuice",
-      "url": "https://www.financialjuice.com/News/9909403/US-General-Caine-At-157-AM-ET-the-US-conducted-strikes.aspx?xy=rss",
-      "title_original": "US General Caine: At 1:57 AM ET, the US conducted strikes.",
-      "published_at": "2026-12-28T16:08+01:00",
-      "time_pl": "28.12 16:08",
-      "title_pl": "Generał USA Caine: O godzinie 1:57 czasu wschodniego Stany Zjednoczone przeprowadziły ataki.",
-      "summary_pl": "Wiadomość rynkowa (FinancialJuice) dotycząca spółek lub nastrojów na giełdzie USA.",
-      "category": "WAŻNE",
-      "impact": 4,
-      "direction": "SPADKOWY",
-      "ai": "fallback",
-      "translated_by": "mt",
-      "sentiment_pl": "NIEKORZYSTNA"
     }
   ],
   "analysis": {
-    "text_pl": "Na interwale 15m kontrakt NQ=F pokazuje tendencję wzrostową (EMA20 > EMA50 · RSI 57), kupujący mają przewagę. Najważniejsze czynniki: „Rośnie cena kontraktów terminowych na ropę naftową i funduszy ETF, gdy Zohran Mamdani dołącza do Kamali Harris i Gavina Newsoma, aby odeprzeć atak Trumpa na Kubę” (wpływ 4/5) oraz „Akcje CXMT rosną po usunięciu firmy z chińskiej czarnej listy wojskowej” (wpływ 4/5); kierunek warto potwierdzić na wykresie.",
-    "source": "fallback"
+    "text_pl": "Wykres indeksu Nasdaq 100 na interwale 15m pokazuje układ wzrostowy z liniami EMA20 powyżej EMA50 oraz wskaźnikiem RSI na poziomie 54. Niemniej jednak, rynki zmagają się z presją wywołaną napięciami geopolitycznymi wokół Kuby oraz obawami o restrykcje eksportowe na chipy AI.",
+    "source": "gemini"
   },
   "meta": {
-    "ai": "fallback",
-    "ai_note": "gemini-flash-latest: HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do | ponowienie Gemini najwcześniej po 10 min",
+    "ai": "gemini",
+    "ai_note": "gemini-3.5-flash-lite",
     "news_count": 20,
     "feeds": [
       "FinancialJuice: 100",
@@ -381,18 +379,18 @@
       "Yahoo Finance NVDA: 19",
       "Yahoo Finance AAPL: 18",
       "Yahoo Finance MSFT: 19",
-      "Google News Nasdaq: 100",
+      "Google News Nasdaq: BLAD HTTPError",
       "Google News Fed: 100",
       "Google News Big Tech: 100",
-      "Google News Geopolitics: 100",
+      "Google News Geopolitics: BLAD HTTPError",
       "Federal Reserve: 20"
     ],
     "push_sent": [],
     "generator": "us100-market-radar backend",
     "ai_state": {
-      "last_attempt_at": "2026-12-29T06:51:07+00:00",
-      "last_ok": false,
-      "last_success_at": "2026-12-29T06:46:18+00:00"
+      "last_attempt_at": "2026-12-29T07:01:46+00:00",
+      "last_ok": true,
+      "last_success_at": "2026-12-29T07:01:46+00:00"
     }
   }
 }

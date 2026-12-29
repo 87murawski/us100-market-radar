@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T07:55:52+01:00",
-  "updated_label": "Historia zaktualizowana: 29.12.2026 07:55 (czas PL)",
+  "updated_at": "2026-12-29T08:01:46+01:00",
+  "updated_label": "Historia zaktualizowana: 29.12.2026 08:01 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-29T06:46:18+00:00",
+  "last_headline_ai_at": "2026-12-29T07:01:46+00:00",
   "items": [
     {
       "id": "24425fb38db971c1",
@@ -97,9 +97,9 @@
     },
     {
       "id": "2d3b44f44206e164",
-      "title_pl": "Pentagon usuwa CXMT z czarnej listy",
+      "title_pl": "Pentagon usuwa chińskiego dostawcę DRAM z czarnej listy, co sprzyja Apple",
       "title_original": "Pressure For Micron And SK Hynix, But A Boon For Apple? Pentagon Removes China’s Biggest DRAM Supplier From Military Blacklist",
-      "summary_pl": "Decyzja otwiera drogę dla Apple do testowania chińskich pamięci DRAM.",
+      "summary_pl": "Potencjalne testy nowych pamięci dla urządzeń w Chinach mogą poprawić łańcuch dostaw i marże amerykańskiego giganta.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -909,18 +909,18 @@
     },
     {
       "id": "37983f9be9fce60e",
-      "title_pl": "Preferowana przez Fed miara inflacji wzrosła o 3,8%",
+      "title_pl": "Preferowany przez Fed wskaźnik inflacji wzrosł o 3,8% r/r",
       "title_original": "Fed’s favored inflation measure shows prices climbed 3.8% last month, above central bank’s target",
-      "summary_pl": "Odczyt inflacji powyżej celu banku centralnego zwiększa ryzyko utrzymania wyższych stóp procentowych.",
+      "summary_pl": "Inflacja utrzymująca się powyżej celu Fed ogranicza nadzieje na szybkie obniżki stóp procentowych, co obciąża technologie.",
       "category": "MAKRO",
-      "impact": 5,
-      "direction": "SPADKOWY",
+      "impact": 3,
+      "direction": "WZROSTOWY",
       "published_at": "2026-12-26T06:00+01:00",
       "datetime_pl": "26.12.2026 06:00",
       "source": "Google News Fed / Griffin Daily News",
       "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQR2ZXVi12TFdDTjdnd1lKd1M2Y0t5MWhPeU5ZcmxOOTZLdWl1QzlBZmpMVFpUcWwxTWlaelFGN2tkQlVueUVSMlo4ZlZYdFo2RDJhTl8yMkNDRnRtMVVWcTdic2xMZXV0VnNScFhxVEVlcjRHMjZ1eWtIcUsxU1dHcWxlT2FpZlpSRFNWLXRTS3c2dFV3RTdaNVJRcngyZWJDS09GaUlobEFRUENxQkg3d2IwZm9GdERvVU5KSlJDa3hlNlVmTjV0bjk2bHliVDJlWHVKSFdRenNLaHQ3VmlfNW82RlFqbVJ2Ym9ITVgyajh0LUtRWDFpLTk1NzhLWjBoY3pSag?oc=5",
       "ai": "gemini",
-      "sentiment_pl": "NIEKORZYSTNA"
+      "sentiment_pl": "KORZYSTNA"
     },
     {
       "id": "a15d4b92beeb1bbb",
@@ -1258,9 +1258,9 @@
     {
       "date": "2026-12-29",
       "date_pl": "wtorek, 29.12.2026",
-      "headline_pl": "Akcje spółek wydobywających metale ziem rzadkich zyskują po eskalacji wojny handlowej",
-      "headline_source": "fallback",
-      "items_sig": "9fafb6fe05e3",
+      "headline_pl": "Wzrosty akcji technologicznych i spółek powiązanych z Chinami po decyzjach Pentagonu i eskalacji handlowej",
+      "headline_source": "gemini",
+      "items_sig": "8299ab18460c",
       "items": [
         {
           "id": "24425fb38db971c1",
@@ -1354,9 +1354,9 @@
         },
         {
           "id": "2d3b44f44206e164",
-          "title_pl": "Pentagon usuwa CXMT z czarnej listy",
+          "title_pl": "Pentagon usuwa chińskiego dostawcę DRAM z czarnej listy, co sprzyja Apple",
           "title_original": "Pressure For Micron And SK Hynix, But A Boon For Apple? Pentagon Removes China’s Biggest DRAM Supplier From Military Blacklist",
-          "summary_pl": "Decyzja otwiera drogę dla Apple do testowania chińskich pamięci DRAM.",
+          "summary_pl": "Potencjalne testy nowych pamięci dla urządzeń w Chinach mogą poprawić łańcuch dostaw i marże amerykańskiego giganta.",
           "category": "RYNEK",
           "impact": 3,
           "direction": "NEUTRALNY",
@@ -2006,9 +2006,9 @@
     {
       "date": "2026-12-26",
       "date_pl": "sobota, 26.12.2026",
-      "headline_pl": "Spadek indeksu Nasdaq przez niepewność wokół Nvidii i dane o wyższej inflacji w USA",
+      "headline_pl": "Spadki na indeksie Nasdaq pod presją niepewności wokół Nvidii oraz obaw o inflację i politykę Fed",
       "headline_source": "gemini",
-      "items_sig": "160df3ede829",
+      "items_sig": "8d4547aa2592",
       "items": [
         {
           "id": "18bfd437d093a642",
@@ -2193,18 +2193,18 @@
         },
         {
           "id": "37983f9be9fce60e",
-          "title_pl": "Preferowana przez Fed miara inflacji wzrosła o 3,8%",
+          "title_pl": "Preferowany przez Fed wskaźnik inflacji wzrosł o 3,8% r/r",
           "title_original": "Fed’s favored inflation measure shows prices climbed 3.8% last month, above central bank’s target",
-          "summary_pl": "Odczyt inflacji powyżej celu banku centralnego zwiększa ryzyko utrzymania wyższych stóp procentowych.",
+          "summary_pl": "Inflacja utrzymująca się powyżej celu Fed ogranicza nadzieje na szybkie obniżki stóp procentowych, co obciąża technologie.",
           "category": "MAKRO",
-          "impact": 5,
-          "direction": "SPADKOWY",
+          "impact": 3,
+          "direction": "WZROSTOWY",
           "published_at": "2026-12-26T06:00+01:00",
           "datetime_pl": "26.12.2026 06:00",
           "source": "Google News Fed / Griffin Daily News",
           "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQR2ZXVi12TFdDTjdnd1lKd1M2Y0t5MWhPeU5ZcmxOOTZLdWl1QzlBZmpMVFpUcWwxTWlaelFGN2tkQlVueUVSMlo4ZlZYdFo2RDJhTl8yMkNDRnRtMVVWcTdic2xMZXV0VnNScFhxVEVlcjRHMjZ1eWtIcUsxU1dHcWxlT2FpZlpSRFNWLXRTS3c2dFV3RTdaNVJRcngyZWJDS09GaUlobEFRUENxQkg3d2IwZm9GdERvVU5KSlJDa3hlNlVmTjV0bjk2bHliVDJlWHVKSFdRenNLaHQ3VmlfNW82RlFqbVJ2Ym9ITVgyajh0LUtRWDFpLTk1NzhLWjBoY3pSag?oc=5",
           "ai": "gemini",
-          "sentiment_pl": "NIEKORZYSTNA"
+          "sentiment_pl": "KORZYSTNA"
         },
         {
           "id": "a15d4b92beeb1bbb",
