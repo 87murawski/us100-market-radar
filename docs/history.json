@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T10:51:04+01:00",
-  "updated_label": "Historia zaktualizowana: 29.12.2026 10:51 (czas PL)",
+  "updated_at": "2026-12-29T10:55:51+01:00",
+  "updated_label": "Historia zaktualizowana: 29.12.2026 10:55 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-29T09:51:04+00:00",
+  "last_headline_ai_at": "2026-12-29T09:55:51+00:00",
   "items": [
     {
       "id": "68a45e60d16f62f1",
@@ -21,18 +21,18 @@
       "ai": "gemini"
     },
     {
-      "id": "dc494afb392a2074",
-      "title_pl": "Rynki w USA: Akcje spadają po ataku na Kubę i restrykcjach na chipy",
-      "title_original": "US markets wrap: Stocks fall after Cuba strike and China chip curb",
-      "summary_pl": "Kombinacja nagłych wydarzeń geopolitycznych i restrykcji handlowych osłabia sentyment na giełdzie.",
+      "id": "c8193fa8d9c4dcb5",
+      "title_pl": "Amerykański atak na Kubę winduje dolara i sprowadza kontrakty na akcje w dół",
+      "title_original": "US Strike on Cuba Sends Dollar Higher, Equity Futures Lower",
+      "summary_pl": "Umocnienie dolara w reakcji na geopolitykę wywiera presję na rynki akcji.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "SPADKOWY",
       "sentiment_pl": "NIEKORZYSTNA",
-      "published_at": "2026-12-29T09:03+01:00",
-      "datetime_pl": "29.12.2026 09:03",
-      "source": "Google News Geopolitics / Business Post",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSHprVF9hZGQteWQ5UUNTODdtVmZQRE52LS1QdXFCRzdlelljQlNYNUM0dGpINmpOYVJ5YVJwa3ltS21RSEtOamcwcHFCeWtGYVgxZTB0NG5ud29JX1BxaWZQYVB4ai1UT2pULVVJMnpfRHBwTFNPZE90VXNJT0RmTDlvdWs4M3lVS2dRRnQxVk1ST2NuelA4RHlqZXU1cmd1RU1YTnZ0SzZ0MDBE?oc=5",
+      "published_at": "2026-12-29T09:38+01:00",
+      "datetime_pl": "29.12.2026 09:38",
+      "source": "Google News Geopolitics / Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeGJKNDhFR1NReEpINGF1RU5pNGpRRXJxNmFSWHlzRUhkQW5jd0MxYTY4WU5fZ3pFLTh6OWxNOXhsMDd6NzhsRzJHdkozeU50dGlFS0RsMFBjejZ3dXpYUzFmVkdwNEFfZWNGWkR2VlBraDV6VWY0cGF5YXpWcUktbkZyMHg4MVRwX2l4WktJSktvdUdOMWRGb0V4MVVRVXlLU0c3aXd1aUEzN1h6YTF3R3hn?oc=5",
       "ai": "gemini"
     },
     {
@@ -262,9 +262,9 @@
     },
     {
       "id": "6c817ced7d62ec97",
-      "title_pl": "Trump w sprawie Kuby: pierwsza faza się zaczyna, ale to nie koniec",
+      "title_pl": "Trump w sprawie Kuby: faza pierwsza zaczyna się teraz, ale to nie koniec",
       "title_original": "Trump on Cuba: Phase one starts now, but it's not the end",
-      "summary_pl": "Zapowiedź dalszych działań politycznych i militarnych utrzymuje podwyższone ryzyko dla rynków.",
+      "summary_pl": "Zapowiedź dalszych działań politycznych utrzymuje podwyższoną niepewność na giełdzie.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "SPADKOWY",
@@ -1228,9 +1228,9 @@
     {
       "date": "2026-12-29",
       "date_pl": "wtorek, 29.12.2026",
-      "headline_pl": "Spadki na Wall Street po ataku na Kubę i restrykcjach na chipy oraz rosnące obawy o podwyżki stóp Fed",
+      "headline_pl": "Atak USA na Kubę i obawy o stopy procentowe Fed wpływają na nastroje rynkowe",
       "headline_source": "gemini",
-      "items_sig": "75bc348979fb",
+      "items_sig": "4d26336ff8c5",
       "items": [
         {
           "id": "68a45e60d16f62f1",
@@ -1248,18 +1248,18 @@
           "ai": "gemini"
         },
         {
-          "id": "dc494afb392a2074",
-          "title_pl": "Rynki w USA: Akcje spadają po ataku na Kubę i restrykcjach na chipy",
-          "title_original": "US markets wrap: Stocks fall after Cuba strike and China chip curb",
-          "summary_pl": "Kombinacja nagłych wydarzeń geopolitycznych i restrykcji handlowych osłabia sentyment na giełdzie.",
+          "id": "c8193fa8d9c4dcb5",
+          "title_pl": "Amerykański atak na Kubę winduje dolara i sprowadza kontrakty na akcje w dół",
+          "title_original": "US Strike on Cuba Sends Dollar Higher, Equity Futures Lower",
+          "summary_pl": "Umocnienie dolara w reakcji na geopolitykę wywiera presję na rynki akcji.",
           "category": "WAŻNE",
           "impact": 4,
           "direction": "SPADKOWY",
           "sentiment_pl": "NIEKORZYSTNA",
-          "published_at": "2026-12-29T09:03+01:00",
-          "datetime_pl": "29.12.2026 09:03",
-          "source": "Google News Geopolitics / Business Post",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSHprVF9hZGQteWQ5UUNTODdtVmZQRE52LS1QdXFCRzdlelljQlNYNUM0dGpINmpOYVJ5YVJwa3ltS21RSEtOamcwcHFCeWtGYVgxZTB0NG5ud29JX1BxaWZQYVB4ai1UT2pULVVJMnpfRHBwTFNPZE90VXNJT0RmTDlvdWs4M3lVS2dRRnQxVk1ST2NuelA4RHlqZXU1cmd1RU1YTnZ0SzZ0MDBE?oc=5",
+          "published_at": "2026-12-29T09:38+01:00",
+          "datetime_pl": "29.12.2026 09:38",
+          "source": "Google News Geopolitics / Bloomberg",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeGJKNDhFR1NReEpINGF1RU5pNGpRRXJxNmFSWHlzRUhkQW5jd0MxYTY4WU5fZ3pFLTh6OWxNOXhsMDd6NzhsRzJHdkozeU50dGlFS0RsMFBjejZ3dXpYUzFmVkdwNEFfZWNGWkR2VlBraDV6VWY0cGF5YXpWcUktbkZyMHg4MVRwX2l4WktJSktvdUdOMWRGb0V4MVVRVXlLU0c3aXd1aUEzN1h6YTF3R3hn?oc=5",
           "ai": "gemini"
         },
         {
@@ -1342,9 +1342,9 @@
     {
       "date": "2026-12-28",
       "date_pl": "poniedziałek, 28.12.2026",
-      "headline_pl": "Spadki na kontraktach Nasdaq 100 po amerykańskim ataku na Kubę i presji na spółki technologiczne",
+      "headline_pl": "Kontrakty na Nasdaq spadają po amerykańskim ataku na Kubę oraz nowych regulacjach dotyczących chipów AI",
       "headline_source": "gemini",
-      "items_sig": "1ce4efc6335a",
+      "items_sig": "9c17a2b0d2d1",
       "items": [
         {
           "id": "3ccffc53c25ab2c5",
@@ -1498,9 +1498,9 @@
         },
         {
           "id": "6c817ced7d62ec97",
-          "title_pl": "Trump w sprawie Kuby: pierwsza faza się zaczyna, ale to nie koniec",
+          "title_pl": "Trump w sprawie Kuby: faza pierwsza zaczyna się teraz, ale to nie koniec",
           "title_original": "Trump on Cuba: Phase one starts now, but it's not the end",
-          "summary_pl": "Zapowiedź dalszych działań politycznych i militarnych utrzymuje podwyższone ryzyko dla rynków.",
+          "summary_pl": "Zapowiedź dalszych działań politycznych utrzymuje podwyższoną niepewność na giełdzie.",
           "category": "WAŻNE",
           "impact": 4,
           "direction": "SPADKOWY",
