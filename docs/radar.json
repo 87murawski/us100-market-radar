@@ -1,22 +1,22 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T04:35:57+01:00",
-  "updated_time_pl": "04:35",
-  "updated_label": "Aktualizacja: 04:35 (czas PL)",
+  "updated_at": "2026-12-29T04:41:06+01:00",
+  "updated_time_pl": "04:41",
+  "updated_label": "Aktualizacja: 04:41 (czas PL)",
   "market": {
     "symbol": "NQ=F",
     "label": "US100 (NQ=F · opóźnienie ok. 10 min · nie XTB)",
-    "price": 28236.25,
-    "price_pl": "28 236,2",
+    "price": 28237.5,
+    "price_pl": "28 237,5",
     "prev_close": 28184.75,
-    "change_pct": 0.183,
-    "change_pl": "+0,18% · vs poprzednie rozliczenie NQ=F",
+    "change_pct": 0.187,
+    "change_pl": "+0,19% · vs poprzednie rozliczenie NQ=F",
     "market_open": true,
     "data_stale": false,
     "status": "OTWARTY",
-    "last_trade_pl": "29.12.2026 04:25",
-    "last_trade_ts": 1798514755,
-    "day_high": 28256.5,
+    "last_trade_pl": "29.12.2026 04:31",
+    "last_trade_ts": 1798515060,
+    "day_high": 28255.0,
     "day_low": 28130.25,
     "data_ok": true,
     "note": "Cena kontraktu futures NQ=F z Yahoo Finance jest opóźniona o ok. 10 min i może różnić się od XTB. Tendencja i strzałka 'teraz' są liczone z NQ=F. Zmiana vs poprzednie rozliczenie NQ=F: 28 184,75.",
@@ -28,24 +28,24 @@
     "status": "WZROSTOWY",
     "basis": "Trend: NQ=F (opóźnienie ok. 10 min) · 15m",
     "detail": "EMA20 > EMA50 · RSI 61",
-    "ema5": 28219.05,
-    "ema20": 28190.84,
-    "ema50": 28149.39,
-    "rsi14": 61.1,
-    "atr14": 40.86,
-    "ema_gap_atr": 1.015,
-    "ema20_slope_1h": 16.66,
-    "close_15m": 28236.25,
-    "strength": 86,
+    "ema5": 28226.09,
+    "ema20": 28195.65,
+    "ema50": 28153.01,
+    "rsi14": 61.0,
+    "atr14": 38.65,
+    "ema_gap_atr": 1.103,
+    "ema20_slope_1h": 17.77,
+    "close_15m": 28237.5,
+    "strength": 89,
     "interval": "15m",
     "source": "NQ=F",
     "move_now": {
       "status": "WZROSTOWY",
       "label": "teraz",
       "basis": "1m · ostatnie 25 min",
-      "bar_ts": 1798514753,
+      "bar_ts": 1798515060,
       "range_high": 28256.5,
-      "range_low": 28194.75
+      "range_low": 28199.0
     }
   },
   "news": [
@@ -56,8 +56,8 @@
       "title_original": "US markets today: USA Rare Earth, MP Materials and other rare earth stocks jump after escalation in US-China trade war",
       "published_at": "2026-12-29T03:31+01:00",
       "time_pl": "03:31",
-      "title_pl": "Wzrost akcji spółek wydobywczych metali ziem rzadkich w cieniu eskalacji handlowej",
-      "summary_pl": "Napięcia na linii USA-Chiny powodują nagły przepływ kapitału do niszowych surowcowych spółek.",
+      "title_pl": "Akcje metali ziem rzadkich rosną po eskalacji wojny handlowej",
+      "summary_pl": "Napięcia na linii USA-Chiny napędzają popyt na alternatywne surowce krytyczne i spółki wydobywcze.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "WZROSTOWY",
@@ -71,8 +71,8 @@
       "title_original": "Nasdaq 100 Futures Slide 1% as Cuba Strikes and Looming China Chip Restrictions Rattle Tech Stocks",
       "published_at": "2026-12-29T03:15+01:00",
       "time_pl": "03:15",
-      "title_pl": "Kontrakty na Nasdaq 100 spadają o 1% po ataku na Kubę i ograniczeniach chipowych dla Chin",
-      "summary_pl": "Geopolityczne napięcia i restrykcje eksportowe uderzają w wyceny spółek technologicznych.",
+      "title_pl": "Kontrakty na Nasdaq 100 spadają o 1% przez Kubę i Chiny",
+      "summary_pl": "Atak na Kubę i ograniczenia eksportu chipów wywołują presję spadkową na kontrakty i rynki technologiczne.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "SPADKOWY",
@@ -146,8 +146,8 @@
       "title_original": "Trump Wants Lower Interest Rates. Wall Street Is Debating How High They’ll Go.",
       "published_at": "2026-12-28T22:21+01:00",
       "time_pl": "28.12 22:21",
-      "title_pl": "Wall Street debatuje nad ścieżką stóp procentowych",
-      "summary_pl": "Oczekiwania dotyczące polityki stóp Fed wpływają na długoterminową wycenę spółek growth.",
+      "title_pl": "Trump chce niższych stóp, Wall Street debatuje o inflacji",
+      "summary_pl": "Polityczna presja na stopy procentowe zderza się z obawami rynku o przyszłą ścieżkę polityki Fed.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -230,21 +230,6 @@
       "ai": "fallback",
       "translated_by": "mt",
       "sentiment_pl": "KORZYSTNA"
-    },
-    {
-      "id": "ae31db794d936b9e",
-      "source": "FinancialJuice",
-      "url": "https://www.financialjuice.com/News/9909450/Trump-ends-news-conference-on-Cuba.aspx?xy=rss",
-      "title_original": "Trump ends news conference on Cuba",
-      "published_at": "2026-12-28T16:40+01:00",
-      "time_pl": "28.12 16:40",
-      "title_pl": "Trump zakończył konferencję prasową dotyczącą sytuacji w sprawie Kuby",
-      "summary_pl": "Bieżące komunikaty polityczne utrzymują podwyższoną czujność uczestników rynku.",
-      "category": "RYNEK",
-      "impact": 3,
-      "direction": "NEUTRALNY",
-      "ai": "gemini",
-      "sentiment_pl": "NEUTRALNA"
     },
     {
       "id": "6c817ced7d62ec97",
@@ -353,10 +338,25 @@
       "ai": "fallback",
       "translated_by": "mt",
       "sentiment_pl": "NEUTRALNA"
+    },
+    {
+      "id": "ae31db794d936b9e",
+      "source": "FinancialJuice",
+      "url": "https://www.financialjuice.com/News/9909450/Trump-ends-news-conference-on-Cuba.aspx?xy=rss",
+      "title_original": "Trump ends news conference on Cuba",
+      "published_at": "2026-12-28T16:40+01:00",
+      "time_pl": "28.12 16:40",
+      "title_pl": "Trump zakończył konferencję prasową dotyczącą sytuacji w sprawie Kuby",
+      "summary_pl": "Bieżące komunikaty polityczne utrzymują podwyższoną czujność uczestników rynku.",
+      "category": "RYNEK",
+      "impact": 3,
+      "direction": "NEUTRALNY",
+      "ai": "gemini",
+      "sentiment_pl": "NEUTRALNA"
     }
   ],
   "analysis": {
-    "text_pl": "Wskaźnik RSI na poziomie 61.1 przy średnich kroczących EMA20 powyżej EMA50 odzwierciedla bieżącą przewagę kupujących na wykresie 15m. Głównymi czynnikami ryzyka dla nastrojów rynkowych w ostatnich godzinach pozostają jednak militarny atak USA na Kubę oraz zaostrzenie restrykcji eksportowych na chipy do Chin.",
+    "text_pl": "Indeks Nasdaq 100 utrzymuje techniczną tendencję wzrostową na interwale 15-minutowym, gdzie EMA20 pozostaje powyżej EMA50, a RSI wynosi 61. Głównymi czynnikami rynkowymi z ostatnich godzin są jednak obawy wokół amerykańskiego ataku na Kubę oraz nowe restrypcje eksportowe na chipy do Chin.",
     "source": "gemini"
   },
   "meta": {
@@ -386,9 +386,9 @@
     "push_sent": [],
     "generator": "us100-market-radar backend",
     "ai_state": {
-      "last_attempt_at": "2026-12-29T03:35:57+00:00",
+      "last_attempt_at": "2026-12-29T03:41:06+00:00",
       "last_ok": true,
-      "last_success_at": "2026-12-29T03:35:57+00:00"
+      "last_success_at": "2026-12-29T03:41:06+00:00"
     }
   }
 }
