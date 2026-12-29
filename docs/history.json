@@ -1,10 +1,26 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T13:06:12+01:00",
-  "updated_label": "Historia zaktualizowana: 29.12.2026 13:06 (czas PL)",
+  "updated_at": "2026-12-29T13:11:20+01:00",
+  "updated_label": "Historia zaktualizowana: 29.12.2026 13:11 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2026-12-29T12:06:12+00:00",
   "items": [
+    {
+      "id": "ab43cde65dd4dc9e",
+      "title_pl": "Gospodarka USA w 2026 roku: Szok energetyczny podbił inflację, a Fed dwukrotnie podwyższył stopy procentowe",
+      "title_original": "US Economy in 2026: Energy Shock Lifted Inflation and the Fed Raised Rates Twice",
+      "summary_pl": "Istotna wiadomość rynkowa (Google News Fed / PrimeXBT) – warto obserwować reakcję US100.",
+      "category": "MAKRO",
+      "impact": 3,
+      "direction": "NEUTRALNY",
+      "sentiment_pl": "NEUTRALNA",
+      "published_at": "2026-12-29T13:02+01:00",
+      "datetime_pl": "29.12.2026 13:02",
+      "source": "Google News Fed / PrimeXBT",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcUU2WEhDM0FTak9DcENXOHBtTGNTQktCTW14di04YXpRSEN4QllIOGsyMWFVV0FTZ0tIVEJrRFRxT2RqQ3F5U1RMMUZ4OWJaU1cyQUN1QkJTdXlWdFVkWW9ONS1wZEp6SlVfY3BIbTlfYmlFNmxPdGJFZTZnVXJDTVJSSDZMWmx5WjE1Rm5IME9GVFc1a05zV2s5REo1TWlSY3pZb0xPVkRkQQ?oc=5",
+      "ai": "fallback",
+      "translated_by": "gemini"
+    },
     {
       "id": "dbc7240a4a691b55",
       "title_pl": "Kontrakty futures na amerykańskie akcje osłabły z powodu ataków na Kubę i ograniczeń dotyczących chipów AI",
@@ -1383,10 +1399,26 @@
     {
       "date": "2026-12-29",
       "date_pl": "wtorek, 29.12.2026",
-      "headline_pl": "Kontrakty futures na amerykańskie akcje osłabły z powodu ograniczeń chipowych i sytuacji geopolitycznej",
-      "headline_source": "gemini",
-      "items_sig": "873f4f8a48b2",
+      "headline_pl": "Rynki w USA: Akcje spółek surowcowych rosną po eskalacji wojny handlowej na linii USA-Chiny",
+      "headline_source": "fallback",
+      "items_sig": "a08f30a9f4a8",
       "items": [
+        {
+          "id": "ab43cde65dd4dc9e",
+          "title_pl": "Gospodarka USA w 2026 roku: Szok energetyczny podbił inflację, a Fed dwukrotnie podwyższył stopy procentowe",
+          "title_original": "US Economy in 2026: Energy Shock Lifted Inflation and the Fed Raised Rates Twice",
+          "summary_pl": "Istotna wiadomość rynkowa (Google News Fed / PrimeXBT) – warto obserwować reakcję US100.",
+          "category": "MAKRO",
+          "impact": 3,
+          "direction": "NEUTRALNY",
+          "sentiment_pl": "NEUTRALNA",
+          "published_at": "2026-12-29T13:02+01:00",
+          "datetime_pl": "29.12.2026 13:02",
+          "source": "Google News Fed / PrimeXBT",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcUU2WEhDM0FTak9DcENXOHBtTGNTQktCTW14di04YXpRSEN4QllIOGsyMWFVV0FTZ0tIVEJrRFRxT2RqQ3F5U1RMMUZ4OWJaU1cyQUN1QkJTdXlWdFVkWW9ONS1wZEp6SlVfY3BIbTlfYmlFNmxPdGJFZTZnVXJDTVJSSDZMWmx5WjE1Rm5IME9GVFc1a05zV2s5REo1TWlSY3pZb0xPVkRkQQ?oc=5",
+          "ai": "fallback",
+          "translated_by": "gemini"
+        },
         {
           "id": "dbc7240a4a691b55",
           "title_pl": "Kontrakty futures na amerykańskie akcje osłabły z powodu ataków na Kubę i ograniczeń dotyczących chipów AI",
