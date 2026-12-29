@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T23:35:52+01:00",
-  "updated_time_pl": "23:35",
-  "updated_label": "Aktualizacja: 23:35 (czas PL)",
+  "updated_at": "2026-12-29T23:41:04+01:00",
+  "updated_time_pl": "23:41",
+  "updated_label": "Aktualizacja: 23:41 (czas PL)",
   "market": {
     "symbol": "NQ=F",
     "label": "US100 (NQ=F · ostatnie notowanie · nie XTB)",
@@ -22,40 +22,40 @@
     "note": "Ostatnie notowanie kontraktu futures NQ=F z Yahoo Finance; kontrakty CME są teraz nieczynne. Cena może różnić się od XTB. Tendencja i strzałka 'teraz' są liczone na żywo z QQQ. Zmiana vs poprzednie rozliczenie NQ=F: 28 184,75.",
     "live_qqq": {
       "symbol": "QQQ",
-      "price": 674.06,
+      "price": 674.09,
       "prev_close": 678.67,
-      "change_pct": -0.679,
-      "time_pl": "23:31",
-      "time_ts": 1798583514,
-      "label": "QQQ na żywo: -0,68% (23:31) · nie XTB",
-      "change_15m_pct": -0.036,
-      "change_15m_label": "15 min: -0,04%"
+      "change_pct": -0.675,
+      "time_pl": "23:41",
+      "time_ts": 1798584064,
+      "label": "QQQ na żywo: -0,67% (23:41) · nie XTB",
+      "change_15m_pct": -0.031,
+      "change_15m_label": "15 min: -0,03%"
     },
     "change_reference": "vs poprzednie rozliczenie NQ=F",
     "delay_minutes": 10
   },
   "trend": {
     "status": "SPADKOWY",
-    "basis": "Trend na żywo: QQQ 23:31",
-    "detail": "EMA20 < EMA50 · RSI 40 · QQQ -0,68% (po sesji)",
-    "ema5": 674.22,
-    "ema20": 674.68,
+    "basis": "Trend na żywo: QQQ 23:41",
+    "detail": "EMA20 < EMA50 · RSI 40 · QQQ -0,67% (po sesji)",
+    "ema5": 674.25,
+    "ema20": 674.69,
     "ema50": 675.64,
-    "rsi14": 39.9,
-    "atr14": 0.7,
-    "ema_gap_atr": -1.364,
-    "ema20_slope_1h": -0.23,
-    "close_15m": 674.06,
-    "strength": 6,
+    "rsi14": 40.1,
+    "atr14": 0.71,
+    "ema_gap_atr": -1.335,
+    "ema20_slope_1h": -0.22,
+    "close_15m": 674.09,
+    "strength": 7,
     "interval": "15m",
     "source": "QQQ",
-    "source_time_pl": "23:31",
-    "source_change_pct": -0.679,
+    "source_time_pl": "23:41",
+    "source_change_pct": -0.675,
     "move_now": {
       "status": "KONSOLIDACJA",
       "label": "teraz",
       "basis": "1m · ostatnie 25 min",
-      "bar_ts": 1798583514,
+      "bar_ts": 1798584064,
       "range_high": 674.72,
       "range_low": 674.04
     }
@@ -75,37 +75,6 @@
       "direction": "WZROSTOWY",
       "ai": "gemini",
       "sentiment_pl": "KORZYSTNA"
-    },
-    {
-      "id": "567a4fbd3093a076",
-      "source": "Google News Big Tech / finchannel",
-      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPbUdDRW40N2ZMUVZ2bFIyUFFzaHRjUHYyY2tQcFRXbzFNb0VGbkVSU0JQX0pQUDlQTUFEYkt4c3hkLWJDMk1nVGNoX3MweU1xM1pKMDNJaVBRY1ZtX0tuWU1LS1NUdkU0X1pPOWpIYmsybkxmbWl6SjNXdE9mNzYwYkNtQTVoVnh6TkJ5eVp6VmZ4VlVEallpZ3ZQM2U0aXFsWXlGbXo3dDUyUWM1RTFTNklLazI4OV8wajZmZVBJbmlraVEtdDF3aVBfOEVsVDROZzAwaWFTLUplOENBTVYzTFFnWmFBUmc?oc=5",
-      "title_original": "U.S. Stocks Open Lower as Cuba Strikes and China Chip Curbs Weigh on Markets",
-      "published_at": "2026-12-29T16:18+01:00",
-      "time_pl": "16:18",
-      "title_pl": "Amerykańskie giełdy otwierają się niżej przez atak na Kubę i ograniczenia chipowe",
-      "summary_pl": "Geopolityka oraz restrykcje eksportowe na chipy dla Chin negatywnie wpływają na nastroje na otwarciu sesji.",
-      "category": "WAŻNE",
-      "impact": 4,
-      "direction": "SPADKOWY",
-      "ai": "gemini",
-      "sentiment_pl": "NIEKORZYSTNA"
-    },
-    {
-      "id": "231334298e903c70",
-      "source": "Google News Fed / Foreign Policy Journal",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxObVNUcTdRVC02WklCWGRIdmhZZVJDNUx2ZUUzY2VFOE9uYmNDZ0Y3YlNvSUl0d081STRwb0RvNHByS1d3VDJwU1RYZ2xPaG9YUUlSS3ExeVNITlU0Uk9reHJ2cnk2ZmNQbG9RRTZRYm5IRXBJWjl1YjFVcGp0WTBlMFlDNWo2MzBKNXl5YXN2eHo0SFRsalo4QmIzNnZVWURwVTE4M2xFaXRpMDZ5LUJDN2F4enI3RXhWblYxNlI3bTJ6TXBUOVhiSElKLW1GbjlyQUludm9uQ2sybmNLMXpma2V3?oc=5",
-      "title_original": "Wall Street Stands Firmly Behind SoundHound AI (NASDAQ: SOUN) Despite AI Analyst Warning And 73% Plunge",
-      "published_at": "2026-12-29T22:50+01:00",
-      "time_pl": "22:50",
-      "title_pl": "Wall Street zdecydowanie stoi za sztuczną inteligencją SoundHound (NASDAQ: SOUN) pomimo ostrzeżenia analityka AI i spadku o 73%",
-      "summary_pl": "Istotna wiadomość rynkowa (Google News Fed / Foreign Policy Journal) – warto obserwować reakcję US100.",
-      "category": "RYNEK",
-      "impact": 3,
-      "direction": "SPADKOWY",
-      "ai": "fallback",
-      "translated_by": "mt",
-      "sentiment_pl": "NIEKORZYSTNA"
     },
     {
       "id": "6b6dcc648b04e94a",
@@ -130,8 +99,8 @@
       "title_original": "Nvidia faces rising chip competition as customers weigh Google and AMD - Reuters",
       "published_at": "2026-12-29T22:30+01:00",
       "time_pl": "22:30",
-      "title_pl": "Nvidia staje w obliczu rosnącej konkurencji w segmencie chipów",
-      "summary_pl": "Klienci chmurowi coraz częściej rozważają alternatywne procesory od Google i AMD, co dotyka lidera rynku.",
+      "title_pl": "Nvidia stawia czoła rosnącej konkurencji w zakresie chipów, podczas gdy klienci rozważają Google i AMD",
+      "summary_pl": "Rosnąca konkurencja w segmity procesorów AI może ograniczyć dominację rynkową Nvidii.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -145,8 +114,8 @@
       "title_original": "S&P 500, Nasdaq end lower as AI worries, rising yields stir caution",
       "published_at": "2026-12-29T22:19+01:00",
       "time_pl": "22:19",
-      "title_pl": "Nasdaq kończy sesję niżej przez obawy o AI i rosnące rentowności",
-      "summary_pl": "Rosnące rentowności obligacji oraz obawy wokół sektora sztucznej inteligencji wywierają presję spadkową na indeks.",
+      "title_pl": "S&P 500 i Nasdaq kończą niżej, podczas gdy obawy o AI i rosnące rentowności budzą ostrożność",
+      "summary_pl": "Wzrost rentowności obligacji oraz obawy wokół sektora sztucznej inteligencji negatywnie wpływają na sentyment na giełdzie.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -168,6 +137,22 @@
       "ai": "fallback",
       "translated_by": "mt",
       "sentiment_pl": "KORZYSTNA"
+    },
+    {
+      "id": "231334298e903c70",
+      "source": "Google News Fed / Foreign Policy Journal",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxObVNUcTdRVC02WklCWGRIdmhZZVJDNUx2ZUUzY2VFOE9uYmNDZ0Y3YlNvSUl0d081STRwb0RvNHByS1d3VDJwU1RYZ2xPaG9YUUlSS3ExeVNITlU0Uk9reHJ2cnk2ZmNQbG9RRTZRYm5IRXBJWjl1YjFVcGp0WTBlMFlDNWo2MzBKNXl5YXN2eHo0SFRsalo4QmIzNnZVWURwVTE4M2xFaXRpMDZ5LUJDN2F4enI3RXhWblYxNlI3bTJ6TXBUOVhiSElKLW1GbjlyQUludm9uQ2sybmNLMXpma2V3?oc=5",
+      "title_original": "Wall Street Stands Firmly Behind SoundHound AI (NASDAQ: SOUN) Despite AI Analyst Warning And 73% Plunge",
+      "published_at": "2026-12-29T22:50+01:00",
+      "time_pl": "22:50",
+      "title_pl": "Wall Street zdecydowanie stoi za sztuczną inteligencją SoundHound (NASDAQ: SOUN) pomimo ostrzeżenia analityka AI i spadku o 73%",
+      "summary_pl": "Istotna wiadomość rynkowa (Google News Fed / Foreign Policy Journal) – warto obserwować reakcję US100.",
+      "category": "RYNEK",
+      "impact": 3,
+      "direction": "SPADKOWY",
+      "ai": "fallback",
+      "translated_by": "mt",
+      "sentiment_pl": "NIEKORZYSTNA"
     },
     {
       "id": "5f7bee0a0b6a2211",
@@ -365,6 +350,21 @@
       "direction": "NEUTRALNY",
       "ai": "gemini",
       "sentiment_pl": "NEUTRALNA"
+    },
+    {
+      "id": "dc494afb392a2074",
+      "source": "Google News Geopolitics / Business Post",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObDZpbG5EZTBrTUhxS2ZlejlVeTJPS3FROVZrcnpIMEZZUW9oVUxNa0pZVm1sNnYxSlNLZU1ESHlQZnY4cDdiY3Z6UmZ5aXJZd1lWb25FcGYtV09uVjNEbmdXb01TWFMwN09DYmpCbXhXX180QWExdm51eC1INHVMV0ZLbXZIeDZDMi1fdWwwRXJJVmRLYXVqNUNxelFyTW40MVF3Zw?oc=5",
+      "title_original": "US markets wrap: Stocks fall after Cuba strike and China chip curb",
+      "published_at": "2026-12-29T00:45+01:00",
+      "time_pl": "00:45",
+      "title_pl": "Podsumowanie rynków w USA: Akcje spadają po ataku na Kubę i ograniczeniach na chipy w Chinach",
+      "summary_pl": "Połączenie ryzyka geopolitycznego z restrykcjami eksportowymi wywiera presję na cały sektor technologiczny.",
+      "category": "WAŻNE",
+      "impact": 4,
+      "direction": "SPADKOWY",
+      "ai": "gemini",
+      "sentiment_pl": "NIEKORZYSTNA"
     }
   ],
   "analysis": {
@@ -410,16 +410,16 @@
       "Yahoo Finance MSFT: 19",
       "Google News Nasdaq: 100",
       "Google News Fed: 100",
-      "Google News Big Tech: 100",
-      "Google News Geopolitics: 89",
+      "Google News Big Tech: BLAD HTTPError",
+      "Google News Geopolitics: 91",
       "Federal Reserve: 20"
     ],
     "push_sent": [],
     "generator": "us100-market-radar backend",
     "ai_state": {
-      "last_attempt_at": "2026-12-29T22:35:52+00:00",
+      "last_attempt_at": "2026-12-29T22:41:04+00:00",
       "last_ok": true,
-      "last_success_at": "2026-12-29T22:35:52+00:00"
+      "last_success_at": "2026-12-29T22:41:04+00:00"
     }
   }
 }
