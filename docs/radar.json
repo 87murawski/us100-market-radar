@@ -1,21 +1,21 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T02:55:52+01:00",
-  "updated_time_pl": "02:55",
-  "updated_label": "Aktualizacja: 02:55 (czas PL)",
+  "updated_at": "2026-12-29T03:01:39+01:00",
+  "updated_time_pl": "03:01",
+  "updated_label": "Aktualizacja: 03:01 (czas PL)",
   "market": {
     "symbol": "NQ=F",
     "label": "US100 (NQ=F · opóźnienie ok. 10 min · nie XTB)",
-    "price": 28165.5,
-    "price_pl": "28 165,5",
+    "price": 28202.75,
+    "price_pl": "28 202,8",
     "prev_close": 28184.75,
-    "change_pct": -0.068,
-    "change_pl": "-0,07% · vs poprzednie rozliczenie NQ=F",
+    "change_pct": 0.064,
+    "change_pl": "+0,06% · vs poprzednie rozliczenie NQ=F",
     "market_open": true,
     "data_stale": false,
     "status": "OTWARTY",
-    "last_trade_pl": "29.12.2026 02:45",
-    "last_trade_ts": 1798508751,
+    "last_trade_pl": "29.12.2026 02:51",
+    "last_trade_ts": 1798509098,
     "day_high": 28238.5,
     "day_low": 28130.25,
     "data_ok": true,
@@ -25,39 +25,39 @@
     "delay_minutes": 10
   },
   "trend": {
-    "status": "KONSOLIDACJA",
+    "status": "WZROSTOWY",
     "basis": "Trend: NQ=F (opóźnienie ok. 10 min) · 15m",
-    "detail": "EMA20 > EMA50 · RSI 51",
-    "ema5": 28168.4,
-    "ema20": 28169.8,
-    "ema50": 28131.63,
-    "rsi14": 51.2,
-    "atr14": 37.24,
-    "ema_gap_atr": 1.025,
-    "ema20_slope_1h": -4.69,
-    "close_15m": 28165.5,
-    "strength": 77,
+    "detail": "EMA20 > EMA50 · RSI 58",
+    "ema5": 28180.82,
+    "ema20": 28173.35,
+    "ema50": 28133.09,
+    "rsi14": 57.5,
+    "atr14": 40.2,
+    "ema_gap_atr": 1.001,
+    "ema20_slope_1h": -1.14,
+    "close_15m": 28202.75,
+    "strength": 83,
     "interval": "15m",
     "source": "NQ=F",
     "move_now": {
-      "status": "KONSOLIDACJA",
+      "status": "WZROSTOWY",
       "label": "teraz",
       "basis": "1m · ostatnie 25 min",
-      "bar_ts": 1798508751,
-      "range_high": 28176.75,
+      "bar_ts": 1798509098,
+      "range_high": 28209.25,
       "range_low": 28153.0
     }
   },
   "news": [
     {
-      "id": "8f379868b2294460",
-      "source": "Google News Fed / The Korea Daily",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0zTHN6Zk5CY29BMlFxMURucklNUFk2WHdPN3AxZ0ZHaW9ablc5aFZzSHM3bHlNaF95VFdzUFdTRVZrc1plV05ndUdIckNRRjdPc1djZmltb0xDTDgyVlZyUk8wYjNVZnRsUEpCa05URXk2d3c2clMzOEU2dw?oc=5",
-      "title_original": "Wall Street — US Stocks Fall Amid Cuba Airstrikes & China Tech Curbs",
-      "published_at": "2026-12-29T01:41+01:00",
-      "time_pl": "01:41",
-      "title_pl": "Wall Street: Amerykańskie akcje spadają w obliczu ataków i restrykcji",
-      "summary_pl": "Szeroki front negatywnych informacji geopolitycznych cięży notowaniom.",
+      "id": "dbc7240a4a691b55",
+      "source": "Investing.com Stocks",
+      "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-subdued-as-cuba-strikes-ai-chip-curbs-weigh-5105580",
+      "title_original": "U.S. stock futures subdued as Cuba strikes, AI chip curbs weigh",
+      "published_at": "2026-12-29T01:42+01:00",
+      "time_pl": "01:42",
+      "title_pl": "Kontrakty na amerykańskie akcje stonowane przez ataki na Kubę i ograniczenia chipów AI",
+      "summary_pl": "Kontrakty futures utrzymują ostrożne nastawienie z powodu barier handlowych i geopolityki.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "SPADKOWY",
@@ -172,21 +172,6 @@
       "sentiment_pl": "KORZYSTNA"
     },
     {
-      "id": "6c817ced7d62ec97",
-      "source": "FinancialJuice",
-      "url": "https://www.financialjuice.com/News/9909449/Trump-on-Cuba-Phase-one-starts-now-but-its-not-the-end.aspx?xy=rss",
-      "title_original": "Trump on Cuba: Phase one starts now, but it's not the end",
-      "published_at": "2026-12-28T16:35+01:00",
-      "time_pl": "28.12 16:35",
-      "title_pl": "Trump: Pierwsza faza operacji w sprawie Kuby ruszyła, to nie koniec",
-      "summary_pl": "Zapowiedź możliwych kolejnych działań militarnych zwiększa niepewność na rynkach.",
-      "category": "WAŻNE",
-      "impact": 4,
-      "direction": "SPADKOWY",
-      "ai": "gemini",
-      "sentiment_pl": "NIEKORZYSTNA"
-    },
-    {
       "id": "e28bfdfc7f852a6b",
       "source": "FinancialJuice",
       "url": "https://www.financialjuice.com/News/9909321/Trump-Some-Congress-leaders-were-contacted-before-strikes---NBC.aspx?xy=rss",
@@ -195,21 +180,6 @@
       "time_pl": "28.12 15:13",
       "title_pl": "Trump: Przywódcy Kongresu zostali poinformowani przed uderzeniami",
       "summary_pl": "Komentarze na temat zaplecza politycznego operacji mają ograniczone znaczenie dla wycen.",
-      "category": "WAŻNE",
-      "impact": 4,
-      "direction": "SPADKOWY",
-      "ai": "gemini",
-      "sentiment_pl": "NIEKORZYSTNA"
-    },
-    {
-      "id": "6c2fd7c6ead586a0",
-      "source": "FinancialJuice",
-      "url": "https://www.financialjuice.com/News/9909312/Cubas-foreign-minister-Rodriguez-Cuba-severs-diplomatic-ties-with-US.aspx?xy=rss",
-      "title_original": "Cuba's foreign minister Rodriguez: Cuba severs diplomatic ties with US.",
-      "published_at": "2026-12-28T15:01+01:00",
-      "time_pl": "28.12 15:01",
-      "title_pl": "Kuba zrywa stosunki dyplomatyczne z USA po atakach",
-      "summary_pl": "Pogłębienie konfliktu dyplomatycznego podnosi premię za ryzyko geopolityczne na rynkach.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "SPADKOWY",
@@ -248,6 +218,21 @@
       "sentiment_pl": "NEUTRALNA"
     },
     {
+      "id": "6c817ced7d62ec97",
+      "source": "FinancialJuice",
+      "url": "https://www.financialjuice.com/News/9909449/Trump-on-Cuba-Phase-one-starts-now-but-its-not-the-end.aspx",
+      "title_original": "Trump on Cuba: Phase one starts now, but it's not the end",
+      "published_at": "2026-12-28T16:35+01:00",
+      "time_pl": "28.12 16:35",
+      "title_pl": "Trump w sprawie Kuby: faza pierwsza się zaczyna, ale to nie koniec",
+      "summary_pl": "Zapowiedź dalszych działań zwiększa niepewność geopolityczną na rynkach finansowych.",
+      "category": "WAŻNE",
+      "impact": 4,
+      "direction": "SPADKOWY",
+      "ai": "gemini",
+      "sentiment_pl": "NIEKORZYSTNA"
+    },
+    {
       "id": "a47e4ee4f8b88824",
       "source": "CNBC Top News",
       "url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
@@ -258,6 +243,21 @@
       "summary_pl": "Krytyka Fed przez prezydenta zwiększa presję polityczną na bank centralny w sprawie luzowania polityki.",
       "category": "MAKRO",
       "impact": 3,
+      "direction": "SPADKOWY",
+      "ai": "gemini",
+      "sentiment_pl": "NIEKORZYSTNA"
+    },
+    {
+      "id": "6c2fd7c6ead586a0",
+      "source": "FinancialJuice",
+      "url": "https://www.financialjuice.com/News/9909312/Cubas-foreign-minister-Rodriguez-Cuba-severs-diplomatic-ties-with-US.aspx?xy=rss",
+      "title_original": "Cuba's foreign minister Rodriguez: Cuba severs diplomatic ties with US.",
+      "published_at": "2026-12-28T15:01+01:00",
+      "time_pl": "28.12 15:01",
+      "title_pl": "Kuba zrywa stosunki dyplomatyczne z USA po atakach",
+      "summary_pl": "Pogłębienie konfliktu dyplomatycznego podnosi premię za ryzyko geopolityczne na rynkach.",
+      "category": "WAŻNE",
+      "impact": 4,
       "direction": "SPADKOWY",
       "ai": "gemini",
       "sentiment_pl": "NIEKORZYSTNA"
@@ -312,7 +312,7 @@
     {
       "id": "8f3a92a2a58a13f8",
       "source": "FinancialJuice",
-      "url": "https://www.financialjuice.com/News/9909436/Dallas-Fed-Mfg-Bus-Index-Actual--19-Forecast-5-Previous-680.aspx?xy=rss",
+      "url": "https://www.financialjuice.com/News/9909436/Dallas-Fed-Mfg-Bus-Index-Actual--19-Forecast-5-Previous-680.aspx",
       "title_original": "Dallas Fed Mfg. Bus. Index Actual -1.9 (Forecast 5, Previous 6.80)",
       "published_at": "2026-12-28T16:31+01:00",
       "time_pl": "28.12 16:31",
@@ -357,7 +357,7 @@
     }
   ],
   "analysis": {
-    "text_pl": "Indeks Nasdaq 100 porusza się w konsolidacji przy RSI na poziomie 51, utrzymując się powyżej średnich kroczących EMA20 i EMA50. Nastroje na rynku są jednak pod presją niedawnego ataku militarnego USA na Kubę oraz nowych ograniczeń eksportu chipów do Chin.",
+    "text_pl": "Indeks ^NDX porusza się w krótkoterminowym trendzie wzrostowym (EMA20 > EMA50, RSI 58), mimo że rynek pozostaje pod presją bieżących wydarzeń. Głównymi czynnikami kształtującymi nastroje są niespodziewany atak USA na Kubę oraz narastające obawy wokół restrykcji eksportu chipów i polityki handlowej.",
     "source": "gemini"
   },
   "meta": {
@@ -378,18 +378,18 @@
       "Yahoo Finance NVDA: 20",
       "Yahoo Finance AAPL: 17",
       "Yahoo Finance MSFT: 20",
-      "Google News Nasdaq: 100",
-      "Google News Fed: 100",
-      "Google News Big Tech: 100",
+      "Google News Nasdaq: BLAD HTTPError",
+      "Google News Fed: BLAD HTTPError",
+      "Google News Big Tech: BLAD HTTPError",
       "Google News Geopolitics: 100",
-      "Federal Reserve: 20"
+      "Federal Reserve: BLAD HTTPError"
     ],
     "push_sent": [],
     "generator": "us100-market-radar backend",
     "ai_state": {
-      "last_attempt_at": "2026-12-29T01:55:52+00:00",
+      "last_attempt_at": "2026-12-29T02:01:39+00:00",
       "last_ok": true,
-      "last_success_at": "2026-12-29T01:55:52+00:00"
+      "last_success_at": "2026-12-29T02:01:39+00:00"
     }
   }
 }

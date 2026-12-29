@@ -1,25 +1,24 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T02:51:01+01:00",
-  "updated_label": "Historia zaktualizowana: 29.12.2026 02:51 (czas PL)",
+  "updated_at": "2026-12-29T03:01:39+01:00",
+  "updated_label": "Historia zaktualizowana: 29.12.2026 03:01 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-29T01:51:01+00:00",
+  "last_headline_ai_at": "2026-12-29T02:01:39+00:00",
   "items": [
     {
-      "id": "8f379868b2294460",
-      "title_pl": "Wall Street: Amerykańskie akcje spadają w obliczu ataków i restrykcji",
-      "title_original": "Wall Street — US Stocks Fall Amid Cuba Airstrikes & China Tech Curbs",
-      "summary_pl": "Szeroki front negatywnych informacji geopolitycznych cięży notowaniom.",
+      "id": "dbc7240a4a691b55",
+      "title_pl": "Kontrakty na amerykańskie akcje stonowane przez ataki na Kubę i ograniczenia chipów AI",
+      "title_original": "U.S. stock futures subdued as Cuba strikes, AI chip curbs weigh",
+      "summary_pl": "Kontrakty futures utrzymują ostrożne nastawienie z powodu barier handlowych i geopolityki.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "SPADKOWY",
       "sentiment_pl": "NIEKORZYSTNA",
-      "published_at": "2026-12-29T01:41+01:00",
-      "datetime_pl": "29.12.2026 01:41",
-      "source": "Google News Fed / The Korea Daily",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0zTHN6Zk5CY29BMlFxMURucklNUFk2WHdPN3AxZ0ZHaW9ablc5aFZzSHM3bHlNaF95VFdzUFdTRVZrc1plV05ndUdIckNRRjdPc1djZmltb0xDTDgyVlZyUk8wYjNVZnRsUEpCa05URXk2d3c2clMzOEU2dw?oc=5",
-      "ai": "gemini",
-      "translated_by": "gemini"
+      "published_at": "2026-12-29T01:42+01:00",
+      "datetime_pl": "29.12.2026 01:42",
+      "source": "Investing.com Stocks",
+      "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-subdued-as-cuba-strikes-ai-chip-curbs-weigh-5105580",
+      "ai": "gemini"
     },
     {
       "id": "3ccffc53c25ab2c5",
@@ -158,9 +157,9 @@
     },
     {
       "id": "6c817ced7d62ec97",
-      "title_pl": "Trump: Pierwsza faza operacji w sprawie Kuby ruszyła, to nie koniec",
+      "title_pl": "Trump w sprawie Kuby: faza pierwsza się zaczyna, ale to nie koniec",
       "title_original": "Trump on Cuba: Phase one starts now, but it's not the end",
-      "summary_pl": "Zapowiedź możliwych kolejnych działań militarnych zwiększa niepewność na rynkach.",
+      "summary_pl": "Zapowiedź dalszych działań zwiększa niepewność geopolityczną na rynkach finansowych.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "SPADKOWY",
@@ -1124,34 +1123,33 @@
     {
       "date": "2026-12-29",
       "date_pl": "wtorek, 29.12.2026",
-      "headline_pl": "Spadki na Wall Street w obliczu ataków i nowych restrykcji technologicznych wobec Chin",
+      "headline_pl": "Kontrakty na amerykańskie akcje pozostają stonowane pod wpływem sytuacji wokół Kuby i ograniczeń na chipy AI",
       "headline_source": "gemini",
-      "items_sig": "d90115d5a326",
+      "items_sig": "6f4856195573",
       "items": [
         {
-          "id": "8f379868b2294460",
-          "title_pl": "Wall Street: Amerykańskie akcje spadają w obliczu ataków i restrykcji",
-          "title_original": "Wall Street — US Stocks Fall Amid Cuba Airstrikes & China Tech Curbs",
-          "summary_pl": "Szeroki front negatywnych informacji geopolitycznych cięży notowaniom.",
+          "id": "dbc7240a4a691b55",
+          "title_pl": "Kontrakty na amerykańskie akcje stonowane przez ataki na Kubę i ograniczenia chipów AI",
+          "title_original": "U.S. stock futures subdued as Cuba strikes, AI chip curbs weigh",
+          "summary_pl": "Kontrakty futures utrzymują ostrożne nastawienie z powodu barier handlowych i geopolityki.",
           "category": "WAŻNE",
           "impact": 4,
           "direction": "SPADKOWY",
           "sentiment_pl": "NIEKORZYSTNA",
-          "published_at": "2026-12-29T01:41+01:00",
-          "datetime_pl": "29.12.2026 01:41",
-          "source": "Google News Fed / The Korea Daily",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0zTHN6Zk5CY29BMlFxMURucklNUFk2WHdPN3AxZ0ZHaW9ablc5aFZzSHM3bHlNaF95VFdzUFdTRVZrc1plV05ndUdIckNRRjdPc1djZmltb0xDTDgyVlZyUk8wYjNVZnRsUEpCa05URXk2d3c2clMzOEU2dw?oc=5",
-          "ai": "gemini",
-          "translated_by": "gemini"
+          "published_at": "2026-12-29T01:42+01:00",
+          "datetime_pl": "29.12.2026 01:42",
+          "source": "Investing.com Stocks",
+          "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-subdued-as-cuba-strikes-ai-chip-curbs-weigh-5105580",
+          "ai": "gemini"
         }
       ]
     },
     {
       "date": "2026-12-28",
       "date_pl": "poniedziałek, 28.12.2026",
-      "headline_pl": "Spadek kontraktów na Nasdaq 100 i spółek technologicznych w reakcji na działania USA wobec Kuby",
+      "headline_pl": "Ataki USA na Kubę i nowe przepisy o chipach AI uderzają w amerykańskie kontrakty terminowe oraz spółki technologiczne",
       "headline_source": "gemini",
-      "items_sig": "00ea37438fb8",
+      "items_sig": "aa5869da0662",
       "items": [
         {
           "id": "3ccffc53c25ab2c5",
@@ -1290,9 +1288,9 @@
         },
         {
           "id": "6c817ced7d62ec97",
-          "title_pl": "Trump: Pierwsza faza operacji w sprawie Kuby ruszyła, to nie koniec",
+          "title_pl": "Trump w sprawie Kuby: faza pierwsza się zaczyna, ale to nie koniec",
           "title_original": "Trump on Cuba: Phase one starts now, but it's not the end",
-          "summary_pl": "Zapowiedź możliwych kolejnych działań militarnych zwiększa niepewność na rynkach.",
+          "summary_pl": "Zapowiedź dalszych działań zwiększa niepewność geopolityczną na rynkach finansowych.",
           "category": "WAŻNE",
           "impact": 4,
           "direction": "SPADKOWY",
