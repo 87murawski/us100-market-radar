@@ -1,21 +1,21 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T19:11:11+01:00",
-  "updated_time_pl": "19:11",
-  "updated_label": "Aktualizacja: 19:11 (czas PL)",
+  "updated_at": "2026-12-29T19:16:05+01:00",
+  "updated_time_pl": "19:16",
+  "updated_label": "Aktualizacja: 19:16 (czas PL)",
   "market": {
     "symbol": "^NDX",
     "label": "US100 (^NDX · na żywo · nie XTB)",
-    "price": 27801.06,
-    "price_pl": "27 801,1",
+    "price": 27794.68,
+    "price_pl": "27 794,7",
     "prev_close": 27924.63,
-    "change_pct": -0.443,
-    "change_pl": "-0,44% · vs poprzednie zamknięcie ^NDX",
+    "change_pct": -0.465,
+    "change_pl": "-0,47% · vs poprzednie zamknięcie ^NDX",
     "market_open": true,
     "data_stale": false,
     "status": "NA ŻYWO",
-    "last_trade_pl": "29.12.2026 19:11",
-    "last_trade_ts": 1798567870,
+    "last_trade_pl": "29.12.2026 19:16",
+    "last_trade_ts": 1798568165,
     "day_high": 27943.498,
     "day_low": 27786.193,
     "data_ok": true,
@@ -26,26 +26,26 @@
   },
   "trend": {
     "status": "SPADKOWY",
-    "basis": "Trend na żywo: ^NDX 19:11",
+    "basis": "Trend na żywo: ^NDX 19:16",
     "detail": "Cena < EMA20 · RSI 40 (tło: EMA20 > EMA50)",
-    "ema5": 27812.63,
-    "ema20": 27847.13,
-    "ema50": 27842.09,
-    "rsi14": 40.2,
-    "atr14": 37.25,
-    "ema_gap_atr": 0.135,
-    "ema20_slope_1h": -19.4,
-    "close_15m": 27801.06,
-    "strength": 44,
+    "ema5": 27803.72,
+    "ema20": 27840.79,
+    "ema50": 27839.62,
+    "rsi14": 39.5,
+    "atr14": 34.65,
+    "ema_gap_atr": 0.034,
+    "ema20_slope_1h": -20.57,
+    "close_15m": 27794.68,
+    "strength": 40,
     "interval": "15m",
     "source": "^NDX",
-    "source_time_pl": "19:11",
-    "source_change_pct": -0.443,
+    "source_time_pl": "19:16",
+    "source_change_pct": -0.465,
     "move_now": {
       "status": "KONSOLIDACJA",
       "label": "teraz",
       "basis": "1m · ostatnie 25 min",
-      "bar_ts": 1798567869,
+      "bar_ts": 1798568159,
       "range_high": 676.62,
       "range_low": 675.38
     }
@@ -150,8 +150,8 @@
       "title_original": "Plot Twist: Trump’s Pentagon Drops China’s CXMT From Its Blacklist. Micron Falls, but CXMT’s HBM Trails by a Generation",
       "published_at": "2026-12-29T14:51+01:00",
       "time_pl": "14:51",
-      "title_pl": "Pentagon usuwa chiński CXMT z czarnej listy, Micron spada",
-      "summary_pl": "Zmiana restrykcji ułatwia Apple zakup chińskich pamięci, co wpływa na wycenę dostawców.",
+      "title_pl": "Pentagon usuwa chińskiego CXMT z czarnej listy, akcje Micron spadają",
+      "summary_pl": "Zmiana decyzji Pentagonu ułatwia Apple zakup chińskich pamięci, co wpływa na rynek półprzewodników.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -359,7 +359,7 @@
     }
   ],
   "analysis": {
-    "text_pl": "Wskaźnik ^NDX notuje spadek, utrzymując się poniżej linii EMA20 przy wskaźniku RSI na poziomie 40, co odzwierciedla krótkoterminową przewagę strony podażowej. Nastroje na giełdzie kształtują przede wszystkim obawy związane z amerykańskim atakiem na Kubę oraz nowe restrykcje handlowe i chipowe wobec Chin.",
+    "text_pl": "Indeks ^NDX znajduje się w krótkoterminowym trendzie spadkowym, notując cenę poniżej średniej EMA20 przy wskaźniku RSI na poziomie 40. Presję na rynki wywołują głównie niespodziewane amerykańskie ataki na Kubę oraz zaostrzające się restrykcje handlowe i technologiczne wobec Chin.",
     "source": "gemini"
   },
   "meta": {
@@ -381,7 +381,7 @@
       "Yahoo Finance AAPL: 19",
       "Yahoo Finance MSFT: 19",
       "Google News Nasdaq: 100",
-      "Google News Fed: 100",
+      "Google News Fed: BLAD HTTPError",
       "Google News Big Tech: 100",
       "Google News Geopolitics: 100",
       "Federal Reserve: 20"
@@ -389,9 +389,9 @@
     "push_sent": [],
     "generator": "us100-market-radar backend",
     "ai_state": {
-      "last_attempt_at": "2026-12-29T18:11:11+00:00",
+      "last_attempt_at": "2026-12-29T18:16:05+00:00",
       "last_ok": true,
-      "last_success_at": "2026-12-29T18:11:11+00:00"
+      "last_success_at": "2026-12-29T18:16:05+00:00"
     }
   }
 }

@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T19:11:11+01:00",
-  "updated_label": "Historia zaktualizowana: 29.12.2026 19:11 (czas PL)",
+  "updated_at": "2026-12-29T19:16:05+01:00",
+  "updated_label": "Historia zaktualizowana: 29.12.2026 19:16 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-29T18:11:11+00:00",
+  "last_headline_ai_at": "2026-12-29T18:16:05+00:00",
   "items": [
     {
       "id": "3bfd6e1c580eb409",
@@ -203,9 +203,9 @@
     },
     {
       "id": "ea11686d0f025c65",
-      "title_pl": "Pentagon usuwa chiński CXMT z czarnej listy, Micron spada",
+      "title_pl": "Pentagon usuwa chińskiego CXMT z czarnej listy, akcje Micron spadają",
       "title_original": "Plot Twist: Trump’s Pentagon Drops China’s CXMT From Its Blacklist. Micron Falls, but CXMT’s HBM Trails by a Generation",
-      "summary_pl": "Zmiana restrykcji ułatwia Apple zakup chińskich pamięci, co wpływa na wycenę dostawców.",
+      "summary_pl": "Zmiana decyzji Pentagonu ułatwia Apple zakup chińskich pamięci, co wpływa na rynek półprzewodników.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -1765,9 +1765,9 @@
     {
       "date": "2026-12-29",
       "date_pl": "wtorek, 29.12.2026",
-      "headline_pl": "Wall Street pod presją spadków cen chipów, restrykcji wobec Nvidii oraz rosnących rentowności obligacji",
+      "headline_pl": "Wall Street spada przez ograniczenia na chipy w Chinach, obawy o sztuczną inteligencję i rosnące rentowności obligacji",
       "headline_source": "gemini",
-      "items_sig": "becb4bf8616e",
+      "items_sig": "5ffbd29ccdbd",
       "items": [
         {
           "id": "3bfd6e1c580eb409",
@@ -1967,9 +1967,9 @@
         },
         {
           "id": "ea11686d0f025c65",
-          "title_pl": "Pentagon usuwa chiński CXMT z czarnej listy, Micron spada",
+          "title_pl": "Pentagon usuwa chińskiego CXMT z czarnej listy, akcje Micron spadają",
           "title_original": "Plot Twist: Trump’s Pentagon Drops China’s CXMT From Its Blacklist. Micron Falls, but CXMT’s HBM Trails by a Generation",
-          "summary_pl": "Zmiana restrykcji ułatwia Apple zakup chińskich pamięci, co wpływa na wycenę dostawców.",
+          "summary_pl": "Zmiana decyzji Pentagonu ułatwia Apple zakup chińskich pamięci, co wpływa na rynek półprzewodników.",
           "category": "MAKRO",
           "impact": 3,
           "direction": "SPADKOWY",
