@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-29T20:26:14+00:00",
+  "updated_at": "2026-12-29T20:31:37+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -309,7 +309,11 @@
     "d38f68ef40b93947": "2026-12-29T20:01:41+00:00",
     "f8ea91e1410b7fd7": "2026-12-29T20:05:50+00:00",
     "9eee1a0bfb6a3eb4": "2026-12-29T20:05:50+00:00",
-    "4da795d290eebdf4": "2026-12-29T20:16:03+00:00"
+    "4da795d290eebdf4": "2026-12-29T20:16:03+00:00",
+    "e8710d753502a103": "2026-12-29T20:31:37+00:00",
+    "5f7bee0a0b6a2211": "2026-12-29T20:31:37+00:00",
+    "6e850498fa3bfcc0": "2026-12-29T20:31:37+00:00",
+    "a144a49043b5950b": "2026-12-29T20:31:37+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -448,7 +452,8 @@
     "f920a4b992f2bcb6": "2026-12-29T17:51:01+00:00",
     "df2e3d9b70d5c10a": "2026-12-29T19:41:05+00:00",
     "209e5f2463448c5e": "2026-12-29T19:55:55+00:00",
-    "f8ea91e1410b7fd7": "2026-12-29T20:05:50+00:00"
+    "f8ea91e1410b7fd7": "2026-12-29T20:05:50+00:00",
+    "e8710d753502a103": "2026-12-29T20:31:37+00:00"
   },
   "translations": {
     "Stock Market Today, Dec. 28: Markets Weigh Cuba Strike and Trump’s Chip Bill Reversal as Final Trading Week Begins": "Giełda dzisiaj, 28 grudnia: Rynki grożą strajkiem Kuby i cofnięciem ustawy o chipach Trumpa wraz z rozpoczęciem ostatniego tygodnia handlowego",
@@ -762,6 +767,11 @@
       "id": "f8ea91e1410b7fd7",
       "title": "Critical Metals Jumps 17% as Trump Lets a China Chip Ban Become Law and Rare-Earth Fears Rise. The Stock Is Still Down 41% This Year",
       "at": "2026-12-29T20:05:50+00:00"
+    },
+    {
+      "id": "e8710d753502a103",
+      "title": "IonQ's S&P 500 demotion lands as a 10% rally instead of a selloff",
+      "at": "2026-12-29T20:31:37+00:00"
     }
   ]
 }

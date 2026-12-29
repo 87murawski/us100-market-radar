@@ -1,21 +1,21 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T21:29:07+01:00",
-  "updated_time_pl": "21:29",
-  "updated_label": "Aktualizacja: 21:29 (czas PL)",
+  "updated_at": "2026-12-29T21:31:37+01:00",
+  "updated_time_pl": "21:31",
+  "updated_label": "Aktualizacja: 21:31 (czas PL)",
   "market": {
     "symbol": "^NDX",
     "label": "US100 (^NDX · na żywo · nie XTB)",
-    "price": 27754.77,
-    "price_pl": "27 754,8",
+    "price": 27756.14,
+    "price_pl": "27 756,1",
     "prev_close": 27924.63,
-    "change_pct": -0.608,
-    "change_pl": "-0,61% · vs poprzednie zamknięcie ^NDX",
+    "change_pct": -0.603,
+    "change_pl": "-0,60% · vs poprzednie zamknięcie ^NDX",
     "market_open": true,
     "data_stale": false,
     "status": "NA ŻYWO",
-    "last_trade_pl": "29.12.2026 21:29",
-    "last_trade_ts": 1798576146,
+    "last_trade_pl": "29.12.2026 21:31",
+    "last_trade_ts": 1798576293,
     "day_high": 27943.498,
     "day_low": 27697.764,
     "data_ok": true,
@@ -26,28 +26,28 @@
   },
   "trend": {
     "status": "SPADKOWY",
-    "basis": "Trend na żywo: ^NDX 21:29",
+    "basis": "Trend na żywo: ^NDX 21:31",
     "detail": "EMA20 < EMA50 · RSI 43",
-    "ema5": 27744.2,
-    "ema20": 27779.78,
-    "ema50": 27808.71,
-    "rsi14": 43.1,
-    "atr14": 34.93,
-    "ema_gap_atr": -0.828,
-    "ema20_slope_1h": -18.83,
-    "close_15m": 27754.77,
-    "strength": 22,
+    "ema5": 27746.74,
+    "ema20": 27776.87,
+    "ema50": 27806.35,
+    "rsi14": 43.5,
+    "atr14": 33.13,
+    "ema_gap_atr": -0.89,
+    "ema20_slope_1h": -14.17,
+    "close_15m": 27756.14,
+    "strength": 21,
     "interval": "15m",
     "source": "^NDX",
-    "source_time_pl": "21:29",
-    "source_change_pct": -0.608,
+    "source_time_pl": "21:31",
+    "source_change_pct": -0.603,
     "move_now": {
-      "status": "WZROSTOWY",
+      "status": "KONSOLIDACJA",
       "label": "teraz",
       "basis": "1m · ostatnie 25 min",
-      "bar_ts": 1798576141,
+      "bar_ts": 1798576297,
       "range_high": 674.81,
-      "range_low": 674.06
+      "range_low": 674.08
     }
   },
   "news": [
@@ -361,16 +361,16 @@
     }
   ],
   "analysis": {
-    "text_pl": "(21:29) Wartość 27 754,8 (^NDX na żywo, nie XTB) wzrosła w ciągu ostatnich 60 minut o 54 pkt (+0,20%) od 20:29 (szczyt dnia 27 943,5 o 15:38, dołek 27 697,8 o 20:29). Przy tendencji spadkowej, RSI 43 i sygnale wzrostowym teraz, najbliższy opór to 27 774,5, a wsparcie 27 727,5. O 20:57 podano informację o wzroście cen metali krytycznych po zakazie eksportu chipów z Chin, a dalej warto obserwować wybicie oporu 27 774,5.",
+    "text_pl": "(21:31) Wartość 27 756,1 (^NDX na żywo, nie XTB) wzrosła w ciągu ostatnich 60 minut o 43 pkt (+0,15%) od 20:31 (szczyt dnia 27 943,5 o 15:38, dołek 27 697,8 o 20:29). Przy tendencji spadkowej, RSI 44 i obecnej konsolidacji, najbliższy opór to 27 774,5, a wsparcie 27 727,5. O 20:57 podano informację o wzroście cen metali krytycznych, a dalej warto obserwować wybicie oporu 27 774,5.",
     "source": "gemini",
-    "generated_at_pl": "21:29",
-    "generated_at": "2026-12-29T20:29:07+00:00",
+    "generated_at_pl": "21:31",
+    "generated_at": "2026-12-29T20:31:37+00:00",
     "concrete": true,
     "analysis_version": 3,
     "facts_sig": {
-      "price": 27754.77,
+      "price": 27756.14,
       "trend": "SPADKOWY",
-      "move_now": "WZROSTOWY",
+      "move_now": "KONSOLIDACJA",
       "price_symbol": "^NDX",
       "headline_ids": [
         "209e5f2463448c5e",
@@ -381,11 +381,11 @@
         "f8ea91e1410b7fd7"
       ]
     },
-    "refresh_reason": "nowa wersja analizy"
+    "refresh_reason": "zmiana strzałki teraz"
   },
   "meta": {
     "ai": "gemini",
-    "ai_note": "bez zmian (analiza AI odświeżana najwyżej co ok. 15 min)",
+    "ai_note": "gemini-3.5-flash-lite",
     "news_count": 20,
     "feeds": [
       "FinancialJuice: 100",
@@ -401,20 +401,20 @@
       "Yahoo Finance NVDA: 19",
       "Yahoo Finance AAPL: 19",
       "Yahoo Finance MSFT: 19",
-      "Google News Nasdaq: 100",
+      "Google News Nasdaq: BLAD HTTPError",
       "Google News Fed: 100",
       "Google News Big Tech: 100",
       "Google News Geopolitics: 100",
       "Federal Reserve: 20"
     ],
     "push_sent": [
-      "(bez wysyłki) Spadek indeksu S&P 500 IonQ oznacza 10% wzrost zamiast wyprzedaży"
+      "Spadek indeksu S&P 500 IonQ oznacza 10% wzrost zamiast wyprzedaży"
     ],
     "generator": "us100-market-radar backend",
     "ai_state": {
-      "last_attempt_at": "2026-12-29T20:25:31+00:00",
+      "last_attempt_at": "2026-12-29T20:31:37+00:00",
       "last_ok": true,
-      "last_success_at": "2026-12-29T20:25:31+00:00"
+      "last_success_at": "2026-12-29T20:31:37+00:00"
     }
   }
 }
