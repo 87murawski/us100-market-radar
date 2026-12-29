@@ -1,22 +1,22 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T07:35:53+01:00",
-  "updated_time_pl": "07:35",
-  "updated_label": "Aktualizacja: 07:35 (czas PL)",
+  "updated_at": "2026-12-29T07:41:08+01:00",
+  "updated_time_pl": "07:41",
+  "updated_label": "Aktualizacja: 07:41 (czas PL)",
   "market": {
     "symbol": "NQ=F",
     "label": "US100 (NQ=F · opóźnienie ok. 10 min · nie XTB)",
-    "price": 28240.75,
-    "price_pl": "28 240,8",
+    "price": 28236.25,
+    "price_pl": "28 236,2",
     "prev_close": 28184.75,
-    "change_pct": 0.199,
-    "change_pl": "+0,20% · vs poprzednie rozliczenie NQ=F",
+    "change_pct": 0.183,
+    "change_pl": "+0,18% · vs poprzednie rozliczenie NQ=F",
     "market_open": true,
     "data_stale": false,
     "status": "OTWARTY",
-    "last_trade_pl": "29.12.2026 07:25",
-    "last_trade_ts": 1798525550,
-    "day_high": 28257.75,
+    "last_trade_pl": "29.12.2026 07:31",
+    "last_trade_ts": 1798525862,
+    "day_high": 28258.5,
     "day_low": 28130.25,
     "data_ok": true,
     "note": "Cena kontraktu futures NQ=F z Yahoo Finance jest opóźniona o ok. 10 min i może różnić się od XTB. Tendencja i strzałka 'teraz' są liczone z NQ=F. Zmiana vs poprzednie rozliczenie NQ=F: 28 184,75.",
@@ -27,25 +27,25 @@
   "trend": {
     "status": "WZROSTOWY",
     "basis": "Trend: NQ=F (opóźnienie ok. 10 min) · 15m",
-    "detail": "EMA20 > EMA50 · RSI 59",
-    "ema5": 28229.02,
-    "ema20": 28211.96,
-    "ema50": 28171.39,
-    "rsi14": 59.4,
-    "atr14": 34.09,
-    "ema_gap_atr": 1.19,
-    "ema20_slope_1h": 6.48,
-    "close_15m": 28240.75,
-    "strength": 89,
+    "detail": "EMA20 > EMA50 · RSI 58",
+    "ema5": 28229.34,
+    "ema20": 28215.26,
+    "ema50": 28179.56,
+    "rsi14": 57.6,
+    "atr14": 29.83,
+    "ema_gap_atr": 1.197,
+    "ema20_slope_1h": 6.99,
+    "close_15m": 28236.25,
+    "strength": 88,
     "interval": "15m",
     "source": "NQ=F",
     "move_now": {
-      "status": "WZROSTOWY",
+      "status": "KONSOLIDACJA",
       "label": "teraz",
       "basis": "1m · ostatnie 25 min",
-      "bar_ts": 1798525550,
+      "bar_ts": 1798525862,
       "range_high": 28249.0,
-      "range_low": 28214.5
+      "range_low": 28224.25
     }
   },
   "news": [
@@ -56,8 +56,8 @@
       "title_original": "U.S. stock futures subdued as Cuba strikes, AI chip curbs weigh",
       "published_at": "2026-12-29T06:54+01:00",
       "time_pl": "06:54",
-      "title_pl": "Kontrakty na amerykańskie akcje przygaszone przez sytuację na Kubie i chipy",
-      "summary_pl": "Utrzymująca się niepewność hamuje potencjalne próby odbicia na rynkach kontraktów terminowych.",
+      "title_pl": "Kontrakty na amerykańskie akcje przygaszone przez ataki na Kubę i limity na chipy AI",
+      "summary_pl": "Rynek pozostaje pod presją obaw geopolitycznych i restrykcji technologicznych.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "SPADKOWY",
@@ -162,7 +162,7 @@
       "published_at": "2026-12-28T22:21+01:00",
       "time_pl": "28.12 22:21",
       "title_pl": "Trump chce niższych stóp procentowych, podczas gdy Wall Street debatuje o ich poziomie",
-      "summary_pl": "Kwestie polityki monetarnej wpływają na oczekiwania inwestorów co do kosztów kapitału.",
+      "summary_pl": "Komentarze polityczne dotyczące polityki monetarnej wpływają na oczekiwania rynkowe.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -185,21 +185,6 @@
       "sentiment_pl": "NEUTRALNA"
     },
     {
-      "id": "37f238256503655c",
-      "source": "FinancialJuice",
-      "url": "https://www.financialjuice.com/News/9909788/US-Central-Command-destroyed-iranian-sea-drone-suspected-of-planting-mines-in-Strait-of-Hormuz.aspx?xy=rss",
-      "title_original": "U.S. Central Command: destroyed iranian sea drone suspected of planting mines in Strait of Hormuz",
-      "published_at": "2026-12-29T00:32+01:00",
-      "time_pl": "00:32",
-      "title_pl": "US Central Command zniszczyło irański dron morski w Cieśninie Ormuz",
-      "summary_pl": "Kolejne punkt zapalne na Bliskim Wschodzie podnosi ryzyko dla stabilności surowcowej.",
-      "category": "WAŻNE",
-      "impact": 4,
-      "direction": "NEUTRALNY",
-      "ai": "gemini",
-      "sentiment_pl": "NEUTRALNA"
-    },
-    {
       "id": "bb7cade7d667f9f1",
       "source": "FinancialJuice",
       "url": "https://www.financialjuice.com/News/9910120/Russia-SP-Global-December-manufacturing-PMI-at-519-Versus-489-in-November.aspx?xy=rss",
@@ -215,14 +200,29 @@
       "sentiment_pl": "NEUTRALNA"
     },
     {
+      "id": "37f238256503655c",
+      "source": "FinancialJuice",
+      "url": "https://www.financialjuice.com/News/9909788/US-Central-Command-destroyed-iranian-sea-drone-suspected-of-planting-mines-in-Strait-of-Hormuz.aspx?xy=rss",
+      "title_original": "U.S. Central Command: destroyed iranian sea drone suspected of planting mines in Strait of Hormuz",
+      "published_at": "2026-12-29T00:32+01:00",
+      "time_pl": "00:32",
+      "title_pl": "US Central Command zniszczyło irański dron morski w Cieśninie Ormuz",
+      "summary_pl": "Kolejne punkt zapalne na Bliskim Wschodzie podnosi ryzyko dla stabilności surowcowej.",
+      "category": "WAŻNE",
+      "impact": 4,
+      "direction": "NEUTRALNY",
+      "ai": "gemini",
+      "sentiment_pl": "NEUTRALNA"
+    },
+    {
       "id": "59ba34098f2c66d7",
       "source": "FinancialJuice",
       "url": "https://www.financialjuice.com/News/9910075/Kingdom-Holding-disposed-shares-in-Citigroup-Meta-Platforms-Uber-Lyft-JDcom-Alibaba-Baidu-Tencent-Didi-Rio-Tinto-BHP-Telefonica.aspx?xy=rss",
       "title_original": "Kingdom Holding: disposed shares in Citigroup, Meta Platforms, Uber, Lyft, JD.com, Alibaba, Baidu, Tencent, Didi, Rio Tinto, BHP, Telefonica",
       "published_at": "2026-12-29T06:01+01:00",
       "time_pl": "06:01",
-      "title_pl": "Kingdom Holding wyprzedaje udziały w Meta, Alibabie i innych spółkach",
-      "summary_pl": "Duże przetasowania w portfelach funduszy mogą wywołać lokalną presję na Meta.",
+      "title_pl": "Kingdom Holding pozbywa się udziałów m.in. w Meta Platforms, Alibaba i innych",
+      "summary_pl": "Duże przetasowania portfelowe mogą wywołać lokalną presję podażową na wybrane spółki.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -354,7 +354,7 @@
     }
   ],
   "analysis": {
-    "text_pl": "Wskaźnik ^NDX utrzymuje krótkoterminową tendencję wzrostową na interwale 15m (EMA20 > EMA50, RSI 59), choć nastroje studzą nagłe wydarzenia. Rynek pod presją ostatnich doniesień o amerykańskim ataku na Kubę oraz nowych obostrzeń wokół eksportu chipów do Chin.",
+    "text_pl": "Notowania kontraktów na Nasdaq 100 utrzymują się w krótkoterminowym trendzie wzrostowym (EMA20 > EMA50, RSI 58), mimo że rynek próbuje dyskontować niedawne wydarzenia. Głównymi czynnikami presji pozostają eskalacja napięć geopolitycznych wokół Kuby oraz nowe ograniczenia eksportu chipów do Chin.",
     "source": "gemini"
   },
   "meta": {
@@ -384,9 +384,9 @@
     "push_sent": [],
     "generator": "us100-market-radar backend",
     "ai_state": {
-      "last_attempt_at": "2026-12-29T06:35:53+00:00",
+      "last_attempt_at": "2026-12-29T06:41:08+00:00",
       "last_ok": true,
-      "last_success_at": "2026-12-29T06:35:53+00:00"
+      "last_success_at": "2026-12-29T06:41:08+00:00"
     }
   }
 }
