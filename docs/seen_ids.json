@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-29T09:55:51+00:00",
+  "updated_at": "2026-12-29T10:01:39+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -249,7 +249,8 @@
     "34217f9bff4d9439": "2026-12-29T07:01:46+00:00",
     "8fd4d5dcae7c4ea3": "2026-12-29T07:50:33+00:00",
     "89b7294216f002e8": "2026-12-29T08:01:38+00:00",
-    "68a45e60d16f62f1": "2026-12-29T09:51:04+00:00"
+    "68a45e60d16f62f1": "2026-12-29T09:51:04+00:00",
+    "28a5144277af6421": "2026-12-29T10:01:39+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -469,7 +470,9 @@
     "NVIDIA (NVDA): Underweight Stance Detracts as AI Infrastructure Demand Fuels Share Rally": "NVIDIA (NVDA): Postawa niedowagi szkodzi, ponieważ popyt na infrastrukturę AI napędza wzrost akcji",
     "China's foreign minister: we continue advancing peace talks and political resolution of hotspot issues": "Minister spraw zagranicznych Chin: kontynuujemy rozmowy pokojowe i polityczne rozwiązywanie problemów związanych z hotspotami",
     "Oil Futures, ETFs Rise As Zohran Mamdani Joins Kamala Harris, Gavin Newsom to Slam Trump's Attack on Cuba": "Rośnie cena kontraktów terminowych na ropę naftową i funduszy ETF, gdy Zohran Mamdani dołącza do Kamali Harris i Gavina Newsoma, aby odeprzeć atak Trumpa na Kubę",
-    "Pressure For Micron And SK Hynix, But A Boon For Apple? Pentagon Removes China’s Biggest DRAM Supplier From Military Blacklist": "Presja na Micron i SK Hynix, ale korzyść dla Apple? Pentagon usuwa największego chińskiego dostawcę pamięci DRAM z wojskowej czarnej listy"
+    "Pressure For Micron And SK Hynix, But A Boon For Apple? Pentagon Removes China’s Biggest DRAM Supplier From Military Blacklist": "Presja na Micron i SK Hynix, ale korzyść dla Apple? Pentagon usuwa największego chińskiego dostawcę pamięci DRAM z wojskowej czarnej listy",
+    "Treasury yields rise as investors await Fed Minutes": "Rentowności obligacji skarbowych rosną w oczekiwaniu na protokół Fed",
+    "Stock Market Today: Futures Fall After U.S. Launches Strikes Against Cuba; Nvidia Leads Chip Stocks Lower": "Dzisiejsza giełda: Kontrakty terminowe spadają po atakach USA na Kubę; Nvidia prowadzi do spadku zapasów chipów"
   },
   "notified_events": [
     {
