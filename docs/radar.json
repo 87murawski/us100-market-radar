@@ -1,61 +1,61 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T10:05:55+01:00",
-  "updated_time_pl": "10:05",
-  "updated_label": "Aktualizacja: 10:05 (czas PL)",
+  "updated_at": "2026-12-29T10:11:08+01:00",
+  "updated_time_pl": "10:11",
+  "updated_label": "Aktualizacja: 10:11 (czas PL)",
   "market": {
     "symbol": "NQ=F",
     "label": "US100 (NQ=F · opóźnienie ok. 10 min · nie XTB)",
-    "price": 28214.75,
-    "price_pl": "28 214,8",
+    "price": 28211.75,
+    "price_pl": "28 211,8",
     "prev_close": 28184.75,
-    "change_pct": 0.106,
-    "change_pl": "+0,11% · vs poprzednie rozliczenie NQ=F",
+    "change_pct": 0.096,
+    "change_pl": "+0,10% · vs poprzednie rozliczenie NQ=F",
     "market_open": true,
     "data_stale": false,
     "status": "OTWARTY",
-    "last_trade_pl": "29.12.2026 09:55",
-    "last_trade_ts": 1798534552,
+    "last_trade_pl": "29.12.2026 10:01",
+    "last_trade_ts": 1798534868,
     "day_high": 28259.0,
     "day_low": 28130.25,
     "data_ok": true,
     "note": "Cena kontraktu futures NQ=F z Yahoo Finance jest opóźniona o ok. 10 min i może różnić się od XTB. Tendencja i strzałka 'teraz' są liczone na żywo z QQQ. Zmiana vs poprzednie rozliczenie NQ=F: 28 184,75.",
     "live_qqq": {
       "symbol": "QQQ",
-      "price": 678.75,
+      "price": 678.1,
       "prev_close": 680.84,
-      "change_pct": -0.307,
-      "time_pl": "10:05",
-      "time_ts": 1798535148,
-      "label": "QQQ na żywo: -0,31% (10:05) · nie XTB"
+      "change_pct": -0.402,
+      "time_pl": "10:10",
+      "time_ts": 1798535458,
+      "label": "QQQ na żywo: -0,40% (10:10) · nie XTB"
     },
     "change_reference": "vs poprzednie rozliczenie NQ=F",
     "delay_minutes": 10
   },
   "trend": {
     "status": "KONSOLIDACJA",
-    "basis": "Trend na żywo: QQQ 10:05",
-    "detail": "EMA20 > EMA50 · RSI 54 · QQQ -0,31% (przed sesją)",
-    "ema5": 678.9,
-    "ema20": 678.61,
-    "ema50": 677.82,
-    "rsi14": 53.9,
-    "atr14": 0.74,
-    "ema_gap_atr": 1.074,
-    "ema20_slope_1h": 0.18,
-    "close_15m": 678.75,
-    "strength": 81,
+    "basis": "Trend na żywo: QQQ 10:10",
+    "detail": "EMA20 > EMA50 · RSI 48 · QQQ -0,40% (przed sesją)",
+    "ema5": 678.44,
+    "ema20": 678.46,
+    "ema50": 677.75,
+    "rsi14": 48.5,
+    "atr14": 0.76,
+    "ema_gap_atr": 0.927,
+    "ema20_slope_1h": 0.02,
+    "close_15m": 678.1,
+    "strength": 72,
     "interval": "15m",
     "source": "QQQ",
-    "source_time_pl": "10:05",
-    "source_change_pct": -0.307,
+    "source_time_pl": "10:10",
+    "source_change_pct": -0.402,
     "move_now": {
       "status": "SPADKOWY",
       "label": "teraz",
       "basis": "1m · ostatnie 25 min",
-      "bar_ts": 1798534552,
-      "range_high": 28252.0,
-      "range_low": 28211.5
+      "bar_ts": 1798535458,
+      "range_high": 679.48,
+      "range_low": 678.07
     }
   },
   "news": [
@@ -67,7 +67,7 @@
       "published_at": "2026-12-29T08:39+01:00",
       "time_pl": "08:39",
       "title_pl": "Nasdaq spada w obliczu ograniczeń wobec Chin i ataku na Kubę",
-      "summary_pl": "Kumulacja negatywnych wiadomości geopolitycznych i handlowych ciąży technologicznemu indeksowi.",
+      "summary_pl": "Połączenie czynników geopolitycznych i restrykcji technologicznych ciąży notowaniom.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "SPADKOWY",
@@ -106,13 +106,13 @@
     },
     {
       "id": "fb0e3f5b62e6cf86",
-      "source": "Google News Nasdaq / Barron's",
+      "source": "Google News Fed / Barron's",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZHV2ZnBLV2NpaExLUkJnaEFGUUpNNnQzdmhRZzNTY3F1SXp4S015ZkxRSWlvVVhZelJSZjNSV2RGbVJKMUZhV0VJRlZVb2Q1V0hrZGg0SHBobTJNYWotM1dzeDFKZ2QzSElsemdHRVV4aFFVV2tBRXhWT2h2ZUxfQUNGRWprdw?oc=5",
       "title_original": "Trump Wants Lower Interest Rates. Wall Street Is Debating How High They’ll Go.",
       "published_at": "2026-12-28T22:21+01:00",
       "time_pl": "28.12 22:21",
-      "title_pl": "Trump chce niższych stóp procentowych, a Wall Street debatuje nad ścieżką Fed",
-      "summary_pl": "Polityczna presjna na obniżki stóp podsyca dyskusję o przyszłej polityce monetarnej.",
+      "title_pl": "Trump chce niższych stóp, a Wall Street debatuje nad ich poziomem",
+      "summary_pl": "Polityczna presja na stopy procentowe zwiększa niepewność inwestorów co do ścieżki Fed.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -367,7 +367,7 @@
     }
   ],
   "analysis": {
-    "text_pl": "Na wykresie QQQ widoczna jest konsolidacja przy wsparciu wskaźników technicznych EMA20 powyżej EMA50 oraz RSI na poziomie 54. Rynkiem targają obecnie obawy związane z amerykańskim atakiem na Kubę oraz groźbą nowych restrykcji eksportowych na chipy do Chin.",
+    "text_pl": "QQQ porusza się w konsolidacji przy wskaźnikach technicznych wskazujących na przewagę średnich kroczących EMA20 nad EMA50 oraz RSI na poziomie 48. Rynkiem w ostatnich godzinach rządzą obawy związane z amerykańskim atakiem na Kubę oraz nowe restrykcje eksportowe na chipy.",
     "source": "gemini"
   },
   "meta": {
@@ -388,7 +388,7 @@
       "Yahoo Finance NVDA: 17",
       "Yahoo Finance AAPL: 18",
       "Yahoo Finance MSFT: 19",
-      "Google News Nasdaq: 100",
+      "Google News Nasdaq: BLAD HTTPError",
       "Google News Fed: 100",
       "Google News Big Tech: 100",
       "Google News Geopolitics: 100",
@@ -397,9 +397,9 @@
     "push_sent": [],
     "generator": "us100-market-radar backend",
     "ai_state": {
-      "last_attempt_at": "2026-12-29T09:05:55+00:00",
+      "last_attempt_at": "2026-12-29T09:11:08+00:00",
       "last_ok": true,
-      "last_success_at": "2026-12-29T09:05:55+00:00"
+      "last_success_at": "2026-12-29T09:11:08+00:00"
     }
   }
 }
