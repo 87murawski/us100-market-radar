@@ -1,15 +1,15 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T18:36:00+01:00",
-  "updated_label": "Historia zaktualizowana: 29.12.2026 18:36 (czas PL)",
+  "updated_at": "2026-12-29T18:46:14+01:00",
+  "updated_label": "Historia zaktualizowana: 29.12.2026 18:46 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-29T17:36:00+00:00",
+  "last_headline_ai_at": "2026-12-29T17:46:14+00:00",
   "items": [
     {
       "id": "3bfd6e1c580eb409",
-      "title_pl": "Apple chce chipów CXMT, a Pentagon właśnie usunął je z amerykańskiej listy chińskich firm powiązanych z wojskiem",
+      "title_pl": "Apple chce chipów CXMT, a Pentagon usunął firmę z amerykańskiej listy chińskich firm powiązanych z wojskiem",
       "title_original": "Apple Wants CXMT Chips, and The Pentagon Just Took It Off the China Military List",
-      "summary_pl": "Wiadomość rynkowa (Yahoo Finance AAPL) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "summary_pl": "Zmiana restrykcji otwiera drogę gigantom z Cupertino do tańszych komponentów pamięci.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -18,7 +18,7 @@
       "datetime_pl": "29.12.2026 18:13",
       "source": "Google News Big Tech / 24/7 Wall St.",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRllCbXAwYmh6SUJ2enpsSUdQSDVQTGVYbEF1SldWRWRLTWQwX0RpWGp5WGhPWEY3c0FQT01OSWtRd09jZ3Zoc1I0ZVUzRVppZmxreGExREl6SmN3cUY3TDhIVS1fSWNVMVJ1cmFyclpNR1NsUzFzeGNDLVVQRmREanpkYW02VGhlSmo4djJzVVRqdE9nX0NVSGxtd2xjQjltUFlqS1pMakVDOHhWR1VFdE14bkR0U21kSUpFdkR0Y2ExZw?oc=5",
-      "ai": "fallback"
+      "ai": "gemini"
     },
     {
       "id": "76cb3271fc9cf5a8",
@@ -112,9 +112,9 @@
     },
     {
       "id": "ea63ef9a88bf127e",
-      "title_pl": "Wall Street notuje wahania, amerykańskie obligacje spadają w oczekiwaniu na protokół Fed",
+      "title_pl": "Wall Street waha się, amerykańskie obligacje spadają przed publikacją protokołu Fed",
       "title_original": "Wall Street churns, US bonds fall as Fed minutes awaited",
-      "summary_pl": "Niepewność przed publikacją zapisu z obrad Fed ogranicza apetyt na ryzyko.",
+      "summary_pl": "Oczekiwanie na zapisy z posiedzenia Rezerwy Federalnej wzmiankuje niepewność na giełdach.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -203,9 +203,9 @@
     },
     {
       "id": "ea11686d0f025c65",
-      "title_pl": "Pentagon usuwa chińską CXMT z czarnej listy, Micron traci",
+      "title_pl": "Pentagon usuwa chińskie CXMT z czarnej listy, Micron spada",
       "title_original": "Plot Twist: Trump’s Pentagon Drops China’s CXMT From Its Blacklist. Micron Falls, but CXMT’s HBM Trails by a Generation",
-      "summary_pl": "Zmiana restrykcji ułatwia spółce Apple zakup tańszych pamięci.",
+      "summary_pl": "Decyzja ułatwia Apple zakup pamięci z Chin, co wpływa na układy sił w sektorze półprzewodników.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -218,9 +218,9 @@
     },
     {
       "id": "74ebbaa5e2f5bdd0",
-      "title_pl": "Cathie Wood inwestuje 9 milionów dolarów w spółkę techniczną podczas spadków Nvidii",
+      "title_pl": "Cathie Wood stawia 9 milionów dolarów na spółkę techniczną przy spadkach Nvidias",
       "title_original": "Cathie Wood Bets $9 Million on Tech Stock as Nvidia Slumps",
-      "summary_pl": "Selektywne zakupy znanych funduszy ograniczają skalę spadków w segmencie innowacyjnych technologicznie spółek.",
+      "summary_pl": "Znana inwestor wykorzystuje korektę lidera sztucznej inteligencji do zakupów w sektorze.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -310,9 +310,9 @@
     },
     {
       "id": "fd5ad7bc9eca8a29",
-      "title_pl": "Kontrakty na Wall Street niżej w obliczu rosnących rentowności obligacji",
+      "title_pl": "Kontrakty terminowe na Wall Street lekko niżej w obliczu wyższych rentowności obligacji",
       "title_original": "Wall Street Futures Lean Lower Amid Higher Bond Yields",
-      "summary_pl": "Wyższe rentowności długu wywierają bezpośrednią presję spadkową na indeks US100.",
+      "summary_pl": "Rosnące rentowności długu wywierają presję na atrakcyjność akcji technologicznych o wysokiej beta.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -325,9 +325,9 @@
     },
     {
       "id": "64055f43437f4270",
-      "title_pl": "Akcje Nvidii mocno w dół w obliczu skandalu wokół Jensena Huanga i dochodzeń federalnych",
+      "title_pl": "Akcje Nvidii mocno w dół w obliczu skandalu z Jensenem Huangiem i dochodzeń federalnych",
       "title_original": "Nvidia shares slide sharply as Jensen Huang scandal and federal probes rattle investors",
-      "summary_pl": "Problemy głównego producenta chipów AI negatywnie wpływają na nastroje w sektorze technologicznym.",
+      "summary_pl": "Problemy prawne wokół szefa Nvidii negatywnie ciążą wycenie kluczowego giganta technologicznego.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -341,9 +341,9 @@
     },
     {
       "id": "ab43cde65dd4dc9e",
-      "title_pl": "Szok energetyczny podbił inflację, a Fed podniósł stopy dwukrotnie",
+      "title_pl": "Gospodarka USA w 2026: Szok energetyczny podbił inflację, a Fed podniósł stopy dwukrotnie",
       "title_original": "US Economy in 2026: Energy Shock Lifted Inflation and the Fed Raised Rates Twice",
-      "summary_pl": "Wyższe stopy procentowe i presja inflacyjna stanowią fundamentalne obciążenie dla wycen US100.",
+      "summary_pl": "Wyższa inflacja i zacieśnianie polityki przez Fed stanowią fundamentalne obciążenie dla wycen.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -1750,15 +1750,15 @@
     {
       "date": "2026-12-29",
       "date_pl": "wtorek, 29.12.2026",
-      "headline_pl": "Wall Street spada przez obawy wokół chipów, restrykcje wobec Nvidii oraz rosnące rentowności obligacji",
+      "headline_pl": "Wall Street spada przez obawy o AI, ograniczenia na chipy w Chinach i rosnące rentowności obligacji",
       "headline_source": "gemini",
-      "items_sig": "52fe91e7904e",
+      "items_sig": "2422ebcdc232",
       "items": [
         {
           "id": "3bfd6e1c580eb409",
-          "title_pl": "Apple chce chipów CXMT, a Pentagon właśnie usunął je z amerykańskiej listy chińskich firm powiązanych z wojskiem",
+          "title_pl": "Apple chce chipów CXMT, a Pentagon usunął firmę z amerykańskiej listy chińskich firm powiązanych z wojskiem",
           "title_original": "Apple Wants CXMT Chips, and The Pentagon Just Took It Off the China Military List",
-          "summary_pl": "Wiadomość rynkowa (Yahoo Finance AAPL) dotycząca spółek lub nastrojów na giełdzie USA.",
+          "summary_pl": "Zmiana restrykcji otwiera drogę gigantom z Cupertino do tańszych komponentów pamięci.",
           "category": "RYNEK",
           "impact": 3,
           "direction": "NEUTRALNY",
@@ -1767,7 +1767,7 @@
           "datetime_pl": "29.12.2026 18:13",
           "source": "Google News Big Tech / 24/7 Wall St.",
           "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRllCbXAwYmh6SUJ2enpsSUdQSDVQTGVYbEF1SldWRWRLTWQwX0RpWGp5WGhPWEY3c0FQT01OSWtRd09jZ3Zoc1I0ZVUzRVppZmxreGExREl6SmN3cUY3TDhIVS1fSWNVMVJ1cmFyclpNR1NsUzFzeGNDLVVQRmREanpkYW02VGhlSmo4djJzVVRqdE9nX0NVSGxtd2xjQjltUFlqS1pMakVDOHhWR1VFdE14bkR0U21kSUpFdkR0Y2ExZw?oc=5",
-          "ai": "fallback"
+          "ai": "gemini"
         },
         {
           "id": "76cb3271fc9cf5a8",
@@ -1861,9 +1861,9 @@
         },
         {
           "id": "ea63ef9a88bf127e",
-          "title_pl": "Wall Street notuje wahania, amerykańskie obligacje spadają w oczekiwaniu na protokół Fed",
+          "title_pl": "Wall Street waha się, amerykańskie obligacje spadają przed publikacją protokołu Fed",
           "title_original": "Wall Street churns, US bonds fall as Fed minutes awaited",
-          "summary_pl": "Niepewność przed publikacją zapisu z obrad Fed ogranicza apetyt na ryzyko.",
+          "summary_pl": "Oczekiwanie na zapisy z posiedzenia Rezerwy Federalnej wzmiankuje niepewność na giełdach.",
           "category": "RYNEK",
           "impact": 3,
           "direction": "SPADKOWY",
@@ -1952,9 +1952,9 @@
         },
         {
           "id": "ea11686d0f025c65",
-          "title_pl": "Pentagon usuwa chińską CXMT z czarnej listy, Micron traci",
+          "title_pl": "Pentagon usuwa chińskie CXMT z czarnej listy, Micron spada",
           "title_original": "Plot Twist: Trump’s Pentagon Drops China’s CXMT From Its Blacklist. Micron Falls, but CXMT’s HBM Trails by a Generation",
-          "summary_pl": "Zmiana restrykcji ułatwia spółce Apple zakup tańszych pamięci.",
+          "summary_pl": "Decyzja ułatwia Apple zakup pamięci z Chin, co wpływa na układy sił w sektorze półprzewodników.",
           "category": "MAKRO",
           "impact": 3,
           "direction": "SPADKOWY",
@@ -1967,9 +1967,9 @@
         },
         {
           "id": "74ebbaa5e2f5bdd0",
-          "title_pl": "Cathie Wood inwestuje 9 milionów dolarów w spółkę techniczną podczas spadków Nvidii",
+          "title_pl": "Cathie Wood stawia 9 milionów dolarów na spółkę techniczną przy spadkach Nvidias",
           "title_original": "Cathie Wood Bets $9 Million on Tech Stock as Nvidia Slumps",
-          "summary_pl": "Selektywne zakupy znanych funduszy ograniczają skalę spadków w segmencie innowacyjnych technologicznie spółek.",
+          "summary_pl": "Znana inwestor wykorzystuje korektę lidera sztucznej inteligencji do zakupów w sektorze.",
           "category": "RYNEK",
           "impact": 3,
           "direction": "SPADKOWY",
@@ -2059,9 +2059,9 @@
         },
         {
           "id": "fd5ad7bc9eca8a29",
-          "title_pl": "Kontrakty na Wall Street niżej w obliczu rosnących rentowności obligacji",
+          "title_pl": "Kontrakty terminowe na Wall Street lekko niżej w obliczu wyższych rentowności obligacji",
           "title_original": "Wall Street Futures Lean Lower Amid Higher Bond Yields",
-          "summary_pl": "Wyższe rentowności długu wywierają bezpośrednią presję spadkową na indeks US100.",
+          "summary_pl": "Rosnące rentowności długu wywierają presję na atrakcyjność akcji technologicznych o wysokiej beta.",
           "category": "RYNEK",
           "impact": 3,
           "direction": "SPADKOWY",
@@ -2074,9 +2074,9 @@
         },
         {
           "id": "64055f43437f4270",
-          "title_pl": "Akcje Nvidii mocno w dół w obliczu skandalu wokół Jensena Huanga i dochodzeń federalnych",
+          "title_pl": "Akcje Nvidii mocno w dół w obliczu skandalu z Jensenem Huangiem i dochodzeń federalnych",
           "title_original": "Nvidia shares slide sharply as Jensen Huang scandal and federal probes rattle investors",
-          "summary_pl": "Problemy głównego producenta chipów AI negatywnie wpływają na nastroje w sektorze technologicznym.",
+          "summary_pl": "Problemy prawne wokół szefa Nvidii negatywnie ciążą wycenie kluczowego giganta technologicznego.",
           "category": "RYNEK",
           "impact": 3,
           "direction": "SPADKOWY",
@@ -2090,9 +2090,9 @@
         },
         {
           "id": "ab43cde65dd4dc9e",
-          "title_pl": "Szok energetyczny podbił inflację, a Fed podniósł stopy dwukrotnie",
+          "title_pl": "Gospodarka USA w 2026: Szok energetyczny podbił inflację, a Fed podniósł stopy dwukrotnie",
           "title_original": "US Economy in 2026: Energy Shock Lifted Inflation and the Fed Raised Rates Twice",
-          "summary_pl": "Wyższe stopy procentowe i presja inflacyjna stanowią fundamentalne obciążenie dla wycen US100.",
+          "summary_pl": "Wyższa inflacja i zacieśnianie polityki przez Fed stanowią fundamentalne obciążenie dla wycen.",
           "category": "MAKRO",
           "impact": 3,
           "direction": "NEUTRALNY",
