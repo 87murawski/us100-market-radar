@@ -1,15 +1,15 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T04:56:00+01:00",
-  "updated_label": "Historia zaktualizowana: 29.12.2026 04:56 (czas PL)",
+  "updated_at": "2026-12-29T05:01:40+01:00",
+  "updated_label": "Historia zaktualizowana: 29.12.2026 05:01 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-29T03:56:00+00:00",
+  "last_headline_ai_at": "2026-12-29T04:01:40+00:00",
   "items": [
     {
       "id": "6aa9ee4e931412a7",
-      "title_pl": "Jak zachowują się akcje AI na tle spadków kontraktów terminowych",
+      "title_pl": "Jak radzą sobie spółki AI w obliczu spadków na kontraktach",
       "title_original": "US markets today: How Nvidia, Broadcom, AMD and other AI stocks performed amid fall in Wall Street futures? Explained",
-      "summary_pl": "Sektor sztucznej inteligencji znajduje się pod presją spadkową kontraktów.",
+      "summary_pl": "Sektor sztucznej inteligencji znajduje się pod presją ogólnego pogorszenia nastrojów.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -52,9 +52,9 @@
     },
     {
       "id": "30f7a86365ec2359",
-      "title_pl": "Kontrakty na Nasdaq 100 spadają o 1% z powodu ataków na Kubę i restrykcji na chipy",
+      "title_pl": "Kontrakty na Nasdaq 100 spadają o 1% po atakach na Kubę i obawach o chipy",
       "title_original": "Nasdaq 100 Futures Slide 1% as Cuba Strikes and Looming China Chip Restrictions Rattle Tech Stocks",
-      "summary_pl": "Geopolitika i obawy o restrykcje eksportowe wywierają silną presję spadkową na technologiczny indeks.",
+      "summary_pl": "Geopolityczne napięcia i ograniczenia eksportu chipów wywierają silną presję spadkową na indeks.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "SPADKOWY",
@@ -82,9 +82,9 @@
     },
     {
       "id": "3ccffc53c25ab2c5",
-      "title_pl": "Dow spada 57, Nasdaq spada 97, S&P 500 traci 12",
+      "title_pl": "Notowania indeksów: Nasdaq traci 97 punktów",
       "title_original": "Dow Drops 57, Nasdaq Slides 97, S&P 500 Loses 12",
-      "summary_pl": "Wiadomość rynkowa (Google News Nasdaq / TV News Check) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "summary_pl": "Korekta na technologicznych spółkach sprowadziła Nasdaq na niższe poziomy.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -93,13 +93,13 @@
       "datetime_pl": "28.12.2026 22:34",
       "source": "Google News Nasdaq / TV News Check",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdzVzWV9DQWw5NkRvWENab3YyWXd4OHdyRERZb2dkQkNGUmg5c3JjMWNGSF9UeFpnZWRVRWpiMUtVaE1hTE43bFVoZElDRVlrNmFnemtKWVpuS21DMkUxcFJWdWVsXzhlcjFKVFdNRHRGRWk1bmFpQzFTSzNQLWx1blBZR2xWRW5LeksyZEdBZXQ?oc=5",
-      "ai": "fallback"
+      "ai": "gemini"
     },
     {
       "id": "fb0e3f5b62e6cf86",
-      "title_pl": "Trump chce niższych stóp procentowych, a Wall Street debatuje nad ich poziomem",
+      "title_pl": "Trump chce niższych stóp procentowych, Wall Street debatuje nad ścieżką Fed",
       "title_original": "Trump Wants Lower Interest Rates. Wall Street Is Debating How High They’ll Go.",
-      "summary_pl": "Dyskusja o przyszłej ścieżce stóp Fed wpływa na wycenę akcji wzrostowych w US100.",
+      "summary_pl": "Dyskusja o przyszłej polityce monetarnej wpływa na długoterminowe wyceny akcji.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -1183,15 +1183,15 @@
     {
       "date": "2026-12-29",
       "date_pl": "wtorek, 29.12.2026",
-      "headline_pl": "Spadki kontraktów na Nasdaq 100 przez obawy o restrykcje na chipy i sytuację geopolityczną",
+      "headline_pl": "Kontrakty na Nasdaq 100 spadają pod wpływem napięć geopolitycznych i obaw o chipy",
       "headline_source": "gemini",
-      "items_sig": "2237e3b7dd7f",
+      "items_sig": "fa35a6e97470",
       "items": [
         {
           "id": "6aa9ee4e931412a7",
-          "title_pl": "Jak zachowują się akcje AI na tle spadków kontraktów terminowych",
+          "title_pl": "Jak radzą sobie spółki AI w obliczu spadków na kontraktach",
           "title_original": "US markets today: How Nvidia, Broadcom, AMD and other AI stocks performed amid fall in Wall Street futures? Explained",
-          "summary_pl": "Sektor sztucznej inteligencji znajduje się pod presją spadkową kontraktów.",
+          "summary_pl": "Sektor sztucznej inteligencji znajduje się pod presją ogólnego pogorszenia nastrojów.",
           "category": "RYNEK",
           "impact": 3,
           "direction": "SPADKOWY",
@@ -1234,9 +1234,9 @@
         },
         {
           "id": "30f7a86365ec2359",
-          "title_pl": "Kontrakty na Nasdaq 100 spadają o 1% z powodu ataków na Kubę i restrykcji na chipy",
+          "title_pl": "Kontrakty na Nasdaq 100 spadają o 1% po atakach na Kubę i obawach o chipy",
           "title_original": "Nasdaq 100 Futures Slide 1% as Cuba Strikes and Looming China Chip Restrictions Rattle Tech Stocks",
-          "summary_pl": "Geopolitika i obawy o restrykcje eksportowe wywierają silną presję spadkową na technologiczny indeks.",
+          "summary_pl": "Geopolityczne napięcia i ograniczenia eksportu chipów wywierają silną presję spadkową na indeks.",
           "category": "WAŻNE",
           "impact": 4,
           "direction": "SPADKOWY",
@@ -1267,15 +1267,15 @@
     {
       "date": "2026-12-28",
       "date_pl": "poniedziałek, 28.12.2026",
-      "headline_pl": "Kontrakty na Nasdaq 100 tracą po amerykańskich atakatach na Kubę i nowych przepisach dotyczących chipów AI",
+      "headline_pl": "Spadki na rynkach i akcjach technologicznych po interwencji USA na Kubie i ustawie o chipach",
       "headline_source": "gemini",
-      "items_sig": "1c715ee0f4b3",
+      "items_sig": "440cb404ffcd",
       "items": [
         {
           "id": "3ccffc53c25ab2c5",
-          "title_pl": "Dow spada 57, Nasdaq spada 97, S&P 500 traci 12",
+          "title_pl": "Notowania indeksów: Nasdaq traci 97 punktów",
           "title_original": "Dow Drops 57, Nasdaq Slides 97, S&P 500 Loses 12",
-          "summary_pl": "Wiadomość rynkowa (Google News Nasdaq / TV News Check) dotycząca spółek lub nastrojów na giełdzie USA.",
+          "summary_pl": "Korekta na technologicznych spółkach sprowadziła Nasdaq na niższe poziomy.",
           "category": "RYNEK",
           "impact": 3,
           "direction": "SPADKOWY",
@@ -1284,13 +1284,13 @@
           "datetime_pl": "28.12.2026 22:34",
           "source": "Google News Nasdaq / TV News Check",
           "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdzVzWV9DQWw5NkRvWENab3YyWXd4OHdyRERZb2dkQkNGUmg5c3JjMWNGSF9UeFpnZWRVRWpiMUtVaE1hTE43bFVoZElDRVlrNmFnemtKWVpuS21DMkUxcFJWdWVsXzhlcjFKVFdNRHRGRWk1bmFpQzFTSzNQLWx1blBZR2xWRW5LeksyZEdBZXQ?oc=5",
-          "ai": "fallback"
+          "ai": "gemini"
         },
         {
           "id": "fb0e3f5b62e6cf86",
-          "title_pl": "Trump chce niższych stóp procentowych, a Wall Street debatuje nad ich poziomem",
+          "title_pl": "Trump chce niższych stóp procentowych, Wall Street debatuje nad ścieżką Fed",
           "title_original": "Trump Wants Lower Interest Rates. Wall Street Is Debating How High They’ll Go.",
-          "summary_pl": "Dyskusja o przyszłej ścieżce stóp Fed wpływa na wycenę akcji wzrostowych w US100.",
+          "summary_pl": "Dyskusja o przyszłej polityce monetarnej wpływa na długoterminowe wyceny akcji.",
           "category": "MAKRO",
           "impact": 3,
           "direction": "SPADKOWY",
