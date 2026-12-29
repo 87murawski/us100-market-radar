@@ -1474,10 +1474,13 @@ def build_prompt(candidates: list, trend: dict, market: dict) -> str:
     trend_block = json.dumps({
         "tendencja_15m": trend["status"], "opis": trend.get("detail"), "rsi14": trend.get("rsi14"),
         "ema20": trend.get("ema20"), "ema50": trend.get("ema50"), "atr14": trend.get("atr14"),
-        "cena_NQF": market["price"], "zmiana_dzienna_pct": round(market["change_pct"], 2),
+        "zrodlo_tendencji": trend.get("source") or "NQ=F",
+        "zrodlo_ceny": market.get("symbol") or "NQ=F",
+        "cena": market["price"], "zmiana_dzienna_pct": round(market["change_pct"], 2),
         "rynek_otwarty": market["market_open"],
     }, ensure_ascii=False)
     return f"""Jesteś analitykiem rynku Nasdaq 100 (US100). Piszesz po polsku, naturalnie i zwięźle.
+Tłumacz dokładnie: zachowaj, który kraj lub instytucja podjęła decyzję, i nie dodawaj podstaw porównania (r/r, m/m), których nie ma w oryginale. Rosnąca inflacja i rosnące prawdopodobieństwo podwyżki stóp są zwykle niekorzystne dla US100.
 Poniżej lista nagłówków (JSON per linia). Wybierz maksymalnie {MAX_NEWS} najważniejszych dla indeksu US100 / Nasdaq 100
 (pomijaj tematy niezwiązane z rynkiem, np. lifestyle, sport). Nie powtarzaj tej samej informacji z różnych źródeł.
 Priorytet mają wydarzenia, które realnie ruszają US100 dzisiaj: geopolityka i działania wojenne (np. ataki, uderzenia, sankcje),
@@ -1494,7 +1497,7 @@ Dla każdej wybranej pozycji zwróć:
 - impact: liczba całkowita 1-5, jak mocno news może ruszyć US100 (5 = bardzo mocno, np. decyzja Fed, CPI; 1 = marginalnie)
 - direction: "WZROSTOWY", "SPADKOWY" albo "NEUTRALNY" - prawdopodobny kierunek wpływu na US100
 
-Dodatkowo napisz "analysis_pl": dokładnie 2 zwięzłe zdania po polsku łączące techniczną tendencję (źródło podane w danych: ^NDX albo QQQ, interwał 15m, EMA20/50, RSI) z najważniejszymi newsami. Nie nazywaj źródła NQ=F, chyba że w danych źródłem tendencji jest NQ=F.
+Dodatkowo napisz "analysis_pl": dokładnie 2 zwięzłe zdania po polsku łączące techniczną tendencję (źródło podane w danych: pole zrodlo_tendencji (^NDX, QQQ albo NQ=F), interwał 15m, EMA20/50, RSI) z najważniejszymi newsami. W pierwszym zdaniu analizy nazwij wyłącznie instrument z pola zrodlo_tendencji.
 Drugie zdanie analizy ma wymieniać 1-2 najważniejsze aktualne czynniki rynkowe z ostatnich godzin (np. atak, cła, Fed, dane makro), a nie artykuły poradnikowe.
 Nie podawaj rekomendacji kupna/sprzedaży. Jeśli rynek jest zamknięty, możesz to zaznaczyć.
 
@@ -1568,6 +1571,31 @@ def fallback_analysis(trend: dict, market: dict, news: list) -> str:
 # ----------------------------------------------------------------------------
 # 6. ntfy push
 # ----------------------------------------------------------------------------
+
+def align_analysis_source(analysis: dict, trend: dict, market: dict, news: list) -> dict:
+    text = analysis.get("text_pl") if isinstance(analysis, dict) else None
+    if not isinstance(text, str) or not text.strip():
+        return analysis
+    src = trend.get("source")
+    if src not in ("^NDX", "QQQ", "NQ=F"):
+        return analysis
+    parts = re.split(r"(?<=[.!?])\s+(?=[A-ZĄĆĘŁŃÓŚŹŻ])", text.strip(), maxsplit=1)
+    first = parts[0]
+    named = set()
+    if re.search(r"\^NDX|\bNDX\b|indeks\w* Nasdaq(?: 100)?(?!\s*\()", first, re.I) or re.search(r"indeks\w* Nasdaq(?: 100)?\s*\(\^NDX\)", first, re.I):
+        named.add("^NDX")
+    if re.search(r"\bQQQ\b", first, re.I):
+        named.add("QQQ")
+    if re.search(r"NQ=F", first, re.I):
+        named.add("NQ=F")
+    if named and named != {src}:
+        base = fallback_analysis(trend, market, [])
+        technical = re.split(r"(?<=[.!?])\s+(?=[A-ZĄĆĘŁŃÓŚŹŻ])", base, maxsplit=1)[0]
+        out = dict(analysis)
+        out["text_pl"] = technical + (" " + parts[1] if len(parts) > 1 else "")
+        return out
+    return analysis
+
 
 def send_ntfy(topic: str, item: dict) -> bool:
     server = (os.environ.get("NTFY_SERVER") or "https://ntfy.sh").rstrip("/")
@@ -2091,6 +2119,9 @@ def main() -> int:
         repl = "indeks Nasdaq 100 (^NDX)" if src_now == "^NDX" else "fundusz QQQ"
         analysis = dict(analysis)
         analysis["text_pl"] = analysis["text_pl"].replace("kontraktów NQ=F", repl).replace("kontraktu NQ=F", repl).replace("kontrakt NQ=F", repl).replace("NQ=F", repl)
+
+    # Jeśli analiza (także zapisana wcześniej) wskazuje inne źródło trendu, zastąp techniczne zdanie.
+    analysis = align_analysis_source(analysis, trend, market, news_out)
 
     # --- push ntfy ---
     topic = (os.environ.get("NTFY_TOPIC") or "").strip()

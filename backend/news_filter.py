@@ -111,7 +111,7 @@ US_MARK = _rx(r"(^|\b)(us|u\.s\.|united states|american)\b|\bfed\b|federal reser
 FOREIGN_ECON = _rx(
     r"(\buk\b|u\.k\.|britain|british|euro ?zone|euro area|\beu\b|german|germany|france|french|ital(y|ian)|spain|spanish|"
     r"japan|japanese|canada|canadian|australia|australian|china|chinese|swiss|switzerland|\bsnb\b|\brbnz\b|\brba\b|\bboc\b|"
-    r"\bboe\b|\becb\b|\bboj\b|pboc|new zealand|sweden|norway|korea|india|brazil|mexico|turkey)")
+    r"\bboe\b|\becb\b|\bboj\b|pboc|new zealand|sweden|norway|korea|india|brazil|mexico|turkey|russia|russian)")
 MAJOR_US_PRINT = _rx(
     r"(\bcpi\b|consumer price|\bpce\b|payrolls?|nonfarm|non-farm|\bnfp\b|unemployment rate|jobless claims|initial claims|"
     r"\bgdp\b|retail sales|\bism\b|\bpmi\b|consumer confidence|consumer sentiment|jolts|durable goods|ppi\b|producer price|"
@@ -249,6 +249,11 @@ def classify(title: str, desc: str = "") -> dict:
 
     if FJ_PRODUCT.search(t):
         return drop("wykres/aukcja/produkt bez wpływu na US100")
+    if re.search(r"\?\s*explained\b|[:\-–]\s*explained\b|\bexplained\s*$", t):
+        return drop("artykuł wyjaśniający")
+    # portfelowe sprzedaże jednego inwestora, obejmujące wiele różnych spółek
+    if re.search(r"\b(disposed (of )?shares in|sold (its )?stakes in)\b", t) and t.count(",") >= 4:
+        return drop("zmiana portfela pojedynczego inwestora")
     us_mark = bool(US_MARK.search(t))
     if FOREIGN_ECON.search(t) and not us_mark and (data_print or MACRO.search(t) or re.search(r"interest rate|rate (cut|hike)|inflation|retail sales|\bgdp\b|\bcpi\b|\bpmi\b", t)):
         return drop("drobne dane makro spoza USA")
@@ -380,6 +385,7 @@ def classify(title: str, desc: str = "") -> dict:
         direction = "WZROSTOWY"
     if presser and not deesc and not down and not up:
         direction = "NEUTRALNY"
+    direction = apply_macro_pressure(t, direction)
     res.update({"keep": True, "impact": min(impact, 5), "direction": direction, "topic": topic, "reason": "ok"})
     return res
 
@@ -447,6 +453,7 @@ def fix_market_translation(original: str, polish: str) -> str:
 
 # --- grupowanie tej samej sprawy (poza podobieństwem słów) -----------------------
 _STORIES = [
+    ("us-military-list-removal", _rx(r"remov\w*.{0,100}(?:military (?:companies |company )?(?:blacklist|list)|list of .{0,30}military)")),
     ("megaspeed", _rx(r"megaspeed|singapore (charges|prosecutors)|chip scandal")),
     ("cuba-press", _rx(r"(press conference|news conference|news briefing|press briefing).*(\bcuba|havana)|(\bcuba|havana).*(press conference|news conference|news briefing|press briefing)")),
     ("cuba-diplomacy", _rx(r"(severs? diplomatic|cuts? diplomatic ties|diplomatic ties|orders us diplomats)")),
@@ -556,3 +563,88 @@ def correct_market_direction(title: str, direction: str) -> str:
         if FALLING_111.search(seg) and not RISING_111.search(seg):
             return "SPADKOWY"
     return direction
+
+
+# --- 29.12: kierunek wpływu danych o inflacji i stopach na US100 -----------------
+_MACRO_RISE = r"(?:rise|rises|rising|rose|climb\w*|jump\w*|surg\w*|soar\w*|accelerat\w*|increas\w*|higher|hotter)"
+_BROAD_INDEX_MOVE = _rx(
+    r"\b(?:nasdaq(?: 100| futures)?|s&p(?: 500)?(?: futures)?|dow(?: jones)?|wall street|"
+    r"(?:us |u\.s\. )?(?:stock futures|stocks|equities|markets)|stock futures|futures)"
+    r"\b.{0,25}\b(?:rise|rises|rose|gain\w*|jump\w*|rall\w*|rebound\w*|higher|climb\w*|surg\w*|soar\w*|"
+    r"fall\w*|fell|drop\w*|slip\w*|dip\w*|slid\w*|sink\w*|sank|plung\w*|tumbl\w*|declin\w*|lower|los\w*)"
+)
+
+
+def macro_pressure_direction(title: str) -> str:
+    t = (title or "").lower().replace("’", "'")
+    # Mieszane lub łagodniejsze od oczekiwań informacje: zachowaj dotychczasową ocenę.
+    if re.search(r"rate cuts?|cuts? (?:interest )?rates|less than expected|lower than expected|softer than expected", t):
+        return ""
+    foreign = bool(FOREIGN_CB.search(t) or FOREIGN_ECON.search(t)) and not re.search(r"\bfed\b|\bfomc\b|\bus\b|u\.s\.|united states", t)
+    if foreign:
+        return ""
+    hike = r"(?:rate[- ]hikes?|hikes? (?:in )?(?:interest )?rates|interest[- ]rate increases?)"
+    rising_hike = bool(
+        re.search(hike + r".{0,35}\b" + _MACRO_RISE + r"\b", t)
+        or re.search(r"\b(?:odds|chance\w*|bets?|expectations?|probability)\b.{0,35}\b" + hike, t)
+           and re.search(r"\b" + _MACRO_RISE + r"\b", t)
+    )
+    reduced_hike = bool(re.search(
+        hike + r".{0,30}\b(?:fall\w*|fell|drop\w*|declin\w*|eas\w*|reced\w*|fad\w*|wan\w*|diminish\w*|lower|unlikely)\b", t
+    )) or bool(re.search(r"\b(?:fewer|no|unlikely|rules out|avoids?)\b.{0,20}" + hike, t))
+    inflation = bool(re.search(r"\b(?:inflation|cpi|pce|consumer prices|producer prices)\b", t))
+    hot = inflation and bool(
+        re.search(r"\b(?:inflation|cpi|pce|prices)\b(?:\s+(?:measure|gauge|data|reading|rate|shows?|show|report)){0,3}.{0,20}?\b" + _MACRO_RISE + r"\b", t)
+        or re.search(r"\b(?:hotter|rising|higher|accelerating|soaring)\s+(?:than expected\s+)?(?:us\s+)?(?:inflation|cpi|pce)\b", t)
+    )
+    cool = bool(re.search(r"\b(?:inflation|cpi|pce|prices)\b.{0,25}\b(?:cool\w*|eas\w*|fell|fall\w*|drop\w*|slow\w*|declin\w*|below)\b", t))
+    if (rising_hike and not reduced_hike) or (hot and not cool):
+        return "SPADKOWY"
+    return ""
+
+
+def apply_macro_pressure(title: str, direction: str) -> str:
+    pressure = macro_pressure_direction(title)
+    if pressure:
+        m = _BROAD_INDEX_MOVE.search((title or "").lower())
+        if m:
+            # faktyczny ruch szerokiego rynku USA ma pierwszeństwo
+            if re.search(r"\b(?:fall\w*|fell|drop\w*|slip\w*|dip\w*|slid\w*|sink\w*|sank|plung\w*|tumbl\w*|declin\w*|lower|los\w*)\b", m.group(0)):
+                return "SPADKOWY"
+            return "WZROSTOWY"
+        return pressure
+    return direction
+
+
+_correct_market_direction_111 = correct_market_direction
+
+
+def correct_market_direction(title: str, direction: str) -> str:
+    return apply_macro_pressure(title, _correct_market_direction_111(title, direction))
+
+
+_fix_market_translation_111 = fix_market_translation
+
+
+def fix_market_translation(original: str, polish: str) -> str:
+    s = _fix_market_translation_111(original, polish)
+    if not s:
+        return s
+    o = (original or "").lower().replace("’", "'")
+    if re.search(r"\b(?:u\.?s\.?|united states|pentagon|american|washington)\b", o) and re.search(r"chin(?:a|a's|ese)", o) and re.search(r"military (?:company |companies )?(?:blacklist|list)", o):
+        # To amerykańska lista chińskich firm, a nie lista prowadzona przez Chiny.
+        forms = [
+            (r"chińskiej czarnej listy (?:wojskowej|militarnej)", "amerykańskiej listy chińskich firm powiązanych z wojskiem"),
+            (r"chińską czarną listę (?:wojskową|militarną)", "amerykańską listę chińskich firm powiązanych z wojskiem"),
+            (r"chińska czarna lista (?:wojskowa|militarna)", "amerykańska lista chińskich firm powiązanych z wojskiem"),
+            (r"chińskiej liście (?:wojskowej|militarnej)", "amerykańskiej liście chińskich firm powiązanych z wojskiem"),
+            (r"chińskiej listy (?:wojskowej|militarnej)", "amerykańskiej listy chińskich firm powiązanych z wojskiem"),
+            (r"chińską listę (?:wojskową|militarną)", "amerykańską listę chińskich firm powiązanych z wojskiem"),
+        ]
+        for pat, repl in forms:
+            def sub(m, repl=repl):
+                return repl[0].upper() + repl[1:] if m.group(0)[0].isupper() else repl
+            s = re.sub(r"\b" + pat, sub, s, flags=re.I)
+    if re.search(r"\blast month\b", o) and not re.search(r"year|annual|y/y|yoy|12[- ]month", o):
+        s = re.sub(r"(\d+(?:[.,]\d+)?\s?%)\s+(?:r/r|rok do roku)\b", r"\1 w ostatnim miesiącu", s, flags=re.I)
+    return s
