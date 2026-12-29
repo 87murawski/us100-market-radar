@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T21:25:31+01:00",
-  "updated_label": "Historia zaktualizowana: 29.12.2026 21:25 (czas PL)",
+  "updated_at": "2026-12-29T21:28:03+01:00",
+  "updated_label": "Historia zaktualizowana: 29.12.2026 21:28 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-29T20:25:31+00:00",
+  "last_headline_ai_at": "2026-12-29T20:28:03+00:00",
   "items": [
     {
       "id": "4da795d290eebdf4",
@@ -51,6 +51,21 @@
       "ai": "gemini"
     },
     {
+      "id": "5f7bee0a0b6a2211",
+      "title_pl": "Google i AMD podobno zyskują na popularności na Nvidii, gdy Huang staje w obliczu Fallouta w Waszyngtonie",
+      "title_original": "Google, AMD Reportedly Gain Ground On Nvidia As Huang Faces Washington Fallout",
+      "summary_pl": "Wiadomość rynkowa (Yahoo Finance NVDA) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "category": "RYNEK",
+      "impact": 3,
+      "direction": "NEUTRALNY",
+      "sentiment_pl": "NEUTRALNA",
+      "published_at": "2026-12-29T20:38+01:00",
+      "datetime_pl": "29.12.2026 20:38",
+      "source": "Yahoo Finance NVDA",
+      "url": "https://stocktwits.com/news-articles/markets/equity/google-amd-reportedly-gain-ground-on-nvidia-as-huang-faces-washington-fallout/cNdDcoKRafJ?.tsrc=rss",
+      "ai": "fallback"
+    },
+    {
       "id": "9014ec42fedc1b23",
       "title_pl": "Kontrakty na ropę WTI zamykają się na poziomie 78,93 USD za baryłkę",
       "title_original": "NYMEX WTI crude futures settle at $78.93 a barrel, down 96 cents, 1.20%",
@@ -64,6 +79,21 @@
       "source": "FinancialJuice",
       "url": "https://www.financialjuice.com/News/9910823/NYMEX-WTI-crude-futures-settle-at-7893-a-barrel-down-96-cents-120.aspx?xy=rss",
       "ai": "gemini"
+    },
+    {
+      "id": "6e850498fa3bfcc0",
+      "title_pl": "S&P 500 stracił 200-dniowy okres 229 razy. 22 Doprowadziło do 10% spadku SP:SPX przez AlgoNexta",
+      "title_original": "S&P 500 Lost Its 200-Day 229 Times. 22 Led to a 10% Fall for SP:SPX by AlgoNexta",
+      "summary_pl": "Wiadomość rynkowa (Google News Nasdaq / TradingView) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "category": "RYNEK",
+      "impact": 3,
+      "direction": "SPADKOWY",
+      "sentiment_pl": "NIEKORZYSTNA",
+      "published_at": "2026-12-29T20:23+01:00",
+      "datetime_pl": "29.12.2026 20:23",
+      "source": "Google News Nasdaq / TradingView",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQUotbGl0Q3NIeWp4c3FEaFRRUHNQTVJpVTBTOGNYWGFBYWowRk5CVkdtOHVtQ29qdzY3S241b0lqejY1SW1TaEU3SHdBa0wyWVJoWGRubzBMRzBnQ25mV1l2NHgxcWplMDY0XzVDc0ExU0tuekNKdzJZUEJQV3lEcFJZZ0h2ME9UYXFwd3ZxblVKSTVYTU0weXk3TVBWTFJ2WElIZA?oc=5",
+      "ai": "fallback"
     },
     {
       "id": "ded5e865ecff2d5c",
@@ -81,6 +111,21 @@
       "ai": "gemini"
     },
     {
+      "id": "a144a49043b5950b",
+      "title_pl": "Protokoły FOMC i zapasy ropy wśród kluczowych danych opublikowanych w środę",
+      "title_original": "FOMC minutes and oil inventories among key data due Wednesday",
+      "summary_pl": "Informacja makroekonomiczna (Investing.com Stocks), która może wpłynąć na nastroje na Nasdaq 100.",
+      "category": "MAKRO",
+      "impact": 3,
+      "direction": "NEUTRALNY",
+      "sentiment_pl": "NEUTRALNA",
+      "published_at": "2026-12-29T20:00+01:00",
+      "datetime_pl": "29.12.2026 20:00",
+      "source": "Investing.com Stocks",
+      "url": "https://www.investing.com/news/stock-market-news/fomc-minutes-and-oil-inventories-among-key-data-due-wednesday-93CH-5106393",
+      "ai": "fallback"
+    },
+    {
       "id": "209e5f2463448c5e",
       "title_pl": "SK Hynix traci 4% obok Micron, gdy chiński CXMT zostaje usunięty z czarnej listy Pentagonu pomimo rozpoczęcia produkcji HBM4E przed terminem",
       "title_original": "SK Hynix Slides 4% Alongside Micron as China's CXMT Comes Off a Pentagon Blacklist, Despite Starting HBM4E Production Ahead of Schedule",
@@ -93,6 +138,21 @@
       "datetime_pl": "29.12.2026 19:48",
       "source": "Google News Big Tech / 24/7 Wall St.",
       "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQdzZjRjdWMmRJa0ZUcmFhbGJmVllsX29aUDNhdUtSVG01ZGZfZ2h0UGxLX1BOc2pwcVVKWm1nN3ZUOHhvekN4N2NaMU43ekJPUUo5QXVERmRFRnh1eXlkWW95QkhETHVkUGVSZFQzbXhyX05vM0dwMVVrbGNabFZESXhXUDJNZG50WGs1ZWRLVV9jelNpTmVWMXQxTXBLeUNsa2w5OGlyU3NYMkRTallOLUFPX21aZjJucEw5WFhpeXlzQW1oeVROaFc0ekt5d1Y0b0NqNTl3bXk2OGstTWtTYVJscmFMNXlhdHhPYkZBZEJmQ3NRVGFucXItT0xSRHQ1NmtkVHlRRQ?oc=5",
+      "ai": "fallback"
+    },
+    {
+      "id": "e8710d753502a103",
+      "title_pl": "Spadek indeksu S&P 500 IonQ oznacza 10% wzrost zamiast wyprzedaży",
+      "title_original": "IonQ's S&P 500 demotion lands as a 10% rally instead of a selloff",
+      "summary_pl": "Istotna wiadomość rynkowa (Google News Nasdaq / Quantisnow) – warto obserwować reakcję US100.",
+      "category": "WAŻNE",
+      "impact": 5,
+      "direction": "WZROSTOWY",
+      "sentiment_pl": "KORZYSTNA",
+      "published_at": "2026-12-29T18:43+01:00",
+      "datetime_pl": "29.12.2026 18:43",
+      "source": "Google News Nasdaq / Quantisnow",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbzRvRDE0LXZ0RnZFVkRMMDIyd2x5R21IejhRN0RqS2RHek9nam01dnlITV8zekVVU0hNazhGcGFqVUVjTHAtNEpWOVNPaU1CSjBzUGpMMnYxMUJ6TDlWOVRPVDNpSVBmNEoxaWIzT0lieGRaQTFnMHdXWW5vcjJwdDc5clpuSWF1UWk2bTd1SUhveVdvNzlJcEp3YlpzRDAxeHhFdGI2QVA?oc=5",
       "ai": "fallback"
     },
     {
@@ -1640,9 +1700,9 @@
     {
       "date": "2026-12-29",
       "date_pl": "wtorek, 29.12.2026",
-      "headline_pl": "Wall Street spada pod presją nowych ograniczeń na eksport chipów do Chin i rosnących rentowności obligacji",
+      "headline_pl": "Wall Street spada pod presją nowych ograniczeń eksportu chipów do Chin i rosnących rentowności obligacji",
       "headline_source": "gemini",
-      "items_sig": "d8cdf13da30a",
+      "items_sig": "8b1b3ca60c03",
       "items": [
         {
           "id": "4da795d290eebdf4",
@@ -1690,6 +1750,21 @@
           "ai": "gemini"
         },
         {
+          "id": "5f7bee0a0b6a2211",
+          "title_pl": "Google i AMD podobno zyskują na popularności na Nvidii, gdy Huang staje w obliczu Fallouta w Waszyngtonie",
+          "title_original": "Google, AMD Reportedly Gain Ground On Nvidia As Huang Faces Washington Fallout",
+          "summary_pl": "Wiadomość rynkowa (Yahoo Finance NVDA) dotycząca spółek lub nastrojów na giełdzie USA.",
+          "category": "RYNEK",
+          "impact": 3,
+          "direction": "NEUTRALNY",
+          "sentiment_pl": "NEUTRALNA",
+          "published_at": "2026-12-29T20:38+01:00",
+          "datetime_pl": "29.12.2026 20:38",
+          "source": "Yahoo Finance NVDA",
+          "url": "https://stocktwits.com/news-articles/markets/equity/google-amd-reportedly-gain-ground-on-nvidia-as-huang-faces-washington-fallout/cNdDcoKRafJ?.tsrc=rss",
+          "ai": "fallback"
+        },
+        {
           "id": "9014ec42fedc1b23",
           "title_pl": "Kontrakty na ropę WTI zamykają się na poziomie 78,93 USD za baryłkę",
           "title_original": "NYMEX WTI crude futures settle at $78.93 a barrel, down 96 cents, 1.20%",
@@ -1703,6 +1778,21 @@
           "source": "FinancialJuice",
           "url": "https://www.financialjuice.com/News/9910823/NYMEX-WTI-crude-futures-settle-at-7893-a-barrel-down-96-cents-120.aspx?xy=rss",
           "ai": "gemini"
+        },
+        {
+          "id": "6e850498fa3bfcc0",
+          "title_pl": "S&P 500 stracił 200-dniowy okres 229 razy. 22 Doprowadziło do 10% spadku SP:SPX przez AlgoNexta",
+          "title_original": "S&P 500 Lost Its 200-Day 229 Times. 22 Led to a 10% Fall for SP:SPX by AlgoNexta",
+          "summary_pl": "Wiadomość rynkowa (Google News Nasdaq / TradingView) dotycząca spółek lub nastrojów na giełdzie USA.",
+          "category": "RYNEK",
+          "impact": 3,
+          "direction": "SPADKOWY",
+          "sentiment_pl": "NIEKORZYSTNA",
+          "published_at": "2026-12-29T20:23+01:00",
+          "datetime_pl": "29.12.2026 20:23",
+          "source": "Google News Nasdaq / TradingView",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQUotbGl0Q3NIeWp4c3FEaFRRUHNQTVJpVTBTOGNYWGFBYWowRk5CVkdtOHVtQ29qdzY3S241b0lqejY1SW1TaEU3SHdBa0wyWVJoWGRubzBMRzBnQ25mV1l2NHgxcWplMDY0XzVDc0ExU0tuekNKdzJZUEJQV3lEcFJZZ0h2ME9UYXFwd3ZxblVKSTVYTU0weXk3TVBWTFJ2WElIZA?oc=5",
+          "ai": "fallback"
         },
         {
           "id": "ded5e865ecff2d5c",
@@ -1720,6 +1810,21 @@
           "ai": "gemini"
         },
         {
+          "id": "a144a49043b5950b",
+          "title_pl": "Protokoły FOMC i zapasy ropy wśród kluczowych danych opublikowanych w środę",
+          "title_original": "FOMC minutes and oil inventories among key data due Wednesday",
+          "summary_pl": "Informacja makroekonomiczna (Investing.com Stocks), która może wpłynąć na nastroje na Nasdaq 100.",
+          "category": "MAKRO",
+          "impact": 3,
+          "direction": "NEUTRALNY",
+          "sentiment_pl": "NEUTRALNA",
+          "published_at": "2026-12-29T20:00+01:00",
+          "datetime_pl": "29.12.2026 20:00",
+          "source": "Investing.com Stocks",
+          "url": "https://www.investing.com/news/stock-market-news/fomc-minutes-and-oil-inventories-among-key-data-due-wednesday-93CH-5106393",
+          "ai": "fallback"
+        },
+        {
           "id": "209e5f2463448c5e",
           "title_pl": "SK Hynix traci 4% obok Micron, gdy chiński CXMT zostaje usunięty z czarnej listy Pentagonu pomimo rozpoczęcia produkcji HBM4E przed terminem",
           "title_original": "SK Hynix Slides 4% Alongside Micron as China's CXMT Comes Off a Pentagon Blacklist, Despite Starting HBM4E Production Ahead of Schedule",
@@ -1732,6 +1837,21 @@
           "datetime_pl": "29.12.2026 19:48",
           "source": "Google News Big Tech / 24/7 Wall St.",
           "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQdzZjRjdWMmRJa0ZUcmFhbGJmVllsX29aUDNhdUtSVG01ZGZfZ2h0UGxLX1BOc2pwcVVKWm1nN3ZUOHhvekN4N2NaMU43ekJPUUo5QXVERmRFRnh1eXlkWW95QkhETHVkUGVSZFQzbXhyX05vM0dwMVVrbGNabFZESXhXUDJNZG50WGs1ZWRLVV9jelNpTmVWMXQxTXBLeUNsa2w5OGlyU3NYMkRTallOLUFPX21aZjJucEw5WFhpeXlzQW1oeVROaFc0ekt5d1Y0b0NqNTl3bXk2OGstTWtTYVJscmFMNXlhdHhPYkZBZEJmQ3NRVGFucXItT0xSRHQ1NmtkVHlRRQ?oc=5",
+          "ai": "fallback"
+        },
+        {
+          "id": "e8710d753502a103",
+          "title_pl": "Spadek indeksu S&P 500 IonQ oznacza 10% wzrost zamiast wyprzedaży",
+          "title_original": "IonQ's S&P 500 demotion lands as a 10% rally instead of a selloff",
+          "summary_pl": "Istotna wiadomość rynkowa (Google News Nasdaq / Quantisnow) – warto obserwować reakcję US100.",
+          "category": "WAŻNE",
+          "impact": 5,
+          "direction": "WZROSTOWY",
+          "sentiment_pl": "KORZYSTNA",
+          "published_at": "2026-12-29T18:43+01:00",
+          "datetime_pl": "29.12.2026 18:43",
+          "source": "Google News Nasdaq / Quantisnow",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbzRvRDE0LXZ0RnZFVkRMMDIyd2x5R21IejhRN0RqS2RHek9nam01dnlITV8zekVVU0hNazhGcGFqVUVjTHAtNEpWOVNPaU1CSjBzUGpMMnYxMUJ6TDlWOVRPVDNpSVBmNEoxaWIzT0lieGRaQTFnMHdXWW5vcjJwdDc5clpuSWF1UWk2bTd1SUhveVdvNzlJcEp3YlpzRDAxeHhFdGI2QVA?oc=5",
           "ai": "fallback"
         },
         {
