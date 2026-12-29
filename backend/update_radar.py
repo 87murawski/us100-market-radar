@@ -2193,6 +2193,7 @@ def main() -> int:
                 "generated_at_pl": gen_pl,
                 "generated_at": now.isoformat(timespec="seconds"),
                 "concrete": True,
+                "analysis_version": analysis_concrete.ANALYSIS_VERSION,
                 "facts_sig": analysis_concrete.facts_sig(facts),
                 "refresh_reason": why,
             }

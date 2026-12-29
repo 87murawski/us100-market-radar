@@ -14,6 +14,7 @@ import json
 import re
 from datetime import datetime, timedelta, timezone
 
+ANALYSIS_VERSION = 2
 WARSAW = None
 pl_number = None
 pl_pct = None
@@ -502,6 +503,8 @@ def fallback_concrete(f: dict) -> str:
 def material_change(prev_analysis: dict | None, f: dict, now: datetime) -> tuple[bool, str]:
     if not isinstance(prev_analysis, dict) or not prev_analysis.get("facts_sig") or not prev_analysis.get("concrete"):
         return True, "brak poprzedniej konkretnej analizy"
+    if prev_analysis.get("analysis_version") != ANALYSIS_VERSION:
+        return True, "nowa wersja analizy"
     sig = prev_analysis.get("facts_sig") or {}
     try:
         age = (now - datetime.fromisoformat(prev_analysis.get("generated_at"))).total_seconds() / 60.0

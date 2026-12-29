@@ -118,7 +118,7 @@ class ConcreteAnalysisTests(unittest.TestCase):
     def test_material_change(self):
         f = self.facts()
         self.assertTrue(ac.material_change({}, f, self.now)[0])
-        prev = {"concrete": True, "facts_sig": ac.facts_sig(f), "generated_at": self.now.isoformat()}
+        prev = {"concrete": True, "analysis_version": ac.ANALYSIS_VERSION, "facts_sig": ac.facts_sig(f), "generated_at": self.now.isoformat()}
         self.assertFalse(ac.material_change(prev, f, self.now + timedelta(minutes=5))[0])
         f2 = dict(f, price=f["price"] * 1.002)
         self.assertTrue(ac.material_change(prev, f2, self.now + timedelta(minutes=5))[0])
