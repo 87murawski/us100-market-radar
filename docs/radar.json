@@ -1,21 +1,21 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T03:46:05+01:00",
-  "updated_time_pl": "03:46",
-  "updated_label": "Aktualizacja: 03:46 (czas PL)",
+  "updated_at": "2026-12-29T03:51:03+01:00",
+  "updated_time_pl": "03:51",
+  "updated_label": "Aktualizacja: 03:51 (czas PL)",
   "market": {
     "symbol": "NQ=F",
     "label": "US100 (NQ=F · opóźnienie ok. 10 min · nie XTB)",
-    "price": 28208.25,
-    "price_pl": "28 208,2",
+    "price": 28201.5,
+    "price_pl": "28 201,5",
     "prev_close": 28184.75,
-    "change_pct": 0.083,
-    "change_pl": "+0,08% · vs poprzednie rozliczenie NQ=F",
+    "change_pct": 0.059,
+    "change_pl": "+0,06% · vs poprzednie rozliczenie NQ=F",
     "market_open": true,
     "data_stale": false,
     "status": "OTWARTY",
-    "last_trade_pl": "29.12.2026 03:36",
-    "last_trade_ts": 1798511764,
+    "last_trade_pl": "29.12.2026 03:41",
+    "last_trade_ts": 1798512062,
     "day_high": 28238.5,
     "day_low": 28130.25,
     "data_ok": true,
@@ -27,25 +27,25 @@
   "trend": {
     "status": "WZROSTOWY",
     "basis": "Trend: NQ=F (opóźnienie ok. 10 min) · 15m",
-    "detail": "EMA20 > EMA50 · RSI 57",
-    "ema5": 28190.83,
-    "ema20": 28177.45,
-    "ema50": 28139.28,
-    "rsi14": 57.2,
-    "atr14": 41.34,
-    "ema_gap_atr": 0.923,
-    "ema20_slope_1h": 7.19,
-    "close_15m": 28208.25,
-    "strength": 80,
+    "detail": "EMA20 > EMA50 · RSI 56",
+    "ema5": 28188.58,
+    "ema20": 28176.81,
+    "ema50": 28139.02,
+    "rsi14": 56.1,
+    "atr14": 41.98,
+    "ema_gap_atr": 0.9,
+    "ema20_slope_1h": 6.55,
+    "close_15m": 28201.5,
+    "strength": 79,
     "interval": "15m",
     "source": "NQ=F",
     "move_now": {
       "status": "WZROSTOWY",
       "label": "teraz",
       "basis": "1m · ostatnie 25 min",
-      "bar_ts": 1798511764,
-      "range_high": 28219.0,
-      "range_low": 28143.5
+      "bar_ts": 1798512051,
+      "range_high": 28222.25,
+      "range_low": 28154.5
     }
   },
   "news": [
@@ -56,8 +56,8 @@
       "title_original": "US markets today: USA Rare Earth, MP Materials and other rare earth stocks jump after escalation in US-China trade war",
       "published_at": "2026-12-29T03:31+01:00",
       "time_pl": "03:31",
-      "title_pl": "Akcje spółek surowcowych w górę po eskalacji konfliktu USA-Chiny",
-      "summary_pl": "Napięcia handlowe przekierowują kapitał m.in. w stronę amerykańskich producentów metali ziem rzadkich.",
+      "title_pl": "Akcje metali ziem rzadkich rosną po zaostrzeniu wojny handlowej",
+      "summary_pl": "Konflikt USA-Chiny wspiera alternatywne surowce, podczas gdy szeroki rynek akcji cierpi.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "WZROSTOWY",
@@ -111,13 +111,13 @@
     },
     {
       "id": "fb0e3f5b62e6cf86",
-      "source": "Google News Nasdaq / Barron's",
+      "source": "Google News Fed / Barron's",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZHV2ZnBLV2NpaExLUkJnaEFGUUpNNnQzdmhRZzNTY3F1SXp4S015ZkxRSWlvVVhZelJSZjNSV2RGbVJKMUZhV0VJRlZVb2Q1V0hrZGg0SHBobTJNYWotM1dzeDFKZ2QzSElsemdHRVV4aFFVV2tBRXhWT2h2ZUxfQUNGRWprdw?oc=5",
       "title_original": "Trump Wants Lower Interest Rates. Wall Street Is Debating How High They’ll Go.",
       "published_at": "2026-12-28T22:21+01:00",
       "time_pl": "28.12 22:21",
-      "title_pl": "Trump chce niższych stóp, Wall Street debatuje o przyszłości",
-      "summary_pl": "Dyskusje o ścieżce stóp procentowych wpływają na długoterminowe wyceny technologiczne.",
+      "title_pl": "Trump chce niższych stóp procentowych, a Wall Street debatuje",
+      "summary_pl": "Naciski polityczne na politykę monetarną Fed wywołują niepewność co do przyszłego kosztu pieniądza.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -187,21 +187,6 @@
       "sentiment_pl": "KORZYSTNA"
     },
     {
-      "id": "6c817ced7d62ec97",
-      "source": "FinancialJuice",
-      "url": "https://www.financialjuice.com/News/9909449/Trump-on-Cuba-Phase-one-starts-now-but-its-not-the-end.aspx?xy=rss",
-      "title_original": "Trump on Cuba: Phase one starts now, but it's not the end",
-      "published_at": "2026-12-28T16:35+01:00",
-      "time_pl": "28.12 16:35",
-      "title_pl": "Trump w sprawie Kuby: faza pierwsza się zaczyna, ale to nie koniec",
-      "summary_pl": "Zapowiedź dalszych działań zwiększa niepewność geopolityczną na rynkach finansowych.",
-      "category": "WAŻNE",
-      "impact": 4,
-      "direction": "SPADKOWY",
-      "ai": "gemini",
-      "sentiment_pl": "NIEKORZYSTNA"
-    },
-    {
       "id": "146cce5728b4e484",
       "source": "FinancialJuice",
       "url": "https://www.financialjuice.com/News/9909403/US-General-Caine-At-157-AM-ET-the-US-conducted-strikes.aspx?xy=rss",
@@ -224,13 +209,28 @@
       "title_original": "Trump ends news conference on Cuba",
       "published_at": "2026-12-28T16:40+01:00",
       "time_pl": "28.12 16:40",
-      "title_pl": "Trump zakończył konferencję prasową poświęconą sytuacji w sprawie Kuby",
-      "summary_pl": "Wypowiedzi amerykańskiej administracji na temat działań zbrojnych utrzymują podwyższoną niepewność.",
+      "title_pl": "Trump zakończył konferencję prasową dotyczącą sytuacji w sprawie Kuby",
+      "summary_pl": "Komunikaty administracji USA utrzymują podwyższoną niepewność geopolityczną na rynkach.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "NEUTRALNY",
       "ai": "gemini",
       "sentiment_pl": "NEUTRALNA"
+    },
+    {
+      "id": "6c817ced7d62ec97",
+      "source": "FinancialJuice",
+      "url": "https://www.financialjuice.com/News/9909449/Trump-on-Cuba-Phase-one-starts-now-but-its-not-the-end.aspx?xy=rss",
+      "title_original": "Trump on Cuba: Phase one starts now, but it's not the end",
+      "published_at": "2026-12-28T16:35+01:00",
+      "time_pl": "28.12 16:35",
+      "title_pl": "Trump w sprawie Kuby: Pierwsza faza się zaczyna, ale to nie koniec",
+      "summary_pl": "Zapowiedź dalszych działań wojskowych podtrzymuje napięcia w handlu międzynarodowym.",
+      "category": "WAŻNE",
+      "impact": 4,
+      "direction": "SPADKOWY",
+      "ai": "gemini",
+      "sentiment_pl": "NIEKORZYSTNA"
     },
     {
       "id": "e28bfdfc7f852a6b",
@@ -356,7 +356,7 @@
     }
   ],
   "analysis": {
-    "text_pl": "Wskaźniki na interwale 15-minutowym wskazują na nadrzędną tendencję wzrostową (^NDX utrzymuje się nad liniami EMA20 i EMA50 przy RSI na poziomie 57), mimo że rynek pozostaje zamknięty. Bieżące nastroje są silnie kształtowane przez eskalację napięć geopolitycznych wokół amerykańskiego uderzenia na Kubę oraz nowe restrykcje eksportowe na chipy do Chin.",
+    "text_pl": "Na wykresie ^NDX (15m) widoczna jest tendencja wzrostowa przy układzie EMA20 > EMA50 oraz RSI na poziomie 56, co wskazuje na przewagę kupujących w ujęciu technicznym. Sentiment na rynkach pozostaje jednak pod presją ostatnich doniesień o amerykańskim ataku wojskowym na Kubę oraz nowych restrykcjach handlowych i ograniczeniach eksportu chipów do Chin.",
     "source": "gemini"
   },
   "meta": {
@@ -377,20 +377,18 @@
       "Yahoo Finance NVDA: 20",
       "Yahoo Finance AAPL: 17",
       "Yahoo Finance MSFT: 20",
-      "Google News Nasdaq: 100",
+      "Google News Nasdaq: BLAD HTTPError",
       "Google News Fed: 100",
-      "Google News Big Tech: 100",
+      "Google News Big Tech: BLAD HTTPError",
       "Google News Geopolitics: 100",
       "Federal Reserve: 20"
     ],
-    "push_sent": [
-      "Akcje spółek surowcowych w górę po eskalacji konfliktu USA-Chiny"
-    ],
+    "push_sent": [],
     "generator": "us100-market-radar backend",
     "ai_state": {
-      "last_attempt_at": "2026-12-29T02:46:05+00:00",
+      "last_attempt_at": "2026-12-29T02:51:03+00:00",
       "last_ok": true,
-      "last_success_at": "2026-12-29T02:46:05+00:00"
+      "last_success_at": "2026-12-29T02:51:03+00:00"
     }
   }
 }
