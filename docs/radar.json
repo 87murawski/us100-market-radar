@@ -1,21 +1,21 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T09:31:24+01:00",
-  "updated_time_pl": "09:31",
-  "updated_label": "Aktualizacja: 09:31 (czas PL)",
+  "updated_at": "2026-12-29T09:35:58+01:00",
+  "updated_time_pl": "09:35",
+  "updated_label": "Aktualizacja: 09:35 (czas PL)",
   "market": {
     "symbol": "NQ=F",
     "label": "US100 (NQ=F · opóźnienie ok. 10 min · nie XTB)",
-    "price": 28237.25,
-    "price_pl": "28 237,2",
+    "price": 28242.25,
+    "price_pl": "28 242,2",
     "prev_close": 28184.75,
-    "change_pct": 0.186,
-    "change_pl": "+0,19% · vs poprzednie rozliczenie NQ=F",
+    "change_pct": 0.204,
+    "change_pl": "+0,20% · vs poprzednie rozliczenie NQ=F",
     "market_open": true,
     "data_stale": false,
     "status": "OTWARTY",
-    "last_trade_pl": "29.12.2026 09:21",
-    "last_trade_ts": 1798532480,
+    "last_trade_pl": "29.12.2026 09:25",
+    "last_trade_ts": 1798532755,
     "day_high": 28259.0,
     "day_low": 28130.25,
     "data_ok": true,
@@ -27,25 +27,25 @@
   "trend": {
     "status": "WZROSTOWY",
     "basis": "Trend: NQ=F (opóźnienie ok. 10 min) · 15m",
-    "detail": "EMA20 > EMA50 · RSI 55",
-    "ema5": 28230.4,
-    "ema20": 28222.36,
-    "ema50": 28187.71,
-    "rsi14": 55.3,
-    "atr14": 30.3,
-    "ema_gap_atr": 1.144,
-    "ema20_slope_1h": 2.05,
-    "close_15m": 28237.25,
-    "strength": 84,
+    "detail": "EMA20 > EMA50 · RSI 56",
+    "ema5": 28232.07,
+    "ema20": 28222.84,
+    "ema50": 28187.9,
+    "rsi14": 56.3,
+    "atr14": 30.71,
+    "ema_gap_atr": 1.138,
+    "ema20_slope_1h": 2.53,
+    "close_15m": 28242.25,
+    "strength": 85,
     "interval": "15m",
     "source": "NQ=F",
     "move_now": {
-      "status": "KONSOLIDACJA",
+      "status": "WZROSTOWY",
       "label": "teraz",
       "basis": "1m · ostatnie 25 min",
-      "bar_ts": 1798532480,
-      "range_high": 28239.5,
-      "range_low": 28203.0
+      "bar_ts": 1798532755,
+      "range_high": 28245.25,
+      "range_low": 28209.25
     }
   },
   "news": [
@@ -141,13 +141,13 @@
     },
     {
       "id": "fb0e3f5b62e6cf86",
-      "source": "Google News Fed / Barron's",
+      "source": "Google News Nasdaq / Barron's",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZHV2ZnBLV2NpaExLUkJnaEFGUUpNNnQzdmhRZzNTY3F1SXp4S015ZkxRSWlvVVhZelJSZjNSV2RGbVJKMUZhV0VJRlZVb2Q1V0hrZGg0SHBobTJNYWotM1dzeDFKZ2QzSElsemdHRVV4aFFVV2tBRXhWT2h2ZUxfQUNGRWprdw?oc=5",
       "title_original": "Trump Wants Lower Interest Rates. Wall Street Is Debating How High They’ll Go.",
       "published_at": "2026-12-28T22:21+01:00",
       "time_pl": "28.12 22:21",
-      "title_pl": "Trump chce niższych stóp procentowych, a Wall Street debatuje nad ścieżką Fedu",
-      "summary_pl": "Presja polityczna na stopy procentowe potęguje niepewność co do przyszłej polityki monetarnej.",
+      "title_pl": "Wall Street debatuje nad przyszłością stóp procentowych",
+      "summary_pl": "Rozbieżności wokół polityki Fed i oczekiwań Trumpa budzą niepewność inwestorów.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -352,7 +352,7 @@
     }
   ],
   "analysis": {
-    "text_pl": "Notowania Nasdaq 100 poruszają się w krótkoterminowym trendzie wzrostowym przy EMA20 powyżej EMA50 i RSI na poziomie 55. Rynek pozostaje jednak pod presją ostatnich wydarzeń geopolitycznych, w tym amerykańskiego uderzenia na Kubę oraz nowych ograniczeń eksportu chipów do Chin.",
+    "text_pl": "Wskaźnik ^NDX utrzymuje się w tendencji wzrostowej na interwale 15-minutowym, wspierany przez układ EMA20 powyżej EMA50 oraz RSI na poziomie 56. Niemniej jednak, rynki pozostają pod presją geopolityczną po amerykańskim ataku na Kubę oraz obawach związanych z nowymi ograniczeniami eksportu chipów do Chin.",
     "source": "gemini"
   },
   "meta": {
@@ -373,7 +373,7 @@
       "Yahoo Finance NVDA: 17",
       "Yahoo Finance AAPL: 18",
       "Yahoo Finance MSFT: 19",
-      "Google News Nasdaq: BLAD HTTPError",
+      "Google News Nasdaq: 100",
       "Google News Fed: 100",
       "Google News Big Tech: 100",
       "Google News Geopolitics: 100",
@@ -382,9 +382,9 @@
     "push_sent": [],
     "generator": "us100-market-radar backend",
     "ai_state": {
-      "last_attempt_at": "2026-12-29T08:31:24+00:00",
+      "last_attempt_at": "2026-12-29T08:35:58+00:00",
       "last_ok": true,
-      "last_success_at": "2026-12-29T08:31:24+00:00"
+      "last_success_at": "2026-12-29T08:35:58+00:00"
     }
   }
 }
