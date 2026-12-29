@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T16:25:58+01:00",
-  "updated_label": "Historia zaktualizowana: 29.12.2026 16:25 (czas PL)",
+  "updated_at": "2026-12-29T16:31:32+01:00",
+  "updated_label": "Historia zaktualizowana: 29.12.2026 16:31 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-29T15:25:58+00:00",
+  "last_headline_ai_at": "2026-12-29T15:31:32+00:00",
   "items": [
     {
       "id": "ea63ef9a88bf127e",
@@ -141,6 +141,21 @@
       "url": "https://finance.yahoo.com/markets/articles/stock-futures-fall-investors-assess-123722585.html?.tsrc=rss",
       "ai": "fallback",
       "translated_by": "gemini"
+    },
+    {
+      "id": "91a84c408ee1c8be",
+      "title_pl": "S&P 500 Futures Fall in przed sesją Trading; Lincoln National, IonQ Lead",
+      "title_original": "S&P 500 Futures Fall in Premarket Trading; Lincoln National, IonQ Lead",
+      "summary_pl": "Wiadomość rynkowa (Google News Nasdaq / Barron's) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "category": "RYNEK",
+      "impact": 3,
+      "direction": "SPADKOWY",
+      "sentiment_pl": "NIEKORZYSTNA",
+      "published_at": "2026-12-29T13:30+01:00",
+      "datetime_pl": "29.12.2026 13:30",
+      "source": "Google News Nasdaq / Barron's",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNXpTLTRZcmt5cVU5UDcySmxJdXp5dnVtVkpVd0JwNTVqTTFNOElMY3JySUhVbEpXdlRqTkZQbzYwLWMtUldtQ3lXRlU1UGRXY0ZwX3ZsOWJVRTdEUkxqSUxNNzBjTTE2QXNkaV9MXzZSeEVfR2dOdWlEcUZGNXJuNE9OVU9wc1FVVm85SFRZNmxhVERaSW9XTF9LZWhuZloyNXU2X2JDVHN6anRnUjFJ?oc=5",
+      "ai": "fallback"
     },
     {
       "id": "9bd34afd73bba172",
@@ -1615,9 +1630,9 @@
     {
       "date": "2026-12-29",
       "date_pl": "wtorek, 29.12.2026",
-      "headline_pl": "Spadek kontraktów w USA pod wpływem napięć geopolitycznych, ograniczeń chipowych i rosnących rentowności obligacji",
+      "headline_pl": "Spadek kontraktów na Wall Street w obliczu zaostrzonych ograniczeń chipowych, napięć geopolitycznych i rosnących rentowności obligacji",
       "headline_source": "gemini",
-      "items_sig": "22bbac114564",
+      "items_sig": "86c8a0363cfe",
       "items": [
         {
           "id": "ea63ef9a88bf127e",
@@ -1755,6 +1770,21 @@
           "url": "https://finance.yahoo.com/markets/articles/stock-futures-fall-investors-assess-123722585.html?.tsrc=rss",
           "ai": "fallback",
           "translated_by": "gemini"
+        },
+        {
+          "id": "91a84c408ee1c8be",
+          "title_pl": "S&P 500 Futures Fall in przed sesją Trading; Lincoln National, IonQ Lead",
+          "title_original": "S&P 500 Futures Fall in Premarket Trading; Lincoln National, IonQ Lead",
+          "summary_pl": "Wiadomość rynkowa (Google News Nasdaq / Barron's) dotycząca spółek lub nastrojów na giełdzie USA.",
+          "category": "RYNEK",
+          "impact": 3,
+          "direction": "SPADKOWY",
+          "sentiment_pl": "NIEKORZYSTNA",
+          "published_at": "2026-12-29T13:30+01:00",
+          "datetime_pl": "29.12.2026 13:30",
+          "source": "Google News Nasdaq / Barron's",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNXpTLTRZcmt5cVU5UDcySmxJdXp5dnVtVkpVd0JwNTVqTTFNOElMY3JySUhVbEpXdlRqTkZQbzYwLWMtUldtQ3lXRlU1UGRXY0ZwX3ZsOWJVRTdEUkxqSUxNNzBjTTE2QXNkaV9MXzZSeEVfR2dOdWlEcUZGNXJuNE9OVU9wc1FVVm85SFRZNmxhVERaSW9XTF9LZWhuZloyNXU2X2JDVHN6anRnUjFJ?oc=5",
+          "ai": "fallback"
         },
         {
           "id": "9bd34afd73bba172",
