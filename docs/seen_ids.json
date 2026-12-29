@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-29T02:41:13+00:00",
+  "updated_at": "2026-12-29T02:46:05+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -233,7 +233,8 @@
     "8f379868b2294460": "2026-12-29T00:55:54+00:00",
     "3ccffc53c25ab2c5": "2026-12-29T01:31:25+00:00",
     "dbc7240a4a691b55": "2026-12-29T02:01:39+00:00",
-    "30f7a86365ec2359": "2026-12-29T02:21:08+00:00"
+    "30f7a86365ec2359": "2026-12-29T02:21:08+00:00",
+    "712bfffb8d089d38": "2026-12-29T02:46:05+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -350,7 +351,8 @@
     "b6b6db1f76e60e28": "2026-12-28T23:11:23+00:00",
     "8f379868b2294460": "2026-12-29T00:55:54+00:00",
     "dbc7240a4a691b55": "2026-12-29T02:01:39+00:00",
-    "30f7a86365ec2359": "2026-12-29T02:21:08+00:00"
+    "30f7a86365ec2359": "2026-12-29T02:21:08+00:00",
+    "712bfffb8d089d38": "2026-12-29T02:46:05+00:00"
   },
   "translations": {
     "Stock Market Today, Dec. 28: Markets Weigh Cuba Strike and Trump’s Chip Bill Reversal as Final Trading Week Begins": "Giełda dzisiaj, 28 grudnia: Rynki grożą strajkiem Kuby i cofnięciem ustawy o chipach Trumpa wraz z rozpoczęciem ostatniego tygodnia handlowego",
@@ -547,6 +549,11 @@
       "id": "3df07cea4bc9cdcd",
       "title": "Cuba's Diaz-Canel: Cuba willing to establish constructive dialogue with US",
       "at": "2026-12-28T23:06:03+00:00"
+    },
+    {
+      "id": "712bfffb8d089d38",
+      "title": "US markets today: USA Rare Earth, MP Materials and other rare earth stocks jump after escalation in US-China trade war",
+      "at": "2026-12-29T02:46:05+00:00"
     }
   ]
 }
