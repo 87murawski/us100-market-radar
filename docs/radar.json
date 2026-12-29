@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T02:16:05+01:00",
-  "updated_time_pl": "02:16",
-  "updated_label": "Aktualizacja: 02:16 (czas PL)",
+  "updated_at": "2026-12-29T02:21:06+01:00",
+  "updated_time_pl": "02:21",
+  "updated_label": "Aktualizacja: 02:21 (czas PL)",
   "market": {
     "symbol": "NQ=F",
     "label": "US100 (NQ=F · opóźnienie ok. 10 min · nie XTB)",
@@ -14,10 +14,10 @@
     "market_open": true,
     "data_stale": false,
     "status": "OTWARTY",
-    "last_trade_pl": "29.12.2026 02:05",
-    "last_trade_ts": 1798506356,
+    "last_trade_pl": "29.12.2026 02:11",
+    "last_trade_ts": 1798506667,
     "day_high": 28238.5,
-    "day_low": 28146.75,
+    "day_low": 28130.25,
     "data_ok": true,
     "note": "Cena kontraktu futures NQ=F z Yahoo Finance jest opóźniona o ok. 10 min i może różnić się od XTB. Tendencja i strzałka 'teraz' są liczone z NQ=F. Zmiana vs poprzednie rozliczenie NQ=F: 28 184,75.",
     "live_qqq": null,
@@ -32,20 +32,20 @@
     "ema20": 28173.3,
     "ema50": 28128.1,
     "rsi14": 50.3,
-    "atr14": 40.03,
-    "ema_gap_atr": 1.129,
+    "atr14": 41.21,
+    "ema_gap_atr": 1.097,
     "ema20_slope_1h": 5.19,
     "close_15m": 28162.0,
-    "strength": 79,
+    "strength": 78,
     "interval": "15m",
     "source": "NQ=F",
     "move_now": {
       "status": "SPADKOWY",
       "label": "teraz",
       "basis": "1m · ostatnie 25 min",
-      "bar_ts": 1798506356,
-      "range_high": 28211.5,
-      "range_low": 28146.75
+      "bar_ts": 1798506667,
+      "range_high": 28210.75,
+      "range_low": 28130.25
     }
   },
   "news": [
@@ -102,7 +102,7 @@
       "published_at": "2026-12-28T22:24+01:00",
       "time_pl": "28.12 22:24",
       "title_pl": "Trump chce niższych stóp procentowych, a Wall Street debatuje",
-      "summary_pl": "Dyskusja o ścieżce stóp Fed wpływa na długoterminowe wyceny spółek wzrostowych.",
+      "summary_pl": "Dyskusje wokół przyszłej ścieżki stóp procentowych Fed wpływają na nastroje inwestorów.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -158,7 +158,7 @@
     {
       "id": "e28bfdfc7f852a6b",
       "source": "FinancialJuice",
-      "url": "https://www.financialjuice.com/News/9909321/Trump-Some-Congress-leaders-were-contacted-before-strikes---NBC.aspx?xy=rss",
+      "url": "https://www.financialjuice.com/News/9909321/Trump-Some-Congress-leaders-were-contacted-before-strikes---NBC.aspx",
       "title_original": "Trump: Some Congress leaders were contacted before strikes - NBC.",
       "published_at": "2026-12-28T15:13+01:00",
       "time_pl": "28.12 15:13",
@@ -204,7 +204,7 @@
     {
       "id": "ae31db794d936b9e",
       "source": "FinancialJuice",
-      "url": "https://www.financialjuice.com/News/9909450/Trump-ends-news-conference-on-Cuba.aspx?xy=rss",
+      "url": "https://www.financialjuice.com/News/9909450/Trump-ends-news-conference-on-Cuba.aspx",
       "title_original": "Trump ends news conference on Cuba",
       "published_at": "2026-12-28T16:40+01:00",
       "time_pl": "28.12 16:40",
@@ -219,12 +219,12 @@
     {
       "id": "6c817ced7d62ec97",
       "source": "FinancialJuice",
-      "url": "https://www.financialjuice.com/News/9909449/Trump-on-Cuba-Phase-one-starts-now-but-its-not-the-end.aspx?xy=rss",
+      "url": "https://www.financialjuice.com/News/9909449/Trump-on-Cuba-Phase-one-starts-now-but-its-not-the-end.aspx",
       "title_original": "Trump on Cuba: Phase one starts now, but it's not the end",
       "published_at": "2026-12-28T16:35+01:00",
       "time_pl": "28.12 16:35",
-      "title_pl": "Trump ws. Kuby: faza pierwsza się zaczyna, ale to nie koniec",
-      "summary_pl": "Zapowiedź dalszych działań politycznych utrzymuje podwyższoną niepewność na rynkach.",
+      "title_pl": "Trump: Pierwsza faza operacji w sprawie Kuby ruszyła, to nie koniec",
+      "summary_pl": "Zapowiedź możliwych kolejnych działań militarnych zwiększa niepewność na rynkach.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "SPADKOWY",
@@ -249,7 +249,7 @@
     {
       "id": "2239e617062a7ad6",
       "source": "FinancialJuice",
-      "url": "https://www.financialjuice.com/News/9909252/Trump-Cubans-told-Rubio-they-want-peace---Fox-News.aspx?xy=rss",
+      "url": "https://www.financialjuice.com/News/9909252/Trump-Cubans-told-Rubio-they-want-peace---Fox-News.aspx",
       "title_original": "Trump: Cubans told Rubio they want peace - Fox News.",
       "published_at": "2026-12-28T14:09+01:00",
       "time_pl": "28.12 14:09",
@@ -296,7 +296,7 @@
     {
       "id": "8f3a92a2a58a13f8",
       "source": "FinancialJuice",
-      "url": "https://www.financialjuice.com/News/9909436/Dallas-Fed-Mfg-Bus-Index-Actual--19-Forecast-5-Previous-680.aspx?xy=rss",
+      "url": "https://www.financialjuice.com/News/9909436/Dallas-Fed-Mfg-Bus-Index-Actual--19-Forecast-5-Previous-680.aspx",
       "title_original": "Dallas Fed Mfg. Bus. Index Actual -1.9 (Forecast 5, Previous 6.80)",
       "published_at": "2026-12-28T16:31+01:00",
       "time_pl": "28.12 16:31",
@@ -341,7 +341,7 @@
     }
   ],
   "analysis": {
-    "text_pl": "W warunkach konsolidacji na wykresie 15m (EMA20 nad EMA50, RSI na poziomie 50.3) indeks utrzymuje się w wąskim przedziale pomimo otwartego rynku. Sentyment rynkowy silnie obciążają jednak nagły amerykański atak na Kubę oraz nowe restrykcje eksportowe na chipy do Chin.",
+    "text_pl": "Indeks Nasdaq 100 znajduje się w fazie konsolidacji wokół poziomu 28162 pkt, przy wskaźniku RSI na neutralnym poziomie 50 i średniej EMA20 przebiegającej lekko nad EMA50. Głównymi czynnikami napędzającymi rynkową niepewność w ostatnich godzinach są eskalacja napięć geopolitycznych po amerykańskim ataku na Kubę oraz nowe restrykcje eksportowe na chipy do Chin.",
     "source": "gemini"
   },
   "meta": {
@@ -371,9 +371,9 @@
     "push_sent": [],
     "generator": "us100-market-radar backend",
     "ai_state": {
-      "last_attempt_at": "2026-12-29T01:16:05+00:00",
+      "last_attempt_at": "2026-12-29T01:21:06+00:00",
       "last_ok": true,
-      "last_success_at": "2026-12-29T01:16:05+00:00"
+      "last_success_at": "2026-12-29T01:21:06+00:00"
     }
   }
 }
