@@ -1,80 +1,80 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T11:41:03+01:00",
-  "updated_time_pl": "11:41",
-  "updated_label": "Aktualizacja: 11:41 (czas PL)",
+  "updated_at": "2026-12-29T11:46:19+01:00",
+  "updated_time_pl": "11:46",
+  "updated_label": "Aktualizacja: 11:46 (czas PL)",
   "market": {
     "symbol": "NQ=F",
     "label": "US100 (NQ=F · opóźnienie ok. 10 min · nie XTB)",
-    "price": 28126.75,
-    "price_pl": "28 126,8",
+    "price": 28119.0,
+    "price_pl": "28 119,0",
     "prev_close": 28184.75,
-    "change_pct": -0.206,
-    "change_pl": "-0,21% · vs poprzednie rozliczenie NQ=F",
+    "change_pct": -0.233,
+    "change_pl": "-0,23% · vs poprzednie rozliczenie NQ=F",
     "market_open": true,
     "data_stale": false,
     "status": "OTWARTY",
-    "last_trade_pl": "29.12.2026 11:30",
-    "last_trade_ts": 1798540255,
+    "last_trade_pl": "29.12.2026 11:36",
+    "last_trade_ts": 1798540577,
     "day_high": 28262.25,
     "day_low": 28097.25,
     "data_ok": true,
     "note": "Cena kontraktu futures NQ=F z Yahoo Finance jest opóźniona o ok. 10 min i może różnić się od XTB. Tendencja i strzałka 'teraz' są liczone na żywo z QQQ. Zmiana vs poprzednie rozliczenie NQ=F: 28 184,75.",
     "live_qqq": {
       "symbol": "QQQ",
-      "price": 677.0,
+      "price": 677.04,
       "prev_close": 680.84,
-      "change_pct": -0.564,
-      "time_pl": "11:39",
-      "time_ts": 1798540779,
-      "label": "QQQ na żywo: -0,56% (11:39) · nie XTB",
-      "change_15m_pct": 0.0,
-      "change_15m_label": "15 min: 0,00%"
+      "change_pct": -0.558,
+      "time_pl": "11:45",
+      "time_ts": 1798541129,
+      "label": "QQQ na żywo: -0,56% (11:45) · nie XTB",
+      "change_15m_pct": -0.043,
+      "change_15m_label": "15 min: -0,04%"
     },
     "change_reference": "vs poprzednie rozliczenie NQ=F",
     "delay_minutes": 10
   },
   "trend": {
     "status": "SPADKOWY",
-    "basis": "Trend na żywo: QQQ 11:39",
+    "basis": "Trend na żywo: QQQ 11:45",
     "detail": "Cena < EMA20 · RSI 42 (tło: EMA20 > EMA50) · QQQ -0,56% (przed sesją)",
-    "ema5": 677.19,
+    "ema5": 677.18,
     "ema20": 677.81,
-    "ema50": 677.6,
-    "rsi14": 41.6,
-    "atr14": 0.73,
+    "ema50": 677.59,
+    "rsi14": 41.9,
+    "atr14": 0.72,
     "ema_gap_atr": 0.297,
-    "ema20_slope_1h": -0.36,
-    "close_15m": 677.0,
+    "ema20_slope_1h": -0.37,
+    "close_15m": 677.04,
     "strength": 49,
     "interval": "15m",
     "source": "QQQ",
-    "source_time_pl": "11:39",
-    "source_change_pct": -0.564,
+    "source_time_pl": "11:45",
+    "source_change_pct": -0.558,
     "move_now": {
       "status": "KONSOLIDACJA",
       "label": "teraz",
       "basis": "1m · ostatnie 25 min",
-      "bar_ts": 1798540779,
+      "bar_ts": 1798541129,
       "range_high": 677.33,
-      "range_low": 676.54
+      "range_low": 676.61
     }
   },
   "news": [
     {
-      "id": "3ffdc31e93bfbcf1",
-      "source": "Google News Geopolitics / London South East",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUjQ2N21pVEFVTTVTNnFSZktXanhGR1BXWkRLV0RLYThKN1BVWWZrTjRaRDVIdWpqSVVmR0pJNmJVS0psaWhKazNNYUo5TFFMclV0TFgwMkczTld5UjZsQXZHRE5ObVVicEphRUphWkV6WFlRMDI5REVEbFBGeGI5c2JFMTM0Q3BQd2k3dHctN0EwX180a0lvSGdvSGJCaVlBTDhRQ2xmOUdFNE9VMnFjWWFDNA?oc=5",
-      "title_original": "GLOBAL MARKETS-Stocks rise as markets shrug off US attack on Cuba",
-      "published_at": "2026-12-29T11:11+01:00",
-      "time_pl": "11:11",
-      "title_pl": "Rynki globalne rosną, a inwestorzy ignorują amerykański atak na Kubę",
-      "summary_pl": "Częściowe uspokojenie nastrojów pomaga w ograniczeniu wcześniejszych strat.",
+      "id": "593a12115ba10898",
+      "source": "Google News Geopolitics / TipRanks",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRWZPUWdEY1NYTmowcHBiejNDY01CQ2pucFY2a2JheDZIUTdtT1dQV3kxbGdweC1rSEgyeWlhZWVxWnNYWGJSY2NfMm1WT1NrNVBxRlhWMkhwSnZycTNrS0VpTUhFdjBHTloxLUFuUHNNczNubHJuTUFSb25kUGlIaXJXYlE4QXRnaUtCblFRTWVoYmwwMnNucA?oc=5",
+      "title_original": "U.S. Markets Weigh Cuba Strike and Fed Minutes as 2026 Winds Down",
+      "published_at": "2026-12-29T11:35+01:00",
+      "time_pl": "11:35",
+      "title_pl": "Rynki w USA oceniają atak na Kubę i protokół Fed pod koniec 2026 roku",
+      "summary_pl": "Inwestorzy analizują skutki wydarzeń geopolitycznych i perspektywy banku centralnego.",
       "category": "WAŻNE",
       "impact": 4,
-      "direction": "WZROSTOWY",
+      "direction": "SPADKOWY",
       "ai": "gemini",
-      "sentiment_pl": "KORZYSTNA"
+      "sentiment_pl": "NIEKORZYSTNA"
     },
     {
       "id": "e115b76ab63ef96b",
@@ -98,13 +98,12 @@
       "title_original": "US markets today: USA Rare Earth, MP Materials and other rare earth stocks jump after escalation in US-China trade war",
       "published_at": "2026-12-29T03:31+01:00",
       "time_pl": "03:31",
-      "title_pl": "Dzisiejsze rynki w USA: Akcje giełdowe USA Rare Earth, MP Materials i innych metali ziem rzadkich rosną po eskalacji wojny handlowej między USA a Chinami",
-      "summary_pl": "Istotna wiadomość rynkowa (Google News Geopolitics / Livemint) – warto obserwować reakcję US100.",
+      "title_pl": "Akcje spółek wydobywających metale ziem rzadkich rosną po eskalacji wojny handlowej",
+      "summary_pl": "Napięcia na linii USA-Chiny wspierają alternatywne surowce krytyczne.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "WZROSTOWY",
-      "ai": "fallback",
-      "translated_by": "mt",
+      "ai": "gemini",
       "sentiment_pl": "KORZYSTNA"
     },
     {
@@ -187,22 +186,6 @@
       "sentiment_pl": "NIEKORZYSTNA"
     },
     {
-      "id": "fb0e3f5b62e6cf86",
-      "source": "Google News Nasdaq / Barron's",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZHV2ZnBLV2NpaExLUkJnaEFGUUpNNnQzdmhRZzNTY3F1SXp4S015ZkxRSWlvVVhZelJSZjNSV2RGbVJKMUZhV0VJRlZVb2Q1V0hrZGg0SHBobTJNYWotM1dzeDFKZ2QzSElsemdHRVV4aFFVV2tBRXhWT2h2ZUxfQUNGRWprdw?oc=5",
-      "title_original": "Trump Wants Lower Interest Rates. Wall Street Is Debating How High They’ll Go.",
-      "published_at": "2026-12-28T22:21+01:00",
-      "time_pl": "28.12 22:21",
-      "title_pl": "Trump chce niższych stóp procentowych. Wall Street debatuje, jak wysoko pójdą.",
-      "summary_pl": "Informacja makroekonomiczna (Google News Nasdaq / Barron's), która może wpłynąć na nastroje na Nasdaq 100.",
-      "category": "MAKRO",
-      "impact": 3,
-      "direction": "SPADKOWY",
-      "ai": "fallback",
-      "translated_by": "mt",
-      "sentiment_pl": "NIEKORZYSTNA"
-    },
-    {
       "id": "eb9c315c119e5457",
       "source": "Google News Big Tech / BigGo Finance",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1NZ0J5NHhoZnAzV21ucEpvN1liTXJqeUN1MGR2QUxwOFRqLU1KY1NQSG4xLUU1QlpWYVllU0RZb1o1Sm1jUkl6WGlZYmN1WU1HdEJYT1FIbjROV3Z1Q3F4UlRZTURGbVdlQlM1OTllM0QzMXpfMmc?oc=5",
@@ -213,6 +196,21 @@
       "summary_pl": "Nvidia traci ponad 2% w obliczu globalnego pogorszenia nastrojów ryzyka.",
       "category": "WAŻNE",
       "impact": 4,
+      "direction": "SPADKOWY",
+      "ai": "gemini",
+      "sentiment_pl": "NIEKORZYSTNA"
+    },
+    {
+      "id": "fb0e3f5b62e6cf86",
+      "source": "Google News Nasdaq / Barron's",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZHV2ZnBLV2NpaExLUkJnaEFGUUpNNnQzdmhRZzNTY3F1SXp4S015ZkxRSWlvVVhZelJSZjNSV2RGbVJKMUZhV0VJRlZVb2Q1V0hrZGg0SHBobTJNYWotM1dzeDFKZ2QzSElsemdHRVV4aFFVV2tBRXhWT2h2ZUxfQUNGRWprdw?oc=5",
+      "title_original": "Trump Wants Lower Interest Rates. Wall Street Is Debating How High They’ll Go.",
+      "published_at": "2026-12-28T22:21+01:00",
+      "time_pl": "28.12 22:21",
+      "title_pl": "Trump chce niższych stóp procentowych, a Wall Street debatuje nad ich poziomem",
+      "summary_pl": "Dyskusja o polityce monetarnej wpływa na długoterminowe oczekiwania rynkowe.",
+      "category": "MAKRO",
+      "impact": 3,
       "direction": "SPADKOWY",
       "ai": "gemini",
       "sentiment_pl": "NIEKORZYSTNA"
@@ -376,12 +374,12 @@
     }
   ],
   "analysis": {
-    "text_pl": "Na interwale 15m fundusz QQQ (na żywo) pokazuje tendencję spadkową (Cena < EMA20 · RSI 42 (tło: EMA20 > EMA50) · QQQ -0,56% (przed sesją)), sprzedający mają przewagę. Najważniejsze czynniki: „Rynki globalne rosną, a inwestorzy ignorują amerykański atak na Kubę” (wpływ 4/5) oraz „Akcje CXMT rosną po usunięciu firmy z amerykańskiej listy chińskich firm powiązanych z wojskiem” (wpływ 4/5); kierunek warto potwierdzić na wykresie.",
-    "source": "fallback"
+    "text_pl": "Instrument QQQ notowany jest poniżej średniej EMA20 przy wskaźniku RSI na poziomie 42, co odzwierciedla trwającą krótkoterminową presję niedźwiedzi. Nastroje na giełdzie kształtują głównie niespodziewany atak USA na Kubę oraz obawy o restrykcje eksportowe chipów do Chin.",
+    "source": "gemini"
   },
   "meta": {
-    "ai": "fallback",
-    "ai_note": "gemini-flash-latest: TimeoutError The read operation timed out | ponowienie Gemini najwcześniej po 10 min | ponowienie Gemini najwcześniej po 10 min",
+    "ai": "gemini",
+    "ai_note": "gemini-3.5-flash-lite",
     "news_count": 20,
     "feeds": [
       "FinancialJuice: 100",
@@ -406,9 +404,9 @@
     "push_sent": [],
     "generator": "us100-market-radar backend",
     "ai_state": {
-      "last_attempt_at": "2026-12-29T10:31:29+00:00",
-      "last_ok": false,
-      "last_success_at": "2026-12-29T10:25:55+00:00"
+      "last_attempt_at": "2026-12-29T10:46:19+00:00",
+      "last_ok": true,
+      "last_success_at": "2026-12-29T10:46:19+00:00"
     }
   }
 }
