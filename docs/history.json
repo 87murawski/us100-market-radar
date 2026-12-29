@@ -1,15 +1,15 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T10:55:51+01:00",
-  "updated_label": "Historia zaktualizowana: 29.12.2026 10:55 (czas PL)",
+  "updated_at": "2026-12-29T11:16:08+01:00",
+  "updated_label": "Historia zaktualizowana: 29.12.2026 11:16 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2026-12-29T09:55:51+00:00",
   "items": [
     {
       "id": "68a45e60d16f62f1",
-      "title_pl": "Rentowności obligacji skarbowych rosną w oczekiwaniu na protokół Fed",
+      "title_pl": "Rentowności obligacji rosną w oczekiwaniu na protokół Fed",
       "title_original": "Treasury yields rise as investors await Fed Minutes",
-      "summary_pl": "Wyższe rentowności obligacji wywierają presję spadkową na wyceny spółek z Nasdaq.",
+      "summary_pl": "Wyższe rentowności obligacji skarbowych negatywnie wpływają na wyceny spółek wzrostowych.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "WZROSTOWY",
@@ -1228,15 +1228,15 @@
     {
       "date": "2026-12-29",
       "date_pl": "wtorek, 29.12.2026",
-      "headline_pl": "Atak USA na Kubę i obawy o stopy procentowe Fed wpływają na nastroje rynkowe",
-      "headline_source": "gemini",
-      "items_sig": "4d26336ff8c5",
+      "headline_pl": "Akcje spółek surowcowych rosną po eskalacji wojny handlowej na linii USA-Chiny",
+      "headline_source": "fallback",
+      "items_sig": "7ae300503d21",
       "items": [
         {
           "id": "68a45e60d16f62f1",
-          "title_pl": "Rentowności obligacji skarbowych rosną w oczekiwaniu na protokół Fed",
+          "title_pl": "Rentowności obligacji rosną w oczekiwaniu na protokół Fed",
           "title_original": "Treasury yields rise as investors await Fed Minutes",
-          "summary_pl": "Wyższe rentowności obligacji wywierają presję spadkową na wyceny spółek z Nasdaq.",
+          "summary_pl": "Wyższe rentowności obligacji skarbowych negatywnie wpływają na wyceny spółek wzrostowych.",
           "category": "MAKRO",
           "impact": 3,
           "direction": "WZROSTOWY",
