@@ -1,21 +1,21 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T21:51:00+01:00",
-  "updated_time_pl": "21:51",
-  "updated_label": "Aktualizacja: 21:51 (czas PL)",
+  "updated_at": "2026-12-29T21:55:49+01:00",
+  "updated_time_pl": "21:55",
+  "updated_label": "Aktualizacja: 21:55 (czas PL)",
   "market": {
     "symbol": "^NDX",
     "label": "US100 (^NDX · na żywo · nie XTB)",
-    "price": 27744.88,
-    "price_pl": "27 744,9",
+    "price": 27742.2,
+    "price_pl": "27 742,2",
     "prev_close": 27924.63,
-    "change_pct": -0.644,
-    "change_pl": "-0,64% · vs poprzednie zamknięcie ^NDX",
+    "change_pct": -0.653,
+    "change_pl": "-0,65% · vs poprzednie zamknięcie ^NDX",
     "market_open": true,
     "data_stale": false,
     "status": "NA ŻYWO",
-    "last_trade_pl": "29.12.2026 21:50",
-    "last_trade_ts": 1798577459,
+    "last_trade_pl": "29.12.2026 21:55",
+    "last_trade_ts": 1798577747,
     "day_high": 27943.498,
     "day_low": 27697.764,
     "data_ok": true,
@@ -26,28 +26,28 @@
   },
   "trend": {
     "status": "SPADKOWY",
-    "basis": "Trend na żywo: ^NDX 21:50",
+    "basis": "Trend na żywo: ^NDX 21:55",
     "detail": "EMA20 < EMA50 · RSI 42",
-    "ema5": 27741.24,
-    "ema20": 27771.9,
-    "ema50": 27803.09,
-    "rsi14": 42.2,
-    "atr14": 33.36,
-    "ema_gap_atr": -0.935,
-    "ema20_slope_1h": -13.49,
-    "close_15m": 27744.88,
+    "ema5": 27737.78,
+    "ema20": 27770.65,
+    "ema50": 27802.55,
+    "rsi14": 42.4,
+    "atr14": 34.77,
+    "ema_gap_atr": -0.918,
+    "ema20_slope_1h": -14.74,
+    "close_15m": 27742.2,
     "strength": 19,
     "interval": "15m",
     "source": "^NDX",
-    "source_time_pl": "21:50",
-    "source_change_pct": -0.644,
+    "source_time_pl": "21:55",
+    "source_change_pct": -0.653,
     "move_now": {
       "status": "KONSOLIDACJA",
       "label": "teraz",
       "basis": "1m · ostatnie 25 min",
-      "bar_ts": 1798577452,
+      "bar_ts": 1798577749,
       "range_high": 675.04,
-      "range_low": 674.19
+      "range_low": 673.88
     }
   },
   "news": [
@@ -84,6 +84,21 @@
       "sentiment_pl": "NIEKORZYSTNA"
     },
     {
+      "id": "d38f68ef40b93947",
+      "source": "Google News Geopolitics / JournalArta",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZUR6MmFJZi0wRVU0ekgwZ1Y5WGY4Skw1OFBjVnhWekx2N1pFbGdkTFpfUkVLZUNpNlJWWE9fNDNDcm91cUYyRV92WDlFbGN3NEFYOWstdzJNX19UcmFScTlYdm1maHpzWW1tYmdFV0JkaXMyOFdUYlZ1dnNuV0hLb1p2VzcxbFhRMmZ6RWVpSGFVVHdWVG56a2NQZE5sd1ZvM1JTTGdB?oc=5",
+      "title_original": "Cuba Strike, Chip Bill Send Nasdaq Lower: AI Sales at Risk",
+      "published_at": "2026-12-29T12:30+01:00",
+      "time_pl": "12:30",
+      "title_pl": "Atak na Kubę i ustawa o chipach spychają Nasdaq w dół ze względu na ryzyko dla sprzedaży AI",
+      "summary_pl": "Geopolityczne napięcia i restrykcje eksportowe uderzają w nastroje inwestorów oraz wycenę spółek technologicznych.",
+      "category": "WAŻNE",
+      "impact": 4,
+      "direction": "SPADKOWY",
+      "ai": "gemini",
+      "sentiment_pl": "NIEKORZYSTNA"
+    },
+    {
       "id": "e8710d753502a103",
       "source": "Google News Nasdaq / Quantisnow",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbzRvRDE0LXZ0RnZFVkRMMDIyd2x5R21IejhRN0RqS2RHek9nam01dnlITV8zekVVU0hNazhGcGFqVUVjTHAtNEpWOVNPaU1CSjBzUGpMMnYxMUJ6TDlWOVRPVDNpSVBmNEoxaWIzT0lieGRaQTFnMHdXWW5vcjJwdDc5clpuSWF1UWk2bTd1SUhveVdvNzlJcEp3YlpzRDAxeHhFdGI2QVA?oc=5",
@@ -98,22 +113,6 @@
       "ai": "fallback",
       "translated_by": "mt",
       "sentiment_pl": "KORZYSTNA"
-    },
-    {
-      "id": "df2e3d9b70d5c10a",
-      "source": "Google News Geopolitics / Bond Buyer",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVkotb2x5MDl4aHEyV1duOFpFNlJsZHFRNVpaTkgzbFNXdS1RaVNwZnFWZTJQOVYwSGVtZEdoTG1GWXFDYmhJWWZyOHJPdjNlTGM3WXhtMHZickVmaEZEY09HbEc3ck5fVmlpcTN3YlB1ajVPX2Y3Zzl3aEZaYlE2SXhuS3FHM3RNWUFN?oc=5",
-      "title_original": "U.S. attack on Cuba doesn’t move muni markets, for now",
-      "published_at": "2026-12-29T18:15+01:00",
-      "time_pl": "18:15",
-      "title_pl": "Atak USA na Kubę na razie nie porusza rynków muni",
-      "summary_pl": "Istotna wiadomość rynkowa (Google News Geopolitics / Bond Buyer) – warto obserwować reakcję US100.",
-      "category": "WAŻNE",
-      "impact": 4,
-      "direction": "SPADKOWY",
-      "ai": "fallback",
-      "translated_by": "mt",
-      "sentiment_pl": "NIEKORZYSTNA"
     },
     {
       "id": "5f7bee0a0b6a2211",
@@ -365,14 +364,14 @@
     }
   ],
   "analysis": {
-    "text_pl": "(21:46) Wartość 27 743,5 (^NDX na żywo, nie XTB) wzrosła w ciągu ostatnich 60 minut o 5 pkt (+0,02%) od 20:46 (szczyt dnia 27 943,5 o 15:38, dołek 27 697,8 o 20:29). Przy tendencji spadkowej, strzałce pokazującej konsolidację oraz RSI 41, najbliższy opór to 27 767,5, a wsparcie 27 727,5. O 20:57 podano informację o wzroście cen metali krytycznych, a dalej warto obserwować test wsparcia 27 727,5.",
+    "text_pl": "(21:55) Wartość 27 742,2 (^NDX na żywo, nie XTB) wzrosła w ciągu ostatnich 60 minut o 7 pkt (+0,03%) od 20:55, a szczyt dnia wyniósł 27 943,5 o 15:38, dołek zaś 27 697,8 o 20:29. Przy tendencji spadkowej i strzałce pokazującej konsolidację, najbliższy opór to 27 767,5, a wsparcie 27 727,5. O 20:57 podano informację o wzroście cen metali krytycznych, a dalej warto obserwować test wsparcia 27 727,5.",
     "source": "gemini",
-    "generated_at_pl": "21:46",
-    "generated_at": "2026-12-29T20:46:07+00:00",
+    "generated_at_pl": "21:55",
+    "generated_at": "2026-12-29T20:55:49+00:00",
     "concrete": true,
     "analysis_version": 3,
     "facts_sig": {
-      "price": 27743.46,
+      "price": 27742.2,
       "trend": "SPADKOWY",
       "move_now": "KONSOLIDACJA",
       "price_symbol": "^NDX",
@@ -380,16 +379,16 @@
         "209e5f2463448c5e",
         "6b6dcc648b04e94a",
         "7bfadcaacfa114b9",
-        "df2e3d9b70d5c10a",
+        "d38f68ef40b93947",
         "e8710d753502a103",
         "f8ea91e1410b7fd7"
       ]
     },
-    "refresh_reason": "zmiana strzałki teraz"
+    "refresh_reason": "nowa ważna wiadomość"
   },
   "meta": {
     "ai": "gemini",
-    "ai_note": "bez zmian (analiza AI odświeżana najwyżej co ok. 15 min)",
+    "ai_note": "gemini-3.5-flash-lite",
     "news_count": 20,
     "feeds": [
       "FinancialJuice: 100",
@@ -414,9 +413,9 @@
     "push_sent": [],
     "generator": "us100-market-radar backend",
     "ai_state": {
-      "last_attempt_at": "2026-12-29T20:41:25+00:00",
-      "last_ok": false,
-      "last_success_at": "2026-12-29T20:35:58+00:00"
+      "last_attempt_at": "2026-12-29T20:55:49+00:00",
+      "last_ok": true,
+      "last_success_at": "2026-12-29T20:55:49+00:00"
     }
   }
 }
