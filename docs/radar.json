@@ -1,21 +1,21 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T19:55:58+01:00",
-  "updated_time_pl": "19:55",
-  "updated_label": "Aktualizacja: 19:55 (czas PL)",
+  "updated_at": "2026-12-29T20:01:38+01:00",
+  "updated_time_pl": "20:01",
+  "updated_label": "Aktualizacja: 20:01 (czas PL)",
   "market": {
     "symbol": "^NDX",
     "label": "US100 (^NDX · na żywo · nie XTB)",
-    "price": 27762.78,
-    "price_pl": "27 762,8",
+    "price": 27768.67,
+    "price_pl": "27 768,7",
     "prev_close": 27924.63,
-    "change_pct": -0.58,
-    "change_pl": "-0,58% · vs poprzednie zamknięcie ^NDX",
+    "change_pct": -0.559,
+    "change_pl": "-0,56% · vs poprzednie zamknięcie ^NDX",
     "market_open": true,
     "data_stale": false,
     "status": "NA ŻYWO",
-    "last_trade_pl": "29.12.2026 19:55",
-    "last_trade_ts": 1798570556,
+    "last_trade_pl": "29.12.2026 20:01",
+    "last_trade_ts": 1798570897,
     "day_high": 27943.498,
     "day_low": 27726.238,
     "data_ok": true,
@@ -26,28 +26,28 @@
   },
   "trend": {
     "status": "SPADKOWY",
-    "basis": "Trend na żywo: ^NDX 19:55",
-    "detail": "EMA20 < EMA50 · RSI 38",
-    "ema5": 27769.02,
-    "ema20": 27819.99,
-    "ema50": 27830.58,
-    "rsi14": 38.2,
-    "atr14": 35.99,
-    "ema_gap_atr": -0.294,
-    "ema20_slope_1h": -31.01,
-    "close_15m": 27762.78,
-    "strength": 31,
+    "basis": "Trend na żywo: ^NDX 20:01",
+    "detail": "EMA20 < EMA50 · RSI 39",
+    "ema5": 27769.97,
+    "ema20": 27815.49,
+    "ema50": 27828.32,
+    "rsi14": 39.4,
+    "atr14": 34.11,
+    "ema_gap_atr": -0.376,
+    "ema20_slope_1h": -27.87,
+    "close_15m": 27768.67,
+    "strength": 30,
     "interval": "15m",
     "source": "^NDX",
-    "source_time_pl": "19:55",
-    "source_change_pct": -0.58,
+    "source_time_pl": "20:01",
+    "source_change_pct": -0.559,
     "move_now": {
-      "status": "KONSOLIDACJA",
+      "status": "WZROSTOWY",
       "label": "teraz",
       "basis": "1m · ostatnie 25 min",
-      "bar_ts": 1798570550,
-      "range_high": 674.95,
-      "range_low": 673.94
+      "bar_ts": 1798570899,
+      "range_high": 675.07,
+      "range_low": 674.12
     }
   },
   "news": [
@@ -159,6 +159,21 @@
       "sentiment_pl": "NIEKORZYSTNA"
     },
     {
+      "id": "76cb3271fc9cf5a8",
+      "source": "Investing.com Economy",
+      "url": "https://www.investing.com/news/economy-news/us-stock-futures-slip-as-ai-trade-and-cuba-jitters-persist-yields-jump-5105892",
+      "title_original": "Wall St slips as AI jitters, rising yields curb risk appetite",
+      "published_at": "2026-12-29T18:12+01:00",
+      "time_pl": "18:12",
+      "title_pl": "Wall Street spada przez obawy o AI i rosnące rentowności",
+      "summary_pl": "Wzrost rentowności obligacji oraz obawy wokół branży sztucznej inteligencji ograniczają apetyt inwestorów na ryzyko.",
+      "category": "MAKRO",
+      "impact": 3,
+      "direction": "SPADKOWY",
+      "ai": "gemini",
+      "sentiment_pl": "NIEKORZYSTNA"
+    },
+    {
       "id": "91a84c408ee1c8be",
       "source": "Google News Nasdaq / Barron's",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNXpTLTRZcmt5cVU5UDcySmxJdXp5dnVtVkpVd0JwNTVqTTFNOElMY3JySUhVbEpXdlRqTkZQbzYwLWMtUldtQ3lXRlU1UGRXY0ZwX3ZsOWJVRTdEUkxqSUxNNzBjTTE2QXNkaV9MXzZSeEVfR2dOdWlEcUZGNXJuNE9OVU9wc1FVVm85SFRZNmxhVERaSW9XTF9LZWhuZloyNXU2X2JDVHN6anRnUjFJ?oc=5",
@@ -206,21 +221,6 @@
       "sentiment_pl": "NEUTRALNA"
     },
     {
-      "id": "76cb3271fc9cf5a8",
-      "source": "Investing.com Economy",
-      "url": "https://www.investing.com/news/economy-news/us-stock-futures-slip-as-ai-trade-and-cuba-jitters-persist-yields-jump-5105892",
-      "title_original": "Wall St slips as AI jitters, rising yields curb risk appetite",
-      "published_at": "2026-12-29T18:12+01:00",
-      "time_pl": "18:12",
-      "title_pl": "Wall Street spada w obliczu obaw o sztuczną inteligencję i rosnących rentowności",
-      "summary_pl": "Wzrost rentowności obligacji oraz obawy wokół sektora AI ograniczają apetyt na ryzyko.",
-      "category": "MAKRO",
-      "impact": 3,
-      "direction": "SPADKOWY",
-      "ai": "gemini",
-      "sentiment_pl": "NIEKORZYSTNA"
-    },
-    {
       "id": "ab43cde65dd4dc9e",
       "source": "Google News Fed / PrimeXBT",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcUU2WEhDM0FTak9DcENXOHBtTGNTQktCTW14di04YXpRSEN4QllIOGsyMWFVV0FTZ0tIVEJrRFRxT2RqQ3F5U1RMMUZ4OWJaU1cyQUN1QkJTdXlWdFVkWW9ONS1wZEp6SlVfY3BIbTlfYmlFNmxPdGJFZTZnVXJDTVJSSDZMWmx5WjE1Rm5IME9GVFc1a05zV2s5REo1TWlSY3pZb0xPVkRkQQ?oc=5",
@@ -231,6 +231,21 @@
       "summary_pl": "Wyższa inflacja i podwyżki stóp procentowych obciążają wyceny spółek wzrostowych.",
       "category": "MAKRO",
       "impact": 3,
+      "direction": "NEUTRALNY",
+      "ai": "gemini",
+      "sentiment_pl": "NEUTRALNA"
+    },
+    {
+      "id": "37f238256503655c",
+      "source": "FinancialJuice",
+      "url": "https://www.financialjuice.com/News/9909788/US-Central-Command-destroyed-iranian-sea-drone-suspected-of-planting-mines-in-Strait-of-Hormuz.aspx?xy=rss",
+      "title_original": "U.S. Central Command: destroyed iranian sea drone suspected of planting mines in Strait of Hormuz",
+      "published_at": "2026-12-29T00:32+01:00",
+      "time_pl": "00:32",
+      "title_pl": "Dowództwo Centcom USA zniszczyło irańskiego drona morskiego",
+      "summary_pl": "Incydent na Bliskim Wschodzie zwiększa ryzyko geopolityczne dla rynków.",
+      "category": "WAŻNE",
+      "impact": 4,
       "direction": "NEUTRALNY",
       "ai": "gemini",
       "sentiment_pl": "NEUTRALNA"
@@ -252,29 +267,14 @@
       "sentiment_pl": "KORZYSTNA"
     },
     {
-      "id": "37f238256503655c",
-      "source": "FinancialJuice",
-      "url": "https://www.financialjuice.com/News/9909788/US-Central-Command-destroyed-iranian-sea-drone-suspected-of-planting-mines-in-Strait-of-Hormuz.aspx?xy=rss",
-      "title_original": "U.S. Central Command: destroyed iranian sea drone suspected of planting mines in Strait of Hormuz",
-      "published_at": "2026-12-29T00:32+01:00",
-      "time_pl": "00:32",
-      "title_pl": "Dowództwo Centcom USA zniszczyło irańskiego drona morskiego",
-      "summary_pl": "Incydent na Bliskim Wschodzie zwiększa ryzyko geopolityczne dla rynków.",
-      "category": "WAŻNE",
-      "impact": 4,
-      "direction": "NEUTRALNY",
-      "ai": "gemini",
-      "sentiment_pl": "NEUTRALNA"
-    },
-    {
       "id": "712bfffb8d089d38",
       "source": "Google News Geopolitics / Livemint",
       "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQTTlQNHhKeU56MEhsU3BYSjdJeGRHM0NndWFHT2FzOVNYYmdsWnJiSEdDZk5MMEh2QkxmZnpNY0gzRHlYYldkRjQ2dWc0ZDBubFdkUkR2UDg5cy1ST0pvWmZ5bXA0NkZlSU5odmpiLUxsOXhqdkNUTTloM3RwLUVIUGFQczBNbmhzM3BtUG9VWTdlV1YxczJ3SUtNM3dFM2lsbUdOYU01emtxelFuMG1TNzU4bzNNN2VPMFpoOFJSVkMyczJsNDJBSjllamN2NFFfdnVjSm5uWHdYTGFwcE9hM0ZKMzVIcTFFNG1CblpkZV9Pd0FxOTg4aHcyNDRvenlEWWg0ZUpvbFMxLW56Q28tbHZCaXXSAZoCQVVfeXFMTUpJZmxzdXU3SmFlRUFqT09yOFVORTBnclVaNEEtM0lvNlZYNEVHVGt4TWZJYk1JWFczR05IcU1HTF9IXzZzS1gxejdldURPM1hYRURFMTBxYWdQREVWSWNYdDVnU041WVpYU084TUZCeDBWMlcyRGg0X0hWcDBSenlEaV8xTEJvcHJwZGg4d2hjSWpVOEc3dVVkaEZPSExFcGNHNzJ4Z1AyNm5GMUd1Mk1ueDRSLTJkZFVBQzZuV1JyUGFvbmxpMlUwb2E3SkM5ZTdoV2x3aDR2WVM0V2cwTURFS3ZJSnJERUx2azBGT3g0Uzh1MHBFUll0S0hJaUtwYVhrZXd3SzRoVWozS2c2NXpPZXhLUjBrb0RB?oc=5",
       "title_original": "US markets today: USA Rare Earth, MP Materials and other rare earth stocks jump after escalation in US-China trade war",
       "published_at": "2026-12-29T03:31+01:00",
       "time_pl": "03:31",
-      "title_pl": "Akcje metali ziem rzadkich rosną po eskalacji wojny handlowej",
-      "summary_pl": "Zaostrzenie relacji z Chinami wspiera alternatywne spółki surowcowe.",
+      "title_pl": "Akcje spółek surowcowych rosną po zaostrzeniu wojny handlowej",
+      "summary_pl": "Eskalacja napięć handlowych między USA a Chinami wspiera wyceny spółek wydobywczych metali ziem rzadkich.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "SPADKOWY",
@@ -298,7 +298,7 @@
     }
   ],
   "analysis": {
-    "text_pl": "Indeks ^NDX kontynuuje ruch spadkowy, notując ceny poniżej średnich kroczących EMA20 i EMA50 przy wskaźniku RSI na poziomie 38. Presję na rynki wywierają eskalacja napięć geopolitycznych po ataku USA na Kubę oraz nowe restrykcje dotyczące handlu chipami z Chinami.",
+    "text_pl": "Indeks ^NDX kontynuuje ruch spadkowy w sesji intraday, czemu sprzyja układ poniżej średnich kroczących przy wskaźniku RSI na poziomie 39. Presję na rynki wywierają głównie rosnące napięcia geopolityczne wokół Kuby oraz restrykcje handlowe i technologiczne.",
     "source": "gemini"
   },
   "meta": {
@@ -319,7 +319,7 @@
       "Yahoo Finance NVDA: 17",
       "Yahoo Finance AAPL: 19",
       "Yahoo Finance MSFT: 19",
-      "Google News Nasdaq: 100",
+      "Google News Nasdaq: BLAD HTTPError",
       "Google News Fed: 100",
       "Google News Big Tech: 100",
       "Google News Geopolitics: 100",
@@ -328,9 +328,9 @@
     "push_sent": [],
     "generator": "us100-market-radar backend",
     "ai_state": {
-      "last_attempt_at": "2026-12-29T18:55:58+00:00",
+      "last_attempt_at": "2026-12-29T19:01:38+00:00",
       "last_ok": true,
-      "last_success_at": "2026-12-29T18:55:58+00:00"
+      "last_success_at": "2026-12-29T19:01:38+00:00"
     }
   }
 }
