@@ -1,23 +1,23 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T03:35:52+01:00",
-  "updated_time_pl": "03:35",
-  "updated_label": "Aktualizacja: 03:35 (czas PL)",
+  "updated_at": "2026-12-29T03:41:13+01:00",
+  "updated_time_pl": "03:41",
+  "updated_label": "Aktualizacja: 03:41 (czas PL)",
   "market": {
     "symbol": "NQ=F",
     "label": "US100 (NQ=F · opóźnienie ok. 10 min · nie XTB)",
-    "price": 28158.5,
-    "price_pl": "28 158,5",
+    "price": 28207.75,
+    "price_pl": "28 207,8",
     "prev_close": 28184.75,
-    "change_pct": -0.093,
-    "change_pl": "-0,09% · vs poprzednie rozliczenie NQ=F",
+    "change_pct": 0.082,
+    "change_pl": "+0,08% · vs poprzednie rozliczenie NQ=F",
     "market_open": true,
     "data_stale": false,
     "status": "OTWARTY",
-    "last_trade_pl": "29.12.2026 03:25",
-    "last_trade_ts": 1798511150,
+    "last_trade_pl": "29.12.2026 03:31",
+    "last_trade_ts": 1798511463,
     "day_high": 28238.5,
-    "day_low": 28130.25,
+    "day_low": 28130.5,
     "data_ok": true,
     "note": "Cena kontraktu futures NQ=F z Yahoo Finance jest opóźniona o ok. 10 min i może różnić się od XTB. Tendencja i strzałka 'teraz' są liczone z NQ=F. Zmiana vs poprzednie rozliczenie NQ=F: 28 184,75.",
     "live_qqq": null,
@@ -25,26 +25,26 @@
     "delay_minutes": 10
   },
   "trend": {
-    "status": "KONSOLIDACJA",
+    "status": "WZROSTOWY",
     "basis": "Trend: NQ=F (opóźnienie ok. 10 min) · 15m",
-    "detail": "EMA20 > EMA50 · RSI 49",
-    "ema5": 28166.62,
-    "ema20": 28169.78,
-    "ema50": 28134.64,
-    "rsi14": 49.4,
-    "atr14": 39.84,
-    "ema_gap_atr": 0.882,
-    "ema20_slope_1h": -1.32,
-    "close_15m": 28158.5,
-    "strength": 71,
+    "detail": "EMA20 > EMA50 · RSI 57",
+    "ema5": 28190.66,
+    "ema20": 28177.38,
+    "ema50": 28139.24,
+    "rsi14": 57.1,
+    "atr14": 40.79,
+    "ema_gap_atr": 0.935,
+    "ema20_slope_1h": 7.16,
+    "close_15m": 28207.75,
+    "strength": 80,
     "interval": "15m",
     "source": "NQ=F",
     "move_now": {
-      "status": "KONSOLIDACJA",
+      "status": "WZROSTOWY",
       "label": "teraz",
       "basis": "1m · ostatnie 25 min",
-      "bar_ts": 1798511150,
-      "range_high": 28194.25,
+      "bar_ts": 1798511474,
+      "range_high": 28219.0,
       "range_low": 28143.5
     }
   },
@@ -57,7 +57,7 @@
       "published_at": "2026-12-29T03:15+01:00",
       "time_pl": "03:15",
       "title_pl": "Kontrakty na Nasdaq 100 spadają o 1%",
-      "summary_pl": "Geopolitika i obawy o restrykcje handlowe wywołują presję spadkową na indeks.",
+      "summary_pl": "Atak na Kubę i ograniczenia eksportu chipów wywołują wyprzedaż amerykańskich akcji technologicznych.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "SPADKOWY",
@@ -101,8 +101,8 @@
       "title_original": "Trump Wants Lower Interest Rates. Wall Street Is Debating How High They’ll Go.",
       "published_at": "2026-12-28T22:21+01:00",
       "time_pl": "28.12 22:21",
-      "title_pl": "Debata na Wall Street wokół stóp procentowych",
-      "summary_pl": "Rynki analizują perspektywy polityki monetarnej w obliczu żądań niższych stóp.",
+      "title_pl": "Trump chce niższych stóp, Wall Street debatuje o przyszłości",
+      "summary_pl": "Dyskusje o ścieżce stóp procentowych wpływają na długoterminowe wyceny technologiczne.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -357,7 +357,7 @@
     }
   ],
   "analysis": {
-    "text_pl": "Indeks ^NDX porusza się w strefie konsolidacji, utrzymując średnią EMA20 powyżej EMA50 przy wskaźniku RSI na poziomie 49. Kluczowymi czynnikami kształtującymi obecne nastroje rynkowe są niespodziewany atak militarny USA na Kubę oraz zaostrzenie restrykcji eksportowych na chipy do Chin.",
+    "text_pl": "Techniczna tendencja 15m pozostaje wzrostowa (EMA20 > EMA50, RSI 57), mimo że notowania kontraktów znajdują się pod presją. Kluczowym czynnikiem rynkowym ostatnich godzin są eskalacja napięć geopolitycznych po ataku na Kubę oraz obawy przed nowymi restrykcjami handlowymi i eksportem chipów do Chin.",
     "source": "gemini"
   },
   "meta": {
@@ -387,9 +387,9 @@
     "push_sent": [],
     "generator": "us100-market-radar backend",
     "ai_state": {
-      "last_attempt_at": "2026-12-29T02:35:52+00:00",
+      "last_attempt_at": "2026-12-29T02:41:13+00:00",
       "last_ok": true,
-      "last_success_at": "2026-12-29T02:35:52+00:00"
+      "last_success_at": "2026-12-29T02:41:13+00:00"
     }
   }
 }
