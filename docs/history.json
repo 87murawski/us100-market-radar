@@ -1,15 +1,15 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T06:05:52+01:00",
-  "updated_label": "Historia zaktualizowana: 29.12.2026 06:05 (czas PL)",
+  "updated_at": "2026-12-29T06:11:12+01:00",
+  "updated_label": "Historia zaktualizowana: 29.12.2026 06:11 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2026-12-29T05:05:52+00:00",
   "items": [
     {
       "id": "59ba34098f2c66d7",
-      "title_pl": "Kingdom Holding pozbywa się udziałów w Meta Platforms i innych gigantach",
+      "title_pl": "Kingdom Holding pozbywa się udziałów m.in. w Meta Platforms, Uberze i Alibabie",
       "title_original": "Kingdom Holding: disposed shares in Citigroup, Meta Platforms, Uber, Lyft, JD.com, Alibaba, Baidu, Tencent, Didi, Rio Tinto, BHP, Telefonica",
-      "summary_pl": "Duża wyprzedaż akcji technologicznych przez fundusz może wywrzeć presję na spółki.",
+      "summary_pl": "Duża wyprzedaż akcji technologicznych przez fundusz może zwiększyć krótkoterminową presję.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -1198,15 +1198,15 @@
     {
       "date": "2026-12-29",
       "date_pl": "wtorek, 29.12.2026",
-      "headline_pl": "Atak USA na Kubę i wojna handlowa wpływają na wyceny kontraktów oraz spółek technologicznych",
-      "headline_source": "gemini",
-      "items_sig": "83559cd4f858",
+      "headline_pl": "Akcje spółek surowcowych i metali ziem rzadkich zyskują na fali wojny handlowej",
+      "headline_source": "fallback",
+      "items_sig": "27663a7c0799",
       "items": [
         {
           "id": "59ba34098f2c66d7",
-          "title_pl": "Kingdom Holding pozbywa się udziałów w Meta Platforms i innych gigantach",
+          "title_pl": "Kingdom Holding pozbywa się udziałów m.in. w Meta Platforms, Uberze i Alibabie",
           "title_original": "Kingdom Holding: disposed shares in Citigroup, Meta Platforms, Uber, Lyft, JD.com, Alibaba, Baidu, Tencent, Didi, Rio Tinto, BHP, Telefonica",
-          "summary_pl": "Duża wyprzedaż akcji technologicznych przez fundusz może wywrzeć presję na spółki.",
+          "summary_pl": "Duża wyprzedaż akcji technologicznych przez fundusz może zwiększyć krótkoterminową presję.",
           "category": "RYNEK",
           "impact": 3,
           "direction": "NEUTRALNY",
