@@ -247,6 +247,9 @@ def classify(title: str, desc: str = "") -> dict:
     if ADVICE.search(advice_input) or NON_EVENT.search(t) or re.search(r"recap|stabili[sz]", t):
         return drop("porada/opinia/prognoza/pytanie")
 
+    noise = minor_news_reason(t)
+    if noise:
+        return drop(noise)
     if FJ_PRODUCT.search(t):
         return drop("wykres/aukcja/produkt bez wpływu na US100")
     if re.search(r"\?\s*explained\b|[:\-–]\s*explained\b|\bexplained\s*$", t):
@@ -722,3 +725,86 @@ def apply_macro_pressure(title: str, direction: str) -> str:
                 return "SPADKOWY"
             return "WZROSTOWY"
     return "SPADKOWY"
+
+
+
+# --- 29.12 wieczór: kolejne błędne tłumaczenia, powtórzenia i drobne wiadomości ---
+def minor_news_reason(t: str) -> str:
+    t = (t or "").lower().replace("’", "'")
+    broad = bool(re.search(r"\b(nasdaq|s&p 500|wall street|stock futures|us stocks|u\.s\. stocks)\b", t))
+    if re.search(r"\bcathie wood\b|\bark invest\b", t) and re.search(r"\b(bets?|buys?|bought|buys? up|sells?|sold|scoops?|loads?|dumps?|picks up|snaps up)\b", t) and not broad:
+        return "zmiana portfela pojedynczego inwestora"
+    if re.search(r"\btransfer(?:s|red)?\b.{0,60}\bshares\b.{0,60}\b(no consideration|family trust|trust|gift|charit\w*)", t) and not broad:
+        return "prywatny transfer akcji"
+    if re.search(r"^\s*(?:\w+\s+)?rewind\s*[-–:]|\bstock take today\b", t):
+        return "powtórka programu"
+    if re.search(r"^(?:apple|microsoft|nvidia|alphabet|google|amazon|meta|tesla)(?:\s*\([^)]*\))?\s+(?:surged|rose|jumped|rallied|fell|dropped|slumped)\s+(?:following|after)\s+record\b", t):
+        return "retrospektywny artykuł o spółce"
+    if re.search(r"\btesla\b.{0,60}\bdoor[- ]handles?\b|\bdoor[- ]handles?\b.{0,60}\btesla\b", t) and not broad:
+        return "drobna informacja o produkcie"
+    if re.search(r"\b3 cash[- ]cow\b|\bcash[- ]cow\b.{0,40}\bstocks\b|\bno matter who wins\b.{0,80}\bstocks\b", t):
+        return "porada inwestycyjna"
+    if re.search(r"\bpoland\b|\btusk\b|\bpolish\b", t) and not broad:
+        if re.search(r"\b(?:prepared|ready|willing)\b.{0,30}\bhost\b.{0,30}\b(?:us|u\.s\.|american|military)\b", t):
+            return "lokalna informacja bez wyraźnego wpływu na US100"
+        if re.search(r"\bdrone\b", t) and re.search(r"\b(evidence|was russian|crashed)\b", t) and not re.search(r"\b(article 4|article 5|invasion|casualties|killed|war on)\b", t):
+            return "lokalna informacja bez wyraźnego wpływu na US100"
+    return ""
+
+
+_story_key_293 = story_key
+
+
+def story_key(title: str) -> str:
+    t = (title or "").lower().replace("’", "'")
+    if re.search(r"\bcxmt\b", t) and re.search(r"\b(?:blacklist|military (?:list|companies)|china military list)\b", t):
+        removed = re.search(r"\b(?:remov\w*|drop\w*|took .{0,12}off|takes? .{0,12}off|taken .{0,12}off|delet\w*|strik\w* .{0,20}off)\b", t)
+        reversal = re.search(r"\b(?:retaliat\w*|revers\w*|reinstat\w*|lawsuit|sues?|appeal\w*|china (?:responds?|slams?|critic\w*|warns?)|adds?|added back)\b", t)
+        if removed and not reversal:
+            return "us-military-list-removal"
+
+    k = _story_key_293(title)
+    if k:
+        return k
+
+    # Poranne omówienia spadków kontraktów z tego samego powodu.
+    if re.match(r"\s*(?:u\.?s\.?\s+)?(?:wall street\s+|wall st\.?\s+)?(?:stock\s+|equity\s+|index\s+|nasdaq(?: 100)?\s+|s&p(?: 500)?\s+|dow(?: jones)?\s+)?futures\b", t):
+        if re.search(r"\b(?:fall\w*|fell|slip\w*|drop\w*|dip\w*|declin\w*|lower|slid\w*|sink\w*|sank|tumbl\w*|down)\b", t) and not re.search(r"\b(?:rebound\w*|recover\w*|revers\w*)\b|\bfutures\s+(?:rise|rises|rising|higher)\b", t):
+            if re.search(r"\byields?\b", t) and re.search(r"\byields?\b.{0,25}\b(?:ris\w*|rose|climb\w*|jump\w*|surg\w*|hit\w*|soar\w*)|\b(?:yields?\s+rise|higher|rising|surging|climbing)\s+(?:(?:bond|treasury|us|u\.s\.)\s+)*yields?\b", t):
+                if not re.search(r"\d+(?:\.\d+)?\s*%", t):
+                    return "premarket-futures-fall-rising-yields"
+    return ""
+
+
+_fix_market_translation_293 = fix_market_translation
+
+
+def fix_market_translation(original: str, polish: str) -> str:
+    s = _fix_market_translation_293(original, polish)
+    if not s:
+        return s
+    o = (original or "").lower().replace("’", "'")
+
+    if re.search(r"\bchina(?:'s)?\s+(?:ai\s+)?chip curbs\b", o):
+        s = re.sub(r",\s*gdy na Wall Street odbijają się spadki cen chipów w Chinach i rentowności obligacji skarbowych\b",
+                   " pod presją ograniczeń dotyczących chipów dla Chin i rentowności amerykańskich obligacji", s, flags=re.I)
+        s = re.sub(r"\bspadki cen chipów w Chinach\b", "ograniczenia dotyczące chipów dla Chin", s, flags=re.I)
+    if re.search(r"\b(?:tougher|stricter|tighter|harsher)\b.{0,40}\b(?:curbs|restrictions|controls)\b", o):
+        s = re.sub(r"\bostrożniejs(ze|zych|zymi|zym)\s+(ograniczeni\w*|restrykcj\w*|kontrol\w*)",
+                   lambda m: (lambda w: w.capitalize() if m.group(0)[0].isupper() else w)({"ze": "zaostrzone", "zych": "zaostrzonych", "zymi": "zaostrzonymi", "zym": "zaostrzonym"}[m.group(1).lower()]) + " " + m.group(2),
+                   s, flags=re.I)
+    if re.search(r"\b(?:fed|fomc|federal reserve)\b.{0,15}\bminutes\b|\bminutes\b.{0,15}\b(?:fed|fomc)\b", o):
+        s = re.sub(r"\bna minutes (?:Fed|FOMC)\b", lambda m: "na protokół z posiedzenia " + m.group(0).split()[-1], s, flags=re.I)
+        s = re.sub(r"\b(?:Fed|FOMC) minutes\b|\bminutes (?:Fed|FOMC)\b", "protokół z posiedzenia Fed", s, flags=re.I)
+    if re.search(r"\binvestors\b", o):
+        s = re.sub(r"\binwestorursi\b", "inwestorzy", s, flags=re.I)
+    if re.search(r"\b(?:june|march|september|december) quarter\b", o):
+        s = re.sub(r"\bw czerwcu w kwartale\b", "w kwartale zakończonym w czerwcu", s, flags=re.I)
+    if re.search(r";\s*[^;]+,\s*[^;]+\s+lead\s*$", o):
+        s = re.sub(r";\s*([^;]+?),\s*(?:kierownik|lider|szef)\s+([^;]+)$",
+                   lambda m: "; największe spadki notują " + m.group(1) + " i " + m.group(2)
+                   if re.search(r"\bfall|drop|declin|slip|lower\b", o)
+                   else "; prowadzą " + m.group(1) + " i " + m.group(2), s, flags=re.I)
+    if re.search(r"\bodds\b|\bchance\w*\b|\bprobabilit\w*\b", o) and re.search(r"\b(?:climb|rise|jump|increase|surge)s?\s+to\b", o) and not re.search(r"\b(?:will|could|may|expected)\b", o):
+        s = re.sub(r"\bwzrosną do (\d+(?:[,.]\d+)?\s?%)", r"rosną do \1", s, flags=re.I)
+    return s
