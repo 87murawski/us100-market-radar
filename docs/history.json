@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T17:16:05+01:00",
-  "updated_label": "Historia zaktualizowana: 29.12.2026 17:16 (czas PL)",
+  "updated_at": "2026-12-29T17:21:11+01:00",
+  "updated_label": "Historia zaktualizowana: 29.12.2026 17:21 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-29T16:11:04+00:00",
+  "last_headline_ai_at": "2026-12-29T16:21:11+00:00",
   "items": [
     {
       "id": "0857220ab826af20",
@@ -22,9 +22,9 @@
     },
     {
       "id": "ea63ef9a88bf127e",
-      "title_pl": "Wall Street waha się, obligacje USA spadają w oczekiwaniu na protokół Fed",
+      "title_pl": "Wall Street waha się, rentowności obligacji USA spadają przed publikacją protokołu Fedu",
       "title_original": "Wall Street churns, US bonds fall as Fed minutes awaited",
-      "summary_pl": "Oczekiwanie na zapisy z posiedzenia Rezerwy Federalnej ogranicza zmienność.",
+      "summary_pl": "Oczekiwanie na zapiski z posiedzenia Rezerwy Federalnej hamuje wyraźniejsze ruchy inwestorów.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -53,9 +53,9 @@
     },
     {
       "id": "85af1d6c40fed2de",
-      "title_pl": "Amerykański rynek akcji: Nvidia odbija po wyprzedaży",
+      "title_pl": "Nvidia odbija po wyprzedaży, ale główne indeksy ruszają się słabo na otwarciu",
       "title_original": "US Stock Market Today: Nvidia Bounces After Selloff, But Dow, S&P 500 Barely Move At Open",
-      "summary_pl": "Odbicie akcji Nvidii wspiera sentyment w segmencie technologznym.",
+      "summary_pl": "Lider sektora AI próbuje odrabiać straty przy neutralnym nastawieniu szerszego rynku.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -83,9 +83,9 @@
     },
     {
       "id": "ea11686d0f025c65",
-      "title_pl": "Pentagon usuwa CXMT z czarnej listy, Micron spada",
+      "title_pl": "Pentagon usuwa chińskie CXMT z czarnej listy, akcje Micron tracą",
       "title_original": "Plot Twist: Trump’s Pentagon Drops China’s CXMT From Its Blacklist. Micron Falls, but CXMT’s HBM Trails by a Generation",
-      "summary_pl": "Zmiana restrykcji wobec chińskich spółek memory ułatwia zakupy Apple i wpływa na Micron.",
+      "summary_pl": "Zmiana restrykcji ułatwia Apple zakup pamięci z Chin, co wpływa na rynek półprzewodników.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -190,9 +190,9 @@
     },
     {
       "id": "fd5ad7bc9eca8a29",
-      "title_pl": "Kontrakty terminowe na Wall Street niżej przy wyższych rentownościach obligacji",
+      "title_pl": "Kontrakty na Wall Street lekko zniżkują w obliczu wyższych rentowności obligacji",
       "title_original": "Wall Street Futures Lean Lower Amid Higher Bond Yields",
-      "summary_pl": "Wzrost rentowności obligacji skarbowych wywiera presję na technologiczne akcje.",
+      "summary_pl": "Rosnące rentowności długu rządowego hamują popyt na akcje wzrostowe i technologiczne.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -1645,9 +1645,9 @@
     {
       "date": "2026-12-29",
       "date_pl": "wtorek, 29.12.2026",
-      "headline_pl": "Akcje spółek surowcowych rosną po eskalacji wojny handlowej USA-Chiny",
-      "headline_source": "fallback",
-      "items_sig": "e34f05fd81c1",
+      "headline_pl": "Kontrakty na Wall Street spadają pod wpływem ograniczeń chipowych, napięć geopolitycznych i wzrostu rentowności obligacji",
+      "headline_source": "gemini",
+      "items_sig": "88d402712107",
       "items": [
         {
           "id": "0857220ab826af20",
@@ -1666,9 +1666,9 @@
         },
         {
           "id": "ea63ef9a88bf127e",
-          "title_pl": "Wall Street waha się, obligacje USA spadają w oczekiwaniu na protokół Fed",
+          "title_pl": "Wall Street waha się, rentowności obligacji USA spadają przed publikacją protokołu Fedu",
           "title_original": "Wall Street churns, US bonds fall as Fed minutes awaited",
-          "summary_pl": "Oczekiwanie na zapisy z posiedzenia Rezerwy Federalnej ogranicza zmienność.",
+          "summary_pl": "Oczekiwanie na zapiski z posiedzenia Rezerwy Federalnej hamuje wyraźniejsze ruchy inwestorów.",
           "category": "RYNEK",
           "impact": 3,
           "direction": "SPADKOWY",
@@ -1697,9 +1697,9 @@
         },
         {
           "id": "85af1d6c40fed2de",
-          "title_pl": "Amerykański rynek akcji: Nvidia odbija po wyprzedaży",
+          "title_pl": "Nvidia odbija po wyprzedaży, ale główne indeksy ruszają się słabo na otwarciu",
           "title_original": "US Stock Market Today: Nvidia Bounces After Selloff, But Dow, S&P 500 Barely Move At Open",
-          "summary_pl": "Odbicie akcji Nvidii wspiera sentyment w segmencie technologznym.",
+          "summary_pl": "Lider sektora AI próbuje odrabiać straty przy neutralnym nastawieniu szerszego rynku.",
           "category": "RYNEK",
           "impact": 3,
           "direction": "SPADKOWY",
@@ -1727,9 +1727,9 @@
         },
         {
           "id": "ea11686d0f025c65",
-          "title_pl": "Pentagon usuwa CXMT z czarnej listy, Micron spada",
+          "title_pl": "Pentagon usuwa chińskie CXMT z czarnej listy, akcje Micron tracą",
           "title_original": "Plot Twist: Trump’s Pentagon Drops China’s CXMT From Its Blacklist. Micron Falls, but CXMT’s HBM Trails by a Generation",
-          "summary_pl": "Zmiana restrykcji wobec chińskich spółek memory ułatwia zakupy Apple i wpływa na Micron.",
+          "summary_pl": "Zmiana restrykcji ułatwia Apple zakup pamięci z Chin, co wpływa na rynek półprzewodników.",
           "category": "MAKRO",
           "impact": 3,
           "direction": "SPADKOWY",
@@ -1834,9 +1834,9 @@
         },
         {
           "id": "fd5ad7bc9eca8a29",
-          "title_pl": "Kontrakty terminowe na Wall Street niżej przy wyższych rentownościach obligacji",
+          "title_pl": "Kontrakty na Wall Street lekko zniżkują w obliczu wyższych rentowności obligacji",
           "title_original": "Wall Street Futures Lean Lower Amid Higher Bond Yields",
-          "summary_pl": "Wzrost rentowności obligacji skarbowych wywiera presję na technologiczne akcje.",
+          "summary_pl": "Rosnące rentowności długu rządowego hamują popyt na akcje wzrostowe i technologiczne.",
           "category": "RYNEK",
           "impact": 3,
           "direction": "SPADKOWY",
