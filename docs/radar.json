@@ -1,22 +1,22 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T08:35:48+01:00",
-  "updated_time_pl": "08:35",
-  "updated_label": "Aktualizacja: 08:35 (czas PL)",
+  "updated_at": "2026-12-29T08:41:17+01:00",
+  "updated_time_pl": "08:41",
+  "updated_label": "Aktualizacja: 08:41 (czas PL)",
   "market": {
     "symbol": "NQ=F",
     "label": "US100 (NQ=F · opóźnienie ok. 10 min · nie XTB)",
-    "price": 28257.5,
-    "price_pl": "28 257,5",
+    "price": 28252.0,
+    "price_pl": "28 252,0",
     "prev_close": 28184.75,
-    "change_pct": 0.258,
-    "change_pl": "+0,26% · vs poprzednie rozliczenie NQ=F",
+    "change_pct": 0.239,
+    "change_pl": "+0,24% · vs poprzednie rozliczenie NQ=F",
     "market_open": true,
     "data_stale": false,
     "status": "OTWARTY",
-    "last_trade_pl": "29.12.2026 08:25",
-    "last_trade_ts": 1798529140,
-    "day_high": 28258.75,
+    "last_trade_pl": "29.12.2026 08:31",
+    "last_trade_ts": 1798529476,
+    "day_high": 28259.0,
     "day_low": 28130.25,
     "data_ok": true,
     "note": "Cena kontraktu futures NQ=F z Yahoo Finance jest opóźniona o ok. 10 min i może różnić się od XTB. Tendencja i strzałka 'teraz' są liczone z NQ=F. Zmiana vs poprzednie rozliczenie NQ=F: 28 184,75.",
@@ -27,25 +27,25 @@
   "trend": {
     "status": "WZROSTOWY",
     "basis": "Trend: NQ=F (opóźnienie ok. 10 min) · 15m",
-    "detail": "EMA20 > EMA50 · RSI 61",
-    "ema5": 28239.69,
-    "ema20": 28221.72,
-    "ema50": 28186.32,
-    "rsi14": 60.7,
-    "atr14": 29.69,
-    "ema_gap_atr": 1.192,
-    "ema20_slope_1h": 8.67,
-    "close_15m": 28257.5,
-    "strength": 91,
+    "detail": "EMA20 > EMA50 · RSI 60",
+    "ema5": 28243.13,
+    "ema20": 28223.33,
+    "ema50": 28183.8,
+    "rsi14": 60.3,
+    "atr14": 30.17,
+    "ema_gap_atr": 1.31,
+    "ema20_slope_1h": 9.46,
+    "close_15m": 28252.0,
+    "strength": 93,
     "interval": "15m",
     "source": "NQ=F",
     "move_now": {
-      "status": "WZROSTOWY",
+      "status": "KONSOLIDACJA",
       "label": "teraz",
       "basis": "1m · ostatnie 25 min",
-      "bar_ts": 1798529140,
+      "bar_ts": 1798529476,
       "range_high": 28262.25,
-      "range_low": 28211.5
+      "range_low": 28227.25
     }
   },
   "news": [
@@ -112,21 +112,6 @@
       "sentiment_pl": "NIEKORZYSTNA"
     },
     {
-      "id": "2d3b44f44206e164",
-      "source": "Yahoo Finance AAPL",
-      "url": "https://stocktwits.com/news-articles/markets/equity/pressure-for-micron-and-sk-hynix-but-a-boon-for-apple-pentagon-removes-china-s-biggest-dram-supplier-from-military-blacklist/cNdwXGDRaaF?.tsrc=rss",
-      "title_original": "Pressure For Micron And SK Hynix, But A Boon For Apple? Pentagon Removes China’s Biggest DRAM Supplier From Military Blacklist",
-      "published_at": "2026-12-29T03:21+01:00",
-      "time_pl": "03:21",
-      "title_pl": "Presja na Micron i SK Hynix, ale szansa dla Apple po decyzji Pentagonu",
-      "summary_pl": "Zmiany w czarnej liście dostawców z Chin tworzą mieszane perspektywy dla poszczególnych gigantów.",
-      "category": "RYNEK",
-      "impact": 3,
-      "direction": "NEUTRALNY",
-      "ai": "gemini",
-      "sentiment_pl": "NEUTRALNA"
-    },
-    {
       "id": "6aa9ee4e931412a7",
       "source": "Google News Big Tech / Livemint",
       "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQR2pLb2U2Xy00QnduS2J0VGN0cEN3dFM5dEtPZk52UEl3UWxmVXZmRF80QzU3TGtoYmM1SXFPcVdkVWRPYXJUM1NSbWthTTVZX1RwSXpvSFZ1VW9DWXBmSFQxY2JGUXE4MEg2aFhBTlZiZ1VIVjgwaFpqYjFWWl9FVnN0XzVGUzFETFMtVk01VlJQUTFzN2NldkdLUGVXSXNDZENhTDJ4d2hacHBZeThDT05XbFB1MERsSVRWTjEtQ0dwazctSlpzNGlJRXEwYXY0ZmpKREtEb2xzemlUZVFsTWlOTWY4R2MyMGJuMENYTFR1cjFNSVpKM1lVSlBteWNkYnZkVmNaMVJuMTM1ZFdmdtIBlgJBVV95cUxORjdSTGJ2b3Y3V3AzWTFtSnNKYS01ZE5jZkF5NnI2ZFRhOTdGM3VCOENoejNpMGZNcTZGSU9OckVLSGgzOTdfUmFaemlpUnkyZVp0MHlKZEtybm9SeHkwajlmcnE5aHVWSTFRRWJVLXZFcU9uRnFjbDRYbTktQjNzVUV5Xy12QnFSOUFfc1d6Um9FcnRjMG1aUGtVUFQ5RFhSZEhqa2U5bEd5Zmlpd0VXNy02Q0dqNG51Zk94R2NmS1JBWUplb042RDlxTF81bmNCQ01BbnJ4V3ZIMHpqMUlwTnM5MEZETnktMGRHSW5MWlBNeFlUaDRTRDBTTldqRGt2MldMbXZHQzE4elU2aVhWVzBmanhBdw?oc=5",
@@ -143,34 +128,35 @@
       "sentiment_pl": "NIEKORZYSTNA"
     },
     {
+      "id": "2d3b44f44206e164",
+      "source": "Yahoo Finance AAPL",
+      "url": "https://stocktwits.com/news-articles/markets/equity/pressure-for-micron-and-sk-hynix-but-a-boon-for-apple-pentagon-removes-china-s-biggest-dram-supplier-from-military-blacklist/cNdwXGDRaaF?.tsrc=rss",
+      "title_original": "Pressure For Micron And SK Hynix, But A Boon For Apple? Pentagon Removes China’s Biggest DRAM Supplier From Military Blacklist",
+      "published_at": "2026-12-29T03:21+01:00",
+      "time_pl": "03:21",
+      "title_pl": "Pressure For Micron And SK Hynix, But A Boon For Apple? Pentagon Removes China’s Biggest DRAM Supplier From Military Blacklist",
+      "summary_pl": "Wiadomość rynkowa (Yahoo Finance AAPL) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "category": "RYNEK",
+      "impact": 3,
+      "direction": "NEUTRALNY",
+      "ai": "fallback",
+      "sentiment_pl": "NEUTRALNA"
+    },
+    {
       "id": "3ccffc53c25ab2c5",
       "source": "Google News Nasdaq / TV News Check",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdzVzWV9DQWw5NkRvWENab3YyWXd4OHdyRERZb2dkQkNGUmg5c3JjMWNGSF9UeFpnZWRVRWpiMUtVaE1hTE43bFVoZElDRVlrNmFnemtKWVpuS21DMkUxcFJWdWVsXzhlcjFKVFdNRHRGRWk1bmFpQzFTSzNQLWx1blBZR2xWRW5LeksyZEdBZXQ?oc=5",
       "title_original": "Dow Drops 57, Nasdaq Slides 97, S&P 500 Loses 12",
       "published_at": "2026-12-28T22:34+01:00",
       "time_pl": "28.12 22:34",
-      "title_pl": "Notowania indeksów: Nasdaq traci 97 punktów",
-      "summary_pl": "Korekta na technologicznych spółkach sprowadziła Nasdaq na niższe poziomy.",
+      "title_pl": "Dow spada 57, Nasdaq spada 97, S&P 500 traci 12",
+      "summary_pl": "Wiadomość rynkowa (Google News Nasdaq / TV News Check) dotycząca spółek lub nastrojów na giełdzie USA.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "SPADKOWY",
-      "ai": "gemini",
+      "ai": "fallback",
+      "translated_by": "mt",
       "sentiment_pl": "NIEKORZYSTNA"
-    },
-    {
-      "id": "fe4404097e9d5ce8",
-      "source": "Yahoo Finance MSFT",
-      "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-corp-msft-surged-azure-193848264.html?.tsrc=rss",
-      "title_original": "Microsoft Corp. (MSFT) Surged as Azure Acceleration Calms AI Spending Fears",
-      "published_at": "2026-12-28T20:38+01:00",
-      "time_pl": "28.12 20:38",
-      "title_pl": "Microsoft rośnie dzięki przyspieszeniu usługi Azure i mniejszym obawom o wydatki na AI",
-      "summary_pl": "Silne wyniki chmurowe giganta technologicznego wspierają nastroje wokół inwestycji w sztuczną inteligencję.",
-      "category": "RYNEK",
-      "impact": 3,
-      "direction": "NEUTRALNY",
-      "ai": "gemini",
-      "sentiment_pl": "NEUTRALNA"
     },
     {
       "id": "fb0e3f5b62e6cf86",
@@ -220,22 +206,6 @@
       "sentiment_pl": "NEUTRALNA"
     },
     {
-      "id": "80baaf167fbc72a0",
-      "source": "FinancialJuice",
-      "url": "https://www.financialjuice.com/News/9909921/Chinas-foreign-minister-we-continue-advancing-peace-talks-and-political-resolution-of-hotspot-issues.aspx?xy=rss",
-      "title_original": "China's foreign minister: we continue advancing peace talks and political resolution of hotspot issues",
-      "published_at": "2026-12-29T03:01+01:00",
-      "time_pl": "03:01",
-      "title_pl": "Minister spraw zagranicznych Chin: kontynuujemy rozmowy pokojowe i polityczne rozwiązywanie problemów związanych z hotspotami",
-      "summary_pl": "Wiadomość rynkowa (FinancialJuice) dotycząca spółek lub nastrojów na giełdzie USA.",
-      "category": "WAŻNE",
-      "impact": 4,
-      "direction": "WZROSTOWY",
-      "ai": "fallback",
-      "translated_by": "mt",
-      "sentiment_pl": "KORZYSTNA"
-    },
-    {
       "id": "59ba34098f2c66d7",
       "source": "FinancialJuice",
       "url": "https://www.financialjuice.com/News/9910075/Kingdom-Holding-disposed-shares-in-Citigroup-Meta-Platforms-Uber-Lyft-JDcom-Alibaba-Baidu-Tencent-Didi-Rio-Tinto-BHP-Telefonica.aspx?xy=rss",
@@ -267,6 +237,22 @@
       "sentiment_pl": "KORZYSTNA"
     },
     {
+      "id": "80baaf167fbc72a0",
+      "source": "FinancialJuice",
+      "url": "https://www.financialjuice.com/News/9909921/Chinas-foreign-minister-we-continue-advancing-peace-talks-and-political-resolution-of-hotspot-issues.aspx?xy=rss",
+      "title_original": "China's foreign minister: we continue advancing peace talks and political resolution of hotspot issues",
+      "published_at": "2026-12-29T03:01+01:00",
+      "time_pl": "03:01",
+      "title_pl": "Minister spraw zagranicznych Chin: kontynuujemy rozmowy pokojowe i polityczne rozwiązywanie problemów związanych z hotspotami",
+      "summary_pl": "Wiadomość rynkowa (FinancialJuice) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "category": "WAŻNE",
+      "impact": 4,
+      "direction": "WZROSTOWY",
+      "ai": "fallback",
+      "translated_by": "mt",
+      "sentiment_pl": "KORZYSTNA"
+    },
+    {
       "id": "eb9c315c119e5457",
       "source": "Google News Big Tech / BigGo Finance",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1NZ0J5NHhoZnAzV21ucEpvN1liTXJqeUN1MGR2QUxwOFRqLU1KY1NQSG4xLUU1QlpWYVllU0RZb1o1Sm1jUkl6WGlZYmN1WU1HdEJYT1FIbjROV3Z1Q3F4UlRZTURGbVdlQlM1OTllM0QzMXpfMmc?oc=5",
@@ -295,6 +281,21 @@
       "direction": "SPADKOWY",
       "ai": "gemini",
       "sentiment_pl": "NIEKORZYSTNA"
+    },
+    {
+      "id": "fe4404097e9d5ce8",
+      "source": "Yahoo Finance MSFT",
+      "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-corp-msft-surged-azure-193848264.html?.tsrc=rss",
+      "title_original": "Microsoft Corp. (MSFT) Surged as Azure Acceleration Calms AI Spending Fears",
+      "published_at": "2026-12-28T20:38+01:00",
+      "time_pl": "28.12 20:38",
+      "title_pl": "Microsoft rośnie dzięki przyspieszeniu usługi Azure i mniejszym obawom o wydatki na AI",
+      "summary_pl": "Silne wyniki chmurowe giganta technologicznego wspierają nastroje wokół inwestycji w sztuczną inteligencję.",
+      "category": "RYNEK",
+      "impact": 3,
+      "direction": "NEUTRALNY",
+      "ai": "gemini",
+      "sentiment_pl": "NEUTRALNA"
     },
     {
       "id": "e28bfdfc7f852a6b",
@@ -359,12 +360,12 @@
     }
   ],
   "analysis": {
-    "text_pl": "Na interwale 15m kontrakt NQ=F pokazuje tendencję wzrostową (EMA20 > EMA50 · RSI 61), kupujący mają przewagę. Najważniejsze czynniki: „Atak USA na Kubę powoduje wzrost dolara i spadek kontraktów terminowych na akcje” (wpływ 4/5) oraz „Akcje CXMT rosną po usunięciu firmy z chińskiej czarnej listy wojskowej” (wpływ 4/5); kierunek warto potwierdzić na wykresie.",
+    "text_pl": "Na interwale 15m kontrakt NQ=F pokazuje tendencję wzrostową (EMA20 > EMA50 · RSI 60), kupujący mają przewagę. Najważniejsze czynniki: „Atak USA na Kubę powoduje wzrost dolara i spadek kontraktów terminowych na akcje” (wpływ 4/5) oraz „Akcje CXMT rosną po usunięciu firmy z chińskiej czarnej listy wojskowej” (wpływ 4/5); kierunek warto potwierdzić na wykresie.",
     "source": "fallback"
   },
   "meta": {
     "ai": "fallback",
-    "ai_note": "gemini-flash-latest: HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do | ponowienie Gemini najwcześniej po 10 min",
+    "ai_note": "gemini-flash-latest: HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do | ponowienie Gemini najwcześniej po 10 min | ponowienie Gemini najwcześniej po 10 min",
     "news_count": 20,
     "feeds": [
       "FinancialJuice: 100",
@@ -384,7 +385,7 @@
       "Google News Fed: 100",
       "Google News Big Tech: 100",
       "Google News Geopolitics: 100",
-      "Federal Reserve: BLAD HTTPError"
+      "Federal Reserve: 20"
     ],
     "push_sent": [],
     "generator": "us100-market-radar backend",
