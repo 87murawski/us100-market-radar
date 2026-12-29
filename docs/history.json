@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T09:25:50+01:00",
-  "updated_label": "Historia zaktualizowana: 29.12.2026 09:25 (czas PL)",
+  "updated_at": "2026-12-29T09:31:24+01:00",
+  "updated_label": "Historia zaktualizowana: 29.12.2026 09:31 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-29T08:25:50+00:00",
+  "last_headline_ai_at": "2026-12-29T08:31:24+00:00",
   "items": [
     {
       "id": "8fd4d5dcae7c4ea3",
@@ -52,9 +52,9 @@
     },
     {
       "id": "59ba34098f2c66d7",
-      "title_pl": "Kingdom Holding wyprzedaje pakiety akcji gigantów technologicznych",
+      "title_pl": "Kingdom Holding pozbywa się akcji m.in. Meta Platforms i Alibaby",
       "title_original": "Kingdom Holding: disposed shares in Citigroup, Meta Platforms, Uber, Lyft, JD.com, Alibaba, Baidu, Tencent, Didi, Rio Tinto, BHP, Telefonica",
-      "summary_pl": "Duże przetasowania w portfelach instytucjonalnych mogą generować punktową presję na spółki Big Tech.",
+      "summary_pl": "Duża wyprzedaż akcji technologicznych przez fundusz zwiększa podaż walorów takich jak Meta.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -97,9 +97,9 @@
     },
     {
       "id": "712bfffb8d089d38",
-      "title_pl": "Akcje spółek surowcowych rosną w cieniu konfliktu z Chinami",
+      "title_pl": "Akcje spółek surowcowych rosną po zaostrzeniu wojny handlowej US-Chiny",
       "title_original": "US markets today: USA Rare Earth, MP Materials and other rare earth stocks jump after escalation in US-China trade war",
-      "summary_pl": "Eskalacja napięć handlowych przekierowuje kapitał w stronę alternatywnych dostawców metali rzadkich.",
+      "summary_pl": "Konflikt handlowy przekierowuje kapitał w stronę spółek wydobywczych metali ziem rzadkich.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "WZROSTOWY",
@@ -172,9 +172,9 @@
     },
     {
       "id": "fb0e3f5b62e6cf86",
-      "title_pl": "Trump chce niższych stóp, a Wall Street dyskutuje o skali poluzowania",
+      "title_pl": "Trump chce niższych stóp procentowych, a Wall Street debatuje nad ścieżką Fedu",
       "title_original": "Trump Wants Lower Interest Rates. Wall Street Is Debating How High They’ll Go.",
-      "summary_pl": "Oczekiwania wobec przyszłej polityki monetarnej Fedu pozostają głównym punktem debaty rynkowej.",
+      "summary_pl": "Presja polityczna na stopy procentowe potęguje niepewność co do przyszłej polityki monetarnej.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -1273,9 +1273,9 @@
     {
       "date": "2026-12-29",
       "date_pl": "wtorek, 29.12.2026",
-      "headline_pl": "Nasdaq spada pod wplywem restrykcji wobec Chin i obaw inflacyjnych przed posiedzeniem Fed",
+      "headline_pl": "Nasdaq spada w cieniu restrykcji wobec Chin i obaw o stopy procentowe Fedu",
       "headline_source": "gemini",
-      "items_sig": "4251a6921c10",
+      "items_sig": "7208207ca807",
       "items": [
         {
           "id": "8fd4d5dcae7c4ea3",
@@ -1324,9 +1324,9 @@
         },
         {
           "id": "59ba34098f2c66d7",
-          "title_pl": "Kingdom Holding wyprzedaje pakiety akcji gigantów technologicznych",
+          "title_pl": "Kingdom Holding pozbywa się akcji m.in. Meta Platforms i Alibaby",
           "title_original": "Kingdom Holding: disposed shares in Citigroup, Meta Platforms, Uber, Lyft, JD.com, Alibaba, Baidu, Tencent, Didi, Rio Tinto, BHP, Telefonica",
-          "summary_pl": "Duże przetasowania w portfelach instytucjonalnych mogą generować punktową presję na spółki Big Tech.",
+          "summary_pl": "Duża wyprzedaż akcji technologicznych przez fundusz zwiększa podaż walorów takich jak Meta.",
           "category": "RYNEK",
           "impact": 3,
           "direction": "NEUTRALNY",
@@ -1369,9 +1369,9 @@
         },
         {
           "id": "712bfffb8d089d38",
-          "title_pl": "Akcje spółek surowcowych rosną w cieniu konfliktu z Chinami",
+          "title_pl": "Akcje spółek surowcowych rosną po zaostrzeniu wojny handlowej US-Chiny",
           "title_original": "US markets today: USA Rare Earth, MP Materials and other rare earth stocks jump after escalation in US-China trade war",
-          "summary_pl": "Eskalacja napięć handlowych przekierowuje kapitał w stronę alternatywnych dostawców metali rzadkich.",
+          "summary_pl": "Konflikt handlowy przekierowuje kapitał w stronę spółek wydobywczych metali ziem rzadkich.",
           "category": "WAŻNE",
           "impact": 4,
           "direction": "WZROSTOWY",
@@ -1432,9 +1432,9 @@
     {
       "date": "2026-12-28",
       "date_pl": "poniedziałek, 28.12.2026",
-      "headline_pl": "Kontrakty na Nasdaq tracą w reakcji na sytuację wokół Kuby oraz nowe przepisy dotyczące chipów AI",
+      "headline_pl": "Kontrakty na Nasdaq 100 tracą pod wpływem wydarzeń na Kubie i spadków w sektorze półprzewodników",
       "headline_source": "gemini",
-      "items_sig": "849ba6bbb56e",
+      "items_sig": "bca34fc86505",
       "items": [
         {
           "id": "3ccffc53c25ab2c5",
@@ -1453,9 +1453,9 @@
         },
         {
           "id": "fb0e3f5b62e6cf86",
-          "title_pl": "Trump chce niższych stóp, a Wall Street dyskutuje o skali poluzowania",
+          "title_pl": "Trump chce niższych stóp procentowych, a Wall Street debatuje nad ścieżką Fedu",
           "title_original": "Trump Wants Lower Interest Rates. Wall Street Is Debating How High They’ll Go.",
-          "summary_pl": "Oczekiwania wobec przyszłej polityki monetarnej Fedu pozostają głównym punktem debaty rynkowej.",
+          "summary_pl": "Presja polityczna na stopy procentowe potęguje niepewność co do przyszłej polityki monetarnej.",
           "category": "MAKRO",
           "impact": 3,
           "direction": "SPADKOWY",
