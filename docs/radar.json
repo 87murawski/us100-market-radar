@@ -1,21 +1,21 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T18:51:01+01:00",
-  "updated_time_pl": "18:51",
-  "updated_label": "Aktualizacja: 18:51 (czas PL)",
+  "updated_at": "2026-12-29T18:55:55+01:00",
+  "updated_time_pl": "18:55",
+  "updated_label": "Aktualizacja: 18:55 (czas PL)",
   "market": {
     "symbol": "^NDX",
     "label": "US100 (^NDX · na żywo · nie XTB)",
-    "price": 27824.19,
-    "price_pl": "27 824,2",
+    "price": 27829.05,
+    "price_pl": "27 829,0",
     "prev_close": 27924.63,
-    "change_pct": -0.36,
-    "change_pl": "-0,36% · vs poprzednie zamknięcie ^NDX",
+    "change_pct": -0.342,
+    "change_pl": "-0,34% · vs poprzednie zamknięcie ^NDX",
     "market_open": true,
     "data_stale": false,
     "status": "NA ŻYWO",
-    "last_trade_pl": "29.12.2026 18:51",
-    "last_trade_ts": 1798566662,
+    "last_trade_pl": "29.12.2026 18:55",
+    "last_trade_ts": 1798566955,
     "day_high": 27943.498,
     "day_low": 27801.898,
     "data_ok": true,
@@ -26,28 +26,28 @@
   },
   "trend": {
     "status": "SPADKOWY",
-    "basis": "Trend na żywo: ^NDX 18:51",
-    "detail": "Cena < EMA20 · RSI 44 (tło: EMA20 > EMA50)",
-    "ema5": 27826.84,
-    "ema20": 27854.56,
-    "ema50": 27844.84,
-    "rsi14": 43.9,
-    "atr14": 37.34,
-    "ema_gap_atr": 0.26,
-    "ema20_slope_1h": -18.43,
-    "close_15m": 27824.19,
-    "strength": 50,
+    "basis": "Trend na żywo: ^NDX 18:55",
+    "detail": "Cena < EMA20 · RSI 45 (tło: EMA20 > EMA50)",
+    "ema5": 27830.26,
+    "ema20": 27855.72,
+    "ema50": 27845.34,
+    "rsi14": 44.8,
+    "atr14": 37.75,
+    "ema_gap_atr": 0.275,
+    "ema20_slope_1h": -17.27,
+    "close_15m": 27829.05,
+    "strength": 52,
     "interval": "15m",
     "source": "^NDX",
-    "source_time_pl": "18:51",
-    "source_change_pct": -0.36,
+    "source_time_pl": "18:55",
+    "source_change_pct": -0.342,
     "move_now": {
-      "status": "SPADKOWY",
+      "status": "KONSOLIDACJA",
       "label": "teraz",
       "basis": "1m · ostatnie 25 min",
-      "bar_ts": 1798566659,
-      "range_high": 676.81,
-      "range_low": 675.77
+      "bar_ts": 1798566952,
+      "range_high": 676.62,
+      "range_low": 675.87
     }
   },
   "news": [
@@ -104,8 +104,8 @@
       "title_original": "Wall Street churns, US bonds fall as Fed minutes awaited",
       "published_at": "2026-12-29T16:13+01:00",
       "time_pl": "16:13",
-      "title_pl": "Wall Street nerwowa, obligacje USA spadają w oczekiwaniu na minuty Fedu",
-      "summary_pl": "Oczekiwanie na publikację protokołu z posiedzenia Fedu zwiększa ostrożność inwestorów na rynku akcji.",
+      "title_pl": "Wall Street nerwowa, obligacje USA spadają w oczekiwaniu na protokół Fedu",
+      "summary_pl": "Oczekiwanie na zapisy z posiedzenia Fedu oraz spadki na rynku obligacji zwiększają niepewność sesji.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -150,8 +150,8 @@
       "title_original": "Plot Twist: Trump’s Pentagon Drops China’s CXMT From Its Blacklist. Micron Falls, but CXMT’s HBM Trails by a Generation",
       "published_at": "2026-12-29T14:51+01:00",
       "time_pl": "14:51",
-      "title_pl": "Pentagon usuwa chińskiego CXMT z czarnej listy, akcje Micron spadają",
-      "summary_pl": "Decyzja ułatwia Apple i innym producentom zakup pamięci z Chin, co wpływa na wyceny spółek technologicznych.",
+      "title_pl": "Pentagon usuwa chińskie CXMT z czarnej listy, co ułatwia zakupy Apple",
+      "summary_pl": "Decyzja ułatwia Apple i innym producentom pozyskiwanie pamięci z Chin, co może wspierać ich łańcuchy dostaw.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -361,7 +361,7 @@
     }
   ],
   "analysis": {
-    "text_pl": "Instrument ^NDX notowany jest w krótkoterminowym trendzie spadkowym, pozostając poniżej linii EMA20 przy RSI na poziomie 44. Presję na indeks wywierają przede wszystkim trwające napięcia geopolityczne wokół działań militarnych USA na Kubie oraz obostrzenia wokół chińskich chipów.",
+    "text_pl": "Wskaźnik ^NDX znajduje się w trendzie spadkowym, notując cenę poniżej średniej EMA20 przy wskaźniku RSI na poziomie 45. Presję na rynki wywierają przede wszystkim trwające napięcia geopolityczne wokół Kuby oraz restrykcje handlowe w sektorze chipów.",
     "source": "gemini"
   },
   "meta": {
@@ -379,23 +379,21 @@
       "MarketWatch Bulletins: 10",
       "Yahoo Finance NDX: 20",
       "Yahoo Finance QQQ: 18",
-      "Yahoo Finance NVDA: 18",
-      "Yahoo Finance AAPL: 20",
+      "Yahoo Finance NVDA: 17",
+      "Yahoo Finance AAPL: 19",
       "Yahoo Finance MSFT: 19",
       "Google News Nasdaq: 100",
-      "Google News Fed: BLAD HTTPError",
+      "Google News Fed: 100",
       "Google News Big Tech: 100",
       "Google News Geopolitics: 100",
       "Federal Reserve: 20"
     ],
-    "push_sent": [
-      "CNA938 Rewind – Dzisiejsza inwentaryzacja: grożą cła Trumpa, odporność rynków wisi w powietrzu"
-    ],
+    "push_sent": [],
     "generator": "us100-market-radar backend",
     "ai_state": {
-      "last_attempt_at": "2026-12-29T17:51:01+00:00",
+      "last_attempt_at": "2026-12-29T17:55:55+00:00",
       "last_ok": true,
-      "last_success_at": "2026-12-29T17:51:01+00:00"
+      "last_success_at": "2026-12-29T17:55:55+00:00"
     }
   }
 }
