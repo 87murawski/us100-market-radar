@@ -1,15 +1,15 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T16:05:53+01:00",
-  "updated_label": "Historia zaktualizowana: 29.12.2026 16:05 (czas PL)",
+  "updated_at": "2026-12-29T16:11:08+01:00",
+  "updated_label": "Historia zaktualizowana: 29.12.2026 16:11 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-29T15:05:53+00:00",
+  "last_headline_ai_at": "2026-12-29T15:11:08+00:00",
   "items": [
     {
       "id": "85af1d6c40fed2de",
-      "title_pl": "Giełda amerykańska dziś: Nvidia odbija się po wyprzedaży, ale Dow i S&P 500 ledwo się poruszają na otwarciu",
+      "title_pl": "Nvidia odbija po wyprzedaży na otwarciu sesji w USA",
       "title_original": "US Stock Market Today: Nvidia Bounces After Selloff, But Dow, S&P 500 Barely Move At Open",
-      "summary_pl": "Istotna wiadomość rynkowa (Google News Nasdaq / NDTV Profit) – warto obserwować reakcję US100.",
+      "summary_pl": "Odbicie lidera sztucznej inteligencji wspiera nastroje na szerokim rynku technologznym.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -18,7 +18,7 @@
       "datetime_pl": "29.12.2026 15:39",
       "source": "Google News Nasdaq / NDTV Profit",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQcTNWaEFJczJqa1QwdmdFUHd1eUE3OHg5M2NCbUNsSFRlYkxQNjk1RUcteWtKX3lNOE14WG9NVGdRR3BGd1lBV09rNGQ5dmpCX1QyeWwtMVVuLXJucEZPaWlmUXdWdEM2SDFwbFRJaC1uMUtUSFRoMTVtU2ZmYUhtdkR6dWVhMEdCdVJwbmdmMEpFbklWekV2Znl0cmxvWWlycEFENjRiU3BxeHJVMTBNdGItM3l3MWdKbUlpdlR6cDRYWE9ta3c3Ti130gHSAUFVX3lxTE55SWxpdGdWbFZwUDBSWmhmSXFtUktoNDhYQzdCaGUxLXEtWl9JNmViLWtuWUQ0V3F5bnRnYmk5eWR3WjVBTVZMMS1XVHlLTUtXZ1BQMGtaY3o2SnFydG5DNDNGcHJXU1dJbnFNZk1Odi1Vb1pkbGRDd2pjZTRkLW5ZTFV1c0hManhyaXBPVi00RlhGb3dpdm1hNFVkQmNwSFFXaVZKUjBDX1cyb0I0ellzbTc3ZFEtRUlCYTZEQnVpQTlBWHczN0ZKbk1DOUxzRW9xZw?oc=5",
-      "ai": "fallback"
+      "ai": "gemini"
     },
     {
       "id": "dbc7240a4a691b55",
@@ -37,9 +37,9 @@
     },
     {
       "id": "ea11686d0f025c65",
-      "title_pl": "Pentagon usuwa CXMT z czarnej listy; akcje Micron spadają, z korzyścią dla Apple",
+      "title_pl": "Pentagon usuwa chińską CXMT z czarnej listy, akcje Micron spadają",
       "title_original": "Plot Twist: Trump’s Pentagon Drops China’s CXMT From Its Blacklist. Micron Falls, but CXMT’s HBM Trails by a Generation",
-      "summary_pl": "Zmiana restrykcji ułatwia Apple zakup pamięci z Chin, co wpływa na konkurencyjność Micron.",
+      "summary_pl": "Decyzja ułatwia Apple i innym producentom zakup pamięci z Chin, co wpływa na sektory półprzewodników.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -67,9 +67,9 @@
     },
     {
       "id": "8f52ffd66d10384d",
-      "title_pl": "Rentowności obligacji skarbowych rosną, a 10-latka przekracza 5% przed publikacją protokołu Fed",
+      "title_pl": "Rentowności obligacji skarbowych rosną powyżej 5% przed publikacją protokołu Fedu",
       "title_original": "Treasury yields rise, leaving 10-year yield above 5%, as investors look ahead to Fed minutes",
-      "summary_pl": "Wyższe rentowności obligacji wywierają presję na wyceny spółek wzrostowych z Nasdaq.",
+      "summary_pl": "Wyższe rentowności obligacji mogą ograniczać wyceny spółek wzrostowych z sektora technologicznego.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -144,9 +144,9 @@
     },
     {
       "id": "ab43cde65dd4dc9e",
-      "title_pl": "Amerykańska gospodarka w 2026 roku: Szok energetyczny podbił inflację, a Fed podniósł stopy",
+      "title_pl": "Amerykańska gospodarka w 2026 roku: Szok energetyczny podniósł inflację, a Fed podniósł stopy",
       "title_original": "US Economy in 2026: Energy Shock Lifted Inflation and the Fed Raised Rates Twice",
-      "summary_pl": "Wyższa inflacja i zacieśnianie polityki przez Fed stanowią długoterminowe zagrożenie dla US100.",
+      "summary_pl": "Utrzymująca się presja inflacyjna i wyższe stopy procentowe stanowią fundamentalne obciążenie dla indeksu.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -1568,15 +1568,15 @@
     {
       "date": "2026-12-29",
       "date_pl": "wtorek, 29.12.2026",
-      "headline_pl": "Spadki kontraktów na Wall Street i presja na akcje Nvidia w obliczu rosnących rentowności obligacji oraz obaw o stopy Fed",
+      "headline_pl": "Spadki na Wall Street i przecena Nvidiaspadek kontraktów z powodu rosnących rentowności obligacji i napięć handlowych",
       "headline_source": "gemini",
-      "items_sig": "fd5530bf7c13",
+      "items_sig": "c7f3a054a26b",
       "items": [
         {
           "id": "85af1d6c40fed2de",
-          "title_pl": "Giełda amerykańska dziś: Nvidia odbija się po wyprzedaży, ale Dow i S&P 500 ledwo się poruszają na otwarciu",
+          "title_pl": "Nvidia odbija po wyprzedaży na otwarciu sesji w USA",
           "title_original": "US Stock Market Today: Nvidia Bounces After Selloff, But Dow, S&P 500 Barely Move At Open",
-          "summary_pl": "Istotna wiadomość rynkowa (Google News Nasdaq / NDTV Profit) – warto obserwować reakcję US100.",
+          "summary_pl": "Odbicie lidera sztucznej inteligencji wspiera nastroje na szerokim rynku technologznym.",
           "category": "RYNEK",
           "impact": 3,
           "direction": "SPADKOWY",
@@ -1585,7 +1585,7 @@
           "datetime_pl": "29.12.2026 15:39",
           "source": "Google News Nasdaq / NDTV Profit",
           "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQcTNWaEFJczJqa1QwdmdFUHd1eUE3OHg5M2NCbUNsSFRlYkxQNjk1RUcteWtKX3lNOE14WG9NVGdRR3BGd1lBV09rNGQ5dmpCX1QyeWwtMVVuLXJucEZPaWlmUXdWdEM2SDFwbFRJaC1uMUtUSFRoMTVtU2ZmYUhtdkR6dWVhMEdCdVJwbmdmMEpFbklWekV2Znl0cmxvWWlycEFENjRiU3BxeHJVMTBNdGItM3l3MWdKbUlpdlR6cDRYWE9ta3c3Ti130gHSAUFVX3lxTE55SWxpdGdWbFZwUDBSWmhmSXFtUktoNDhYQzdCaGUxLXEtWl9JNmViLWtuWUQ0V3F5bnRnYmk5eWR3WjVBTVZMMS1XVHlLTUtXZ1BQMGtaY3o2SnFydG5DNDNGcHJXU1dJbnFNZk1Odi1Vb1pkbGRDd2pjZTRkLW5ZTFV1c0hManhyaXBPVi00RlhGb3dpdm1hNFVkQmNwSFFXaVZKUjBDX1cyb0I0ellzbTc3ZFEtRUlCYTZEQnVpQTlBWHczN0ZKbk1DOUxzRW9xZw?oc=5",
-          "ai": "fallback"
+          "ai": "gemini"
         },
         {
           "id": "dbc7240a4a691b55",
@@ -1604,9 +1604,9 @@
         },
         {
           "id": "ea11686d0f025c65",
-          "title_pl": "Pentagon usuwa CXMT z czarnej listy; akcje Micron spadają, z korzyścią dla Apple",
+          "title_pl": "Pentagon usuwa chińską CXMT z czarnej listy, akcje Micron spadają",
           "title_original": "Plot Twist: Trump’s Pentagon Drops China’s CXMT From Its Blacklist. Micron Falls, but CXMT’s HBM Trails by a Generation",
-          "summary_pl": "Zmiana restrykcji ułatwia Apple zakup pamięci z Chin, co wpływa na konkurencyjność Micron.",
+          "summary_pl": "Decyzja ułatwia Apple i innym producentom zakup pamięci z Chin, co wpływa na sektory półprzewodników.",
           "category": "MAKRO",
           "impact": 3,
           "direction": "SPADKOWY",
@@ -1634,9 +1634,9 @@
         },
         {
           "id": "8f52ffd66d10384d",
-          "title_pl": "Rentowności obligacji skarbowych rosną, a 10-latka przekracza 5% przed publikacją protokołu Fed",
+          "title_pl": "Rentowności obligacji skarbowych rosną powyżej 5% przed publikacją protokołu Fedu",
           "title_original": "Treasury yields rise, leaving 10-year yield above 5%, as investors look ahead to Fed minutes",
-          "summary_pl": "Wyższe rentowności obligacji wywierają presję na wyceny spółek wzrostowych z Nasdaq.",
+          "summary_pl": "Wyższe rentowności obligacji mogą ograniczać wyceny spółek wzrostowych z sektora technologicznego.",
           "category": "MAKRO",
           "impact": 3,
           "direction": "SPADKOWY",
@@ -1711,9 +1711,9 @@
         },
         {
           "id": "ab43cde65dd4dc9e",
-          "title_pl": "Amerykańska gospodarka w 2026 roku: Szok energetyczny podbił inflację, a Fed podniósł stopy",
+          "title_pl": "Amerykańska gospodarka w 2026 roku: Szok energetyczny podniósł inflację, a Fed podniósł stopy",
           "title_original": "US Economy in 2026: Energy Shock Lifted Inflation and the Fed Raised Rates Twice",
-          "summary_pl": "Wyższa inflacja i zacieśnianie polityki przez Fed stanowią długoterminowe zagrożenie dla US100.",
+          "summary_pl": "Utrzymująca się presja inflacyjna i wyższe stopy procentowe stanowią fundamentalne obciążenie dla indeksu.",
           "category": "MAKRO",
           "impact": 3,
           "direction": "NEUTRALNY",
