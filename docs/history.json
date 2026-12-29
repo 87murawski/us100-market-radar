@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T18:55:55+01:00",
-  "updated_label": "Historia zaktualizowana: 29.12.2026 18:55 (czas PL)",
+  "updated_at": "2026-12-29T19:02:00+01:00",
+  "updated_label": "Historia zaktualizowana: 29.12.2026 19:02 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-29T17:55:55+00:00",
+  "last_headline_ai_at": "2026-12-29T18:02:00+00:00",
   "items": [
     {
       "id": "3bfd6e1c580eb409",
@@ -22,9 +22,9 @@
     },
     {
       "id": "76cb3271fc9cf5a8",
-      "title_pl": "Wall Street spada przez obawy o AI i rosnące rentowności obligacji",
+      "title_pl": "Wall Street spada w obliczu obaw o sztuczną inteligencję i rosnących rentowności",
       "title_original": "Wall St slips as AI jitters, rising yields curb risk appetite",
-      "summary_pl": "Rosnące rentowności i obawy wokół sztucznej inteligencji hamują popyt na akcje technologiczne.",
+      "summary_pl": "Wzrost rentowności obligacji oraz obawy wokół sektora AI ograniczają apetyt na ryzyko.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -82,9 +82,9 @@
     },
     {
       "id": "7bfadcaacfa114b9",
-      "title_pl": "Wiceprezydent USA Vance i Alon z Izraela omówią sytuację w wojnie z Iranem",
+      "title_pl": "Wiceprezydent USA Vance i Alon z Izraela omówią dalsze kroki w wojnie z Iranem",
       "title_original": "US VP Vance and Israel's Alon to discuss way forward in Iran war - Axios.",
-      "summary_pl": "Rozmowy na temat Bliskiego Wschodu podnoszą napięcie geopolityczne na rynkach.",
+      "summary_pl": "Rozmowy na wysokim szczeblu dotyczące Bliskiego Wschodu potęgują obawy o stabilność ropy.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "NEUTRALNY",
@@ -205,7 +205,7 @@
       "id": "ea11686d0f025c65",
       "title_pl": "Pentagon usuwa chińskie CXMT z czarnej listy, co ułatwia zakupy Apple",
       "title_original": "Plot Twist: Trump’s Pentagon Drops China’s CXMT From Its Blacklist. Micron Falls, but CXMT’s HBM Trails by a Generation",
-      "summary_pl": "Decyzja ułatwia Apple i innym producentom pozyskiwanie pamięci z Chin, co może wspierać ich łańcuchy dostaw.",
+      "summary_pl": "Zmiana restrykcji ułatwia Apple dostęp do chińskich pamięci, ale wywiera presję na Microna.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -278,9 +278,9 @@
     },
     {
       "id": "2ea286c4aae1ce81",
-      "title_pl": "Spadek kontraktów futures na akcje w związku z oceną przez inwestorów odnowionych napięć geopolitycznych",
+      "title_pl": "Kontrakty terminowe spadają, gdy inwestorursi oceniają odnowione napięcia geopolityczne",
       "title_original": "Stock Futures Fall as Investors Assess Renewed Geopolitical Tensions",
-      "summary_pl": "Informacja makroekonomiczna (Yahoo Finance NDX), która może wpłynąć na nastroje na Nasdaq 100.",
+      "summary_pl": "Niepewność geopolityczna skłania inwestorów do redukcji ryzyka przed otwarciem sesji.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -289,7 +289,7 @@
       "datetime_pl": "29.12.2026 13:37",
       "source": "Yahoo Finance NDX",
       "url": "https://finance.yahoo.com/markets/articles/stock-futures-fall-investors-assess-123722585.html?.tsrc=rss",
-      "ai": "fallback",
+      "ai": "gemini",
       "translated_by": "gemini"
     },
     {
@@ -1765,9 +1765,9 @@
     {
       "date": "2026-12-29",
       "date_pl": "wtorek, 29.12.2026",
-      "headline_pl": "Wall Street pod presją przez ograniczenia na chipy dla Chin i rosnące rentowności obligacji",
+      "headline_pl": "Wall Street pod presją spadków cen chipów w Chinach i obaw o sztuczną inteligencję",
       "headline_source": "gemini",
-      "items_sig": "96a4faa1b951",
+      "items_sig": "d65fd0d81471",
       "items": [
         {
           "id": "3bfd6e1c580eb409",
@@ -1786,9 +1786,9 @@
         },
         {
           "id": "76cb3271fc9cf5a8",
-          "title_pl": "Wall Street spada przez obawy o AI i rosnące rentowności obligacji",
+          "title_pl": "Wall Street spada w obliczu obaw o sztuczną inteligencję i rosnących rentowności",
           "title_original": "Wall St slips as AI jitters, rising yields curb risk appetite",
-          "summary_pl": "Rosnące rentowności i obawy wokół sztucznej inteligencji hamują popyt na akcje technologiczne.",
+          "summary_pl": "Wzrost rentowności obligacji oraz obawy wokół sektora AI ograniczają apetyt na ryzyko.",
           "category": "MAKRO",
           "impact": 3,
           "direction": "SPADKOWY",
@@ -1846,9 +1846,9 @@
         },
         {
           "id": "7bfadcaacfa114b9",
-          "title_pl": "Wiceprezydent USA Vance i Alon z Izraela omówią sytuację w wojnie z Iranem",
+          "title_pl": "Wiceprezydent USA Vance i Alon z Izraela omówią dalsze kroki w wojnie z Iranem",
           "title_original": "US VP Vance and Israel's Alon to discuss way forward in Iran war - Axios.",
-          "summary_pl": "Rozmowy na temat Bliskiego Wschodu podnoszą napięcie geopolityczne na rynkach.",
+          "summary_pl": "Rozmowy na wysokim szczeblu dotyczące Bliskiego Wschodu potęgują obawy o stabilność ropy.",
           "category": "WAŻNE",
           "impact": 4,
           "direction": "NEUTRALNY",
@@ -1969,7 +1969,7 @@
           "id": "ea11686d0f025c65",
           "title_pl": "Pentagon usuwa chińskie CXMT z czarnej listy, co ułatwia zakupy Apple",
           "title_original": "Plot Twist: Trump’s Pentagon Drops China’s CXMT From Its Blacklist. Micron Falls, but CXMT’s HBM Trails by a Generation",
-          "summary_pl": "Decyzja ułatwia Apple i innym producentom pozyskiwanie pamięci z Chin, co może wspierać ich łańcuchy dostaw.",
+          "summary_pl": "Zmiana restrykcji ułatwia Apple dostęp do chińskich pamięci, ale wywiera presję na Microna.",
           "category": "MAKRO",
           "impact": 3,
           "direction": "SPADKOWY",
@@ -2042,9 +2042,9 @@
         },
         {
           "id": "2ea286c4aae1ce81",
-          "title_pl": "Spadek kontraktów futures na akcje w związku z oceną przez inwestorów odnowionych napięć geopolitycznych",
+          "title_pl": "Kontrakty terminowe spadają, gdy inwestorursi oceniają odnowione napięcia geopolityczne",
           "title_original": "Stock Futures Fall as Investors Assess Renewed Geopolitical Tensions",
-          "summary_pl": "Informacja makroekonomiczna (Yahoo Finance NDX), która może wpłynąć na nastroje na Nasdaq 100.",
+          "summary_pl": "Niepewność geopolityczna skłania inwestorów do redukcji ryzyka przed otwarciem sesji.",
           "category": "RYNEK",
           "impact": 3,
           "direction": "SPADKOWY",
@@ -2053,7 +2053,7 @@
           "datetime_pl": "29.12.2026 13:37",
           "source": "Yahoo Finance NDX",
           "url": "https://finance.yahoo.com/markets/articles/stock-futures-fall-investors-assess-123722585.html?.tsrc=rss",
-          "ai": "fallback",
+          "ai": "gemini",
           "translated_by": "gemini"
         },
         {
