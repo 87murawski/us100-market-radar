@@ -1,10 +1,26 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T16:11:08+01:00",
-  "updated_label": "Historia zaktualizowana: 29.12.2026 16:11 (czas PL)",
+  "updated_at": "2026-12-29T16:21:29+01:00",
+  "updated_label": "Historia zaktualizowana: 29.12.2026 16:21 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-29T15:11:08+00:00",
+  "last_headline_ai_at": "2026-12-29T15:21:29+00:00",
   "items": [
+    {
+      "id": "bd0d54137db85f82",
+      "title_pl": "Ogromny dar akcji Nvidia od Jensena Huanga ujawnia szerszą historię",
+      "title_original": "Jensen Huang's Massive Nvidia Stock Gift Reveals Bigger Story",
+      "summary_pl": "Wiadomość rynkowa (Yahoo Finance NVDA) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "category": "RYNEK",
+      "impact": 3,
+      "direction": "NEUTRALNY",
+      "sentiment_pl": "NEUTRALNA",
+      "published_at": "2026-12-29T15:51+01:00",
+      "datetime_pl": "29.12.2026 15:51",
+      "source": "Yahoo Finance NVDA",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/jensen-huangs-massive-nvidia-stock-145124818.html?.tsrc=rss",
+      "ai": "fallback",
+      "translated_by": "gemini"
+    },
     {
       "id": "85af1d6c40fed2de",
       "title_pl": "Nvidia odbija po wyprzedaży na otwarciu sesji w USA",
@@ -94,6 +110,22 @@
       "source": "Yahoo Finance AAPL",
       "url": "https://www.tikr.com/blog/apple-cxmt-chinese-memory-micron-stock?ref=yahoofinance&tlnk=yf-261229-f3c2rchw&.tsrc=rss",
       "ai": "gemini"
+    },
+    {
+      "id": "2ea286c4aae1ce81",
+      "title_pl": "Kontrakty terminowe na akcje spadają, gdy inwestorzy oceniają ponowne napięcia geopolityczne",
+      "title_original": "Stock Futures Fall as Investors Assess Renewed Geopolitical Tensions",
+      "summary_pl": "Informacja makroekonomiczna (Yahoo Finance NDX), która może wpłynąć na nastroje na Nasdaq 100.",
+      "category": "RYNEK",
+      "impact": 3,
+      "direction": "SPADKOWY",
+      "sentiment_pl": "NIEKORZYSTNA",
+      "published_at": "2026-12-29T13:37+01:00",
+      "datetime_pl": "29.12.2026 13:37",
+      "source": "Yahoo Finance NDX",
+      "url": "https://finance.yahoo.com/markets/articles/stock-futures-fall-investors-assess-123722585.html?.tsrc=rss",
+      "ai": "fallback",
+      "translated_by": "gemini"
     },
     {
       "id": "9bd34afd73bba172",
@@ -1568,10 +1600,26 @@
     {
       "date": "2026-12-29",
       "date_pl": "wtorek, 29.12.2026",
-      "headline_pl": "Spadki na Wall Street i przecena Nvidiaspadek kontraktów z powodu rosnących rentowności obligacji i napięć handlowych",
+      "headline_pl": "Spadki na Wall Street w obliczu zaostrzenia ograniczeń chipowych, napięć geopolitycznych i wzrostu rentowności obligacji",
       "headline_source": "gemini",
-      "items_sig": "c7f3a054a26b",
+      "items_sig": "1ddd902fd594",
       "items": [
+        {
+          "id": "bd0d54137db85f82",
+          "title_pl": "Ogromny dar akcji Nvidia od Jensena Huanga ujawnia szerszą historię",
+          "title_original": "Jensen Huang's Massive Nvidia Stock Gift Reveals Bigger Story",
+          "summary_pl": "Wiadomość rynkowa (Yahoo Finance NVDA) dotycząca spółek lub nastrojów na giełdzie USA.",
+          "category": "RYNEK",
+          "impact": 3,
+          "direction": "NEUTRALNY",
+          "sentiment_pl": "NEUTRALNA",
+          "published_at": "2026-12-29T15:51+01:00",
+          "datetime_pl": "29.12.2026 15:51",
+          "source": "Yahoo Finance NVDA",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/jensen-huangs-massive-nvidia-stock-145124818.html?.tsrc=rss",
+          "ai": "fallback",
+          "translated_by": "gemini"
+        },
         {
           "id": "85af1d6c40fed2de",
           "title_pl": "Nvidia odbija po wyprzedaży na otwarciu sesji w USA",
@@ -1661,6 +1709,22 @@
           "source": "Yahoo Finance AAPL",
           "url": "https://www.tikr.com/blog/apple-cxmt-chinese-memory-micron-stock?ref=yahoofinance&tlnk=yf-261229-f3c2rchw&.tsrc=rss",
           "ai": "gemini"
+        },
+        {
+          "id": "2ea286c4aae1ce81",
+          "title_pl": "Kontrakty terminowe na akcje spadają, gdy inwestorzy oceniają ponowne napięcia geopolityczne",
+          "title_original": "Stock Futures Fall as Investors Assess Renewed Geopolitical Tensions",
+          "summary_pl": "Informacja makroekonomiczna (Yahoo Finance NDX), która może wpłynąć na nastroje na Nasdaq 100.",
+          "category": "RYNEK",
+          "impact": 3,
+          "direction": "SPADKOWY",
+          "sentiment_pl": "NIEKORZYSTNA",
+          "published_at": "2026-12-29T13:37+01:00",
+          "datetime_pl": "29.12.2026 13:37",
+          "source": "Yahoo Finance NDX",
+          "url": "https://finance.yahoo.com/markets/articles/stock-futures-fall-investors-assess-123722585.html?.tsrc=rss",
+          "ai": "fallback",
+          "translated_by": "gemini"
         },
         {
           "id": "9bd34afd73bba172",
