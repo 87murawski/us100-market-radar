@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T15:20:52+01:00",
-  "updated_label": "Historia zaktualizowana: 29.12.2026 15:20 (czas PL)",
+  "updated_at": "2026-12-29T15:25:52+01:00",
+  "updated_label": "Historia zaktualizowana: 29.12.2026 15:25 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2026-12-29T14:16:10+00:00",
   "items": [
@@ -22,9 +22,9 @@
     },
     {
       "id": "8f52ffd66d10384d",
-      "title_pl": "Rentowność obligacji skarbowych rośnie powyżej 5% przed publikacją minutes Fed",
+      "title_pl": "Rentowności obligacji rosną, a 10-letnie papiery przekraczają 5% przed publikacją protokołu Fed",
       "title_original": "Treasury yields rise, leaving 10-year yield above 5%, as investors look ahead to Fed minutes",
-      "summary_pl": "Wyższe rentowności obligacji stanowią presję ciążącą na wycenach spółek growth.",
+      "summary_pl": "Wyższe rentowności obligacji skarbowych podnoszą koszty kapitału, co negatywnie wpływa na wyceny spółek wzrostowych.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -39,7 +39,7 @@
       "id": "b2fb14efdefb2239",
       "title_pl": "Usunięcie CXMT z czarnej listy ułatwia Apple zakup chińskich pamięci",
       "title_original": "Dropping CXMT From the Blacklist Makes It Easier for Apple to Buy Chinese Memory. Micron’s Phone Pullback Looks Timely",
-      "summary_pl": "Zmiana restrykcji ułatwia gigantom technologicznym pozyskiwanie komponentów.",
+      "summary_pl": "Zmiana restrykcji wobec CXMT to szansa na tańsze komponenty dla Apple, wspierając jego pozycję rynkową.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -99,9 +99,9 @@
     },
     {
       "id": "ab43cde65dd4dc9e",
-      "title_pl": "Szok energetyczny podbił inflację, a Fed podniósł stopy procentowe",
+      "title_pl": "Gospodarka USA w 2026 roku: Szok energetyczny napędził inflację, a Fed podniósł stopy dwukrotnie",
       "title_original": "US Economy in 2026: Energy Shock Lifted Inflation and the Fed Raised Rates Twice",
-      "summary_pl": "Wyższe stopy procentowe i presja inflacyjna są niekorzystne dla indeksu Nasdaq.",
+      "summary_pl": "Utrzymująca się presja inflacyjna i wyższe stopy procentowe restrykcyjnie oddziałują na nastroje giełdowe.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -1508,9 +1508,9 @@
     {
       "date": "2026-12-29",
       "date_pl": "wtorek, 29.12.2026",
-      "headline_pl": "Akcje spółek surowcowych rosną po eskalacji wojny handlowej USA-Chiny; Rentowność obligacji skarbowych rośnie powyżej 5% przed publikacją minutes Fed",
+      "headline_pl": "Akcje spółek surowcowych rosną po eskalacji wojny handlowej USA-Chiny",
       "headline_source": "fallback",
-      "items_sig": "18334e9f1c9c",
+      "items_sig": "87427f06d805",
       "items": [
         {
           "id": "dbc7240a4a691b55",
@@ -1529,9 +1529,9 @@
         },
         {
           "id": "8f52ffd66d10384d",
-          "title_pl": "Rentowność obligacji skarbowych rośnie powyżej 5% przed publikacją minutes Fed",
+          "title_pl": "Rentowności obligacji rosną, a 10-letnie papiery przekraczają 5% przed publikacją protokołu Fed",
           "title_original": "Treasury yields rise, leaving 10-year yield above 5%, as investors look ahead to Fed minutes",
-          "summary_pl": "Wyższe rentowności obligacji stanowią presję ciążącą na wycenach spółek growth.",
+          "summary_pl": "Wyższe rentowności obligacji skarbowych podnoszą koszty kapitału, co negatywnie wpływa na wyceny spółek wzrostowych.",
           "category": "MAKRO",
           "impact": 3,
           "direction": "SPADKOWY",
@@ -1546,7 +1546,7 @@
           "id": "b2fb14efdefb2239",
           "title_pl": "Usunięcie CXMT z czarnej listy ułatwia Apple zakup chińskich pamięci",
           "title_original": "Dropping CXMT From the Blacklist Makes It Easier for Apple to Buy Chinese Memory. Micron’s Phone Pullback Looks Timely",
-          "summary_pl": "Zmiana restrykcji ułatwia gigantom technologicznym pozyskiwanie komponentów.",
+          "summary_pl": "Zmiana restrykcji wobec CXMT to szansa na tańsze komponenty dla Apple, wspierając jego pozycję rynkową.",
           "category": "MAKRO",
           "impact": 3,
           "direction": "SPADKOWY",
@@ -1606,9 +1606,9 @@
         },
         {
           "id": "ab43cde65dd4dc9e",
-          "title_pl": "Szok energetyczny podbił inflację, a Fed podniósł stopy procentowe",
+          "title_pl": "Gospodarka USA w 2026 roku: Szok energetyczny napędził inflację, a Fed podniósł stopy dwukrotnie",
           "title_original": "US Economy in 2026: Energy Shock Lifted Inflation and the Fed Raised Rates Twice",
-          "summary_pl": "Wyższe stopy procentowe i presja inflacyjna są niekorzystne dla indeksu Nasdaq.",
+          "summary_pl": "Utrzymująca się presja inflacyjna i wyższe stopy procentowe restrykcyjnie oddziałują na nastroje giełdowe.",
           "category": "MAKRO",
           "impact": 3,
           "direction": "NEUTRALNY",
