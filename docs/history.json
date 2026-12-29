@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T15:46:02+01:00",
-  "updated_label": "Historia zaktualizowana: 29.12.2026 15:46 (czas PL)",
+  "updated_at": "2026-12-29T15:51:04+01:00",
+  "updated_label": "Historia zaktualizowana: 29.12.2026 15:51 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-29T14:46:02+00:00",
+  "last_headline_ai_at": "2026-12-29T14:51:04+00:00",
   "items": [
     {
       "id": "dbc7240a4a691b55",
@@ -22,9 +22,9 @@
     },
     {
       "id": "ea11686d0f025c65",
-      "title_pl": "Pentagon usuwa chińską CXMT z czarnej listy, akcje Micron tracą",
+      "title_pl": "Pentagon usuwa CXMT z czarnej listy; akcje Micron spadają, z korzyścią dla Apple",
       "title_original": "Plot Twist: Trump’s Pentagon Drops China’s CXMT From Its Blacklist. Micron Falls, but CXMT’s HBM Trails by a Generation",
-      "summary_pl": "Zmiana restrykcji ułatwia Apple zakup chińskich pamięci, co uderza w konkurencyjny Micron.",
+      "summary_pl": "Zmiana restrykcji ułatwia Apple zakup pamięci z Chin, co wpływa na konkurencyjność Micron.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -37,9 +37,9 @@
     },
     {
       "id": "8f52ffd66d10384d",
-      "title_pl": "Rentowność obligacji skarbowych rośnie, 10-latki powyżej 5%",
+      "title_pl": "Rentowności obligacji skarbowych rosną, a 10-latka przekracza 5% przed publikacją protokołu Fed",
       "title_original": "Treasury yields rise, leaving 10-year yield above 5%, as investors look ahead to Fed minutes",
-      "summary_pl": "Wyższe rentowności obligacji negatywnie wpływają na wyceny spółek wzrostowych.",
+      "summary_pl": "Wyższe rentowności obligacji wywierają presję na wyceny spółek wzrostowych z Nasdaq.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -114,9 +114,9 @@
     },
     {
       "id": "ab43cde65dd4dc9e",
-      "title_pl": "Gospodarka USA w 2026 roku: Szok energetyczny napędził inflację, a Fed podniósł stopy dwukrotnie",
+      "title_pl": "Amerykańska gospodarka w 2026 roku: Szok energetyczny podbił inflację, a Fed podniósł stopy",
       "title_original": "US Economy in 2026: Energy Shock Lifted Inflation and the Fed Raised Rates Twice",
-      "summary_pl": "Utrzymująca się presja inflacyjna i wyższe stopy procentowe restrykcyjnie oddziałują na nastroje giełdowe.",
+      "summary_pl": "Wyższa inflacja i zacieśnianie polityki przez Fed stanowią długoterminowe zagrożenie dla US100.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -1538,9 +1538,9 @@
     {
       "date": "2026-12-29",
       "date_pl": "wtorek, 29.12.2026",
-      "headline_pl": "Kontrakty na Wall Street spadają w reakcji na wzrost rentowności obligacji oraz ograniczenia chipowe i problemy Nvidii",
+      "headline_pl": "Spadki na Wall Street i wyższe rentowności obligacji w obliczu obaw o inflację oraz restrykcji handlowych z Chinami",
       "headline_source": "gemini",
-      "items_sig": "134734dd1f44",
+      "items_sig": "fda3558b09d7",
       "items": [
         {
           "id": "dbc7240a4a691b55",
@@ -1559,9 +1559,9 @@
         },
         {
           "id": "ea11686d0f025c65",
-          "title_pl": "Pentagon usuwa chińską CXMT z czarnej listy, akcje Micron tracą",
+          "title_pl": "Pentagon usuwa CXMT z czarnej listy; akcje Micron spadają, z korzyścią dla Apple",
           "title_original": "Plot Twist: Trump’s Pentagon Drops China’s CXMT From Its Blacklist. Micron Falls, but CXMT’s HBM Trails by a Generation",
-          "summary_pl": "Zmiana restrykcji ułatwia Apple zakup chińskich pamięci, co uderza w konkurencyjny Micron.",
+          "summary_pl": "Zmiana restrykcji ułatwia Apple zakup pamięci z Chin, co wpływa na konkurencyjność Micron.",
           "category": "MAKRO",
           "impact": 3,
           "direction": "SPADKOWY",
@@ -1574,9 +1574,9 @@
         },
         {
           "id": "8f52ffd66d10384d",
-          "title_pl": "Rentowność obligacji skarbowych rośnie, 10-latki powyżej 5%",
+          "title_pl": "Rentowności obligacji skarbowych rosną, a 10-latka przekracza 5% przed publikacją protokołu Fed",
           "title_original": "Treasury yields rise, leaving 10-year yield above 5%, as investors look ahead to Fed minutes",
-          "summary_pl": "Wyższe rentowności obligacji negatywnie wpływają na wyceny spółek wzrostowych.",
+          "summary_pl": "Wyższe rentowności obligacji wywierają presję na wyceny spółek wzrostowych z Nasdaq.",
           "category": "MAKRO",
           "impact": 3,
           "direction": "SPADKOWY",
@@ -1651,9 +1651,9 @@
         },
         {
           "id": "ab43cde65dd4dc9e",
-          "title_pl": "Gospodarka USA w 2026 roku: Szok energetyczny napędził inflację, a Fed podniósł stopy dwukrotnie",
+          "title_pl": "Amerykańska gospodarka w 2026 roku: Szok energetyczny podbił inflację, a Fed podniósł stopy",
           "title_original": "US Economy in 2026: Energy Shock Lifted Inflation and the Fed Raised Rates Twice",
-          "summary_pl": "Utrzymująca się presja inflacyjna i wyższe stopy procentowe restrykcyjnie oddziałują na nastroje giełdowe.",
+          "summary_pl": "Wyższa inflacja i zacieśnianie polityki przez Fed stanowią długoterminowe zagrożenie dla US100.",
           "category": "MAKRO",
           "impact": 3,
           "direction": "NEUTRALNY",
