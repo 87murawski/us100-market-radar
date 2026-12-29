@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T01:35:54+01:00",
-  "updated_label": "Historia zaktualizowana: 29.12.2026 01:35 (czas PL)",
+  "updated_at": "2026-12-29T01:41:07+01:00",
+  "updated_label": "Historia zaktualizowana: 29.12.2026 01:41 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-29T00:35:54+00:00",
+  "last_headline_ai_at": "2026-12-29T00:41:07+00:00",
   "items": [
     {
       "id": "fb0e3f5b62e6cf86",
@@ -82,9 +82,9 @@
     },
     {
       "id": "eb9c315c119e5457",
-      "title_pl": "Amerykańskie spółki tech i chińskie akcje spadają w parze, Nvidia traci ponad 2%",
+      "title_pl": "Amerykańskie spółki technologiczne i chińskie akcje tracą wspólnie, Nvidia spada o ponad 2%",
       "title_original": "US Tech Stocks and China Concept Stocks Fall in Tandem; Nvidia Drops Over 2%, Bilibili Plunges More Than 6%",
-      "summary_pl": "Wyraźna wyprzedaż w sektorze technologiczny obniża krótkoterminową wycenę indeksu.",
+      "summary_pl": "Wyprzedaż w sektorze tech odzwierciedla obawy o popyt w Azji i globalną niepewność.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "SPADKOWY",
@@ -1093,9 +1093,9 @@
     {
       "date": "2026-12-28",
       "date_pl": "poniedziałek, 28.12.2026",
-      "headline_pl": "Spadek kontraktów na Nasdaq 100 i przecena spółek technologicznych w reakcji na sytuację wokół Kuby",
+      "headline_pl": "Spadek kontraktów na Nasdaq 100 po atakach USA na Kubę oraz przecena spółek technologicznych i producentów półprzewodników",
       "headline_source": "gemini",
-      "items_sig": "fff37a1d2d04",
+      "items_sig": "cf6d58fdca3f",
       "items": [
         {
           "id": "fb0e3f5b62e6cf86",
@@ -1174,9 +1174,9 @@
         },
         {
           "id": "eb9c315c119e5457",
-          "title_pl": "Amerykańskie spółki tech i chińskie akcje spadają w parze, Nvidia traci ponad 2%",
+          "title_pl": "Amerykańskie spółki technologiczne i chińskie akcje tracą wspólnie, Nvidia spada o ponad 2%",
           "title_original": "US Tech Stocks and China Concept Stocks Fall in Tandem; Nvidia Drops Over 2%, Bilibili Plunges More Than 6%",
-          "summary_pl": "Wyraźna wyprzedaż w sektorze technologiczny obniża krótkoterminową wycenę indeksu.",
+          "summary_pl": "Wyprzedaż w sektorze tech odzwierciedla obawy o popyt w Azji i globalną niepewność.",
           "category": "WAŻNE",
           "impact": 4,
           "direction": "SPADKOWY",
