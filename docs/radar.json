@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T23:16:11+01:00",
-  "updated_time_pl": "23:16",
-  "updated_label": "Aktualizacja: 23:16 (czas PL)",
+  "updated_at": "2026-12-29T23:20:27+01:00",
+  "updated_time_pl": "23:20",
+  "updated_label": "Aktualizacja: 23:20 (czas PL)",
   "market": {
     "symbol": "NQ=F",
     "label": "US100 (NQ=F · ostatnie notowanie · nie XTB)",
@@ -22,12 +22,12 @@
     "note": "Ostatnie notowanie kontraktu futures NQ=F z Yahoo Finance; kontrakty CME są teraz nieczynne. Cena może różnić się od XTB. Tendencja i strzałka 'teraz' są liczone na żywo z QQQ. Zmiana vs poprzednie rozliczenie NQ=F: 28 184,75.",
     "live_qqq": {
       "symbol": "QQQ",
-      "price": 674.37,
+      "price": 674.25,
       "prev_close": 678.67,
-      "change_pct": -0.634,
-      "time_pl": "23:15",
-      "time_ts": 1798582557,
-      "label": "QQQ na żywo: -0,63% (23:15) · nie XTB",
+      "change_pct": -0.651,
+      "time_pl": "23:19",
+      "time_ts": 1798582795,
+      "label": "QQQ na żywo: -0,65% (23:19) · nie XTB",
       "change_15m_pct": -0.004,
       "change_15m_label": "15 min: -0,00%"
     },
@@ -36,26 +36,26 @@
   },
   "trend": {
     "status": "SPADKOWY",
-    "basis": "Trend na żywo: QQQ 23:15",
-    "detail": "EMA20 < EMA50 · RSI 42 · QQQ -0,63% (po sesji)",
-    "ema5": 674.35,
-    "ema20": 674.8,
-    "ema50": 675.76,
-    "rsi14": 42.4,
-    "atr14": 0.77,
-    "ema_gap_atr": -1.241,
-    "ema20_slope_1h": -0.21,
-    "close_15m": 674.37,
-    "strength": 11,
+    "basis": "Trend na żywo: QQQ 23:19",
+    "detail": "EMA20 < EMA50 · RSI 41 · QQQ -0,65% (po sesji)",
+    "ema5": 674.29,
+    "ema20": 674.74,
+    "ema50": 675.7,
+    "rsi14": 41.1,
+    "atr14": 0.73,
+    "ema_gap_atr": -1.318,
+    "ema20_slope_1h": -0.22,
+    "close_15m": 674.25,
+    "strength": 8,
     "interval": "15m",
     "source": "QQQ",
-    "source_time_pl": "23:15",
-    "source_change_pct": -0.634,
+    "source_time_pl": "23:19",
+    "source_change_pct": -0.651,
     "move_now": {
       "status": "KONSOLIDACJA",
       "label": "teraz",
       "basis": "1m · ostatnie 25 min",
-      "bar_ts": 1798582557,
+      "bar_ts": 1798582795,
       "range_high": 674.72,
       "range_low": 674.04
     }
@@ -99,8 +99,8 @@
       "title_original": "Nvidia faces rising chip competition as customers weigh Google and AMD - Reuters",
       "published_at": "2026-12-29T22:30+01:00",
       "time_pl": "22:30",
-      "title_pl": "Nvidia stawia czoła rosnącej konkurencji ze strony Google i AMD",
-      "summary_pl": "Klienci chmurowi testują alternatywne chipy, co zagraża dominacji i wysokim marżom rynkowego lidera AI.",
+      "title_pl": "Nvidia stawia czoła rosnącej konkurencji chipowej, ponieważ klienci rozważają Google i AMD",
+      "summary_pl": "Rosnąca konkurencja w segmencie procesorów AI może wpłynąć na pozycję rynkową Nvidii.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -114,8 +114,8 @@
       "title_original": "S&P 500, Nasdaq end lower as AI worries, rising yields stir caution",
       "published_at": "2026-12-29T22:19+01:00",
       "time_pl": "22:19",
-      "title_pl": "S&P 500 i Nasdaq kończą sesję niżej z powodu obaw o sztuczną inteligencję i rosnących rentowności",
-      "summary_pl": "Rosnące rentowności obligacji oraz obawy wokół sektora AI ciągną indeksy w dół.",
+      "title_pl": "S&P 500 i Nasdaq kończą niżej z powodu obaw o AI i rosnących rentowności",
+      "summary_pl": "Wzrost rentowności obligacji i obawy wokół sektora AI wywierają presję na indeks.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -391,7 +391,7 @@
   },
   "meta": {
     "ai": "gemini",
-    "ai_note": "gemini-3.8-flash",
+    "ai_note": "gemini-3.5-flash-lite",
     "news_count": 20,
     "feeds": [
       "FinancialJuice: 100",
@@ -410,15 +410,15 @@
       "Google News Nasdaq: 100",
       "Google News Fed: 100",
       "Google News Big Tech: 100",
-      "Google News Geopolitics: 98",
+      "Google News Geopolitics: 94",
       "Federal Reserve: 20"
     ],
     "push_sent": [],
     "generator": "us100-market-radar backend",
     "ai_state": {
-      "last_attempt_at": "2026-12-29T22:16:11+00:00",
+      "last_attempt_at": "2026-12-29T22:20:27+00:00",
       "last_ok": true,
-      "last_success_at": "2026-12-29T22:16:11+00:00"
+      "last_success_at": "2026-12-29T22:20:27+00:00"
     }
   }
 }
