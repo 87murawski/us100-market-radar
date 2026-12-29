@@ -1,23 +1,23 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T02:11:20+01:00",
-  "updated_time_pl": "02:11",
-  "updated_label": "Aktualizacja: 02:11 (czas PL)",
+  "updated_at": "2026-12-29T02:16:05+01:00",
+  "updated_time_pl": "02:16",
+  "updated_label": "Aktualizacja: 02:16 (czas PL)",
   "market": {
     "symbol": "NQ=F",
     "label": "US100 (NQ=F · opóźnienie ok. 10 min · nie XTB)",
-    "price": 28189.5,
-    "price_pl": "28 189,5",
+    "price": 28162.0,
+    "price_pl": "28 162,0",
     "prev_close": 28184.75,
-    "change_pct": 0.017,
-    "change_pl": "+0,02% · vs poprzednie rozliczenie NQ=F",
+    "change_pct": -0.081,
+    "change_pl": "-0,08% · vs poprzednie rozliczenie NQ=F",
     "market_open": true,
     "data_stale": false,
     "status": "OTWARTY",
-    "last_trade_pl": "29.12.2026 02:01",
-    "last_trade_ts": 1798506080,
-    "day_high": 28238.25,
-    "day_low": 28158.5,
+    "last_trade_pl": "29.12.2026 02:05",
+    "last_trade_ts": 1798506356,
+    "day_high": 28238.5,
+    "day_low": 28146.75,
     "data_ok": true,
     "note": "Cena kontraktu futures NQ=F z Yahoo Finance jest opóźniona o ok. 10 min i może różnić się od XTB. Tendencja i strzałka 'teraz' są liczone z NQ=F. Zmiana vs poprzednie rozliczenie NQ=F: 28 184,75.",
     "live_qqq": null,
@@ -25,27 +25,27 @@
     "delay_minutes": 10
   },
   "trend": {
-    "status": "WZROSTOWY",
+    "status": "KONSOLIDACJA",
     "basis": "Trend: NQ=F (opóźnienie ok. 10 min) · 15m",
-    "detail": "EMA20 > EMA50 · RSI 56",
-    "ema5": 28193.34,
-    "ema20": 28175.87,
-    "ema50": 28129.15,
-    "rsi14": 55.7,
-    "atr14": 37.9,
-    "ema_gap_atr": 1.233,
-    "ema20_slope_1h": 7.83,
-    "close_15m": 28189.5,
-    "strength": 87,
+    "detail": "EMA20 > EMA50 · RSI 50",
+    "ema5": 28184.22,
+    "ema20": 28173.3,
+    "ema50": 28128.1,
+    "rsi14": 50.3,
+    "atr14": 40.03,
+    "ema_gap_atr": 1.129,
+    "ema20_slope_1h": 5.19,
+    "close_15m": 28162.0,
+    "strength": 79,
     "interval": "15m",
     "source": "NQ=F",
     "move_now": {
-      "status": "KONSOLIDACJA",
+      "status": "SPADKOWY",
       "label": "teraz",
       "basis": "1m · ostatnie 25 min",
-      "bar_ts": 1798506080,
-      "range_high": 28220.5,
-      "range_low": 28174.0
+      "bar_ts": 1798506356,
+      "range_high": 28211.5,
+      "range_low": 28146.75
     }
   },
   "news": [
@@ -56,8 +56,8 @@
       "title_original": "Wall Street — US Stocks Fall Amid Cuba Airstrikes & China Tech Curbs",
       "published_at": "2026-12-29T01:41+01:00",
       "time_pl": "01:41",
-      "title_pl": "Wall Street: US Stocks Fall Amid Cuba Airstrikes & China Tech Curbs",
-      "summary_pl": "Szeroki odwrót od akcji technologicznych pod wpływem geopolityki i handlu.",
+      "title_pl": "Wall Street spada w cieniu nalotów na Kubę i restrykcji technologicznych",
+      "summary_pl": "Globalne rynki akcji trawią negatywne wieści geopolityczne i handlowe.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "SPADKOWY",
@@ -101,8 +101,8 @@
       "title_original": "Trump Wants Lower Interest Rates. Wall Street Is Debating How High They’ll Go.",
       "published_at": "2026-12-28T22:24+01:00",
       "time_pl": "28.12 22:24",
-      "title_pl": "Trump pragnie niższych stóp, a Wall Street debatuje o ścieżce Fed",
-      "summary_pl": "Niejasność wokół przyszłej polityki monetarnej wprowadza ostrożność inwestorów.",
+      "title_pl": "Trump chce niższych stóp procentowych, a Wall Street debatuje",
+      "summary_pl": "Dyskusja o ścieżce stóp Fed wpływa na długoterminowe wyceny spółek wzrostowych.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -156,14 +156,14 @@
       "sentiment_pl": "KORZYSTNA"
     },
     {
-      "id": "6c817ced7d62ec97",
+      "id": "e28bfdfc7f852a6b",
       "source": "FinancialJuice",
-      "url": "https://www.financialjuice.com/News/9909449/Trump-on-Cuba-Phase-one-starts-now-but-its-not-the-end.aspx?xy=rss",
-      "title_original": "Trump on Cuba: Phase one starts now, but it's not the end",
-      "published_at": "2026-12-28T16:35+01:00",
-      "time_pl": "28.12 16:35",
-      "title_pl": "Trump w sprawie Kuby: Pierwsza faza się zaczyna, ale to nie koniec",
-      "summary_pl": "Zapowiedź potencjalnych kolejnych kroków militarnych ogranicza popyt na ryzykowne aktywa.",
+      "url": "https://www.financialjuice.com/News/9909321/Trump-Some-Congress-leaders-were-contacted-before-strikes---NBC.aspx?xy=rss",
+      "title_original": "Trump: Some Congress leaders were contacted before strikes - NBC.",
+      "published_at": "2026-12-28T15:13+01:00",
+      "time_pl": "28.12 15:13",
+      "title_pl": "Trump: Przywódcy Kongresu zostali poinformowani przed uderzeniami",
+      "summary_pl": "Komentarze na temat zaplecza politycznego operacji mają ograniczone znaczenie dla wycen.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "SPADKOWY",
@@ -217,6 +217,21 @@
       "sentiment_pl": "NEUTRALNA"
     },
     {
+      "id": "6c817ced7d62ec97",
+      "source": "FinancialJuice",
+      "url": "https://www.financialjuice.com/News/9909449/Trump-on-Cuba-Phase-one-starts-now-but-its-not-the-end.aspx?xy=rss",
+      "title_original": "Trump on Cuba: Phase one starts now, but it's not the end",
+      "published_at": "2026-12-28T16:35+01:00",
+      "time_pl": "28.12 16:35",
+      "title_pl": "Trump ws. Kuby: faza pierwsza się zaczyna, ale to nie koniec",
+      "summary_pl": "Zapowiedź dalszych działań politycznych utrzymuje podwyższoną niepewność na rynkach.",
+      "category": "WAŻNE",
+      "impact": 4,
+      "direction": "SPADKOWY",
+      "ai": "gemini",
+      "sentiment_pl": "NIEKORZYSTNA"
+    },
+    {
       "id": "a47e4ee4f8b88824",
       "source": "CNBC Top News",
       "url": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
@@ -230,6 +245,21 @@
       "direction": "SPADKOWY",
       "ai": "gemini",
       "sentiment_pl": "NIEKORZYSTNA"
+    },
+    {
+      "id": "2239e617062a7ad6",
+      "source": "FinancialJuice",
+      "url": "https://www.financialjuice.com/News/9909252/Trump-Cubans-told-Rubio-they-want-peace---Fox-News.aspx?xy=rss",
+      "title_original": "Trump: Cubans told Rubio they want peace - Fox News.",
+      "published_at": "2026-12-28T14:09+01:00",
+      "time_pl": "28.12 14:09",
+      "title_pl": "Trump: Kubańczycy przekazali Rubio, że pragną pokoju",
+      "summary_pl": "Sygnały o możliwej dyplomatycznej ścieżce łagodzą obawy o pełnoskalowy konflikt.",
+      "category": "WAŻNE",
+      "impact": 4,
+      "direction": "WZROSTOWY",
+      "ai": "gemini",
+      "sentiment_pl": "KORZYSTNA"
     },
     {
       "id": "e720d0b9bece37af",
@@ -279,36 +309,6 @@
       "sentiment_pl": "NEUTRALNA"
     },
     {
-      "id": "e28bfdfc7f852a6b",
-      "source": "FinancialJuice",
-      "url": "https://www.financialjuice.com/News/9909321/Trump-Some-Congress-leaders-were-contacted-before-strikes---NBC.aspx?xy=rss",
-      "title_original": "Trump: Some Congress leaders were contacted before strikes - NBC.",
-      "published_at": "2026-12-28T15:13+01:00",
-      "time_pl": "28.12 15:13",
-      "title_pl": "Trump: Przywódcy Kongresu zostali poinformowani przed uderzeniami",
-      "summary_pl": "Komentarze na temat zaplecza politycznego operacji mają ograniczone znaczenie dla wycen.",
-      "category": "WAŻNE",
-      "impact": 4,
-      "direction": "SPADKOWY",
-      "ai": "gemini",
-      "sentiment_pl": "NIEKORZYSTNA"
-    },
-    {
-      "id": "2239e617062a7ad6",
-      "source": "FinancialJuice",
-      "url": "https://www.financialjuice.com/News/9909252/Trump-Cubans-told-Rubio-they-want-peace---Fox-News.aspx?xy=rss",
-      "title_original": "Trump: Cubans told Rubio they want peace - Fox News.",
-      "published_at": "2026-12-28T14:09+01:00",
-      "time_pl": "28.12 14:09",
-      "title_pl": "Trump: Kubańczycy przekazali Rubio, że pragną pokoju",
-      "summary_pl": "Sygnały o możliwej dyplomatycznej ścieżce łagodzą obawy o pełnoskalowy konflikt.",
-      "category": "WAŻNE",
-      "impact": 4,
-      "direction": "WZROSTOWY",
-      "ai": "gemini",
-      "sentiment_pl": "KORZYSTNA"
-    },
-    {
       "id": "15489c9d92a9725f",
       "source": "Google News Big Tech / TVP World",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcy1BUTVNQUN4Wk0yQV9TQ2hUTVNTZ3NOdEJCSl9XRkxUT0x0OGd4NFBVVjJZcUszTU1VTXJlVGl3b2prSEdDVmZpQ3FaYXJsenRZeGhWaVFHNHZkLWxvVU9McjlVYlgwQi1kSHZtWl9HUV9UUnRSNGRwM1lNa1pzVlIzYTVoSnIwUzFGX0RGRmdiYWM?oc=5",
@@ -341,7 +341,7 @@
     }
   ],
   "analysis": {
-    "text_pl": "Wskaźnik ^NDX utrzymuje krótkoterminową tendencję wzrostową (EMA20 > EMA50, RSI 56), mimo że nastroje są silnie testowane przez wydarzenia fundamentalne. Głównymi motorami rynkowymi ostatnich godzin pozostają niespodziewany amerykański atak na Kubę oraz obawy o restrykcyjne ograniczenia eksportu chipów do Chin.",
+    "text_pl": "W warunkach konsolidacji na wykresie 15m (EMA20 nad EMA50, RSI na poziomie 50.3) indeks utrzymuje się w wąskim przedziale pomimo otwartego rynku. Sentyment rynkowy silnie obciążają jednak nagły amerykański atak na Kubę oraz nowe restrykcje eksportowe na chipy do Chin.",
     "source": "gemini"
   },
   "meta": {
@@ -371,9 +371,9 @@
     "push_sent": [],
     "generator": "us100-market-radar backend",
     "ai_state": {
-      "last_attempt_at": "2026-12-29T01:11:20+00:00",
+      "last_attempt_at": "2026-12-29T01:16:05+00:00",
       "last_ok": true,
-      "last_success_at": "2026-12-29T01:11:20+00:00"
+      "last_success_at": "2026-12-29T01:16:05+00:00"
     }
   }
 }
