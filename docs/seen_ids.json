@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-29T05:25:53+00:00",
+  "updated_at": "2026-12-29T05:31:26+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -240,7 +240,8 @@
     "37f238256503655c": "2026-12-29T03:16:07+00:00",
     "580102c380a3effd": "2026-12-29T04:25:55+00:00",
     "c8193fa8d9c4dcb5": "2026-12-29T04:41:11+00:00",
-    "59ba34098f2c66d7": "2026-12-29T05:05:52+00:00"
+    "59ba34098f2c66d7": "2026-12-29T05:05:52+00:00",
+    "e115b76ab63ef96b": "2026-12-29T05:31:26+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -361,7 +362,8 @@
     "712bfffb8d089d38": "2026-12-29T02:46:05+00:00",
     "37f238256503655c": "2026-12-29T03:16:07+00:00",
     "580102c380a3effd": "2026-12-29T04:25:55+00:00",
-    "c8193fa8d9c4dcb5": "2026-12-29T04:41:11+00:00"
+    "c8193fa8d9c4dcb5": "2026-12-29T04:41:11+00:00",
+    "e115b76ab63ef96b": "2026-12-29T05:31:26+00:00"
   },
   "translations": {
     "Stock Market Today, Dec. 28: Markets Weigh Cuba Strike and Trump’s Chip Bill Reversal as Final Trading Week Begins": "Giełda dzisiaj, 28 grudnia: Rynki grożą strajkiem Kuby i cofnięciem ustawy o chipach Trumpa wraz z rozpoczęciem ostatniego tygodnia handlowego",
@@ -571,6 +573,11 @@
       "id": "37f238256503655c",
       "title": "U.S. Central Command: destroyed iranian sea drone suspected of planting mines in Strait of Hormuz",
       "at": "2026-12-29T03:16:07+00:00"
+    },
+    {
+      "id": "e115b76ab63ef96b",
+      "title": "CXMT shares rise after U.S. removes it from Chinese military blacklist",
+      "at": "2026-12-29T05:31:26+00:00"
     }
   ]
 }
