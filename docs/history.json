@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T00:21:01+01:00",
-  "updated_label": "Historia zaktualizowana: 30.12.2026 00:21 (czas PL)",
+  "updated_at": "2026-12-30T00:25:56+01:00",
+  "updated_label": "Historia zaktualizowana: 30.12.2026 00:25 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2026-12-29T23:21:01+00:00",
   "items": [
@@ -19,6 +19,21 @@
       "source": "Google News Fed / SBS 뉴스",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1tTmJCbGJtX1hvMWQ2WjZLYVctbG5YcXhPNFJuYWpfbEhBWmM0dm1rNjJmdE54amdwWWtPN2FUNHBuRFBXWWtSYXdBRnJJMzZicGxXRkRzTjY3eFRNVlkyV2FJaW1NVkN2N0VoaEd30gFmQVVfeXFMT1JjQUtkOGtlVjhBOEtRajZTWU9RVW9YQTgxS1lhbXNXbERUZmkxMXpfb3F5UkhOSE9kR2JKTEFWQUEzVXlWLVRVVGZYVTJqeE40dG9tUHJUYlFEbWRaQWRNbmxnWHVR?oc=5",
       "ai": "gemini"
+    },
+    {
+      "id": "903f2499c8c193ff",
+      "title_pl": "Trump sugeruje motywy giełdowe stojące za jego atakami militarnymi: „Rajd Kuby?”",
+      "title_original": "Trump suggests stock market motive behind his military strikes: ‘Cuba rally?’",
+      "summary_pl": "Wiadomość rynkowa (Google News Geopolitics / The Independent) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "category": "WAŻNE",
+      "impact": 4,
+      "direction": "NEUTRALNY",
+      "sentiment_pl": "NEUTRALNA",
+      "published_at": "2026-12-29T23:16+01:00",
+      "datetime_pl": "29.12.2026 23:16",
+      "source": "Google News Geopolitics / The Independent",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVWRDRExVTzBtSWRIWFBXaDF4eEEyVW44YnFSbWVmakFEMjdycTFtMHR3ekY4MXVnNnFQU1F6WWpzbnptTU9iNDJPX1E3Q285ODRnMVRwQllLUGZPcGhUNjBXZmpJNGlyNjl3bEJCUUgzeFZ5M1NyRUppa2ZRRzdxSmFhUXZHbWNCQnBoTndXTXVlZUV6MVl1Z1AxZEhReW9Idkd5NWdzem1ndw?oc=5",
+      "ai": "fallback"
     },
     {
       "id": "4db61de1a56284e7",
@@ -289,21 +304,6 @@
       "source": "Google News Nasdaq / Bloomberg.com",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObW5ScWRHSXlYcDlyVkFCTzRERkNQYzlDeHJqa1o2U2dlTENfTWVoc1FINkxDVF81a0cyUktPTWZnTWdOM1pWVS1oUWo3dVd2VE1qaGlFdjRJSE0xdmh2ZzlrQ29VU3dHSXZEWTA5UnF4ZWxfcVBORDRHUjZIX196QzEwcVBUQ0cteUhuQmxheU53ODVH?oc=5",
       "ai": "gemini"
-    },
-    {
-      "id": "df2e3d9b70d5c10a",
-      "title_pl": "Atak USA na Kubę na razie nie porusza rynków muni",
-      "title_original": "U.S. attack on Cuba doesn’t move muni markets, for now",
-      "summary_pl": "Istotna wiadomość rynkowa (Google News Geopolitics / Bond Buyer) – warto obserwować reakcję US100.",
-      "category": "WAŻNE",
-      "impact": 4,
-      "direction": "SPADKOWY",
-      "sentiment_pl": "NIEKORZYSTNA",
-      "published_at": "2026-12-29T18:15+01:00",
-      "datetime_pl": "29.12.2026 18:15",
-      "source": "Google News Geopolitics / Bond Buyer",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVkotb2x5MDl4aHEyV1duOFpFNlJsZHFRNVpaTkgzbFNXdS1RaVNwZnFWZTJQOVYwSGVtZEdoTG1GWXFDYmhJWWZyOHJPdjNlTGM3WXhtMHZickVmaEZEY09HbEc3ck5fVmlpcTN3YlB1ajVPX2Y3Zzl3aEZaYlE2SXhuS3FHM3RNWUFN?oc=5",
-      "ai": "fallback"
     },
     {
       "id": "76cb3271fc9cf5a8",
@@ -1820,9 +1820,9 @@
     {
       "date": "2026-12-29",
       "date_pl": "wtorek, 29.12.2026",
-      "headline_pl": "Spadki na Wall Street pod presją obaw o sztuczną inteligencję, ograniczeń chipów dla Chin i rosnących rentowności",
-      "headline_source": "gemini",
-      "items_sig": "8eed57f9f043",
+      "headline_pl": "Spadek indeksu S&P 500 IonQ oznacza 10% wzrost zamiast wyprzedaży",
+      "headline_source": "fallback",
+      "items_sig": "209329eff289",
       "items": [
         {
           "id": "8b10862547c22686",
@@ -1838,6 +1838,21 @@
           "source": "Google News Fed / SBS 뉴스",
           "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1tTmJCbGJtX1hvMWQ2WjZLYVctbG5YcXhPNFJuYWpfbEhBWmM0dm1rNjJmdE54amdwWWtPN2FUNHBuRFBXWWtSYXdBRnJJMzZicGxXRkRzTjY3eFRNVlkyV2FJaW1NVkN2N0VoaEd30gFmQVVfeXFMT1JjQUtkOGtlVjhBOEtRajZTWU9RVW9YQTgxS1lhbXNXbERUZmkxMXpfb3F5UkhOSE9kR2JKTEFWQUEzVXlWLVRVVGZYVTJqeE40dG9tUHJUYlFEbWRaQWRNbmxnWHVR?oc=5",
           "ai": "gemini"
+        },
+        {
+          "id": "903f2499c8c193ff",
+          "title_pl": "Trump sugeruje motywy giełdowe stojące za jego atakami militarnymi: „Rajd Kuby?”",
+          "title_original": "Trump suggests stock market motive behind his military strikes: ‘Cuba rally?’",
+          "summary_pl": "Wiadomość rynkowa (Google News Geopolitics / The Independent) dotycząca spółek lub nastrojów na giełdzie USA.",
+          "category": "WAŻNE",
+          "impact": 4,
+          "direction": "NEUTRALNY",
+          "sentiment_pl": "NEUTRALNA",
+          "published_at": "2026-12-29T23:16+01:00",
+          "datetime_pl": "29.12.2026 23:16",
+          "source": "Google News Geopolitics / The Independent",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVWRDRExVTzBtSWRIWFBXaDF4eEEyVW44YnFSbWVmakFEMjdycTFtMHR3ekY4MXVnNnFQU1F6WWpzbnptTU9iNDJPX1E3Q285ODRnMVRwQllLUGZPcGhUNjBXZmpJNGlyNjl3bEJCUUgzeFZ5M1NyRUppa2ZRRzdxSmFhUXZHbWNCQnBoTndXTXVlZUV6MVl1Z1AxZEhReW9Idkd5NWdzem1ndw?oc=5",
+          "ai": "fallback"
         },
         {
           "id": "4db61de1a56284e7",
@@ -2108,21 +2123,6 @@
           "source": "Google News Nasdaq / Bloomberg.com",
           "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObW5ScWRHSXlYcDlyVkFCTzRERkNQYzlDeHJqa1o2U2dlTENfTWVoc1FINkxDVF81a0cyUktPTWZnTWdOM1pWVS1oUWo3dVd2VE1qaGlFdjRJSE0xdmh2ZzlrQ29VU3dHSXZEWTA5UnF4ZWxfcVBORDRHUjZIX196QzEwcVBUQ0cteUhuQmxheU53ODVH?oc=5",
           "ai": "gemini"
-        },
-        {
-          "id": "df2e3d9b70d5c10a",
-          "title_pl": "Atak USA na Kubę na razie nie porusza rynków muni",
-          "title_original": "U.S. attack on Cuba doesn’t move muni markets, for now",
-          "summary_pl": "Istotna wiadomość rynkowa (Google News Geopolitics / Bond Buyer) – warto obserwować reakcję US100.",
-          "category": "WAŻNE",
-          "impact": 4,
-          "direction": "SPADKOWY",
-          "sentiment_pl": "NIEKORZYSTNA",
-          "published_at": "2026-12-29T18:15+01:00",
-          "datetime_pl": "29.12.2026 18:15",
-          "source": "Google News Geopolitics / Bond Buyer",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVkotb2x5MDl4aHEyV1duOFpFNlJsZHFRNVpaTkgzbFNXdS1RaVNwZnFWZTJQOVYwSGVtZEdoTG1GWXFDYmhJWWZyOHJPdjNlTGM3WXhtMHZickVmaEZEY09HbEc3ck5fVmlpcTN3YlB1ajVPX2Y3Zzl3aEZaYlE2SXhuS3FHM3RNWUFN?oc=5",
-          "ai": "fallback"
         },
         {
           "id": "76cb3271fc9cf5a8",
