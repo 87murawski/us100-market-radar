@@ -1,10 +1,25 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T19:16:05+01:00",
-  "updated_label": "Historia zaktualizowana: 29.12.2026 19:16 (czas PL)",
+  "updated_at": "2026-12-29T19:20:59+01:00",
+  "updated_label": "Historia zaktualizowana: 29.12.2026 19:20 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-29T18:16:05+00:00",
+  "last_headline_ai_at": "2026-12-29T18:20:59+00:00",
   "items": [
+    {
+      "id": "6904a5f11cb7e804",
+      "title_pl": "Akcje wahają się, obligacje spadają w oczekiwaniu na minutes Fed",
+      "title_original": "Stocks Churn, Bonds Fall in Run-Up to Fed Minutes: Markets Wrap",
+      "summary_pl": "Oczekiwanie na protokół z posiedzenia Fed wywołuje niepewność i zmienność.",
+      "category": "MAKRO",
+      "impact": 3,
+      "direction": "SPADKOWY",
+      "sentiment_pl": "NIEKORZYSTNA",
+      "published_at": "2026-12-29T18:27+01:00",
+      "datetime_pl": "29.12.2026 18:27",
+      "source": "Google News Nasdaq / Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObW5ScWRHSXlYcDlyVkFCTzRERkNQYzlDeHJqa1o2U2dlTENfTWVoc1FINkxDVF81a0cyUktPTWZnTWdOM1pWVS1oUWo3dVd2VE1qaGlFdjRJSE0xdmh2ZzlrQ29VU3dHSXZEWTA5UnF4ZWxfcVBORDRHUjZIX196QzEwcVBUQ0cteUhuQmxheU53ODVH?oc=5",
+      "ai": "gemini"
+    },
     {
       "id": "3bfd6e1c580eb409",
       "title_pl": "Apple chce pamięci CXMT, a Pentagon usuwa spółkę z listy militarnej",
@@ -111,21 +126,6 @@
       "ai": "gemini"
     },
     {
-      "id": "ea63ef9a88bf127e",
-      "title_pl": "Wall Street czeka na minutes Fedu, obligacje US tracą",
-      "title_original": "Wall Street churns, US bonds fall as Fed minutes awaited",
-      "summary_pl": "Oczekiwanie na protokół z posiedzenia Fedu zwiększa niepewność wokół przyszłości stóp.",
-      "category": "RYNEK",
-      "impact": 3,
-      "direction": "SPADKOWY",
-      "sentiment_pl": "NIEKORZYSTNA",
-      "published_at": "2026-12-29T16:13+01:00",
-      "datetime_pl": "29.12.2026 16:13",
-      "source": "Google News Nasdaq / AFR",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZGpYTXF1OFFpM2h4U21Bd3NDRXNpUlQ5OXV1OXJfV0lPcC1ISHdfbmdrV1dJQWNjVDJiaGNZQUdkRzNQWXBfUWZHR3pacnA3djlXRndRS0d2RUVkRXhROVZPSDhoeHNYWFI1Rzh0OUFsVy1wUmxDbWFCOWNXMjNtYkxrNlFEcmlWVHlMQmZ0NmlHV0IyM2t4aHA1M1R6b1o5M0FtRXU1c21jU25ZMVhtSlFQQkw?oc=5",
-      "ai": "gemini"
-    },
-    {
       "id": "6b6dcc648b04e94a",
       "title_pl": "S&P 500 traci na otwarciu, gdy na Wall Street odbijają się spadki cen chipów w Chinach i rentowności obligacji skarbowych",
       "title_original": "S&P 500 slips at the open as China chip curbs and Treasury yields weigh on Wall Street",
@@ -203,9 +203,9 @@
     },
     {
       "id": "ea11686d0f025c65",
-      "title_pl": "Pentagon usuwa chińskiego CXMT z czarnej listy, akcje Micron spadają",
+      "title_pl": "Pentagon usuwa chińskie CXMT z czarnej listy. Micron spada",
       "title_original": "Plot Twist: Trump’s Pentagon Drops China’s CXMT From Its Blacklist. Micron Falls, but CXMT’s HBM Trails by a Generation",
-      "summary_pl": "Zmiana decyzji Pentagonu ułatwia Apple zakup chińskich pamięci, co wpływa na rynek półprzewodników.",
+      "summary_pl": "Zmiana sankcji ułatwia Apple zakup pamięci z Chin, co wpływa na sektory chipów.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -325,9 +325,9 @@
     },
     {
       "id": "fd5ad7bc9eca8a29",
-      "title_pl": "Kontrakty na Wall Street lekko w dół przy wyższych rentownościach",
+      "title_pl": "Kontrakty terminowe na Wall Street niżej w obliczu rosnących rentowności obligacji",
       "title_original": "Wall Street Futures Lean Lower Amid Higher Bond Yields",
-      "summary_pl": "Wzrost rentowności obligacji wywiera presję na spadki notowań kontraktów terminowych.",
+      "summary_pl": "Wyższe rentowności obligacji tradycyjnie obciążają wyceny spółek technologicznych.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -356,9 +356,9 @@
     },
     {
       "id": "ab43cde65dd4dc9e",
-      "title_pl": "Szok energetyczny podbił inflację i zmusił Fed do podwyżek",
+      "title_pl": "Gospodarka USA w 2026: Szok energetyczny podbił inflację, a Fed podniósł stopy",
       "title_original": "US Economy in 2026: Energy Shock Lifted Inflation and the Fed Raised Rates Twice",
-      "summary_pl": "Wyższe koszty energii i działania Fedu budzą obawy o kondycję gospodarki i wyceny spółek.",
+      "summary_pl": "Wyższa inflacja i podwyżki stóp pogarszają długoterminowe fundamenty dla akcji technologicznych.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -1765,10 +1765,25 @@
     {
       "date": "2026-12-29",
       "date_pl": "wtorek, 29.12.2026",
-      "headline_pl": "Wall Street spada przez ograniczenia na chipy w Chinach, obawy o sztuczną inteligencję i rosnące rentowności obligacji",
+      "headline_pl": "Wall Street pod presją spadków cen chipów w Chinach i rosnących rentowności obligacji w oczekiwaniu na protokół Fed",
       "headline_source": "gemini",
-      "items_sig": "5ffbd29ccdbd",
+      "items_sig": "bb421a898abb",
       "items": [
+        {
+          "id": "6904a5f11cb7e804",
+          "title_pl": "Akcje wahają się, obligacje spadają w oczekiwaniu na minutes Fed",
+          "title_original": "Stocks Churn, Bonds Fall in Run-Up to Fed Minutes: Markets Wrap",
+          "summary_pl": "Oczekiwanie na protokół z posiedzenia Fed wywołuje niepewność i zmienność.",
+          "category": "MAKRO",
+          "impact": 3,
+          "direction": "SPADKOWY",
+          "sentiment_pl": "NIEKORZYSTNA",
+          "published_at": "2026-12-29T18:27+01:00",
+          "datetime_pl": "29.12.2026 18:27",
+          "source": "Google News Nasdaq / Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObW5ScWRHSXlYcDlyVkFCTzRERkNQYzlDeHJqa1o2U2dlTENfTWVoc1FINkxDVF81a0cyUktPTWZnTWdOM1pWVS1oUWo3dVd2VE1qaGlFdjRJSE0xdmh2ZzlrQ29VU3dHSXZEWTA5UnF4ZWxfcVBORDRHUjZIX196QzEwcVBUQ0cteUhuQmxheU53ODVH?oc=5",
+          "ai": "gemini"
+        },
         {
           "id": "3bfd6e1c580eb409",
           "title_pl": "Apple chce pamięci CXMT, a Pentagon usuwa spółkę z listy militarnej",
@@ -1875,21 +1890,6 @@
           "ai": "gemini"
         },
         {
-          "id": "ea63ef9a88bf127e",
-          "title_pl": "Wall Street czeka na minutes Fedu, obligacje US tracą",
-          "title_original": "Wall Street churns, US bonds fall as Fed minutes awaited",
-          "summary_pl": "Oczekiwanie na protokół z posiedzenia Fedu zwiększa niepewność wokół przyszłości stóp.",
-          "category": "RYNEK",
-          "impact": 3,
-          "direction": "SPADKOWY",
-          "sentiment_pl": "NIEKORZYSTNA",
-          "published_at": "2026-12-29T16:13+01:00",
-          "datetime_pl": "29.12.2026 16:13",
-          "source": "Google News Nasdaq / AFR",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZGpYTXF1OFFpM2h4U21Bd3NDRXNpUlQ5OXV1OXJfV0lPcC1ISHdfbmdrV1dJQWNjVDJiaGNZQUdkRzNQWXBfUWZHR3pacnA3djlXRndRS0d2RUVkRXhROVZPSDhoeHNYWFI1Rzh0OUFsVy1wUmxDbWFCOWNXMjNtYkxrNlFEcmlWVHlMQmZ0NmlHV0IyM2t4aHA1M1R6b1o5M0FtRXU1c21jU25ZMVhtSlFQQkw?oc=5",
-          "ai": "gemini"
-        },
-        {
           "id": "6b6dcc648b04e94a",
           "title_pl": "S&P 500 traci na otwarciu, gdy na Wall Street odbijają się spadki cen chipów w Chinach i rentowności obligacji skarbowych",
           "title_original": "S&P 500 slips at the open as China chip curbs and Treasury yields weigh on Wall Street",
@@ -1967,9 +1967,9 @@
         },
         {
           "id": "ea11686d0f025c65",
-          "title_pl": "Pentagon usuwa chińskiego CXMT z czarnej listy, akcje Micron spadają",
+          "title_pl": "Pentagon usuwa chińskie CXMT z czarnej listy. Micron spada",
           "title_original": "Plot Twist: Trump’s Pentagon Drops China’s CXMT From Its Blacklist. Micron Falls, but CXMT’s HBM Trails by a Generation",
-          "summary_pl": "Zmiana decyzji Pentagonu ułatwia Apple zakup chińskich pamięci, co wpływa na rynek półprzewodników.",
+          "summary_pl": "Zmiana sankcji ułatwia Apple zakup pamięci z Chin, co wpływa na sektory chipów.",
           "category": "MAKRO",
           "impact": 3,
           "direction": "SPADKOWY",
@@ -2089,9 +2089,9 @@
         },
         {
           "id": "fd5ad7bc9eca8a29",
-          "title_pl": "Kontrakty na Wall Street lekko w dół przy wyższych rentownościach",
+          "title_pl": "Kontrakty terminowe na Wall Street niżej w obliczu rosnących rentowności obligacji",
           "title_original": "Wall Street Futures Lean Lower Amid Higher Bond Yields",
-          "summary_pl": "Wzrost rentowności obligacji wywiera presję na spadki notowań kontraktów terminowych.",
+          "summary_pl": "Wyższe rentowności obligacji tradycyjnie obciążają wyceny spółek technologicznych.",
           "category": "RYNEK",
           "impact": 3,
           "direction": "SPADKOWY",
@@ -2120,9 +2120,9 @@
         },
         {
           "id": "ab43cde65dd4dc9e",
-          "title_pl": "Szok energetyczny podbił inflację i zmusił Fed do podwyżek",
+          "title_pl": "Gospodarka USA w 2026: Szok energetyczny podbił inflację, a Fed podniósł stopy",
           "title_original": "US Economy in 2026: Energy Shock Lifted Inflation and the Fed Raised Rates Twice",
-          "summary_pl": "Wyższe koszty energii i działania Fedu budzą obawy o kondycję gospodarki i wyceny spółek.",
+          "summary_pl": "Wyższa inflacja i podwyżki stóp pogarszają długoterminowe fundamenty dla akcji technologicznych.",
           "category": "MAKRO",
           "impact": 3,
           "direction": "NEUTRALNY",
