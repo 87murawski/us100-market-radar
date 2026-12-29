@@ -1,10 +1,25 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T22:01:43+01:00",
-  "updated_label": "Historia zaktualizowana: 29.12.2026 22:01 (czas PL)",
+  "updated_at": "2026-12-29T22:06:06+01:00",
+  "updated_label": "Historia zaktualizowana: 29.12.2026 22:06 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-29T21:01:43+00:00",
+  "last_headline_ai_at": "2026-12-29T21:06:06+00:00",
   "items": [
+    {
+      "id": "aa40ce195f51e27a",
+      "title_pl": "Sędzia uznaje posty Trumpa na Truth Social za sprzeczne z Konstytucją",
+      "title_original": "Judge: President Trump likely violates Constitution with Truth Social posts fed first to Wall Street",
+      "summary_pl": "Kwestie prawne wokół wypowiedzi prezydenta mogą wprowadzać dodatkową niepewność.",
+      "category": "MAKRO",
+      "impact": 3,
+      "direction": "NEUTRALNY",
+      "sentiment_pl": "NEUTRALNA",
+      "published_at": "2026-12-29T22:02+01:00",
+      "datetime_pl": "29.12.2026 22:02",
+      "source": "Google News Fed / MyNorthwest.com",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOTEJ4OC1mTXJqSnV1VGpZN0piaFE5VDk2enJXWUFOLTlFZzZ5YXBiZVA0VmFGanJDNmFEOEpYeERKMllZQnZPek43YVVtYmRkYlowbnI5VExZVXJlTElnS1JmVE8wQkI2NS1RVXU5Y1BCY0ZybVJnZ2F1aW5mYl82TnR0QTl5S0puY3JUaXgwYXJxMEs2X21ENkFfeHVsY0R1d1lXc251b251aGNSUVBrbGpBSFoyVjdrWDRIQjY3R21RN2NVUVRTZS1tWXFPWl9uT1l5bEdGTQ?oc=5",
+      "ai": "gemini"
+    },
     {
       "id": "4da795d290eebdf4",
       "title_pl": "Akcje AI o wartości 2,6 miliarda dolarów powiązane z Nvidią odbiły po spadku o 11%.",
@@ -142,9 +157,9 @@
     },
     {
       "id": "209e5f2463448c5e",
-      "title_pl": "SK Hynix traci 4% obok Micron, gdy chiński CXMT zostaje usunięty z czarnej listy Pentagonu pomimo rozpoczęcia produkcji HBM4E przed terminem",
+      "title_pl": "SK Hynix traci po usunięciu CXMT z czarnej listy",
       "title_original": "SK Hynix Slides 4% Alongside Micron as China's CXMT Comes Off a Pentagon Blacklist, Despite Starting HBM4E Production Ahead of Schedule",
-      "summary_pl": "Wiadomość rynkowa (Google News Big Tech / 24/7 Wall St.) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "summary_pl": "Zmiany w polityce Pentagonu wobec chińskich producentów pamięci zmieniają układ sił w sektorze.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "SPADKOWY",
@@ -153,7 +168,7 @@
       "datetime_pl": "29.12.2026 19:48",
       "source": "Google News Big Tech / 24/7 Wall St.",
       "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQdzZjRjdWMmRJa0ZUcmFhbGJmVllsX29aUDNhdUtSVG01ZGZfZ2h0UGxLX1BOc2pwcVVKWm1nN3ZUOHhvekN4N2NaMU43ekJPUUo5QXVERmRFRnh1eXlkWW95QkhETHVkUGVSZFQzbXhyX05vM0dwMVVrbGNabFZESXhXUDJNZG50WGs1ZWRLVV9jelNpTmVWMXQxTXBLeUNsa2w5OGlyU3NYMkRTallOLUFPX21aZjJucEw5WFhpeXlzQW1oeVROaFc0ekt5d1Y0b0NqNTl3bXk2OGstTWtTYVJscmFMNXlhdHhPYkZBZEJmQ3NRVGFucXItT0xSRHQ1NmtkVHlRRQ?oc=5",
-      "ai": "fallback"
+      "ai": "gemini"
     },
     {
       "id": "49acfae0fe76184e",
@@ -1730,10 +1745,25 @@
     {
       "date": "2026-12-29",
       "date_pl": "wtorek, 29.12.2026",
-      "headline_pl": "Wall Street pod presją zakazu chipów dla Chin i rosnących rentowności obligacji",
+      "headline_pl": "Wall Street pod presją ograniczeń chipowych dla Chin i rentowności obligacji, Nvidię dotykają restrykcje handlowe",
       "headline_source": "gemini",
-      "items_sig": "403278c466bb",
+      "items_sig": "acf63e4bf4d1",
       "items": [
+        {
+          "id": "aa40ce195f51e27a",
+          "title_pl": "Sędzia uznaje posty Trumpa na Truth Social za sprzeczne z Konstytucją",
+          "title_original": "Judge: President Trump likely violates Constitution with Truth Social posts fed first to Wall Street",
+          "summary_pl": "Kwestie prawne wokół wypowiedzi prezydenta mogą wprowadzać dodatkową niepewność.",
+          "category": "MAKRO",
+          "impact": 3,
+          "direction": "NEUTRALNY",
+          "sentiment_pl": "NEUTRALNA",
+          "published_at": "2026-12-29T22:02+01:00",
+          "datetime_pl": "29.12.2026 22:02",
+          "source": "Google News Fed / MyNorthwest.com",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOTEJ4OC1mTXJqSnV1VGpZN0piaFE5VDk2enJXWUFOLTlFZzZ5YXBiZVA0VmFGanJDNmFEOEpYeERKMllZQnZPek43YVVtYmRkYlowbnI5VExZVXJlTElnS1JmVE8wQkI2NS1RVXU5Y1BCY0ZybVJnZ2F1aW5mYl82TnR0QTl5S0puY3JUaXgwYXJxMEs2X21ENkFfeHVsY0R1d1lXc251b251aGNSUVBrbGpBSFoyVjdrWDRIQjY3R21RN2NVUVRTZS1tWXFPWl9uT1l5bEdGTQ?oc=5",
+          "ai": "gemini"
+        },
         {
           "id": "4da795d290eebdf4",
           "title_pl": "Akcje AI o wartości 2,6 miliarda dolarów powiązane z Nvidią odbiły po spadku o 11%.",
@@ -1871,9 +1901,9 @@
         },
         {
           "id": "209e5f2463448c5e",
-          "title_pl": "SK Hynix traci 4% obok Micron, gdy chiński CXMT zostaje usunięty z czarnej listy Pentagonu pomimo rozpoczęcia produkcji HBM4E przed terminem",
+          "title_pl": "SK Hynix traci po usunięciu CXMT z czarnej listy",
           "title_original": "SK Hynix Slides 4% Alongside Micron as China's CXMT Comes Off a Pentagon Blacklist, Despite Starting HBM4E Production Ahead of Schedule",
-          "summary_pl": "Wiadomość rynkowa (Google News Big Tech / 24/7 Wall St.) dotycząca spółek lub nastrojów na giełdzie USA.",
+          "summary_pl": "Zmiany w polityce Pentagonu wobec chińskich producentów pamięci zmieniają układ sił w sektorze.",
           "category": "WAŻNE",
           "impact": 4,
           "direction": "SPADKOWY",
@@ -1882,7 +1912,7 @@
           "datetime_pl": "29.12.2026 19:48",
           "source": "Google News Big Tech / 24/7 Wall St.",
           "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQdzZjRjdWMmRJa0ZUcmFhbGJmVllsX29aUDNhdUtSVG01ZGZfZ2h0UGxLX1BOc2pwcVVKWm1nN3ZUOHhvekN4N2NaMU43ekJPUUo5QXVERmRFRnh1eXlkWW95QkhETHVkUGVSZFQzbXhyX05vM0dwMVVrbGNabFZESXhXUDJNZG50WGs1ZWRLVV9jelNpTmVWMXQxTXBLeUNsa2w5OGlyU3NYMkRTallOLUFPX21aZjJucEw5WFhpeXlzQW1oeVROaFc0ekt5d1Y0b0NqNTl3bXk2OGstTWtTYVJscmFMNXlhdHhPYkZBZEJmQ3NRVGFucXItT0xSRHQ1NmtkVHlRRQ?oc=5",
-          "ai": "fallback"
+          "ai": "gemini"
         },
         {
           "id": "49acfae0fe76184e",
