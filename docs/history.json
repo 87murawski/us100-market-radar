@@ -1,15 +1,15 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T11:55:55+01:00",
-  "updated_label": "Historia zaktualizowana: 29.12.2026 11:55 (czas PL)",
+  "updated_at": "2026-12-29T12:05:58+01:00",
+  "updated_label": "Historia zaktualizowana: 29.12.2026 12:05 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-29T10:55:55+00:00",
+  "last_headline_ai_at": "2026-12-29T11:05:58+00:00",
   "items": [
     {
       "id": "593a12115ba10898",
-      "title_pl": "Rynki w USA oceniają atak na Kubę i protokół Fed pod koniec 2026 roku",
+      "title_pl": "Rynki w USA rozważają skutki ataku na Kubę i publikację protokołu Fedu pod koniec 2026 roku",
       "title_original": "U.S. Markets Weigh Cuba Strike and Fed Minutes as 2026 Winds Down",
-      "summary_pl": "Inwestorzy analizują skutki wydarzeń geopolitycznych i perspektywy banku centralnego.",
+      "summary_pl": "Inwestorzy trawią informacje geopolityczne oraz czekają na sygnały z banku centralnego.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "SPADKOWY",
@@ -1228,15 +1228,15 @@
     {
       "date": "2026-12-29",
       "date_pl": "wtorek, 29.12.2026",
-      "headline_pl": "Rynki oceniają atak na Kubę i protokół Fed, a akcje chińskich spółek rosną",
+      "headline_pl": "Rynki reagują na sytuację wokół Kuby, protokół Fedu oraz zaostrzenie wojny handlowej USA-Chiny",
       "headline_source": "gemini",
-      "items_sig": "53db58d44e96",
+      "items_sig": "8ef893b43d44",
       "items": [
         {
           "id": "593a12115ba10898",
-          "title_pl": "Rynki w USA oceniają atak na Kubę i protokół Fed pod koniec 2026 roku",
+          "title_pl": "Rynki w USA rozważają skutki ataku na Kubę i publikację protokołu Fedu pod koniec 2026 roku",
           "title_original": "U.S. Markets Weigh Cuba Strike and Fed Minutes as 2026 Winds Down",
-          "summary_pl": "Inwestorzy analizują skutki wydarzeń geopolitycznych i perspektywy banku centralnego.",
+          "summary_pl": "Inwestorzy trawią informacje geopolityczne oraz czekają na sygnały z banku centralnego.",
           "category": "WAŻNE",
           "impact": 4,
           "direction": "SPADKOWY",
