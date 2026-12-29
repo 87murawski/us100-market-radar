@@ -1,21 +1,21 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T05:31:25+01:00",
-  "updated_time_pl": "05:31",
-  "updated_label": "Aktualizacja: 05:31 (czas PL)",
+  "updated_at": "2026-12-29T05:36:03+01:00",
+  "updated_time_pl": "05:36",
+  "updated_label": "Aktualizacja: 05:36 (czas PL)",
   "market": {
     "symbol": "NQ=F",
     "label": "US100 (NQ=F · opóźnienie ok. 10 min · nie XTB)",
-    "price": 28197.75,
-    "price_pl": "28 197,8",
+    "price": 28205.0,
+    "price_pl": "28 205,0",
     "prev_close": 28184.75,
-    "change_pct": 0.046,
-    "change_pl": "+0,05% · vs poprzednie rozliczenie NQ=F",
+    "change_pct": 0.072,
+    "change_pl": "+0,07% · vs poprzednie rozliczenie NQ=F",
     "market_open": true,
     "data_stale": false,
     "status": "OTWARTY",
-    "last_trade_pl": "29.12.2026 05:21",
-    "last_trade_ts": 1798518082,
+    "last_trade_pl": "29.12.2026 05:25",
+    "last_trade_ts": 1798518352,
     "day_high": 28258.5,
     "day_low": 28130.25,
     "data_ok": true,
@@ -27,23 +27,23 @@
   "trend": {
     "status": "WZROSTOWY",
     "basis": "Trend: NQ=F (opóźnienie ok. 10 min) · 15m",
-    "detail": "EMA20 > EMA50 · RSI 52",
-    "ema5": 28213.75,
-    "ema20": 28200.12,
-    "ema50": 28159.9,
-    "rsi14": 51.6,
+    "detail": "EMA20 > EMA50 · RSI 53",
+    "ema5": 28216.17,
+    "ema20": 28200.81,
+    "ema50": 28160.18,
+    "rsi14": 53.0,
     "atr14": 37.6,
-    "ema_gap_atr": 1.07,
-    "ema20_slope_1h": 8.88,
-    "close_15m": 28197.75,
-    "strength": 78,
+    "ema_gap_atr": 1.081,
+    "ema20_slope_1h": 9.57,
+    "close_15m": 28205.0,
+    "strength": 80,
     "interval": "15m",
     "source": "NQ=F",
     "move_now": {
-      "status": "SPADKOWY",
+      "status": "KONSOLIDACJA",
       "label": "teraz",
       "basis": "1m · ostatnie 25 min",
-      "bar_ts": 1798518082,
+      "bar_ts": 1798518352,
       "range_high": 28234.25,
       "range_low": 28196.0
     }
@@ -360,12 +360,12 @@
     }
   ],
   "analysis": {
-    "text_pl": "Na interwale 15m kontrakt NQ=F pokazuje tendencję wzrostową (EMA20 > EMA50 · RSI 52), kupujący mają przewagę. Najważniejsze czynniki: „Dow Jones Futures: Ataki powietrzne Trumpa na Kubie powodują straty na giełdzie” (wpływ 4/5) oraz „Dzisiejsze rynki w USA: Akcje giełdowe USA Rare Earth, MP Materials i innych metali ziem rzadkich rosną po eskalacji wojny handlowej między USA a Chinami” (wpływ 4/5); kierunek warto potwierdzić na wykresie.",
+    "text_pl": "Na interwale 15m kontrakt NQ=F pokazuje tendencję wzrostową (EMA20 > EMA50 · RSI 53), kupujący mają przewagę. Najważniejsze czynniki: „Dow Jones Futures: Ataki powietrzne Trumpa na Kubie powodują straty na giełdzie” (wpływ 4/5) oraz „Dzisiejsze rynki w USA: Akcje giełdowe USA Rare Earth, MP Materials i innych metali ziem rzadkich rosną po eskalacji wojny handlowej między USA a Chinami” (wpływ 4/5); kierunek warto potwierdzić na wykresie.",
     "source": "fallback"
   },
   "meta": {
     "ai": "fallback",
-    "ai_note": "gemini-flash-latest: HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do | ponowienie Gemini najwcześniej po 10 min",
+    "ai_note": "gemini-flash-latest: HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do",
     "news_count": 20,
     "feeds": [
       "FinancialJuice: 100",
@@ -390,7 +390,7 @@
     "push_sent": [],
     "generator": "us100-market-radar backend",
     "ai_state": {
-      "last_attempt_at": "2026-12-29T04:25:55+00:00",
+      "last_attempt_at": "2026-12-29T04:36:03+00:00",
       "last_ok": false,
       "last_success_at": "2026-12-29T04:21:10+00:00"
     }
