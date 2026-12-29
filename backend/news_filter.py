@@ -796,6 +796,12 @@ def fix_market_translation(original: str, polish: str) -> str:
     if re.search(r"\b(?:fed|fomc|federal reserve)\b.{0,15}\bminutes\b|\bminutes\b.{0,15}\b(?:fed|fomc)\b", o):
         s = re.sub(r"\bna minutes (?:Fed|FOMC)\b", lambda m: "na protokół z posiedzenia " + m.group(0).split()[-1], s, flags=re.I)
         s = re.sub(r"\b(?:Fed|FOMC) minutes\b|\bminutes (?:Fed|FOMC)\b", "protokół z posiedzenia Fed", s, flags=re.I)
+    if re.search(r"\bgoogle(?:'s)?\s+(?:ai\s+)?(?:code|data|secrets?)\s+theft\b", o):
+        s = re.sub(r"\b(kradzież\w*)\s+((?:kodu|danych)(?:\s+AI)?)\s+(?:przez Google|dokonan\w+ przez Google)\b",
+                   r"\1 \2 w Google", s, flags=re.I)
+    if re.search(r"\bfed\b|\bfederal reserve\b", o):
+        s = re.sub(r"\bFedu\b", "Fed", s)
+
     if re.search(r"\binvestors\b", o):
         s = re.sub(r"\binwestorursi\b", "inwestorzy", s, flags=re.I)
     if re.search(r"\b(?:june|march|september|december) quarter\b", o):

@@ -72,5 +72,15 @@ class EveningNewsTests(unittest.TestCase):
         summary = "Wyższe rentowności obligacji obciążają wyceny spółek."
         self.assertEqual(nf.fix_market_translation(cases[0][0], summary), summary)
 
+class GoogleTheftTranslationTests(unittest.TestCase):
+    def test_google_is_victim(self):
+        original = "Wall Street falls as Google AI code theft, Cuba tensions weigh on stocks"
+        wrong = "Wall Street spada z powodu kradzieży kodu AI przez Google i napięć wokół Kuby"
+        self.assertEqual(nf.fix_market_translation(original, wrong),
+                         "Wall Street spada z powodu kradzieży kodu AI w Google i napięć wokół Kuby")
+        correct = "Kradzież kodu przez Google jest tematem pozwu"
+        self.assertEqual(nf.fix_market_translation("Lawsuit over code theft by Google", correct), correct)
+
+
 if __name__ == "__main__":
     unittest.main()
