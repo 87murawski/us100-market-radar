@@ -1,10 +1,25 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T04:11:06+01:00",
-  "updated_label": "Historia zaktualizowana: 29.12.2026 04:11 (czas PL)",
+  "updated_at": "2026-12-29T04:16:07+01:00",
+  "updated_label": "Historia zaktualizowana: 29.12.2026 04:16 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-29T03:11:06+00:00",
+  "last_headline_ai_at": "2026-12-29T03:16:07+00:00",
   "items": [
+    {
+      "id": "6aa9ee4e931412a7",
+      "title_pl": "Jak zachowują się akcje AI na tle spadków kontraktów terminowych",
+      "title_original": "US markets today: How Nvidia, Broadcom, AMD and other AI stocks performed amid fall in Wall Street futures? Explained",
+      "summary_pl": "Sektor sztucznej inteligencji znajduje się pod presją spadkową kontraktów.",
+      "category": "RYNEK",
+      "impact": 3,
+      "direction": "SPADKOWY",
+      "sentiment_pl": "NIEKORZYSTNA",
+      "published_at": "2026-12-29T04:09+01:00",
+      "datetime_pl": "29.12.2026 04:09",
+      "source": "Google News Big Tech / Livemint",
+      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQR2pLb2U2Xy00QnduS2J0VGN0cEN3dFM5dEtPZk52UEl3UWxmVXZmRF80QzU3TGtoYmM1SXFPcVdkVWRPYXJUM1NSbWthTTVZX1RwSXpvSFZ1VW9DWXBmSFQxY2JGUXE4MEg2aFhBTlZiZ1VIVjgwaFpqYjFWWl9FVnN0XzVGUzFETFMtVk01VlJQUTFzN2NldkdLUGVXSXNDZENhTDJ4d2hacHBZeThDT05XbFB1MERsSVRWTjEtQ0dwazctSlpzNGlJRXEwYXY0ZmpKREtEb2xzemlUZVFsTWlOTWY4R2MyMGJuMENYTFR1cjFNSVpKM1lVSlBteWNkYnZkVmNaMVJuMTM1ZFdmdtIBlgJBVV95cUxORjdSTGJ2b3Y3V3AzWTFtSnNKYS01ZE5jZkF5NnI2ZFRhOTdGM3VCOENoejNpMGZNcTZGSU9OckVLSGgzOTdfUmFaemlpUnkyZVp0MHlKZEtybm9SeHkwajlmcnE5aHVWSTFRRWJVLXZFcU9uRnFjbDRYbTktQjNzVUV5Xy12QnFSOUFfc1d6Um9FcnRjMG1aUGtVUFQ5RFhSZEhqa2U5bEd5Zmlpd0VXNy02Q0dqNG51Zk94R2NmS1JBWUplb042RDlxTF81bmNCQ01BbnJ4V3ZIMHpqMUlwTnM5MEZETnktMGRHSW5MWlBNeFlUaDRTRDBTTldqRGt2MldMbXZHQzE4elU2aVhWVzBmanhBdw?oc=5",
+      "ai": "gemini"
+    },
     {
       "id": "712bfffb8d089d38",
       "title_pl": "Wzrost akcji spółek wydobywczych metali ziem rzadkich w cieniu eskalacji handlowej",
@@ -21,6 +36,21 @@
       "ai": "gemini"
     },
     {
+      "id": "2d3b44f44206e164",
+      "title_pl": "Presja na Micron, ale szansa dla Apple po usunięciu dostawcy z czarnej listy",
+      "title_original": "Pressure For Micron And SK Hynix, But A Boon For Apple? Pentagon Removes China’s Biggest DRAM Supplier From Military Blacklist",
+      "summary_pl": "Pentagon zdejmuje chińskiego producenta DRAM, co może pomóc łańcuchowi dostaw Apple.",
+      "category": "RYNEK",
+      "impact": 3,
+      "direction": "NEUTRALNY",
+      "sentiment_pl": "NEUTRALNA",
+      "published_at": "2026-12-29T03:21+01:00",
+      "datetime_pl": "29.12.2026 03:21",
+      "source": "Yahoo Finance AAPL",
+      "url": "https://stocktwits.com/news-articles/markets/equity/pressure-for-micron-and-sk-hynix-but-a-boon-for-apple-pentagon-removes-china-s-biggest-dram-supplier-from-military-blacklist/cNdwXGDRaaF?.tsrc=rss",
+      "ai": "gemini"
+    },
+    {
       "id": "30f7a86365ec2359",
       "title_pl": "Kontrakty na Nasdaq 100 spadają o 1% po atakach na Kubę i ograniczeniach na chipy",
       "title_original": "Nasdaq 100 Futures Slide 1% as Cuba Strikes and Looming China Chip Restrictions Rattle Tech Stocks",
@@ -33,6 +63,21 @@
       "datetime_pl": "29.12.2026 03:15",
       "source": "Google News Nasdaq / Latin Times",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdExIdm92LXI0LXlJQ3RBNHIzemJLQWduV3dyRTBlR19QdldmMnF2NTJXa2dyeHdJVnpiU1oxMl9qZzkxbEgyZGpNcFgxTldwcXBpSDlMa1FUbHpMemdscG0waU9xRVdkV3FJRGE4Z2VxbkpMbHN6MndEQ0VodURXYXpMd2t2TGs4ODZjQUJn?oc=5",
+      "ai": "gemini"
+    },
+    {
+      "id": "37f238256503655c",
+      "title_pl": "USA zniszczyły irańskiego drona morskiego w Cieśninie Ormuz",
+      "title_original": "U.S. Central Command: destroyed iranian sea drone suspected of planting mines in Strait of Hormuz",
+      "summary_pl": "Kolejny punkt zapalny na Bliskim Wschodzie potęguje obawy o stabilność dostaw.",
+      "category": "WAŻNE",
+      "impact": 4,
+      "direction": "NEUTRALNY",
+      "sentiment_pl": "NEUTRALNA",
+      "published_at": "2026-12-29T00:32+01:00",
+      "datetime_pl": "29.12.2026 00:32",
+      "source": "FinancialJuice",
+      "url": "https://www.financialjuice.com/News/9909788/US-Central-Command-destroyed-iranian-sea-drone-suspected-of-planting-mines-in-Strait-of-Hormuz.aspx?xy=rss",
       "ai": "gemini"
     },
     {
@@ -52,9 +97,9 @@
     },
     {
       "id": "fb0e3f5b62e6cf86",
-      "title_pl": "Trump chce niższych stóp procentowych, a Wall Street debatuje o ich ścieżce",
+      "title_pl": "Trump chce niższych stóp procentowych, a Wall Street debatuje nad ścieżką Fed",
       "title_original": "Trump Wants Lower Interest Rates. Wall Street Is Debating How High They’ll Go.",
-      "summary_pl": "Dyskusje o polityce monetarnej Fed wpływają na długoterminowe oczekiwania rynkowe.",
+      "summary_pl": "Presjonalizowanie banku centralnego wprowadza niepewność co do przyszłej polityki.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -142,9 +187,9 @@
     },
     {
       "id": "56c616a0327d32bf",
-      "title_pl": "Micron i SK Hynix tracą po usunięciu chińskiego CXMT z listy wojskowej",
+      "title_pl": "Micron i SK Hynix w dół po usunięciu chińskiego rywala z listy militarnej",
       "title_original": "Micron, SK Hynix slide as US removes major Chinese chipmaker from military companies list",
-      "summary_pl": "Zmiany w amerykańskich restrykcjach handlowych wprowadzają zamieszanie w globalnym łańcuchu dostaw pamięci.",
+      "summary_pl": "Zmiany w sankcjach Pentagonu zmieniają układ sił konkurencyjnych w pamięciach.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "SPADKOWY",
@@ -1138,10 +1183,25 @@
     {
       "date": "2026-12-29",
       "date_pl": "wtorek, 29.12.2026",
-      "headline_pl": "Wzrost akcji spółek wydobywczych w cieniu eskalacji handlowej a kontrakty na Nasdaq 100 w dół",
+      "headline_pl": "Kontrakty na Nasdaq 100 spadają po atakach na Kubę i ograniczeniach na chipy",
       "headline_source": "gemini",
-      "items_sig": "3a993ba375f6",
+      "items_sig": "e6097fc68a75",
       "items": [
+        {
+          "id": "6aa9ee4e931412a7",
+          "title_pl": "Jak zachowują się akcje AI na tle spadków kontraktów terminowych",
+          "title_original": "US markets today: How Nvidia, Broadcom, AMD and other AI stocks performed amid fall in Wall Street futures? Explained",
+          "summary_pl": "Sektor sztucznej inteligencji znajduje się pod presją spadkową kontraktów.",
+          "category": "RYNEK",
+          "impact": 3,
+          "direction": "SPADKOWY",
+          "sentiment_pl": "NIEKORZYSTNA",
+          "published_at": "2026-12-29T04:09+01:00",
+          "datetime_pl": "29.12.2026 04:09",
+          "source": "Google News Big Tech / Livemint",
+          "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQR2pLb2U2Xy00QnduS2J0VGN0cEN3dFM5dEtPZk52UEl3UWxmVXZmRF80QzU3TGtoYmM1SXFPcVdkVWRPYXJUM1NSbWthTTVZX1RwSXpvSFZ1VW9DWXBmSFQxY2JGUXE4MEg2aFhBTlZiZ1VIVjgwaFpqYjFWWl9FVnN0XzVGUzFETFMtVk01VlJQUTFzN2NldkdLUGVXSXNDZENhTDJ4d2hacHBZeThDT05XbFB1MERsSVRWTjEtQ0dwazctSlpzNGlJRXEwYXY0ZmpKREtEb2xzemlUZVFsTWlOTWY4R2MyMGJuMENYTFR1cjFNSVpKM1lVSlBteWNkYnZkVmNaMVJuMTM1ZFdmdtIBlgJBVV95cUxORjdSTGJ2b3Y3V3AzWTFtSnNKYS01ZE5jZkF5NnI2ZFRhOTdGM3VCOENoejNpMGZNcTZGSU9OckVLSGgzOTdfUmFaemlpUnkyZVp0MHlKZEtybm9SeHkwajlmcnE5aHVWSTFRRWJVLXZFcU9uRnFjbDRYbTktQjNzVUV5Xy12QnFSOUFfc1d6Um9FcnRjMG1aUGtVUFQ5RFhSZEhqa2U5bEd5Zmlpd0VXNy02Q0dqNG51Zk94R2NmS1JBWUplb042RDlxTF81bmNCQ01BbnJ4V3ZIMHpqMUlwTnM5MEZETnktMGRHSW5MWlBNeFlUaDRTRDBTTldqRGt2MldMbXZHQzE4elU2aVhWVzBmanhBdw?oc=5",
+          "ai": "gemini"
+        },
         {
           "id": "712bfffb8d089d38",
           "title_pl": "Wzrost akcji spółek wydobywczych metali ziem rzadkich w cieniu eskalacji handlowej",
@@ -1158,6 +1218,21 @@
           "ai": "gemini"
         },
         {
+          "id": "2d3b44f44206e164",
+          "title_pl": "Presja na Micron, ale szansa dla Apple po usunięciu dostawcy z czarnej listy",
+          "title_original": "Pressure For Micron And SK Hynix, But A Boon For Apple? Pentagon Removes China’s Biggest DRAM Supplier From Military Blacklist",
+          "summary_pl": "Pentagon zdejmuje chińskiego producenta DRAM, co może pomóc łańcuchowi dostaw Apple.",
+          "category": "RYNEK",
+          "impact": 3,
+          "direction": "NEUTRALNY",
+          "sentiment_pl": "NEUTRALNA",
+          "published_at": "2026-12-29T03:21+01:00",
+          "datetime_pl": "29.12.2026 03:21",
+          "source": "Yahoo Finance AAPL",
+          "url": "https://stocktwits.com/news-articles/markets/equity/pressure-for-micron-and-sk-hynix-but-a-boon-for-apple-pentagon-removes-china-s-biggest-dram-supplier-from-military-blacklist/cNdwXGDRaaF?.tsrc=rss",
+          "ai": "gemini"
+        },
+        {
           "id": "30f7a86365ec2359",
           "title_pl": "Kontrakty na Nasdaq 100 spadają o 1% po atakach na Kubę i ograniczeniach na chipy",
           "title_original": "Nasdaq 100 Futures Slide 1% as Cuba Strikes and Looming China Chip Restrictions Rattle Tech Stocks",
@@ -1171,15 +1246,30 @@
           "source": "Google News Nasdaq / Latin Times",
           "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdExIdm92LXI0LXlJQ3RBNHIzemJLQWduV3dyRTBlR19QdldmMnF2NTJXa2dyeHdJVnpiU1oxMl9qZzkxbEgyZGpNcFgxTldwcXBpSDlMa1FUbHpMemdscG0waU9xRVdkV3FJRGE4Z2VxbkpMbHN6MndEQ0VodURXYXpMd2t2TGs4ODZjQUJn?oc=5",
           "ai": "gemini"
+        },
+        {
+          "id": "37f238256503655c",
+          "title_pl": "USA zniszczyły irańskiego drona morskiego w Cieśninie Ormuz",
+          "title_original": "U.S. Central Command: destroyed iranian sea drone suspected of planting mines in Strait of Hormuz",
+          "summary_pl": "Kolejny punkt zapalny na Bliskim Wschodzie potęguje obawy o stabilność dostaw.",
+          "category": "WAŻNE",
+          "impact": 4,
+          "direction": "NEUTRALNY",
+          "sentiment_pl": "NEUTRALNA",
+          "published_at": "2026-12-29T00:32+01:00",
+          "datetime_pl": "29.12.2026 00:32",
+          "source": "FinancialJuice",
+          "url": "https://www.financialjuice.com/News/9909788/US-Central-Command-destroyed-iranian-sea-drone-suspected-of-planting-mines-in-Strait-of-Hormuz.aspx?xy=rss",
+          "ai": "gemini"
         }
       ]
     },
     {
       "date": "2026-12-28",
       "date_pl": "poniedziałek, 28.12.2026",
-      "headline_pl": "Spadek kontraktów na Nasdaq 100 i akcji technologicznych po atakach na Kubę oraz ograniczeniach chipowych",
+      "headline_pl": "Spadki na rynkach i w sektorze technologiczny po uderzeniu USA na Kubę i nowej ustawie o chipach",
       "headline_source": "gemini",
-      "items_sig": "b8a825275cfa",
+      "items_sig": "e50c19ae75cb",
       "items": [
         {
           "id": "3ccffc53c25ab2c5",
@@ -1198,9 +1288,9 @@
         },
         {
           "id": "fb0e3f5b62e6cf86",
-          "title_pl": "Trump chce niższych stóp procentowych, a Wall Street debatuje o ich ścieżce",
+          "title_pl": "Trump chce niższych stóp procentowych, a Wall Street debatuje nad ścieżką Fed",
           "title_original": "Trump Wants Lower Interest Rates. Wall Street Is Debating How High They’ll Go.",
-          "summary_pl": "Dyskusje o polityce monetarnej Fed wpływają na długoterminowe oczekiwania rynkowe.",
+          "summary_pl": "Presjonalizowanie banku centralnego wprowadza niepewność co do przyszłej polityki.",
           "category": "MAKRO",
           "impact": 3,
           "direction": "SPADKOWY",
@@ -1288,9 +1378,9 @@
         },
         {
           "id": "56c616a0327d32bf",
-          "title_pl": "Micron i SK Hynix tracą po usunięciu chińskiego CXMT z listy wojskowej",
+          "title_pl": "Micron i SK Hynix w dół po usunięciu chińskiego rywala z listy militarnej",
           "title_original": "Micron, SK Hynix slide as US removes major Chinese chipmaker from military companies list",
-          "summary_pl": "Zmiany w amerykańskich restrykcjach handlowych wprowadzają zamieszanie w globalnym łańcuchu dostaw pamięci.",
+          "summary_pl": "Zmiany w sankcjach Pentagonu zmieniają układ sił konkurencyjnych w pamięciach.",
           "category": "WAŻNE",
           "impact": 4,
           "direction": "SPADKOWY",
