@@ -1,15 +1,15 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T06:31:26+01:00",
-  "updated_label": "Historia zaktualizowana: 29.12.2026 06:31 (czas PL)",
+  "updated_at": "2026-12-29T06:35:50+01:00",
+  "updated_label": "Historia zaktualizowana: 29.12.2026 06:35 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-29T05:31:26+00:00",
+  "last_headline_ai_at": "2026-12-29T05:35:50+00:00",
   "items": [
     {
       "id": "59ba34098f2c66d7",
-      "title_pl": "Kingdom Holding pozbywa się akcji m.in. Meta, Alibaby i Tencentu",
+      "title_pl": "Kingdom Holding pozbywa się akcji Citigroup, Meta Platforms, Ubera, Alibaby i innych",
       "title_original": "Kingdom Holding: disposed shares in Citigroup, Meta Platforms, Uber, Lyft, JD.com, Alibaba, Baidu, Tencent, Didi, Rio Tinto, BHP, Telefonica",
-      "summary_pl": "Duża wyprzedaż udziałów w spółkach technologicznych przez fundusz może zwiększyć krótkoterminową presję.",
+      "summary_pl": "Duża redukcja pozycji w spółkach technologicznych przez fundusz może zwiększyć krótkoterminową zmienność.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -1213,15 +1213,15 @@
     {
       "date": "2026-12-29",
       "date_pl": "wtorek, 29.12.2026",
-      "headline_pl": "Atak na Kubę sprowadza w dół kontrakty terminowe na amerykańskie akcje i umacnia dolara",
+      "headline_pl": "Atak na Kubę i eskalacja konfliktu z Chinami ciągną w dół kontrakty terminowe na Wall Street",
       "headline_source": "gemini",
-      "items_sig": "53d95338d7dd",
+      "items_sig": "41f68187ecc9",
       "items": [
         {
           "id": "59ba34098f2c66d7",
-          "title_pl": "Kingdom Holding pozbywa się akcji m.in. Meta, Alibaby i Tencentu",
+          "title_pl": "Kingdom Holding pozbywa się akcji Citigroup, Meta Platforms, Ubera, Alibaby i innych",
           "title_original": "Kingdom Holding: disposed shares in Citigroup, Meta Platforms, Uber, Lyft, JD.com, Alibaba, Baidu, Tencent, Didi, Rio Tinto, BHP, Telefonica",
-          "summary_pl": "Duża wyprzedaż udziałów w spółkach technologicznych przez fundusz może zwiększyć krótkoterminową presję.",
+          "summary_pl": "Duża redukcja pozycji w spółkach technologicznych przez fundusz może zwiększyć krótkoterminową zmienność.",
           "category": "RYNEK",
           "impact": 3,
           "direction": "NEUTRALNY",

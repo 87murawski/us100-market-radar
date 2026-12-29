@@ -1,21 +1,21 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T06:31:26+01:00",
-  "updated_time_pl": "06:31",
-  "updated_label": "Aktualizacja: 06:31 (czas PL)",
+  "updated_at": "2026-12-29T06:35:50+01:00",
+  "updated_time_pl": "06:35",
+  "updated_label": "Aktualizacja: 06:35 (czas PL)",
   "market": {
     "symbol": "NQ=F",
     "label": "US100 (NQ=F · opóźnienie ok. 10 min · nie XTB)",
-    "price": 28225.5,
-    "price_pl": "28 225,5",
+    "price": 28212.25,
+    "price_pl": "28 212,2",
     "prev_close": 28184.75,
-    "change_pct": 0.145,
-    "change_pl": "+0,14% · vs poprzednie rozliczenie NQ=F",
+    "change_pct": 0.098,
+    "change_pl": "+0,10% · vs poprzednie rozliczenie NQ=F",
     "market_open": true,
     "data_stale": false,
     "status": "OTWARTY",
-    "last_trade_pl": "29.12.2026 06:21",
-    "last_trade_ts": 1798521678,
+    "last_trade_pl": "29.12.2026 06:25",
+    "last_trade_ts": 1798521948,
     "day_high": 28258.5,
     "day_low": 28130.25,
     "data_ok": true,
@@ -27,28 +27,43 @@
   "trend": {
     "status": "WZROSTOWY",
     "basis": "Trend: NQ=F (opóźnienie ok. 10 min) · 15m",
-    "detail": "EMA20 > EMA50 · RSI 59",
-    "ema5": 28210.43,
-    "ema20": 28184.09,
-    "ema50": 28136.17,
-    "rsi14": 59.1,
-    "atr14": 40.09,
-    "ema_gap_atr": 1.195,
-    "ema20_slope_1h": 11.41,
-    "close_15m": 28225.5,
-    "strength": 89,
+    "detail": "EMA20 > EMA50 · RSI 57",
+    "ema5": 28206.01,
+    "ema20": 28182.83,
+    "ema50": 28135.65,
+    "rsi14": 56.8,
+    "atr14": 40.65,
+    "ema_gap_atr": 1.161,
+    "ema20_slope_1h": 10.15,
+    "close_15m": 28212.25,
+    "strength": 86,
     "interval": "15m",
     "source": "NQ=F",
     "move_now": {
       "status": "KONSOLIDACJA",
       "label": "teraz",
       "basis": "1m · ostatnie 25 min",
-      "bar_ts": 1798521684,
+      "bar_ts": 1798521950,
       "range_high": 28239.0,
-      "range_low": 28218.0
+      "range_low": 28212.0
     }
   },
   "news": [
+    {
+      "id": "c8193fa8d9c4dcb5",
+      "source": "Google News Geopolitics / Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeGJKNDhFR1NReEpINGF1RU5pNGpRRXJxNmFSWHlzRUhkQW5jd0MxYTY4WU5fZ3pFLTh6OWxNOXhsMDd6NzhsRzJHdkozeU50dGlFS0RsMFBjejZ3dXpYUzFmVkdwNEFfZWNGWkR2VlBraDV6VWY0cGF5YXpWcUktbkZyMHg4MVRwX2l4WktJSktvdUdOMWRGb0V4MVVRVXlLU0c3aXd1aUEzN1h6YTF3R3hn?oc=5",
+      "title_original": "US Strike on Cuba Sends Dollar Higher, Equity Futures Lower",
+      "published_at": "2026-12-29T06:27+01:00",
+      "time_pl": "06:27",
+      "title_pl": "Amerykański atak na Kubę winduje dolara i sprowadza w dół kontrakty terminowe",
+      "summary_pl": "Awersja do ryzyka wspiera walutę USA kosztem kontraktów na indeksy.",
+      "category": "WAŻNE",
+      "impact": 4,
+      "direction": "SPADKOWY",
+      "ai": "gemini",
+      "sentiment_pl": "NIEKORZYSTNA"
+    },
     {
       "id": "e115b76ab63ef96b",
       "source": "Investing.com Stocks",
@@ -63,21 +78,6 @@
       "direction": "WZROSTOWY",
       "ai": "gemini",
       "sentiment_pl": "KORZYSTNA"
-    },
-    {
-      "id": "c8193fa8d9c4dcb5",
-      "source": "Google News Geopolitics / Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeGJKNDhFR1NReEpINGF1RU5pNGpRRXJxNmFSWHlzRUhkQW5jd0MxYTY4WU5fZ3pFLTh6OWxNOXhsMDd6NzhsRzJHdkozeU50dGlFS0RsMFBjejZ3dXpYUzFmVkdwNEFfZWNGWkR2VlBraDV6VWY0cGF5YXpWcUktbkZyMHg4MVRwX2l4WktJSktvdUdOMWRGb0V4MVVRVXlLU0c3aXd1aUEzN1h6YTF3R3hn?oc=5",
-      "title_original": "US Strike on Cuba Sends Dollar Higher, Equity Futures Lower",
-      "published_at": "2026-12-29T04:57+01:00",
-      "time_pl": "04:57",
-      "title_pl": "Amerykański atak na Kubę winduje dolara i sprowadza w dół kontrakty terminowe",
-      "summary_pl": "Awersja do ryzyka wspiera walutę USA kosztem kontraktów na indeksy.",
-      "category": "WAŻNE",
-      "impact": 4,
-      "direction": "SPADKOWY",
-      "ai": "gemini",
-      "sentiment_pl": "NIEKORZYSTNA"
     },
     {
       "id": "712bfffb8d089d38",
@@ -206,8 +206,8 @@
       "title_original": "Kingdom Holding: disposed shares in Citigroup, Meta Platforms, Uber, Lyft, JD.com, Alibaba, Baidu, Tencent, Didi, Rio Tinto, BHP, Telefonica",
       "published_at": "2026-12-29T06:01+01:00",
       "time_pl": "06:01",
-      "title_pl": "Kingdom Holding pozbywa się akcji m.in. Meta, Alibaby i Tencentu",
-      "summary_pl": "Duża wyprzedaż udziałów w spółkach technologicznych przez fundusz może zwiększyć krótkoterminową presję.",
+      "title_pl": "Kingdom Holding pozbywa się akcji Citigroup, Meta Platforms, Ubera, Alibaby i innych",
+      "summary_pl": "Duża redukcja pozycji w spółkach technologicznych przez fundusz może zwiększyć krótkoterminową zmienność.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -254,6 +254,21 @@
       "time_pl": "28.12 17:05",
       "title_pl": "Micron i SK Hynix w dół po usunięciu chińskiego rywala z listy militarnej",
       "summary_pl": "Zmiany w sankcjach Pentagonu zmieniają układ sił konkurencyjnych w pamięciach.",
+      "category": "WAŻNE",
+      "impact": 4,
+      "direction": "SPADKOWY",
+      "ai": "gemini",
+      "sentiment_pl": "NIEKORZYSTNA"
+    },
+    {
+      "id": "6c817ced7d62ec97",
+      "source": "FinancialJuice",
+      "url": "https://www.financialjuice.com/News/9909449/Trump-on-Cuba-Phase-one-starts-now-but-its-not-the-end.aspx?xy=rss",
+      "title_original": "Trump on Cuba: Phase one starts now, but it's not the end",
+      "published_at": "2026-12-28T16:35+01:00",
+      "time_pl": "28.12 16:35",
+      "title_pl": "Trump w sprawie Kuby: pierwsza faza się zaczyna, ale to nie koniec",
+      "summary_pl": "Zapowiedź dalszych działań wokół Kuby podtrzymuje podwyższoną niepewność geopolityczną.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "SPADKOWY",
@@ -336,25 +351,10 @@
       "ai": "fallback",
       "translated_by": "mt",
       "sentiment_pl": "NEUTRALNA"
-    },
-    {
-      "id": "6c817ced7d62ec97",
-      "source": "FinancialJuice",
-      "url": "https://www.financialjuice.com/News/9909449/Trump-on-Cuba-Phase-one-starts-now-but-its-not-the-end.aspx?xy=rss",
-      "title_original": "Trump on Cuba: Phase one starts now, but it's not the end",
-      "published_at": "2026-12-28T16:35+01:00",
-      "time_pl": "28.12 16:35",
-      "title_pl": "Trump w sprawie Kuby: pierwsza faza się zaczyna, ale to nie koniec",
-      "summary_pl": "Zapowiedź dalszych działań wokół Kuby podtrzymuje podwyższoną niepewność geopolityczną.",
-      "category": "WAŻNE",
-      "impact": 4,
-      "direction": "SPADKOWY",
-      "ai": "gemini",
-      "sentiment_pl": "NIEKORZYSTNA"
     }
   ],
   "analysis": {
-    "text_pl": "Indeks Nasdaq 100 porusza się w krótkoterminowym trendzie wzrostowym na interwale 15m (EMA20 > EMA50 przy RSI na poziomie 59), mimo że nastroje szerszego rynku obciążone są wydarzeniami geopolitycznymi. Głównymi czynnikami wywołującymi presję spadkową na kontrakty pozostają amerykański atak na Kubę oraz wchodzące w życie restrykcje eksportowe na chipy do Chin.",
+    "text_pl": "Wykres ^NDX na interwale 15m utrzymuje układ wzrostowy z EMA20 powyżej EMA50 oraz RSI na poziomie 57. Głównymi czynnikami determinującymi nastroje rynkowe w ostatnich godzinach pozostają eskalacja konfliktu wokół Kuby oraz rosnące obawy o amerykańskie restrykcie eksportowe na chipy.",
     "source": "gemini"
   },
   "meta": {
@@ -378,17 +378,15 @@
       "Google News Nasdaq: 100",
       "Google News Fed: 100",
       "Google News Big Tech: 100",
-      "Google News Geopolitics: BLAD HTTPError",
+      "Google News Geopolitics: 100",
       "Federal Reserve: 20"
     ],
-    "push_sent": [
-      "Akcje CXMT rosną po usunięciu firmy z chińskiej czarnej listy wojskowej"
-    ],
+    "push_sent": [],
     "generator": "us100-market-radar backend",
     "ai_state": {
-      "last_attempt_at": "2026-12-29T05:31:26+00:00",
+      "last_attempt_at": "2026-12-29T05:35:50+00:00",
       "last_ok": true,
-      "last_success_at": "2026-12-29T05:31:26+00:00"
+      "last_success_at": "2026-12-29T05:35:50+00:00"
     }
   }
 }
