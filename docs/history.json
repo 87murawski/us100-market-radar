@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T02:01:38+01:00",
-  "updated_label": "Historia zaktualizowana: 29.12.2026 02:01 (czas PL)",
+  "updated_at": "2026-12-29T02:05:56+01:00",
+  "updated_label": "Historia zaktualizowana: 29.12.2026 02:05 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-29T00:55:54+00:00",
+  "last_headline_ai_at": "2026-12-29T01:05:56+00:00",
   "items": [
     {
       "id": "8f379868b2294460",
@@ -143,9 +143,9 @@
     },
     {
       "id": "6c817ced7d62ec97",
-      "title_pl": "Trump w sprawie Kuby: Pierwsza faza właśnie rusza, ale to jeszcze nie koniec",
+      "title_pl": "Trump: Faza pierwsza ws. Kuby rusza teraz, ale to nie koniec",
       "title_original": "Trump on Cuba: Phase one starts now, but it's not the end",
-      "summary_pl": "Zapowiedź kontynuacji operacji wojskowych podnosi premię za ryzyko geopolityczne.",
+      "summary_pl": "Zapowiedź potencjalnych dalszych działań militarnych potęguje niepewność na rynkach kapitałowych.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "SPADKOWY",
@@ -219,9 +219,9 @@
     },
     {
       "id": "2239e617062a7ad6",
-      "title_pl": "Fox News: Kubańczycy przekazali przez Rubio chęć zawarcia pokoju",
+      "title_pl": "Trump: Kubańczycy przekazali przez Rubio, że chcą pokoju",
       "title_original": "Trump: Cubans told Rubio they want peace - Fox News.",
-      "summary_pl": "Sygnały dyplomatyczne mogą potencjalnie złagodzić napięcia w relacjach USA-Kuba.",
+      "summary_pl": "Sygnały o potencjalnej dyplomatycznej deeskalacji mogą ograniczyć straty na amerykańskich akcjach.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "WZROSTOWY",
@@ -1134,9 +1134,9 @@
     {
       "date": "2026-12-28",
       "date_pl": "poniedziałek, 28.12.2026",
-      "headline_pl": "Amerykańskie spółki technologiczne i chińskie akcje spadają wspólnie; Kontrakty na Nasdaq 100 tracą ponad 1%",
-      "headline_source": "fallback",
-      "items_sig": "b627a2b46af8",
+      "headline_pl": "Kontrakty na Nasdaq 100 spadają po atakach USA na Kubę i presji na spółki technologiczne",
+      "headline_source": "gemini",
+      "items_sig": "a68104857940",
       "items": [
         {
           "id": "fb0e3f5b62e6cf86",
@@ -1260,9 +1260,9 @@
         },
         {
           "id": "6c817ced7d62ec97",
-          "title_pl": "Trump w sprawie Kuby: Pierwsza faza właśnie rusza, ale to jeszcze nie koniec",
+          "title_pl": "Trump: Faza pierwsza ws. Kuby rusza teraz, ale to nie koniec",
           "title_original": "Trump on Cuba: Phase one starts now, but it's not the end",
-          "summary_pl": "Zapowiedź kontynuacji operacji wojskowych podnosi premię za ryzyko geopolityczne.",
+          "summary_pl": "Zapowiedź potencjalnych dalszych działań militarnych potęguje niepewność na rynkach kapitałowych.",
           "category": "WAŻNE",
           "impact": 4,
           "direction": "SPADKOWY",
@@ -1336,9 +1336,9 @@
         },
         {
           "id": "2239e617062a7ad6",
-          "title_pl": "Fox News: Kubańczycy przekazali przez Rubio chęć zawarcia pokoju",
+          "title_pl": "Trump: Kubańczycy przekazali przez Rubio, że chcą pokoju",
           "title_original": "Trump: Cubans told Rubio they want peace - Fox News.",
-          "summary_pl": "Sygnały dyplomatyczne mogą potencjalnie złagodzić napięcia w relacjach USA-Kuba.",
+          "summary_pl": "Sygnały o potencjalnej dyplomatycznej deeskalacji mogą ograniczyć straty na amerykańskich akcjach.",
           "category": "WAŻNE",
           "impact": 4,
           "direction": "WZROSTOWY",
