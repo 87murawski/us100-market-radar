@@ -1,15 +1,15 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T15:31:23+01:00",
-  "updated_label": "Historia zaktualizowana: 29.12.2026 15:31 (czas PL)",
+  "updated_at": "2026-12-29T15:46:02+01:00",
+  "updated_label": "Historia zaktualizowana: 29.12.2026 15:46 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-29T14:31:23+00:00",
+  "last_headline_ai_at": "2026-12-29T14:46:02+00:00",
   "items": [
     {
       "id": "dbc7240a4a691b55",
-      "title_pl": "Kontrakty terminowe na akcje w USA stłumione przez ataki na Kubę i ograniczenia chipów AI",
+      "title_pl": "Kontrakty terminowe na akcje w USA pod prącym wpływem uderzenia na Kubę i ograniczeń chipów",
       "title_original": "U.S. stock futures subdued as Cuba strikes, AI chip curbs weigh",
-      "summary_pl": "Presja geopolityczna oraz bariery handlowe dla sektora AI osłabiają wyceny kluczowych spółek technologicznych.",
+      "summary_pl": "Kontrakty futures odzwierciedlają ostrożność inwestorów wobec ryzyka geopolitycznego.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "SPADKOWY",
@@ -22,9 +22,9 @@
     },
     {
       "id": "ea11686d0f025c65",
-      "title_pl": "Niespodziewany zwrot akcji: Pentagon Trumpa usuwa chińską firmę CXMT ze swojej czarnej listy. Micron spada, ale pamięć HBM firmy CXMT pozostaje w tyle o całą generację",
+      "title_pl": "Pentagon usuwa chińską CXMT z czarnej listy, akcje Micron tracą",
       "title_original": "Plot Twist: Trump’s Pentagon Drops China’s CXMT From Its Blacklist. Micron Falls, but CXMT’s HBM Trails by a Generation",
-      "summary_pl": "Wiadomość rynkowa (Yahoo Finance AAPL) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "summary_pl": "Zmiana restrykcji ułatwia Apple zakup chińskich pamięci, co uderza w konkurencyjny Micron.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -33,13 +33,13 @@
       "datetime_pl": "29.12.2026 14:51",
       "source": "Yahoo Finance AAPL",
       "url": "https://www.tikr.com/blog/cxmt-pentagon-blacklist-micron-hbm-stock?ref=yahoofinance&tlnk=yf-261229-f3xwff88&.tsrc=rss",
-      "ai": "fallback"
+      "ai": "gemini"
     },
     {
       "id": "8f52ffd66d10384d",
-      "title_pl": "Rentowności obligacji rosną, a 10-letnie papiery przekraczają 5% przed publikacją protokołu Fed",
+      "title_pl": "Rentowność obligacji skarbowych rośnie, 10-latki powyżej 5%",
       "title_original": "Treasury yields rise, leaving 10-year yield above 5%, as investors look ahead to Fed minutes",
-      "summary_pl": "Wyższe rentowności obligacji skarbowych podnoszą koszty kapitału, co negatywnie wpływa na wyceny spółek wzrostowych.",
+      "summary_pl": "Wyższe rentowności obligacji negatywnie wpływają na wyceny spółek wzrostowych.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -98,9 +98,9 @@
     },
     {
       "id": "64055f43437f4270",
-      "title_pl": "Akcje Nvidia mocno w dół po skandalu z Jensenem Huangiem i śledztwie",
+      "title_pl": "Akcje Nvidia mocno w dół w obliczu skandalu z Jensenem Huangiem i śledztw federalnych",
       "title_original": "Nvidia shares slide sharply as Jensen Huang scandal and federal probes rattle investors",
-      "summary_pl": "Problemy wokół szefa Nvidii obciążają lidera indeksu US100 i nastroje inwestorów.",
+      "summary_pl": "Problemy wizerunkowe i regulacyjne wokół szefa Nvidii ciążą notowaniom giganta AI.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -236,6 +236,21 @@
       "url": "https://www.fool.com/investing/2026/12/29/nvidia-s-moat-is-under-assault-but-no-matter-who-wins-ai-these-3-cash-cow-semiconductor-stocks-are-poised-to-benefit/?.tsrc=rss",
       "ai": "fallback",
       "translated_by": "gemini"
+    },
+    {
+      "id": "879b37ea83c8b92c",
+      "title_pl": "Prognozy finansowe: co dalej z inflacją, stopami procentowymi, cenami nieruchomości i scoringiem kredytowym",
+      "title_original": "Financial predictions: What's next for inflation, interest rates, home prices and credit scores",
+      "summary_pl": "Informacja makroekonomiczna (Google News Fed / KVIA), która może wpłynąć na nastroje na Nasdaq 100.",
+      "category": "MAKRO",
+      "impact": 3,
+      "direction": "NEUTRALNY",
+      "sentiment_pl": "NEUTRALNA",
+      "published_at": "2026-12-29T10:48+01:00",
+      "datetime_pl": "29.12.2026 10:48",
+      "source": "Google News Fed / KVIA",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNdlNLTU4xdG1wUWVUbkZVM2ZEeW9Oa1hfUUk1ai1ETlRlM1BOazJPc1RUWHd1ZjVhcWRYNEdvempTMVl1aTdYeUhmYTF1alRUeGZzdDA2T1VxTWlmbTdxX0psaEQwV1hxQ2VCMF9ZTW9iUFBFR3dOYnV0N1NoWGVUUjczSTZtVzZCRFN0UjEwc2JLbVZTcTgtTWJrb1pyajZPNFdQNnlVT0RNRy1qbVpSbXVzRmY0VFNleThrNDFEbDJ3ZTFyd1ppSnV4M0RXZ1Y2ZXFfNGYzc3IxMVRld2c?oc=5",
+      "ai": "fallback"
     },
     {
       "id": "9cdb9feaa8c3cb8b",
@@ -1523,15 +1538,15 @@
     {
       "date": "2026-12-29",
       "date_pl": "wtorek, 29.12.2026",
-      "headline_pl": "Spadki kontraktów na Wall Street w obliczu rosnących rentowności obligacji i presji na akcje technologiczne",
+      "headline_pl": "Kontrakty na Wall Street spadają w reakcji na wzrost rentowności obligacji oraz ograniczenia chipowe i problemy Nvidii",
       "headline_source": "gemini",
-      "items_sig": "5ea733298900",
+      "items_sig": "134734dd1f44",
       "items": [
         {
           "id": "dbc7240a4a691b55",
-          "title_pl": "Kontrakty terminowe na akcje w USA stłumione przez ataki na Kubę i ograniczenia chipów AI",
+          "title_pl": "Kontrakty terminowe na akcje w USA pod prącym wpływem uderzenia na Kubę i ograniczeń chipów",
           "title_original": "U.S. stock futures subdued as Cuba strikes, AI chip curbs weigh",
-          "summary_pl": "Presja geopolityczna oraz bariery handlowe dla sektora AI osłabiają wyceny kluczowych spółek technologicznych.",
+          "summary_pl": "Kontrakty futures odzwierciedlają ostrożność inwestorów wobec ryzyka geopolitycznego.",
           "category": "WAŻNE",
           "impact": 4,
           "direction": "SPADKOWY",
@@ -1544,9 +1559,9 @@
         },
         {
           "id": "ea11686d0f025c65",
-          "title_pl": "Niespodziewany zwrot akcji: Pentagon Trumpa usuwa chińską firmę CXMT ze swojej czarnej listy. Micron spada, ale pamięć HBM firmy CXMT pozostaje w tyle o całą generację",
+          "title_pl": "Pentagon usuwa chińską CXMT z czarnej listy, akcje Micron tracą",
           "title_original": "Plot Twist: Trump’s Pentagon Drops China’s CXMT From Its Blacklist. Micron Falls, but CXMT’s HBM Trails by a Generation",
-          "summary_pl": "Wiadomość rynkowa (Yahoo Finance AAPL) dotycząca spółek lub nastrojów na giełdzie USA.",
+          "summary_pl": "Zmiana restrykcji ułatwia Apple zakup chińskich pamięci, co uderza w konkurencyjny Micron.",
           "category": "MAKRO",
           "impact": 3,
           "direction": "SPADKOWY",
@@ -1555,13 +1570,13 @@
           "datetime_pl": "29.12.2026 14:51",
           "source": "Yahoo Finance AAPL",
           "url": "https://www.tikr.com/blog/cxmt-pentagon-blacklist-micron-hbm-stock?ref=yahoofinance&tlnk=yf-261229-f3xwff88&.tsrc=rss",
-          "ai": "fallback"
+          "ai": "gemini"
         },
         {
           "id": "8f52ffd66d10384d",
-          "title_pl": "Rentowności obligacji rosną, a 10-letnie papiery przekraczają 5% przed publikacją protokołu Fed",
+          "title_pl": "Rentowność obligacji skarbowych rośnie, 10-latki powyżej 5%",
           "title_original": "Treasury yields rise, leaving 10-year yield above 5%, as investors look ahead to Fed minutes",
-          "summary_pl": "Wyższe rentowności obligacji skarbowych podnoszą koszty kapitału, co negatywnie wpływa na wyceny spółek wzrostowych.",
+          "summary_pl": "Wyższe rentowności obligacji negatywnie wpływają na wyceny spółek wzrostowych.",
           "category": "MAKRO",
           "impact": 3,
           "direction": "SPADKOWY",
@@ -1620,9 +1635,9 @@
         },
         {
           "id": "64055f43437f4270",
-          "title_pl": "Akcje Nvidia mocno w dół po skandalu z Jensenem Huangiem i śledztwie",
+          "title_pl": "Akcje Nvidia mocno w dół w obliczu skandalu z Jensenem Huangiem i śledztw federalnych",
           "title_original": "Nvidia shares slide sharply as Jensen Huang scandal and federal probes rattle investors",
-          "summary_pl": "Problemy wokół szefa Nvidii obciążają lidera indeksu US100 i nastroje inwestorów.",
+          "summary_pl": "Problemy wizerunkowe i regulacyjne wokół szefa Nvidii ciążą notowaniom giganta AI.",
           "category": "RYNEK",
           "impact": 3,
           "direction": "SPADKOWY",
@@ -1758,6 +1773,21 @@
           "url": "https://www.fool.com/investing/2026/12/29/nvidia-s-moat-is-under-assault-but-no-matter-who-wins-ai-these-3-cash-cow-semiconductor-stocks-are-poised-to-benefit/?.tsrc=rss",
           "ai": "fallback",
           "translated_by": "gemini"
+        },
+        {
+          "id": "879b37ea83c8b92c",
+          "title_pl": "Prognozy finansowe: co dalej z inflacją, stopami procentowymi, cenami nieruchomości i scoringiem kredytowym",
+          "title_original": "Financial predictions: What's next for inflation, interest rates, home prices and credit scores",
+          "summary_pl": "Informacja makroekonomiczna (Google News Fed / KVIA), która może wpłynąć na nastroje na Nasdaq 100.",
+          "category": "MAKRO",
+          "impact": 3,
+          "direction": "NEUTRALNY",
+          "sentiment_pl": "NEUTRALNA",
+          "published_at": "2026-12-29T10:48+01:00",
+          "datetime_pl": "29.12.2026 10:48",
+          "source": "Google News Fed / KVIA",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNdlNLTU4xdG1wUWVUbkZVM2ZEeW9Oa1hfUUk1ai1ETlRlM1BOazJPc1RUWHd1ZjVhcWRYNEdvempTMVl1aTdYeUhmYTF1alRUeGZzdDA2T1VxTWlmbTdxX0psaEQwV1hxQ2VCMF9ZTW9iUFBFR3dOYnV0N1NoWGVUUjczSTZtVzZCRFN0UjEwc2JLbVZTcTgtTWJrb1pyajZPNFdQNnlVT0RNRy1qbVpSbXVzRmY0VFNleThrNDFEbDJ3ZTFyd1ppSnV4M0RXZ1Y2ZXFfNGYzc3IxMVRld2c?oc=5",
+          "ai": "fallback"
         },
         {
           "id": "9cdb9feaa8c3cb8b",
