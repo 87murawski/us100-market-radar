@@ -1,10 +1,25 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T06:46:07+01:00",
-  "updated_label": "Historia zaktualizowana: 29.12.2026 06:46 (czas PL)",
+  "updated_at": "2026-12-29T07:01:46+01:00",
+  "updated_label": "Historia zaktualizowana: 29.12.2026 07:01 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-29T05:46:07+00:00",
+  "last_headline_ai_at": "2026-12-29T06:01:46+00:00",
   "items": [
+    {
+      "id": "bb7cade7d667f9f1",
+      "title_pl": "Rosyjski grudniowy PMI dla sektora produkcji według S&P Global wyniósł 51,9 wobec 48,9 w listopadzie",
+      "title_original": "Russia S&P Global December manufacturing PMI at 51.9 Versus 48.9 in November",
+      "summary_pl": "Informacja makroekonomiczna (FinancialJuice), która może wpłynąć na nastroje na Nasdaq 100.",
+      "category": "MAKRO",
+      "impact": 3,
+      "direction": "NEUTRALNY",
+      "sentiment_pl": "NEUTRALNA",
+      "published_at": "2026-12-29T07:00+01:00",
+      "datetime_pl": "29.12.2026 07:00",
+      "source": "FinancialJuice",
+      "url": "https://www.financialjuice.com/News/9910120/Russia-SP-Global-December-manufacturing-PMI-at-519-Versus-489-in-November.aspx?xy=rss",
+      "ai": "fallback"
+    },
     {
       "id": "59ba34098f2c66d7",
       "title_pl": "Kingdom Holding wyprzedaje udziały w Meta, Alibabie i innych gigantach",
@@ -67,9 +82,9 @@
     },
     {
       "id": "712bfffb8d089d38",
-      "title_pl": "Akcje spółek surowcowych rosną po eskalacji wojny handlowej USA-Chiny",
+      "title_pl": "Akcje spółek surowcowych i metali ziem rzadkich rosną po zaostrzeniu wojny handlowej",
       "title_original": "US markets today: USA Rare Earth, MP Materials and other rare earth stocks jump after escalation in US-China trade war",
-      "summary_pl": "Napięcia handlowe zmieniają przepływy kapitałowe, uderzając w szeroki rynek akcji.",
+      "summary_pl": "Sankcje i ograniczenia eksportu przetasowują kapitał w stronę spółek surowcowych kosztem technologicznych.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "WZROSTOWY",
@@ -247,9 +262,9 @@
     },
     {
       "id": "6c817ced7d62ec97",
-      "title_pl": "Trump w sprawie Kuby: pierwsza faza się zaczyna, ale to nie koniec",
+      "title_pl": "Trump o sytuacji w sprawie Kuby: faza pierwsza się zaczyna, ale to nie koniec",
       "title_original": "Trump on Cuba: Phase one starts now, but it's not the end",
-      "summary_pl": "Zapowiedź dalszych działań wokół Kuby podtrzymuje podwyższoną niepewność geopolityczną.",
+      "summary_pl": "Niepewność wokół dalszych działań militarnych USA utrzymuje podwyższoną zmienność na giełdzie.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "SPADKOWY",
@@ -1213,10 +1228,25 @@
     {
       "date": "2026-12-29",
       "date_pl": "wtorek, 29.12.2026",
-      "headline_pl": "Atak USA na Kubę i napięcia handlowe z Chinami wpływają na kontrakty i dolara",
+      "headline_pl": "Atak na Kubę i spadek kontraktów, podczas gdy akcje CXMT rosną po usunięciu z czarnej listy",
       "headline_source": "gemini",
-      "items_sig": "df74e872a97c",
+      "items_sig": "8f55c3178282",
       "items": [
+        {
+          "id": "bb7cade7d667f9f1",
+          "title_pl": "Rosyjski grudniowy PMI dla sektora produkcji według S&P Global wyniósł 51,9 wobec 48,9 w listopadzie",
+          "title_original": "Russia S&P Global December manufacturing PMI at 51.9 Versus 48.9 in November",
+          "summary_pl": "Informacja makroekonomiczna (FinancialJuice), która może wpłynąć na nastroje na Nasdaq 100.",
+          "category": "MAKRO",
+          "impact": 3,
+          "direction": "NEUTRALNY",
+          "sentiment_pl": "NEUTRALNA",
+          "published_at": "2026-12-29T07:00+01:00",
+          "datetime_pl": "29.12.2026 07:00",
+          "source": "FinancialJuice",
+          "url": "https://www.financialjuice.com/News/9910120/Russia-SP-Global-December-manufacturing-PMI-at-519-Versus-489-in-November.aspx?xy=rss",
+          "ai": "fallback"
+        },
         {
           "id": "59ba34098f2c66d7",
           "title_pl": "Kingdom Holding wyprzedaje udziały w Meta, Alibabie i innych gigantach",
@@ -1279,9 +1309,9 @@
         },
         {
           "id": "712bfffb8d089d38",
-          "title_pl": "Akcje spółek surowcowych rosną po eskalacji wojny handlowej USA-Chiny",
+          "title_pl": "Akcje spółek surowcowych i metali ziem rzadkich rosną po zaostrzeniu wojny handlowej",
           "title_original": "US markets today: USA Rare Earth, MP Materials and other rare earth stocks jump after escalation in US-China trade war",
-          "summary_pl": "Napięcia handlowe zmieniają przepływy kapitałowe, uderzając w szeroki rynek akcji.",
+          "summary_pl": "Sankcje i ograniczenia eksportu przetasowują kapitał w stronę spółek surowcowych kosztem technologicznych.",
           "category": "WAŻNE",
           "impact": 4,
           "direction": "WZROSTOWY",
@@ -1327,9 +1357,9 @@
     {
       "date": "2026-12-28",
       "date_pl": "poniedziałek, 28.12.2026",
-      "headline_pl": "Spadek kontraktów na Nasdaq i spółek technologicznych po amerykańskim ataku na Kubę",
+      "headline_pl": "Kontrakty na Nasdaq 100 tracą w reakcji na amerykański atak na Kubę i presję na spółki technologiczne",
       "headline_source": "gemini",
-      "items_sig": "812383b0d38f",
+      "items_sig": "0abb10fae6b5",
       "items": [
         {
           "id": "3ccffc53c25ab2c5",
@@ -1468,9 +1498,9 @@
         },
         {
           "id": "6c817ced7d62ec97",
-          "title_pl": "Trump w sprawie Kuby: pierwsza faza się zaczyna, ale to nie koniec",
+          "title_pl": "Trump o sytuacji w sprawie Kuby: faza pierwsza się zaczyna, ale to nie koniec",
           "title_original": "Trump on Cuba: Phase one starts now, but it's not the end",
-          "summary_pl": "Zapowiedź dalszych działań wokół Kuby podtrzymuje podwyższoną niepewność geopolityczną.",
+          "summary_pl": "Niepewność wokół dalszych działań militarnych USA utrzymuje podwyższoną zmienność na giełdzie.",
           "category": "WAŻNE",
           "impact": 4,
           "direction": "SPADKOWY",

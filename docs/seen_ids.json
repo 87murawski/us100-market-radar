@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-29T05:51:12+00:00",
+  "updated_at": "2026-12-29T06:01:46+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -241,7 +241,8 @@
     "580102c380a3effd": "2026-12-29T04:25:55+00:00",
     "c8193fa8d9c4dcb5": "2026-12-29T04:41:11+00:00",
     "59ba34098f2c66d7": "2026-12-29T05:05:52+00:00",
-    "e115b76ab63ef96b": "2026-12-29T05:31:26+00:00"
+    "e115b76ab63ef96b": "2026-12-29T05:31:26+00:00",
+    "bb7cade7d667f9f1": "2026-12-29T06:01:46+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -453,7 +454,8 @@
     "US markets today: USA Rare Earth, MP Materials and other rare earth stocks jump after escalation in US-China trade war": "Dzisiejsze rynki w USA: Akcje giełdowe USA Rare Earth, MP Materials i innych metali ziem rzadkich rosną po eskalacji wojny handlowej między USA a Chinami",
     "US Strike on Cuba Sends Dollar Higher, Equity Futures Lower": "Atak USA na Kubę powoduje wzrost dolara i spadek kontraktów terminowych na akcje",
     "US markets today: How Nvidia, Broadcom, AMD and other AI stocks performed amid fall in Wall Street futures? Explained": "Rynki amerykańskie dziś: Jak radziły sobie akcje Nvidii, Broadcoma, AMD i innych firm związanych ze sztuczną inteligencją w obliczu spadku kontraktów futures na Wall Street? Wyjaśniamy",
-    "Kingdom Holding: disposed shares in Citigroup, Meta Platforms, Uber, Lyft, JD.com, Alibaba, Baidu, Tencent, Didi, Rio Tinto, BHP, Telefonica": "Kingdom Holding: zbycie udziałów w Citigroup, Meta Platforms, Uberze, Lyfcie, JD.com, Alibabie, Baidu, Tencencie, Didi, Rio Tinto, BHP, Telefonice"
+    "Kingdom Holding: disposed shares in Citigroup, Meta Platforms, Uber, Lyft, JD.com, Alibaba, Baidu, Tencent, Didi, Rio Tinto, BHP, Telefonica": "Kingdom Holding: zbycie udziałów w Citigroup, Meta Platforms, Uberze, Lyfcie, JD.com, Alibabie, Baidu, Tencencie, Didi, Rio Tinto, BHP, Telefonice",
+    "Russia S&P Global December manufacturing PMI at 51.9 Versus 48.9 in November": "Rosyjski grudniowy PMI dla sektora produkcji według S&P Global wyniósł 51,9 wobec 48,9 w listopadzie"
   },
   "notified_events": [
     {
