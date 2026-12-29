@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T18:05:56+01:00",
-  "updated_label": "Historia zaktualizowana: 29.12.2026 18:05 (czas PL)",
+  "updated_at": "2026-12-29T18:16:25+01:00",
+  "updated_label": "Historia zaktualizowana: 29.12.2026 18:16 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-29T17:05:56+00:00",
+  "last_headline_ai_at": "2026-12-29T17:16:25+00:00",
   "items": [
     {
       "id": "4b709e2d3f931cfb",
@@ -96,6 +96,21 @@
       "ai": "fallback"
     },
     {
+      "id": "e48c649af52fc560",
+      "title_pl": "USA zakazują sprzedaży chipów Nvidia Blackwell do Chin",
+      "title_original": "U.S. Bans Nvidia Blackwell Chip Sales to China",
+      "summary_pl": "Nowe restrykcje eksportowe uderzają w przychody Nvidii i zwiększają ryzyko dla całego sektora półprzewodników.",
+      "category": "RYNEK",
+      "impact": 3,
+      "direction": "NEUTRALNY",
+      "sentiment_pl": "NEUTRALNA",
+      "published_at": "2026-12-29T15:52+01:00",
+      "datetime_pl": "29.12.2026 15:52",
+      "source": "Google News Big Tech / Briefs Finance",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUk5ISGtSZEF2WVkyN1FuU0F5OFoyR1hOSzNpTjRaT0tpcnZZa1FwbTd1RnAzREpnd0pPSVNNLURWSjhQTWtITlJWdzJIaGFfVGhmNDBTOVhiOGxwMTZzSC1Ld3FOWVNUaGhrNkpJRkJwbXpzSzI3Q1o2Ri1tYmxOZl90ZEpQM01VX1hUMFBZMUwwdw?oc=5",
+      "ai": "gemini"
+    },
+    {
       "id": "bd0d54137db85f82",
       "title_pl": "Ogromny dar w postaci akcji Nvidii od Jensena Huanga ujawnia szerszy kontekst",
       "title_original": "Jensen Huang's Massive Nvidia Stock Gift Reveals Bigger Story",
@@ -145,7 +160,7 @@
       "id": "ea11686d0f025c65",
       "title_pl": "Pentagon usuwa chiński CXMT z czarnej listy",
       "title_original": "Plot Twist: Trump’s Pentagon Drops China’s CXMT From Its Blacklist. Micron Falls, but CXMT’s HBM Trails by a Generation",
-      "summary_pl": "Ułatwienie zakupu pamięci od CXMT dla Apple i innych producentów wpływa na sektor technologiczny.",
+      "summary_pl": "Decyzja ułatwia Apple i innym producentom zakup pamięci z Chin, co wpływa na akcje spółek technologicznych.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -219,7 +234,7 @@
     },
     {
       "id": "91a84c408ee1c8be",
-      "title_pl": "S&P 500 Futures Fall in przed sesją Trading; Lincoln National, IonQ Lead",
+      "title_pl": "Spadek kontraktów terminowych na S&P 500; Lincoln National, kierownik IonQ",
       "title_original": "S&P 500 Futures Fall in Premarket Trading; Lincoln National, IonQ Lead",
       "summary_pl": "Wiadomość rynkowa (Google News Nasdaq / Barron's) dotycząca spółek lub nastrojów na giełdzie USA.",
       "category": "RYNEK",
@@ -265,9 +280,9 @@
     },
     {
       "id": "64055f43437f4270",
-      "title_pl": "Akcje Nvidii mocno w dół po skandalu z Jensenem Huangiem i federalnych dochodzeniach",
+      "title_pl": "Akcje Nvidii mocno w dół po skandalu z Jensenem Huangiem i śledztwach",
       "title_original": "Nvidia shares slide sharply as Jensen Huang scandal and federal probes rattle investors",
-      "summary_pl": "Problemy prawne wokół szefa Nvidii generują podwyższoną zmienność i presję spadkową na indeks.",
+      "summary_pl": "Problemy wokół szefa Nvidii i dochodzenia federalne ciążą na notowaniach giganta i całego indeksu US100.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -437,9 +452,9 @@
     },
     {
       "id": "89b7294216f002e8",
-      "title_pl": "Szanse na podwyżkę stóp przez Fed w styczniu rosną do 89% z powodu inflacji",
+      "title_pl": "Prawdopodobieństwo podwyżki stóp przez Fed w styczniu rośnie do 89%",
       "title_original": "Odds of January Fed rate hike climb to 89% as inflation concerns persist",
-      "summary_pl": "Wyższe prawdopodobieństwo zacieśnienia polityki monetarnej negatywnie wpływa na wyceny technologiczne.",
+      "summary_pl": "Rosnące obawy inflacyjne i wyższe oczekiwania podwyżki stóp wywierają silną presję spadkową na US100.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -1690,9 +1705,9 @@
     {
       "date": "2026-12-29",
       "date_pl": "wtorek, 29.12.2026",
-      "headline_pl": "Spadki na Wall Street w obliczu restrykcji wobec chipów, napięć z Chinami i rosnących rentowności obligacji",
+      "headline_pl": "Spadki na Wall Street w obliczu restrykcji wobec chipów w Chinach i rosnących rentowności obligacji",
       "headline_source": "gemini",
-      "items_sig": "06857f6e389f",
+      "items_sig": "52e3abca6824",
       "items": [
         {
           "id": "4b709e2d3f931cfb",
@@ -1785,6 +1800,21 @@
           "ai": "fallback"
         },
         {
+          "id": "e48c649af52fc560",
+          "title_pl": "USA zakazują sprzedaży chipów Nvidia Blackwell do Chin",
+          "title_original": "U.S. Bans Nvidia Blackwell Chip Sales to China",
+          "summary_pl": "Nowe restrykcje eksportowe uderzają w przychody Nvidii i zwiększają ryzyko dla całego sektora półprzewodników.",
+          "category": "RYNEK",
+          "impact": 3,
+          "direction": "NEUTRALNY",
+          "sentiment_pl": "NEUTRALNA",
+          "published_at": "2026-12-29T15:52+01:00",
+          "datetime_pl": "29.12.2026 15:52",
+          "source": "Google News Big Tech / Briefs Finance",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUk5ISGtSZEF2WVkyN1FuU0F5OFoyR1hOSzNpTjRaT0tpcnZZa1FwbTd1RnAzREpnd0pPSVNNLURWSjhQTWtITlJWdzJIaGFfVGhmNDBTOVhiOGxwMTZzSC1Ld3FOWVNUaGhrNkpJRkJwbXpzSzI3Q1o2Ri1tYmxOZl90ZEpQM01VX1hUMFBZMUwwdw?oc=5",
+          "ai": "gemini"
+        },
+        {
           "id": "bd0d54137db85f82",
           "title_pl": "Ogromny dar w postaci akcji Nvidii od Jensena Huanga ujawnia szerszy kontekst",
           "title_original": "Jensen Huang's Massive Nvidia Stock Gift Reveals Bigger Story",
@@ -1834,7 +1864,7 @@
           "id": "ea11686d0f025c65",
           "title_pl": "Pentagon usuwa chiński CXMT z czarnej listy",
           "title_original": "Plot Twist: Trump’s Pentagon Drops China’s CXMT From Its Blacklist. Micron Falls, but CXMT’s HBM Trails by a Generation",
-          "summary_pl": "Ułatwienie zakupu pamięci od CXMT dla Apple i innych producentów wpływa na sektor technologiczny.",
+          "summary_pl": "Decyzja ułatwia Apple i innym producentom zakup pamięci z Chin, co wpływa na akcje spółek technologicznych.",
           "category": "MAKRO",
           "impact": 3,
           "direction": "SPADKOWY",
@@ -1908,7 +1938,7 @@
         },
         {
           "id": "91a84c408ee1c8be",
-          "title_pl": "S&P 500 Futures Fall in przed sesją Trading; Lincoln National, IonQ Lead",
+          "title_pl": "Spadek kontraktów terminowych na S&P 500; Lincoln National, kierownik IonQ",
           "title_original": "S&P 500 Futures Fall in Premarket Trading; Lincoln National, IonQ Lead",
           "summary_pl": "Wiadomość rynkowa (Google News Nasdaq / Barron's) dotycząca spółek lub nastrojów na giełdzie USA.",
           "category": "RYNEK",
@@ -1954,9 +1984,9 @@
         },
         {
           "id": "64055f43437f4270",
-          "title_pl": "Akcje Nvidii mocno w dół po skandalu z Jensenem Huangiem i federalnych dochodzeniach",
+          "title_pl": "Akcje Nvidii mocno w dół po skandalu z Jensenem Huangiem i śledztwach",
           "title_original": "Nvidia shares slide sharply as Jensen Huang scandal and federal probes rattle investors",
-          "summary_pl": "Problemy prawne wokół szefa Nvidii generują podwyższoną zmienność i presję spadkową na indeks.",
+          "summary_pl": "Problemy wokół szefa Nvidii i dochodzenia federalne ciążą na notowaniach giganta i całego indeksu US100.",
           "category": "RYNEK",
           "impact": 3,
           "direction": "SPADKOWY",
@@ -2126,9 +2156,9 @@
         },
         {
           "id": "89b7294216f002e8",
-          "title_pl": "Szanse na podwyżkę stóp przez Fed w styczniu rosną do 89% z powodu inflacji",
+          "title_pl": "Prawdopodobieństwo podwyżki stóp przez Fed w styczniu rośnie do 89%",
           "title_original": "Odds of January Fed rate hike climb to 89% as inflation concerns persist",
-          "summary_pl": "Wyższe prawdopodobieństwo zacieśnienia polityki monetarnej negatywnie wpływa na wyceny technologiczne.",
+          "summary_pl": "Rosnące obawy inflacyjne i wyższe oczekiwania podwyżki stóp wywierają silną presję spadkową na US100.",
           "category": "MAKRO",
           "impact": 3,
           "direction": "SPADKOWY",

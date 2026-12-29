@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-29T17:11:08+00:00",
+  "updated_at": "2026-12-29T17:16:25+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -293,7 +293,9 @@
     "4f2ee38d2543e6cb": "2026-12-29T17:01:35+00:00",
     "4b709e2d3f931cfb": "2026-12-29T17:01:35+00:00",
     "9c80c8668dc411d7": "2026-12-29T17:01:35+00:00",
-    "6b6dcc648b04e94a": "2026-12-29T17:05:56+00:00"
+    "6b6dcc648b04e94a": "2026-12-29T17:05:56+00:00",
+    "181cc09d82fcb3a5": "2026-12-29T17:16:25+00:00",
+    "e48c649af52fc560": "2026-12-29T17:16:25+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -562,7 +564,9 @@
     "Apple (AAPL) Surged Following Record June Quarter Revenue and iPhone Growth": "Apple (AAPL) odnotowało gwałtowny wzrost w związku z rekordowymi przychodami w czerwcu w kwartale i wzrostem iPhone'a",
     "AMD Stock Doubled Because Its Profits Did": "Akcje AMD podwoiły się ze względu na zyski",
     "Cyber stocks are up on Alphabet's AI breach — plus, our next moves on Anthropic, SpaceX": "Akcje spółek cybernetycznych rosną w związku z naruszeniem sztucznej inteligencji Alphabet, a także nasze kolejne posunięcia w sprawie Anthropic i SpaceX",
-    "S&P 500 slips at the open as China chip curbs and Treasury yields weigh on Wall Street": "S&P 500 traci na otwarciu, gdy na Wall Street odbijają się spadki cen chipów w Chinach i rentowności obligacji skarbowych"
+    "S&P 500 slips at the open as China chip curbs and Treasury yields weigh on Wall Street": "S&P 500 traci na otwarciu, gdy na Wall Street odbijają się spadki cen chipów w Chinach i rentowności obligacji skarbowych",
+    "Exchange-Traded Funds, Equity Futures Lower Pre-Bell Tuesday as Traders Assess Cuba Developments": "Fundusze giełdowe i kontrakty terminowe na akcje spadają we wtorek przed dzwonkiem, gdy inwestorzy oceniają rozwój sytuacji na Kubie",
+    "S&P 500 Futures Fall in Premarket Trading; Lincoln National, IonQ Lead": "Spadek kontraktów terminowych na S&P 500; Lincoln National, kierownik IonQ"
   },
   "notified_events": [
     {
