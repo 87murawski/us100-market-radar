@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T13:01:55+01:00",
-  "updated_label": "Historia zaktualizowana: 29.12.2026 13:01 (czas PL)",
+  "updated_at": "2026-12-29T13:06:12+01:00",
+  "updated_label": "Historia zaktualizowana: 29.12.2026 13:06 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-29T11:46:12+00:00",
+  "last_headline_ai_at": "2026-12-29T12:06:12+00:00",
   "items": [
     {
       "id": "dbc7240a4a691b55",
@@ -1383,8 +1383,8 @@
     {
       "date": "2026-12-29",
       "date_pl": "wtorek, 29.12.2026",
-      "headline_pl": "Rynki w USA: Akcje spółek surowcowych rosną po eskalacji wojny handlowej na linii USA-Chiny",
-      "headline_source": "fallback",
+      "headline_pl": "Kontrakty futures na amerykańskie akcje osłabły z powodu ograniczeń chipowych i sytuacji geopolitycznej",
+      "headline_source": "gemini",
       "items_sig": "873f4f8a48b2",
       "items": [
         {
@@ -1621,8 +1621,8 @@
     {
       "date": "2026-12-28",
       "date_pl": "poniedziałek, 28.12.2026",
-      "headline_pl": "Amerykańskie spółki technologiczne i chińskie akcje spadają wspólnie; Kontrakty na Nasdaq 100 tracą ponad 1%",
-      "headline_source": "fallback",
+      "headline_pl": "Kontrakty na Nasdaq 100 spadają pod wpływem napięć geopolitycznych wokół Kuby oraz słabości sektora półprzewodników",
+      "headline_source": "gemini",
       "items_sig": "ae934d5e86d7",
       "items": [
         {
