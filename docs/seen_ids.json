@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-29T17:25:59+00:00",
+  "updated_at": "2026-12-29T17:31:23+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -296,7 +296,9 @@
     "6b6dcc648b04e94a": "2026-12-29T17:05:56+00:00",
     "181cc09d82fcb3a5": "2026-12-29T17:16:25+00:00",
     "e48c649af52fc560": "2026-12-29T17:16:25+00:00",
-    "3bfd6e1c580eb409": "2026-12-29T17:21:10+00:00"
+    "3bfd6e1c580eb409": "2026-12-29T17:21:10+00:00",
+    "76cb3271fc9cf5a8": "2026-12-29T17:31:23+00:00",
+    "7bfadcaacfa114b9": "2026-12-29T17:31:23+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -430,7 +432,8 @@
     "0cfe5a83e67562d8": "2026-12-29T13:01:41+00:00",
     "14f2c020cfdb7cec": "2026-12-29T14:55:56+00:00",
     "555730f3493f0d76": "2026-12-29T15:21:29+00:00",
-    "6b6dcc648b04e94a": "2026-12-29T17:05:56+00:00"
+    "6b6dcc648b04e94a": "2026-12-29T17:05:56+00:00",
+    "7bfadcaacfa114b9": "2026-12-29T17:31:23+00:00"
   },
   "translations": {
     "Stock Market Today, Dec. 28: Markets Weigh Cuba Strike and Trump’s Chip Bill Reversal as Final Trading Week Begins": "Giełda dzisiaj, 28 grudnia: Rynki grożą strajkiem Kuby i cofnięciem ustawy o chipach Trumpa wraz z rozpoczęciem ostatniego tygodnia handlowego",
@@ -710,6 +713,11 @@
       "id": "6b6dcc648b04e94a",
       "title": "S&P 500 slips at the open as China chip curbs and Treasury yields weigh on Wall Street",
       "at": "2026-12-29T17:05:56+00:00"
+    },
+    {
+      "id": "7bfadcaacfa114b9",
+      "title": "US VP Vance and Israel's Alon to discuss way forward in Iran war - Axios.",
+      "at": "2026-12-29T17:31:23+00:00"
     }
   ]
 }

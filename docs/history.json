@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T18:25:59+01:00",
-  "updated_label": "Historia zaktualizowana: 29.12.2026 18:25 (czas PL)",
+  "updated_at": "2026-12-29T18:31:23+01:00",
+  "updated_label": "Historia zaktualizowana: 29.12.2026 18:31 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-29T17:25:59+00:00",
+  "last_headline_ai_at": "2026-12-29T17:31:23+00:00",
   "items": [
     {
       "id": "3bfd6e1c580eb409",
@@ -19,6 +19,21 @@
       "source": "Google News Big Tech / 24/7 Wall St.",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRllCbXAwYmh6SUJ2enpsSUdQSDVQTGVYbEF1SldWRWRLTWQwX0RpWGp5WGhPWEY3c0FQT01OSWtRd09jZ3Zoc1I0ZVUzRVppZmxreGExREl6SmN3cUY3TDhIVS1fSWNVMVJ1cmFyclpNR1NsUzFzeGNDLVVQRmREanpkYW02VGhlSmo4djJzVVRqdE9nX0NVSGxtd2xjQjltUFlqS1pMakVDOHhWR1VFdE14bkR0U21kSUpFdkR0Y2ExZw?oc=5",
       "ai": "fallback"
+    },
+    {
+      "id": "76cb3271fc9cf5a8",
+      "title_pl": "Wall Street spada przez obawy o AI i rosnące rentowności obligacji",
+      "title_original": "Wall St slips as AI jitters, rising yields curb risk appetite",
+      "summary_pl": "Rosnące rentowności i obawy wokół sztucznej inteligencji hamują popyt na akcje technologiczne.",
+      "category": "MAKRO",
+      "impact": 3,
+      "direction": "SPADKOWY",
+      "sentiment_pl": "NIEKORZYSTNA",
+      "published_at": "2026-12-29T18:12+01:00",
+      "datetime_pl": "29.12.2026 18:12",
+      "source": "Investing.com Economy",
+      "url": "https://www.investing.com/news/economy-news/us-stock-futures-slip-as-ai-trade-and-cuba-jitters-persist-yields-jump-5105892",
+      "ai": "gemini"
     },
     {
       "id": "4b709e2d3f931cfb",
@@ -66,10 +81,25 @@
       "ai": "fallback"
     },
     {
+      "id": "7bfadcaacfa114b9",
+      "title_pl": "Wiceprezydent USA Vance i Alon z Izraela omówią sytuację w wojnie z Iranem",
+      "title_original": "US VP Vance and Israel's Alon to discuss way forward in Iran war - Axios.",
+      "summary_pl": "Rozmowy na temat Bliskiego Wschodu podnoszą napięcie geopolityczne na rynkach.",
+      "category": "WAŻNE",
+      "impact": 4,
+      "direction": "NEUTRALNY",
+      "sentiment_pl": "NEUTRALNA",
+      "published_at": "2026-12-29T16:52+01:00",
+      "datetime_pl": "29.12.2026 16:52",
+      "source": "FinancialJuice",
+      "url": "https://www.financialjuice.com/News/9910647/US-VP-Vance-and-Israels-Alon-to-discuss-way-forward-in-Iran-war---Axios.aspx?xy=rss",
+      "ai": "gemini"
+    },
+    {
       "id": "0857220ab826af20",
-      "title_pl": "Nvidia poniosła już stratę 4,5 mld USD przez ograniczenia z Chin, inwestorzy czekają na 1 stycznia",
+      "title_pl": "Nvidia poniosła 4,5 mld USD straty przez ograniczenia w Chinach",
       "title_original": "NVIDIA Already Took a $4.5 Billion Hit From China Restrictions. Anyone Investing in the Stock Needs to Watch Jan. 1",
-      "summary_pl": "Wchodzące w życie nowe limity eksportowe stanowią ryzyko dla przychodów producenta chipów.",
+      "summary_pl": "Nowe przepisy dotyczące eksportu chipów do Chin stanowią istotne wyzwanie dla lidera AI.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -82,9 +112,9 @@
     },
     {
       "id": "ea63ef9a88bf127e",
-      "title_pl": "Wall Street waha się, a obligacje spadają w oczekiwaniu na protokół Fed",
+      "title_pl": "Wall Street nerwowa, obligacje USA spadają w oczekiwaniu na minuty Fed",
       "title_original": "Wall Street churns, US bonds fall as Fed minutes awaited",
-      "summary_pl": "Oczekiwanie na zapisy z posiedzenia Rezerwy Federalnej sprzyja ostrożności inwestorów na giełdzie.",
+      "summary_pl": "Oczekiwanie na publikację protokołu z posiedzenia Fed zwiększa niepewność na indeksach.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -173,9 +203,9 @@
     },
     {
       "id": "ea11686d0f025c65",
-      "title_pl": "Pentagon usuwa CXMT z czarnej listy, akcje Micron spadają",
+      "title_pl": "Pentagon usuwa chińskiego CXMT z czarnej listy, Micron traci",
       "title_original": "Plot Twist: Trump’s Pentagon Drops China’s CXMT From Its Blacklist. Micron Falls, but CXMT’s HBM Trails by a Generation",
-      "summary_pl": "Decyzja ułatwia Apple zakup chińskich pamięci, co wpływa na nastroje w sektorze półprzewodników.",
+      "summary_pl": "Decizja ułatwia Apple zakup chińskich pamięci, co wpływa na sektor technologiczny.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -1720,9 +1750,9 @@
     {
       "date": "2026-12-29",
       "date_pl": "wtorek, 29.12.2026",
-      "headline_pl": "Spadki na Wall Street przez ograniczenia chipów w Chinach, napięcia geopolityczne i rosnące rentowności obligacji",
+      "headline_pl": "Wall Street spada przez obawy o sztuczną inteligencję, restrykcje wobec chipów oraz rosnące rentowności obligacji",
       "headline_source": "gemini",
-      "items_sig": "b277a53b1620",
+      "items_sig": "c220f2efd04a",
       "items": [
         {
           "id": "3bfd6e1c580eb409",
@@ -1738,6 +1768,21 @@
           "source": "Google News Big Tech / 24/7 Wall St.",
           "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRllCbXAwYmh6SUJ2enpsSUdQSDVQTGVYbEF1SldWRWRLTWQwX0RpWGp5WGhPWEY3c0FQT01OSWtRd09jZ3Zoc1I0ZVUzRVppZmxreGExREl6SmN3cUY3TDhIVS1fSWNVMVJ1cmFyclpNR1NsUzFzeGNDLVVQRmREanpkYW02VGhlSmo4djJzVVRqdE9nX0NVSGxtd2xjQjltUFlqS1pMakVDOHhWR1VFdE14bkR0U21kSUpFdkR0Y2ExZw?oc=5",
           "ai": "fallback"
+        },
+        {
+          "id": "76cb3271fc9cf5a8",
+          "title_pl": "Wall Street spada przez obawy o AI i rosnące rentowności obligacji",
+          "title_original": "Wall St slips as AI jitters, rising yields curb risk appetite",
+          "summary_pl": "Rosnące rentowności i obawy wokół sztucznej inteligencji hamują popyt na akcje technologiczne.",
+          "category": "MAKRO",
+          "impact": 3,
+          "direction": "SPADKOWY",
+          "sentiment_pl": "NIEKORZYSTNA",
+          "published_at": "2026-12-29T18:12+01:00",
+          "datetime_pl": "29.12.2026 18:12",
+          "source": "Investing.com Economy",
+          "url": "https://www.investing.com/news/economy-news/us-stock-futures-slip-as-ai-trade-and-cuba-jitters-persist-yields-jump-5105892",
+          "ai": "gemini"
         },
         {
           "id": "4b709e2d3f931cfb",
@@ -1785,10 +1830,25 @@
           "ai": "fallback"
         },
         {
+          "id": "7bfadcaacfa114b9",
+          "title_pl": "Wiceprezydent USA Vance i Alon z Izraela omówią sytuację w wojnie z Iranem",
+          "title_original": "US VP Vance and Israel's Alon to discuss way forward in Iran war - Axios.",
+          "summary_pl": "Rozmowy na temat Bliskiego Wschodu podnoszą napięcie geopolityczne na rynkach.",
+          "category": "WAŻNE",
+          "impact": 4,
+          "direction": "NEUTRALNY",
+          "sentiment_pl": "NEUTRALNA",
+          "published_at": "2026-12-29T16:52+01:00",
+          "datetime_pl": "29.12.2026 16:52",
+          "source": "FinancialJuice",
+          "url": "https://www.financialjuice.com/News/9910647/US-VP-Vance-and-Israels-Alon-to-discuss-way-forward-in-Iran-war---Axios.aspx?xy=rss",
+          "ai": "gemini"
+        },
+        {
           "id": "0857220ab826af20",
-          "title_pl": "Nvidia poniosła już stratę 4,5 mld USD przez ograniczenia z Chin, inwestorzy czekają na 1 stycznia",
+          "title_pl": "Nvidia poniosła 4,5 mld USD straty przez ograniczenia w Chinach",
           "title_original": "NVIDIA Already Took a $4.5 Billion Hit From China Restrictions. Anyone Investing in the Stock Needs to Watch Jan. 1",
-          "summary_pl": "Wchodzące w życie nowe limity eksportowe stanowią ryzyko dla przychodów producenta chipów.",
+          "summary_pl": "Nowe przepisy dotyczące eksportu chipów do Chin stanowią istotne wyzwanie dla lidera AI.",
           "category": "RYNEK",
           "impact": 3,
           "direction": "SPADKOWY",
@@ -1801,9 +1861,9 @@
         },
         {
           "id": "ea63ef9a88bf127e",
-          "title_pl": "Wall Street waha się, a obligacje spadają w oczekiwaniu na protokół Fed",
+          "title_pl": "Wall Street nerwowa, obligacje USA spadają w oczekiwaniu na minuty Fed",
           "title_original": "Wall Street churns, US bonds fall as Fed minutes awaited",
-          "summary_pl": "Oczekiwanie na zapisy z posiedzenia Rezerwy Federalnej sprzyja ostrożności inwestorów na giełdzie.",
+          "summary_pl": "Oczekiwanie na publikację protokołu z posiedzenia Fed zwiększa niepewność na indeksach.",
           "category": "RYNEK",
           "impact": 3,
           "direction": "SPADKOWY",
@@ -1892,9 +1952,9 @@
         },
         {
           "id": "ea11686d0f025c65",
-          "title_pl": "Pentagon usuwa CXMT z czarnej listy, akcje Micron spadają",
+          "title_pl": "Pentagon usuwa chińskiego CXMT z czarnej listy, Micron traci",
           "title_original": "Plot Twist: Trump’s Pentagon Drops China’s CXMT From Its Blacklist. Micron Falls, but CXMT’s HBM Trails by a Generation",
-          "summary_pl": "Decyzja ułatwia Apple zakup chińskich pamięci, co wpływa na nastroje w sektorze półprzewodników.",
+          "summary_pl": "Decizja ułatwia Apple zakup chińskich pamięci, co wpływa na sektor technologiczny.",
           "category": "MAKRO",
           "impact": 3,
           "direction": "SPADKOWY",
