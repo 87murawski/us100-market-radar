@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-29T11:21:11+00:00",
+  "updated_at": "2026-12-29T11:25:50+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -257,7 +257,8 @@
     "dd85003e43a5d3b5": "2026-12-29T11:16:10+00:00",
     "598730d2d066d5bd": "2026-12-29T11:16:10+00:00",
     "17473bc16d640a7b": "2026-12-29T11:16:10+00:00",
-    "a871689e2e18cace": "2026-12-29T11:21:11+00:00"
+    "a871689e2e18cace": "2026-12-29T11:21:11+00:00",
+    "d3b463e9d733fa4a": "2026-12-29T11:25:50+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -385,7 +386,8 @@
     "8fd4d5dcae7c4ea3": "2026-12-29T07:50:33+00:00",
     "3ffdc31e93bfbcf1": "2026-12-29T10:21:07+00:00",
     "593a12115ba10898": "2026-12-29T10:46:19+00:00",
-    "a871689e2e18cace": "2026-12-29T11:21:11+00:00"
+    "a871689e2e18cace": "2026-12-29T11:21:11+00:00",
+    "d3b463e9d733fa4a": "2026-12-29T11:25:50+00:00"
   },
   "translations": {
     "Stock Market Today, Dec. 28: Markets Weigh Cuba Strike and Trump’s Chip Bill Reversal as Final Trading Week Begins": "Giełda dzisiaj, 28 grudnia: Rynki grożą strajkiem Kuby i cofnięciem ustawy o chipach Trumpa wraz z rozpoczęciem ostatniego tygodnia handlowego",
@@ -488,7 +490,8 @@
     "Microsoft Corp. (MSFT) Surged as Azure Acceleration Calms AI Spending Fears": "Microsoft Corp. (MSFT) zyskał na popularności, gdy akceleracja platformy Azure łagodzi obawy związane z wydatkami na sztuczną inteligencję",
     "Fed’s favored inflation measure shows prices climbed 3.8% last month, above central bank’s target": "Ulubiona miara inflacji Fed pokazuje, że ceny wzrosły w zeszłym miesiącu o 3,8%, powyżej celu banku centralnego",
     "U.S. Markets Weigh Cuba Strike and Fed Minutes as 2026 Winds Down": "Rynki amerykańskie analizują atak na Kubie i protokół z posiedzenia Fed pod koniec 2026 roku",
-    "Tusk: Poland prepared to host US military base at any time": "Tusk: Polska jest gotowa przyjąć amerykańską bazę wojskową w dowolnym momencie"
+    "Tusk: Poland prepared to host US military base at any time": "Tusk: Polska jest gotowa przyjąć amerykańską bazę wojskową w dowolnym momencie",
+    "Stocks rise as markets shrug off US attack on Cuba": "Kursy akcji rosną, ponieważ rynki nie przejmują się atakiem USA na Kubę"
   },
   "notified_events": [
     {

@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T12:21:11+01:00",
-  "updated_label": "Historia zaktualizowana: 29.12.2026 12:21 (czas PL)",
+  "updated_at": "2026-12-29T12:25:50+01:00",
+  "updated_label": "Historia zaktualizowana: 29.12.2026 12:25 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-29T11:21:11+00:00",
+  "last_headline_ai_at": "2026-12-29T11:25:50+00:00",
   "items": [
     {
       "id": "a871689e2e18cace",
@@ -21,19 +21,19 @@
       "ai": "fallback"
     },
     {
-      "id": "593a12115ba10898",
-      "title_pl": "Rynki w USA rozważają skutki ataku na Kubę i publikację protokołu Fedu pod koniec 2026 roku",
-      "title_original": "U.S. Markets Weigh Cuba Strike and Fed Minutes as 2026 Winds Down",
-      "summary_pl": "Inwestorzy trawią informacje geopolityczne oraz czekają na sygnały z banku centralnego.",
+      "id": "d3b463e9d733fa4a",
+      "title_pl": "Kursy akcji rosną, ponieważ rynki nie przejmują się atakiem USA na Kubę",
+      "title_original": "Stocks rise as markets shrug off US attack on Cuba",
+      "summary_pl": "Istotna wiadomość rynkowa (Google News Geopolitics / Reuters) – warto obserwować reakcję US100.",
       "category": "WAŻNE",
       "impact": 4,
-      "direction": "SPADKOWY",
-      "sentiment_pl": "NIEKORZYSTNA",
-      "published_at": "2026-12-29T11:35+01:00",
-      "datetime_pl": "29.12.2026 11:35",
-      "source": "Google News Geopolitics / TipRanks",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRWZPUWdEY1NYTmowcHBiejNDY01CQ2pucFY2a2JheDZIUTdtT1dQV3kxbGdweC1rSEgyeWlhZWVxWnNYWGJSY2NfMm1WT1NrNVBxRlhWMkhwSnZycTNrS0VpTUhFdjBHTloxLUFuUHNNczNubHJuTUFSb25kUGlIaXJXYlE4QXRnaUtCblFRTWVoYmwwMnNucA?oc=5",
-      "ai": "gemini"
+      "direction": "WZROSTOWY",
+      "sentiment_pl": "KORZYSTNA",
+      "published_at": "2026-12-29T12:02+01:00",
+      "datetime_pl": "29.12.2026 12:02",
+      "source": "Google News Geopolitics / Reuters",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVzdtTGxvbzF3R25xM0d0MUgwSGgwNVdhYkcxQU1tdjJvN3pMMFFzNk5NbEJQUHlYbFI0aGRFMUdCQVJtRGw4eWJqMWNfSW1yTW1ONVl6ZzNQTGZ4ekNhcDdOMWN4RDktRDBvOWZVb293Y21ZQmZtMC1LZGRpdGFWN3VEOA?oc=5",
+      "ai": "fallback"
     },
     {
       "id": "598730d2d066d5bd",
@@ -1303,9 +1303,9 @@
     {
       "date": "2026-12-29",
       "date_pl": "wtorek, 29.12.2026",
-      "headline_pl": "Rynki ważą skutki ataku na Kubę i protokół Fedu, a ograniczenia chipowe testują rozejm z Chinami",
+      "headline_pl": "Kursy akcji rosną pomimo napięć handlowych USA-Chiny i obaw inflacyjnych przed posiedzeniem Fed",
       "headline_source": "gemini",
-      "items_sig": "04409f6eeb89",
+      "items_sig": "2c54c34a6819",
       "items": [
         {
           "id": "a871689e2e18cace",
@@ -1323,19 +1323,19 @@
           "ai": "fallback"
         },
         {
-          "id": "593a12115ba10898",
-          "title_pl": "Rynki w USA rozważają skutki ataku na Kubę i publikację protokołu Fedu pod koniec 2026 roku",
-          "title_original": "U.S. Markets Weigh Cuba Strike and Fed Minutes as 2026 Winds Down",
-          "summary_pl": "Inwestorzy trawią informacje geopolityczne oraz czekają na sygnały z banku centralnego.",
+          "id": "d3b463e9d733fa4a",
+          "title_pl": "Kursy akcji rosną, ponieważ rynki nie przejmują się atakiem USA na Kubę",
+          "title_original": "Stocks rise as markets shrug off US attack on Cuba",
+          "summary_pl": "Istotna wiadomość rynkowa (Google News Geopolitics / Reuters) – warto obserwować reakcję US100.",
           "category": "WAŻNE",
           "impact": 4,
-          "direction": "SPADKOWY",
-          "sentiment_pl": "NIEKORZYSTNA",
-          "published_at": "2026-12-29T11:35+01:00",
-          "datetime_pl": "29.12.2026 11:35",
-          "source": "Google News Geopolitics / TipRanks",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRWZPUWdEY1NYTmowcHBiejNDY01CQ2pucFY2a2JheDZIUTdtT1dQV3kxbGdweC1rSEgyeWlhZWVxWnNYWGJSY2NfMm1WT1NrNVBxRlhWMkhwSnZycTNrS0VpTUhFdjBHTloxLUFuUHNNczNubHJuTUFSb25kUGlIaXJXYlE4QXRnaUtCblFRTWVoYmwwMnNucA?oc=5",
-          "ai": "gemini"
+          "direction": "WZROSTOWY",
+          "sentiment_pl": "KORZYSTNA",
+          "published_at": "2026-12-29T12:02+01:00",
+          "datetime_pl": "29.12.2026 12:02",
+          "source": "Google News Geopolitics / Reuters",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVzdtTGxvbzF3R25xM0d0MUgwSGgwNVdhYkcxQU1tdjJvN3pMMFFzNk5NbEJQUHlYbFI0aGRFMUdCQVJtRGw4eWJqMWNfSW1yTW1ONVl6ZzNQTGZ4ekNhcDdOMWN4RDktRDBvOWZVb293Y21ZQmZtMC1LZGRpdGFWN3VEOA?oc=5",
+          "ai": "fallback"
         },
         {
           "id": "598730d2d066d5bd",
