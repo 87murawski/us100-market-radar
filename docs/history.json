@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T21:28:03+01:00",
-  "updated_label": "Historia zaktualizowana: 29.12.2026 21:28 (czas PL)",
+  "updated_at": "2026-12-29T21:35:58+01:00",
+  "updated_label": "Historia zaktualizowana: 29.12.2026 21:35 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2026-12-29T20:28:03+00:00",
   "items": [
@@ -22,9 +22,9 @@
     },
     {
       "id": "f8ea91e1410b7fd7",
-      "title_pl": "Metale krytyczne drożeją po wejściu w życie zakazu eksportu chipów z Chin",
+      "title_pl": "Metale krytyczne drożeją po wejściu w życie zakazu chipów dla Chin",
       "title_original": "Critical Metals Jumps 17% as Trump Lets a China Chip Ban Become Law and Rare-Earth Fears Rise. The Stock Is Still Down 41% This Year",
-      "summary_pl": "Rosnące obawy o podaż surowców zwiększają zmienność w sektorze technologiczno-przemysłowym.",
+      "summary_pl": "Obawy o łańcuchy dostaw surowców dla branży AI zwiększają presję kosztową na spółki z US100.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "WZROSTOWY",
@@ -52,9 +52,9 @@
     },
     {
       "id": "5f7bee0a0b6a2211",
-      "title_pl": "Google i AMD podobno zyskują na popularności na Nvidii, gdy Huang staje w obliczu Fallouta w Waszyngtonie",
+      "title_pl": "Google i AMD zyskują kosztem Nvidii",
       "title_original": "Google, AMD Reportedly Gain Ground On Nvidia As Huang Faces Washington Fallout",
-      "summary_pl": "Wiadomość rynkowa (Yahoo Finance NVDA) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "summary_pl": "Rosnąca konkurencja w segmencie AI i polityczna presja na Nvidię ważą na sentymentach w US100.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -63,7 +63,7 @@
       "datetime_pl": "29.12.2026 20:38",
       "source": "Yahoo Finance NVDA",
       "url": "https://stocktwits.com/news-articles/markets/equity/google-amd-reportedly-gain-ground-on-nvidia-as-huang-faces-washington-fallout/cNdDcoKRafJ?.tsrc=rss",
-      "ai": "fallback"
+      "ai": "gemini"
     },
     {
       "id": "9014ec42fedc1b23",
@@ -187,9 +187,9 @@
     },
     {
       "id": "76cb3271fc9cf5a8",
-      "title_pl": "Wall Street spada, gdyż obawy o AI i rosnące rentowności ograniczają apetyt na ryzyko",
+      "title_pl": "Wall Street spada przez obawy o AI i rosnące rentowności",
       "title_original": "Wall St slips as AI jitters, rising yields curb risk appetite",
-      "summary_pl": "Wyższe rentowności obligacji oraz niepewność wokół sztucznej inteligencji ciążą giełdzie.",
+      "summary_pl": "Wyższe rentowności obligacji oraz nerwowość wokół sektora AI napędzają wyprzedaż w US100.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -247,9 +247,9 @@
     },
     {
       "id": "0857220ab826af20",
-      "title_pl": "Nvidia poniosła 4,5 mld USD straty przez ograniczenia w Chinach",
+      "title_pl": "Nvidia zanotowała 4,5 mld USD straty przez ograniczenia w Chinach",
       "title_original": "NVIDIA Already Took a $4.5 Billion Hit From China Restrictions. Anyone Investing in the Stock Needs to Watch Jan. 1",
-      "summary_pl": "Nowe przepisy dotyczące eksportu chipów do Chin stanowią istotne wyzwanie dla lidera AI.",
+      "summary_pl": "Restrikcje handlowe obniżają przychody lidera AI i negatywnie odbijają się na całym segmencie US100.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -279,7 +279,7 @@
       "id": "e48c649af52fc560",
       "title_pl": "USA zakazują sprzedaży chipów Nvidia Blackwell do Chin",
       "title_original": "U.S. Bans Nvidia Blackwell Chip Sales to China",
-      "summary_pl": "Nowe restrykcje eksportowe uderzają w przychody Nvidii i zwiększają ryzyko dla całego sektora półprzewodników.",
+      "summary_pl": "Oficjalny zakaz eksportu kluczowych procesorów uderza w wyniki finansowe gigantów z US100.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -1700,9 +1700,9 @@
     {
       "date": "2026-12-29",
       "date_pl": "wtorek, 29.12.2026",
-      "headline_pl": "Wall Street spada pod presją nowych ograniczeń eksportu chipów do Chin i rosnących rentowności obligacji",
-      "headline_source": "gemini",
-      "items_sig": "8b1b3ca60c03",
+      "headline_pl": "Spadek indeksu S&P 500 IonQ oznacza 10% wzrost zamiast wyprzedaży; Metale krytyczne drożeją po wejściu w życie zakazu chipów dla Chin",
+      "headline_source": "fallback",
+      "items_sig": "1ec8e277242d",
       "items": [
         {
           "id": "4da795d290eebdf4",
@@ -1721,9 +1721,9 @@
         },
         {
           "id": "f8ea91e1410b7fd7",
-          "title_pl": "Metale krytyczne drożeją po wejściu w życie zakazu eksportu chipów z Chin",
+          "title_pl": "Metale krytyczne drożeją po wejściu w życie zakazu chipów dla Chin",
           "title_original": "Critical Metals Jumps 17% as Trump Lets a China Chip Ban Become Law and Rare-Earth Fears Rise. The Stock Is Still Down 41% This Year",
-          "summary_pl": "Rosnące obawy o podaż surowców zwiększają zmienność w sektorze technologiczno-przemysłowym.",
+          "summary_pl": "Obawy o łańcuchy dostaw surowców dla branży AI zwiększają presję kosztową na spółki z US100.",
           "category": "WAŻNE",
           "impact": 4,
           "direction": "WZROSTOWY",
@@ -1751,9 +1751,9 @@
         },
         {
           "id": "5f7bee0a0b6a2211",
-          "title_pl": "Google i AMD podobno zyskują na popularności na Nvidii, gdy Huang staje w obliczu Fallouta w Waszyngtonie",
+          "title_pl": "Google i AMD zyskują kosztem Nvidii",
           "title_original": "Google, AMD Reportedly Gain Ground On Nvidia As Huang Faces Washington Fallout",
-          "summary_pl": "Wiadomość rynkowa (Yahoo Finance NVDA) dotycząca spółek lub nastrojów na giełdzie USA.",
+          "summary_pl": "Rosnąca konkurencja w segmencie AI i polityczna presja na Nvidię ważą na sentymentach w US100.",
           "category": "RYNEK",
           "impact": 3,
           "direction": "NEUTRALNY",
@@ -1762,7 +1762,7 @@
           "datetime_pl": "29.12.2026 20:38",
           "source": "Yahoo Finance NVDA",
           "url": "https://stocktwits.com/news-articles/markets/equity/google-amd-reportedly-gain-ground-on-nvidia-as-huang-faces-washington-fallout/cNdDcoKRafJ?.tsrc=rss",
-          "ai": "fallback"
+          "ai": "gemini"
         },
         {
           "id": "9014ec42fedc1b23",
@@ -1886,9 +1886,9 @@
         },
         {
           "id": "76cb3271fc9cf5a8",
-          "title_pl": "Wall Street spada, gdyż obawy o AI i rosnące rentowności ograniczają apetyt na ryzyko",
+          "title_pl": "Wall Street spada przez obawy o AI i rosnące rentowności",
           "title_original": "Wall St slips as AI jitters, rising yields curb risk appetite",
-          "summary_pl": "Wyższe rentowności obligacji oraz niepewność wokół sztucznej inteligencji ciążą giełdzie.",
+          "summary_pl": "Wyższe rentowności obligacji oraz nerwowość wokół sektora AI napędzają wyprzedaż w US100.",
           "category": "MAKRO",
           "impact": 3,
           "direction": "SPADKOWY",
@@ -1946,9 +1946,9 @@
         },
         {
           "id": "0857220ab826af20",
-          "title_pl": "Nvidia poniosła 4,5 mld USD straty przez ograniczenia w Chinach",
+          "title_pl": "Nvidia zanotowała 4,5 mld USD straty przez ograniczenia w Chinach",
           "title_original": "NVIDIA Already Took a $4.5 Billion Hit From China Restrictions. Anyone Investing in the Stock Needs to Watch Jan. 1",
-          "summary_pl": "Nowe przepisy dotyczące eksportu chipów do Chin stanowią istotne wyzwanie dla lidera AI.",
+          "summary_pl": "Restrikcje handlowe obniżają przychody lidera AI i negatywnie odbijają się na całym segmencie US100.",
           "category": "RYNEK",
           "impact": 3,
           "direction": "SPADKOWY",
@@ -1978,7 +1978,7 @@
           "id": "e48c649af52fc560",
           "title_pl": "USA zakazują sprzedaży chipów Nvidia Blackwell do Chin",
           "title_original": "U.S. Bans Nvidia Blackwell Chip Sales to China",
-          "summary_pl": "Nowe restrykcje eksportowe uderzają w przychody Nvidii i zwiększają ryzyko dla całego sektora półprzewodników.",
+          "summary_pl": "Oficjalny zakaz eksportu kluczowych procesorów uderza w wyniki finansowe gigantów z US100.",
           "category": "RYNEK",
           "impact": 3,
           "direction": "NEUTRALNY",
