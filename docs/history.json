@@ -1,15 +1,15 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T16:31:32+01:00",
-  "updated_label": "Historia zaktualizowana: 29.12.2026 16:31 (czas PL)",
+  "updated_at": "2026-12-29T16:46:05+01:00",
+  "updated_label": "Historia zaktualizowana: 29.12.2026 16:46 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-29T15:31:32+00:00",
+  "last_headline_ai_at": "2026-12-29T15:46:05+00:00",
   "items": [
     {
       "id": "ea63ef9a88bf127e",
-      "title_pl": "Wall Street w ruchu, spadek cen obligacji amerykańskich w oczekiwaniu na protokół z posiedzenia Fed",
+      "title_pl": "Wall Street nerwowa, obligacje USA spadają w oczekiwaniu na protokół Fedu",
       "title_original": "Wall Street churns, US bonds fall as Fed minutes awaited",
-      "summary_pl": "Informacja makroekonomiczna (Google News Nasdaq / AFR), która może wpłynąć na nastroje na Nasdaq 100.",
+      "summary_pl": "Oczekiwanie na zapisy z posiedzenia Fedu zwiększa niepewność i ogranicza zmienność na US100.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -18,7 +18,7 @@
       "datetime_pl": "29.12.2026 16:13",
       "source": "Google News Nasdaq / AFR",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZGpYTXF1OFFpM2h4U21Bd3NDRXNpUlQ5OXV1OXJfV0lPcC1ISHdfbmdrV1dJQWNjVDJiaGNZQUdkRzNQWXBfUWZHR3pacnA3djlXRndRS0d2RUVkRXhROVZPSDhoeHNYWFI1Rzh0OUFsVy1wUmxDbWFCOWNXMjNtYkxrNlFEcmlWVHlMQmZ0NmlHV0IyM2t4aHA1M1R6b1o5M0FtRXU1c21jU25ZMVhtSlFQQkw?oc=5",
-      "ai": "fallback"
+      "ai": "gemini"
     },
     {
       "id": "bd0d54137db85f82",
@@ -40,7 +40,7 @@
       "id": "85af1d6c40fed2de",
       "title_pl": "Nvidia odbija po wyprzedaży na otwarciu sesji w USA",
       "title_original": "US Stock Market Today: Nvidia Bounces After Selloff, But Dow, S&P 500 Barely Move At Open",
-      "summary_pl": "Odbicie lidera sztucznej inteligencji wspiera nastroje na szerokim rynku technologznym.",
+      "summary_pl": "Odbicie akcji Nvidii wspiera nastroje w segmencie megaspółek technologicznych w indeksie US100.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -68,9 +68,9 @@
     },
     {
       "id": "ea11686d0f025c65",
-      "title_pl": "Pentagon usuwa chińską CXMT z czarnej listy, akcje Micron spadają",
+      "title_pl": "Pentagon usuwa chińskie CXMT z czarnej listy, Micron spada",
       "title_original": "Plot Twist: Trump’s Pentagon Drops China’s CXMT From Its Blacklist. Micron Falls, but CXMT’s HBM Trails by a Generation",
-      "summary_pl": "Decyzja ułatwia Apple i innym producentom zakup pamięci z Chin, co wpływa na sektory półprzewodników.",
+      "summary_pl": "Decyzja ułatwia Apple i innym producentom zakup pamięci z Chin, co wpływa na sektor technologiczny.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -190,9 +190,9 @@
     },
     {
       "id": "64055f43437f4270",
-      "title_pl": "Akcje Nvidia mocno w dół w obliczu skandalu z Jensenem Huangiem i śledztw federalnych",
+      "title_pl": "Akcje Nvidias spadają gwałtownie przez aferę z Jensenem Huangiem",
       "title_original": "Nvidia shares slide sharply as Jensen Huang scandal and federal probes rattle investors",
-      "summary_pl": "Problemy wizerunkowe i regulacyjne wokół szefa Nvidii ciążą notowaniom giganta AI.",
+      "summary_pl": "Problemy wokół szefa Nvidii i dochodzenia federalne negatywnie odbijają się na wycenie giganta.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -1630,15 +1630,15 @@
     {
       "date": "2026-12-29",
       "date_pl": "wtorek, 29.12.2026",
-      "headline_pl": "Spadek kontraktów na Wall Street w obliczu zaostrzonych ograniczeń chipowych, napięć geopolitycznych i rosnących rentowności obligacji",
+      "headline_pl": "Spadek kontraktów na Wall Street w obliczu rosnących rentowności obligacji i napięć handlowych z Chinami",
       "headline_source": "gemini",
-      "items_sig": "86c8a0363cfe",
+      "items_sig": "330e7853bdca",
       "items": [
         {
           "id": "ea63ef9a88bf127e",
-          "title_pl": "Wall Street w ruchu, spadek cen obligacji amerykańskich w oczekiwaniu na protokół z posiedzenia Fed",
+          "title_pl": "Wall Street nerwowa, obligacje USA spadają w oczekiwaniu na protokół Fedu",
           "title_original": "Wall Street churns, US bonds fall as Fed minutes awaited",
-          "summary_pl": "Informacja makroekonomiczna (Google News Nasdaq / AFR), która może wpłynąć na nastroje na Nasdaq 100.",
+          "summary_pl": "Oczekiwanie na zapisy z posiedzenia Fedu zwiększa niepewność i ogranicza zmienność na US100.",
           "category": "RYNEK",
           "impact": 3,
           "direction": "SPADKOWY",
@@ -1647,7 +1647,7 @@
           "datetime_pl": "29.12.2026 16:13",
           "source": "Google News Nasdaq / AFR",
           "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZGpYTXF1OFFpM2h4U21Bd3NDRXNpUlQ5OXV1OXJfV0lPcC1ISHdfbmdrV1dJQWNjVDJiaGNZQUdkRzNQWXBfUWZHR3pacnA3djlXRndRS0d2RUVkRXhROVZPSDhoeHNYWFI1Rzh0OUFsVy1wUmxDbWFCOWNXMjNtYkxrNlFEcmlWVHlMQmZ0NmlHV0IyM2t4aHA1M1R6b1o5M0FtRXU1c21jU25ZMVhtSlFQQkw?oc=5",
-          "ai": "fallback"
+          "ai": "gemini"
         },
         {
           "id": "bd0d54137db85f82",
@@ -1669,7 +1669,7 @@
           "id": "85af1d6c40fed2de",
           "title_pl": "Nvidia odbija po wyprzedaży na otwarciu sesji w USA",
           "title_original": "US Stock Market Today: Nvidia Bounces After Selloff, But Dow, S&P 500 Barely Move At Open",
-          "summary_pl": "Odbicie lidera sztucznej inteligencji wspiera nastroje na szerokim rynku technologznym.",
+          "summary_pl": "Odbicie akcji Nvidii wspiera nastroje w segmencie megaspółek technologicznych w indeksie US100.",
           "category": "RYNEK",
           "impact": 3,
           "direction": "SPADKOWY",
@@ -1697,9 +1697,9 @@
         },
         {
           "id": "ea11686d0f025c65",
-          "title_pl": "Pentagon usuwa chińską CXMT z czarnej listy, akcje Micron spadają",
+          "title_pl": "Pentagon usuwa chińskie CXMT z czarnej listy, Micron spada",
           "title_original": "Plot Twist: Trump’s Pentagon Drops China’s CXMT From Its Blacklist. Micron Falls, but CXMT’s HBM Trails by a Generation",
-          "summary_pl": "Decyzja ułatwia Apple i innym producentom zakup pamięci z Chin, co wpływa na sektory półprzewodników.",
+          "summary_pl": "Decyzja ułatwia Apple i innym producentom zakup pamięci z Chin, co wpływa na sektor technologiczny.",
           "category": "MAKRO",
           "impact": 3,
           "direction": "SPADKOWY",
@@ -1819,9 +1819,9 @@
         },
         {
           "id": "64055f43437f4270",
-          "title_pl": "Akcje Nvidia mocno w dół w obliczu skandalu z Jensenem Huangiem i śledztw federalnych",
+          "title_pl": "Akcje Nvidias spadają gwałtownie przez aferę z Jensenem Huangiem",
           "title_original": "Nvidia shares slide sharply as Jensen Huang scandal and federal probes rattle investors",
-          "summary_pl": "Problemy wizerunkowe i regulacyjne wokół szefa Nvidii ciążą notowaniom giganta AI.",
+          "summary_pl": "Problemy wokół szefa Nvidii i dochodzenia federalne negatywnie odbijają się na wycenie giganta.",
           "category": "RYNEK",
           "impact": 3,
           "direction": "SPADKOWY",
