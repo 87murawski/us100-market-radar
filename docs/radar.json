@@ -1,23 +1,23 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T02:51:01+01:00",
-  "updated_time_pl": "02:51",
-  "updated_label": "Aktualizacja: 02:51 (czas PL)",
+  "updated_at": "2026-12-29T02:55:52+01:00",
+  "updated_time_pl": "02:55",
+  "updated_label": "Aktualizacja: 02:55 (czas PL)",
   "market": {
     "symbol": "NQ=F",
     "label": "US100 (NQ=F · opóźnienie ok. 10 min · nie XTB)",
-    "price": 28162.25,
-    "price_pl": "28 162,2",
+    "price": 28165.5,
+    "price_pl": "28 165,5",
     "prev_close": 28184.75,
-    "change_pct": -0.08,
-    "change_pl": "-0,08% · vs poprzednie rozliczenie NQ=F",
+    "change_pct": -0.068,
+    "change_pl": "-0,07% · vs poprzednie rozliczenie NQ=F",
     "market_open": true,
     "data_stale": false,
     "status": "OTWARTY",
-    "last_trade_pl": "29.12.2026 02:41",
-    "last_trade_ts": 1798508460,
+    "last_trade_pl": "29.12.2026 02:45",
+    "last_trade_ts": 1798508751,
     "day_high": 28238.5,
-    "day_low": 28130.5,
+    "day_low": 28130.25,
     "data_ok": true,
     "note": "Cena kontraktu futures NQ=F z Yahoo Finance jest opóźniona o ok. 10 min i może różnić się od XTB. Tendencja i strzałka 'teraz' są liczone z NQ=F. Zmiana vs poprzednie rozliczenie NQ=F: 28 184,75.",
     "live_qqq": null,
@@ -28,22 +28,22 @@
     "status": "KONSOLIDACJA",
     "basis": "Trend: NQ=F (opóźnienie ok. 10 min) · 15m",
     "detail": "EMA20 > EMA50 · RSI 51",
-    "ema5": 28169.83,
-    "ema20": 28170.22,
-    "ema50": 28130.23,
-    "rsi14": 50.5,
-    "atr14": 39.31,
-    "ema_gap_atr": 1.017,
-    "ema20_slope_1h": -2.4,
-    "close_15m": 28162.25,
-    "strength": 76,
+    "ema5": 28168.4,
+    "ema20": 28169.8,
+    "ema50": 28131.63,
+    "rsi14": 51.2,
+    "atr14": 37.24,
+    "ema_gap_atr": 1.025,
+    "ema20_slope_1h": -4.69,
+    "close_15m": 28165.5,
+    "strength": 77,
     "interval": "15m",
     "source": "NQ=F",
     "move_now": {
       "status": "KONSOLIDACJA",
       "label": "teraz",
       "basis": "1m · ostatnie 25 min",
-      "bar_ts": 1798508462,
+      "bar_ts": 1798508751,
       "range_high": 28176.75,
       "range_low": 28153.0
     }
@@ -357,7 +357,7 @@
     }
   ],
   "analysis": {
-    "text_pl": "Indeks ^NDX znajduje się w fazie konsolidacji przy wskaźniku RSI na poziomie 51, utrzymując się tuż powyżej linii średnich kroczących EMA20 i EMA50. Nastroje na rynku kształtują przede wszystkim nagła eskalacja geopolityczna po amerykańskim ataku na Kubę oraz obawy wokół nowych ograniczeń eksportu chipów do Chin.",
+    "text_pl": "Indeks Nasdaq 100 porusza się w konsolidacji przy RSI na poziomie 51, utrzymując się powyżej średnich kroczących EMA20 i EMA50. Nastroje na rynku są jednak pod presją niedawnego ataku militarnego USA na Kubę oraz nowych ograniczeń eksportu chipów do Chin.",
     "source": "gemini"
   },
   "meta": {
@@ -387,9 +387,9 @@
     "push_sent": [],
     "generator": "us100-market-radar backend",
     "ai_state": {
-      "last_attempt_at": "2026-12-29T01:51:01+00:00",
+      "last_attempt_at": "2026-12-29T01:55:52+00:00",
       "last_ok": true,
-      "last_success_at": "2026-12-29T01:51:01+00:00"
+      "last_success_at": "2026-12-29T01:55:52+00:00"
     }
   }
 }
