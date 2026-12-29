@@ -1,21 +1,21 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T16:46:05+01:00",
-  "updated_time_pl": "16:46",
-  "updated_label": "Aktualizacja: 16:46 (czas PL)",
+  "updated_at": "2026-12-29T16:51:05+01:00",
+  "updated_time_pl": "16:51",
+  "updated_label": "Aktualizacja: 16:51 (czas PL)",
   "market": {
     "symbol": "^NDX",
     "label": "US100 (^NDX · na żywo · nie XTB)",
-    "price": 27918.2,
-    "price_pl": "27 918,2",
+    "price": 27904.75,
+    "price_pl": "27 904,8",
     "prev_close": 27924.63,
-    "change_pct": -0.023,
-    "change_pl": "-0,02% · vs poprzednie zamknięcie ^NDX",
+    "change_pct": -0.071,
+    "change_pl": "-0,07% · vs poprzednie zamknięcie ^NDX",
     "market_open": true,
     "data_stale": false,
     "status": "NA ŻYWO",
-    "last_trade_pl": "29.12.2026 16:46",
-    "last_trade_ts": 1798559161,
+    "last_trade_pl": "29.12.2026 16:51",
+    "last_trade_ts": 1798559464,
     "day_high": 27943.498,
     "day_low": 27859.322,
     "data_ok": true,
@@ -26,28 +26,28 @@
   },
   "trend": {
     "status": "WZROSTOWY",
-    "basis": "Trend na żywo: ^NDX 16:46",
-    "detail": "EMA20 > EMA50 · RSI 56",
-    "ema5": 27915.12,
-    "ema20": 27890.25,
-    "ema50": 27852.17,
-    "rsi14": 55.9,
-    "atr14": 40.88,
-    "ema_gap_atr": 0.931,
-    "ema20_slope_1h": 14.84,
-    "close_15m": 27918.2,
-    "strength": 79,
+    "basis": "Trend na żywo: ^NDX 16:51",
+    "detail": "EMA20 > EMA50 · RSI 54",
+    "ema5": 27907.39,
+    "ema20": 27887.71,
+    "ema50": 27851.1,
+    "rsi14": 53.8,
+    "atr14": 42.16,
+    "ema_gap_atr": 0.868,
+    "ema20_slope_1h": 12.3,
+    "close_15m": 27904.75,
+    "strength": 76,
     "interval": "15m",
     "source": "^NDX",
-    "source_time_pl": "16:46",
-    "source_change_pct": -0.023,
+    "source_time_pl": "16:51",
+    "source_change_pct": -0.071,
     "move_now": {
       "status": "KONSOLIDACJA",
       "label": "teraz",
       "basis": "1m · ostatnie 25 min",
-      "bar_ts": 1798559166,
+      "bar_ts": 1798559455,
       "range_high": 679.2,
-      "range_low": 677.29
+      "range_low": 678.02
     }
   },
   "news": [
@@ -73,8 +73,8 @@
       "title_original": "Wall Street churns, US bonds fall as Fed minutes awaited",
       "published_at": "2026-12-29T16:13+01:00",
       "time_pl": "16:13",
-      "title_pl": "Wall Street nerwowa, obligacje USA spadają w oczekiwaniu na protokół Fedu",
-      "summary_pl": "Oczekiwanie na zapisy z posiedzenia Fedu zwiększa niepewność i ogranicza zmienność na US100.",
+      "title_pl": "Wall Street nerwowa, obligacje US spadają przed publikacją protokołu Fed",
+      "summary_pl": "Oczekiwanie na zapisy z posiedzenia Fed zwiększa zmienność na kontraktach US100.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -88,8 +88,8 @@
       "title_original": "US Stock Market Today: Nvidia Bounces After Selloff, But Dow, S&P 500 Barely Move At Open",
       "published_at": "2026-12-29T15:39+01:00",
       "time_pl": "15:39",
-      "title_pl": "Nvidia odbija po wyprzedaży na otwarciu sesji w USA",
-      "summary_pl": "Odbicie akcji Nvidii wspiera nastroje w segmencie megaspółek technologicznych w indeksie US100.",
+      "title_pl": "Nvidia odbija po wyprzedaży, podczas gdy główne indeksy ledwo drgnęły na otwarciu",
+      "summary_pl": "Odbicie giganta technologicznego wspiera nastroje wokół indeksu US100.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -103,9 +103,24 @@
       "title_original": "Plot Twist: Trump’s Pentagon Drops China’s CXMT From Its Blacklist. Micron Falls, but CXMT’s HBM Trails by a Generation",
       "published_at": "2026-12-29T14:51+01:00",
       "time_pl": "14:51",
-      "title_pl": "Pentagon usuwa chińskie CXMT z czarnej listy, Micron spada",
-      "summary_pl": "Decyzja ułatwia Apple i innym producentom zakup pamięci z Chin, co wpływa na sektor technologiczny.",
+      "title_pl": "Pentagon usuwa chińskie CXMT z czarnej listy, akcje Micron spadają",
+      "summary_pl": "Zmiana restrykcji ułatwia Apple zakup pamięci z Chin, co wpływa na sektory technologiczne.",
       "category": "MAKRO",
+      "impact": 3,
+      "direction": "SPADKOWY",
+      "ai": "gemini",
+      "sentiment_pl": "NIEKORZYSTNA"
+    },
+    {
+      "id": "fd5ad7bc9eca8a29",
+      "source": "Google News Nasdaq / Moomoo",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRTVZQ281N1pVQUl2NXJGTzNDUVlLSHljNERhSmR0QzlESTZjTXJoVGlBLTVhUVNFMENxSk1KUkJpUVhBNkpLRjBhbU1sejVXOW0ybEg4bDBkci1DZS1jNERaamE5YnJRak5udERHWTUydXBNcDVoZHFVLTRGajBydUowQmZvWGwzbi1nVGxaUE5VbjlwOFhwd0I4MmpKLXM?oc=5",
+      "title_original": "Wall Street Futures Lean Lower Amid Higher Bond Yields",
+      "published_at": "2026-12-29T13:22+01:00",
+      "time_pl": "13:22",
+      "title_pl": "Kontrakty terminowe na Wall Street lekko w dół w obliczu wyższych rentowności obligacji",
+      "summary_pl": "Rosnące rentowności obligacji wywierają presję na technologiczny indeks US100.",
+      "category": "RYNEK",
       "impact": 3,
       "direction": "SPADKOWY",
       "ai": "gemini",
@@ -205,22 +220,6 @@
       "sentiment_pl": "NIEKORZYSTNA"
     },
     {
-      "id": "fd5ad7bc9eca8a29",
-      "source": "Google News Nasdaq / Moomoo",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRTVZQ281N1pVQUl2NXJGTzNDUVlLSHljNERhSmR0QzlESTZjTXJoVGlBLTVhUVNFMENxSk1KUkJpUVhBNkpLRjBhbU1sejVXOW0ybEg4bDBkci1DZS1jNERaamE5YnJRak5udERHWTUydXBNcDVoZHFVLTRGajBydUowQmZvWGwzbi1nVGxaUE5VbjlwOFhwd0I4MmpKLXM?oc=5",
-      "title_original": "Wall Street Futures Lean Lower Amid Higher Bond Yields",
-      "published_at": "2026-12-29T13:22+01:00",
-      "time_pl": "13:22",
-      "title_pl": "Kontrakty futures na Wall Street spadają w związku z wyższymi rentownościami obligacji",
-      "summary_pl": "Informacja makroekonomiczna (Google News Nasdaq / Moomoo), która może wpłynąć na nastroje na Nasdaq 100.",
-      "category": "RYNEK",
-      "impact": 3,
-      "direction": "SPADKOWY",
-      "ai": "fallback",
-      "translated_by": "mt",
-      "sentiment_pl": "NIEKORZYSTNA"
-    },
-    {
       "id": "9bd34afd73bba172",
       "source": "Google News Nasdaq / Finimize",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1BT05NV0V0UV9jMnFsdDNzbWh0UGF0dGFib1IwYnVZeHpoaXJXSWt2ZDJ3T0lSTXVqODRnSTQxcktLd2ZzSjNjbmNPekdsRVA0NERCMmtLNHN2SVUtQjl6X0NyTEozQ0xmSjVoOHRxWUYxTXNCRmJRY01LMXFPdw?oc=5",
@@ -268,6 +267,21 @@
       "translated_by": "mt"
     },
     {
+      "id": "ab43cde65dd4dc9e",
+      "source": "Google News Fed / PrimeXBT",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcUU2WEhDM0FTak9DcENXOHBtTGNTQktCTW14di04YXpRSEN4QllIOGsyMWFVV0FTZ0tIVEJrRFRxT2RqQ3F5U1RMMUZ4OWJaU1cyQUN1QkJTdXlWdFVkWW9ONS1wZEp6SlVfY3BIbTlfYmlFNmxPdGJFZTZnVXJDTVJSSDZMWmx5WjE1Rm5IME9GVFc1a05zV2s5REo1TWlSY3pZb0xPVkRkQQ?oc=5",
+      "title_original": "US Economy in 2026: Energy Shock Lifted Inflation and the Fed Raised Rates Twice",
+      "published_at": "2026-12-29T13:02+01:00",
+      "time_pl": "13:02",
+      "title_pl": "Amerykańska gospodarka w 2026 roku: Szok energetyczny podbił inflację, a Fed podniósł stopy",
+      "summary_pl": "Wyższa inflacja i podwyżki stóp Fed obciążają długoterminową wycenę spółek z US100.",
+      "category": "MAKRO",
+      "impact": 3,
+      "direction": "NEUTRALNY",
+      "ai": "gemini",
+      "sentiment_pl": "NEUTRALNA"
+    },
+    {
       "id": "a871689e2e18cace",
       "source": "FinancialJuice",
       "url": "https://www.financialjuice.com/News/9910350/Tusk-Poland-prepared-to-host-US-military-base-at-any-time.aspx?xy=rss",
@@ -298,22 +312,6 @@
       "ai": "fallback",
       "translated_by": "mt",
       "sentiment_pl": "NIEKORZYSTNA"
-    },
-    {
-      "id": "ab43cde65dd4dc9e",
-      "source": "Google News Fed / PrimeXBT",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcUU2WEhDM0FTak9DcENXOHBtTGNTQktCTW14di04YXpRSEN4QllIOGsyMWFVV0FTZ0tIVEJrRFRxT2RqQ3F5U1RMMUZ4OWJaU1cyQUN1QkJTdXlWdFVkWW9ONS1wZEp6SlVfY3BIbTlfYmlFNmxPdGJFZTZnVXJDTVJSSDZMWmx5WjE1Rm5IME9GVFc1a05zV2s5REo1TWlSY3pZb0xPVkRkQQ?oc=5",
-      "title_original": "US Economy in 2026: Energy Shock Lifted Inflation and the Fed Raised Rates Twice",
-      "published_at": "2026-12-29T13:02+01:00",
-      "time_pl": "13:02",
-      "title_pl": "Gospodarka USA w 2026 roku: szok energetyczny podniósł inflację, a Fed dwukrotnie podniósł stopy procentowe",
-      "summary_pl": "Istotna wiadomość rynkowa (Google News Fed / PrimeXBT) – warto obserwować reakcję US100.",
-      "category": "MAKRO",
-      "impact": 3,
-      "direction": "NEUTRALNY",
-      "ai": "fallback",
-      "translated_by": "mt",
-      "sentiment_pl": "NEUTRALNA"
     },
     {
       "id": "879b37ea83c8b92c",
@@ -365,7 +363,7 @@
     }
   ],
   "analysis": {
-    "text_pl": "Indeks ^NDX utrzymuje tendencję wzrostową na 15-minutowym interwale, wspierany przez układ średnich EMA20 powyżej EMA50 przy RSI na poziomie 56. Rynkiem poruszają jednak obawy geopolityczne po ataku USA na Kubę oraz doniesienia wokół sektora półprzewodników i Nvidii.",
+    "text_pl": "Na wykresie instrumentu ^NDX w ujęciu 15-minutowym panuje tendencja wzrostowa przy układzie EMA20 powyżej EMA50 i wskaźniku RSI na poziomie 54. Kluczowe znaczenie dla nastrojów mają obecnie doniesienia o amerykańskim ataku na Kubę oraz oczekiwania na protokół z posiedzenia Fed.",
     "source": "gemini"
   },
   "meta": {
@@ -387,7 +385,7 @@
       "Yahoo Finance AAPL: 19",
       "Yahoo Finance MSFT: 19",
       "Google News Nasdaq: 100",
-      "Google News Fed: BLAD HTTPError",
+      "Google News Fed: 100",
       "Google News Big Tech: 100",
       "Google News Geopolitics: 100",
       "Federal Reserve: 20"
@@ -395,9 +393,9 @@
     "push_sent": [],
     "generator": "us100-market-radar backend",
     "ai_state": {
-      "last_attempt_at": "2026-12-29T15:46:05+00:00",
+      "last_attempt_at": "2026-12-29T15:51:05+00:00",
       "last_ok": true,
-      "last_success_at": "2026-12-29T15:46:05+00:00"
+      "last_success_at": "2026-12-29T15:51:05+00:00"
     }
   }
 }
