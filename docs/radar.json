@@ -1,22 +1,22 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T08:46:08+01:00",
-  "updated_time_pl": "08:46",
-  "updated_label": "Aktualizacja: 08:46 (czas PL)",
+  "updated_at": "2026-12-29T08:50:33+01:00",
+  "updated_time_pl": "08:50",
+  "updated_label": "Aktualizacja: 08:50 (czas PL)",
   "market": {
     "symbol": "NQ=F",
     "label": "US100 (NQ=F · opóźnienie ok. 10 min · nie XTB)",
-    "price": 28238.0,
-    "price_pl": "28 238,0",
+    "price": 28239.25,
+    "price_pl": "28 239,2",
     "prev_close": 28184.75,
-    "change_pct": 0.189,
+    "change_pct": 0.193,
     "change_pl": "+0,19% · vs poprzednie rozliczenie NQ=F",
     "market_open": true,
     "data_stale": false,
     "status": "OTWARTY",
-    "last_trade_pl": "29.12.2026 08:36",
-    "last_trade_ts": 1798529766,
-    "day_high": 28258.75,
+    "last_trade_pl": "29.12.2026 08:40",
+    "last_trade_ts": 1798530030,
+    "day_high": 28259.0,
     "day_low": 28130.25,
     "data_ok": true,
     "note": "Cena kontraktu futures NQ=F z Yahoo Finance jest opóźniona o ok. 10 min i może różnić się od XTB. Tendencja i strzałka 'teraz' są liczone z NQ=F. Zmiana vs poprzednie rozliczenie NQ=F: 28 184,75.",
@@ -27,28 +27,43 @@
   "trend": {
     "status": "WZROSTOWY",
     "basis": "Trend: NQ=F (opóźnienie ok. 10 min) · 15m",
-    "detail": "EMA20 > EMA50 · RSI 56",
-    "ema5": 28238.24,
-    "ema20": 28222.93,
-    "ema50": 28188.2,
-    "rsi14": 55.7,
-    "atr14": 29.04,
-    "ema_gap_atr": 1.196,
-    "ema20_slope_1h": 7.67,
-    "close_15m": 28238.0,
-    "strength": 86,
+    "detail": "EMA20 > EMA50 · RSI 57",
+    "ema5": 28238.88,
+    "ema20": 28222.11,
+    "ema50": 28183.3,
+    "rsi14": 56.6,
+    "atr14": 30.69,
+    "ema_gap_atr": 1.265,
+    "ema20_slope_1h": 8.24,
+    "close_15m": 28239.25,
+    "strength": 88,
     "interval": "15m",
     "source": "NQ=F",
     "move_now": {
       "status": "KONSOLIDACJA",
       "label": "teraz",
       "basis": "1m · ostatnie 25 min",
-      "bar_ts": 1798529766,
+      "bar_ts": 1798530030,
       "range_high": 28262.25,
-      "range_low": 28227.25
+      "range_low": 28236.5
     }
   },
   "news": [
+    {
+      "id": "8fd4d5dcae7c4ea3",
+      "source": "Google News Geopolitics / Benzinga",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQRXpjZVcxY3UwQ3RFTDI2VUhvMGNaZk44UzlUM1hWVTM4dGdVSWJqTlJfdTJkMW1tQzFFUkx6NHNXaWhzaDR1MmVYak1QRnhmQlVQLU56Nk0tQ0p3dEh3Q1cwSzdkd09iYkxDenVZWmpzYlhJZ09HWkd3LW9va1I0aWJIUWdKT0RrUFFjWVNIbkFfMVdxSlBmelRHM2c0SXNRMnRzTk5PcDNhcEtMYzB5QlVTVnF5Z0N4aUVCYWZRYWRfUVRjQ0FyV1NncU5oMDBGa1dRSXdTZ2J1NjB4Vmc?oc=5",
+      "title_original": "Nasdaq Falls Amid China Curbs, Cuba Strike: Fear & Greed Index Remains In ‘Neutral’ Zone",
+      "published_at": "2026-12-29T08:39+01:00",
+      "time_pl": "08:39",
+      "title_pl": "Nasdaq spada w obliczu ograniczeń wobec Chin i uderzenia w Kubę",
+      "summary_pl": "Napięcia geopolityczne oraz restrykcje handlowe osłabiają apetyt inwestorów na ryzykowne aktywa technologiczne.",
+      "category": "WAŻNE",
+      "impact": 4,
+      "direction": "SPADKOWY",
+      "ai": "gemini",
+      "sentiment_pl": "NIEKORZYSTNA"
+    },
     {
       "id": "e115b76ab63ef96b",
       "source": "Investing.com Stocks",
@@ -71,28 +86,13 @@
       "title_original": "US markets today: USA Rare Earth, MP Materials and other rare earth stocks jump after escalation in US-China trade war",
       "published_at": "2026-12-29T03:31+01:00",
       "time_pl": "03:31",
-      "title_pl": "Akcje spółek surowcowych rosną w obliczu eskalacji wojny handlowej USA-Chiny",
-      "summary_pl": "Napięcia na linii Waszyngton-Pekin wspierają segmenty alternatywne kosztem szerokiego rynku tech.",
+      "title_pl": "Akcje spółek surowcowych w górę po eskalacji wojny handlowej USA-Chiny",
+      "summary_pl": "Zaostrzenie konfliktu handlowego przekierowuje kapitał w stronę spółek wydobywczych metali ziem rzadkich.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "WZROSTOWY",
       "ai": "gemini",
       "sentiment_pl": "KORZYSTNA"
-    },
-    {
-      "id": "30f7a86365ec2359",
-      "source": "Google News Nasdaq / Latin Times",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdExIdm92LXI0LXlJQ3RBNHIzemJLQWduV3dyRTBlR19QdldmMnF2NTJXa2dyeHdJVnpiU1oxMl9qZzkxbEgyZGpNcFgxTldwcXBpSDlMa1FUbHpMemdscG0waU9xRVdkV3FJRGE4Z2VxbkpMbHN6MndEQ0VodURXYXpMd2t2TGs4ODZjQUJn?oc=5",
-      "title_original": "Nasdaq 100 Futures Slide 1% as Cuba Strikes and Looming China Chip Restrictions Rattle Tech Stocks",
-      "published_at": "2026-12-29T03:15+01:00",
-      "time_pl": "03:15",
-      "title_pl": "Kontrakty na Nasdaq 100 spadają o 1% po ataku na Kubę i obawach o chipy",
-      "summary_pl": "Geopolitika i ograniczenia eksportu chipów wywołują presję podażową na amerykańskie spółki technologiczne.",
-      "category": "WAŻNE",
-      "impact": 4,
-      "direction": "SPADKOWY",
-      "ai": "gemini",
-      "sentiment_pl": "NIEKORZYSTNA"
     },
     {
       "id": "ab7d20d50ec23f87",
@@ -116,13 +116,12 @@
       "title_original": "US markets today: How Nvidia, Broadcom, AMD and other AI stocks performed amid fall in Wall Street futures? Explained",
       "published_at": "2026-12-29T04:09+01:00",
       "time_pl": "04:09",
-      "title_pl": "Rynki amerykańskie dziś: Jak radziły sobie akcje Nvidii, Broadcoma, AMD i innych firm związanych ze sztuczną inteligencją w obliczu spadku kontraktów futures na Wall Street? Wyjaśniamy",
-      "summary_pl": "Wiadomość rynkowa (Google News Big Tech / Livemint) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "title_pl": "Jak zachowały się Nvidia, Broadcom i AMD w obliczu spadku kontraktów?",
+      "summary_pl": "Sektor sztucznej inteligencji i producentów chipów testuje wytrzymałość wsparć przy pogorszonych nastrojach.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "SPADKOWY",
-      "ai": "fallback",
-      "translated_by": "mt",
+      "ai": "gemini",
       "sentiment_pl": "NIEKORZYSTNA"
     },
     {
@@ -148,8 +147,8 @@
       "title_original": "Trump Wants Lower Interest Rates. Wall Street Is Debating How High They’ll Go.",
       "published_at": "2026-12-28T22:21+01:00",
       "time_pl": "28.12 22:21",
-      "title_pl": "Trump chce niższych stóp procentowych, Wall Street debatuje nad ścieżką Fedu",
-      "summary_pl": "Presja polityczna na bank centralny zwiększa niepewność co do przyszłej polityki monetarnej.",
+      "title_pl": "Trump chce niższych stóp, a Wall Street debatuje o poziomie docelowym",
+      "summary_pl": "Polityczna presja na łagodzenie polityki monetarnej ściera się z rynkowymi obawami o trwałość inflacji.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -204,21 +203,6 @@
       "sentiment_pl": "NEUTRALNA"
     },
     {
-      "id": "59ba34098f2c66d7",
-      "source": "FinancialJuice",
-      "url": "https://www.financialjuice.com/News/9910075/Kingdom-Holding-disposed-shares-in-Citigroup-Meta-Platforms-Uber-Lyft-JDcom-Alibaba-Baidu-Tencent-Didi-Rio-Tinto-BHP-Telefonica.aspx?xy=rss",
-      "title_original": "Kingdom Holding: disposed shares in Citigroup, Meta Platforms, Uber, Lyft, JD.com, Alibaba, Baidu, Tencent, Didi, Rio Tinto, BHP, Telefonica",
-      "published_at": "2026-12-29T06:01+01:00",
-      "time_pl": "06:01",
-      "title_pl": "Kingdom Holding wyprzedaje udziały w Meta, Alibabie i innych gigantach",
-      "summary_pl": "Duża redukcja pozycji w spółkach technologicznych może wywołać lokalną presję na spadek cen akcji.",
-      "category": "RYNEK",
-      "impact": 3,
-      "direction": "NEUTRALNY",
-      "ai": "gemini",
-      "sentiment_pl": "NEUTRALNA"
-    },
-    {
       "id": "80baaf167fbc72a0",
       "source": "FinancialJuice",
       "url": "https://www.financialjuice.com/News/9909921/Chinas-foreign-minister-we-continue-advancing-peace-talks-and-political-resolution-of-hotspot-issues.aspx?xy=rss",
@@ -235,19 +219,19 @@
       "sentiment_pl": "KORZYSTNA"
     },
     {
-      "id": "37983f9be9fce60e",
-      "source": "Google News Fed / Durango Herald",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNWUctX2xWT05Qd1F1YU9sejkxNnc5d3hSUVBsSkp6SHlfd1lJOU53UWZRQjVsZjBuTTFpWmhRSGVWU3JSbU5rZjhjbkJpWmY1TWtSclNhNVg4X0Z2SWFBQ3oxTE93RlptR1g3a3ZMT19mdjdqdExMMHFBV0VaNEpCYXZiVUtIMnc5aVlDcEo2RVp1TkdpYVJoZGlxbjJ2R3BuY3JDRHc0bEtPLTVjZ3VLT1lha3p0cEp4ZENNeWJILXB6b0E2WlV0YVNSQU80cUxYYmNKWEx3QQ?oc=5",
-      "title_original": "Fed’s favored inflation measure shows prices climbed 3.8% last month, above central bank’s target",
-      "published_at": "2026-12-28T20:47+01:00",
-      "time_pl": "28.12 20:47",
-      "title_pl": "Preferowany przez Fed wskaźnik inflacji wzrosł o 3,8% r/r",
-      "summary_pl": "Inflacja utrzymująca się powyżej celu Fed ogranicza nadzieje na szybkie obniżki stóp procentowych, co obciąża technologie.",
-      "category": "MAKRO",
+      "id": "59ba34098f2c66d7",
+      "source": "FinancialJuice",
+      "url": "https://www.financialjuice.com/News/9910075/Kingdom-Holding-disposed-shares-in-Citigroup-Meta-Platforms-Uber-Lyft-JDcom-Alibaba-Baidu-Tencent-Didi-Rio-Tinto-BHP-Telefonica.aspx?xy=rss",
+      "title_original": "Kingdom Holding: disposed shares in Citigroup, Meta Platforms, Uber, Lyft, JD.com, Alibaba, Baidu, Tencent, Didi, Rio Tinto, BHP, Telefonica",
+      "published_at": "2026-12-29T06:01+01:00",
+      "time_pl": "06:01",
+      "title_pl": "Kingdom Holding pozbywa się udziałów w spółkach technologicznych",
+      "summary_pl": "Duży fundusz redukuje zaangażowanie w m.in. Meta Platforms i Alibabę, co może zwiększyć presję podażową.",
+      "category": "RYNEK",
       "impact": 3,
-      "direction": "WZROSTOWY",
+      "direction": "NEUTRALNY",
       "ai": "gemini",
-      "sentiment_pl": "KORZYSTNA"
+      "sentiment_pl": "NEUTRALNA"
     },
     {
       "id": "eb9c315c119e5457",
@@ -293,6 +277,21 @@
       "direction": "SPADKOWY",
       "ai": "gemini",
       "sentiment_pl": "NIEKORZYSTNA"
+    },
+    {
+      "id": "37983f9be9fce60e",
+      "source": "Google News Fed / Durango Herald",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNWUctX2xWT05Qd1F1YU9sejkxNnc5d3hSUVBsSkp6SHlfd1lJOU53UWZRQjVsZjBuTTFpWmhRSGVWU3JSbU5rZjhjbkJpWmY1TWtSclNhNVg4X0Z2SWFBQ3oxTE93RlptR1g3a3ZMT19mdjdqdExMMHFBV0VaNEpCYXZiVUtIMnc5aVlDcEo2RVp1TkdpYVJoZGlxbjJ2R3BuY3JDRHc0bEtPLTVjZ3VLT1lha3p0cEp4ZENNeWJILXB6b0E2WlV0YVNSQU80cUxYYmNKWEx3QQ?oc=5",
+      "title_original": "Fed’s favored inflation measure shows prices climbed 3.8% last month, above central bank’s target",
+      "published_at": "2026-12-28T20:47+01:00",
+      "time_pl": "28.12 20:47",
+      "title_pl": "Preferowany przez Fed wskaźnik inflacji wzrosł o 3,8% r/r",
+      "summary_pl": "Inflacja utrzymująca się powyżej celu Fed ogranicza nadzieje na szybkie obniżki stóp procentowych, co obciąża technologie.",
+      "category": "MAKRO",
+      "impact": 3,
+      "direction": "WZROSTOWY",
+      "ai": "gemini",
+      "sentiment_pl": "KORZYSTNA"
     },
     {
       "id": "fe4404097e9d5ce8",
@@ -356,7 +355,7 @@
     }
   ],
   "analysis": {
-    "text_pl": "Mimo technicznej tendencji wzrostowej na interwale 15-minutowym (EMA20 nad EMA50, RSI 56), rynek pozostaje pod presją mocnych czynników zewnętrznych. Głównymi motorami niepewności są eskalacja militarna wokół Kuby oraz zaostrzające się restrykcje handlowe i chipowe na linii USA-Chiny.",
+    "text_pl": "W ujęciu technicznym indeks ^NDX utrzymuje pro-wzrostową strukturę na interwale 15-minutowym, gdzie EMA20 przebiega powyżej EMA50, a RSI wynosi 57 przy cenie kontraktów w okolicach 28239 pkt. Niemniej jednak, rynki pozostają pod silną presją rosnących napięć geopolitycznych po amerykańskim ataku na Kubę oraz obawami przed nowymi restrykcjami handlowymi i eksportowymi na chipy.",
     "source": "gemini"
   },
   "meta": {
@@ -378,17 +377,17 @@
       "Yahoo Finance AAPL: 18",
       "Yahoo Finance MSFT: 19",
       "Google News Nasdaq: 100",
-      "Google News Fed: BLAD HTTPError",
-      "Google News Big Tech: BLAD HTTPError",
+      "Google News Fed: 100",
+      "Google News Big Tech: 100",
       "Google News Geopolitics: 100",
       "Federal Reserve: 20"
     ],
     "push_sent": [],
     "generator": "us100-market-radar backend",
     "ai_state": {
-      "last_attempt_at": "2026-12-29T07:46:08+00:00",
+      "last_attempt_at": "2026-12-29T07:50:33+00:00",
       "last_ok": true,
-      "last_success_at": "2026-12-29T07:46:08+00:00"
+      "last_success_at": "2026-12-29T07:50:33+00:00"
     }
   }
 }
