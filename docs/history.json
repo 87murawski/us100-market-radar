@@ -1,13 +1,28 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T16:21:29+01:00",
-  "updated_label": "Historia zaktualizowana: 29.12.2026 16:21 (czas PL)",
+  "updated_at": "2026-12-29T16:25:58+01:00",
+  "updated_label": "Historia zaktualizowana: 29.12.2026 16:25 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-29T15:21:29+00:00",
+  "last_headline_ai_at": "2026-12-29T15:25:58+00:00",
   "items": [
     {
+      "id": "ea63ef9a88bf127e",
+      "title_pl": "Wall Street w ruchu, spadek cen obligacji amerykańskich w oczekiwaniu na protokół z posiedzenia Fed",
+      "title_original": "Wall Street churns, US bonds fall as Fed minutes awaited",
+      "summary_pl": "Informacja makroekonomiczna (Google News Nasdaq / AFR), która może wpłynąć na nastroje na Nasdaq 100.",
+      "category": "RYNEK",
+      "impact": 3,
+      "direction": "SPADKOWY",
+      "sentiment_pl": "NIEKORZYSTNA",
+      "published_at": "2026-12-29T16:13+01:00",
+      "datetime_pl": "29.12.2026 16:13",
+      "source": "Google News Nasdaq / AFR",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZGpYTXF1OFFpM2h4U21Bd3NDRXNpUlQ5OXV1OXJfV0lPcC1ISHdfbmdrV1dJQWNjVDJiaGNZQUdkRzNQWXBfUWZHR3pacnA3djlXRndRS0d2RUVkRXhROVZPSDhoeHNYWFI1Rzh0OUFsVy1wUmxDbWFCOWNXMjNtYkxrNlFEcmlWVHlMQmZ0NmlHV0IyM2t4aHA1M1R6b1o5M0FtRXU1c21jU25ZMVhtSlFQQkw?oc=5",
+      "ai": "fallback"
+    },
+    {
       "id": "bd0d54137db85f82",
-      "title_pl": "Ogromny dar akcji Nvidia od Jensena Huanga ujawnia szerszą historię",
+      "title_pl": "Ogromny dar w postaci akcji Nvidii od Jensena Huanga ujawnia szerszy kontekst",
       "title_original": "Jensen Huang's Massive Nvidia Stock Gift Reveals Bigger Story",
       "summary_pl": "Wiadomość rynkowa (Yahoo Finance NVDA) dotycząca spółek lub nastrojów na giełdzie USA.",
       "category": "RYNEK",
@@ -113,7 +128,7 @@
     },
     {
       "id": "2ea286c4aae1ce81",
-      "title_pl": "Kontrakty terminowe na akcje spadają, gdy inwestorzy oceniają ponowne napięcia geopolityczne",
+      "title_pl": "Spadek kontraktów futures na akcje w związku z oceną przez inwestorów odnowionych napięć geopolitycznych",
       "title_original": "Stock Futures Fall as Investors Assess Renewed Geopolitical Tensions",
       "summary_pl": "Informacja makroekonomiczna (Yahoo Finance NDX), która może wpłynąć na nastroje na Nasdaq 100.",
       "category": "RYNEK",
@@ -1600,13 +1615,28 @@
     {
       "date": "2026-12-29",
       "date_pl": "wtorek, 29.12.2026",
-      "headline_pl": "Spadki na Wall Street w obliczu zaostrzenia ograniczeń chipowych, napięć geopolitycznych i wzrostu rentowności obligacji",
+      "headline_pl": "Spadek kontraktów w USA pod wpływem napięć geopolitycznych, ograniczeń chipowych i rosnących rentowności obligacji",
       "headline_source": "gemini",
-      "items_sig": "1ddd902fd594",
+      "items_sig": "22bbac114564",
       "items": [
         {
+          "id": "ea63ef9a88bf127e",
+          "title_pl": "Wall Street w ruchu, spadek cen obligacji amerykańskich w oczekiwaniu na protokół z posiedzenia Fed",
+          "title_original": "Wall Street churns, US bonds fall as Fed minutes awaited",
+          "summary_pl": "Informacja makroekonomiczna (Google News Nasdaq / AFR), która może wpłynąć na nastroje na Nasdaq 100.",
+          "category": "RYNEK",
+          "impact": 3,
+          "direction": "SPADKOWY",
+          "sentiment_pl": "NIEKORZYSTNA",
+          "published_at": "2026-12-29T16:13+01:00",
+          "datetime_pl": "29.12.2026 16:13",
+          "source": "Google News Nasdaq / AFR",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZGpYTXF1OFFpM2h4U21Bd3NDRXNpUlQ5OXV1OXJfV0lPcC1ISHdfbmdrV1dJQWNjVDJiaGNZQUdkRzNQWXBfUWZHR3pacnA3djlXRndRS0d2RUVkRXhROVZPSDhoeHNYWFI1Rzh0OUFsVy1wUmxDbWFCOWNXMjNtYkxrNlFEcmlWVHlMQmZ0NmlHV0IyM2t4aHA1M1R6b1o5M0FtRXU1c21jU25ZMVhtSlFQQkw?oc=5",
+          "ai": "fallback"
+        },
+        {
           "id": "bd0d54137db85f82",
-          "title_pl": "Ogromny dar akcji Nvidia od Jensena Huanga ujawnia szerszą historię",
+          "title_pl": "Ogromny dar w postaci akcji Nvidii od Jensena Huanga ujawnia szerszy kontekst",
           "title_original": "Jensen Huang's Massive Nvidia Stock Gift Reveals Bigger Story",
           "summary_pl": "Wiadomość rynkowa (Yahoo Finance NVDA) dotycząca spółek lub nastrojów na giełdzie USA.",
           "category": "RYNEK",
@@ -1712,7 +1742,7 @@
         },
         {
           "id": "2ea286c4aae1ce81",
-          "title_pl": "Kontrakty terminowe na akcje spadają, gdy inwestorzy oceniają ponowne napięcia geopolityczne",
+          "title_pl": "Spadek kontraktów futures na akcje w związku z oceną przez inwestorów odnowionych napięć geopolitycznych",
           "title_original": "Stock Futures Fall as Investors Assess Renewed Geopolitical Tensions",
           "summary_pl": "Informacja makroekonomiczna (Yahoo Finance NDX), która może wpłynąć na nastroje na Nasdaq 100.",
           "category": "RYNEK",

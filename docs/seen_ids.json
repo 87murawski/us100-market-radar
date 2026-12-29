@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-29T15:21:29+00:00",
+  "updated_at": "2026-12-29T15:25:58+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -284,7 +284,8 @@
     "3c3d9ee6a86e8379": "2026-12-29T15:11:08+00:00",
     "2ea286c4aae1ce81": "2026-12-29T15:21:29+00:00",
     "555730f3493f0d76": "2026-12-29T15:21:29+00:00",
-    "bd0d54137db85f82": "2026-12-29T15:21:29+00:00"
+    "bd0d54137db85f82": "2026-12-29T15:21:29+00:00",
+    "ea63ef9a88bf127e": "2026-12-29T15:25:58+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -544,7 +545,10 @@
     "US Equity Futures Drop Pre-Bell as Traders Continue to Assess Impact of US Attack on Cuba": "Spadek kontraktów futures na akcje amerykańskie przed otwarciem sesji, gdyż inwestorzy nadal oceniają wpływ ataku USA na Kubę",
     "US Stock Market Today: Nvidia Bounces After Selloff, But Dow, S&P 500 Barely Move At Open": "Giełda amerykańska dziś: Nvidia odbija się po wyprzedaży, ale Dow i S&P 500 ledwo się poruszają na otwarciu",
     "Cathie Wood Bets $9 Million on Tech Stock as Nvidia Slumps": "Cathie Wood stawia 9 milionów dolarów na akcje spółek technologicznych, gdy Nvidia traci na wartości",
-    "UK Foreign Secretary: UK not going to be involved in military action vs Cuba.": "Brytyjski minister spraw zagranicznych: Wielka Brytania nie zamierza angażować się w działania wojskowe przeciwko Kubie."
+    "UK Foreign Secretary: UK not going to be involved in military action vs Cuba.": "Brytyjski minister spraw zagranicznych: Wielka Brytania nie zamierza angażować się w działania wojskowe przeciwko Kubie.",
+    "Wall Street churns, US bonds fall as Fed minutes awaited": "Wall Street w ruchu, spadek cen obligacji amerykańskich w oczekiwaniu na protokół z posiedzenia Fed",
+    "Stock Futures Fall as Investors Assess Renewed Geopolitical Tensions": "Spadek kontraktów futures na akcje w związku z oceną przez inwestorów odnowionych napięć geopolitycznych",
+    "Jensen Huang's Massive Nvidia Stock Gift Reveals Bigger Story": "Ogromny dar w postaci akcji Nvidii od Jensena Huanga ujawnia szerszy kontekst"
   },
   "notified_events": [
     {
