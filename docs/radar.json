@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T23:51:00+01:00",
-  "updated_time_pl": "23:51",
-  "updated_label": "Aktualizacja: 23:51 (czas PL)",
+  "updated_at": "2026-12-29T23:55:50+01:00",
+  "updated_time_pl": "23:55",
+  "updated_label": "Aktualizacja: 23:55 (czas PL)",
   "market": {
     "symbol": "NQ=F",
     "label": "US100 (NQ=F · ostatnie notowanie · nie XTB)",
@@ -22,42 +22,42 @@
     "note": "Ostatnie notowanie kontraktu futures NQ=F z Yahoo Finance; kontrakty CME są teraz nieczynne. Cena może różnić się od XTB. Tendencja i strzałka 'teraz' są liczone na żywo z QQQ. Zmiana vs poprzednie rozliczenie NQ=F: 28 020,75.",
     "live_qqq": {
       "symbol": "QQQ",
-      "price": 673.82,
+      "price": 673.5,
       "prev_close": 678.67,
-      "change_pct": -0.715,
-      "time_pl": "23:50",
-      "time_ts": 1798584629,
-      "label": "QQQ na żywo: -0,71% (23:50) · nie XTB",
-      "change_15m_pct": -0.036,
-      "change_15m_label": "15 min: -0,04%"
+      "change_pct": -0.762,
+      "time_pl": "23:55",
+      "time_ts": 1798584942,
+      "label": "QQQ na żywo: -0,76% (23:55) · nie XTB",
+      "change_15m_pct": -0.111,
+      "change_15m_label": "15 min: -0,11%"
     },
     "change_reference": "vs poprzednie rozliczenie NQ=F",
     "delay_minutes": 10
   },
   "trend": {
     "status": "SPADKOWY",
-    "basis": "Trend na żywo: QQQ 23:50",
-    "detail": "EMA20 < EMA50 · RSI 38 · QQQ -0,71% (po sesji)",
-    "ema5": 673.99,
-    "ema20": 674.55,
-    "ema50": 675.55,
-    "rsi14": 38.1,
-    "atr14": 0.67,
-    "ema_gap_atr": -1.478,
-    "ema20_slope_1h": -0.29,
-    "close_15m": 673.82,
-    "strength": 1,
+    "basis": "Trend na żywo: QQQ 23:55",
+    "detail": "EMA20 < EMA50 · RSI 36 · QQQ -0,76% (po sesji)",
+    "ema5": 673.85,
+    "ema20": 674.51,
+    "ema50": 675.53,
+    "rsi14": 35.8,
+    "atr14": 0.69,
+    "ema_gap_atr": -1.476,
+    "ema20_slope_1h": -0.34,
+    "close_15m": 673.5,
+    "strength": 0,
     "interval": "15m",
     "source": "QQQ",
-    "source_time_pl": "23:50",
-    "source_change_pct": -0.715,
+    "source_time_pl": "23:55",
+    "source_change_pct": -0.762,
     "move_now": {
-      "status": "KONSOLIDACJA",
+      "status": "SPADKOWY",
       "label": "teraz",
       "basis": "1m · ostatnie 25 min",
-      "bar_ts": 1798584629,
+      "bar_ts": 1798584942,
       "range_high": 674.44,
-      "range_low": 673.8
+      "range_low": 673.5
     }
   },
   "news": [
@@ -75,6 +75,22 @@
       "direction": "WZROSTOWY",
       "ai": "gemini",
       "sentiment_pl": "KORZYSTNA"
+    },
+    {
+      "id": "231334298e903c70",
+      "source": "Google News Fed / Foreign Policy Journal",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxObVNUcTdRVC02WklCWGRIdmhZZVJDNUx2ZUUzY2VFOE9uYmNDZ0Y3YlNvSUl0d081STRwb0RvNHByS1d3VDJwU1RYZ2xPaG9YUUlSS3ExeVNITlU0Uk9reHJ2cnk2ZmNQbG9RRTZRYm5IRXBJWjl1YjFVcGp0WTBlMFlDNWo2MzBKNXl5YXN2eHo0SFRsalo4QmIzNnZVWURwVTE4M2xFaXRpMDZ5LUJDN2F4enI3RXhWblYxNlI3bTJ6TXBUOVhiSElKLW1GbjlyQUludm9uQ2sybmNLMXpma2V3?oc=5",
+      "title_original": "Wall Street Stands Firmly Behind SoundHound AI (NASDAQ: SOUN) Despite AI Analyst Warning And 73% Plunge",
+      "published_at": "2026-12-29T22:50+01:00",
+      "time_pl": "22:50",
+      "title_pl": "Wall Street zdecydowanie stoi za sztuczną inteligencją SoundHound (NASDAQ: SOUN) pomimo ostrzeżenia analityka AI i spadku o 73%",
+      "summary_pl": "Istotna wiadomość rynkowa (Google News Fed / Foreign Policy Journal) – warto obserwować reakcję US100.",
+      "category": "RYNEK",
+      "impact": 3,
+      "direction": "SPADKOWY",
+      "ai": "fallback",
+      "translated_by": "mt",
+      "sentiment_pl": "NIEKORZYSTNA"
     },
     {
       "id": "6b6dcc648b04e94a",
@@ -99,8 +115,8 @@
       "title_original": "Wall Street's Three Major Indexes Fall for a Second Straight Day as Google Hack Weighs on Sentiment",
       "published_at": "2026-12-29T23:45+01:00",
       "time_pl": "23:45",
-      "title_pl": "Główne indeksy na Wall Street spadają drugi dzień z rzędu przez incydent w Google",
-      "summary_pl": "Problemy bezpieczeństwa w Google przekładają się na dłuższą falę wyprzedaży w sektorze technologicznym.",
+      "title_pl": "Trzy główne indeksy Wall Street spadają drugi dzień z rzędu przez incydent w Google",
+      "summary_pl": "Problemy bezpieczeństwa giganta technologicznego negatywnie rzutują na ogólne nastroje giełdowe.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -114,8 +130,8 @@
       "title_original": "Nvidia faces rising chip competition as customers weigh Google and AMD - Reuters",
       "published_at": "2026-12-29T22:30+01:00",
       "time_pl": "22:30",
-      "title_pl": "Nvidia staje w obliczu rosnącej konkurencji, gdyż klienci rozważają Google i AMD",
-      "summary_pl": "Rosnąca konkurencja w segmencie procesorów AI może ograniczyć dominację rynkową Nvidii.",
+      "title_pl": "Nvidia staje w obliczu rosnącej konkurencji, gdy klienci rozważają oferty Google i AMD",
+      "summary_pl": "Rosnąca konkurencja w obszarze procesorów AI może ograniczyć dominację rynkową lidera branży półprzewodników.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -130,7 +146,7 @@
       "published_at": "2026-12-29T22:19+01:00",
       "time_pl": "22:19",
       "title_pl": "S&P 500 i Nasdaq kończą sesję niżej przez obawy o AI i rosnące rentowności",
-      "summary_pl": "Wzrost rentowności obligacji oraz obawy wokół sektora AI wywierają presję na spadki w indeksie US100.",
+      "summary_pl": "Obawy wokół sektora sztucznej inteligencji oraz wzrost rentowności obligacji osłabiają nastroje na giełdzie.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -152,22 +168,6 @@
       "ai": "fallback",
       "translated_by": "mt",
       "sentiment_pl": "KORZYSTNA"
-    },
-    {
-      "id": "231334298e903c70",
-      "source": "Google News Fed / Foreign Policy Journal",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxObVNUcTdRVC02WklCWGRIdmhZZVJDNUx2ZUUzY2VFOE9uYmNDZ0Y3YlNvSUl0d081STRwb0RvNHByS1d3VDJwU1RYZ2xPaG9YUUlSS3ExeVNITlU0Uk9reHJ2cnk2ZmNQbG9RRTZRYm5IRXBJWjl1YjFVcGp0WTBlMFlDNWo2MzBKNXl5YXN2eHo0SFRsalo4QmIzNnZVWURwVTE4M2xFaXRpMDZ5LUJDN2F4enI3RXhWblYxNlI3bTJ6TXBUOVhiSElKLW1GbjlyQUludm9uQ2sybmNLMXpma2V3?oc=5",
-      "title_original": "Wall Street Stands Firmly Behind SoundHound AI (NASDAQ: SOUN) Despite AI Analyst Warning And 73% Plunge",
-      "published_at": "2026-12-29T22:50+01:00",
-      "time_pl": "22:50",
-      "title_pl": "Wall Street zdecydowanie stoi za sztuczną inteligencją SoundHound (NASDAQ: SOUN) pomimo ostrzeżenia analityka AI i spadku o 73%",
-      "summary_pl": "Istotna wiadomość rynkowa (Google News Fed / Foreign Policy Journal) – warto obserwować reakcję US100.",
-      "category": "RYNEK",
-      "impact": 3,
-      "direction": "SPADKOWY",
-      "ai": "fallback",
-      "translated_by": "mt",
-      "sentiment_pl": "NIEKORZYSTNA"
     },
     {
       "id": "5f7bee0a0b6a2211",
@@ -338,11 +338,11 @@
     },
     {
       "id": "aa40ce195f51e27a",
-      "source": "Google News Nasdaq / WTOP News",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNYUtjT1MyWWtESTRlYXE5T2xxN2p3LXRYWUwyRFQycVQxU24yQU5OSU1MRGpETE11cHluSmVtcUg5WldlcHMxa0FabG4yZjRrZ2lWOUZDbGdpaDhhMjQyRV9KaXdYdlhMVzhydEh5a2pOQUhVRjlob2NINFhFbzBrVFpva183RE03YnUzR2ZYaVJuWHJNTmN5emVyQ3FwejEwdUFmWm1OajNIamxrdG9QX3RCNDd5a2hzSlhZNjl2MDl3QzVMVVdGcWtlcHduV00?oc=5",
+      "source": "Google News Fed / AP News",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQR294THNrZzE4RFBKelhJRGNNNVlVSmtyU1RIdnI4bzBLVXFjWkxVdldDdVJMTjJ5dW1iVi1yRTZfR25sQ3IyaFRGWW5fYm1iS1FTMWN4dmNISDFCQjZFQ2tFVlB2WEpEak5RNjhTUjltc1BtWXZVWkEyUTk0elRyRWdOOXBLdDdXTTYwMEVXUmJENnNQSEYtVEg2UFVXNG90?oc=5",
       "title_original": "Judge: President Trump likely violates Constitution with Truth Social posts fed first to Wall Street",
-      "published_at": "2026-12-29T22:05+01:00",
-      "time_pl": "22:05",
+      "published_at": "2026-12-29T22:02+01:00",
+      "time_pl": "22:02",
       "title_pl": "Sędzia: Prezydent Trump prawdopodobnie narusza konstytucję postami na Truth Social przekazywanymi najpierw na Wall Street",
       "summary_pl": "Kontrowersje wokół komunikacji prezydenta dodają element politycznej niepewności wpływający na nastroje giełdowe.",
       "category": "MAKRO",
@@ -368,27 +368,26 @@
     }
   ],
   "analysis": {
-    "text_pl": "(23:35) Wartość 28 009,5 (NQ=F (ostatnie notowanie), nie XTB) spadła o -14 pkt (-0,05%) od 23:01, przy szczycie 28 262,2 o 08:15 i dołku 27 962,8 o 20:15. Przy spadkowej tendencji 15m najbliższy opór to 28 035,3, wsparcie 28 002,0, a strzałka teraz pokazuje konsolidację. O 20:57 podano wiadomość o metali krytycznych, a o 23:31 QQQ wynosi -0,68% i warto obserwować test wsparcia 28 002,0.",
+    "text_pl": "(23:55) Cena 28 009,5 (NQ=F (ostatnie notowanie), nie XTB) spadła o -42 pkt (-0,15%) od 22:55. Przy spadkowej tendencji 15m i strzałce pokazującej spadek najbliższy opór to 28 020,8, a wsparcie 28 001,0. Szczyt dnia wyniósł 28 262,2 o 08:15, a dołek 27 962,8 o 20:15. O 20:57 podano wiadomość o metalach krytycznych i warto obserwować test wsparcia 28 001,0.",
     "source": "gemini",
-    "generated_at_pl": "23:35",
-    "generated_at": "2026-12-29T22:35:52+00:00",
+    "generated_at_pl": "23:55",
+    "generated_at": "2026-12-29T22:55:50+00:00",
     "concrete": true,
     "analysis_version": 3,
     "facts_sig": {
       "price": 28009.5,
       "trend": "SPADKOWY",
-      "move_now": "KONSOLIDACJA",
+      "move_now": "SPADKOWY",
       "price_symbol": "NQ=F",
       "headline_ids": [
         "209e5f2463448c5e",
-        "567a4fbd3093a076",
         "6b6dcc648b04e94a",
         "7bfadcaacfa114b9",
         "e8710d753502a103",
         "f8ea91e1410b7fd7"
       ]
     },
-    "refresh_reason": "nowa ważna wiadomość"
+    "refresh_reason": "zmiana strzałki teraz"
   },
   "meta": {
     "ai": "gemini",
@@ -411,15 +410,15 @@
       "Google News Nasdaq: 100",
       "Google News Fed: 100",
       "Google News Big Tech: 100",
-      "Google News Geopolitics: BLAD HTTPError",
+      "Google News Geopolitics: 92",
       "Federal Reserve: 20"
     ],
     "push_sent": [],
     "generator": "us100-market-radar backend",
     "ai_state": {
-      "last_attempt_at": "2026-12-29T22:51:00+00:00",
+      "last_attempt_at": "2026-12-29T22:55:50+00:00",
       "last_ok": true,
-      "last_success_at": "2026-12-29T22:51:00+00:00"
+      "last_success_at": "2026-12-29T22:55:50+00:00"
     }
   }
 }
