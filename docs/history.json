@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T21:35:58+01:00",
-  "updated_label": "Historia zaktualizowana: 29.12.2026 21:35 (czas PL)",
+  "updated_at": "2026-12-29T21:51:00+01:00",
+  "updated_label": "Historia zaktualizowana: 29.12.2026 21:51 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-29T20:28:03+00:00",
+  "last_headline_ai_at": "2026-12-29T20:51:00+00:00",
   "items": [
     {
       "id": "4da795d290eebdf4",
@@ -1700,8 +1700,8 @@
     {
       "date": "2026-12-29",
       "date_pl": "wtorek, 29.12.2026",
-      "headline_pl": "Spadek indeksu S&P 500 IonQ oznacza 10% wzrost zamiast wyprzedaży; Metale krytyczne drożeją po wejściu w życie zakazu chipów dla Chin",
-      "headline_source": "fallback",
+      "headline_pl": "Wall Street pod presją ograniczeń chipowych dla Chin i rentowności obligacji",
+      "headline_source": "gemini",
       "items_sig": "1ec8e277242d",
       "items": [
         {
