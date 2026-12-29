@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T10:31:19+01:00",
-  "updated_label": "Historia zaktualizowana: 29.12.2026 10:31 (czas PL)",
+  "updated_at": "2026-12-29T10:35:53+01:00",
+  "updated_label": "Historia zaktualizowana: 29.12.2026 10:35 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-29T09:31:19+00:00",
+  "last_headline_ai_at": "2026-12-29T09:35:53+00:00",
   "items": [
     {
       "id": "dc494afb392a2074",
@@ -247,9 +247,9 @@
     },
     {
       "id": "6c817ced7d62ec97",
-      "title_pl": "Prezydent USA Trump w sprawie Kuby: faza pierwsza zaczyna się teraz, ale to nie koniec",
+      "title_pl": "Trump w sprawie Kuby: Faza pierwsza zaczyna się teraz, ale to nie koniec",
       "title_original": "Trump on Cuba: Phase one starts now, but it's not the end",
-      "summary_pl": "Zapowiedź kontynuacji działań wojskowych zwiększa ryzyko dalszej eskalacji i niepewności na giełdach.",
+      "summary_pl": "Zapowiedź kontynuacji działań zwiększa niepewność rynkową.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "SPADKOWY",
@@ -1312,9 +1312,9 @@
     {
       "date": "2026-12-28",
       "date_pl": "poniedziałek, 28.12.2026",
-      "headline_pl": "Kontrakty na Nasdaq spadają po amerykańskim ataku na Kubę i podpisaniu ustawy o chipach AI",
+      "headline_pl": "Spadki na kontraktach Nasdaq 100 w reakcji na amerykańskie ataki na Kubę oraz przecenę spółek technologicznych",
       "headline_source": "gemini",
-      "items_sig": "50e1a403104c",
+      "items_sig": "7c8a9c28bede",
       "items": [
         {
           "id": "3ccffc53c25ab2c5",
@@ -1468,9 +1468,9 @@
         },
         {
           "id": "6c817ced7d62ec97",
-          "title_pl": "Prezydent USA Trump w sprawie Kuby: faza pierwsza zaczyna się teraz, ale to nie koniec",
+          "title_pl": "Trump w sprawie Kuby: Faza pierwsza zaczyna się teraz, ale to nie koniec",
           "title_original": "Trump on Cuba: Phase one starts now, but it's not the end",
-          "summary_pl": "Zapowiedź kontynuacji działań wojskowych zwiększa ryzyko dalszej eskalacji i niepewności na giełdach.",
+          "summary_pl": "Zapowiedź kontynuacji działań zwiększa niepewność rynkową.",
           "category": "WAŻNE",
           "impact": 4,
           "direction": "SPADKOWY",
