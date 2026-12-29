@@ -1,10 +1,25 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T13:15:59+01:00",
-  "updated_label": "Historia zaktualizowana: 29.12.2026 13:15 (czas PL)",
+  "updated_at": "2026-12-29T13:21:08+01:00",
+  "updated_label": "Historia zaktualizowana: 29.12.2026 13:21 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-29T12:06:12+00:00",
+  "last_headline_ai_at": "2026-12-29T12:21:08+00:00",
   "items": [
+    {
+      "id": "fd5ad7bc9eca8a29",
+      "title_pl": "Kontrakty futures na Wall Street spadają w związku z wyższymi rentownościami obligacji",
+      "title_original": "Wall Street Futures Lean Lower Amid Higher Bond Yields",
+      "summary_pl": "Informacja makroekonomiczna (Google News Nasdaq / www.marketscreener.com), która może wpłynąć na nastroje na Nasdaq 100.",
+      "category": "RYNEK",
+      "impact": 3,
+      "direction": "SPADKOWY",
+      "sentiment_pl": "NIEKORZYSTNA",
+      "published_at": "2026-12-29T13:17+01:00",
+      "datetime_pl": "29.12.2026 13:17",
+      "source": "Google News Nasdaq / www.marketscreener.com",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPT1QyaTR6SGhJYzRQS3RKT0E0N0l5TFc5cWlpVS1ON01iYTVIQ2lJUFFkZlZwaGNzak9tbVZuWGRVRlBwMGJEZFozd3BsTHJlZG13ajJjZ251QVN2cWFZbEdnWk5NUzR3ZFB0SGVRVmY4MDczNnRDWU0ySDN0Q2dDTGxyVGFfRkRmYjFjX3JXVTVlek5Wa2tXTHNnNDEzTWVGY3RGdmdDbnBMRUE?oc=5",
+      "ai": "fallback"
+    },
     {
       "id": "ab43cde65dd4dc9e",
       "title_pl": "Gospodarka USA w 2026 roku: szok energetyczny podniósł inflację, a Fed dwukrotnie podniósł stopy procentowe",
@@ -1399,10 +1414,25 @@
     {
       "date": "2026-12-29",
       "date_pl": "wtorek, 29.12.2026",
-      "headline_pl": "Rynki w USA: Akcje spółek surowcowych rosną po eskalacji wojny handlowej na linii USA-Chiny",
-      "headline_source": "fallback",
-      "items_sig": "2f2837e5ef10",
+      "headline_pl": "Kontrakty na Wall Street spadają przez ograniczenia chipowe, napięcia handlowe z Chinami i rosnące rentowności obligacji",
+      "headline_source": "gemini",
+      "items_sig": "971348bd0223",
       "items": [
+        {
+          "id": "fd5ad7bc9eca8a29",
+          "title_pl": "Kontrakty futures na Wall Street spadają w związku z wyższymi rentownościami obligacji",
+          "title_original": "Wall Street Futures Lean Lower Amid Higher Bond Yields",
+          "summary_pl": "Informacja makroekonomiczna (Google News Nasdaq / www.marketscreener.com), która może wpłynąć na nastroje na Nasdaq 100.",
+          "category": "RYNEK",
+          "impact": 3,
+          "direction": "SPADKOWY",
+          "sentiment_pl": "NIEKORZYSTNA",
+          "published_at": "2026-12-29T13:17+01:00",
+          "datetime_pl": "29.12.2026 13:17",
+          "source": "Google News Nasdaq / www.marketscreener.com",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPT1QyaTR6SGhJYzRQS3RKT0E0N0l5TFc5cWlpVS1ON01iYTVIQ2lJUFFkZlZwaGNzak9tbVZuWGRVRlBwMGJEZFozd3BsTHJlZG13ajJjZ251QVN2cWFZbEdnWk5NUzR3ZFB0SGVRVmY4MDczNnRDWU0ySDN0Q2dDTGxyVGFfRkRmYjFjX3JXVTVlek5Wa2tXTHNnNDEzTWVGY3RGdmdDbnBMRUE?oc=5",
+          "ai": "fallback"
+        },
         {
           "id": "ab43cde65dd4dc9e",
           "title_pl": "Gospodarka USA w 2026 roku: szok energetyczny podniósł inflację, a Fed dwukrotnie podniósł stopy procentowe",
