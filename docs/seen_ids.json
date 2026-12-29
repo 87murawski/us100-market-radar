@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-29T14:25:52+00:00",
+  "updated_at": "2026-12-29T14:31:23+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -275,7 +275,8 @@
     "0cfe5a83e67562d8": "2026-12-29T13:01:41+00:00",
     "570691af452c432c": "2026-12-29T13:06:11+00:00",
     "8f52ffd66d10384d": "2026-12-29T13:11:05+00:00",
-    "b2fb14efdefb2239": "2026-12-29T13:55:56+00:00"
+    "b2fb14efdefb2239": "2026-12-29T13:55:56+00:00",
+    "ea11686d0f025c65": "2026-12-29T14:31:23+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -527,7 +528,8 @@
     "Jensen Huang Transfers 933,000 Nvidia Shares for No Consideration at Year-End; Family Trust Holdings Rise by 32.96 Million Shares": "Jensen Huang przekazał 933 000 akcji Nvidii bez wynagrodzenia pod koniec roku; liczba akcji posiadanych przez fundusz powierniczy rodziny wzrosła o 32,96 miliona",
     "Nvidia Stock Faces Bigger Threat Than Jensen Huang Scandal - NVIDIA (NASDAQ:NVDA)": "Akcje Nvidii stoją w obliczu większego zagrożenia niż skandal z udziałem Jensena Huanga – NVIDIA (NASDAQ:NVDA)",
     "Treasury yields rise, leaving 10-year yield above 5%, as investors look ahead to Fed minutes": "Rentowności obligacji skarbowych rosną, pozostawiając rentowność 10-letnich obligacji powyżej 5% w oczekiwaniu na protokoły Fed",
-    "Dropping CXMT From the Blacklist Makes It Easier for Apple to Buy Chinese Memory. Micron’s Phone Pullback Looks Timely": "Usunięcie CXMT z czarnej listy ułatwia Apple’owi zakup pamięci chińskiej produkcji. Wycofanie się firmy Micron z rynku telefonów wydaje się być działaniem podjętym w odpowiednim momencie"
+    "Dropping CXMT From the Blacklist Makes It Easier for Apple to Buy Chinese Memory. Micron’s Phone Pullback Looks Timely": "Usunięcie CXMT z czarnej listy ułatwia Apple’owi zakup pamięci chińskiej produkcji. Wycofanie się firmy Micron z rynku telefonów wydaje się być działaniem podjętym w odpowiednim momencie",
+    "Plot Twist: Trump’s Pentagon Drops China’s CXMT From Its Blacklist. Micron Falls, but CXMT’s HBM Trails by a Generation": "Niespodziewany zwrot akcji: Pentagon Trumpa usuwa chińską firmę CXMT ze swojej czarnej listy. Micron spada, ale pamięć HBM firmy CXMT pozostaje w tyle o całą generację"
   },
   "notified_events": [
     {

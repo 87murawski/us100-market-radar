@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T15:25:52+01:00",
-  "updated_label": "Historia zaktualizowana: 29.12.2026 15:25 (czas PL)",
+  "updated_at": "2026-12-29T15:31:23+01:00",
+  "updated_label": "Historia zaktualizowana: 29.12.2026 15:31 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-29T14:16:10+00:00",
+  "last_headline_ai_at": "2026-12-29T14:31:23+00:00",
   "items": [
     {
       "id": "dbc7240a4a691b55",
@@ -19,6 +19,21 @@
       "source": "Investing.com Stocks",
       "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-subdued-as-cuba-strikes-ai-chip-curbs-weigh-5105580",
       "ai": "gemini"
+    },
+    {
+      "id": "ea11686d0f025c65",
+      "title_pl": "Niespodziewany zwrot akcji: Pentagon Trumpa usuwa chińską firmę CXMT ze swojej czarnej listy. Micron spada, ale pamięć HBM firmy CXMT pozostaje w tyle o całą generację",
+      "title_original": "Plot Twist: Trump’s Pentagon Drops China’s CXMT From Its Blacklist. Micron Falls, but CXMT’s HBM Trails by a Generation",
+      "summary_pl": "Wiadomość rynkowa (Yahoo Finance AAPL) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "category": "MAKRO",
+      "impact": 3,
+      "direction": "SPADKOWY",
+      "sentiment_pl": "NIEKORZYSTNA",
+      "published_at": "2026-12-29T14:51+01:00",
+      "datetime_pl": "29.12.2026 14:51",
+      "source": "Yahoo Finance AAPL",
+      "url": "https://www.tikr.com/blog/cxmt-pentagon-blacklist-micron-hbm-stock?ref=yahoofinance&tlnk=yf-261229-f3xwff88&.tsrc=rss",
+      "ai": "fallback"
     },
     {
       "id": "8f52ffd66d10384d",
@@ -1508,9 +1523,9 @@
     {
       "date": "2026-12-29",
       "date_pl": "wtorek, 29.12.2026",
-      "headline_pl": "Akcje spółek surowcowych rosną po eskalacji wojny handlowej USA-Chiny",
-      "headline_source": "fallback",
-      "items_sig": "87427f06d805",
+      "headline_pl": "Spadki kontraktów na Wall Street w obliczu rosnących rentowności obligacji i presji na akcje technologiczne",
+      "headline_source": "gemini",
+      "items_sig": "5ea733298900",
       "items": [
         {
           "id": "dbc7240a4a691b55",
@@ -1526,6 +1541,21 @@
           "source": "Investing.com Stocks",
           "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-subdued-as-cuba-strikes-ai-chip-curbs-weigh-5105580",
           "ai": "gemini"
+        },
+        {
+          "id": "ea11686d0f025c65",
+          "title_pl": "Niespodziewany zwrot akcji: Pentagon Trumpa usuwa chińską firmę CXMT ze swojej czarnej listy. Micron spada, ale pamięć HBM firmy CXMT pozostaje w tyle o całą generację",
+          "title_original": "Plot Twist: Trump’s Pentagon Drops China’s CXMT From Its Blacklist. Micron Falls, but CXMT’s HBM Trails by a Generation",
+          "summary_pl": "Wiadomość rynkowa (Yahoo Finance AAPL) dotycząca spółek lub nastrojów na giełdzie USA.",
+          "category": "MAKRO",
+          "impact": 3,
+          "direction": "SPADKOWY",
+          "sentiment_pl": "NIEKORZYSTNA",
+          "published_at": "2026-12-29T14:51+01:00",
+          "datetime_pl": "29.12.2026 14:51",
+          "source": "Yahoo Finance AAPL",
+          "url": "https://www.tikr.com/blog/cxmt-pentagon-blacklist-micron-hbm-stock?ref=yahoofinance&tlnk=yf-261229-f3xwff88&.tsrc=rss",
+          "ai": "fallback"
         },
         {
           "id": "8f52ffd66d10384d",
