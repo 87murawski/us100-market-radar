@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-29T06:51:07+00:00",
+  "updated_at": "2026-12-29T06:55:52+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -244,7 +244,8 @@
     "e115b76ab63ef96b": "2026-12-29T05:31:26+00:00",
     "bb7cade7d667f9f1": "2026-12-29T06:01:46+00:00",
     "97c79f82a7acc251": "2026-12-29T06:46:18+00:00",
-    "80baaf167fbc72a0": "2026-12-29T06:46:18+00:00"
+    "80baaf167fbc72a0": "2026-12-29T06:46:18+00:00",
+    "24425fb38db971c1": "2026-12-29T06:55:52+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -367,7 +368,8 @@
     "580102c380a3effd": "2026-12-29T04:25:55+00:00",
     "c8193fa8d9c4dcb5": "2026-12-29T04:41:11+00:00",
     "e115b76ab63ef96b": "2026-12-29T05:31:26+00:00",
-    "80baaf167fbc72a0": "2026-12-29T06:46:18+00:00"
+    "80baaf167fbc72a0": "2026-12-29T06:46:18+00:00",
+    "24425fb38db971c1": "2026-12-29T06:55:52+00:00"
   },
   "translations": {
     "Stock Market Today, Dec. 28: Markets Weigh Cuba Strike and Trump’s Chip Bill Reversal as Final Trading Week Begins": "Giełda dzisiaj, 28 grudnia: Rynki grożą strajkiem Kuby i cofnięciem ustawy o chipach Trumpa wraz z rozpoczęciem ostatniego tygodnia handlowego",
@@ -460,7 +462,8 @@
     "Kingdom Holding: disposed shares in Citigroup, Meta Platforms, Uber, Lyft, JD.com, Alibaba, Baidu, Tencent, Didi, Rio Tinto, BHP, Telefonica": "Kingdom Holding: zbycie udziałów w Citigroup, Meta Platforms, Uberze, Lyfcie, JD.com, Alibabie, Baidu, Tencencie, Didi, Rio Tinto, BHP, Telefonice",
     "Russia S&P Global December manufacturing PMI at 51.9 Versus 48.9 in November": "Rosyjski grudniowy PMI dla sektora produkcji według S&P Global wyniósł 51,9 wobec 48,9 w listopadzie",
     "NVIDIA (NVDA): Underweight Stance Detracts as AI Infrastructure Demand Fuels Share Rally": "NVIDIA (NVDA): Postawa niedowagi szkodzi, ponieważ popyt na infrastrukturę AI napędza wzrost akcji",
-    "China's foreign minister: we continue advancing peace talks and political resolution of hotspot issues": "Minister spraw zagranicznych Chin: kontynuujemy rozmowy pokojowe i polityczne rozwiązywanie problemów związanych z hotspotami"
+    "China's foreign minister: we continue advancing peace talks and political resolution of hotspot issues": "Minister spraw zagranicznych Chin: kontynuujemy rozmowy pokojowe i polityczne rozwiązywanie problemów związanych z hotspotami",
+    "Oil Futures, ETFs Rise As Zohran Mamdani Joins Kamala Harris, Gavin Newsom to Slam Trump's Attack on Cuba": "Rośnie cena kontraktów terminowych na ropę naftową i funduszy ETF, gdy Zohran Mamdani dołącza do Kamali Harris i Gavina Newsoma, aby odeprzeć atak Trumpa na Kubę"
   },
   "notified_events": [
     {

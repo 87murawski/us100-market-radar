@@ -1,10 +1,25 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T07:46:18+01:00",
-  "updated_label": "Historia zaktualizowana: 29.12.2026 07:46 (czas PL)",
+  "updated_at": "2026-12-29T07:55:52+01:00",
+  "updated_label": "Historia zaktualizowana: 29.12.2026 07:55 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2026-12-29T06:46:18+00:00",
   "items": [
+    {
+      "id": "24425fb38db971c1",
+      "title_pl": "Rośnie cena kontraktów terminowych na ropę naftową i funduszy ETF, gdy Zohran Mamdani dołącza do Kamali Harris i Gavina Newsoma, aby odeprzeć atak Trumpa na Kubę",
+      "title_original": "Oil Futures, ETFs Rise As Zohran Mamdani Joins Kamala Harris, Gavin Newsom to Slam Trump's Attack on Cuba",
+      "summary_pl": "Istotna wiadomość rynkowa (Google News Geopolitics / Benzinga) – warto obserwować reakcję US100.",
+      "category": "WAŻNE",
+      "impact": 4,
+      "direction": "WZROSTOWY",
+      "sentiment_pl": "KORZYSTNA",
+      "published_at": "2026-12-29T07:47+01:00",
+      "datetime_pl": "29.12.2026 07:47",
+      "source": "Google News Geopolitics / Benzinga",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxON2FwcTlxaWdhS21zMElsbjNWUXM5UjM5UnEzdXJOVTFSMzRjMFlPMjdEN1ViSjhmaUxTY0FQblU3dWp6a2ZiajJlMm1EdE16VnRSYVBKeWZTUW5OaW1ZVkVoTXpzQ2tyeDFLU20xN0pqUVNiQkhHQ0RTU1ZQNGg1SDR3WWxkZE1JWFZ4Z05lMUt2LWJnaDBQZmNkNU9aU0o4NzduWWFBdHdpVnRFQUtlRWREVEsxM0tobk1hMldZeHR6QjlBU2hDVDB0clBnYWhsc0tvSTkwd3JEWE5xMGI5cTZpbm4xcUNGVXRTaE9iNGd5anJFSXFNUVQ0c05mZy04MHhFSnhfUDNBelc0?oc=5",
+      "ai": "fallback"
+    },
     {
       "id": "bb7cade7d667f9f1",
       "title_pl": "Rosyjski wskaźnik S&P Global PMI dla przemysłu rośnie w grudniu do 51,9 pkt",
@@ -18,21 +33,6 @@
       "datetime_pl": "29.12.2026 07:00",
       "source": "FinancialJuice",
       "url": "https://www.financialjuice.com/News/9910120/Russia-SP-Global-December-manufacturing-PMI-at-519-Versus-489-in-November.aspx?xy=rss",
-      "ai": "gemini"
-    },
-    {
-      "id": "dbc7240a4a691b55",
-      "title_pl": "Kontrakty na amerykańskie akcje przygaszone przez ataki na Kubę i limity na chipy AI",
-      "title_original": "U.S. stock futures subdued as Cuba strikes, AI chip curbs weigh",
-      "summary_pl": "Rynek pozostaje pod presją obaw geopolitycznych i restrykcji technologicznych.",
-      "category": "WAŻNE",
-      "impact": 4,
-      "direction": "SPADKOWY",
-      "sentiment_pl": "NIEKORZYSTNA",
-      "published_at": "2026-12-29T06:54+01:00",
-      "datetime_pl": "29.12.2026 06:54",
-      "source": "Investing.com Stocks",
-      "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-subdued-as-cuba-strikes-ai-chip-curbs-weigh-5105580",
       "ai": "gemini"
     },
     {
@@ -1258,10 +1258,25 @@
     {
       "date": "2026-12-29",
       "date_pl": "wtorek, 29.12.2026",
-      "headline_pl": "Ataki na Kubę i ograniczenia chipów AI ciążą na kontraktach, podczas gdy akcje CXMT rosną",
-      "headline_source": "gemini",
-      "items_sig": "449e0d661fc4",
+      "headline_pl": "Akcje spółek wydobywających metale ziem rzadkich zyskują po eskalacji wojny handlowej",
+      "headline_source": "fallback",
+      "items_sig": "9fafb6fe05e3",
       "items": [
+        {
+          "id": "24425fb38db971c1",
+          "title_pl": "Rośnie cena kontraktów terminowych na ropę naftową i funduszy ETF, gdy Zohran Mamdani dołącza do Kamali Harris i Gavina Newsoma, aby odeprzeć atak Trumpa na Kubę",
+          "title_original": "Oil Futures, ETFs Rise As Zohran Mamdani Joins Kamala Harris, Gavin Newsom to Slam Trump's Attack on Cuba",
+          "summary_pl": "Istotna wiadomość rynkowa (Google News Geopolitics / Benzinga) – warto obserwować reakcję US100.",
+          "category": "WAŻNE",
+          "impact": 4,
+          "direction": "WZROSTOWY",
+          "sentiment_pl": "KORZYSTNA",
+          "published_at": "2026-12-29T07:47+01:00",
+          "datetime_pl": "29.12.2026 07:47",
+          "source": "Google News Geopolitics / Benzinga",
+          "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxON2FwcTlxaWdhS21zMElsbjNWUXM5UjM5UnEzdXJOVTFSMzRjMFlPMjdEN1ViSjhmaUxTY0FQblU3dWp6a2ZiajJlMm1EdE16VnRSYVBKeWZTUW5OaW1ZVkVoTXpzQ2tyeDFLU20xN0pqUVNiQkhHQ0RTU1ZQNGg1SDR3WWxkZE1JWFZ4Z05lMUt2LWJnaDBQZmNkNU9aU0o4NzduWWFBdHdpVnRFQUtlRWREVEsxM0tobk1hMldZeHR6QjlBU2hDVDB0clBnYWhsc0tvSTkwd3JEWE5xMGI5cTZpbm4xcUNGVXRTaE9iNGd5anJFSXFNUVQ0c05mZy04MHhFSnhfUDNBelc0?oc=5",
+          "ai": "fallback"
+        },
         {
           "id": "bb7cade7d667f9f1",
           "title_pl": "Rosyjski wskaźnik S&P Global PMI dla przemysłu rośnie w grudniu do 51,9 pkt",
@@ -1275,21 +1290,6 @@
           "datetime_pl": "29.12.2026 07:00",
           "source": "FinancialJuice",
           "url": "https://www.financialjuice.com/News/9910120/Russia-SP-Global-December-manufacturing-PMI-at-519-Versus-489-in-November.aspx?xy=rss",
-          "ai": "gemini"
-        },
-        {
-          "id": "dbc7240a4a691b55",
-          "title_pl": "Kontrakty na amerykańskie akcje przygaszone przez ataki na Kubę i limity na chipy AI",
-          "title_original": "U.S. stock futures subdued as Cuba strikes, AI chip curbs weigh",
-          "summary_pl": "Rynek pozostaje pod presją obaw geopolitycznych i restrykcji technologicznych.",
-          "category": "WAŻNE",
-          "impact": 4,
-          "direction": "SPADKOWY",
-          "sentiment_pl": "NIEKORZYSTNA",
-          "published_at": "2026-12-29T06:54+01:00",
-          "datetime_pl": "29.12.2026 06:54",
-          "source": "Investing.com Stocks",
-          "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-subdued-as-cuba-strikes-ai-chip-curbs-weigh-5105580",
           "ai": "gemini"
         },
         {
