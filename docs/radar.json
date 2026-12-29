@@ -1,22 +1,22 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T07:31:19+01:00",
-  "updated_time_pl": "07:31",
-  "updated_label": "Aktualizacja: 07:31 (czas PL)",
+  "updated_at": "2026-12-29T07:35:53+01:00",
+  "updated_time_pl": "07:35",
+  "updated_label": "Aktualizacja: 07:35 (czas PL)",
   "market": {
     "symbol": "NQ=F",
     "label": "US100 (NQ=F · opóźnienie ok. 10 min · nie XTB)",
-    "price": 28239.5,
-    "price_pl": "28 239,5",
+    "price": 28240.75,
+    "price_pl": "28 240,8",
     "prev_close": 28184.75,
-    "change_pct": 0.194,
-    "change_pl": "+0,19% · vs poprzednie rozliczenie NQ=F",
+    "change_pct": 0.199,
+    "change_pl": "+0,20% · vs poprzednie rozliczenie NQ=F",
     "market_open": true,
     "data_stale": false,
     "status": "OTWARTY",
-    "last_trade_pl": "29.12.2026 07:21",
-    "last_trade_ts": 1798525275,
-    "day_high": 28258.5,
+    "last_trade_pl": "29.12.2026 07:25",
+    "last_trade_ts": 1798525550,
+    "day_high": 28257.75,
     "day_low": 28130.25,
     "data_ok": true,
     "note": "Cena kontraktu futures NQ=F z Yahoo Finance jest opóźniona o ok. 10 min i może różnić się od XTB. Tendencja i strzałka 'teraz' są liczone z NQ=F. Zmiana vs poprzednie rozliczenie NQ=F: 28 184,75.",
@@ -27,25 +27,25 @@
   "trend": {
     "status": "WZROSTOWY",
     "basis": "Trend: NQ=F (opóźnienie ok. 10 min) · 15m",
-    "detail": "EMA20 > EMA50 · RSI 58",
-    "ema5": 28227.14,
-    "ema20": 28213.41,
-    "ema50": 28177.39,
-    "rsi14": 58.2,
-    "atr14": 31.28,
-    "ema_gap_atr": 1.152,
-    "ema20_slope_1h": 5.59,
-    "close_15m": 28239.5,
-    "strength": 87,
+    "detail": "EMA20 > EMA50 · RSI 59",
+    "ema5": 28229.02,
+    "ema20": 28211.96,
+    "ema50": 28171.39,
+    "rsi14": 59.4,
+    "atr14": 34.09,
+    "ema_gap_atr": 1.19,
+    "ema20_slope_1h": 6.48,
+    "close_15m": 28240.75,
+    "strength": 89,
     "interval": "15m",
     "source": "NQ=F",
     "move_now": {
       "status": "WZROSTOWY",
       "label": "teraz",
       "basis": "1m · ostatnie 25 min",
-      "bar_ts": 1798525275,
-      "range_high": 28243.0,
-      "range_low": 28209.5
+      "bar_ts": 1798525550,
+      "range_high": 28249.0,
+      "range_low": 28214.5
     }
   },
   "news": [
@@ -161,8 +161,8 @@
       "title_original": "Trump Wants Lower Interest Rates. Wall Street Is Debating How High They’ll Go.",
       "published_at": "2026-12-28T22:21+01:00",
       "time_pl": "28.12 22:21",
-      "title_pl": "Trump chce niższych stóp procentowych, podczas gdy Wall Street debatuje nad ich poziomem",
-      "summary_pl": "Polityczna presja na Fed kontrastuje z obawami o uporczywą inflację.",
+      "title_pl": "Trump chce niższych stóp procentowych, podczas gdy Wall Street debatuje o ich poziomie",
+      "summary_pl": "Kwestie polityki monetarnej wpływają na oczekiwania inwestorów co do kosztów kapitału.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -185,21 +185,6 @@
       "sentiment_pl": "NEUTRALNA"
     },
     {
-      "id": "bb7cade7d667f9f1",
-      "source": "FinancialJuice",
-      "url": "https://www.financialjuice.com/News/9910120/Russia-SP-Global-December-manufacturing-PMI-at-519-Versus-489-in-November.aspx?xy=rss",
-      "title_original": "Russia S&P Global December manufacturing PMI at 51.9 Versus 48.9 in November",
-      "published_at": "2026-12-29T07:00+01:00",
-      "time_pl": "07:00",
-      "title_pl": "Rosyjski wskaźnik PMI dla przemysłu S&P Global w grudniu wzrosł do 51.9",
-      "summary_pl": "Lokalny odczyt makroekonomiczny z Rosji ma marginalne znaczenie dla amerykańskiego indeksu Nasdaq 100.",
-      "category": "MAKRO",
-      "impact": 3,
-      "direction": "NEUTRALNY",
-      "ai": "gemini",
-      "sentiment_pl": "NEUTRALNA"
-    },
-    {
       "id": "37f238256503655c",
       "source": "FinancialJuice",
       "url": "https://www.financialjuice.com/News/9909788/US-Central-Command-destroyed-iranian-sea-drone-suspected-of-planting-mines-in-Strait-of-Hormuz.aspx?xy=rss",
@@ -215,14 +200,29 @@
       "sentiment_pl": "NEUTRALNA"
     },
     {
+      "id": "bb7cade7d667f9f1",
+      "source": "FinancialJuice",
+      "url": "https://www.financialjuice.com/News/9910120/Russia-SP-Global-December-manufacturing-PMI-at-519-Versus-489-in-November.aspx?xy=rss",
+      "title_original": "Russia S&P Global December manufacturing PMI at 51.9 Versus 48.9 in November",
+      "published_at": "2026-12-29T07:00+01:00",
+      "time_pl": "07:00",
+      "title_pl": "Rosyjski wskaźnik S&P Global PMI dla przemysłu rośnie w grudniu do 51,9 pkt",
+      "summary_pl": "Dane o charakterze regionalnym, marginalne dla amerykańskiego indeksu giełdowego.",
+      "category": "MAKRO",
+      "impact": 3,
+      "direction": "NEUTRALNY",
+      "ai": "gemini",
+      "sentiment_pl": "NEUTRALNA"
+    },
+    {
       "id": "59ba34098f2c66d7",
       "source": "FinancialJuice",
       "url": "https://www.financialjuice.com/News/9910075/Kingdom-Holding-disposed-shares-in-Citigroup-Meta-Platforms-Uber-Lyft-JDcom-Alibaba-Baidu-Tencent-Didi-Rio-Tinto-BHP-Telefonica.aspx?xy=rss",
       "title_original": "Kingdom Holding: disposed shares in Citigroup, Meta Platforms, Uber, Lyft, JD.com, Alibaba, Baidu, Tencent, Didi, Rio Tinto, BHP, Telefonica",
       "published_at": "2026-12-29T06:01+01:00",
       "time_pl": "06:01",
-      "title_pl": "Kingdom Holding wyprzedaje udziały w Meta Platforms, Alibaba i innych",
-      "summary_pl": "Duża redukcja pozycji w spółkach technologicznych przez fundusz.",
+      "title_pl": "Kingdom Holding wyprzedaje udziały w Meta, Alibabie i innych spółkach",
+      "summary_pl": "Duże przetasowania w portfelach funduszy mogą wywołać lokalną presję na Meta.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -354,7 +354,7 @@
     }
   ],
   "analysis": {
-    "text_pl": "Indeks Nasdaq 100 utrzymuje krótkoterminową tendencję wzrostową na wykresie 15-minutowym, gdzie EMA20 przebiega powyżej EMA50 przy wskaźniku RSI na poziomie 58. Sentyment rynkowy pozostaje jednak pod presją ostatnich doniesień o amerykańskim ataku na Kubę oraz nowych restrykcjach handlowych i chipowych wobec Chin.",
+    "text_pl": "Wskaźnik ^NDX utrzymuje krótkoterminową tendencję wzrostową na interwale 15m (EMA20 > EMA50, RSI 59), choć nastroje studzą nagłe wydarzenia. Rynek pod presją ostatnich doniesień o amerykańskim ataku na Kubę oraz nowych obostrzeń wokół eksportu chipów do Chin.",
     "source": "gemini"
   },
   "meta": {
@@ -384,9 +384,9 @@
     "push_sent": [],
     "generator": "us100-market-radar backend",
     "ai_state": {
-      "last_attempt_at": "2026-12-29T06:31:19+00:00",
+      "last_attempt_at": "2026-12-29T06:35:53+00:00",
       "last_ok": true,
-      "last_success_at": "2026-12-29T06:31:19+00:00"
+      "last_success_at": "2026-12-29T06:35:53+00:00"
     }
   }
 }
