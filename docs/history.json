@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T09:41:08+01:00",
-  "updated_label": "Historia zaktualizowana: 29.12.2026 09:41 (czas PL)",
+  "updated_at": "2026-12-29T09:42:31+01:00",
+  "updated_label": "Historia zaktualizowana: 29.12.2026 09:42 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2026-12-29T08:41:08+00:00",
   "items": [
@@ -27,8 +27,8 @@
       "summary_pl": "Wyższe prawdopodobieństwo zacieśnienia polityki monetarnej negatywnie wpływa na wyceny technologiczne.",
       "category": "MAKRO",
       "impact": 3,
-      "direction": "WZROSTOWY",
-      "sentiment_pl": "KORZYSTNA",
+      "direction": "SPADKOWY",
+      "sentiment_pl": "NIEKORZYSTNA",
       "published_at": "2026-12-29T08:02+01:00",
       "datetime_pl": "29.12.2026 08:02",
       "source": "Google News Fed / Anadolu Ajansı",
@@ -36,38 +36,8 @@
       "ai": "gemini"
     },
     {
-      "id": "bb7cade7d667f9f1",
-      "title_pl": "Rosyjski indeks PMI dla przemysłu S&P Global w grudniu wzrasta do 51.9 pkt",
-      "title_original": "Russia S&P Global December manufacturing PMI at 51.9 Versus 48.9 in November",
-      "summary_pl": "Dane makro z Rosji mają marginalne znaczenie dla amerykańskiego indeksu giełdowego.",
-      "category": "MAKRO",
-      "impact": 3,
-      "direction": "NEUTRALNY",
-      "sentiment_pl": "NEUTRALNA",
-      "published_at": "2026-12-29T07:00+01:00",
-      "datetime_pl": "29.12.2026 07:00",
-      "source": "FinancialJuice",
-      "url": "https://www.financialjuice.com/News/9910120/Russia-SP-Global-December-manufacturing-PMI-at-519-Versus-489-in-November.aspx?xy=rss",
-      "ai": "gemini"
-    },
-    {
-      "id": "59ba34098f2c66d7",
-      "title_pl": "Kingdom Holding wyprzedaje udziały w Meta, Alibaba i innych gigantach",
-      "title_original": "Kingdom Holding: disposed shares in Citigroup, Meta Platforms, Uber, Lyft, JD.com, Alibaba, Baidu, Tencent, Didi, Rio Tinto, BHP, Telefonica",
-      "summary_pl": "Duża redukcja pozycji w spółkach technologicznych przez fundusz może zwiększyć presję podażową.",
-      "category": "RYNEK",
-      "impact": 3,
-      "direction": "NEUTRALNY",
-      "sentiment_pl": "NEUTRALNA",
-      "published_at": "2026-12-29T06:01+01:00",
-      "datetime_pl": "29.12.2026 06:01",
-      "source": "FinancialJuice",
-      "url": "https://www.financialjuice.com/News/9910075/Kingdom-Holding-disposed-shares-in-Citigroup-Meta-Platforms-Uber-Lyft-JDcom-Alibaba-Baidu-Tencent-Didi-Rio-Tinto-BHP-Telefonica.aspx?xy=rss",
-      "ai": "gemini"
-    },
-    {
       "id": "e115b76ab63ef96b",
-      "title_pl": "Akcje CXMT rosną po usunięciu firmy z chińskiej czarnej listy wojskowej",
+      "title_pl": "Akcje CXMT rosną po usunięciu firmy z amerykańskiej listy chińskich firm powiązanych z wojskiem",
       "title_original": "CXMT shares rise after U.S. removes it from Chinese military blacklist",
       "summary_pl": "Pozytywna zmiana statusu azjatyckiego producenta pamięci DRAM wpływa na układ sił w branży.",
       "category": "WAŻNE",
@@ -78,21 +48,6 @@
       "datetime_pl": "29.12.2026 05:34",
       "source": "Investing.com Stocks",
       "url": "https://www.investing.com/news/stock-market-news/cxmt-shares-climb-after-us-removes-it-from-chinese-military-blacklist-5105739",
-      "ai": "gemini"
-    },
-    {
-      "id": "6aa9ee4e931412a7",
-      "title_pl": "Jak zachowały się Nvidia, Broadcom i AMD w obliczu spadku kontraktów terminowych",
-      "title_original": "US markets today: How Nvidia, Broadcom, AMD and other AI stocks performed amid fall in Wall Street futures? Explained",
-      "summary_pl": "Sektor sztucznej inteligencji znajduje się pod presją spadkową z powodu globalnego pogorszenia nastrojów.",
-      "category": "RYNEK",
-      "impact": 3,
-      "direction": "SPADKOWY",
-      "sentiment_pl": "NIEKORZYSTNA",
-      "published_at": "2026-12-29T04:09+01:00",
-      "datetime_pl": "29.12.2026 04:09",
-      "source": "Google News Big Tech / Livemint",
-      "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQR2pLb2U2Xy00QnduS2J0VGN0cEN3dFM5dEtPZk52UEl3UWxmVXZmRF80QzU3TGtoYmM1SXFPcVdkVWRPYXJUM1NSbWthTTVZX1RwSXpvSFZ1VW9DWXBmSFQxY2JGUXE4MEg2aFhBTlZiZ1VIVjgwaFpqYjFWWl9FVnN0XzVGUzFETFMtVk01VlJQUTFzN2NldkdLUGVXSXNDZENhTDJ4d2hacHBZeThDT05XbFB1MERsSVRWTjEtQ0dwazctSlpzNGlJRXEwYXY0ZmpKREtEb2xzemlUZVFsTWlOTWY4R2MyMGJuMENYTFR1cjFNSVpKM1lVSlBteWNkYnZkVmNaMVJuMTM1ZFdmdtIBlgJBVV95cUxORjdSTGJ2b3Y3V3AzWTFtSnNKYS01ZE5jZkF5NnI2ZFRhOTdGM3VCOENoejNpMGZNcTZGSU9OckVLSGgzOTdfUmFaemlpUnkyZVp0MHlKZEtybm9SeHkwajlmcnE5aHVWSTFRRWJVLXZFcU9uRnFjbDRYbTktQjNzVUV5Xy12QnFSOUFfc1d6Um9FcnRjMG1aUGtVUFQ5RFhSZEhqa2U5bEd5Zmlpd0VXNy02Q0dqNG51Zk94R2NmS1JBWUplb042RDlxTF81bmNCQ01BbnJ4V3ZIMHpqMUlwTnM5MEZETnktMGRHSW5MWlBNeFlUaDRTRDBTTldqRGt2MldMbXZHQzE4elU2aVhWVzBmanhBdw?oc=5",
       "ai": "gemini"
     },
     {
@@ -108,21 +63,6 @@
       "datetime_pl": "29.12.2026 03:31",
       "source": "Google News Geopolitics / Livemint",
       "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQTTlQNHhKeU56MEhsU3BYSjdJeGRHM0NndWFHT2FzOVNYYmdsWnJiSEdDZk5MMEh2QkxmZnpNY0gzRHlYYldkRjQ2dWc0ZDBubFdkUkR2UDg5cy1ST0pvWmZ5bXA0NkZlSU5odmpiLUxsOXhqdkNUTTloM3RwLUVIUGFQczBNbmhzM3BtUG9VWTdlV1YxczJ3SUtNM3dFM2lsbUdOYU01emtxelFuMG1TNzU4bzNNN2VPMFpoOFJSVkMyczJsNDJBSjllamN2NFFfdnVjSm5uWHdYTGFwcE9hM0ZKMzVIcTFFNG1CblpkZV9Pd0FxOTg4aHcyNDRvenlEWWg0ZUpvbFMxLW56Q28tbHZCaXXSAZoCQVVfeXFMTUpJZmxzdXU3SmFlRUFqT09yOFVORTBnclVaNEEtM0lvNlZYNEVHVGt4TWZJYk1JWFczR05IcU1HTF9IXzZzS1gxejdldURPM1hYRURFMTBxYWdQREVWSWNYdDVnU041WVpYU084TUZCeDBWMlcyRGg0X0hWcDBSenlEaV8xTEJvcHJwZGg4d2hjSWpVOEc3dVVkaEZPSExFcGNHNzJ4Z1AyNm5GMUd1Mk1ueDRSLTJkZFVBQzZuV1JyUGFvbmxpMlUwb2E3SkM5ZTdoV2x3aDR2WVM0V2cwTURFS3ZJSnJERUx2azBGT3g0Uzh1MHBFUll0S0hJaUtwYVhrZXd3SzRoVWozS2c2NXpPZXhLUjBrb0RB?oc=5",
-      "ai": "gemini"
-    },
-    {
-      "id": "2d3b44f44206e164",
-      "title_pl": "Pentagon usuwa chińskiego dostawcę pamięci DRAM z czarnej listy, co może pomóc Apple",
-      "title_original": "Pressure For Micron And SK Hynix, But A Boon For Apple? Pentagon Removes China’s Biggest DRAM Supplier From Military Blacklist",
-      "summary_pl": "Potencjalne ułatwienia w dostawach komponentów dla giganta z Cupertino.",
-      "category": "RYNEK",
-      "impact": 3,
-      "direction": "NEUTRALNY",
-      "sentiment_pl": "NEUTRALNA",
-      "published_at": "2026-12-29T03:21+01:00",
-      "datetime_pl": "29.12.2026 03:21",
-      "source": "Yahoo Finance AAPL",
-      "url": "https://stocktwits.com/news-articles/markets/equity/pressure-for-micron-and-sk-hynix-but-a-boon-for-apple-pentagon-removes-china-s-biggest-dram-supplier-from-military-blacklist/cNdwXGDRaaF?.tsrc=rss",
       "ai": "gemini"
     },
     {
@@ -924,18 +864,18 @@
     },
     {
       "id": "37983f9be9fce60e",
-      "title_pl": "Preferowany przez Fed wskaźnik inflacji wzrosł o 3,8% r/r, przekraczając cel",
+      "title_pl": "Preferowany przez Fed wskaźnik inflacji wzrosł o 3,8% w ostatnim miesiącu, przekraczając cel",
       "title_original": "Fed’s favored inflation measure shows prices climbed 3.8% last month, above central bank’s target",
       "summary_pl": "Podwyższona inflacja oddala perspektywy obniżek stóp procentowych.",
       "category": "MAKRO",
       "impact": 3,
-      "direction": "WZROSTOWY",
+      "direction": "SPADKOWY",
       "published_at": "2026-12-26T06:00+01:00",
       "datetime_pl": "26.12.2026 06:00",
       "source": "Google News Fed / Griffin Daily News",
       "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQR2ZXVi12TFdDTjdnd1lKd1M2Y0t5MWhPeU5ZcmxOOTZLdWl1QzlBZmpMVFpUcWwxTWlaelFGN2tkQlVueUVSMlo4ZlZYdFo2RDJhTl8yMkNDRnRtMVVWcTdic2xMZXV0VnNScFhxVEVlcjRHMjZ1eWtIcUsxU1dHcWxlT2FpZlpSRFNWLXRTS3c2dFV3RTdaNVJRcngyZWJDS09GaUlobEFRUENxQkg3d2IwZm9GdERvVU5KSlJDa3hlNlVmTjV0bjk2bHliVDJlWHVKSFdRenNLaHQ3VmlfNW82RlFqbVJ2Ym9ITVgyajh0LUtRWDFpLTk1NzhLWjBoY3pSag?oc=5",
       "ai": "gemini",
-      "sentiment_pl": "KORZYSTNA"
+      "sentiment_pl": "NIEKORZYSTNA"
     },
     {
       "id": "a15d4b92beeb1bbb",
@@ -1273,9 +1213,9 @@
     {
       "date": "2026-12-29",
       "date_pl": "wtorek, 29.12.2026",
-      "headline_pl": "Nasdaq spada w cieniu restrykcji wobec Chin, a rosnące obawy inflacyjne podbijają szanse na podwyżkę stóp przez Fed",
-      "headline_source": "gemini",
-      "items_sig": "4698567f9a1d",
+      "headline_pl": "Nasdaq spada w cieniu restrykcji wobec Chin i ataku na Kubę; Akcje spółek surowcowych rosną po zaostrzeniu wojny handlowej US-Chiny",
+      "headline_source": "fallback",
+      "items_sig": "d8431fbf6bd0",
       "items": [
         {
           "id": "8fd4d5dcae7c4ea3",
@@ -1299,8 +1239,8 @@
           "summary_pl": "Wyższe prawdopodobieństwo zacieśnienia polityki monetarnej negatywnie wpływa na wyceny technologiczne.",
           "category": "MAKRO",
           "impact": 3,
-          "direction": "WZROSTOWY",
-          "sentiment_pl": "KORZYSTNA",
+          "direction": "SPADKOWY",
+          "sentiment_pl": "NIEKORZYSTNA",
           "published_at": "2026-12-29T08:02+01:00",
           "datetime_pl": "29.12.2026 08:02",
           "source": "Google News Fed / Anadolu Ajansı",
@@ -1308,38 +1248,8 @@
           "ai": "gemini"
         },
         {
-          "id": "bb7cade7d667f9f1",
-          "title_pl": "Rosyjski indeks PMI dla przemysłu S&P Global w grudniu wzrasta do 51.9 pkt",
-          "title_original": "Russia S&P Global December manufacturing PMI at 51.9 Versus 48.9 in November",
-          "summary_pl": "Dane makro z Rosji mają marginalne znaczenie dla amerykańskiego indeksu giełdowego.",
-          "category": "MAKRO",
-          "impact": 3,
-          "direction": "NEUTRALNY",
-          "sentiment_pl": "NEUTRALNA",
-          "published_at": "2026-12-29T07:00+01:00",
-          "datetime_pl": "29.12.2026 07:00",
-          "source": "FinancialJuice",
-          "url": "https://www.financialjuice.com/News/9910120/Russia-SP-Global-December-manufacturing-PMI-at-519-Versus-489-in-November.aspx?xy=rss",
-          "ai": "gemini"
-        },
-        {
-          "id": "59ba34098f2c66d7",
-          "title_pl": "Kingdom Holding wyprzedaje udziały w Meta, Alibaba i innych gigantach",
-          "title_original": "Kingdom Holding: disposed shares in Citigroup, Meta Platforms, Uber, Lyft, JD.com, Alibaba, Baidu, Tencent, Didi, Rio Tinto, BHP, Telefonica",
-          "summary_pl": "Duża redukcja pozycji w spółkach technologicznych przez fundusz może zwiększyć presję podażową.",
-          "category": "RYNEK",
-          "impact": 3,
-          "direction": "NEUTRALNY",
-          "sentiment_pl": "NEUTRALNA",
-          "published_at": "2026-12-29T06:01+01:00",
-          "datetime_pl": "29.12.2026 06:01",
-          "source": "FinancialJuice",
-          "url": "https://www.financialjuice.com/News/9910075/Kingdom-Holding-disposed-shares-in-Citigroup-Meta-Platforms-Uber-Lyft-JDcom-Alibaba-Baidu-Tencent-Didi-Rio-Tinto-BHP-Telefonica.aspx?xy=rss",
-          "ai": "gemini"
-        },
-        {
           "id": "e115b76ab63ef96b",
-          "title_pl": "Akcje CXMT rosną po usunięciu firmy z chińskiej czarnej listy wojskowej",
+          "title_pl": "Akcje CXMT rosną po usunięciu firmy z amerykańskiej listy chińskich firm powiązanych z wojskiem",
           "title_original": "CXMT shares rise after U.S. removes it from Chinese military blacklist",
           "summary_pl": "Pozytywna zmiana statusu azjatyckiego producenta pamięci DRAM wpływa na układ sił w branży.",
           "category": "WAŻNE",
@@ -1350,21 +1260,6 @@
           "datetime_pl": "29.12.2026 05:34",
           "source": "Investing.com Stocks",
           "url": "https://www.investing.com/news/stock-market-news/cxmt-shares-climb-after-us-removes-it-from-chinese-military-blacklist-5105739",
-          "ai": "gemini"
-        },
-        {
-          "id": "6aa9ee4e931412a7",
-          "title_pl": "Jak zachowały się Nvidia, Broadcom i AMD w obliczu spadku kontraktów terminowych",
-          "title_original": "US markets today: How Nvidia, Broadcom, AMD and other AI stocks performed amid fall in Wall Street futures? Explained",
-          "summary_pl": "Sektor sztucznej inteligencji znajduje się pod presją spadkową z powodu globalnego pogorszenia nastrojów.",
-          "category": "RYNEK",
-          "impact": 3,
-          "direction": "SPADKOWY",
-          "sentiment_pl": "NIEKORZYSTNA",
-          "published_at": "2026-12-29T04:09+01:00",
-          "datetime_pl": "29.12.2026 04:09",
-          "source": "Google News Big Tech / Livemint",
-          "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQR2pLb2U2Xy00QnduS2J0VGN0cEN3dFM5dEtPZk52UEl3UWxmVXZmRF80QzU3TGtoYmM1SXFPcVdkVWRPYXJUM1NSbWthTTVZX1RwSXpvSFZ1VW9DWXBmSFQxY2JGUXE4MEg2aFhBTlZiZ1VIVjgwaFpqYjFWWl9FVnN0XzVGUzFETFMtVk01VlJQUTFzN2NldkdLUGVXSXNDZENhTDJ4d2hacHBZeThDT05XbFB1MERsSVRWTjEtQ0dwazctSlpzNGlJRXEwYXY0ZmpKREtEb2xzemlUZVFsTWlOTWY4R2MyMGJuMENYTFR1cjFNSVpKM1lVSlBteWNkYnZkVmNaMVJuMTM1ZFdmdtIBlgJBVV95cUxORjdSTGJ2b3Y3V3AzWTFtSnNKYS01ZE5jZkF5NnI2ZFRhOTdGM3VCOENoejNpMGZNcTZGSU9OckVLSGgzOTdfUmFaemlpUnkyZVp0MHlKZEtybm9SeHkwajlmcnE5aHVWSTFRRWJVLXZFcU9uRnFjbDRYbTktQjNzVUV5Xy12QnFSOUFfc1d6Um9FcnRjMG1aUGtVUFQ5RFhSZEhqa2U5bEd5Zmlpd0VXNy02Q0dqNG51Zk94R2NmS1JBWUplb042RDlxTF81bmNCQ01BbnJ4V3ZIMHpqMUlwTnM5MEZETnktMGRHSW5MWlBNeFlUaDRTRDBTTldqRGt2MldMbXZHQzE4elU2aVhWVzBmanhBdw?oc=5",
           "ai": "gemini"
         },
         {
@@ -1380,21 +1275,6 @@
           "datetime_pl": "29.12.2026 03:31",
           "source": "Google News Geopolitics / Livemint",
           "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQTTlQNHhKeU56MEhsU3BYSjdJeGRHM0NndWFHT2FzOVNYYmdsWnJiSEdDZk5MMEh2QkxmZnpNY0gzRHlYYldkRjQ2dWc0ZDBubFdkUkR2UDg5cy1ST0pvWmZ5bXA0NkZlSU5odmpiLUxsOXhqdkNUTTloM3RwLUVIUGFQczBNbmhzM3BtUG9VWTdlV1YxczJ3SUtNM3dFM2lsbUdOYU01emtxelFuMG1TNzU4bzNNN2VPMFpoOFJSVkMyczJsNDJBSjllamN2NFFfdnVjSm5uWHdYTGFwcE9hM0ZKMzVIcTFFNG1CblpkZV9Pd0FxOTg4aHcyNDRvenlEWWg0ZUpvbFMxLW56Q28tbHZCaXXSAZoCQVVfeXFMTUpJZmxzdXU3SmFlRUFqT09yOFVORTBnclVaNEEtM0lvNlZYNEVHVGt4TWZJYk1JWFczR05IcU1HTF9IXzZzS1gxejdldURPM1hYRURFMTBxYWdQREVWSWNYdDVnU041WVpYU084TUZCeDBWMlcyRGg0X0hWcDBSenlEaV8xTEJvcHJwZGg4d2hjSWpVOEc3dVVkaEZPSExFcGNHNzJ4Z1AyNm5GMUd1Mk1ueDRSLTJkZFVBQzZuV1JyUGFvbmxpMlUwb2E3SkM5ZTdoV2x3aDR2WVM0V2cwTURFS3ZJSnJERUx2azBGT3g0Uzh1MHBFUll0S0hJaUtwYVhrZXd3SzRoVWozS2c2NXpPZXhLUjBrb0RB?oc=5",
-          "ai": "gemini"
-        },
-        {
-          "id": "2d3b44f44206e164",
-          "title_pl": "Pentagon usuwa chińskiego dostawcę pamięci DRAM z czarnej listy, co może pomóc Apple",
-          "title_original": "Pressure For Micron And SK Hynix, But A Boon For Apple? Pentagon Removes China’s Biggest DRAM Supplier From Military Blacklist",
-          "summary_pl": "Potencjalne ułatwienia w dostawach komponentów dla giganta z Cupertino.",
-          "category": "RYNEK",
-          "impact": 3,
-          "direction": "NEUTRALNY",
-          "sentiment_pl": "NEUTRALNA",
-          "published_at": "2026-12-29T03:21+01:00",
-          "datetime_pl": "29.12.2026 03:21",
-          "source": "Yahoo Finance AAPL",
-          "url": "https://stocktwits.com/news-articles/markets/equity/pressure-for-micron-and-sk-hynix-but-a-boon-for-apple-pentagon-removes-china-s-biggest-dram-supplier-from-military-blacklist/cNdwXGDRaaF?.tsrc=rss",
           "ai": "gemini"
         },
         {
@@ -2036,9 +1916,9 @@
     {
       "date": "2026-12-26",
       "date_pl": "sobota, 26.12.2026",
-      "headline_pl": "S&P 500 i Nasdaq spadają przez niepewność wokół Nvidii oraz rosnącą inflację",
-      "headline_source": "gemini",
-      "items_sig": "192c9f3b3125",
+      "headline_pl": "Preferowany przez Fed wskaźnik inflacji wzrosł o 3,8% w ostatnim miesiącu, przekraczając cel; Chiny grożą odwetem za ograniczenia eksportu chipów",
+      "headline_source": "fallback",
+      "items_sig": "e2d787dee0df",
       "items": [
         {
           "id": "18bfd437d093a642",
@@ -2223,18 +2103,18 @@
         },
         {
           "id": "37983f9be9fce60e",
-          "title_pl": "Preferowany przez Fed wskaźnik inflacji wzrosł o 3,8% r/r, przekraczając cel",
+          "title_pl": "Preferowany przez Fed wskaźnik inflacji wzrosł o 3,8% w ostatnim miesiącu, przekraczając cel",
           "title_original": "Fed’s favored inflation measure shows prices climbed 3.8% last month, above central bank’s target",
           "summary_pl": "Podwyższona inflacja oddala perspektywy obniżek stóp procentowych.",
           "category": "MAKRO",
           "impact": 3,
-          "direction": "WZROSTOWY",
+          "direction": "SPADKOWY",
           "published_at": "2026-12-26T06:00+01:00",
           "datetime_pl": "26.12.2026 06:00",
           "source": "Google News Fed / Griffin Daily News",
           "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQR2ZXVi12TFdDTjdnd1lKd1M2Y0t5MWhPeU5ZcmxOOTZLdWl1QzlBZmpMVFpUcWwxTWlaelFGN2tkQlVueUVSMlo4ZlZYdFo2RDJhTl8yMkNDRnRtMVVWcTdic2xMZXV0VnNScFhxVEVlcjRHMjZ1eWtIcUsxU1dHcWxlT2FpZlpSRFNWLXRTS3c2dFV3RTdaNVJRcngyZWJDS09GaUlobEFRUENxQkg3d2IwZm9GdERvVU5KSlJDa3hlNlVmTjV0bjk2bHliVDJlWHVKSFdRenNLaHQ3VmlfNW82RlFqbVJ2Ym9ITVgyajh0LUtRWDFpLTk1NzhLWjBoY3pSag?oc=5",
           "ai": "gemini",
-          "sentiment_pl": "KORZYSTNA"
+          "sentiment_pl": "NIEKORZYSTNA"
         },
         {
           "id": "a15d4b92beeb1bbb",
