@@ -1,15 +1,15 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T02:35:50+01:00",
-  "updated_label": "Historia zaktualizowana: 29.12.2026 02:35 (czas PL)",
+  "updated_at": "2026-12-29T02:41:04+01:00",
+  "updated_label": "Historia zaktualizowana: 29.12.2026 02:41 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-29T01:31:25+00:00",
+  "last_headline_ai_at": "2026-12-29T01:41:04+00:00",
   "items": [
     {
       "id": "8f379868b2294460",
-      "title_pl": "Wall Street spada w cieniu nalotów na Kubę i restrykcji technologicznych",
+      "title_pl": "Wall Street: Amerykańskie akcje w dół w obliczu nalotów na Kubę i restrykcji w tech",
       "title_original": "Wall Street — US Stocks Fall Amid Cuba Airstrikes & China Tech Curbs",
-      "summary_pl": "Napięcia wokół Kuby oraz restrykcje technologiczne wobec Chin wywołują falę spadkową.",
+      "summary_pl": "Narzucenie ograniczeń technologicznych i akcja zbrojna mocno ciążą nastrojom na giełdzie.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "SPADKOWY",
@@ -1124,15 +1124,15 @@
     {
       "date": "2026-12-29",
       "date_pl": "wtorek, 29.12.2026",
-      "headline_pl": "Spadki na Wall Street w cieniu amerykańskich nalotów na Kubę i restrykcji technologicznych",
+      "headline_pl": "Spadki na Wall Street po nalotach na Kubę i nowych restrykcjach w sektorze technologicznych",
       "headline_source": "gemini",
-      "items_sig": "f46bf31e2c61",
+      "items_sig": "f9bcd2bda42f",
       "items": [
         {
           "id": "8f379868b2294460",
-          "title_pl": "Wall Street spada w cieniu nalotów na Kubę i restrykcji technologicznych",
+          "title_pl": "Wall Street: Amerykańskie akcje w dół w obliczu nalotów na Kubę i restrykcji w tech",
           "title_original": "Wall Street — US Stocks Fall Amid Cuba Airstrikes & China Tech Curbs",
-          "summary_pl": "Napięcia wokół Kuby oraz restrykcje technologiczne wobec Chin wywołują falę spadkową.",
+          "summary_pl": "Narzucenie ograniczeń technologicznych i akcja zbrojna mocno ciążą nastrojom na giełdzie.",
           "category": "WAŻNE",
           "impact": 4,
           "direction": "SPADKOWY",

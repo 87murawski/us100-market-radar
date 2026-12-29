@@ -1,21 +1,21 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T02:35:50+01:00",
-  "updated_time_pl": "02:35",
-  "updated_label": "Aktualizacja: 02:35 (czas PL)",
+  "updated_at": "2026-12-29T02:41:04+01:00",
+  "updated_time_pl": "02:41",
+  "updated_label": "Aktualizacja: 02:41 (czas PL)",
   "market": {
     "symbol": "NQ=F",
     "label": "US100 (NQ=F · opóźnienie ok. 10 min · nie XTB)",
-    "price": 28164.25,
-    "price_pl": "28 164,2",
+    "price": 28170.0,
+    "price_pl": "28 170,0",
     "prev_close": 28184.75,
-    "change_pct": -0.073,
-    "change_pl": "-0,07% · vs poprzednie rozliczenie NQ=F",
+    "change_pct": -0.052,
+    "change_pl": "-0,05% · vs poprzednie rozliczenie NQ=F",
     "market_open": true,
     "data_stale": false,
     "status": "OTWARTY",
-    "last_trade_pl": "29.12.2026 02:25",
-    "last_trade_ts": 1798507551,
+    "last_trade_pl": "29.12.2026 02:31",
+    "last_trade_ts": 1798507860,
     "day_high": 28238.5,
     "day_low": 28130.25,
     "data_ok": true,
@@ -25,25 +25,25 @@
     "delay_minutes": 10
   },
   "trend": {
-    "status": "KONSOLIDACJA",
+    "status": "WZROSTOWY",
     "basis": "Trend: NQ=F (opóźnienie ok. 10 min) · 15m",
-    "detail": "EMA20 > EMA50 · RSI 51",
-    "ema5": 28175.4,
-    "ema20": 28171.6,
-    "ema50": 28129.15,
-    "rsi14": 50.8,
-    "atr14": 40.68,
-    "ema_gap_atr": 1.044,
-    "ema20_slope_1h": 2.88,
-    "close_15m": 28164.25,
-    "strength": 77,
+    "detail": "EMA20 > EMA50 · RSI 52",
+    "ema5": 28172.43,
+    "ema20": 28171.0,
+    "ema50": 28130.55,
+    "rsi14": 51.9,
+    "atr14": 39.29,
+    "ema_gap_atr": 1.029,
+    "ema20_slope_1h": -1.68,
+    "close_15m": 28170.0,
+    "strength": 78,
     "interval": "15m",
     "source": "NQ=F",
     "move_now": {
       "status": "KONSOLIDACJA",
       "label": "teraz",
       "basis": "1m · ostatnie 25 min",
-      "bar_ts": 1798507551,
+      "bar_ts": 1798507863,
       "range_high": 28183.25,
       "range_low": 28130.25
     }
@@ -56,8 +56,8 @@
       "title_original": "Wall Street — US Stocks Fall Amid Cuba Airstrikes & China Tech Curbs",
       "published_at": "2026-12-29T01:41+01:00",
       "time_pl": "01:41",
-      "title_pl": "Wall Street: US Stocks Fall Amid Cuba Airstrikes & China Tech Curbs",
-      "summary_pl": "Napięcia wokół Kuby oraz restrykcje technologiczne wobec Chin wywołują falę spadkową.",
+      "title_pl": "Wall Street: Amerykańskie akcje w dół w obliczu nalotów na Kubę i restrykcji w tech",
+      "summary_pl": "Narzucenie ograniczeń technologicznych i akcja zbrojna mocno ciążą nastrojom na giełdzie.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "SPADKOWY",
@@ -357,7 +357,7 @@
     }
   ],
   "analysis": {
-    "text_pl": "Indeks ^NDX porusza się w konsolidacji przy wskaźnikach EMA20 powyżej EMA50 oraz RSI na poziomie 51, co wskazuje na równowagę sił w krótkim terminie. Głównymi czynnikami napędzającymi rynkową niepewność w ostatnich godzinach są niespodziewany atak USA na Kubę oraz zaostrzenie restrykcji eksportowych na chipy do Chin.",
+    "text_pl": "Wykres ^NDX w interwale 15m utrzymuje układ wzrostowy, gdzie EMA20 przebiega powyżej EMA50, a RSI wynosi 52. Niemniej jednak, rynki pozostają pod silną presją po amerykańskim ataku wojskowym na Kubę oraz nowych restrykcjach eksportowych na chipy do Chin.",
     "source": "gemini"
   },
   "meta": {
@@ -387,9 +387,9 @@
     "push_sent": [],
     "generator": "us100-market-radar backend",
     "ai_state": {
-      "last_attempt_at": "2026-12-29T01:35:50+00:00",
+      "last_attempt_at": "2026-12-29T01:41:04+00:00",
       "last_ok": true,
-      "last_success_at": "2026-12-29T01:35:50+00:00"
+      "last_success_at": "2026-12-29T01:41:04+00:00"
     }
   }
 }
