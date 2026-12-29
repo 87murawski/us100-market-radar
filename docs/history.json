@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T05:05:51+01:00",
-  "updated_label": "Historia zaktualizowana: 29.12.2026 05:05 (czas PL)",
+  "updated_at": "2026-12-29T05:11:07+01:00",
+  "updated_label": "Historia zaktualizowana: 29.12.2026 05:11 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-29T04:05:51+00:00",
+  "last_headline_ai_at": "2026-12-29T04:11:07+00:00",
   "items": [
     {
       "id": "6aa9ee4e931412a7",
@@ -22,9 +22,9 @@
     },
     {
       "id": "712bfffb8d089d38",
-      "title_pl": "Akcje spółek surowcowych rosną po eskalacji wojny handlowej USA-Chiny",
+      "title_pl": "Akcje metali ziem rzadkich w górę po eskalacji wojny handlowej USA-Chiny",
       "title_original": "US markets today: USA Rare Earth, MP Materials and other rare earth stocks jump after escalation in US-China trade war",
-      "summary_pl": "Sektor surowców krytycznych zyskuje na napięciach handlowych między mocarstwami.",
+      "summary_pl": "Napięcia na linii Waszyngton-Pekin napędzają nagły wzrost wycen surowców strategicznych.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "WZROSTOWY",
@@ -52,9 +52,9 @@
     },
     {
       "id": "30f7a86365ec2359",
-      "title_pl": "Kontrakty na Nasdaq 100 spadają o 1% po atakach na Kubę i ograniczeniach eksportu chipów",
+      "title_pl": "Kontrakty na Nasdaq 100 spadają o 1% po atakach na Kubę i ograniczeniach eksportu chipów do Chin",
       "title_original": "Nasdaq 100 Futures Slide 1% as Cuba Strikes and Looming China Chip Restrictions Rattle Tech Stocks",
-      "summary_pl": "Geopolitika i ograniczenia eksportu chipów wywołują presję spadkową na indeks.",
+      "summary_pl": "Wzrost napięć geopolitycznych i restrykcje technologiczne wywołują wyprzedaż kontraktów na US100.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "SPADKOWY",
@@ -97,9 +97,9 @@
     },
     {
       "id": "fb0e3f5b62e6cf86",
-      "title_pl": "Trump chce niższych stóp procentowych, Wall Street debatuje nad ścieżką Fed",
+      "title_pl": "Trump chce niższych stóp procentowych, podczas gdy Wall Street debatuje o ich przyszłym poziomie",
       "title_original": "Trump Wants Lower Interest Rates. Wall Street Is Debating How High They’ll Go.",
-      "summary_pl": "Dyskusja o przyszłej polityce monetarnej wpływa na długoterminowe wyceny akcji.",
+      "summary_pl": "Presja polityczna na stopy Fed generuje dyskusję o przyszłej ścieżce polityki monetarnej.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -1183,9 +1183,9 @@
     {
       "date": "2026-12-29",
       "date_pl": "wtorek, 29.12.2026",
-      "headline_pl": "Spadki na kontraktach na Nasdaq 100 po atakach na Kubę i ograniczeniach eksportu chipów",
+      "headline_pl": "Spadek kontraktów na Nasdaq 100 po atakach na Kubę i obawach o ograniczenia eksportu chipów do Chin",
       "headline_source": "gemini",
-      "items_sig": "86bae46a3877",
+      "items_sig": "0cd97d4d032d",
       "items": [
         {
           "id": "6aa9ee4e931412a7",
@@ -1204,9 +1204,9 @@
         },
         {
           "id": "712bfffb8d089d38",
-          "title_pl": "Akcje spółek surowcowych rosną po eskalacji wojny handlowej USA-Chiny",
+          "title_pl": "Akcje metali ziem rzadkich w górę po eskalacji wojny handlowej USA-Chiny",
           "title_original": "US markets today: USA Rare Earth, MP Materials and other rare earth stocks jump after escalation in US-China trade war",
-          "summary_pl": "Sektor surowców krytycznych zyskuje na napięciach handlowych między mocarstwami.",
+          "summary_pl": "Napięcia na linii Waszyngton-Pekin napędzają nagły wzrost wycen surowców strategicznych.",
           "category": "WAŻNE",
           "impact": 4,
           "direction": "WZROSTOWY",
@@ -1234,9 +1234,9 @@
         },
         {
           "id": "30f7a86365ec2359",
-          "title_pl": "Kontrakty na Nasdaq 100 spadają o 1% po atakach na Kubę i ograniczeniach eksportu chipów",
+          "title_pl": "Kontrakty na Nasdaq 100 spadają o 1% po atakach na Kubę i ograniczeniach eksportu chipów do Chin",
           "title_original": "Nasdaq 100 Futures Slide 1% as Cuba Strikes and Looming China Chip Restrictions Rattle Tech Stocks",
-          "summary_pl": "Geopolitika i ograniczenia eksportu chipów wywołują presję spadkową na indeks.",
+          "summary_pl": "Wzrost napięć geopolitycznych i restrykcje technologiczne wywołują wyprzedaż kontraktów na US100.",
           "category": "WAŻNE",
           "impact": 4,
           "direction": "SPADKOWY",
@@ -1267,9 +1267,9 @@
     {
       "date": "2026-12-28",
       "date_pl": "poniedziałek, 28.12.2026",
-      "headline_pl": "Kontrakty na Nasdaq 100 tracą w obliczu ataków na Kubę, nowych przepisów o chipach AI i spadków Nvidii",
+      "headline_pl": "Spadki na rynkach i akcjach technologicznych po amerykańskich atakatach na Kubę oraz nowych decyzjach ws. chipów AI",
       "headline_source": "gemini",
-      "items_sig": "8f39b61b87ac",
+      "items_sig": "85278ffabbb2",
       "items": [
         {
           "id": "3ccffc53c25ab2c5",
@@ -1288,9 +1288,9 @@
         },
         {
           "id": "fb0e3f5b62e6cf86",
-          "title_pl": "Trump chce niższych stóp procentowych, Wall Street debatuje nad ścieżką Fed",
+          "title_pl": "Trump chce niższych stóp procentowych, podczas gdy Wall Street debatuje o ich przyszłym poziomie",
           "title_original": "Trump Wants Lower Interest Rates. Wall Street Is Debating How High They’ll Go.",
-          "summary_pl": "Dyskusja o przyszłej polityce monetarnej wpływa na długoterminowe wyceny akcji.",
+          "summary_pl": "Presja polityczna na stopy Fed generuje dyskusję o przyszłej ścieżce polityki monetarnej.",
           "category": "MAKRO",
           "impact": 3,
           "direction": "SPADKOWY",
