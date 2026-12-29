@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T21:21:08+01:00",
-  "updated_label": "Historia zaktualizowana: 29.12.2026 21:21 (czas PL)",
+  "updated_at": "2026-12-29T21:25:31+01:00",
+  "updated_label": "Historia zaktualizowana: 29.12.2026 21:25 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-29T20:16:03+00:00",
+  "last_headline_ai_at": "2026-12-29T20:25:31+00:00",
   "items": [
     {
       "id": "4da795d290eebdf4",
@@ -22,9 +22,9 @@
     },
     {
       "id": "f8ea91e1410b7fd7",
-      "title_pl": "Metale krytyczne drożeją, gdy Trump podpisuje zakaz eksportu chipów do Chin",
+      "title_pl": "Metale krytyczne drożeją po wejściu w życie zakazu eksportu chipów z Chin",
       "title_original": "Critical Metals Jumps 17% as Trump Lets a China Chip Ban Become Law and Rare-Earth Fears Rise. The Stock Is Still Down 41% This Year",
-      "summary_pl": "Ograniczenia eksportowe wzmagają obawy o łańcuchy dostaw surowców dla sektora technologicznego.",
+      "summary_pl": "Rosnące obawy o podaż surowców zwiększają zmienność w sektorze technologiczno-przemysłowym.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "WZROSTOWY",
@@ -432,9 +432,9 @@
     },
     {
       "id": "712bfffb8d089d38",
-      "title_pl": "Akcje spółek surowcowych rosną po eskalacji wojny handlowej USA z Chinami",
+      "title_pl": "Akcje spółek surowcowych rosną po eskalacji wojny handlowej USA-Chiny",
       "title_original": "US markets today: USA Rare Earth, MP Materials and other rare earth stocks jump after escalation in US-China trade war",
-      "summary_pl": "Napięcia handlowe przekierowują kapitał ku alternatywnym dostawcom metali ziem rzadkich spoza Chin.",
+      "summary_pl": "Napięcia handlowe przekierowują kapitał w stronę alternatywnych dostawców metali ziem rzadkich.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "SPADKOWY",
@@ -1640,9 +1640,9 @@
     {
       "date": "2026-12-29",
       "date_pl": "wtorek, 29.12.2026",
-      "headline_pl": "Metale krytyczne drożeją, gdy Trump podpisuje zakaz eksportu chipów do Chin; Akcje spółek surowcowych rosną po eskalacji wojny handlowej USA z Chinami",
-      "headline_source": "fallback",
-      "items_sig": "3abc93980997",
+      "headline_pl": "Wall Street spada pod presją nowych ograniczeń na eksport chipów do Chin i rosnących rentowności obligacji",
+      "headline_source": "gemini",
+      "items_sig": "d8cdf13da30a",
       "items": [
         {
           "id": "4da795d290eebdf4",
@@ -1661,9 +1661,9 @@
         },
         {
           "id": "f8ea91e1410b7fd7",
-          "title_pl": "Metale krytyczne drożeją, gdy Trump podpisuje zakaz eksportu chipów do Chin",
+          "title_pl": "Metale krytyczne drożeją po wejściu w życie zakazu eksportu chipów z Chin",
           "title_original": "Critical Metals Jumps 17% as Trump Lets a China Chip Ban Become Law and Rare-Earth Fears Rise. The Stock Is Still Down 41% This Year",
-          "summary_pl": "Ograniczenia eksportowe wzmagają obawy o łańcuchy dostaw surowców dla sektora technologicznego.",
+          "summary_pl": "Rosnące obawy o podaż surowców zwiększają zmienność w sektorze technologiczno-przemysłowym.",
           "category": "WAŻNE",
           "impact": 4,
           "direction": "WZROSTOWY",
@@ -2071,9 +2071,9 @@
         },
         {
           "id": "712bfffb8d089d38",
-          "title_pl": "Akcje spółek surowcowych rosną po eskalacji wojny handlowej USA z Chinami",
+          "title_pl": "Akcje spółek surowcowych rosną po eskalacji wojny handlowej USA-Chiny",
           "title_original": "US markets today: USA Rare Earth, MP Materials and other rare earth stocks jump after escalation in US-China trade war",
-          "summary_pl": "Napięcia handlowe przekierowują kapitał ku alternatywnym dostawcom metali ziem rzadkich spoza Chin.",
+          "summary_pl": "Napięcia handlowe przekierowują kapitał w stronę alternatywnych dostawców metali ziem rzadkich.",
           "category": "WAŻNE",
           "impact": 4,
           "direction": "SPADKOWY",
