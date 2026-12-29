@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-29T19:35:49+00:00",
+  "updated_at": "2026-12-29T19:41:05+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -302,7 +302,9 @@
     "f920a4b992f2bcb6": "2026-12-29T17:51:01+00:00",
     "6904a5f11cb7e804": "2026-12-29T18:20:59+00:00",
     "ded5e865ecff2d5c": "2026-12-29T19:16:06+00:00",
-    "9014ec42fedc1b23": "2026-12-29T19:31:20+00:00"
+    "9014ec42fedc1b23": "2026-12-29T19:31:20+00:00",
+    "df2e3d9b70d5c10a": "2026-12-29T19:41:05+00:00",
+    "2781a00dd5908995": "2026-12-29T19:41:05+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -438,7 +440,8 @@
     "555730f3493f0d76": "2026-12-29T15:21:29+00:00",
     "6b6dcc648b04e94a": "2026-12-29T17:05:56+00:00",
     "7bfadcaacfa114b9": "2026-12-29T17:31:23+00:00",
-    "f920a4b992f2bcb6": "2026-12-29T17:51:01+00:00"
+    "f920a4b992f2bcb6": "2026-12-29T17:51:01+00:00",
+    "df2e3d9b70d5c10a": "2026-12-29T19:41:05+00:00"
   },
   "translations": {
     "Stock Market Today, Dec. 28: Markets Weigh Cuba Strike and Trump’s Chip Bill Reversal as Final Trading Week Begins": "Giełda dzisiaj, 28 grudnia: Rynki grożą strajkiem Kuby i cofnięciem ustawy o chipach Trumpa wraz z rozpoczęciem ostatniego tygodnia handlowego",
@@ -581,7 +584,9 @@
     "Stocks Churn, Bonds Fall in Run-Up to Fed Minutes: Markets Wrap": "Giełdy tracą, obligacje spadają w okresie poprzedzającym protokoły Fed: rynki zamykają się",
     "Wall St slips as AI jitters, rising yields curb risk appetite": "Wall St traci w obliczu niepewności AI, rosnące rentowności ograniczają apetyt na ryzyko",
     "Micron, Arm among market cap stock movers on Tuesday": "Micron i Arm wśród osób zmieniających akcje spółek o kapitalizację rynkową we wtorek",
-    "NYMEX WTI crude futures settle at $78.93 a barrel, down 96 cents, 1.20%": "Kontrakty terminowe na ropę NYMEX WTI ustalają się na poziomie 78,93 dolarów za baryłkę, co oznacza spadek o 96 centów, 1,20%"
+    "NYMEX WTI crude futures settle at $78.93 a barrel, down 96 cents, 1.20%": "Kontrakty terminowe na ropę NYMEX WTI ustalają się na poziomie 78,93 dolarów za baryłkę, co oznacza spadek o 96 centów, 1,20%",
+    "U.S. attack on Cuba doesn’t move muni markets, for now": "Atak USA na Kubę na razie nie porusza rynków muni",
+    "Brent crude futures settle at $89.37/bbl, down 78 cents, 0.87%": "Kontrakty terminowe na ropę Brent ustalają się na poziomie 89,37 USD/bbl, co oznacza spadek o 78 centów, 0,87%"
   },
   "notified_events": [
     {
@@ -733,6 +738,11 @@
       "id": "f920a4b992f2bcb6",
       "title": "CNA938 Rewind - Stock take today: Trump tariffs loom, markets resilience hangs in the air",
       "at": "2026-12-29T17:51:01+00:00"
+    },
+    {
+      "id": "df2e3d9b70d5c10a",
+      "title": "U.S. attack on Cuba doesn’t move muni markets, for now",
+      "at": "2026-12-29T19:41:05+00:00"
     }
   ]
 }

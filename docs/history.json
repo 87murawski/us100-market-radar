@@ -1,10 +1,25 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T20:35:49+01:00",
-  "updated_label": "Historia zaktualizowana: 29.12.2026 20:35 (czas PL)",
+  "updated_at": "2026-12-29T20:41:05+01:00",
+  "updated_label": "Historia zaktualizowana: 29.12.2026 20:41 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-29T19:35:49+00:00",
+  "last_headline_ai_at": "2026-12-29T19:41:05+00:00",
   "items": [
+    {
+      "id": "2781a00dd5908995",
+      "title_pl": "Kontrakty terminowe na ropę Brent ustalają się na poziomie 89,37 USD/bbl, co oznacza spadek o 78 centów, 0,87%",
+      "title_original": "Brent crude futures settle at $89.37/bbl, down 78 cents, 0.87%",
+      "summary_pl": "Wiadomość rynkowa (FinancialJuice) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "category": "RYNEK",
+      "impact": 3,
+      "direction": "NEUTRALNY",
+      "sentiment_pl": "NEUTRALNA",
+      "published_at": "2026-12-29T20:40+01:00",
+      "datetime_pl": "29.12.2026 20:40",
+      "source": "FinancialJuice",
+      "url": "https://www.financialjuice.com/News/9910832/Brent-crude-futures-settle-at-8937bbl-down-78-cents-087.aspx?xy=rss",
+      "ai": "fallback"
+    },
     {
       "id": "9014ec42fedc1b23",
       "title_pl": "Kontrakty terminowe na ropę NYMEX WTI ustalają się na poziomie 78,93 dolarów za baryłkę, co oznacza spadek o 96 centów, 1,20%",
@@ -49,6 +64,21 @@
       "source": "Google News Nasdaq / Bloomberg.com",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObW5ScWRHSXlYcDlyVkFCTzRERkNQYzlDeHJqa1o2U2dlTENfTWVoc1FINkxDVF81a0cyUktPTWZnTWdOM1pWVS1oUWo3dVd2VE1qaGlFdjRJSE0xdmh2ZzlrQ29VU3dHSXZEWTA5UnF4ZWxfcVBORDRHUjZIX196QzEwcVBUQ0cteUhuQmxheU53ODVH?oc=5",
       "ai": "gemini"
+    },
+    {
+      "id": "df2e3d9b70d5c10a",
+      "title_pl": "Atak USA na Kubę na razie nie porusza rynków muni",
+      "title_original": "U.S. attack on Cuba doesn’t move muni markets, for now",
+      "summary_pl": "Istotna wiadomość rynkowa (Google News Geopolitics / Bond Buyer) – warto obserwować reakcję US100.",
+      "category": "WAŻNE",
+      "impact": 4,
+      "direction": "SPADKOWY",
+      "sentiment_pl": "NIEKORZYSTNA",
+      "published_at": "2026-12-29T18:15+01:00",
+      "datetime_pl": "29.12.2026 18:15",
+      "source": "Google News Geopolitics / Bond Buyer",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVkotb2x5MDl4aHEyV1duOFpFNlJsZHFRNVpaTkgzbFNXdS1RaVNwZnFWZTJQOVYwSGVtZEdoTG1GWXFDYmhJWWZyOHJPdjNlTGM3WXhtMHZickVmaEZEY09HbEc3ck5fVmlpcTN3YlB1ajVPX2Y3Zzl3aEZaYlE2SXhuS3FHM3RNWUFN?oc=5",
+      "ai": "fallback"
     },
     {
       "id": "76cb3271fc9cf5a8",
@@ -184,21 +214,6 @@
       "datetime_pl": "29.12.2026 15:39",
       "source": "Google News Nasdaq / NDTV Profit",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQcTNWaEFJczJqa1QwdmdFUHd1eUE3OHg5M2NCbUNsSFRlYkxQNjk1RUcteWtKX3lNOE14WG9NVGdRR3BGd1lBV09rNGQ5dmpCX1QyeWwtMVVuLXJucEZPaWlmUXdWdEM2SDFwbFRJaC1uMUtUSFRoMTVtU2ZmYUhtdkR6dWVhMEdCdVJwbmdmMEpFbklWekV2Znl0cmxvWWlycEFENjRiU3BxeHJVMTBNdGItM3l3MWdKbUlpdlR6cDRYWE9ta3c3Ti130gHSAUFVX3lxTE55SWxpdGdWbFZwUDBSWmhmSXFtUktoNDhYQzdCaGUxLXEtWl9JNmViLWtuWUQ0V3F5bnRnYmk5eWR3WjVBTVZMMS1XVHlLTUtXZ1BQMGtaY3o2SnFydG5DNDNGcHJXU1dJbnFNZk1Odi1Vb1pkbGRDd2pjZTRkLW5ZTFV1c0hManhyaXBPVi00RlhGb3dpdm1hNFVkQmNwSFFXaVZKUjBDX1cyb0I0ellzbTc3ZFEtRUlCYTZEQnVpQTlBWHczN0ZKbk1DOUxzRW9xZw?oc=5",
-      "ai": "gemini"
-    },
-    {
-      "id": "dbc7240a4a691b55",
-      "title_pl": "Kontrakty terminowe na akcje w USA pod prącym wpływem uderzenia na Kubę i ograniczeń chipów",
-      "title_original": "U.S. stock futures subdued as Cuba strikes, AI chip curbs weigh",
-      "summary_pl": "Kontrakty futures odzwierciedlają ostrożność inwestorów wobec ryzyka geopolitycznego.",
-      "category": "WAŻNE",
-      "impact": 4,
-      "direction": "SPADKOWY",
-      "sentiment_pl": "NIEKORZYSTNA",
-      "published_at": "2026-12-29T14:54+01:00",
-      "datetime_pl": "29.12.2026 14:54",
-      "source": "Investing.com Stocks",
-      "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-subdued-as-cuba-strikes-ai-chip-curbs-weigh-5105580",
       "ai": "gemini"
     },
     {
@@ -1580,10 +1595,25 @@
     {
       "date": "2026-12-29",
       "date_pl": "wtorek, 29.12.2026",
-      "headline_pl": "Wall Street traci przez ograniczenia na chipy dla Chin i rosnące rentowności obligacji",
+      "headline_pl": "Wall Street pod presją nowych ograniczeń na chipy dla Chin i rosnących rentowności obligacji",
       "headline_source": "gemini",
-      "items_sig": "4e5f46310550",
+      "items_sig": "fc59f8ec9e29",
       "items": [
+        {
+          "id": "2781a00dd5908995",
+          "title_pl": "Kontrakty terminowe na ropę Brent ustalają się na poziomie 89,37 USD/bbl, co oznacza spadek o 78 centów, 0,87%",
+          "title_original": "Brent crude futures settle at $89.37/bbl, down 78 cents, 0.87%",
+          "summary_pl": "Wiadomość rynkowa (FinancialJuice) dotycząca spółek lub nastrojów na giełdzie USA.",
+          "category": "RYNEK",
+          "impact": 3,
+          "direction": "NEUTRALNY",
+          "sentiment_pl": "NEUTRALNA",
+          "published_at": "2026-12-29T20:40+01:00",
+          "datetime_pl": "29.12.2026 20:40",
+          "source": "FinancialJuice",
+          "url": "https://www.financialjuice.com/News/9910832/Brent-crude-futures-settle-at-8937bbl-down-78-cents-087.aspx?xy=rss",
+          "ai": "fallback"
+        },
         {
           "id": "9014ec42fedc1b23",
           "title_pl": "Kontrakty terminowe na ropę NYMEX WTI ustalają się na poziomie 78,93 dolarów za baryłkę, co oznacza spadek o 96 centów, 1,20%",
@@ -1628,6 +1658,21 @@
           "source": "Google News Nasdaq / Bloomberg.com",
           "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObW5ScWRHSXlYcDlyVkFCTzRERkNQYzlDeHJqa1o2U2dlTENfTWVoc1FINkxDVF81a0cyUktPTWZnTWdOM1pWVS1oUWo3dVd2VE1qaGlFdjRJSE0xdmh2ZzlrQ29VU3dHSXZEWTA5UnF4ZWxfcVBORDRHUjZIX196QzEwcVBUQ0cteUhuQmxheU53ODVH?oc=5",
           "ai": "gemini"
+        },
+        {
+          "id": "df2e3d9b70d5c10a",
+          "title_pl": "Atak USA na Kubę na razie nie porusza rynków muni",
+          "title_original": "U.S. attack on Cuba doesn’t move muni markets, for now",
+          "summary_pl": "Istotna wiadomość rynkowa (Google News Geopolitics / Bond Buyer) – warto obserwować reakcję US100.",
+          "category": "WAŻNE",
+          "impact": 4,
+          "direction": "SPADKOWY",
+          "sentiment_pl": "NIEKORZYSTNA",
+          "published_at": "2026-12-29T18:15+01:00",
+          "datetime_pl": "29.12.2026 18:15",
+          "source": "Google News Geopolitics / Bond Buyer",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVkotb2x5MDl4aHEyV1duOFpFNlJsZHFRNVpaTkgzbFNXdS1RaVNwZnFWZTJQOVYwSGVtZEdoTG1GWXFDYmhJWWZyOHJPdjNlTGM3WXhtMHZickVmaEZEY09HbEc3ck5fVmlpcTN3YlB1ajVPX2Y3Zzl3aEZaYlE2SXhuS3FHM3RNWUFN?oc=5",
+          "ai": "fallback"
         },
         {
           "id": "76cb3271fc9cf5a8",
@@ -1763,21 +1808,6 @@
           "datetime_pl": "29.12.2026 15:39",
           "source": "Google News Nasdaq / NDTV Profit",
           "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQcTNWaEFJczJqa1QwdmdFUHd1eUE3OHg5M2NCbUNsSFRlYkxQNjk1RUcteWtKX3lNOE14WG9NVGdRR3BGd1lBV09rNGQ5dmpCX1QyeWwtMVVuLXJucEZPaWlmUXdWdEM2SDFwbFRJaC1uMUtUSFRoMTVtU2ZmYUhtdkR6dWVhMEdCdVJwbmdmMEpFbklWekV2Znl0cmxvWWlycEFENjRiU3BxeHJVMTBNdGItM3l3MWdKbUlpdlR6cDRYWE9ta3c3Ti130gHSAUFVX3lxTE55SWxpdGdWbFZwUDBSWmhmSXFtUktoNDhYQzdCaGUxLXEtWl9JNmViLWtuWUQ0V3F5bnRnYmk5eWR3WjVBTVZMMS1XVHlLTUtXZ1BQMGtaY3o2SnFydG5DNDNGcHJXU1dJbnFNZk1Odi1Vb1pkbGRDd2pjZTRkLW5ZTFV1c0hManhyaXBPVi00RlhGb3dpdm1hNFVkQmNwSFFXaVZKUjBDX1cyb0I0ellzbTc3ZFEtRUlCYTZEQnVpQTlBWHczN0ZKbk1DOUxzRW9xZw?oc=5",
-          "ai": "gemini"
-        },
-        {
-          "id": "dbc7240a4a691b55",
-          "title_pl": "Kontrakty terminowe na akcje w USA pod prącym wpływem uderzenia na Kubę i ograniczeń chipów",
-          "title_original": "U.S. stock futures subdued as Cuba strikes, AI chip curbs weigh",
-          "summary_pl": "Kontrakty futures odzwierciedlają ostrożność inwestorów wobec ryzyka geopolitycznego.",
-          "category": "WAŻNE",
-          "impact": 4,
-          "direction": "SPADKOWY",
-          "sentiment_pl": "NIEKORZYSTNA",
-          "published_at": "2026-12-29T14:54+01:00",
-          "datetime_pl": "29.12.2026 14:54",
-          "source": "Investing.com Stocks",
-          "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-subdued-as-cuba-strikes-ai-chip-curbs-weigh-5105580",
           "ai": "gemini"
         },
         {
