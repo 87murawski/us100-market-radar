@@ -1,10 +1,25 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T15:51:04+01:00",
-  "updated_label": "Historia zaktualizowana: 29.12.2026 15:51 (czas PL)",
+  "updated_at": "2026-12-29T16:05:53+01:00",
+  "updated_label": "Historia zaktualizowana: 29.12.2026 16:05 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-29T14:51:04+00:00",
+  "last_headline_ai_at": "2026-12-29T15:05:53+00:00",
   "items": [
+    {
+      "id": "85af1d6c40fed2de",
+      "title_pl": "Giełda amerykańska dziś: Nvidia odbija się po wyprzedaży, ale Dow i S&P 500 ledwo się poruszają na otwarciu",
+      "title_original": "US Stock Market Today: Nvidia Bounces After Selloff, But Dow, S&P 500 Barely Move At Open",
+      "summary_pl": "Istotna wiadomość rynkowa (Google News Nasdaq / NDTV Profit) – warto obserwować reakcję US100.",
+      "category": "RYNEK",
+      "impact": 3,
+      "direction": "SPADKOWY",
+      "sentiment_pl": "NIEKORZYSTNA",
+      "published_at": "2026-12-29T15:39+01:00",
+      "datetime_pl": "29.12.2026 15:39",
+      "source": "Google News Nasdaq / NDTV Profit",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQcTNWaEFJczJqa1QwdmdFUHd1eUE3OHg5M2NCbUNsSFRlYkxQNjk1RUcteWtKX3lNOE14WG9NVGdRR3BGd1lBV09rNGQ5dmpCX1QyeWwtMVVuLXJucEZPaWlmUXdWdEM2SDFwbFRJaC1uMUtUSFRoMTVtU2ZmYUhtdkR6dWVhMEdCdVJwbmdmMEpFbklWekV2Znl0cmxvWWlycEFENjRiU3BxeHJVMTBNdGItM3l3MWdKbUlpdlR6cDRYWE9ta3c3Ti130gHSAUFVX3lxTE55SWxpdGdWbFZwUDBSWmhmSXFtUktoNDhYQzdCaGUxLXEtWl9JNmViLWtuWUQ0V3F5bnRnYmk5eWR3WjVBTVZMMS1XVHlLTUtXZ1BQMGtaY3o2SnFydG5DNDNGcHJXU1dJbnFNZk1Odi1Vb1pkbGRDd2pjZTRkLW5ZTFV1c0hManhyaXBPVi00RlhGb3dpdm1hNFVkQmNwSFFXaVZKUjBDX1cyb0I0ellzbTc3ZFEtRUlCYTZEQnVpQTlBWHczN0ZKbk1DOUxzRW9xZw?oc=5",
+      "ai": "fallback"
+    },
     {
       "id": "dbc7240a4a691b55",
       "title_pl": "Kontrakty terminowe na akcje w USA pod prącym wpływem uderzenia na Kubę i ograniczeń chipów",
@@ -34,6 +49,21 @@
       "source": "Yahoo Finance AAPL",
       "url": "https://www.tikr.com/blog/cxmt-pentagon-blacklist-micron-hbm-stock?ref=yahoofinance&tlnk=yf-261229-f3xwff88&.tsrc=rss",
       "ai": "gemini"
+    },
+    {
+      "id": "74ebbaa5e2f5bdd0",
+      "title_pl": "Cathie Wood stawia 9 milionów dolarów na akcje spółek technologicznych, gdy Nvidia traci na wartości",
+      "title_original": "Cathie Wood Bets $9 Million on Tech Stock as Nvidia Slumps",
+      "summary_pl": "Wiadomość rynkowa (Google News Big Tech / TradingView) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "category": "RYNEK",
+      "impact": 3,
+      "direction": "SPADKOWY",
+      "sentiment_pl": "NIEKORZYSTNA",
+      "published_at": "2026-12-29T14:33+01:00",
+      "datetime_pl": "29.12.2026 14:33",
+      "source": "Google News Big Tech / TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOd05jMXE4LTVvcExkaWplVzFUM3FBSUNDdkVNYm1fTmNITEl1TXBxV29MdXdSa1Y3S3Vra0NIRnA1V2VESzUwd2owVnczMWxuR2VMQU8zcnpDMWlTODNjSTNVemtxWW9sUnBaVVMtM0s5Sk5WTTY2ZVJ4UUxjak9MM1FqTU1ZdHh5S0NKWTBOOHh2U3JmdERpc1VhUmFwLUVUUkhPVGxHYlEyRjFCYklPdVNRTHlCZ1N0?oc=5",
+      "ai": "fallback"
     },
     {
       "id": "8f52ffd66d10384d",
@@ -1538,10 +1568,25 @@
     {
       "date": "2026-12-29",
       "date_pl": "wtorek, 29.12.2026",
-      "headline_pl": "Spadki na Wall Street i wyższe rentowności obligacji w obliczu obaw o inflację oraz restrykcji handlowych z Chinami",
+      "headline_pl": "Spadki kontraktów na Wall Street i presja na akcje Nvidia w obliczu rosnących rentowności obligacji oraz obaw o stopy Fed",
       "headline_source": "gemini",
-      "items_sig": "fda3558b09d7",
+      "items_sig": "fd5530bf7c13",
       "items": [
+        {
+          "id": "85af1d6c40fed2de",
+          "title_pl": "Giełda amerykańska dziś: Nvidia odbija się po wyprzedaży, ale Dow i S&P 500 ledwo się poruszają na otwarciu",
+          "title_original": "US Stock Market Today: Nvidia Bounces After Selloff, But Dow, S&P 500 Barely Move At Open",
+          "summary_pl": "Istotna wiadomość rynkowa (Google News Nasdaq / NDTV Profit) – warto obserwować reakcję US100.",
+          "category": "RYNEK",
+          "impact": 3,
+          "direction": "SPADKOWY",
+          "sentiment_pl": "NIEKORZYSTNA",
+          "published_at": "2026-12-29T15:39+01:00",
+          "datetime_pl": "29.12.2026 15:39",
+          "source": "Google News Nasdaq / NDTV Profit",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQcTNWaEFJczJqa1QwdmdFUHd1eUE3OHg5M2NCbUNsSFRlYkxQNjk1RUcteWtKX3lNOE14WG9NVGdRR3BGd1lBV09rNGQ5dmpCX1QyeWwtMVVuLXJucEZPaWlmUXdWdEM2SDFwbFRJaC1uMUtUSFRoMTVtU2ZmYUhtdkR6dWVhMEdCdVJwbmdmMEpFbklWekV2Znl0cmxvWWlycEFENjRiU3BxeHJVMTBNdGItM3l3MWdKbUlpdlR6cDRYWE9ta3c3Ti130gHSAUFVX3lxTE55SWxpdGdWbFZwUDBSWmhmSXFtUktoNDhYQzdCaGUxLXEtWl9JNmViLWtuWUQ0V3F5bnRnYmk5eWR3WjVBTVZMMS1XVHlLTUtXZ1BQMGtaY3o2SnFydG5DNDNGcHJXU1dJbnFNZk1Odi1Vb1pkbGRDd2pjZTRkLW5ZTFV1c0hManhyaXBPVi00RlhGb3dpdm1hNFVkQmNwSFFXaVZKUjBDX1cyb0I0ellzbTc3ZFEtRUlCYTZEQnVpQTlBWHczN0ZKbk1DOUxzRW9xZw?oc=5",
+          "ai": "fallback"
+        },
         {
           "id": "dbc7240a4a691b55",
           "title_pl": "Kontrakty terminowe na akcje w USA pod prącym wpływem uderzenia na Kubę i ograniczeń chipów",
@@ -1571,6 +1616,21 @@
           "source": "Yahoo Finance AAPL",
           "url": "https://www.tikr.com/blog/cxmt-pentagon-blacklist-micron-hbm-stock?ref=yahoofinance&tlnk=yf-261229-f3xwff88&.tsrc=rss",
           "ai": "gemini"
+        },
+        {
+          "id": "74ebbaa5e2f5bdd0",
+          "title_pl": "Cathie Wood stawia 9 milionów dolarów na akcje spółek technologicznych, gdy Nvidia traci na wartości",
+          "title_original": "Cathie Wood Bets $9 Million on Tech Stock as Nvidia Slumps",
+          "summary_pl": "Wiadomość rynkowa (Google News Big Tech / TradingView) dotycząca spółek lub nastrojów na giełdzie USA.",
+          "category": "RYNEK",
+          "impact": 3,
+          "direction": "SPADKOWY",
+          "sentiment_pl": "NIEKORZYSTNA",
+          "published_at": "2026-12-29T14:33+01:00",
+          "datetime_pl": "29.12.2026 14:33",
+          "source": "Google News Big Tech / TradingView",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOd05jMXE4LTVvcExkaWplVzFUM3FBSUNDdkVNYm1fTmNITEl1TXBxV29MdXdSa1Y3S3Vra0NIRnA1V2VESzUwd2owVnczMWxuR2VMQU8zcnpDMWlTODNjSTNVemtxWW9sUnBaVVMtM0s5Sk5WTTY2ZVJ4UUxjak9MM1FqTU1ZdHh5S0NKWTBOOHh2U3JmdERpc1VhUmFwLUVUUkhPVGxHYlEyRjFCYklPdVNRTHlCZ1N0?oc=5",
+          "ai": "fallback"
         },
         {
           "id": "8f52ffd66d10384d",
