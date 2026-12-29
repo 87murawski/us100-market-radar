@@ -1,10 +1,25 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T21:01:41+01:00",
-  "updated_label": "Historia zaktualizowana: 29.12.2026 21:01 (czas PL)",
+  "updated_at": "2026-12-29T21:05:50+01:00",
+  "updated_label": "Historia zaktualizowana: 29.12.2026 21:05 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-29T20:01:41+00:00",
+  "last_headline_ai_at": "2026-12-29T20:05:50+00:00",
   "items": [
+    {
+      "id": "f8ea91e1410b7fd7",
+      "title_pl": "Ustawa o chipach Trumpa wchodzi w życie",
+      "title_original": "Critical Metals Jumps 17% as Trump Lets a China Chip Ban Become Law and Rare-Earth Fears Rise. The Stock Is Still Down 41% This Year",
+      "summary_pl": "Ograniczenia eksportowe uderzają w technologiczne spółki z indeksu US100.",
+      "category": "WAŻNE",
+      "impact": 4,
+      "direction": "WZROSTOWY",
+      "sentiment_pl": "KORZYSTNA",
+      "published_at": "2026-12-29T20:57+01:00",
+      "datetime_pl": "29.12.2026 20:57",
+      "source": "Yahoo Finance NVDA",
+      "url": "https://247wallst.com/investing/2026/12/29/critical-metals-jumps-17-as-trump-lets-a-china-chip-ban-become-law-and-rare-earth-fears-rise-the-stock-is-still-down-41-this-year/?.tsrc=rss",
+      "ai": "gemini"
+    },
     {
       "id": "2781a00dd5908995",
       "title_pl": "Kontrakty terminowe na ropę Brent ustalają się na poziomie 89,37 USD/bbl, co oznacza spadek o 78 centów, 0,87%",
@@ -402,9 +417,9 @@
     },
     {
       "id": "712bfffb8d089d38",
-      "title_pl": "Akcje metali ziem rzadkich w USA rosną po eskalacji wojny handlowej z Chinami",
+      "title_pl": "Akcje metali ziem rzadkich rosną po eskalacji wojny handlowej",
       "title_original": "US markets today: USA Rare Earth, MP Materials and other rare earth stocks jump after escalation in US-China trade war",
-      "summary_pl": "Eskalacja napięć handlowych wywołuje zmienność w sektorze surowcowym powiązanym z technologiami.",
+      "summary_pl": "Napięcia na linii USA-Chiny wspierają alternatywnych dostawców surowców.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "SPADKOWY",
@@ -1610,10 +1625,25 @@
     {
       "date": "2026-12-29",
       "date_pl": "wtorek, 29.12.2026",
-      "headline_pl": "Wall Street pod presją: ograniczenia chipów dla Chin, spadek Nvidias oraz rosnące rentowności obligacji",
+      "headline_pl": "Wall Street pod presją spadkową przez nowe restrykcje chipowe dla Chin i rosnące rentowności obligacji",
       "headline_source": "gemini",
-      "items_sig": "3e656cee6ab9",
+      "items_sig": "6d93ba72ef24",
       "items": [
+        {
+          "id": "f8ea91e1410b7fd7",
+          "title_pl": "Ustawa o chipach Trumpa wchodzi w życie",
+          "title_original": "Critical Metals Jumps 17% as Trump Lets a China Chip Ban Become Law and Rare-Earth Fears Rise. The Stock Is Still Down 41% This Year",
+          "summary_pl": "Ograniczenia eksportowe uderzają w technologiczne spółki z indeksu US100.",
+          "category": "WAŻNE",
+          "impact": 4,
+          "direction": "WZROSTOWY",
+          "sentiment_pl": "KORZYSTNA",
+          "published_at": "2026-12-29T20:57+01:00",
+          "datetime_pl": "29.12.2026 20:57",
+          "source": "Yahoo Finance NVDA",
+          "url": "https://247wallst.com/investing/2026/12/29/critical-metals-jumps-17-as-trump-lets-a-china-chip-ban-become-law-and-rare-earth-fears-rise-the-stock-is-still-down-41-this-year/?.tsrc=rss",
+          "ai": "gemini"
+        },
         {
           "id": "2781a00dd5908995",
           "title_pl": "Kontrakty terminowe na ropę Brent ustalają się na poziomie 89,37 USD/bbl, co oznacza spadek o 78 centów, 0,87%",
@@ -2011,9 +2041,9 @@
         },
         {
           "id": "712bfffb8d089d38",
-          "title_pl": "Akcje metali ziem rzadkich w USA rosną po eskalacji wojny handlowej z Chinami",
+          "title_pl": "Akcje metali ziem rzadkich rosną po eskalacji wojny handlowej",
           "title_original": "US markets today: USA Rare Earth, MP Materials and other rare earth stocks jump after escalation in US-China trade war",
-          "summary_pl": "Eskalacja napięć handlowych wywołuje zmienność w sektorze surowcowym powiązanym z technologiami.",
+          "summary_pl": "Napięcia na linii USA-Chiny wspierają alternatywnych dostawców surowców.",
           "category": "WAŻNE",
           "impact": 4,
           "direction": "SPADKOWY",
