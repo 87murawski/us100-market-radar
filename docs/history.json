@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T09:42:31+01:00",
-  "updated_label": "Historia zaktualizowana: 29.12.2026 09:42 (czas PL)",
+  "updated_at": "2026-12-29T09:51:16+01:00",
+  "updated_label": "Historia zaktualizowana: 29.12.2026 09:51 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-29T08:41:08+00:00",
+  "last_headline_ai_at": "2026-12-29T08:51:16+00:00",
   "items": [
     {
       "id": "8fd4d5dcae7c4ea3",
@@ -1213,8 +1213,8 @@
     {
       "date": "2026-12-29",
       "date_pl": "wtorek, 29.12.2026",
-      "headline_pl": "Nasdaq spada w cieniu restrykcji wobec Chin i ataku na Kubę; Akcje spółek surowcowych rosną po zaostrzeniu wojny handlowej US-Chiny",
-      "headline_source": "fallback",
+      "headline_pl": "Nasdaq spada w cieniu obaw o inflację, restrykcji wobec Chin i sytuacji geopolitycznej",
+      "headline_source": "gemini",
       "items_sig": "d8431fbf6bd0",
       "items": [
         {
@@ -1916,8 +1916,8 @@
     {
       "date": "2026-12-26",
       "date_pl": "sobota, 26.12.2026",
-      "headline_pl": "Preferowany przez Fed wskaźnik inflacji wzrosł o 3,8% w ostatnim miesiącu, przekraczając cel; Chiny grożą odwetem za ograniczenia eksportu chipów",
-      "headline_source": "fallback",
+      "headline_pl": "Spadki na indeksach przez niepewność wokół Nvidii i obawy inflacyjne przed decyzją Fedu",
+      "headline_source": "gemini",
       "items_sig": "e2d787dee0df",
       "items": [
         {
