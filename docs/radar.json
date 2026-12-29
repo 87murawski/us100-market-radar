@@ -1,23 +1,23 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T03:51:03+01:00",
-  "updated_time_pl": "03:51",
-  "updated_label": "Aktualizacja: 03:51 (czas PL)",
+  "updated_at": "2026-12-29T03:55:55+01:00",
+  "updated_time_pl": "03:55",
+  "updated_label": "Aktualizacja: 03:55 (czas PL)",
   "market": {
     "symbol": "NQ=F",
     "label": "US100 (NQ=F · opóźnienie ok. 10 min · nie XTB)",
-    "price": 28201.5,
-    "price_pl": "28 201,5",
+    "price": 28206.25,
+    "price_pl": "28 206,2",
     "prev_close": 28184.75,
-    "change_pct": 0.059,
-    "change_pl": "+0,06% · vs poprzednie rozliczenie NQ=F",
+    "change_pct": 0.076,
+    "change_pl": "+0,08% · vs poprzednie rozliczenie NQ=F",
     "market_open": true,
     "data_stale": false,
     "status": "OTWARTY",
-    "last_trade_pl": "29.12.2026 03:41",
-    "last_trade_ts": 1798512062,
+    "last_trade_pl": "29.12.2026 03:45",
+    "last_trade_ts": 1798512354,
     "day_high": 28238.5,
-    "day_low": 28130.25,
+    "day_low": 28130.5,
     "data_ok": true,
     "note": "Cena kontraktu futures NQ=F z Yahoo Finance jest opóźniona o ok. 10 min i może różnić się od XTB. Tendencja i strzałka 'teraz' są liczone z NQ=F. Zmiana vs poprzednie rozliczenie NQ=F: 28 184,75.",
     "live_qqq": null,
@@ -27,23 +27,23 @@
   "trend": {
     "status": "WZROSTOWY",
     "basis": "Trend: NQ=F (opóźnienie ok. 10 min) · 15m",
-    "detail": "EMA20 > EMA50 · RSI 56",
-    "ema5": 28188.58,
-    "ema20": 28176.81,
-    "ema50": 28139.02,
-    "rsi14": 56.1,
-    "atr14": 41.98,
-    "ema_gap_atr": 0.9,
-    "ema20_slope_1h": 6.55,
-    "close_15m": 28201.5,
-    "strength": 79,
+    "detail": "EMA20 > EMA50 · RSI 57",
+    "ema5": 28196.97,
+    "ema20": 28180.56,
+    "ema50": 28142.06,
+    "rsi14": 56.5,
+    "atr14": 39.64,
+    "ema_gap_atr": 0.971,
+    "ema20_slope_1h": 8.08,
+    "close_15m": 28206.25,
+    "strength": 81,
     "interval": "15m",
     "source": "NQ=F",
     "move_now": {
       "status": "WZROSTOWY",
       "label": "teraz",
       "basis": "1m · ostatnie 25 min",
-      "bar_ts": 1798512051,
+      "bar_ts": 1798512341,
       "range_high": 28222.25,
       "range_low": 28154.5
     }
@@ -56,8 +56,8 @@
       "title_original": "US markets today: USA Rare Earth, MP Materials and other rare earth stocks jump after escalation in US-China trade war",
       "published_at": "2026-12-29T03:31+01:00",
       "time_pl": "03:31",
-      "title_pl": "Akcje metali ziem rzadkich rosną po zaostrzeniu wojny handlowej",
-      "summary_pl": "Konflikt USA-Chiny wspiera alternatywne surowce, podczas gdy szeroki rynek akcji cierpi.",
+      "title_pl": "Akcje metali ziem rzadkich mocno w górę",
+      "summary_pl": "Napięcia handlowe USA-Chiny napędzają wzrosty alternatywnych dostawców surowców.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "WZROSTOWY",
@@ -71,8 +71,8 @@
       "title_original": "Nasdaq 100 Futures Slide 1% as Cuba Strikes and Looming China Chip Restrictions Rattle Tech Stocks",
       "published_at": "2026-12-29T03:15+01:00",
       "time_pl": "03:15",
-      "title_pl": "Kontrakty na Nasdaq 100 spadają o 1% przez wydarzenia na Kubie i cła na chipy",
-      "summary_pl": "Narastające napięcia geopolityczne oraz restrykcje handlowe negatywnie odbijają się na nastrojach wokół spółek z sektora tech.",
+      "title_pl": "Kontrakty na Nasdaq 100 spadają o 1%",
+      "summary_pl": "Atak na Kubę i ograniczenia eksportu chipów wywołują presję spadkową na technologiczny indeks.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "SPADKOWY",
@@ -187,6 +187,21 @@
       "sentiment_pl": "KORZYSTNA"
     },
     {
+      "id": "6c817ced7d62ec97",
+      "source": "FinancialJuice",
+      "url": "https://www.financialjuice.com/News/9909449/Trump-on-Cuba-Phase-one-starts-now-but-its-not-the-end.aspx?xy=rss",
+      "title_original": "Trump on Cuba: Phase one starts now, but it's not the end",
+      "published_at": "2026-12-28T16:35+01:00",
+      "time_pl": "28.12 16:35",
+      "title_pl": "Trump w sprawie Kuby: Pierwsza faza się zaczyna, ale to nie koniec",
+      "summary_pl": "Zapowiedź dalszych działań wojskowych podtrzymuje napięcia w handlu międzynarodowym.",
+      "category": "WAŻNE",
+      "impact": 4,
+      "direction": "SPADKOWY",
+      "ai": "gemini",
+      "sentiment_pl": "NIEKORZYSTNA"
+    },
+    {
       "id": "146cce5728b4e484",
       "source": "FinancialJuice",
       "url": "https://www.financialjuice.com/News/9909403/US-General-Caine-At-157-AM-ET-the-US-conducted-strikes.aspx?xy=rss",
@@ -216,21 +231,6 @@
       "direction": "NEUTRALNY",
       "ai": "gemini",
       "sentiment_pl": "NEUTRALNA"
-    },
-    {
-      "id": "6c817ced7d62ec97",
-      "source": "FinancialJuice",
-      "url": "https://www.financialjuice.com/News/9909449/Trump-on-Cuba-Phase-one-starts-now-but-its-not-the-end.aspx?xy=rss",
-      "title_original": "Trump on Cuba: Phase one starts now, but it's not the end",
-      "published_at": "2026-12-28T16:35+01:00",
-      "time_pl": "28.12 16:35",
-      "title_pl": "Trump w sprawie Kuby: Pierwsza faza się zaczyna, ale to nie koniec",
-      "summary_pl": "Zapowiedź dalszych działań wojskowych podtrzymuje napięcia w handlu międzynarodowym.",
-      "category": "WAŻNE",
-      "impact": 4,
-      "direction": "SPADKOWY",
-      "ai": "gemini",
-      "sentiment_pl": "NIEKORZYSTNA"
     },
     {
       "id": "e28bfdfc7f852a6b",
@@ -356,7 +356,7 @@
     }
   ],
   "analysis": {
-    "text_pl": "Na wykresie ^NDX (15m) widoczna jest tendencja wzrostowa przy układzie EMA20 > EMA50 oraz RSI na poziomie 56, co wskazuje na przewagę kupujących w ujęciu technicznym. Sentiment na rynkach pozostaje jednak pod presją ostatnich doniesień o amerykańskim ataku wojskowym na Kubę oraz nowych restrykcjach handlowych i ograniczeniach eksportu chipów do Chin.",
+    "text_pl": "Mimo że wskaźniki techniczne na interwale 15m utrzymują układ wzrostowy (EMA20 > EMA50, RSI 57), bieżące nastroje na rynku kształtują nagłe wydarzenia geopolityczne. Głównymi czynnikami wywołującymi presję spadkową na kontrakty są amerykański atak militarny na Kubę oraz nowe restrykcje eksportowe na chipy do Chin.",
     "source": "gemini"
   },
   "meta": {
@@ -377,18 +377,18 @@
       "Yahoo Finance NVDA: 20",
       "Yahoo Finance AAPL: 17",
       "Yahoo Finance MSFT: 20",
-      "Google News Nasdaq: BLAD HTTPError",
+      "Google News Nasdaq: 100",
       "Google News Fed: 100",
-      "Google News Big Tech: BLAD HTTPError",
+      "Google News Big Tech: 100",
       "Google News Geopolitics: 100",
       "Federal Reserve: 20"
     ],
     "push_sent": [],
     "generator": "us100-market-radar backend",
     "ai_state": {
-      "last_attempt_at": "2026-12-29T02:51:03+00:00",
+      "last_attempt_at": "2026-12-29T02:55:55+00:00",
       "last_ok": true,
-      "last_success_at": "2026-12-29T02:51:03+00:00"
+      "last_success_at": "2026-12-29T02:55:55+00:00"
     }
   }
 }
