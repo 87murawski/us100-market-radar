@@ -1,21 +1,21 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T15:51:04+01:00",
-  "updated_time_pl": "15:51",
-  "updated_label": "Aktualizacja: 15:51 (czas PL)",
+  "updated_at": "2026-12-29T15:55:56+01:00",
+  "updated_time_pl": "15:55",
+  "updated_label": "Aktualizacja: 15:55 (czas PL)",
   "market": {
     "symbol": "^NDX",
     "label": "US100 (^NDX · na żywo · nie XTB)",
-    "price": 27870.93,
-    "price_pl": "27 870,9",
+    "price": 27885.0,
+    "price_pl": "27 885,0",
     "prev_close": 27924.63,
-    "change_pct": -0.192,
-    "change_pl": "-0,19% · vs poprzednie zamknięcie ^NDX",
+    "change_pct": -0.142,
+    "change_pl": "-0,14% · vs poprzednie zamknięcie ^NDX",
     "market_open": true,
     "data_stale": false,
     "status": "NA ŻYWO",
-    "last_trade_pl": "29.12.2026 15:51",
-    "last_trade_ts": 1798555863,
+    "last_trade_pl": "29.12.2026 15:55",
+    "last_trade_ts": 1798556153,
     "day_high": 27943.498,
     "day_low": 27860.71,
     "data_ok": true,
@@ -25,32 +25,48 @@
     "delay_minutes": 0
   },
   "trend": {
-    "status": "KONSOLIDACJA",
-    "basis": "Trend na żywo: ^NDX 15:51",
-    "detail": "EMA20 > EMA50 · RSI 50",
-    "ema5": 27887.35,
-    "ema20": 27873.09,
-    "ema50": 27839.34,
-    "rsi14": 50.4,
-    "atr14": 43.14,
-    "ema_gap_atr": 0.782,
-    "ema20_slope_1h": 10.67,
-    "close_15m": 27870.93,
-    "strength": 70,
+    "status": "WZROSTOWY",
+    "basis": "Trend na żywo: ^NDX 15:55",
+    "detail": "EMA20 > EMA50 · RSI 52",
+    "ema5": 27889.81,
+    "ema20": 27873.57,
+    "ema50": 27839.51,
+    "rsi14": 52.3,
+    "atr14": 43.93,
+    "ema_gap_atr": 0.775,
+    "ema20_slope_1h": 11.14,
+    "close_15m": 27885.0,
+    "strength": 72,
     "interval": "15m",
     "source": "^NDX",
-    "source_time_pl": "15:51",
-    "source_change_pct": -0.192,
+    "source_time_pl": "15:55",
+    "source_change_pct": -0.142,
     "move_now": {
       "status": "KONSOLIDACJA",
       "label": "teraz",
       "basis": "1m · ostatnie 25 min",
-      "bar_ts": 1798555859,
+      "bar_ts": 1798556155,
       "range_high": 679.33,
-      "range_low": 676.33
+      "range_low": 677.33
     }
   },
   "news": [
+    {
+      "id": "14f2c020cfdb7cec",
+      "source": "Google News Geopolitics / marketscreener.com",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOLXAzNE55V3FWSThHUWJDZDl6d0dMNGxWTU1uRzlMWFBRWjg5eVpvdGRkY2ZZWXNsVnZFck1kOWxCWVg5ckU4N0liNDQyT0pOWnRxa2lSNlhqYjJ1MW0zcmZqY3c2U0xHMm5hc1N3MklNQWpBdmtONHg1YkZEWjN5SE9CNkRFR3Z5aGNKZDMwWjExdlF3NTVIbkZGaUpaVVlRcy04WFdnVm9VNFdhMDd6TjU2TjJFc1Z5Z2tKUnJwVlVZUS1BZlpCUHdYdXR3ZHYtVzU3SzlGTXJxUQ?oc=5",
+      "title_original": "US Equity Futures Drop Pre-Bell as Traders Continue to Assess Impact of US Attack on Cuba",
+      "published_at": "2026-12-29T13:51+01:00",
+      "time_pl": "13:51",
+      "title_pl": "Spadek kontraktów futures na akcje amerykańskie przed otwarciem sesji, gdyż inwestorzy nadal oceniają wpływ ataku USA na Kubę",
+      "summary_pl": "Istotna wiadomość rynkowa (Google News Geopolitics / marketscreener.com) – warto obserwować reakcję US100.",
+      "category": "WAŻNE",
+      "impact": 4,
+      "direction": "SPADKOWY",
+      "ai": "fallback",
+      "translated_by": "mt",
+      "sentiment_pl": "NIEKORZYSTNA"
+    },
     {
       "id": "e115b76ab63ef96b",
       "source": "Investing.com Stocks",
@@ -67,36 +83,6 @@
       "sentiment_pl": "KORZYSTNA"
     },
     {
-      "id": "ea11686d0f025c65",
-      "source": "Yahoo Finance AAPL",
-      "url": "https://www.tikr.com/blog/cxmt-pentagon-blacklist-micron-hbm-stock?ref=yahoofinance&tlnk=yf-261229-f3xwff88&.tsrc=rss",
-      "title_original": "Plot Twist: Trump’s Pentagon Drops China’s CXMT From Its Blacklist. Micron Falls, but CXMT’s HBM Trails by a Generation",
-      "published_at": "2026-12-29T14:51+01:00",
-      "time_pl": "14:51",
-      "title_pl": "Pentagon usuwa CXMT z czarnej listy; akcje Micron spadają, z korzyścią dla Apple",
-      "summary_pl": "Zmiana restrykcji ułatwia Apple zakup pamięci z Chin, co wpływa na konkurencyjność Micron.",
-      "category": "MAKRO",
-      "impact": 3,
-      "direction": "SPADKOWY",
-      "ai": "gemini",
-      "sentiment_pl": "NIEKORZYSTNA"
-    },
-    {
-      "id": "9bd34afd73bba172",
-      "source": "Google News Fed / Finimize",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1BT05NV0V0UV9jMnFsdDNzbWh0UGF0dGFib1IwYnVZeHpoaXJXSWt2ZDJ3T0lSTXVqODRnSTQxcktLd2ZzSjNjbmNPekdsRVA0NERCMmtLNHN2SVUtQjl6X0NyTEozQ0xmSjVoOHRxWUYxTXNCRmJRY01LMXFPdw?oc=5",
-      "title_original": "Wall Street Futures Slip As Bond Yields Rise",
-      "published_at": "2026-12-29T13:21+01:00",
-      "time_pl": "13:21",
-      "title_pl": "Kontrakty na Wall Street spadają wraz ze wzrostem rentowności obligacji",
-      "summary_pl": "Wyższy koszt kapitału wywołuje presję sprzedażową na akcje spółek z sektora Big Tech.",
-      "category": "RYNEK",
-      "impact": 3,
-      "direction": "SPADKOWY",
-      "ai": "gemini",
-      "sentiment_pl": "NIEKORZYSTNA"
-    },
-    {
       "id": "64055f43437f4270",
       "source": "Google News Big Tech / Crypto Briefing",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8yRWJTaVBiZVAwOURKenlQcXhLV083eG81aTVrWDkwbmhacF8yaFpZM2dmR2duWlpEOUJHZU1jOW9GSU40aFNvMFhaem5Xc2JkZmtieWM0aTZnR3o2aU1IZGxHaU9VNlFfQXlqVHBOMFd0dWFFN3V3?oc=5",
@@ -109,6 +95,22 @@
       "impact": 3,
       "direction": "SPADKOWY",
       "ai": "gemini",
+      "sentiment_pl": "NIEKORZYSTNA"
+    },
+    {
+      "id": "ea11686d0f025c65",
+      "source": "Yahoo Finance AAPL",
+      "url": "https://www.tikr.com/blog/cxmt-pentagon-blacklist-micron-hbm-stock?ref=yahoofinance&tlnk=yf-261229-f3xwff88&.tsrc=rss",
+      "title_original": "Plot Twist: Trump’s Pentagon Drops China’s CXMT From Its Blacklist. Micron Falls, but CXMT’s HBM Trails by a Generation",
+      "published_at": "2026-12-29T14:51+01:00",
+      "time_pl": "14:51",
+      "title_pl": "Niespodziewany zwrot akcji: Pentagon Trumpa usuwa chińską firmę CXMT ze swojej czarnej listy. Micron spada, ale pamięć HBM firmy CXMT pozostaje w tyle o całą generację",
+      "summary_pl": "Wiadomość rynkowa (Yahoo Finance AAPL) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "category": "MAKRO",
+      "impact": 3,
+      "direction": "SPADKOWY",
+      "ai": "fallback",
+      "translated_by": "mt",
       "sentiment_pl": "NIEKORZYSTNA"
     },
     {
@@ -159,6 +161,22 @@
       "sentiment_pl": "NIEKORZYSTNA"
     },
     {
+      "id": "9bd34afd73bba172",
+      "source": "Google News Nasdaq / Finimize",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1BT05NV0V0UV9jMnFsdDNzbWh0UGF0dGFib1IwYnVZeHpoaXJXSWt2ZDJ3T0lSTXVqODRnSTQxcktLd2ZzSjNjbmNPekdsRVA0NERCMmtLNHN2SVUtQjl6X0NyTEozQ0xmSjVoOHRxWUYxTXNCRmJRY01LMXFPdw?oc=5",
+      "title_original": "Wall Street Futures Slip As Bond Yields Rise",
+      "published_at": "2026-12-29T13:21+01:00",
+      "time_pl": "13:21",
+      "title_pl": "Spadek kontraktów futures na Wall Street wraz ze wzrostem rentowności obligacji",
+      "summary_pl": "Informacja makroekonomiczna (Google News Nasdaq / Finimize), która może wpłynąć na nastroje na Nasdaq 100.",
+      "category": "RYNEK",
+      "impact": 3,
+      "direction": "SPADKOWY",
+      "ai": "fallback",
+      "translated_by": "mt",
+      "sentiment_pl": "NIEKORZYSTNA"
+    },
+    {
       "id": "9cdb9feaa8c3cb8b",
       "source": "Google News Big Tech / BigGo Finance",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1YVGI1OGVXZ2QwRWZtLTkzYnZ4cjBYNVBrNG5OZkk5OFBkaklvZVlZb21iOW53Q20ydjY2NVRQR1d1WUtOXzFITGJVZ0FSTkJ4ZFpIeGhYY3c3SWlOdHZlWGo3UWZLU2hGUlN0T0tCWHVCTDF0UlE?oc=5",
@@ -174,33 +192,19 @@
       "sentiment_pl": "KORZYSTNA"
     },
     {
-      "id": "8f52ffd66d10384d",
-      "source": "CNBC Top News",
-      "url": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html",
-      "title_original": "Treasury yields rise, leaving 10-year yield above 5%, as investors look ahead to Fed minutes",
-      "published_at": "2026-12-29T15:45+01:00",
-      "time_pl": "15:45",
-      "title_pl": "Rentowności obligacji skarbowych rosną, a 10-latka przekracza 5% przed publikacją protokołu Fed",
-      "summary_pl": "Wyższe rentowności obligacji wywierają presję na wyceny spółek wzrostowych z Nasdaq.",
-      "category": "MAKRO",
-      "impact": 3,
-      "direction": "SPADKOWY",
-      "ai": "gemini",
-      "sentiment_pl": "NIEKORZYSTNA"
-    },
-    {
       "id": "ab43cde65dd4dc9e",
       "source": "Google News Fed / PrimeXBT",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcUU2WEhDM0FTak9DcENXOHBtTGNTQktCTW14di04YXpRSEN4QllIOGsyMWFVV0FTZ0tIVEJrRFRxT2RqQ3F5U1RMMUZ4OWJaU1cyQUN1QkJTdXlWdFVkWW9ONS1wZEp6SlVfY3BIbTlfYmlFNmxPdGJFZTZnVXJDTVJSSDZMWmx5WjE1Rm5IME9GVFc1a05zV2s5REo1TWlSY3pZb0xPVkRkQQ?oc=5",
       "title_original": "US Economy in 2026: Energy Shock Lifted Inflation and the Fed Raised Rates Twice",
       "published_at": "2026-12-29T13:02+01:00",
       "time_pl": "13:02",
-      "title_pl": "Amerykańska gospodarka w 2026 roku: Szok energetyczny podbił inflację, a Fed podniósł stopy",
-      "summary_pl": "Wyższa inflacja i zacieśnianie polityki przez Fed stanowią długoterminowe zagrożenie dla US100.",
+      "title_pl": "Gospodarka USA w 2026 roku: szok energetyczny podniósł inflację, a Fed dwukrotnie podniósł stopy procentowe",
+      "summary_pl": "Istotna wiadomość rynkowa (Google News Fed / PrimeXBT) – warto obserwować reakcję US100.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "NEUTRALNY",
-      "ai": "gemini",
+      "ai": "fallback",
+      "translated_by": "mt",
       "sentiment_pl": "NEUTRALNA"
     },
     {
@@ -218,6 +222,22 @@
       "ai": "fallback",
       "translated_by": "mt",
       "sentiment_pl": "NEUTRALNA"
+    },
+    {
+      "id": "8f52ffd66d10384d",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html",
+      "title_original": "Treasury yields rise, leaving 10-year yield above 5%, as investors look ahead to Fed minutes",
+      "published_at": "2026-12-29T15:52+01:00",
+      "time_pl": "15:52",
+      "title_pl": "Rentowności obligacji skarbowych rosną, pozostawiając rentowność 10-letnich obligacji powyżej 5% w oczekiwaniu na protokoły Fed",
+      "summary_pl": "Informacja makroekonomiczna (CNBC Top News), która może wpłynąć na nastroje na Nasdaq 100.",
+      "category": "MAKRO",
+      "impact": 3,
+      "direction": "SPADKOWY",
+      "ai": "fallback",
+      "translated_by": "mt",
+      "sentiment_pl": "NIEKORZYSTNA"
     },
     {
       "id": "879b37ea83c8b92c",
@@ -345,30 +365,15 @@
       "ai": "fallback",
       "sentiment_pl": "NEUTRALNA",
       "translated_by": "mt"
-    },
-    {
-      "id": "dbc7240a4a691b55",
-      "source": "Yahoo Finance NDX",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-subdued-cuba-011211746.html?.tsrc=rss",
-      "title_original": "U.S. stock futures subdued as Cuba strikes, AI chip curbs weigh",
-      "published_at": "2026-12-29T02:12+01:00",
-      "time_pl": "02:12",
-      "title_pl": "Kontrakty terminowe na akcje w USA pod prącym wpływem uderzenia na Kubę i ograniczeń chipów",
-      "summary_pl": "Kontrakty futures odzwierciedlają ostrożność inwestorów wobec ryzyka geopolitycznego.",
-      "category": "WAŻNE",
-      "impact": 4,
-      "direction": "SPADKOWY",
-      "ai": "gemini",
-      "sentiment_pl": "NIEKORZYSTNA"
     }
   ],
   "analysis": {
-    "text_pl": "^NDX porusza się w konsolidacji na 15-minutowym interwale, przy wzroście wskaźnika RSI do poziomu 50.4 i zachowaniu średnich kroczących EMA20 powyżej EMA50. Nastroje na rynku kształtują przede wszystkim obawy związane z amerykańskim atakiem na Kubę oraz rosnące rentowności obligacji przed publikacją protokołu Fed.",
-    "source": "gemini"
+    "text_pl": "Na interwale 15m indeks Nasdaq 100 (^NDX) pokazuje tendencję wzrostową (EMA20 > EMA50 · RSI 52), kupujący mają przewagę. Najważniejsze czynniki: „Spadek kontraktów futures na akcje amerykańskie przed otwarciem sesji, gdyż inwestorzy nadal oceniają wpływ ataku USA na Kubę” (wpływ 4/5) oraz „Akcje CXMT rosną po usunięciu firmy z amerykańskiej listy chińskich firm powiązanych z wojskiem” (wpływ 4/5); kierunek warto potwierdzić na wykresie.",
+    "source": "fallback"
   },
   "meta": {
-    "ai": "gemini",
-    "ai_note": "gemini-3.5-flash-lite",
+    "ai": "fallback",
+    "ai_note": "gemini-flash-latest: HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do",
     "news_count": 20,
     "feeds": [
       "FinancialJuice: 100",
@@ -393,8 +398,8 @@
     "push_sent": [],
     "generator": "us100-market-radar backend",
     "ai_state": {
-      "last_attempt_at": "2026-12-29T14:51:04+00:00",
-      "last_ok": true,
+      "last_attempt_at": "2026-12-29T14:55:56+00:00",
+      "last_ok": false,
       "last_success_at": "2026-12-29T14:51:04+00:00"
     }
   }

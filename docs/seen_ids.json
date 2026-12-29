@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-29T14:51:04+00:00",
+  "updated_at": "2026-12-29T14:55:56+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -277,7 +277,8 @@
     "8f52ffd66d10384d": "2026-12-29T13:11:05+00:00",
     "b2fb14efdefb2239": "2026-12-29T13:55:56+00:00",
     "ea11686d0f025c65": "2026-12-29T14:31:23+00:00",
-    "879b37ea83c8b92c": "2026-12-29T14:46:02+00:00"
+    "879b37ea83c8b92c": "2026-12-29T14:46:02+00:00",
+    "14f2c020cfdb7cec": "2026-12-29T14:55:56+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -408,7 +409,8 @@
     "a871689e2e18cace": "2026-12-29T11:21:11+00:00",
     "d3b463e9d733fa4a": "2026-12-29T11:25:50+00:00",
     "10a55a736f4fe2d7": "2026-12-29T12:26:07+00:00",
-    "0cfe5a83e67562d8": "2026-12-29T13:01:41+00:00"
+    "0cfe5a83e67562d8": "2026-12-29T13:01:41+00:00",
+    "14f2c020cfdb7cec": "2026-12-29T14:55:56+00:00"
   },
   "translations": {
     "Stock Market Today, Dec. 28: Markets Weigh Cuba Strike and Trump’s Chip Bill Reversal as Final Trading Week Begins": "Giełda dzisiaj, 28 grudnia: Rynki grożą strajkiem Kuby i cofnięciem ustawy o chipach Trumpa wraz z rozpoczęciem ostatniego tygodnia handlowego",
@@ -531,7 +533,8 @@
     "Treasury yields rise, leaving 10-year yield above 5%, as investors look ahead to Fed minutes": "Rentowności obligacji skarbowych rosną, pozostawiając rentowność 10-letnich obligacji powyżej 5% w oczekiwaniu na protokoły Fed",
     "Dropping CXMT From the Blacklist Makes It Easier for Apple to Buy Chinese Memory. Micron’s Phone Pullback Looks Timely": "Usunięcie CXMT z czarnej listy ułatwia Apple’owi zakup pamięci chińskiej produkcji. Wycofanie się firmy Micron z rynku telefonów wydaje się być działaniem podjętym w odpowiednim momencie",
     "Plot Twist: Trump’s Pentagon Drops China’s CXMT From Its Blacklist. Micron Falls, but CXMT’s HBM Trails by a Generation": "Niespodziewany zwrot akcji: Pentagon Trumpa usuwa chińską firmę CXMT ze swojej czarnej listy. Micron spada, ale pamięć HBM firmy CXMT pozostaje w tyle o całą generację",
-    "Financial predictions: What's next for inflation, interest rates, home prices and credit scores": "Prognozy finansowe: co dalej z inflacją, stopami procentowymi, cenami nieruchomości i scoringiem kredytowym"
+    "Financial predictions: What's next for inflation, interest rates, home prices and credit scores": "Prognozy finansowe: co dalej z inflacją, stopami procentowymi, cenami nieruchomości i scoringiem kredytowym",
+    "US Equity Futures Drop Pre-Bell as Traders Continue to Assess Impact of US Attack on Cuba": "Spadek kontraktów futures na akcje amerykańskie przed otwarciem sesji, gdyż inwestorzy nadal oceniają wpływ ataku USA na Kubę"
   },
   "notified_events": [
     {
