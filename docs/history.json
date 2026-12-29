@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T02:21:06+01:00",
-  "updated_label": "Historia zaktualizowana: 29.12.2026 02:21 (czas PL)",
+  "updated_at": "2026-12-29T02:31:25+01:00",
+  "updated_label": "Historia zaktualizowana: 29.12.2026 02:31 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-29T01:21:06+00:00",
+  "last_headline_ai_at": "2026-12-29T01:31:25+00:00",
   "items": [
     {
       "id": "8f379868b2294460",
@@ -20,6 +20,21 @@
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0zTHN6Zk5CY29BMlFxMURucklNUFk2WHdPN3AxZ0ZHaW9ablc5aFZzSHM3bHlNaF95VFdzUFdTRVZrc1plV05ndUdIckNRRjdPc1djZmltb0xDTDgyVlZyUk8wYjNVZnRsUEpCa05URXk2d3c2clMzOEU2dw?oc=5",
       "ai": "gemini",
       "translated_by": "gemini"
+    },
+    {
+      "id": "3ccffc53c25ab2c5",
+      "title_pl": "Dow spada 57, Nasdaq spada 97, S&P 500 traci 12",
+      "title_original": "Dow Drops 57, Nasdaq Slides 97, S&P 500 Loses 12",
+      "summary_pl": "Wiadomość rynkowa (Google News Nasdaq / TV News Check) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "category": "RYNEK",
+      "impact": 3,
+      "direction": "SPADKOWY",
+      "sentiment_pl": "NIEKORZYSTNA",
+      "published_at": "2026-12-28T22:34+01:00",
+      "datetime_pl": "28.12.2026 22:34",
+      "source": "Google News Nasdaq / TV News Check",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdzVzWV9DQWw5NkRvWENab3YyWXd4OHdyRERZb2dkQkNGUmg5c3JjMWNGSF9UeFpnZWRVRWpiMUtVaE1hTE43bFVoZElDRVlrNmFnemtKWVpuS21DMkUxcFJWdWVsXzhlcjFKVFdNRHRGRWk1bmFpQzFTSzNQLWx1blBZR2xWRW5LeksyZEdBZXQ?oc=5",
+      "ai": "fallback"
     },
     {
       "id": "fb0e3f5b62e6cf86",
@@ -1134,10 +1149,25 @@
     {
       "date": "2026-12-28",
       "date_pl": "poniedziałek, 28.12.2026",
-      "headline_pl": "Kontrakty na Nasdaq 100 spadają w reakcji na sytuację wokół Kuby i spadki spółek technologicznych",
+      "headline_pl": "Spadek kontraktów na Nasdaq 100 i spółek technologicznych w reakcji na działania USA wobec Kuby",
       "headline_source": "gemini",
-      "items_sig": "082633dd4e54",
+      "items_sig": "00ea37438fb8",
       "items": [
+        {
+          "id": "3ccffc53c25ab2c5",
+          "title_pl": "Dow spada 57, Nasdaq spada 97, S&P 500 traci 12",
+          "title_original": "Dow Drops 57, Nasdaq Slides 97, S&P 500 Loses 12",
+          "summary_pl": "Wiadomość rynkowa (Google News Nasdaq / TV News Check) dotycząca spółek lub nastrojów na giełdzie USA.",
+          "category": "RYNEK",
+          "impact": 3,
+          "direction": "SPADKOWY",
+          "sentiment_pl": "NIEKORZYSTNA",
+          "published_at": "2026-12-28T22:34+01:00",
+          "datetime_pl": "28.12.2026 22:34",
+          "source": "Google News Nasdaq / TV News Check",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdzVzWV9DQWw5NkRvWENab3YyWXd4OHdyRERZb2dkQkNGUmg5c3JjMWNGSF9UeFpnZWRVRWpiMUtVaE1hTE43bFVoZElDRVlrNmFnemtKWVpuS21DMkUxcFJWdWVsXzhlcjFKVFdNRHRGRWk1bmFpQzFTSzNQLWx1blBZR2xWRW5LeksyZEdBZXQ?oc=5",
+          "ai": "fallback"
+        },
         {
           "id": "fb0e3f5b62e6cf86",
           "title_pl": "Trump chce niższych stóp procentowych, a Wall Street debatuje",
