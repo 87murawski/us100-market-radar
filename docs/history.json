@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T18:46:14+01:00",
-  "updated_label": "Historia zaktualizowana: 29.12.2026 18:46 (czas PL)",
+  "updated_at": "2026-12-29T18:51:01+01:00",
+  "updated_label": "Historia zaktualizowana: 29.12.2026 18:51 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-29T17:46:14+00:00",
+  "last_headline_ai_at": "2026-12-29T17:51:01+00:00",
   "items": [
     {
       "id": "3bfd6e1c580eb409",
@@ -112,9 +112,9 @@
     },
     {
       "id": "ea63ef9a88bf127e",
-      "title_pl": "Wall Street waha się, amerykańskie obligacje spadają przed publikacją protokołu Fed",
+      "title_pl": "Wall Street nerwowa, obligacje USA spadają w oczekiwaniu na minuty Fedu",
       "title_original": "Wall Street churns, US bonds fall as Fed minutes awaited",
-      "summary_pl": "Oczekiwanie na zapisy z posiedzenia Rezerwy Federalnej wzmiankuje niepewność na giełdach.",
+      "summary_pl": "Oczekiwanie na publikację protokołu z posiedzenia Fedu zwiększa ostrożność inwestorów na rynku akcji.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -203,9 +203,9 @@
     },
     {
       "id": "ea11686d0f025c65",
-      "title_pl": "Pentagon usuwa chińskie CXMT z czarnej listy, Micron spada",
+      "title_pl": "Pentagon usuwa chińskiego CXMT z czarnej listy, akcje Micron spadają",
       "title_original": "Plot Twist: Trump’s Pentagon Drops China’s CXMT From Its Blacklist. Micron Falls, but CXMT’s HBM Trails by a Generation",
-      "summary_pl": "Decyzja ułatwia Apple zakup pamięci z Chin, co wpływa na układy sił w sektorze półprzewodników.",
+      "summary_pl": "Decyzja ułatwia Apple i innym producentom zakup pamięci z Chin, co wpływa na wyceny spółek technologicznych.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -218,9 +218,9 @@
     },
     {
       "id": "74ebbaa5e2f5bdd0",
-      "title_pl": "Cathie Wood stawia 9 milionów dolarów na spółkę techniczną przy spadkach Nvidias",
+      "title_pl": "Cathie Wood inwestuje w technologiczne spółki podczas spadków Nvidii",
       "title_original": "Cathie Wood Bets $9 Million on Tech Stock as Nvidia Slumps",
-      "summary_pl": "Znana inwestor wykorzystuje korektę lidera sztucznej inteligencji do zakupów w sektorze.",
+      "summary_pl": "Duże ruchy funduszy na liderach technologicznych mogą wzmagać zmienność w sektorze półprzewodników.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -230,6 +230,21 @@
       "source": "Google News Big Tech / TradingView",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOd05jMXE4LTVvcExkaWplVzFUM3FBSUNDdkVNYm1fTmNITEl1TXBxV29MdXdSa1Y3S3Vra0NIRnA1V2VESzUwd2owVnczMWxuR2VMQU8zcnpDMWlTODNjSTNVemtxWW9sUnBaVVMtM0s5Sk5WTTY2ZVJ4UUxjak9MM1FqTU1ZdHh5S0NKWTBOOHh2U3JmdERpc1VhUmFwLUVUUkhPVGxHYlEyRjFCYklPdVNRTHlCZ1N0?oc=5",
       "ai": "gemini"
+    },
+    {
+      "id": "f920a4b992f2bcb6",
+      "title_pl": "CNA938 Rewind – Dzisiejsza inwentaryzacja: grożą cła Trumpa, odporność rynków wisi w powietrzu",
+      "title_original": "CNA938 Rewind - Stock take today: Trump tariffs loom, markets resilience hangs in the air",
+      "summary_pl": "Informacja makroekonomiczna (Google News Geopolitics / CNA), która może wpłynąć na nastroje na Nasdaq 100.",
+      "category": "WAŻNE",
+      "impact": 4,
+      "direction": "SPADKOWY",
+      "sentiment_pl": "NIEKORZYSTNA",
+      "published_at": "2026-12-29T14:19+01:00",
+      "datetime_pl": "29.12.2026 14:19",
+      "source": "Google News Geopolitics / CNA",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOUU1VVkJTTlBxUm5OZlVrSXVQbHphZWpVdkNBcm00MW1HNXN6emtMMHhCdWFGWjhPcUt2LUQtbU9MMGotVW53YmUzb0tWNmNFcWFuV1JnT28xS2pBcUpwcV9vejl2VVRwSnNCcG0zcmN6elpTamM1Mk5jTW4tWXN6V25zUzZKQnpGdjc0Z2hCUWgwTXMzVVkwbzlKd0JoVDRRSk5ReWNqQ2Z5U1dCV1B2ckJMTHFDcHRKVzR2RElEcTlKSS1Dck0tVTZGMjFFRWVZMmhYcGRHXzNmVFNZV2ptWFkwZjdoak96YmZfR1M3WXpNMFk?oc=5",
+      "ai": "fallback"
     },
     {
       "id": "8f52ffd66d10384d",
@@ -1750,9 +1765,9 @@
     {
       "date": "2026-12-29",
       "date_pl": "wtorek, 29.12.2026",
-      "headline_pl": "Wall Street spada przez obawy o AI, ograniczenia na chipy w Chinach i rosnące rentowności obligacji",
+      "headline_pl": "Wall Street traci przez obawy wokół AI, ograniczenia chipów w Chinach i rosnące rentowności obligacji",
       "headline_source": "gemini",
-      "items_sig": "2422ebcdc232",
+      "items_sig": "446f12ad9ac0",
       "items": [
         {
           "id": "3bfd6e1c580eb409",
@@ -1861,9 +1876,9 @@
         },
         {
           "id": "ea63ef9a88bf127e",
-          "title_pl": "Wall Street waha się, amerykańskie obligacje spadają przed publikacją protokołu Fed",
+          "title_pl": "Wall Street nerwowa, obligacje USA spadają w oczekiwaniu na minuty Fedu",
           "title_original": "Wall Street churns, US bonds fall as Fed minutes awaited",
-          "summary_pl": "Oczekiwanie na zapisy z posiedzenia Rezerwy Federalnej wzmiankuje niepewność na giełdach.",
+          "summary_pl": "Oczekiwanie na publikację protokołu z posiedzenia Fedu zwiększa ostrożność inwestorów na rynku akcji.",
           "category": "RYNEK",
           "impact": 3,
           "direction": "SPADKOWY",
@@ -1952,9 +1967,9 @@
         },
         {
           "id": "ea11686d0f025c65",
-          "title_pl": "Pentagon usuwa chińskie CXMT z czarnej listy, Micron spada",
+          "title_pl": "Pentagon usuwa chińskiego CXMT z czarnej listy, akcje Micron spadają",
           "title_original": "Plot Twist: Trump’s Pentagon Drops China’s CXMT From Its Blacklist. Micron Falls, but CXMT’s HBM Trails by a Generation",
-          "summary_pl": "Decyzja ułatwia Apple zakup pamięci z Chin, co wpływa na układy sił w sektorze półprzewodników.",
+          "summary_pl": "Decyzja ułatwia Apple i innym producentom zakup pamięci z Chin, co wpływa na wyceny spółek technologicznych.",
           "category": "MAKRO",
           "impact": 3,
           "direction": "SPADKOWY",
@@ -1967,9 +1982,9 @@
         },
         {
           "id": "74ebbaa5e2f5bdd0",
-          "title_pl": "Cathie Wood stawia 9 milionów dolarów na spółkę techniczną przy spadkach Nvidias",
+          "title_pl": "Cathie Wood inwestuje w technologiczne spółki podczas spadków Nvidii",
           "title_original": "Cathie Wood Bets $9 Million on Tech Stock as Nvidia Slumps",
-          "summary_pl": "Znana inwestor wykorzystuje korektę lidera sztucznej inteligencji do zakupów w sektorze.",
+          "summary_pl": "Duże ruchy funduszy na liderach technologicznych mogą wzmagać zmienność w sektorze półprzewodników.",
           "category": "RYNEK",
           "impact": 3,
           "direction": "SPADKOWY",
@@ -1979,6 +1994,21 @@
           "source": "Google News Big Tech / TradingView",
           "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOd05jMXE4LTVvcExkaWplVzFUM3FBSUNDdkVNYm1fTmNITEl1TXBxV29MdXdSa1Y3S3Vra0NIRnA1V2VESzUwd2owVnczMWxuR2VMQU8zcnpDMWlTODNjSTNVemtxWW9sUnBaVVMtM0s5Sk5WTTY2ZVJ4UUxjak9MM1FqTU1ZdHh5S0NKWTBOOHh2U3JmdERpc1VhUmFwLUVUUkhPVGxHYlEyRjFCYklPdVNRTHlCZ1N0?oc=5",
           "ai": "gemini"
+        },
+        {
+          "id": "f920a4b992f2bcb6",
+          "title_pl": "CNA938 Rewind – Dzisiejsza inwentaryzacja: grożą cła Trumpa, odporność rynków wisi w powietrzu",
+          "title_original": "CNA938 Rewind - Stock take today: Trump tariffs loom, markets resilience hangs in the air",
+          "summary_pl": "Informacja makroekonomiczna (Google News Geopolitics / CNA), która może wpłynąć na nastroje na Nasdaq 100.",
+          "category": "WAŻNE",
+          "impact": 4,
+          "direction": "SPADKOWY",
+          "sentiment_pl": "NIEKORZYSTNA",
+          "published_at": "2026-12-29T14:19+01:00",
+          "datetime_pl": "29.12.2026 14:19",
+          "source": "Google News Geopolitics / CNA",
+          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOUU1VVkJTTlBxUm5OZlVrSXVQbHphZWpVdkNBcm00MW1HNXN6emtMMHhCdWFGWjhPcUt2LUQtbU9MMGotVW53YmUzb0tWNmNFcWFuV1JnT28xS2pBcUpwcV9vejl2VVRwSnNCcG0zcmN6elpTamM1Mk5jTW4tWXN6V25zUzZKQnpGdjc0Z2hCUWgwTXMzVVkwbzlKd0JoVDRRSk5ReWNqQ2Z5U1dCV1B2ckJMTHFDcHRKVzR2RElEcTlKSS1Dck0tVTZGMjFFRWVZMmhYcGRHXzNmVFNZV2ptWFkwZjdoak96YmZfR1M3WXpNMFk?oc=5",
+          "ai": "fallback"
         },
         {
           "id": "8f52ffd66d10384d",

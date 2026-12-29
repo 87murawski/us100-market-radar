@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-29T17:46:14+00:00",
+  "updated_at": "2026-12-29T17:51:01+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -298,7 +298,8 @@
     "e48c649af52fc560": "2026-12-29T17:16:25+00:00",
     "3bfd6e1c580eb409": "2026-12-29T17:21:10+00:00",
     "76cb3271fc9cf5a8": "2026-12-29T17:31:23+00:00",
-    "7bfadcaacfa114b9": "2026-12-29T17:31:23+00:00"
+    "7bfadcaacfa114b9": "2026-12-29T17:31:23+00:00",
+    "f920a4b992f2bcb6": "2026-12-29T17:51:01+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -433,7 +434,8 @@
     "14f2c020cfdb7cec": "2026-12-29T14:55:56+00:00",
     "555730f3493f0d76": "2026-12-29T15:21:29+00:00",
     "6b6dcc648b04e94a": "2026-12-29T17:05:56+00:00",
-    "7bfadcaacfa114b9": "2026-12-29T17:31:23+00:00"
+    "7bfadcaacfa114b9": "2026-12-29T17:31:23+00:00",
+    "f920a4b992f2bcb6": "2026-12-29T17:51:01+00:00"
   },
   "translations": {
     "Stock Market Today, Dec. 28: Markets Weigh Cuba Strike and Trump’s Chip Bill Reversal as Final Trading Week Begins": "Giełda dzisiaj, 28 grudnia: Rynki grożą strajkiem Kuby i cofnięciem ustawy o chipach Trumpa wraz z rozpoczęciem ostatniego tygodnia handlowego",
@@ -571,7 +573,8 @@
     "S&P 500 slips at the open as China chip curbs and Treasury yields weigh on Wall Street": "S&P 500 traci na otwarciu, gdy na Wall Street odbijają się spadki cen chipów w Chinach i rentowności obligacji skarbowych",
     "Exchange-Traded Funds, Equity Futures Lower Pre-Bell Tuesday as Traders Assess Cuba Developments": "Fundusze giełdowe i kontrakty terminowe na akcje spadają we wtorek przed dzwonkiem, gdy inwestorzy oceniają rozwój sytuacji na Kubie",
     "S&P 500 Futures Fall in Premarket Trading; Lincoln National, IonQ Lead": "Spadek kontraktów terminowych na S&P 500; Lincoln National, kierownik IonQ",
-    "Apple Wants CXMT Chips, and The Pentagon Just Took It Off the China Military List": "Apple chce chipów CXMT, a Pentagon właśnie usunął je z chińskiej listy wojskowej"
+    "Apple Wants CXMT Chips, and The Pentagon Just Took It Off the China Military List": "Apple chce chipów CXMT, a Pentagon właśnie usunął je z chińskiej listy wojskowej",
+    "CNA938 Rewind - Stock take today: Trump tariffs loom, markets resilience hangs in the air": "CNA938 Rewind – Dzisiejsza inwentaryzacja: grożą cła Trumpa, odporność rynków wisi w powietrzu"
   },
   "notified_events": [
     {
@@ -718,6 +721,11 @@
       "id": "7bfadcaacfa114b9",
       "title": "US VP Vance and Israel's Alon to discuss way forward in Iran war - Axios.",
       "at": "2026-12-29T17:31:23+00:00"
+    },
+    {
+      "id": "f920a4b992f2bcb6",
+      "title": "CNA938 Rewind - Stock take today: Trump tariffs loom, markets resilience hangs in the air",
+      "at": "2026-12-29T17:51:01+00:00"
     }
   ]
 }
