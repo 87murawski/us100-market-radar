@@ -1,10 +1,25 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T12:16:10+01:00",
-  "updated_label": "Historia zaktualizowana: 29.12.2026 12:16 (czas PL)",
+  "updated_at": "2026-12-29T12:21:11+01:00",
+  "updated_label": "Historia zaktualizowana: 29.12.2026 12:21 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-29T11:05:58+00:00",
+  "last_headline_ai_at": "2026-12-29T11:21:11+00:00",
   "items": [
+    {
+      "id": "a871689e2e18cace",
+      "title_pl": "Tusk: Polska jest gotowa przyjąć amerykańską bazę wojskową w dowolnym momencie",
+      "title_original": "Tusk: Poland prepared to host US military base at any time",
+      "summary_pl": "Wiadomość rynkowa (FinancialJuice) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "category": "WAŻNE",
+      "impact": 4,
+      "direction": "NEUTRALNY",
+      "sentiment_pl": "NEUTRALNA",
+      "published_at": "2026-12-29T12:18+01:00",
+      "datetime_pl": "29.12.2026 12:18",
+      "source": "FinancialJuice",
+      "url": "https://www.financialjuice.com/News/9910350/Tusk-Poland-prepared-to-host-US-military-base-at-any-time.aspx",
+      "ai": "fallback"
+    },
     {
       "id": "593a12115ba10898",
       "title_pl": "Rynki w USA rozważają skutki ataku na Kubę i publikację protokołu Fedu pod koniec 2026 roku",
@@ -1288,10 +1303,25 @@
     {
       "date": "2026-12-29",
       "date_pl": "wtorek, 29.12.2026",
-      "headline_pl": "Rynki w USA rozważają skutki ataku na Kubę i publikację protokołu Fedu pod koniec 2026 roku",
-      "headline_source": "fallback",
-      "items_sig": "ee0753d137c6",
+      "headline_pl": "Rynki ważą skutki ataku na Kubę i protokół Fedu, a ograniczenia chipowe testują rozejm z Chinami",
+      "headline_source": "gemini",
+      "items_sig": "04409f6eeb89",
       "items": [
+        {
+          "id": "a871689e2e18cace",
+          "title_pl": "Tusk: Polska jest gotowa przyjąć amerykańską bazę wojskową w dowolnym momencie",
+          "title_original": "Tusk: Poland prepared to host US military base at any time",
+          "summary_pl": "Wiadomość rynkowa (FinancialJuice) dotycząca spółek lub nastrojów na giełdzie USA.",
+          "category": "WAŻNE",
+          "impact": 4,
+          "direction": "NEUTRALNY",
+          "sentiment_pl": "NEUTRALNA",
+          "published_at": "2026-12-29T12:18+01:00",
+          "datetime_pl": "29.12.2026 12:18",
+          "source": "FinancialJuice",
+          "url": "https://www.financialjuice.com/News/9910350/Tusk-Poland-prepared-to-host-US-military-base-at-any-time.aspx",
+          "ai": "fallback"
+        },
         {
           "id": "593a12115ba10898",
           "title_pl": "Rynki w USA rozważają skutki ataku na Kubę i publikację protokołu Fedu pod koniec 2026 roku",
@@ -1447,8 +1477,8 @@
     {
       "date": "2026-12-28",
       "date_pl": "poniedziałek, 28.12.2026",
-      "headline_pl": "Amerykańskie spółki technologiczne i chińskie akcje spadają wspólnie; Kontrakty na Nasdaq 100 tracą ponad 1%",
-      "headline_source": "fallback",
+      "headline_pl": "Kontrakty na Nasdaq 100 spadają pod wpływem ryzyka geopolitycznego po ataku na Kubę oraz słabości producentów chipów",
+      "headline_source": "gemini",
       "items_sig": "3166c0180768",
       "items": [
         {
