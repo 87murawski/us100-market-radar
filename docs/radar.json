@@ -1,23 +1,23 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T04:16:07+01:00",
-  "updated_time_pl": "04:16",
-  "updated_label": "Aktualizacja: 04:16 (czas PL)",
+  "updated_at": "2026-12-29T04:21:06+01:00",
+  "updated_time_pl": "04:21",
+  "updated_label": "Aktualizacja: 04:21 (czas PL)",
   "market": {
     "symbol": "NQ=F",
     "label": "US100 (NQ=F · opóźnienie ok. 10 min · nie XTB)",
-    "price": 28206.0,
-    "price_pl": "28 206,0",
+    "price": 28212.75,
+    "price_pl": "28 212,8",
     "prev_close": 28184.75,
-    "change_pct": 0.075,
-    "change_pl": "+0,08% · vs poprzednie rozliczenie NQ=F",
+    "change_pct": 0.099,
+    "change_pl": "+0,10% · vs poprzednie rozliczenie NQ=F",
     "market_open": true,
     "data_stale": false,
     "status": "OTWARTY",
-    "last_trade_pl": "29.12.2026 04:06",
-    "last_trade_ts": 1798513565,
+    "last_trade_pl": "29.12.2026 04:11",
+    "last_trade_ts": 1798513864,
     "day_high": 28238.5,
-    "day_low": 28130.25,
+    "day_low": 28130.5,
     "data_ok": true,
     "note": "Cena kontraktu futures NQ=F z Yahoo Finance jest opóźniona o ok. 10 min i może różnić się od XTB. Tendencja i strzałka 'teraz' są liczone z NQ=F. Zmiana vs poprzednie rozliczenie NQ=F: 28 184,75.",
     "live_qqq": null,
@@ -27,24 +27,24 @@
   "trend": {
     "status": "WZROSTOWY",
     "basis": "Trend: NQ=F (opóźnienie ok. 10 min) · 15m",
-    "detail": "EMA20 > EMA50 · RSI 56",
-    "ema5": 28200.87,
-    "ema20": 28183.35,
-    "ema50": 28144.73,
-    "rsi14": 56.4,
-    "atr14": 39.83,
-    "ema_gap_atr": 0.97,
-    "ema20_slope_1h": 12.38,
-    "close_15m": 28206.0,
-    "strength": 81,
+    "detail": "EMA20 > EMA50 · RSI 58",
+    "ema5": 28203.12,
+    "ema20": 28183.97,
+    "ema50": 28144.98,
+    "rsi14": 57.7,
+    "atr14": 39.96,
+    "ema_gap_atr": 0.976,
+    "ema20_slope_1h": 13.03,
+    "close_15m": 28212.75,
+    "strength": 82,
     "interval": "15m",
     "source": "NQ=F",
     "move_now": {
       "status": "KONSOLIDACJA",
       "label": "teraz",
       "basis": "1m · ostatnie 25 min",
-      "bar_ts": 1798513565,
-      "range_high": 28215.0,
+      "bar_ts": 1798513864,
+      "range_high": 28214.25,
       "range_low": 28184.0
     }
   },
@@ -71,8 +71,8 @@
       "title_original": "Nasdaq 100 Futures Slide 1% as Cuba Strikes and Looming China Chip Restrictions Rattle Tech Stocks",
       "published_at": "2026-12-29T03:15+01:00",
       "time_pl": "03:15",
-      "title_pl": "Kontrakty na Nasdaq 100 spadają o 1% po atakach na Kubę i ograniczeniach na chipy",
-      "summary_pl": "Napięcia geopolityczne i restrykcje eksportowe wywołują presję spadkową na technologiczny indeks.",
+      "title_pl": "Kontrakty na Nasdaq 100 spadają o 1% po atakach na Kubę i ograniczeniach eksportu chipów do Chin",
+      "summary_pl": "Geopolityczne napięcia i restrykcje handlowe wywołują presję spadkową na technologiczny indeks.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "SPADKOWY",
@@ -186,21 +186,6 @@
       "sentiment_pl": "NIEKORZYSTNA"
     },
     {
-      "id": "eb9c315c119e5457",
-      "source": "Google News Big Tech / BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1NZ0J5NHhoZnAzV21ucEpvN1liTXJqeUN1MGR2QUxwOFRqLU1KY1NQSG4xLUU1QlpWYVllU0RZb1o1Sm1jUkl6WGlZYmN1WU1HdEJYT1FIbjROV3Z1Q3F4UlRZTURGbVdlQlM1OTllM0QzMXpfMmc?oc=5",
-      "title_original": "US Tech Stocks and China Concept Stocks Fall in Tandem; Nvidia Drops Over 2%, Bilibili Plunges More Than 6%",
-      "published_at": "2026-12-28T17:55+01:00",
-      "time_pl": "28.12 17:55",
-      "title_pl": "Amerykańskie spółki technologiczne i chińskie akcje spadają wspólnie",
-      "summary_pl": "Nvidia traci ponad 2% w obliczu globalnego pogorszenia nastrojów ryzyka.",
-      "category": "WAŻNE",
-      "impact": 4,
-      "direction": "SPADKOWY",
-      "ai": "gemini",
-      "sentiment_pl": "NIEKORZYSTNA"
-    },
-    {
       "id": "37f238256503655c",
       "source": "FinancialJuice",
       "url": "https://www.financialjuice.com/News/9909788/US-Central-Command-destroyed-iranian-sea-drone-suspected-of-planting-mines-in-Strait-of-Hormuz.aspx?xy=rss",
@@ -214,6 +199,21 @@
       "direction": "NEUTRALNY",
       "ai": "gemini",
       "sentiment_pl": "NEUTRALNA"
+    },
+    {
+      "id": "eb9c315c119e5457",
+      "source": "Google News Big Tech / BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1NZ0J5NHhoZnAzV21ucEpvN1liTXJqeUN1MGR2QUxwOFRqLU1KY1NQSG4xLUU1QlpWYVllU0RZb1o1Sm1jUkl6WGlZYmN1WU1HdEJYT1FIbjROV3Z1Q3F4UlRZTURGbVdlQlM1OTllM0QzMXpfMmc?oc=5",
+      "title_original": "US Tech Stocks and China Concept Stocks Fall in Tandem; Nvidia Drops Over 2%, Bilibili Plunges More Than 6%",
+      "published_at": "2026-12-28T17:55+01:00",
+      "time_pl": "28.12 17:55",
+      "title_pl": "Amerykańskie spółki technologiczne i chińskie akcje spadają wspólnie",
+      "summary_pl": "Nvidia traci ponad 2% w obliczu globalnego pogorszenia nastrojów ryzyka.",
+      "category": "WAŻNE",
+      "impact": 4,
+      "direction": "SPADKOWY",
+      "ai": "gemini",
+      "sentiment_pl": "NIEKORZYSTNA"
     },
     {
       "id": "3df07cea4bc9cdcd",
@@ -356,7 +356,7 @@
     }
   ],
   "analysis": {
-    "text_pl": "Wskaźnik ^NDX utrzymuje tendencję wzrostową na interwale 15-minutowym, gdzie EMA20 pozostaje powyżej EMA50 przy wskaźniku RSI na poziomie 56. Niemniej jednak rynki pozostają pod silną presją geopoliticalną wywołaną amerykańskim atakiem na Kubę oraz nowymi restrykcjami eksportowymi na chipy sztucznej inteligencji.",
+    "text_pl": "Indeks QQQ na interwale 15-minutowym utrzymuje krótkoterminową tendencję wzrostową (EMA20 > EMA50, RSI 58), mimo nocnego pogorszenia nastrojów. Presję na rynki wywołują przede wszystkim nagły amerykański atak militarny na Kubę oraz nowe restrykcje eksportowe na chipy do Chin.",
     "source": "gemini"
   },
   "meta": {
@@ -377,20 +377,18 @@
       "Yahoo Finance NVDA: 20",
       "Yahoo Finance AAPL: 17",
       "Yahoo Finance MSFT: 20",
-      "Google News Nasdaq: BLAD HTTPError",
+      "Google News Nasdaq: 100",
       "Google News Fed: 100",
       "Google News Big Tech: 100",
-      "Google News Geopolitics: BLAD HTTPError",
+      "Google News Geopolitics: 100",
       "Federal Reserve: 20"
     ],
-    "push_sent": [
-      "USA zniszczyły irańskiego drona morskiego w Cieśninie Ormuz"
-    ],
+    "push_sent": [],
     "generator": "us100-market-radar backend",
     "ai_state": {
-      "last_attempt_at": "2026-12-29T03:16:07+00:00",
+      "last_attempt_at": "2026-12-29T03:21:06+00:00",
       "last_ok": true,
-      "last_success_at": "2026-12-29T03:16:07+00:00"
+      "last_success_at": "2026-12-29T03:21:06+00:00"
     }
   }
 }
