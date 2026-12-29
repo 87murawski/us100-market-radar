@@ -1,63 +1,63 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T10:41:09+01:00",
-  "updated_time_pl": "10:41",
-  "updated_label": "Aktualizacja: 10:41 (czas PL)",
+  "updated_at": "2026-12-29T10:46:05+01:00",
+  "updated_time_pl": "10:46",
+  "updated_label": "Aktualizacja: 10:46 (czas PL)",
   "market": {
     "symbol": "NQ=F",
     "label": "US100 (NQ=F · opóźnienie ok. 10 min · nie XTB)",
-    "price": 28151.5,
-    "price_pl": "28 151,5",
+    "price": 28149.25,
+    "price_pl": "28 149,2",
     "prev_close": 28184.75,
-    "change_pct": -0.118,
-    "change_pl": "-0,12% · vs poprzednie rozliczenie NQ=F",
+    "change_pct": -0.126,
+    "change_pl": "-0,13% · vs poprzednie rozliczenie NQ=F",
     "market_open": true,
     "data_stale": false,
     "status": "OTWARTY",
-    "last_trade_pl": "29.12.2026 10:31",
-    "last_trade_ts": 1798536666,
+    "last_trade_pl": "29.12.2026 10:36",
+    "last_trade_ts": 1798536961,
     "day_high": 28259.0,
     "day_low": 28130.25,
     "data_ok": true,
     "note": "Cena kontraktu futures NQ=F z Yahoo Finance jest opóźniona o ok. 10 min i może różnić się od XTB. Tendencja i strzałka 'teraz' są liczone na żywo z QQQ. Zmiana vs poprzednie rozliczenie NQ=F: 28 184,75.",
     "live_qqq": {
       "symbol": "QQQ",
-      "price": 677.46,
+      "price": 677.08,
       "prev_close": 680.84,
-      "change_pct": -0.497,
-      "time_pl": "10:39",
-      "time_ts": 1798537194,
-      "label": "QQQ na żywo: -0,50% (10:39) · nie XTB",
-      "change_15m_pct": -0.054,
-      "change_15m_label": "15 min: -0,05%"
+      "change_pct": -0.553,
+      "time_pl": "10:45",
+      "time_ts": 1798537522,
+      "label": "QQQ na żywo: -0,55% (10:45) · nie XTB",
+      "change_15m_pct": -0.118,
+      "change_15m_label": "15 min: -0,12%"
     },
     "change_reference": "vs poprzednie rozliczenie NQ=F",
     "delay_minutes": 10
   },
   "trend": {
     "status": "SPADKOWY",
-    "basis": "Trend na żywo: QQQ 10:39",
-    "detail": "Cena < EMA20 · RSI 43 (tło: EMA20 > EMA50) · QQQ -0,50% (przed sesją)",
-    "ema5": 677.83,
-    "ema20": 678.24,
-    "ema50": 677.71,
-    "rsi14": 43.4,
-    "atr14": 0.75,
-    "ema_gap_atr": 0.699,
-    "ema20_slope_1h": -0.3,
-    "close_15m": 677.46,
-    "strength": 61,
+    "basis": "Trend na żywo: QQQ 10:45",
+    "detail": "Cena < EMA20 · RSI 41 (tło: EMA20 > EMA50) · QQQ -0,55% (przed sesją)",
+    "ema5": 677.65,
+    "ema20": 678.18,
+    "ema50": 677.69,
+    "rsi14": 40.5,
+    "atr14": 0.78,
+    "ema_gap_atr": 0.633,
+    "ema20_slope_1h": -0.36,
+    "close_15m": 677.08,
+    "strength": 56,
     "interval": "15m",
     "source": "QQQ",
-    "source_time_pl": "10:39",
-    "source_change_pct": -0.497,
+    "source_time_pl": "10:45",
+    "source_change_pct": -0.553,
     "move_now": {
-      "status": "KONSOLIDACJA",
+      "status": "SPADKOWY",
       "label": "teraz",
       "basis": "1m · ostatnie 25 min",
-      "bar_ts": 1798537194,
-      "range_high": 678.23,
-      "range_low": 677.43
+      "bar_ts": 1798537522,
+      "range_high": 678.1,
+      "range_low": 677.08
     }
   },
   "news": [
@@ -184,7 +184,7 @@
     },
     {
       "id": "fb0e3f5b62e6cf86",
-      "source": "Google News Nasdaq / Barron's",
+      "source": "Google News Fed / Barron's",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZHV2ZnBLV2NpaExLUkJnaEFGUUpNNnQzdmhRZzNTY3F1SXp4S015ZkxRSWlvVVhZelJSZjNSV2RGbVJKMUZhV0VJRlZVb2Q1V0hrZGg0SHBobTJNYWotM1dzeDFKZ2QzSElsemdHRVV4aFFVV2tBRXhWT2h2ZUxfQUNGRWprdw?oc=5",
       "title_original": "Trump Wants Lower Interest Rates. Wall Street Is Debating How High They’ll Go.",
       "published_at": "2026-12-28T22:21+01:00",
@@ -212,6 +212,21 @@
       "ai": "fallback",
       "translated_by": "mt",
       "sentiment_pl": "KORZYSTNA"
+    },
+    {
+      "id": "6c817ced7d62ec97",
+      "source": "FinancialJuice",
+      "url": "https://www.financialjuice.com/News/9909449/Trump-on-Cuba-Phase-one-starts-now-but-its-not-the-end.aspx?xy=rss",
+      "title_original": "Trump on Cuba: Phase one starts now, but it's not the end",
+      "published_at": "2026-12-28T16:35+01:00",
+      "time_pl": "28.12 16:35",
+      "title_pl": "Trump w sprawie Kuby: pierwsza faza się zaczyna, ale to nie koniec",
+      "summary_pl": "Zapowiedź dalszych działań politycznych i militarnych utrzymuje podwyższone ryzyko dla rynków.",
+      "category": "WAŻNE",
+      "impact": 4,
+      "direction": "SPADKOWY",
+      "ai": "gemini",
+      "sentiment_pl": "NIEKORZYSTNA"
     },
     {
       "id": "37983f9be9fce60e",
@@ -351,25 +366,10 @@
       "ai": "fallback",
       "translated_by": "mt",
       "sentiment_pl": "NEUTRALNA"
-    },
-    {
-      "id": "6c817ced7d62ec97",
-      "source": "FinancialJuice",
-      "url": "https://www.financialjuice.com/News/9909449/Trump-on-Cuba-Phase-one-starts-now-but-its-not-the-end.aspx?xy=rss",
-      "title_original": "Trump on Cuba: Phase one starts now, but it's not the end",
-      "published_at": "2026-12-28T16:35+01:00",
-      "time_pl": "28.12 16:35",
-      "title_pl": "Trump w sprawie Kuby: pierwsza faza się zaczyna, ale to nie koniec",
-      "summary_pl": "Zapowiedź dalszych działań politycznych i militarnych utrzymuje podwyższone ryzyko dla rynków.",
-      "category": "WAŻNE",
-      "impact": 4,
-      "direction": "SPADKOWY",
-      "ai": "gemini",
-      "sentiment_pl": "NIEKORZYSTNA"
     }
   ],
   "analysis": {
-    "text_pl": "Instrument QQQ notuje spadek poniżej EMA20 przy wskaźniku RSI na poziomie 43, co odzwierciedla trwającą presję niedźwiedzi. Sentyment na rynkach kształtują przede wszystkim amerykański atak militarny na Kubę oraz obawy przed nowymi ograniczeniami eksportu chipów do Chin.",
+    "text_pl": "Instrument QQQ znajduje się w tendencji spadkowej poniżej EMA20 przy wskaźniku RSI na poziomie 41. Presję na indeks wywierają przede wszystkim eskalacja napięć geopolitycznych po ataku USA na Kubę oraz obawy związane z ograniczeniami eksportu chipów.",
     "source": "gemini"
   },
   "meta": {
@@ -390,7 +390,7 @@
       "Yahoo Finance NVDA: 17",
       "Yahoo Finance AAPL: 18",
       "Yahoo Finance MSFT: 19",
-      "Google News Nasdaq: 100",
+      "Google News Nasdaq: BLAD HTTPError",
       "Google News Fed: 100",
       "Google News Big Tech: 100",
       "Google News Geopolitics: 100",
@@ -399,9 +399,9 @@
     "push_sent": [],
     "generator": "us100-market-radar backend",
     "ai_state": {
-      "last_attempt_at": "2026-12-29T09:41:09+00:00",
+      "last_attempt_at": "2026-12-29T09:46:05+00:00",
       "last_ok": true,
-      "last_success_at": "2026-12-29T09:41:09+00:00"
+      "last_success_at": "2026-12-29T09:46:05+00:00"
     }
   }
 }
