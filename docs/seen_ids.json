@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-29T17:01:35+00:00",
+  "updated_at": "2026-12-29T17:05:56+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -292,7 +292,8 @@
     "0857220ab826af20": "2026-12-29T16:11:04+00:00",
     "4f2ee38d2543e6cb": "2026-12-29T17:01:35+00:00",
     "4b709e2d3f931cfb": "2026-12-29T17:01:35+00:00",
-    "9c80c8668dc411d7": "2026-12-29T17:01:35+00:00"
+    "9c80c8668dc411d7": "2026-12-29T17:01:35+00:00",
+    "6b6dcc648b04e94a": "2026-12-29T17:05:56+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -425,7 +426,8 @@
     "10a55a736f4fe2d7": "2026-12-29T12:26:07+00:00",
     "0cfe5a83e67562d8": "2026-12-29T13:01:41+00:00",
     "14f2c020cfdb7cec": "2026-12-29T14:55:56+00:00",
-    "555730f3493f0d76": "2026-12-29T15:21:29+00:00"
+    "555730f3493f0d76": "2026-12-29T15:21:29+00:00",
+    "6b6dcc648b04e94a": "2026-12-29T17:05:56+00:00"
   },
   "translations": {
     "Stock Market Today, Dec. 28: Markets Weigh Cuba Strike and Trump’s Chip Bill Reversal as Final Trading Week Begins": "Giełda dzisiaj, 28 grudnia: Rynki grożą strajkiem Kuby i cofnięciem ustawy o chipach Trumpa wraz z rozpoczęciem ostatniego tygodnia handlowego",
@@ -559,7 +561,8 @@
     "US AI chip curbs have made rare-earth stocks a bet on who can supply magnets from outside China": "Amerykańskie ograniczenia dotyczące chipów AI sprawiły, że akcje spółek zajmujących się metalami ziem rzadkich stały się zakładem o to, kto będzie w stanie dostarczać magnesy spoza Chin.",
     "Apple (AAPL) Surged Following Record June Quarter Revenue and iPhone Growth": "Apple (AAPL) odnotowało gwałtowny wzrost w związku z rekordowymi przychodami w czerwcu w kwartale i wzrostem iPhone'a",
     "AMD Stock Doubled Because Its Profits Did": "Akcje AMD podwoiły się ze względu na zyski",
-    "Cyber stocks are up on Alphabet's AI breach — plus, our next moves on Anthropic, SpaceX": "Akcje spółek cybernetycznych rosną w związku z naruszeniem sztucznej inteligencji Alphabet, a także nasze kolejne posunięcia w sprawie Anthropic i SpaceX"
+    "Cyber stocks are up on Alphabet's AI breach — plus, our next moves on Anthropic, SpaceX": "Akcje spółek cybernetycznych rosną w związku z naruszeniem sztucznej inteligencji Alphabet, a także nasze kolejne posunięcia w sprawie Anthropic i SpaceX",
+    "S&P 500 slips at the open as China chip curbs and Treasury yields weigh on Wall Street": "S&P 500 traci na otwarciu, gdy na Wall Street odbijają się spadki cen chipów w Chinach i rentowności obligacji skarbowych"
   },
   "notified_events": [
     {
@@ -696,6 +699,11 @@
       "id": "a871689e2e18cace",
       "title": "Tusk: Poland prepared to host US military base at any time",
       "at": "2026-12-29T11:21:11+00:00"
+    },
+    {
+      "id": "6b6dcc648b04e94a",
+      "title": "S&P 500 slips at the open as China chip curbs and Treasury yields weigh on Wall Street",
+      "at": "2026-12-29T17:05:56+00:00"
     }
   ]
 }

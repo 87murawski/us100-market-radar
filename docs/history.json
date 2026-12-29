@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T18:01:35+01:00",
-  "updated_label": "Historia zaktualizowana: 29.12.2026 18:01 (czas PL)",
+  "updated_at": "2026-12-29T18:05:56+01:00",
+  "updated_label": "Historia zaktualizowana: 29.12.2026 18:05 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-29T17:01:35+00:00",
+  "last_headline_ai_at": "2026-12-29T17:05:56+00:00",
   "items": [
     {
       "id": "4b709e2d3f931cfb",
@@ -79,6 +79,21 @@
       "source": "Google News Nasdaq / AFR",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZGpYTXF1OFFpM2h4U21Bd3NDRXNpUlQ5OXV1OXJfV0lPcC1ISHdfbmdrV1dJQWNjVDJiaGNZQUdkRzNQWXBfUWZHR3pacnA3djlXRndRS0d2RUVkRXhROVZPSDhoeHNYWFI1Rzh0OUFsVy1wUmxDbWFCOWNXMjNtYkxrNlFEcmlWVHlMQmZ0NmlHV0IyM2t4aHA1M1R6b1o5M0FtRXU1c21jU25ZMVhtSlFQQkw?oc=5",
       "ai": "gemini"
+    },
+    {
+      "id": "6b6dcc648b04e94a",
+      "title_pl": "S&P 500 traci na otwarciu, gdy na Wall Street odbijają się spadki cen chipów w Chinach i rentowności obligacji skarbowych",
+      "title_original": "S&P 500 slips at the open as China chip curbs and Treasury yields weigh on Wall Street",
+      "summary_pl": "Informacja makroekonomiczna (Google News Nasdaq / PrimeXBT), która może wpłynąć na nastroje na Nasdaq 100.",
+      "category": "WAŻNE",
+      "impact": 4,
+      "direction": "SPADKOWY",
+      "sentiment_pl": "NIEKORZYSTNA",
+      "published_at": "2026-12-29T16:02+01:00",
+      "datetime_pl": "29.12.2026 16:02",
+      "source": "Google News Nasdaq / PrimeXBT",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNN1ZvTWZCSnhvVTM0R0d3ODB4QV9FX0UzYXE4cEpKMS1FazR1NXl4cXBOLTJHZURWSUdKaVUyajhOd2tYeWpzYnA2SFo2alN2WU96YU8zQUJYWlB4NE9oNkJhWmtLRG0tc0NqV0RDZEZOem9mWlRpZ0pBTWU2N0lSZWgtWXhVc0F6Z3dfRW1meW5adkNjUHAyaG9acDZ6bHFGc2paS3Vua0xPVGs?oc=5",
+      "ai": "fallback"
     },
     {
       "id": "bd0d54137db85f82",
@@ -448,21 +463,6 @@
       "datetime_pl": "29.12.2026 07:42",
       "source": "Yahoo Finance NVDA",
       "url": "https://www.tikr.com/blog/take-the-capital-when-its-available-says-goldmans-ceo-spacex-needs-it-for-a-reported-250-billion-of-nvidia-chips?ref=yahoofinance&tlnk=yf-261229-hppfp7g6&.tsrc=rss",
-      "ai": "gemini"
-    },
-    {
-      "id": "697705ca03953e85",
-      "title_pl": "Zaostrzone amerykańskie ograniczenia chipowe wystawiają na próbę rozejm handlowy z Pekinem",
-      "title_original": "Tougher U.S. chip curbs put Washington and Beijing’s trade truce to test",
-      "summary_pl": "Nowe bariery handlowe stwarzają ryzyko dla przychodów amerykańskich gigantów technologicznych.",
-      "category": "WAŻNE",
-      "impact": 4,
-      "direction": "SPADKOWY",
-      "sentiment_pl": "NIEKORZYSTNA",
-      "published_at": "2026-12-29T05:42+01:00",
-      "datetime_pl": "29.12.2026 05:42",
-      "source": "CNBC Top News",
-      "url": "https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html",
       "ai": "gemini"
     },
     {
@@ -1690,9 +1690,9 @@
     {
       "date": "2026-12-29",
       "date_pl": "wtorek, 29.12.2026",
-      "headline_pl": "Spadek kontraktów na Wall Street w obliczu napięć geopolitycznych, ograniczeń chipowych i rosnących rentowności obligacji",
+      "headline_pl": "Spadki na Wall Street w obliczu restrykcji wobec chipów, napięć z Chinami i rosnących rentowności obligacji",
       "headline_source": "gemini",
-      "items_sig": "207aec3b1a06",
+      "items_sig": "06857f6e389f",
       "items": [
         {
           "id": "4b709e2d3f931cfb",
@@ -1768,6 +1768,21 @@
           "source": "Google News Nasdaq / AFR",
           "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZGpYTXF1OFFpM2h4U21Bd3NDRXNpUlQ5OXV1OXJfV0lPcC1ISHdfbmdrV1dJQWNjVDJiaGNZQUdkRzNQWXBfUWZHR3pacnA3djlXRndRS0d2RUVkRXhROVZPSDhoeHNYWFI1Rzh0OUFsVy1wUmxDbWFCOWNXMjNtYkxrNlFEcmlWVHlMQmZ0NmlHV0IyM2t4aHA1M1R6b1o5M0FtRXU1c21jU25ZMVhtSlFQQkw?oc=5",
           "ai": "gemini"
+        },
+        {
+          "id": "6b6dcc648b04e94a",
+          "title_pl": "S&P 500 traci na otwarciu, gdy na Wall Street odbijają się spadki cen chipów w Chinach i rentowności obligacji skarbowych",
+          "title_original": "S&P 500 slips at the open as China chip curbs and Treasury yields weigh on Wall Street",
+          "summary_pl": "Informacja makroekonomiczna (Google News Nasdaq / PrimeXBT), która może wpłynąć na nastroje na Nasdaq 100.",
+          "category": "WAŻNE",
+          "impact": 4,
+          "direction": "SPADKOWY",
+          "sentiment_pl": "NIEKORZYSTNA",
+          "published_at": "2026-12-29T16:02+01:00",
+          "datetime_pl": "29.12.2026 16:02",
+          "source": "Google News Nasdaq / PrimeXBT",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNN1ZvTWZCSnhvVTM0R0d3ODB4QV9FX0UzYXE4cEpKMS1FazR1NXl4cXBOLTJHZURWSUdKaVUyajhOd2tYeWpzYnA2SFo2alN2WU96YU8zQUJYWlB4NE9oNkJhWmtLRG0tc0NqV0RDZEZOem9mWlRpZ0pBTWU2N0lSZWgtWXhVc0F6Z3dfRW1meW5adkNjUHAyaG9acDZ6bHFGc2paS3Vua0xPVGs?oc=5",
+          "ai": "fallback"
         },
         {
           "id": "bd0d54137db85f82",
@@ -2137,21 +2152,6 @@
           "datetime_pl": "29.12.2026 07:42",
           "source": "Yahoo Finance NVDA",
           "url": "https://www.tikr.com/blog/take-the-capital-when-its-available-says-goldmans-ceo-spacex-needs-it-for-a-reported-250-billion-of-nvidia-chips?ref=yahoofinance&tlnk=yf-261229-hppfp7g6&.tsrc=rss",
-          "ai": "gemini"
-        },
-        {
-          "id": "697705ca03953e85",
-          "title_pl": "Zaostrzone amerykańskie ograniczenia chipowe wystawiają na próbę rozejm handlowy z Pekinem",
-          "title_original": "Tougher U.S. chip curbs put Washington and Beijing’s trade truce to test",
-          "summary_pl": "Nowe bariery handlowe stwarzają ryzyko dla przychodów amerykańskich gigantów technologicznych.",
-          "category": "WAŻNE",
-          "impact": 4,
-          "direction": "SPADKOWY",
-          "sentiment_pl": "NIEKORZYSTNA",
-          "published_at": "2026-12-29T05:42+01:00",
-          "datetime_pl": "29.12.2026 05:42",
-          "source": "CNBC Top News",
-          "url": "https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html",
           "ai": "gemini"
         },
         {
