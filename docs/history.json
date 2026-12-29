@@ -1,10 +1,25 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T20:11:03+01:00",
-  "updated_label": "Historia zaktualizowana: 29.12.2026 20:11 (czas PL)",
+  "updated_at": "2026-12-29T20:16:06+01:00",
+  "updated_label": "Historia zaktualizowana: 29.12.2026 20:16 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-29T19:11:03+00:00",
+  "last_headline_ai_at": "2026-12-29T19:16:06+00:00",
   "items": [
+    {
+      "id": "ded5e865ecff2d5c",
+      "title_pl": "Micron i Arm wśród osób zmieniających akcje spółek o kapitalizację rynkową we wtorek",
+      "title_original": "Micron, Arm among market cap stock movers on Tuesday",
+      "summary_pl": "Wiadomość rynkowa (Investing.com Stocks) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "category": "RYNEK",
+      "impact": 3,
+      "direction": "NEUTRALNY",
+      "sentiment_pl": "NEUTRALNA",
+      "published_at": "2026-12-29T20:06+01:00",
+      "datetime_pl": "29.12.2026 20:06",
+      "source": "Investing.com Stocks",
+      "url": "https://www.investing.com/news/stock-market-news/micron-arm-among-market-cap-stock-movers-on-tuesday-93CH-5106398",
+      "ai": "fallback"
+    },
     {
       "id": "6904a5f11cb7e804",
       "title_pl": "Akcje wahają się, obligacje spadają przed publikacją protokołu Fed",
@@ -1550,10 +1565,25 @@
     {
       "date": "2026-12-29",
       "date_pl": "wtorek, 29.12.2026",
-      "headline_pl": "Wall Street spada przez ograniczenia chipów dla Chin, presję na Nvidię i rosnące rentowności obligacji przed protokołem Fed",
+      "headline_pl": "Wall Street pod presją ograniczeń chipów dla Chin, spadków Nvidii i rosnących rentowności obligacji przed protokołem Fed",
       "headline_source": "gemini",
-      "items_sig": "abd5ffd4472f",
+      "items_sig": "e1c1191663c6",
       "items": [
+        {
+          "id": "ded5e865ecff2d5c",
+          "title_pl": "Micron i Arm wśród osób zmieniających akcje spółek o kapitalizację rynkową we wtorek",
+          "title_original": "Micron, Arm among market cap stock movers on Tuesday",
+          "summary_pl": "Wiadomość rynkowa (Investing.com Stocks) dotycząca spółek lub nastrojów na giełdzie USA.",
+          "category": "RYNEK",
+          "impact": 3,
+          "direction": "NEUTRALNY",
+          "sentiment_pl": "NEUTRALNA",
+          "published_at": "2026-12-29T20:06+01:00",
+          "datetime_pl": "29.12.2026 20:06",
+          "source": "Investing.com Stocks",
+          "url": "https://www.investing.com/news/stock-market-news/micron-arm-among-market-cap-stock-movers-on-tuesday-93CH-5106398",
+          "ai": "fallback"
+        },
         {
           "id": "6904a5f11cb7e804",
           "title_pl": "Akcje wahają się, obligacje spadają przed publikacją protokołu Fed",

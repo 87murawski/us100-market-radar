@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-29T19:11:03+00:00",
+  "updated_at": "2026-12-29T19:16:06+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -300,7 +300,8 @@
     "76cb3271fc9cf5a8": "2026-12-29T17:31:23+00:00",
     "7bfadcaacfa114b9": "2026-12-29T17:31:23+00:00",
     "f920a4b992f2bcb6": "2026-12-29T17:51:01+00:00",
-    "6904a5f11cb7e804": "2026-12-29T18:20:59+00:00"
+    "6904a5f11cb7e804": "2026-12-29T18:20:59+00:00",
+    "ded5e865ecff2d5c": "2026-12-29T19:16:06+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -576,7 +577,9 @@
     "S&P 500 Futures Fall in Premarket Trading; Lincoln National, IonQ Lead": "Spadek kontraktów terminowych na S&P 500; Lincoln National, kierownik IonQ",
     "Apple Wants CXMT Chips, and The Pentagon Just Took It Off the China Military List": "Apple chce chipów CXMT, a Pentagon właśnie usunął je z chińskiej listy wojskowej",
     "CNA938 Rewind - Stock take today: Trump tariffs loom, markets resilience hangs in the air": "CNA938 Rewind – Dzisiejsza inwentaryzacja: grożą cła Trumpa, odporność rynków wisi w powietrzu",
-    "Stocks Churn, Bonds Fall in Run-Up to Fed Minutes: Markets Wrap": "Giełdy tracą, obligacje spadają w okresie poprzedzającym protokoły Fed: rynki zamykają się"
+    "Stocks Churn, Bonds Fall in Run-Up to Fed Minutes: Markets Wrap": "Giełdy tracą, obligacje spadają w okresie poprzedzającym protokoły Fed: rynki zamykają się",
+    "Wall St slips as AI jitters, rising yields curb risk appetite": "Wall St traci w obliczu niepewności AI, rosnące rentowności ograniczają apetyt na ryzyko",
+    "Micron, Arm among market cap stock movers on Tuesday": "Micron i Arm wśród osób zmieniających akcje spółek o kapitalizację rynkową we wtorek"
   },
   "notified_events": [
     {
