@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T13:31:43+01:00",
-  "updated_label": "Historia zaktualizowana: 29.12.2026 13:31 (czas PL)",
+  "updated_at": "2026-12-29T13:35:51+01:00",
+  "updated_label": "Historia zaktualizowana: 29.12.2026 13:35 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-29T12:26:07+00:00",
+  "last_headline_ai_at": "2026-12-29T12:35:51+00:00",
   "items": [
     {
       "id": "9bd34afd73bba172",
@@ -1479,8 +1479,8 @@
     {
       "date": "2026-12-29",
       "date_pl": "wtorek, 29.12.2026",
-      "headline_pl": "Rynki w USA: Akcje spółek surowcowych rosną po eskalacji wojny handlowej na linii USA-Chiny",
-      "headline_source": "fallback",
+      "headline_pl": "Spadki na Wall Street po atakach na Kubę, zaostrzeniu restrykcji chipowych wobec Chin i problemach Nvidii",
+      "headline_source": "gemini",
       "items_sig": "86aa3f78c8fd",
       "items": [
         {
