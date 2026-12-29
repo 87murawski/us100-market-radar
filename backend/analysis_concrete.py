@@ -14,7 +14,7 @@ import json
 import re
 from datetime import datetime, timedelta, timezone
 
-ANALYSIS_VERSION = 2
+ANALYSIS_VERSION = 3
 WARSAW = None
 pl_number = None
 pl_pct = None
@@ -532,6 +532,15 @@ def material_change(prev_analysis: dict | None, f: dict, now: datetime) -> tuple
 def facts_sig(f: dict) -> dict:
     return {"price": f.get("price"), "trend": f.get("trend"), "move_now": f.get("move_now"),
             "price_symbol": f.get("price_symbol"), "headline_ids": f.get("headline_ids_all") or []}
+
+
+_TYPOS = {"wzrosł": "wzrósł", "Wzrosł": "Wzrósł", "wzrosła ": "wzrosła ", "spadł ": "spadł "}
+
+
+def fix_typos(text: str) -> str:
+    for a, b in _TYPOS.items():
+        text = re.sub(r"\b" + a.strip() + r"\b", b.strip(), text)
+    return text
 
 
 def strip_time_prefix(text: str) -> str:

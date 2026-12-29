@@ -2172,7 +2172,7 @@ def main() -> int:
                     res_a, info_a = gemini_generate(prompt, api_key)
                     cand = res_a.get("analysis_pl") if isinstance(res_a, dict) else None
                     if isinstance(cand, str):
-                        cand = analysis_concrete.normalize_pl_numbers(analysis_concrete.strip_time_prefix(cand.strip()))
+                        cand = analysis_concrete.fix_typos(analysis_concrete.normalize_pl_numbers(analysis_concrete.strip_time_prefix(cand.strip())))
                         ok, reason = analysis_concrete.validate_analysis(cand, facts)
                         if ok:
                             text, src = cand, "gemini"
