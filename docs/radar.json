@@ -1,21 +1,21 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T20:46:07+01:00",
-  "updated_time_pl": "20:46",
-  "updated_label": "Aktualizacja: 20:46 (czas PL)",
+  "updated_at": "2026-12-29T20:51:09+01:00",
+  "updated_time_pl": "20:51",
+  "updated_label": "Aktualizacja: 20:51 (czas PL)",
   "market": {
     "symbol": "^NDX",
     "label": "US100 (^NDX · na żywo · nie XTB)",
-    "price": 27740.13,
-    "price_pl": "27 740,1",
+    "price": 27730.18,
+    "price_pl": "27 730,2",
     "prev_close": 27924.63,
-    "change_pct": -0.661,
-    "change_pl": "-0,66% · vs poprzednie zamknięcie ^NDX",
+    "change_pct": -0.696,
+    "change_pl": "-0,70% · vs poprzednie zamknięcie ^NDX",
     "market_open": true,
     "data_stale": false,
     "status": "NA ŻYWO",
-    "last_trade_pl": "29.12.2026 20:46",
-    "last_trade_ts": 1798573567,
+    "last_trade_pl": "29.12.2026 20:51",
+    "last_trade_ts": 1798573867,
     "day_high": 27943.498,
     "day_low": 27697.764,
     "data_ok": true,
@@ -26,27 +26,27 @@
   },
   "trend": {
     "status": "SPADKOWY",
-    "basis": "Trend na żywo: ^NDX 20:46",
-    "detail": "EMA20 < EMA50 · RSI 39",
-    "ema5": 27738.93,
-    "ema20": 27788.06,
-    "ema50": 27814.37,
-    "rsi14": 39.0,
-    "atr14": 34.93,
-    "ema_gap_atr": -0.753,
-    "ema20_slope_1h": -28.05,
-    "close_15m": 27740.13,
-    "strength": 20,
+    "basis": "Trend na żywo: ^NDX 20:51",
+    "detail": "EMA20 < EMA50 · RSI 38",
+    "ema5": 27733.24,
+    "ema20": 27786.19,
+    "ema50": 27813.58,
+    "rsi14": 37.5,
+    "atr14": 35.77,
+    "ema_gap_atr": -0.766,
+    "ema20_slope_1h": -29.92,
+    "close_15m": 27730.18,
+    "strength": 18,
     "interval": "15m",
     "source": "^NDX",
-    "source_time_pl": "20:46",
-    "source_change_pct": -0.661,
+    "source_time_pl": "20:51",
+    "source_change_pct": -0.696,
     "move_now": {
       "status": "KONSOLIDACJA",
       "label": "teraz",
       "basis": "1m · ostatnie 25 min",
-      "bar_ts": 1798573561,
-      "range_high": 674.38,
+      "bar_ts": 1798573869,
+      "range_high": 674.42,
       "range_low": 673.29
     }
   },
@@ -68,19 +68,18 @@
       "sentiment_pl": "NIEKORZYSTNA"
     },
     {
-      "id": "df2e3d9b70d5c10a",
-      "source": "Google News Geopolitics / Bond Buyer",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVkotb2x5MDl4aHEyV1duOFpFNlJsZHFRNVpaTkgzbFNXdS1RaVNwZnFWZTJQOVYwSGVtZEdoTG1GWXFDYmhJWWZyOHJPdjNlTGM3WXhtMHZickVmaEZEY09HbEc3ck5fVmlpcTN3YlB1ajVPX2Y3Zzl3aEZaYlE2SXhuS3FHM3RNWUFN?oc=5",
-      "title_original": "U.S. attack on Cuba doesn’t move muni markets, for now",
-      "published_at": "2026-12-29T18:15+01:00",
-      "time_pl": "18:15",
-      "title_pl": "Atak USA na Kubę na razie nie porusza rynków muni",
-      "summary_pl": "Istotna wiadomość rynkowa (Google News Geopolitics / Bond Buyer) – warto obserwować reakcję US100.",
+      "id": "dc494afb392a2074",
+      "source": "Google News Geopolitics / Business Post",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPSHprVF9hZGQteWQ5UUNTODdtVmZQRE52LS1QdXFCRzdlelljQlNYNUM0dGpINmpOYVJ5YVJwa3ltS21RSEtOamcwcHFCeWtGYVgxZTB0NG5ud29JX1BxaWZQYVB4ai1UT2pULVVJMnpfRHBwTFNPZE90VXNJT0RmTDlvdWs4M3lVS2dRRnQxVk1ST2NuelA4RHlqZXU1cmd1RU1YTnZ0SzZ0MDBE?oc=5",
+      "title_original": "US markets wrap: Stocks fall after Cuba strike and China chip curb",
+      "published_at": "2026-12-29T09:03+01:00",
+      "time_pl": "09:03",
+      "title_pl": "Rynki w USA tracą po uderzeniu na Kubę i ograniczeniach eksportu chipów do Chin",
+      "summary_pl": "Zwiększone napięcia geopolityczne i restrykcje handlowe negatywnie wpływają na nastroje inwestorów.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "SPADKOWY",
-      "ai": "fallback",
-      "translated_by": "mt",
+      "ai": "gemini",
       "sentiment_pl": "NIEKORZYSTNA"
     },
     {
@@ -105,13 +104,12 @@
       "title_original": "Apple Wants CXMT Chips, and The Pentagon Just Took It Off the China Military List",
       "published_at": "2026-12-29T18:13+01:00",
       "time_pl": "18:13",
-      "title_pl": "Apple chce chipów CXMT, a Pentagon właśnie usunął je z amerykańskiej listy chińskich firm powiązanych z wojskiem",
-      "summary_pl": "Wiadomość rynkowa (Yahoo Finance AAPL) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "title_pl": "Apple chce chipy CXMT, a Pentagon usuwa firmę z listy wojskowej",
+      "summary_pl": "Decyzja Pentagonu otwiera droge Apple do tańszych komponentów, wspierając sektor technologiczny.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "NEUTRALNY",
-      "ai": "fallback",
-      "translated_by": "mt",
+      "ai": "gemini",
       "sentiment_pl": "NEUTRALNA"
     },
     {
@@ -175,6 +173,21 @@
       "sentiment_pl": "NIEKORZYSTNA"
     },
     {
+      "id": "76cb3271fc9cf5a8",
+      "source": "Investing.com Economy",
+      "url": "https://www.investing.com/news/economy-news/us-stock-futures-slip-as-ai-trade-and-cuba-jitters-persist-yields-jump-5105892",
+      "title_original": "Wall St slips as AI jitters, rising yields curb risk appetite",
+      "published_at": "2026-12-29T18:12+01:00",
+      "time_pl": "18:12",
+      "title_pl": "Wall Street spada, gdyż obawy o AI i rosnące rentowności ograniczają apetyt na ryzyko",
+      "summary_pl": "Wyższe rentowności obligacji oraz niepewność wokół sztucznej inteligencji ciążą giełdzie.",
+      "category": "MAKRO",
+      "impact": 3,
+      "direction": "SPADKOWY",
+      "ai": "gemini",
+      "sentiment_pl": "NIEKORZYSTNA"
+    },
+    {
       "id": "91a84c408ee1c8be",
       "source": "Google News Nasdaq / Barron's",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNXpTLTRZcmt5cVU5UDcySmxJdXp5dnVtVkpVd0JwNTVqTTFNOElMY3JySUhVbEpXdlRqTkZQbzYwLWMtUldtQ3lXRlU1UGRXY0ZwX3ZsOWJVRTdEUkxqSUxNNzBjTTE2QXNkaV9MXzZSeEVfR2dOdWlEcUZGNXJuNE9OVU9wc1FVVm85SFRZNmxhVERaSW9XTF9LZWhuZloyNXU2X2JDVHN6anRnUjFJ?oc=5",
@@ -204,22 +217,6 @@
       "direction": "NEUTRALNY",
       "ai": "gemini",
       "sentiment_pl": "NEUTRALNA"
-    },
-    {
-      "id": "76cb3271fc9cf5a8",
-      "source": "Investing.com Economy",
-      "url": "https://www.investing.com/news/economy-news/us-stock-futures-slip-as-ai-trade-and-cuba-jitters-persist-yields-jump-5105892",
-      "title_original": "Wall St slips as AI jitters, rising yields curb risk appetite",
-      "published_at": "2026-12-29T18:12+01:00",
-      "time_pl": "18:12",
-      "title_pl": "Wall St traci w obliczu niepewności AI, rosnące rentowności ograniczają apetyt na ryzyko",
-      "summary_pl": "Informacja makroekonomiczna (Investing.com Economy), która może wpłynąć na nastroje na Nasdaq 100.",
-      "category": "MAKRO",
-      "impact": 3,
-      "direction": "SPADKOWY",
-      "ai": "fallback",
-      "translated_by": "mt",
-      "sentiment_pl": "NIEKORZYSTNA"
     },
     {
       "id": "2781a00dd5908995",
@@ -302,22 +299,6 @@
       "sentiment_pl": "NIEKORZYSTNA"
     },
     {
-      "id": "37f238256503655c",
-      "source": "FinancialJuice",
-      "url": "https://www.financialjuice.com/News/9909788/US-Central-Command-destroyed-iranian-sea-drone-suspected-of-planting-mines-in-Strait-of-Hormuz.aspx?xy=rss",
-      "title_original": "U.S. Central Command: destroyed iranian sea drone suspected of planting mines in Strait of Hormuz",
-      "published_at": "2026-12-29T00:32+01:00",
-      "time_pl": "00:32",
-      "title_pl": "Centralne dowództwo USA: zniszczone irańskiego drona morskiego podejrzanego o podkładanie min w Cieśninie Ormuz",
-      "summary_pl": "Wiadomość rynkowa (FinancialJuice) dotycząca spółek lub nastrojów na giełdzie USA.",
-      "category": "WAŻNE",
-      "impact": 4,
-      "direction": "NEUTRALNY",
-      "ai": "fallback",
-      "translated_by": "mt",
-      "sentiment_pl": "NEUTRALNA"
-    },
-    {
       "id": "80baaf167fbc72a0",
       "source": "FinancialJuice",
       "url": "https://www.financialjuice.com/News/9909921/Chinas-foreign-minister-we-continue-advancing-peace-talks-and-political-resolution-of-hotspot-issues.aspx?xy=rss",
@@ -332,6 +313,22 @@
       "ai": "fallback",
       "translated_by": "mt",
       "sentiment_pl": "KORZYSTNA"
+    },
+    {
+      "id": "37f238256503655c",
+      "source": "FinancialJuice",
+      "url": "https://www.financialjuice.com/News/9909788/US-Central-Command-destroyed-iranian-sea-drone-suspected-of-planting-mines-in-Strait-of-Hormuz.aspx?xy=rss",
+      "title_original": "U.S. Central Command: destroyed iranian sea drone suspected of planting mines in Strait of Hormuz",
+      "published_at": "2026-12-29T00:32+01:00",
+      "time_pl": "00:32",
+      "title_pl": "Centralne dowództwo USA: zniszczone irańskiego drona morskiego podejrzanego o podkładanie min w Cieśninie Ormuz",
+      "summary_pl": "Wiadomość rynkowa (FinancialJuice) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "category": "WAŻNE",
+      "impact": 4,
+      "direction": "NEUTRALNY",
+      "ai": "fallback",
+      "translated_by": "mt",
+      "sentiment_pl": "NEUTRALNA"
     },
     {
       "id": "fb0e3f5b62e6cf86",
@@ -350,12 +347,12 @@
     }
   ],
   "analysis": {
-    "text_pl": "Na interwale 15m indeks Nasdaq 100 (^NDX) pokazuje tendencję spadkową (EMA20 < EMA50 · RSI 39), sprzedający mają przewagę. Najważniejsze czynniki: „S&P 500 traci na otwarciu pod presją ograniczeń dotyczących chipów dla Chin i rentowności amerykańskich obligacji” (wpływ 4/5) oraz „Dzisiejsze rynki w USA: Akcje giełdowe USA Rare Earth, MP Materials i innych metali ziem rzadkich rosną po eskalacji wojny handlowej między USA a Chinami” (wpływ 4/5); kierunek warto potwierdzić na wykresie.",
-    "source": "fallback"
+    "text_pl": "Wskaźnik ^NDX kontynuuje ruch spadkowy na interwale 15-minutowym, co potwierdza układ EMA20 poniżej EMA50 oraz niski wskaźnik RSI na poziomie 37.5. Presję na indeks wywierają eskalacja napięć geopolitycznych wokół ataku na Kubę oraz obawy związane z nowymi ograniczeniami handlowymi.",
+    "source": "gemini"
   },
   "meta": {
-    "ai": "fallback",
-    "ai_note": "gemini-flash-latest: HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do | ponowienie Gemini najwcześniej po 10 min",
+    "ai": "gemini",
+    "ai_note": "gemini-3.5-flash-lite",
     "news_count": 19,
     "feeds": [
       "FinancialJuice: 100",
@@ -368,21 +365,21 @@
       "MarketWatch Bulletins: 10",
       "Yahoo Finance NDX: 20",
       "Yahoo Finance QQQ: 17",
-      "Yahoo Finance NVDA: 20",
+      "Yahoo Finance NVDA: 19",
       "Yahoo Finance AAPL: 19",
       "Yahoo Finance MSFT: 19",
-      "Google News Nasdaq: BLAD HTTPError",
+      "Google News Nasdaq: 100",
       "Google News Fed: 100",
-      "Google News Big Tech: 100",
+      "Google News Big Tech: BLAD HTTPError",
       "Google News Geopolitics: 100",
       "Federal Reserve: 20"
     ],
     "push_sent": [],
     "generator": "us100-market-radar backend",
     "ai_state": {
-      "last_attempt_at": "2026-12-29T19:41:05+00:00",
-      "last_ok": false,
-      "last_success_at": "2026-12-29T19:35:49+00:00"
+      "last_attempt_at": "2026-12-29T19:51:09+00:00",
+      "last_ok": true,
+      "last_success_at": "2026-12-29T19:51:09+00:00"
     }
   }
 }
