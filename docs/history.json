@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T21:16:03+01:00",
-  "updated_label": "Historia zaktualizowana: 29.12.2026 21:16 (czas PL)",
+  "updated_at": "2026-12-29T21:21:08+01:00",
+  "updated_label": "Historia zaktualizowana: 29.12.2026 21:21 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2026-12-29T20:16:03+00:00",
   "items": [
@@ -22,9 +22,9 @@
     },
     {
       "id": "f8ea91e1410b7fd7",
-      "title_pl": "Ustawa o chipach Trumpa i obawy o metale ziem rzadkých",
+      "title_pl": "Metale krytyczne drożeją, gdy Trump podpisuje zakaz eksportu chipów do Chin",
       "title_original": "Critical Metals Jumps 17% as Trump Lets a China Chip Ban Become Law and Rare-Earth Fears Rise. The Stock Is Still Down 41% This Year",
-      "summary_pl": "Ograniczenia eksportu chipów wywołują presję na sektor technologiczny.",
+      "summary_pl": "Ograniczenia eksportowe wzmagają obawy o łańcuchy dostaw surowców dla sektora technologicznego.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "WZROSTOWY",
@@ -1640,9 +1640,9 @@
     {
       "date": "2026-12-29",
       "date_pl": "wtorek, 29.12.2026",
-      "headline_pl": "Wall Street spada przez ograniczenia na chipy dla Chin, obawy o sztuczną inteligencję i rosnące rentowności obligacji",
-      "headline_source": "gemini",
-      "items_sig": "02228c092241",
+      "headline_pl": "Metale krytyczne drożeją, gdy Trump podpisuje zakaz eksportu chipów do Chin; Akcje spółek surowcowych rosną po eskalacji wojny handlowej USA z Chinami",
+      "headline_source": "fallback",
+      "items_sig": "3abc93980997",
       "items": [
         {
           "id": "4da795d290eebdf4",
@@ -1661,9 +1661,9 @@
         },
         {
           "id": "f8ea91e1410b7fd7",
-          "title_pl": "Ustawa o chipach Trumpa i obawy o metale ziem rzadkých",
+          "title_pl": "Metale krytyczne drożeją, gdy Trump podpisuje zakaz eksportu chipów do Chin",
           "title_original": "Critical Metals Jumps 17% as Trump Lets a China Chip Ban Become Law and Rare-Earth Fears Rise. The Stock Is Still Down 41% This Year",
-          "summary_pl": "Ograniczenia eksportu chipów wywołują presję na sektor technologiczny.",
+          "summary_pl": "Ograniczenia eksportowe wzmagają obawy o łańcuchy dostaw surowców dla sektora technologicznego.",
           "category": "WAŻNE",
           "impact": 4,
           "direction": "WZROSTOWY",

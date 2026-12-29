@@ -1,21 +1,21 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T21:16:03+01:00",
-  "updated_time_pl": "21:16",
-  "updated_label": "Aktualizacja: 21:16 (czas PL)",
+  "updated_at": "2026-12-29T21:21:08+01:00",
+  "updated_time_pl": "21:21",
+  "updated_label": "Aktualizacja: 21:21 (czas PL)",
   "market": {
     "symbol": "^NDX",
     "label": "US100 (^NDX · na żywo · nie XTB)",
-    "price": 27737.29,
-    "price_pl": "27 737,3",
+    "price": 27746.2,
+    "price_pl": "27 746,2",
     "prev_close": 27924.63,
-    "change_pct": -0.671,
-    "change_pl": "-0,67% · vs poprzednie zamknięcie ^NDX",
+    "change_pct": -0.639,
+    "change_pl": "-0,64% · vs poprzednie zamknięcie ^NDX",
     "market_open": true,
     "data_stale": false,
     "status": "NA ŻYWO",
-    "last_trade_pl": "29.12.2026 21:15",
-    "last_trade_ts": 1798575300,
+    "last_trade_pl": "29.12.2026 21:21",
+    "last_trade_ts": 1798575667,
     "day_high": 27943.498,
     "day_low": 27697.764,
     "data_ok": true,
@@ -26,27 +26,27 @@
   },
   "trend": {
     "status": "SPADKOWY",
-    "basis": "Trend na żywo: ^NDX 21:15",
-    "detail": "EMA20 < EMA50 · RSI 40",
-    "ema5": 27734.53,
-    "ema20": 27776.62,
-    "ema50": 27807.37,
-    "rsi14": 39.9,
-    "atr14": 33.62,
-    "ema_gap_atr": -0.915,
-    "ema20_slope_1h": -21.99,
-    "close_15m": 27737.29,
-    "strength": 17,
+    "basis": "Trend na żywo: ^NDX 21:21",
+    "detail": "EMA20 < EMA50 · RSI 42",
+    "ema5": 27739.2,
+    "ema20": 27778.13,
+    "ema50": 27808.01,
+    "rsi14": 41.6,
+    "atr14": 34.41,
+    "ema_gap_atr": -0.868,
+    "ema20_slope_1h": -20.48,
+    "close_15m": 27746.2,
+    "strength": 20,
     "interval": "15m",
     "source": "^NDX",
-    "source_time_pl": "21:15",
-    "source_change_pct": -0.671,
+    "source_time_pl": "21:21",
+    "source_change_pct": -0.639,
     "move_now": {
       "status": "KONSOLIDACJA",
       "label": "teraz",
       "basis": "1m · ostatnie 25 min",
-      "bar_ts": 1798575363,
-      "range_high": 674.53,
+      "bar_ts": 1798575669,
+      "range_high": 674.6,
       "range_low": 673.65
     }
   },
@@ -58,8 +58,8 @@
       "title_original": "Critical Metals Jumps 17% as Trump Lets a China Chip Ban Become Law and Rare-Earth Fears Rise. The Stock Is Still Down 41% This Year",
       "published_at": "2026-12-29T20:57+01:00",
       "time_pl": "20:57",
-      "title_pl": "Ustawa o chipach Trumpa i obawy o metale ziem rzadkých",
-      "summary_pl": "Ograniczenia eksportu chipów wywołują presję na sektor technologiczny.",
+      "title_pl": "Metale krytyczne drożeją, gdy Trump podpisuje zakaz eksportu chipów do Chin",
+      "summary_pl": "Ograniczenia eksportowe wzmagają obawy o łańcuchy dostaw surowców dla sektora technologicznego.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "WZROSTOWY",
@@ -358,7 +358,7 @@
     }
   ],
   "analysis": {
-    "text_pl": "Indeks ^NDX kontynuuje ruch spadkowy, a wskaźnik RSI na poziomie 39.9 oraz układy średnich kroczących potwierdzają przewagę strony podażowej. Presję na rynek wywierają przede wszystkim trwające napięcia geopolityczne po ataku USA na Kubę oraz nowe ograniczenia eksportu chipów do Chin.",
+    "text_pl": "Wskaźnik ^NDX notuje spadki na 15-minutowym interwale, gdzie EMA20 utrzymuje się poniżej EMA50 przy wskaźniku RSI na poziomie 42. Presja na indeks wynika głównie z niedawnego ataku USA na Kubę oraz nowych ograniczeń handlowych na chipy z Chin.",
     "source": "gemini"
   },
   "meta": {
@@ -380,17 +380,17 @@
       "Yahoo Finance AAPL: 19",
       "Yahoo Finance MSFT: 19",
       "Google News Nasdaq: 100",
-      "Google News Fed: BLAD HTTPError",
+      "Google News Fed: 100",
       "Google News Big Tech: 100",
       "Google News Geopolitics: 100",
-      "Federal Reserve: BLAD HTTPError"
+      "Federal Reserve: 20"
     ],
     "push_sent": [],
     "generator": "us100-market-radar backend",
     "ai_state": {
-      "last_attempt_at": "2026-12-29T20:16:03+00:00",
+      "last_attempt_at": "2026-12-29T20:21:08+00:00",
       "last_ok": true,
-      "last_success_at": "2026-12-29T20:16:03+00:00"
+      "last_success_at": "2026-12-29T20:21:08+00:00"
     }
   }
 }
