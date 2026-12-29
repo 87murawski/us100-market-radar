@@ -1,10 +1,25 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T10:41:09+01:00",
-  "updated_label": "Historia zaktualizowana: 29.12.2026 10:41 (czas PL)",
+  "updated_at": "2026-12-29T10:51:04+01:00",
+  "updated_label": "Historia zaktualizowana: 29.12.2026 10:51 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-29T09:41:09+00:00",
+  "last_headline_ai_at": "2026-12-29T09:51:04+00:00",
   "items": [
+    {
+      "id": "68a45e60d16f62f1",
+      "title_pl": "Rentowności obligacji skarbowych rosną w oczekiwaniu na protokół Fed",
+      "title_original": "Treasury yields rise as investors await Fed Minutes",
+      "summary_pl": "Wyższe rentowności obligacji wywierają presję spadkową na wyceny spółek z Nasdaq.",
+      "category": "MAKRO",
+      "impact": 3,
+      "direction": "WZROSTOWY",
+      "sentiment_pl": "KORZYSTNA",
+      "published_at": "2026-12-29T10:23+01:00",
+      "datetime_pl": "29.12.2026 10:23",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html",
+      "ai": "gemini"
+    },
     {
       "id": "dc494afb392a2074",
       "title_pl": "Rynki w USA: Akcje spadają po ataku na Kubę i restrykcjach na chipy",
@@ -1213,10 +1228,25 @@
     {
       "date": "2026-12-29",
       "date_pl": "wtorek, 29.12.2026",
-      "headline_pl": "Spadki na rynkach w USA po ataku na Kubę, restrykcjach na chipy i obawach o stopy procentowe Fed",
+      "headline_pl": "Spadki na Wall Street po ataku na Kubę i restrykcjach na chipy oraz rosnące obawy o podwyżki stóp Fed",
       "headline_source": "gemini",
-      "items_sig": "a18f6255bcb6",
+      "items_sig": "75bc348979fb",
       "items": [
+        {
+          "id": "68a45e60d16f62f1",
+          "title_pl": "Rentowności obligacji skarbowych rosną w oczekiwaniu na protokół Fed",
+          "title_original": "Treasury yields rise as investors await Fed Minutes",
+          "summary_pl": "Wyższe rentowności obligacji wywierają presję spadkową na wyceny spółek z Nasdaq.",
+          "category": "MAKRO",
+          "impact": 3,
+          "direction": "WZROSTOWY",
+          "sentiment_pl": "KORZYSTNA",
+          "published_at": "2026-12-29T10:23+01:00",
+          "datetime_pl": "29.12.2026 10:23",
+          "source": "CNBC Top News",
+          "url": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html",
+          "ai": "gemini"
+        },
         {
           "id": "dc494afb392a2074",
           "title_pl": "Rynki w USA: Akcje spadają po ataku na Kubę i restrykcjach na chipy",
