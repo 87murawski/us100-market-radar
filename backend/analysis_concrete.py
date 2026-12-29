@@ -234,7 +234,7 @@ def build_facts(market: dict, trend: dict, news: list, now: datetime, *, price_b
         if n.get("_evergreen"):
             continue
         imp = int(n.get("impact") or 0)
-        if imp < 4 and (n.get("_driver") or 0) < 2:
+        if imp < 4:
             continue
         t = n.get("_published")
         if t is None:
@@ -342,7 +342,10 @@ def build_analysis_prompt(f: dict, prev_text: str | None) -> str:
         "przy KONSOLIDACJA napisz, że nie ma wyraźnej przewagi.\n"
         "- Bez ogólników typu „kierunek warto potwierdzić na wykresie”, „inwestorzy oceniają sytuację”. Bez rekomendacji kupna/sprzedaży.\n"
         "- Nie powtarzaj poprzedniej analizy; jeśli coś się zmieniło (cena, poziomy, nowa wiadomość), napisz co.\n"
-        "- Nie używaj długich myślników.\n\n"
+        "- Nie używaj długich myślników.\n"
+        "- Źródło ceny podawaj w nawiasie, np. „27 745,7 (^NDX na żywo, nie XTB)”, a nie jako podmiot zdania.\n"
+        "- Podaj też szczyt i dołek dnia z godzinami, jeśli są w danych. Jeśli strzalka_teraz różni się od tendencja_15m, napisz, co pokazuje strzałka „teraz”.\n"
+        "- Trzecie zdanie musi zawierać godzinę najnowszej ważnej wiadomości oraz co obserwować dalej (poziom albo wydarzenie makro).\n\n"
         "POPRZEDNIA ANALIZA:\n" + prev + "\n\n"
         "DANE (czas polski):\n" + data + "\n\n"
         "Zwróć wyłącznie JSON: {\"analysis_pl\": \"...\"}\n"
@@ -380,7 +383,7 @@ def validate_analysis(text: str, f: dict) -> tuple[bool, str]:
     t = text.strip()
     if len(t) < 60:
         return False, "za krótka"
-    if len(t) > 750:
+    if len(t) > 900:
         return False, "za długa"
     nums = numbers_in(t)
     lv = level_values(f)
@@ -403,6 +406,10 @@ def validate_analysis(text: str, f: dict) -> tuple[bool, str]:
         return False, "wspomina XTB"
     if "\u2014" in t:
         return False, "myślnik"
+    heads = f.get("headlines") or []
+    if heads and not any(h.get("time_pl") and h["time_pl"] in t for h in heads):
+        if not (f.get("next_event") and f["next_event"].get("time_pl") in t):
+            return False, "brak godziny najnowszej ważnej wiadomości"
     if f.get("trend_source") in ("^NDX", "QQQ") and "NQ=F" in t and f.get("price_symbol") != "NQ=F":
         return False, "złe źródło"
     return True, "ok"
