@@ -1,23 +1,23 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T03:05:55+01:00",
-  "updated_label": "Historia zaktualizowana: 29.12.2026 03:05 (czas PL)",
+  "updated_at": "2026-12-29T03:21:08+01:00",
+  "updated_label": "Historia zaktualizowana: 29.12.2026 03:21 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-29T02:05:55+00:00",
+  "last_headline_ai_at": "2026-12-29T02:21:08+00:00",
   "items": [
     {
-      "id": "dbc7240a4a691b55",
-      "title_pl": "Kontrakty na amerykańskie akcje stonowane przez ataki na Kubę i ograniczenia chipów AI",
-      "title_original": "U.S. stock futures subdued as Cuba strikes, AI chip curbs weigh",
-      "summary_pl": "Kontrakty futures utrzymują ostrożne nastawienie z powodu barier handlowych i geopolityki.",
+      "id": "30f7a86365ec2359",
+      "title_pl": "Kontrakty na Nasdaq 100 spadają o 1% po atakach na Kubę i obawach o chipy",
+      "title_original": "Nasdaq 100 Futures Slide 1% as Cuba Strikes and Looming China Chip Restrictions Rattle Tech Stocks",
+      "summary_pl": "Geopolityczne napięcia i restrykcje eksportowe uderzają w sentyment do spółek technologicznych.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "SPADKOWY",
       "sentiment_pl": "NIEKORZYSTNA",
-      "published_at": "2026-12-29T01:42+01:00",
-      "datetime_pl": "29.12.2026 01:42",
-      "source": "Investing.com Stocks",
-      "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-subdued-as-cuba-strikes-ai-chip-curbs-weigh-5105580",
+      "published_at": "2026-12-29T03:15+01:00",
+      "datetime_pl": "29.12.2026 03:15",
+      "source": "Google News Nasdaq / Latin Times",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdExIdm92LXI0LXlJQ3RBNHIzemJLQWduV3dyRTBlR19QdldmMnF2NTJXa2dyeHdJVnpiU1oxMl9qZzkxbEgyZGpNcFgxTldwcXBpSDlMa1FUbHpMemdscG0waU9xRVdkV3FJRGE4Z2VxbkpMbHN6MndEQ0VodURXYXpMd2t2TGs4ODZjQUJn?oc=5",
       "ai": "gemini"
     },
     {
@@ -1123,23 +1123,23 @@
     {
       "date": "2026-12-29",
       "date_pl": "wtorek, 29.12.2026",
-      "headline_pl": "Kontrakty na amerykańskie akcje pozostają stonowane pod wpływem sytuacji wokół Kuby i ograniczeń na chipy AI",
+      "headline_pl": "Kontrakty na Nasdaq 100 w dół o 1% przez obawy o restrykcje na chipy i sytuację na Kubie",
       "headline_source": "gemini",
-      "items_sig": "6f4856195573",
+      "items_sig": "9f39521624e6",
       "items": [
         {
-          "id": "dbc7240a4a691b55",
-          "title_pl": "Kontrakty na amerykańskie akcje stonowane przez ataki na Kubę i ograniczenia chipów AI",
-          "title_original": "U.S. stock futures subdued as Cuba strikes, AI chip curbs weigh",
-          "summary_pl": "Kontrakty futures utrzymują ostrożne nastawienie z powodu barier handlowych i geopolityki.",
+          "id": "30f7a86365ec2359",
+          "title_pl": "Kontrakty na Nasdaq 100 spadają o 1% po atakach na Kubę i obawach o chipy",
+          "title_original": "Nasdaq 100 Futures Slide 1% as Cuba Strikes and Looming China Chip Restrictions Rattle Tech Stocks",
+          "summary_pl": "Geopolityczne napięcia i restrykcje eksportowe uderzają w sentyment do spółek technologicznych.",
           "category": "WAŻNE",
           "impact": 4,
           "direction": "SPADKOWY",
           "sentiment_pl": "NIEKORZYSTNA",
-          "published_at": "2026-12-29T01:42+01:00",
-          "datetime_pl": "29.12.2026 01:42",
-          "source": "Investing.com Stocks",
-          "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-subdued-as-cuba-strikes-ai-chip-curbs-weigh-5105580",
+          "published_at": "2026-12-29T03:15+01:00",
+          "datetime_pl": "29.12.2026 03:15",
+          "source": "Google News Nasdaq / Latin Times",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdExIdm92LXI0LXlJQ3RBNHIzemJLQWduV3dyRTBlR19QdldmMnF2NTJXa2dyeHdJVnpiU1oxMl9qZzkxbEgyZGpNcFgxTldwcXBpSDlMa1FUbHpMemdscG0waU9xRVdkV3FJRGE4Z2VxbkpMbHN6MndEQ0VodURXYXpMd2t2TGs4ODZjQUJn?oc=5",
           "ai": "gemini"
         }
       ]
