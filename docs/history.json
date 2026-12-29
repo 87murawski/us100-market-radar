@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T12:55:58+01:00",
-  "updated_label": "Historia zaktualizowana: 29.12.2026 12:55 (czas PL)",
+  "updated_at": "2026-12-29T13:01:55+01:00",
+  "updated_label": "Historia zaktualizowana: 29.12.2026 13:01 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2026-12-29T11:46:12+00:00",
   "items": [
@@ -37,7 +37,7 @@
     },
     {
       "id": "ab2704ea24b74e82",
-      "title_pl": "Polska dostarczy Rosji dowody w sprawie incydentu z dronem – Tusk",
+      "title_pl": "Polska przekaże Rosji dowody dotyczące incydentu z udziałem drona – Tusk",
       "title_original": "Poland to provide evidence of drone incident to Russia - Tusk",
       "summary_pl": "Wiadomość rynkowa (FinancialJuice) dotycząca spółek lub nastrojów na giełdzie USA.",
       "category": "RYNEK",
@@ -84,7 +84,7 @@
     },
     {
       "id": "721060ef3ed631c8",
-      "title_pl": "Rów obronny Nvidii jest atakowany. Ale niezależnie od tego, kto wygra w dziedzinie sztucznej inteligencji, te 3 generujące gotówkę spółki półprzewodnikowe mogą na tym skorzystać",
+      "title_pl": "Fosa Nvidii jest atakowana. Ale bez względu na to, kto wygra wyścig o AI, te 3 akcje producentów półprzewodników, które są prawdziwymi krowami dojnymi, mają szansę na zyski.",
       "title_original": "Nvidia's Moat Is Under Assault. But No Matter Who Wins AI, These 3 Cash-Cow Semiconductor Stocks Are Poised to Benefit",
       "summary_pl": "Wiadomość rynkowa (Yahoo Finance NVDA) dotycząca spółek lub nastrojów na giełdzie USA.",
       "category": "RYNEK",
@@ -205,7 +205,7 @@
     },
     {
       "id": "364c38021fe66746",
-      "title_pl": "Dyrektor generalny Microsoftu studzi zapał wobec największego zakładu Wall Street",
+      "title_pl": "Dyrektor generalny Microsoftu ostudza największy zakład Wall Street",
       "title_original": "Microsoft CEO pours cold water on Wall Street’s biggest bet",
       "summary_pl": "Wiadomość rynkowa (Yahoo Finance MSFT) dotycząca spółek lub nastrojów na giełdzie USA.",
       "category": "RYNEK",
@@ -341,7 +341,7 @@
     },
     {
       "id": "76816e93ddbd76fd",
-      "title_pl": "Od inwestycji w sztuczną inteligencję po szok naftowy: Burzliwy rok 2026 na sześciu wykresach",
+      "title_pl": "Od zakładów na sztuczną inteligencję po kryzysy naftowe: burzliwy 2026 rok w sześciu wykresach",
       "title_original": "From AI bets to oil shocks: Turbulent 2026 in six charts",
       "summary_pl": "Istotna wiadomość rynkowa (CNBC Top News) – warto obserwować reakcję US100.",
       "category": "WAŻNE",
@@ -1385,7 +1385,7 @@
       "date_pl": "wtorek, 29.12.2026",
       "headline_pl": "Rynki w USA: Akcje spółek surowcowych rosną po eskalacji wojny handlowej na linii USA-Chiny",
       "headline_source": "fallback",
-      "items_sig": "8f29ab607dc4",
+      "items_sig": "873f4f8a48b2",
       "items": [
         {
           "id": "dbc7240a4a691b55",
@@ -1419,7 +1419,7 @@
         },
         {
           "id": "ab2704ea24b74e82",
-          "title_pl": "Polska dostarczy Rosji dowody w sprawie incydentu z dronem – Tusk",
+          "title_pl": "Polska przekaże Rosji dowody dotyczące incydentu z udziałem drona – Tusk",
           "title_original": "Poland to provide evidence of drone incident to Russia - Tusk",
           "summary_pl": "Wiadomość rynkowa (FinancialJuice) dotycząca spółek lub nastrojów na giełdzie USA.",
           "category": "RYNEK",
@@ -1466,7 +1466,7 @@
         },
         {
           "id": "721060ef3ed631c8",
-          "title_pl": "Rów obronny Nvidii jest atakowany. Ale niezależnie od tego, kto wygra w dziedzinie sztucznej inteligencji, te 3 generujące gotówkę spółki półprzewodnikowe mogą na tym skorzystać",
+          "title_pl": "Fosa Nvidii jest atakowana. Ale bez względu na to, kto wygra wyścig o AI, te 3 akcje producentów półprzewodników, które są prawdziwymi krowami dojnymi, mają szansę na zyski.",
           "title_original": "Nvidia's Moat Is Under Assault. But No Matter Who Wins AI, These 3 Cash-Cow Semiconductor Stocks Are Poised to Benefit",
           "summary_pl": "Wiadomość rynkowa (Yahoo Finance NVDA) dotycząca spółek lub nastrojów na giełdzie USA.",
           "category": "RYNEK",
@@ -1587,7 +1587,7 @@
         },
         {
           "id": "364c38021fe66746",
-          "title_pl": "Dyrektor generalny Microsoftu studzi zapał wobec największego zakładu Wall Street",
+          "title_pl": "Dyrektor generalny Microsoftu ostudza największy zakład Wall Street",
           "title_original": "Microsoft CEO pours cold water on Wall Street’s biggest bet",
           "summary_pl": "Wiadomość rynkowa (Yahoo Finance MSFT) dotycząca spółek lub nastrojów na giełdzie USA.",
           "category": "RYNEK",
@@ -1623,7 +1623,7 @@
       "date_pl": "poniedziałek, 28.12.2026",
       "headline_pl": "Amerykańskie spółki technologiczne i chińskie akcje spadają wspólnie; Kontrakty na Nasdaq 100 tracą ponad 1%",
       "headline_source": "fallback",
-      "items_sig": "0121a05b3f86",
+      "items_sig": "ae934d5e86d7",
       "items": [
         {
           "id": "3ccffc53c25ab2c5",
@@ -1732,7 +1732,7 @@
         },
         {
           "id": "76816e93ddbd76fd",
-          "title_pl": "Od inwestycji w sztuczną inteligencję po szok naftowy: Burzliwy rok 2026 na sześciu wykresach",
+          "title_pl": "Od zakładów na sztuczną inteligencję po kryzysy naftowe: burzliwy 2026 rok w sześciu wykresach",
           "title_original": "From AI bets to oil shocks: Turbulent 2026 in six charts",
           "summary_pl": "Istotna wiadomość rynkowa (CNBC Top News) – warto obserwować reakcję US100.",
           "category": "WAŻNE",
