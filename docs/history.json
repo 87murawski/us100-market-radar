@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T08:11:05+01:00",
-  "updated_label": "Historia zaktualizowana: 29.12.2026 08:11 (czas PL)",
+  "updated_at": "2026-12-29T08:16:08+01:00",
+  "updated_label": "Historia zaktualizowana: 29.12.2026 08:16 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-29T07:11:05+00:00",
+  "last_headline_ai_at": "2026-12-29T07:16:08+00:00",
   "items": [
     {
       "id": "24425fb38db971c1",
@@ -37,9 +37,9 @@
     },
     {
       "id": "59ba34098f2c66d7",
-      "title_pl": "Kingdom Holding wyprzedaje udziały w Meta, Alibabie i innych gigantach",
+      "title_pl": "Kingdom Holding pozbywa się akcji m.in. Mety, Alibaby i Ubera",
       "title_original": "Kingdom Holding: disposed shares in Citigroup, Meta Platforms, Uber, Lyft, JD.com, Alibaba, Baidu, Tencent, Didi, Rio Tinto, BHP, Telefonica",
-      "summary_pl": "Duże przetasowania portfelowe funduszu mogą wywołać krótkoterminową presję podażową na wybrane spółki.",
+      "summary_pl": "Duża wyprzedaż akcji technologicznych przez fundusz może wywołać krótkoterminową presję na te walory.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -97,9 +97,9 @@
     },
     {
       "id": "2d3b44f44206e164",
-      "title_pl": "Pentagon usuwa chińskiego dostawcę DRAM z czarnej listy, co sprzyja Apple",
+      "title_pl": "Presja na Micron i SK Hynix, ale szansa dla Apple po decyzji Pentagonu",
       "title_original": "Pressure For Micron And SK Hynix, But A Boon For Apple? Pentagon Removes China’s Biggest DRAM Supplier From Military Blacklist",
-      "summary_pl": "Potencjalne testy nowych pamięci dla urządzeń w Chinach mogą poprawić łańcuch dostaw i marże amerykańskiego giganta.",
+      "summary_pl": "Zmiany w czarnej liście dostawców z Chin tworzą mieszane perspektywy dla poszczególnych gigantów.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -1258,9 +1258,9 @@
     {
       "date": "2026-12-29",
       "date_pl": "wtorek, 29.12.2026",
-      "headline_pl": "Wzrosty akcji technologicznych i metali ziem rzadkich w cieniu zmian na chińskiej czarnej liście wojskowej",
+      "headline_pl": "Wzrosty akcji metali ziem rzadkich po eskalacji wojny handlowej i decyzje wokół chińskich spółek technologicznych",
       "headline_source": "gemini",
-      "items_sig": "c364aee903ff",
+      "items_sig": "76bc4394b29a",
       "items": [
         {
           "id": "24425fb38db971c1",
@@ -1294,9 +1294,9 @@
         },
         {
           "id": "59ba34098f2c66d7",
-          "title_pl": "Kingdom Holding wyprzedaje udziały w Meta, Alibabie i innych gigantach",
+          "title_pl": "Kingdom Holding pozbywa się akcji m.in. Mety, Alibaby i Ubera",
           "title_original": "Kingdom Holding: disposed shares in Citigroup, Meta Platforms, Uber, Lyft, JD.com, Alibaba, Baidu, Tencent, Didi, Rio Tinto, BHP, Telefonica",
-          "summary_pl": "Duże przetasowania portfelowe funduszu mogą wywołać krótkoterminową presję podażową na wybrane spółki.",
+          "summary_pl": "Duża wyprzedaż akcji technologicznych przez fundusz może wywołać krótkoterminową presję na te walory.",
           "category": "RYNEK",
           "impact": 3,
           "direction": "NEUTRALNY",
@@ -1354,9 +1354,9 @@
         },
         {
           "id": "2d3b44f44206e164",
-          "title_pl": "Pentagon usuwa chińskiego dostawcę DRAM z czarnej listy, co sprzyja Apple",
+          "title_pl": "Presja na Micron i SK Hynix, ale szansa dla Apple po decyzji Pentagonu",
           "title_original": "Pressure For Micron And SK Hynix, But A Boon For Apple? Pentagon Removes China’s Biggest DRAM Supplier From Military Blacklist",
-          "summary_pl": "Potencjalne testy nowych pamięci dla urządzeń w Chinach mogą poprawić łańcuch dostaw i marże amerykańskiego giganta.",
+          "summary_pl": "Zmiany w czarnej liście dostawców z Chin tworzą mieszane perspektywy dla poszczególnych gigantów.",
           "category": "RYNEK",
           "impact": 3,
           "direction": "NEUTRALNY",
