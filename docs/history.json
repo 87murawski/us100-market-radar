@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T13:26:07+01:00",
-  "updated_label": "Historia zaktualizowana: 29.12.2026 13:26 (czas PL)",
+  "updated_at": "2026-12-29T13:31:43+01:00",
+  "updated_label": "Historia zaktualizowana: 29.12.2026 13:31 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2026-12-29T12:26:07+00:00",
   "items": [
     {
       "id": "9bd34afd73bba172",
-      "title_pl": "Kontrakty terminowe na Wall Street spadają w obliczu wzrostu rentowności obligacji",
+      "title_pl": "Spadek kontraktów futures na Wall Street wraz ze wzrostem rentowności obligacji",
       "title_original": "Wall Street Futures Slip As Bond Yields Rise",
       "summary_pl": "Informacja makroekonomiczna (Google News Fed / Finimize), która może wpłynąć na nastroje na Nasdaq 100.",
       "category": "RYNEK",
@@ -23,7 +23,7 @@
     },
     {
       "id": "10a55a736f4fe2d7",
-      "title_pl": "Akcje na Wall Street spadają w ślad za amerykańskimi uderzeniami wojskowymi na Kubę",
+      "title_pl": "Spadek kursów akcji na Wall Street po amerykańskich atakach wojskowych na Kubę",
       "title_original": "Stocks slide on Wall Street following US military strikes on Cuba",
       "summary_pl": "Wiadomość rynkowa (Google News Fed / KOAA News 5) dotycząca spółek lub nastrojów na giełdzie USA.",
       "category": "WAŻNE",
@@ -41,7 +41,7 @@
       "id": "fd5ad7bc9eca8a29",
       "title_pl": "Kontrakty futures na Wall Street spadają w związku z wyższymi rentownościami obligacji",
       "title_original": "Wall Street Futures Lean Lower Amid Higher Bond Yields",
-      "summary_pl": "Informacja makroekonomiczna (Google News Fed / marketscreener.com), która może wpłynąć na nastroje na Nasdaq 100.",
+      "summary_pl": "Informacja makroekonomiczna (Google News Nasdaq / marketscreener.com), która może wpłynąć na nastroje na Nasdaq 100.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -54,7 +54,7 @@
     },
     {
       "id": "64055f43437f4270",
-      "title_pl": "Akcje Nvidias spadają gwałtownie, gdy skandal z udziałem Jensena Huanga i dochodzenia federalne niepokoją inwestorów",
+      "title_pl": "Kurs akcji Nvidii gwałtownie spada w związku ze skandalem z udziałem Jensena Huanga i federalnymi dochodzeniami, które zaniepokoiły inwestorów",
       "title_original": "Nvidia shares slide sharply as Jensen Huang scandal and federal probes rattle investors",
       "summary_pl": "Wiadomość rynkowa (Google News Big Tech / Crypto Briefing) dotycząca spółek lub nastrojów na giełdzie USA.",
       "category": "RYNEK",
@@ -133,7 +133,7 @@
     },
     {
       "id": "69f01e09e2f73547",
-      "title_pl": "Akcje Nvidia stawiają czoła większemu zagrożeniu niż skandal z Jensenem Huangiem - NVIDIA (NASDAQ:NVDA)",
+      "title_pl": "Akcje Nvidii stoją w obliczu większego zagrożenia niż skandal z udziałem Jensena Huanga – NVIDIA (NASDAQ:NVDA)",
       "title_original": "Nvidia Stock Faces Bigger Threat Than Jensen Huang Scandal - NVIDIA (NASDAQ:NVDA)",
       "summary_pl": "Wiadomość rynkowa (Google News Big Tech / Benzinga) dotycząca spółek lub nastrojów na giełdzie USA.",
       "category": "RYNEK",
@@ -180,7 +180,7 @@
     },
     {
       "id": "9cdb9feaa8c3cb8b",
-      "title_pl": "Jensen Huang przekazuje 933 000 akcji Nvidia bez wynagrodzenia na koniec roku; zasoby funduszu rodzinnego rosną o 32,96 miliona akcji",
+      "title_pl": "Jensen Huang przekazał 933 000 akcji Nvidii bez wynagrodzenia pod koniec roku; liczba akcji posiadanych przez fundusz powierniczy rodziny wzrosła o 32,96 miliona",
       "title_original": "Jensen Huang Transfers 933,000 Nvidia Shares for No Consideration at Year-End; Family Trust Holdings Rise by 32.96 Million Shares",
       "summary_pl": "Wiadomość rynkowa (Google News Big Tech / BigGo Finance) dotycząca spółek lub nastrojów na giełdzie USA.",
       "category": "RYNEK",
@@ -1479,13 +1479,13 @@
     {
       "date": "2026-12-29",
       "date_pl": "wtorek, 29.12.2026",
-      "headline_pl": "Spadki na Wall Street po uderzeniach na Kubę, zaostrzeniu ograniczeń chipowych i przecenie akcji Nvidia",
-      "headline_source": "gemini",
-      "items_sig": "d7ea1384c7b6",
+      "headline_pl": "Rynki w USA: Akcje spółek surowcowych rosną po eskalacji wojny handlowej na linii USA-Chiny",
+      "headline_source": "fallback",
+      "items_sig": "86aa3f78c8fd",
       "items": [
         {
           "id": "9bd34afd73bba172",
-          "title_pl": "Kontrakty terminowe na Wall Street spadają w obliczu wzrostu rentowności obligacji",
+          "title_pl": "Spadek kontraktów futures na Wall Street wraz ze wzrostem rentowności obligacji",
           "title_original": "Wall Street Futures Slip As Bond Yields Rise",
           "summary_pl": "Informacja makroekonomiczna (Google News Fed / Finimize), która może wpłynąć na nastroje na Nasdaq 100.",
           "category": "RYNEK",
@@ -1501,7 +1501,7 @@
         },
         {
           "id": "10a55a736f4fe2d7",
-          "title_pl": "Akcje na Wall Street spadają w ślad za amerykańskimi uderzeniami wojskowymi na Kubę",
+          "title_pl": "Spadek kursów akcji na Wall Street po amerykańskich atakach wojskowych na Kubę",
           "title_original": "Stocks slide on Wall Street following US military strikes on Cuba",
           "summary_pl": "Wiadomość rynkowa (Google News Fed / KOAA News 5) dotycząca spółek lub nastrojów na giełdzie USA.",
           "category": "WAŻNE",
@@ -1519,7 +1519,7 @@
           "id": "fd5ad7bc9eca8a29",
           "title_pl": "Kontrakty futures na Wall Street spadają w związku z wyższymi rentownościami obligacji",
           "title_original": "Wall Street Futures Lean Lower Amid Higher Bond Yields",
-          "summary_pl": "Informacja makroekonomiczna (Google News Fed / marketscreener.com), która może wpłynąć na nastroje na Nasdaq 100.",
+          "summary_pl": "Informacja makroekonomiczna (Google News Nasdaq / marketscreener.com), która może wpłynąć na nastroje na Nasdaq 100.",
           "category": "RYNEK",
           "impact": 3,
           "direction": "SPADKOWY",
@@ -1532,7 +1532,7 @@
         },
         {
           "id": "64055f43437f4270",
-          "title_pl": "Akcje Nvidias spadają gwałtownie, gdy skandal z udziałem Jensena Huanga i dochodzenia federalne niepokoją inwestorów",
+          "title_pl": "Kurs akcji Nvidii gwałtownie spada w związku ze skandalem z udziałem Jensena Huanga i federalnymi dochodzeniami, które zaniepokoiły inwestorów",
           "title_original": "Nvidia shares slide sharply as Jensen Huang scandal and federal probes rattle investors",
           "summary_pl": "Wiadomość rynkowa (Google News Big Tech / Crypto Briefing) dotycząca spółek lub nastrojów na giełdzie USA.",
           "category": "RYNEK",
@@ -1611,7 +1611,7 @@
         },
         {
           "id": "69f01e09e2f73547",
-          "title_pl": "Akcje Nvidia stawiają czoła większemu zagrożeniu niż skandal z Jensenem Huangiem - NVIDIA (NASDAQ:NVDA)",
+          "title_pl": "Akcje Nvidii stoją w obliczu większego zagrożenia niż skandal z udziałem Jensena Huanga – NVIDIA (NASDAQ:NVDA)",
           "title_original": "Nvidia Stock Faces Bigger Threat Than Jensen Huang Scandal - NVIDIA (NASDAQ:NVDA)",
           "summary_pl": "Wiadomość rynkowa (Google News Big Tech / Benzinga) dotycząca spółek lub nastrojów na giełdzie USA.",
           "category": "RYNEK",
@@ -1658,7 +1658,7 @@
         },
         {
           "id": "9cdb9feaa8c3cb8b",
-          "title_pl": "Jensen Huang przekazuje 933 000 akcji Nvidia bez wynagrodzenia na koniec roku; zasoby funduszu rodzinnego rosną o 32,96 miliona akcji",
+          "title_pl": "Jensen Huang przekazał 933 000 akcji Nvidii bez wynagrodzenia pod koniec roku; liczba akcji posiadanych przez fundusz powierniczy rodziny wzrosła o 32,96 miliona",
           "title_original": "Jensen Huang Transfers 933,000 Nvidia Shares for No Consideration at Year-End; Family Trust Holdings Rise by 32.96 Million Shares",
           "summary_pl": "Wiadomość rynkowa (Google News Big Tech / BigGo Finance) dotycząca spółek lub nastrojów na giełdzie USA.",
           "category": "RYNEK",
