@@ -1,21 +1,21 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T07:01:46+01:00",
-  "updated_time_pl": "07:01",
-  "updated_label": "Aktualizacja: 07:01 (czas PL)",
+  "updated_at": "2026-12-29T07:05:51+01:00",
+  "updated_time_pl": "07:05",
+  "updated_label": "Aktualizacja: 07:05 (czas PL)",
   "market": {
     "symbol": "NQ=F",
     "label": "US100 (NQ=F · opóźnienie ok. 10 min · nie XTB)",
-    "price": 28225.25,
-    "price_pl": "28 225,2",
+    "price": 28215.0,
+    "price_pl": "28 215,0",
     "prev_close": 28184.75,
-    "change_pct": 0.144,
-    "change_pl": "+0,14% · vs poprzednie rozliczenie NQ=F",
+    "change_pct": 0.107,
+    "change_pl": "+0,11% · vs poprzednie rozliczenie NQ=F",
     "market_open": true,
     "data_stale": false,
     "status": "OTWARTY",
-    "last_trade_pl": "29.12.2026 06:51",
-    "last_trade_ts": 1798523496,
+    "last_trade_pl": "29.12.2026 06:55",
+    "last_trade_ts": 1798523749,
     "day_high": 28258.5,
     "day_low": 28130.25,
     "data_ok": true,
@@ -27,23 +27,23 @@
   "trend": {
     "status": "WZROSTOWY",
     "basis": "Trend: NQ=F (opóźnienie ok. 10 min) · 15m",
-    "detail": "EMA20 > EMA50 · RSI 59",
-    "ema5": 28214.83,
-    "ema20": 28189.93,
-    "ema50": 28142.29,
-    "rsi14": 58.6,
-    "atr14": 38.44,
-    "ema_gap_atr": 1.239,
-    "ema20_slope_1h": 16.41,
-    "close_15m": 28225.25,
-    "strength": 90,
+    "detail": "EMA20 > EMA50 · RSI 57",
+    "ema5": 28211.41,
+    "ema20": 28188.95,
+    "ema50": 28141.89,
+    "rsi14": 57.1,
+    "atr14": 38.58,
+    "ema_gap_atr": 1.22,
+    "ema20_slope_1h": 15.44,
+    "close_15m": 28215.0,
+    "strength": 88,
     "interval": "15m",
     "source": "NQ=F",
     "move_now": {
       "status": "KONSOLIDACJA",
       "label": "teraz",
       "basis": "1m · ostatnie 25 min",
-      "bar_ts": 1798523496,
+      "bar_ts": 1798523749,
       "range_high": 28235.5,
       "range_low": 28204.0
     }
@@ -203,6 +203,21 @@
       "sentiment_pl": "NEUTRALNA"
     },
     {
+      "id": "59ba34098f2c66d7",
+      "source": "FinancialJuice",
+      "url": "https://www.financialjuice.com/News/9910075/Kingdom-Holding-disposed-shares-in-Citigroup-Meta-Platforms-Uber-Lyft-JDcom-Alibaba-Baidu-Tencent-Didi-Rio-Tinto-BHP-Telefonica.aspx?xy=rss",
+      "title_original": "Kingdom Holding: disposed shares in Citigroup, Meta Platforms, Uber, Lyft, JD.com, Alibaba, Baidu, Tencent, Didi, Rio Tinto, BHP, Telefonica",
+      "published_at": "2026-12-29T06:01+01:00",
+      "time_pl": "06:01",
+      "title_pl": "Kingdom Holding redukuje udziały w spółkach technologicznych",
+      "summary_pl": "Wyprzedaż akcji m.in. Meta Platforms przez dużego inwestora może wywołać lokalną presję podażową w sektorzie Big Tech.",
+      "category": "RYNEK",
+      "impact": 3,
+      "direction": "NEUTRALNY",
+      "ai": "gemini",
+      "sentiment_pl": "NEUTRALNA"
+    },
+    {
       "id": "3df07cea4bc9cdcd",
       "source": "FinancialJuice",
       "url": "https://www.financialjuice.com/News/9909594/Cubas-Diaz-Canel-Cuba-willing-to-establish-constructive-dialogue-with-US.aspx?xy=rss",
@@ -217,22 +232,6 @@
       "ai": "fallback",
       "translated_by": "mt",
       "sentiment_pl": "KORZYSTNA"
-    },
-    {
-      "id": "59ba34098f2c66d7",
-      "source": "FinancialJuice",
-      "url": "https://www.financialjuice.com/News/9910075/Kingdom-Holding-disposed-shares-in-Citigroup-Meta-Platforms-Uber-Lyft-JDcom-Alibaba-Baidu-Tencent-Didi-Rio-Tinto-BHP-Telefonica.aspx?xy=rss",
-      "title_original": "Kingdom Holding: disposed shares in Citigroup, Meta Platforms, Uber, Lyft, JD.com, Alibaba, Baidu, Tencent, Didi, Rio Tinto, BHP, Telefonica",
-      "published_at": "2026-12-29T06:01+01:00",
-      "time_pl": "06:01",
-      "title_pl": "Kingdom Holding: zbycie udziałów w Citigroup, Meta Platforms, Uberze, Lyfcie, JD.com, Alibabie, Baidu, Tencencie, Didi, Rio Tinto, BHP, Telefonice",
-      "summary_pl": "Wiadomość rynkowa (FinancialJuice) dotycząca spółek lub nastrojów na giełdzie USA.",
-      "category": "RYNEK",
-      "impact": 3,
-      "direction": "NEUTRALNY",
-      "ai": "fallback",
-      "translated_by": "mt",
-      "sentiment_pl": "NEUTRALNA"
     },
     {
       "id": "eb9c315c119e5457",
@@ -295,6 +294,21 @@
       "sentiment_pl": "NIEKORZYSTNA"
     },
     {
+      "id": "0a3921a2bfc8ef75",
+      "source": "Google News Geopolitics / Investor's Business Daily",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONFFNQmhlTkw4ODJmaGU2aEs4ekd4Rk5lTnVWX2xRU3F2ZENHeHNZa21TeTE0Q01ydnBNTkFhaElYQXlSQnEyeDBCU0VialBxa3ZXUlhTQ1VDVTR0c1hQSWE4OHRTbUdnN2k5SUVtLWlQazE5a29rR2RBLURjOFhUZXNTalRTNXZXUVcxVWZ5TTlHU1BoTWwtRzlzelBNYzJ1YkU1TDZHUDZWcElsMk5rNGg4d284cDl0T3l5NVltdkhfMDZnUmc?oc=5",
+      "title_original": "Dow Jones Futures Fall As Trump Launches 'Precision Strike' Vs. Cuba; Amazon, SpaceX, Visa Near Buy Points",
+      "published_at": "2026-12-28T14:11+01:00",
+      "time_pl": "28.12 14:11",
+      "title_pl": "Atak USA na Kubę i spadek kontraktów terminowych",
+      "summary_pl": "Geopolityczna eskalacja obniża apetyt na ryzyko i ciąży notom kontraktów futures na amerykańskie indeksy.",
+      "category": "WAŻNE",
+      "impact": 4,
+      "direction": "SPADKOWY",
+      "ai": "gemini",
+      "sentiment_pl": "NIEKORZYSTNA"
+    },
+    {
       "id": "2239e617062a7ad6",
       "source": "FinancialJuice",
       "url": "https://www.financialjuice.com/News/9909252/Trump-Cubans-told-Rubio-they-want-peace---Fox-News.aspx?xy=rss",
@@ -340,25 +354,10 @@
       "ai": "fallback",
       "translated_by": "mt",
       "sentiment_pl": "NEUTRALNA"
-    },
-    {
-      "id": "6c817ced7d62ec97",
-      "source": "FinancialJuice",
-      "url": "https://www.financialjuice.com/News/9909449/Trump-on-Cuba-Phase-one-starts-now-but-its-not-the-end.aspx?xy=rss",
-      "title_original": "Trump on Cuba: Phase one starts now, but it's not the end",
-      "published_at": "2026-12-28T16:35+01:00",
-      "time_pl": "28.12 16:35",
-      "title_pl": "Trump o sytuacji w sprawie Kuby: faza pierwsza się zaczyna, ale to nie koniec",
-      "summary_pl": "Niepewność wokół dalszych działań militarnych USA utrzymuje podwyższoną zmienność na giełdzie.",
-      "category": "WAŻNE",
-      "impact": 4,
-      "direction": "SPADKOWY",
-      "ai": "gemini",
-      "sentiment_pl": "NIEKORZYSTNA"
     }
   ],
   "analysis": {
-    "text_pl": "Indeks ^NDX utrzymuje wzrostową tendencję techniczną na interwale 15-minutowym, gdzie układ EMA20 powyżej EMA50 oraz RSI na poziomie 59 wspierają popyt. Nastroje są jednak tłumione przez eskalację napięć geopolitycznych wokół działań militarnych USA na Kubie oraz obawy o ograniczenia eksportu chipów.",
+    "text_pl": "Indeks Nasdaq 100 utrzymuje krótkoterminową tendencję wzrostową na interwale 15m, gdzie EMA20 przebiega powyżej EMA50, a wskaźnik RSI wynosi 57. Nastroje na rynku pozostają jednak pod silną presją ostatnich wydarzeń geopolitycznych, w tym amerykańskiego ataku na Kubę oraz obaw o nowe restrykcje eksportowe na chipy.",
     "source": "gemini"
   },
   "meta": {
@@ -380,7 +379,7 @@
       "Yahoo Finance AAPL: 18",
       "Yahoo Finance MSFT: 19",
       "Google News Nasdaq: BLAD HTTPError",
-      "Google News Fed: BLAD HTTPError",
+      "Google News Fed: 100",
       "Google News Big Tech: 100",
       "Google News Geopolitics: 100",
       "Federal Reserve: 20"
@@ -388,9 +387,9 @@
     "push_sent": [],
     "generator": "us100-market-radar backend",
     "ai_state": {
-      "last_attempt_at": "2026-12-29T06:01:46+00:00",
+      "last_attempt_at": "2026-12-29T06:05:51+00:00",
       "last_ok": true,
-      "last_success_at": "2026-12-29T06:01:46+00:00"
+      "last_success_at": "2026-12-29T06:05:51+00:00"
     }
   }
 }
