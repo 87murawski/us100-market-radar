@@ -1,63 +1,63 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T14:35:54+01:00",
-  "updated_time_pl": "14:35",
-  "updated_label": "Aktualizacja: 14:35 (czas PL)",
+  "updated_at": "2026-12-29T14:41:07+01:00",
+  "updated_time_pl": "14:41",
+  "updated_label": "Aktualizacja: 14:41 (czas PL)",
   "market": {
     "symbol": "NQ=F",
     "label": "US100 (NQ=F · opóźnienie ok. 10 min · nie XTB)",
-    "price": 28138.5,
-    "price_pl": "28 138,5",
+    "price": 28137.25,
+    "price_pl": "28 137,2",
     "prev_close": 28184.75,
-    "change_pct": -0.164,
-    "change_pl": "-0,16% · vs poprzednie rozliczenie NQ=F",
+    "change_pct": -0.169,
+    "change_pl": "-0,17% · vs poprzednie rozliczenie NQ=F",
     "market_open": true,
     "data_stale": false,
     "status": "OTWARTY",
-    "last_trade_pl": "29.12.2026 14:25",
-    "last_trade_ts": 1798550753,
+    "last_trade_pl": "29.12.2026 14:31",
+    "last_trade_ts": 1798551063,
     "day_high": 28262.25,
     "day_low": 28064.5,
     "data_ok": true,
     "note": "Cena kontraktu futures NQ=F z Yahoo Finance jest opóźniona o ok. 10 min i może różnić się od XTB. Tendencja i strzałka 'teraz' są liczone na żywo z QQQ. Zmiana vs poprzednie rozliczenie NQ=F: 28 184,75.",
     "live_qqq": {
       "symbol": "QQQ",
-      "price": 677.46,
+      "price": 676.6,
       "prev_close": 680.84,
-      "change_pct": -0.496,
-      "time_pl": "14:35",
-      "time_ts": 1798551346,
-      "label": "QQQ na żywo: -0,50% (14:35) · nie XTB",
-      "change_15m_pct": -0.01,
-      "change_15m_label": "15 min: -0,01%"
+      "change_pct": -0.623,
+      "time_pl": "14:40",
+      "time_ts": 1798551657,
+      "label": "QQQ na żywo: -0,62% (14:40) · nie XTB",
+      "change_15m_pct": -0.142,
+      "change_15m_label": "15 min: -0,14%"
     },
     "change_reference": "vs poprzednie rozliczenie NQ=F",
     "delay_minutes": 10
   },
   "trend": {
-    "status": "KONSOLIDACJA",
-    "basis": "Trend na żywo: QQQ 14:35",
-    "detail": "EMA20 < EMA50 · RSI 52 · QQQ -0,50% (przed sesją)",
-    "ema5": 677.33,
-    "ema20": 677.25,
-    "ema50": 677.34,
-    "rsi14": 52.0,
-    "atr14": 0.62,
-    "ema_gap_atr": -0.134,
-    "ema20_slope_1h": 0.1,
-    "close_15m": 677.46,
-    "strength": 49,
+    "status": "SPADKOWY",
+    "basis": "Trend na żywo: QQQ 14:40",
+    "detail": "EMA20 < EMA50 · RSI 43 · QQQ -0,62% (przed sesją)",
+    "ema5": 676.86,
+    "ema20": 677.1,
+    "ema50": 677.27,
+    "rsi14": 43.2,
+    "atr14": 0.74,
+    "ema_gap_atr": -0.232,
+    "ema20_slope_1h": -0.06,
+    "close_15m": 676.6,
+    "strength": 37,
     "interval": "15m",
     "source": "QQQ",
-    "source_time_pl": "14:35",
-    "source_change_pct": -0.496,
+    "source_time_pl": "14:40",
+    "source_change_pct": -0.623,
     "move_now": {
       "status": "KONSOLIDACJA",
       "label": "teraz",
       "basis": "1m · ostatnie 25 min",
-      "bar_ts": 1798551346,
-      "range_high": 677.65,
-      "range_low": 677.1
+      "bar_ts": 1798551657,
+      "range_high": 678.67,
+      "range_low": 676.6
     }
   },
   "news": [
@@ -152,21 +152,6 @@
       "sentiment_pl": "NIEKORZYSTNA"
     },
     {
-      "id": "8f52ffd66d10384d",
-      "source": "CNBC Top News",
-      "url": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html",
-      "title_original": "Treasury yields rise, leaving 10-year yield above 5%, as investors look ahead to Fed minutes",
-      "published_at": "2026-12-29T14:09+01:00",
-      "time_pl": "14:09",
-      "title_pl": "Rentowności obligacji skarbowych rosną, a 10-latki przekraczają 5% przed publikacją protokołu Fed",
-      "summary_pl": "Wyższe rentowności obligacji obniżają wyceny spółek wzrostowych w indeksie US100.",
-      "category": "MAKRO",
-      "impact": 3,
-      "direction": "SPADKOWY",
-      "ai": "gemini",
-      "sentiment_pl": "NIEKORZYSTNA"
-    },
-    {
       "id": "7b4ac7029d3c0b56",
       "source": "Google News Nasdaq / WSJ",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYVlnQW1NeUZKOGkxeWExQlgxX0JDZ1oyVDZZVXpHX010RGFJdEN2TzlkNFhOckZlWFVpZUs0R0hCUlctNVJYMjkxU3Y1emgtNFhSbk1iQVh6SGMyTEp6bnVEcGJidFpYT0c1YzlrS21hbGVjSElrWElsdmNTZ3VIdnZKb2ZGSTNRaDdkUg?oc=5",
@@ -197,21 +182,6 @@
       "sentiment_pl": "KORZYSTNA"
     },
     {
-      "id": "ab43cde65dd4dc9e",
-      "source": "Google News Fed / PrimeXBT",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcUU2WEhDM0FTak9DcENXOHBtTGNTQktCTW14di04YXpRSEN4QllIOGsyMWFVV0FTZ0tIVEJrRFRxT2RqQ3F5U1RMMUZ4OWJaU1cyQUN1QkJTdXlWdFVkWW9ONS1wZEp6SlVfY3BIbTlfYmlFNmxPdGJFZTZnVXJDTVJSSDZMWmx5WjE1Rm5IME9GVFc1a05zV2s5REo1TWlSY3pZb0xPVkRkQQ?oc=5",
-      "title_original": "US Economy in 2026: Energy Shock Lifted Inflation and the Fed Raised Rates Twice",
-      "published_at": "2026-12-29T13:02+01:00",
-      "time_pl": "13:02",
-      "title_pl": "Gospodarka USA w 2026 roku: Szok energetyczny podniósł inflację, a Fed podniósł stopy dwukrotnie",
-      "summary_pl": "Wyższe stopy procentowe i inflacja stanowią długoterminowe obciążenie dla technologicznego US100.",
-      "category": "MAKRO",
-      "impact": 3,
-      "direction": "NEUTRALNY",
-      "ai": "gemini",
-      "sentiment_pl": "NEUTRALNA"
-    },
-    {
       "id": "a871689e2e18cace",
       "source": "FinancialJuice",
       "url": "https://www.financialjuice.com/News/9910350/Tusk-Poland-prepared-to-host-US-military-base-at-any-time.aspx?xy=rss",
@@ -225,6 +195,36 @@
       "direction": "NEUTRALNY",
       "ai": "fallback",
       "translated_by": "mt",
+      "sentiment_pl": "NEUTRALNA"
+    },
+    {
+      "id": "8f52ffd66d10384d",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html",
+      "title_original": "Treasury yields rise, leaving 10-year yield above 5%, as investors look ahead to Fed minutes",
+      "published_at": "2026-12-29T14:09+01:00",
+      "time_pl": "14:09",
+      "title_pl": "Rentowności obligacji skarbowych rosną przed publikacją protokołu Fedu",
+      "summary_pl": "Wyższe rentowności obligacji mogą ograniczać wyceny spółek wzrostowych w indeksie.",
+      "category": "MAKRO",
+      "impact": 3,
+      "direction": "SPADKOWY",
+      "ai": "gemini",
+      "sentiment_pl": "NIEKORZYSTNA"
+    },
+    {
+      "id": "ab43cde65dd4dc9e",
+      "source": "Google News Fed / PrimeXBT",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcUU2WEhDM0FTak9DcENXOHBtTGNTQktCTW14di04YXpRSEN4QllIOGsyMWFVV0FTZ0tIVEJrRFRxT2RqQ3F5U1RMMUZ4OWJaU1cyQUN1QkJTdXlWdFVkWW9ONS1wZEp6SlVfY3BIbTlfYmlFNmxPdGJFZTZnVXJDTVJSSDZMWmx5WjE1Rm5IME9GVFc1a05zV2s5REo1TWlSY3pZb0xPVkRkQQ?oc=5",
+      "title_original": "US Economy in 2026: Energy Shock Lifted Inflation and the Fed Raised Rates Twice",
+      "published_at": "2026-12-29T13:02+01:00",
+      "time_pl": "13:02",
+      "title_pl": "Gospodarka USA w 2026 roku: Szok energetyczny napędził inflację, a Fed podniósł stopy dwukrotnie",
+      "summary_pl": "Wyższa inflacja i działania Fedu budzą obawy o długoterminowy koszt kapitału dla rynków.",
+      "category": "MAKRO",
+      "impact": 3,
+      "direction": "NEUTRALNY",
+      "ai": "gemini",
       "sentiment_pl": "NEUTRALNA"
     },
     {
@@ -354,24 +354,24 @@
       "sentiment_pl": "NEUTRALNA"
     },
     {
-      "id": "80baaf167fbc72a0",
-      "source": "FinancialJuice",
-      "url": "https://www.financialjuice.com/News/9909921/Chinas-foreign-minister-we-continue-advancing-peace-talks-and-political-resolution-of-hotspot-issues.aspx?xy=rss",
-      "title_original": "China's foreign minister: we continue advancing peace talks and political resolution of hotspot issues",
-      "published_at": "2026-12-29T03:01+01:00",
-      "time_pl": "03:01",
-      "title_pl": "Minister spraw zagranicznych Chin: kontynuujemy rozmowy pokojowe i polityczne rozwiązywanie problemów związanych z hotspotami",
-      "summary_pl": "Wiadomość rynkowa (FinancialJuice) dotycząca spółek lub nastrojów na giełdzie USA.",
-      "category": "WAŻNE",
-      "impact": 4,
-      "direction": "WZROSTOWY",
+      "id": "fb0e3f5b62e6cf86",
+      "source": "Google News Fed / Barron's",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZHV2ZnBLV2NpaExLUkJnaEFGUUpNNnQzdmhRZzNTY3F1SXp4S015ZkxRSWlvVVhZelJSZjNSV2RGbVJKMUZhV0VJRlZVb2Q1V0hrZGg0SHBobTJNYWotM1dzeDFKZ2QzSElsemdHRVV4aFFVV2tBRXhWT2h2ZUxfQUNGRWprdw?oc=5",
+      "title_original": "Trump Wants Lower Interest Rates. Wall Street Is Debating How High They’ll Go.",
+      "published_at": "2026-12-28T22:21+01:00",
+      "time_pl": "28.12 22:21",
+      "title_pl": "Trump chce niższych stóp procentowych. Wall Street debatuje, jak wysoko pójdą.",
+      "summary_pl": "Informacja makroekonomiczna (Google News Fed / Barron's), która może wpłynąć na nastroje na Nasdaq 100.",
+      "category": "MAKRO",
+      "impact": 3,
+      "direction": "SPADKOWY",
       "ai": "fallback",
       "translated_by": "mt",
-      "sentiment_pl": "KORZYSTNA"
+      "sentiment_pl": "NIEKORZYSTNA"
     }
   ],
   "analysis": {
-    "text_pl": "Instrument QQQ znajduje się w fazie konsolidacji, przy czym EMA20 znajduje się poniżej EMA50, a wskaźnik RSI wynosi 52. Presję na rynek wywierają przede wszystkim napięcia geopolityczne wokół Kuby, restrykcje eksportowe na chipy oraz rosnące rentowności obligacji skarbowych przed publikacją protokołu Fed.",
+    "text_pl": "Wykres QQQ na interwale 15-minutowym utrzymuje tendencję spadkową, na co wskazują układy EMA20 poniżej EMA50 oraz wskaźnik RSI na poziomie 43. Presję na indeks wywierają trwające napięcia geopolityczne związane z działaniami USA wobec Kuby oraz ograniczenia eksportu chipów do Chin.",
     "source": "gemini"
   },
   "meta": {
@@ -389,7 +389,7 @@
       "MarketWatch Bulletins: 10",
       "Yahoo Finance NDX: 20",
       "Yahoo Finance QQQ: 19",
-      "Yahoo Finance NVDA: 18",
+      "Yahoo Finance NVDA: 19",
       "Yahoo Finance AAPL: 19",
       "Yahoo Finance MSFT: 19",
       "Google News Nasdaq: 100",
@@ -401,9 +401,9 @@
     "push_sent": [],
     "generator": "us100-market-radar backend",
     "ai_state": {
-      "last_attempt_at": "2026-12-29T13:35:54+00:00",
+      "last_attempt_at": "2026-12-29T13:41:07+00:00",
       "last_ok": true,
-      "last_success_at": "2026-12-29T13:35:54+00:00"
+      "last_success_at": "2026-12-29T13:41:07+00:00"
     }
   }
 }
