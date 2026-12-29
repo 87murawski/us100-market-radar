@@ -1,21 +1,21 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T02:41:04+01:00",
-  "updated_time_pl": "02:41",
-  "updated_label": "Aktualizacja: 02:41 (czas PL)",
+  "updated_at": "2026-12-29T02:46:05+01:00",
+  "updated_time_pl": "02:46",
+  "updated_label": "Aktualizacja: 02:46 (czas PL)",
   "market": {
     "symbol": "NQ=F",
     "label": "US100 (NQ=F · opóźnienie ok. 10 min · nie XTB)",
-    "price": 28170.0,
-    "price_pl": "28 170,0",
+    "price": 28162.0,
+    "price_pl": "28 162,0",
     "prev_close": 28184.75,
-    "change_pct": -0.052,
-    "change_pl": "-0,05% · vs poprzednie rozliczenie NQ=F",
+    "change_pct": -0.081,
+    "change_pl": "-0,08% · vs poprzednie rozliczenie NQ=F",
     "market_open": true,
     "data_stale": false,
     "status": "OTWARTY",
-    "last_trade_pl": "29.12.2026 02:31",
-    "last_trade_ts": 1798507860,
+    "last_trade_pl": "29.12.2026 02:36",
+    "last_trade_ts": 1798508163,
     "day_high": 28238.5,
     "day_low": 28130.25,
     "data_ok": true,
@@ -25,27 +25,27 @@
     "delay_minutes": 10
   },
   "trend": {
-    "status": "WZROSTOWY",
+    "status": "KONSOLIDACJA",
     "basis": "Trend: NQ=F (opóźnienie ok. 10 min) · 15m",
-    "detail": "EMA20 > EMA50 · RSI 52",
-    "ema5": 28172.43,
-    "ema20": 28171.0,
-    "ema50": 28130.55,
-    "rsi14": 51.9,
-    "atr14": 39.29,
-    "ema_gap_atr": 1.029,
-    "ema20_slope_1h": -1.68,
-    "close_15m": 28170.0,
-    "strength": 78,
+    "detail": "EMA20 > EMA50 · RSI 50",
+    "ema5": 28169.76,
+    "ema20": 28170.23,
+    "ema50": 28130.24,
+    "rsi14": 50.5,
+    "atr14": 39.47,
+    "ema_gap_atr": 1.013,
+    "ema20_slope_1h": -2.44,
+    "close_15m": 28162.0,
+    "strength": 76,
     "interval": "15m",
     "source": "NQ=F",
     "move_now": {
       "status": "KONSOLIDACJA",
       "label": "teraz",
       "basis": "1m · ostatnie 25 min",
-      "bar_ts": 1798507863,
+      "bar_ts": 1798508163,
       "range_high": 28183.25,
-      "range_low": 28130.25
+      "range_low": 28149.5
     }
   },
   "news": [
@@ -357,7 +357,7 @@
     }
   ],
   "analysis": {
-    "text_pl": "Wykres ^NDX w interwale 15m utrzymuje układ wzrostowy, gdzie EMA20 przebiega powyżej EMA50, a RSI wynosi 52. Niemniej jednak, rynki pozostają pod silną presją po amerykańskim ataku wojskowym na Kubę oraz nowych restrykcjach eksportowych na chipy do Chin.",
+    "text_pl": "Indeks Nasdaq 100 porusza się w konsolidacji przy wskaźniku RSI na poziomie 50, zachowując minimalną przewagę średnich kroczących EMA20 nad EMA50. Głównymi czynnikami presji rynkowej w ostatnich godzinach pozostają niespodziewany amerykański atak militarny na Kubę oraz nowe restrykcje eksportowe na chipy do Chin.",
     "source": "gemini"
   },
   "meta": {
@@ -387,9 +387,9 @@
     "push_sent": [],
     "generator": "us100-market-radar backend",
     "ai_state": {
-      "last_attempt_at": "2026-12-29T01:41:04+00:00",
+      "last_attempt_at": "2026-12-29T01:46:05+00:00",
       "last_ok": true,
-      "last_success_at": "2026-12-29T01:41:04+00:00"
+      "last_success_at": "2026-12-29T01:46:05+00:00"
     }
   }
 }
