@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T06:41:04+01:00",
-  "updated_label": "Historia zaktualizowana: 29.12.2026 06:41 (czas PL)",
+  "updated_at": "2026-12-29T06:46:07+01:00",
+  "updated_label": "Historia zaktualizowana: 29.12.2026 06:46 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-29T05:35:50+00:00",
+  "last_headline_ai_at": "2026-12-29T05:46:07+00:00",
   "items": [
     {
       "id": "59ba34098f2c66d7",
@@ -1213,8 +1213,8 @@
     {
       "date": "2026-12-29",
       "date_pl": "wtorek, 29.12.2026",
-      "headline_pl": "Akcje spółek surowcowych rosną po eskalacji wojny handlowej USA-Chiny; Amerykański atak na Kubę winduje dolara i sprowadza w dół kontrakty terminowe",
-      "headline_source": "fallback",
+      "headline_pl": "Atak USA na Kubę i napięcia handlowe z Chinami wpływają na kontrakty i dolara",
+      "headline_source": "gemini",
       "items_sig": "df74e872a97c",
       "items": [
         {
@@ -1327,8 +1327,8 @@
     {
       "date": "2026-12-28",
       "date_pl": "poniedziałek, 28.12.2026",
-      "headline_pl": "Amerykańskie spółki technologiczne i chińskie akcje spadają wspólnie; Kontrakty na Nasdaq 100 tracą ponad 1%",
-      "headline_source": "fallback",
+      "headline_pl": "Spadek kontraktów na Nasdaq i spółek technologicznych po amerykańskim ataku na Kubę",
+      "headline_source": "gemini",
       "items_sig": "812383b0d38f",
       "items": [
         {
