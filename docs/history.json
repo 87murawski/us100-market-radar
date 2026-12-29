@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T13:11:20+01:00",
-  "updated_label": "Historia zaktualizowana: 29.12.2026 13:11 (czas PL)",
+  "updated_at": "2026-12-29T13:15:59+01:00",
+  "updated_label": "Historia zaktualizowana: 29.12.2026 13:15 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2026-12-29T12:06:12+00:00",
   "items": [
     {
       "id": "ab43cde65dd4dc9e",
-      "title_pl": "Gospodarka USA w 2026 roku: Szok energetyczny podbił inflację, a Fed dwukrotnie podwyższył stopy procentowe",
+      "title_pl": "Gospodarka USA w 2026 roku: szok energetyczny podniósł inflację, a Fed dwukrotnie podniósł stopy procentowe",
       "title_original": "US Economy in 2026: Energy Shock Lifted Inflation and the Fed Raised Rates Twice",
       "summary_pl": "Istotna wiadomość rynkowa (Google News Fed / PrimeXBT) – warto obserwować reakcję US100.",
       "category": "MAKRO",
@@ -1401,11 +1401,11 @@
       "date_pl": "wtorek, 29.12.2026",
       "headline_pl": "Rynki w USA: Akcje spółek surowcowych rosną po eskalacji wojny handlowej na linii USA-Chiny",
       "headline_source": "fallback",
-      "items_sig": "a08f30a9f4a8",
+      "items_sig": "2f2837e5ef10",
       "items": [
         {
           "id": "ab43cde65dd4dc9e",
-          "title_pl": "Gospodarka USA w 2026 roku: Szok energetyczny podbił inflację, a Fed dwukrotnie podwyższył stopy procentowe",
+          "title_pl": "Gospodarka USA w 2026 roku: szok energetyczny podniósł inflację, a Fed dwukrotnie podniósł stopy procentowe",
           "title_original": "US Economy in 2026: Energy Shock Lifted Inflation and the Fed Raised Rates Twice",
           "summary_pl": "Istotna wiadomość rynkowa (Google News Fed / PrimeXBT) – warto obserwować reakcję US100.",
           "category": "MAKRO",
