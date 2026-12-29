@@ -1,10 +1,25 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T12:25:50+01:00",
-  "updated_label": "Historia zaktualizowana: 29.12.2026 12:25 (czas PL)",
+  "updated_at": "2026-12-29T12:31:21+01:00",
+  "updated_label": "Historia zaktualizowana: 29.12.2026 12:31 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-29T11:25:50+00:00",
+  "last_headline_ai_at": "2026-12-29T11:31:21+00:00",
   "items": [
+    {
+      "id": "c8193fa8d9c4dcb5",
+      "title_pl": "Atak USA na Kubę powoduje wzrost dolara i spadek kontraktów terminowych na akcje",
+      "title_original": "US Strike on Cuba Sends Dollar Higher, Equity Futures Lower",
+      "summary_pl": "Wiadomość rynkowa (Google News Geopolitics / Bloomberg) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "category": "WAŻNE",
+      "impact": 4,
+      "direction": "SPADKOWY",
+      "sentiment_pl": "NIEKORZYSTNA",
+      "published_at": "2026-12-29T12:27+01:00",
+      "datetime_pl": "29.12.2026 12:27",
+      "source": "Google News Geopolitics / Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeGJKNDhFR1NReEpINGF1RU5pNGpRRXJxNmFSWHlzRUhkQW5jd0MxYTY4WU5fZ3pFLTh6OWxNOXhsMDd6NzhsRzJHdkozeU50dGlFS0RsMFBjejZ3dXpYUzFmVkdwNEFfZWNGWkR2VlBraDV6VWY0cGF5YXpWcUktbkZyMHg4MVRwX2l4WktJSktvdUdOMWRGb0V4MVVRVXlLU0c3aXd1aUEzN1h6YTF3R3hn?oc=5",
+      "ai": "fallback"
+    },
     {
       "id": "a871689e2e18cace",
       "title_pl": "Tusk: Polska jest gotowa przyjąć amerykańską bazę wojskową w dowolnym momencie",
@@ -18,21 +33,6 @@
       "datetime_pl": "29.12.2026 12:18",
       "source": "FinancialJuice",
       "url": "https://www.financialjuice.com/News/9910350/Tusk-Poland-prepared-to-host-US-military-base-at-any-time.aspx",
-      "ai": "fallback"
-    },
-    {
-      "id": "d3b463e9d733fa4a",
-      "title_pl": "Kursy akcji rosną, ponieważ rynki nie przejmują się atakiem USA na Kubę",
-      "title_original": "Stocks rise as markets shrug off US attack on Cuba",
-      "summary_pl": "Istotna wiadomość rynkowa (Google News Geopolitics / Reuters) – warto obserwować reakcję US100.",
-      "category": "WAŻNE",
-      "impact": 4,
-      "direction": "WZROSTOWY",
-      "sentiment_pl": "KORZYSTNA",
-      "published_at": "2026-12-29T12:02+01:00",
-      "datetime_pl": "29.12.2026 12:02",
-      "source": "Google News Geopolitics / Reuters",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVzdtTGxvbzF3R25xM0d0MUgwSGgwNVdhYkcxQU1tdjJvN3pMMFFzNk5NbEJQUHlYbFI0aGRFMUdCQVJtRGw4eWJqMWNfSW1yTW1ONVl6ZzNQTGZ4ekNhcDdOMWN4RDktRDBvOWZVb293Y21ZQmZtMC1LZGRpdGFWN3VEOA?oc=5",
       "ai": "fallback"
     },
     {
@@ -1303,10 +1303,25 @@
     {
       "date": "2026-12-29",
       "date_pl": "wtorek, 29.12.2026",
-      "headline_pl": "Kursy akcji rosną pomimo napięć handlowych USA-Chiny i obaw inflacyjnych przed posiedzeniem Fed",
+      "headline_pl": "Atak USA na Kubę i obawy przed podwyżką stóp przez Fed spychają kontrakty na akcje w dół",
       "headline_source": "gemini",
-      "items_sig": "2c54c34a6819",
+      "items_sig": "9a5ceca5d4d0",
       "items": [
+        {
+          "id": "c8193fa8d9c4dcb5",
+          "title_pl": "Atak USA na Kubę powoduje wzrost dolara i spadek kontraktów terminowych na akcje",
+          "title_original": "US Strike on Cuba Sends Dollar Higher, Equity Futures Lower",
+          "summary_pl": "Wiadomość rynkowa (Google News Geopolitics / Bloomberg) dotycząca spółek lub nastrojów na giełdzie USA.",
+          "category": "WAŻNE",
+          "impact": 4,
+          "direction": "SPADKOWY",
+          "sentiment_pl": "NIEKORZYSTNA",
+          "published_at": "2026-12-29T12:27+01:00",
+          "datetime_pl": "29.12.2026 12:27",
+          "source": "Google News Geopolitics / Bloomberg",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeGJKNDhFR1NReEpINGF1RU5pNGpRRXJxNmFSWHlzRUhkQW5jd0MxYTY4WU5fZ3pFLTh6OWxNOXhsMDd6NzhsRzJHdkozeU50dGlFS0RsMFBjejZ3dXpYUzFmVkdwNEFfZWNGWkR2VlBraDV6VWY0cGF5YXpWcUktbkZyMHg4MVRwX2l4WktJSktvdUdOMWRGb0V4MVVRVXlLU0c3aXd1aUEzN1h6YTF3R3hn?oc=5",
+          "ai": "fallback"
+        },
         {
           "id": "a871689e2e18cace",
           "title_pl": "Tusk: Polska jest gotowa przyjąć amerykańską bazę wojskową w dowolnym momencie",
@@ -1320,21 +1335,6 @@
           "datetime_pl": "29.12.2026 12:18",
           "source": "FinancialJuice",
           "url": "https://www.financialjuice.com/News/9910350/Tusk-Poland-prepared-to-host-US-military-base-at-any-time.aspx",
-          "ai": "fallback"
-        },
-        {
-          "id": "d3b463e9d733fa4a",
-          "title_pl": "Kursy akcji rosną, ponieważ rynki nie przejmują się atakiem USA na Kubę",
-          "title_original": "Stocks rise as markets shrug off US attack on Cuba",
-          "summary_pl": "Istotna wiadomość rynkowa (Google News Geopolitics / Reuters) – warto obserwować reakcję US100.",
-          "category": "WAŻNE",
-          "impact": 4,
-          "direction": "WZROSTOWY",
-          "sentiment_pl": "KORZYSTNA",
-          "published_at": "2026-12-29T12:02+01:00",
-          "datetime_pl": "29.12.2026 12:02",
-          "source": "Google News Geopolitics / Reuters",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVzdtTGxvbzF3R25xM0d0MUgwSGgwNVdhYkcxQU1tdjJvN3pMMFFzNk5NbEJQUHlYbFI0aGRFMUdCQVJtRGw4eWJqMWNfSW1yTW1ONVl6ZzNQTGZ4ekNhcDdOMWN4RDktRDBvOWZVb293Y21ZQmZtMC1LZGRpdGFWN3VEOA?oc=5",
           "ai": "fallback"
         },
         {
