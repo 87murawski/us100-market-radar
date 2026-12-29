@@ -648,3 +648,77 @@ def fix_market_translation(original: str, polish: str) -> str:
     if re.search(r"\blast month\b", o) and not re.search(r"year|annual|y/y|yoy|12[- ]month", o):
         s = re.sub(r"(\d+(?:[.,]\d+)?\s?%)\s+(?:r/r|rok do roku)\b", r"\1 w ostatnim miesiącu", s, flags=re.I)
     return s
+
+
+# --- 29.12: rentowności obligacji i eskalacja konfliktu handlowego ---------------
+def trade_and_yield_pressure(title: str) -> bool:
+    t = (title or "").lower().replace("’", "'")
+    foreign_yield = bool(re.search(
+        r"\b(japan\w*|german\w*|bund\w*|uk|british|gilt\w*|euro\w*|china|chinese|india\w*)\b", t
+    )) and bool(re.search(r"\byields?\b", t))
+    rising_yields = bool(re.search(
+        r"\b(?:(?:us|u\.s\.|american|10-year|2-year|30-year|long-term|short-term)\s+)*"
+        r"(?:treasury|bond|treasuries)\s+(?:bond\s+)?yields?\s+"
+        r"(?:(?:continue to|keep|further|sharply|again)\s+)?"
+        r"(?:rise|rises|rising|rose|climb\w*|jump\w*|surg\w*|soar\w*|increase\w*)\b", t
+    )) or bool(re.search(r"\b(?:rising|higher|soaring)\s+(?:us\s+|u\.s\.\s+)?(?:treasury|bond)\s+yields?\b", t))
+    yields_reverse = bool(re.search(
+        r"\byields?\b.{0,45}\b(?:then|before)\s+(?:fall\w*|fell|drop\w*|eas\w*|reced\w*|retreat\w*)\b", t
+    ))
+    if rising_yields and not foreign_yield and not yields_reverse:
+        return True
+
+    china = bool(re.search(r"\bchin(?:a|a's|ese)\b|\bbeijing\b", t))
+    if not china:
+        return False
+    restrictions = r"(?:chip\s+(?:curbs?|restrictions?|controls?|bans?)|export\s+(?:curbs?|restrictions?|controls?|bans?)|tariffs?)"
+    tougher = bool(re.search(
+        r"\b(?:tougher|stricter|tightened|harsher|expanded)\s+"
+        r"(?:(?:u\.?s\.?|american|new|ai|advanced)\s+)*" + restrictions, t
+    )) or bool(re.search(
+        r"\b(?:tighten\w*|toughen\w*|expand\w*)\s+"
+        r"(?:(?:u\.?s\.?|american|new|ai|advanced|china|chinese)\s+)*" + restrictions, t
+    )) or bool(re.search(
+        restrictions + r".{0,35}\b(?:put\w*|pose\w*|jeopardi\w*|threaten\w*)\b.{0,45}\b(?:truce|deal|agreement)\b", t
+    ))
+    escalation = bool(re.search(
+        r"\b(?:escalat\w*|worsen\w*|intensify\w*|intensif\w*)\b.{0,35}\btrade (?:war|dispute|tensions|conflict)\b"
+        r"|\btrade (?:war|dispute|tensions|conflict)\b.{0,20}\b(?:escalat\w*|worsen\w*|intensif\w*)\b", t
+    ))
+    easing = bool(re.search(
+        r"\b(?:de-?escalat\w*|eases?|easing|eased|lifts?|lifted|removes?|removed|suspend\w*|avoids?|avoided|"
+        r"no longer|not escalate|denies|denied|without escalating|ends?|ended)\b", t
+    ))
+    return (tougher or escalation) and not easing
+
+
+_apply_macro_pressure_morning = apply_macro_pressure
+
+
+def apply_macro_pressure(title: str, direction: str) -> str:
+    result = _apply_macro_pressure_morning(title, direction)
+    if not trade_and_yield_pressure(title):
+        return result
+    t = (title or "").lower().replace("’", "'")
+    # Zgłoszony ruch szerokiego rynku akcji ma pierwszeństwo przed ogólną oceną.
+    broad = re.compile(
+        r"\b(?:nasdaq(?: 100| futures)?|s&p(?: 500)?(?: futures)?|dow(?: jones)?|wall street|"
+        r"(?:us |u\.s\. )?(?:stock futures|stocks|equities|markets)|stock futures|stocks|markets)"
+        r"\b.{0,25}?\b(?P<move>rise|rises|rose|gain\w*|jump\w*|rall\w*|rebound\w*|higher|climb\w*|surg\w*|soar\w*|"
+        r"fall\w*|fell|drop\w*|slip\w*|dip\w*|slid\w*|sink\w*|sank|plung\w*|tumbl\w*|declin\w*|lower|los\w*)\b"
+    )
+    m = broad.search(t)
+    if m:
+        prefix = t[:m.start()]
+        # Indywidualny sektor (np. rare earth stocks) nie reprezentuje całego US100.
+        sector = bool(re.search(
+            r"\b(?:rare earth|bank\w*|defense|defence|energy|semiconductor|chip\w*|tech|technology|"
+            r"chinese|european|asian|japanese|consumer|industrial|mining|oil)\s+$", prefix
+        ))
+        is_generic = bool(re.fullmatch(r"stocks|markets", m.group(0).split()[0]))
+        generic_start = not is_generic or not prefix.strip() or bool(re.search(r"(?:[,:;]\s*|\b(?:as|and|while)\s+)$", prefix))
+        if not sector and generic_start:
+            if re.match(r"fall|fell|drop|slip|dip|slid|sink|sank|plung|tumbl|declin|lower|los", m.group("move")):
+                return "SPADKOWY"
+            return "WZROSTOWY"
+    return "SPADKOWY"
