@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T23:31:23+01:00",
-  "updated_label": "Historia zaktualizowana: 29.12.2026 23:31 (czas PL)",
+  "updated_at": "2026-12-29T23:35:52+01:00",
+  "updated_label": "Historia zaktualizowana: 29.12.2026 23:35 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-29T22:31:23+00:00",
+  "last_headline_ai_at": "2026-12-29T22:35:52+00:00",
   "items": [
     {
       "id": "4db61de1a56284e7",
@@ -24,7 +24,7 @@
       "id": "231334298e903c70",
       "title_pl": "Wall Street zdecydowanie stoi za sztuczną inteligencją SoundHound (NASDAQ: SOUN) pomimo ostrzeżenia analityka AI i spadku o 73%",
       "title_original": "Wall Street Stands Firmly Behind SoundHound AI (NASDAQ: SOUN) Despite AI Analyst Warning And 73% Plunge",
-      "summary_pl": "Istotna wiadomość rynkowa (Google News Fed / www.foreignpolicyjournal.com) – warto obserwować reakcję US100.",
+      "summary_pl": "Istotna wiadomość rynkowa (Google News Fed / Foreign Policy Journal) – warto obserwować reakcję US100.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -37,9 +37,9 @@
     },
     {
       "id": "03cd988b619346a1",
-      "title_pl": "S&P 500 i Nasdaq kończą niżej z powodu obaw o AI i rosnących rentowności",
+      "title_pl": "Nasdaq kończy sesję niżej przez obawy o AI i rosnące rentowności",
       "title_original": "S&P 500, Nasdaq end lower as AI worries, rising yields stir caution",
-      "summary_pl": "Obawy o sztuczną inteligencję oraz wzrost rentowności obligacji ściągają indeks w dół.",
+      "summary_pl": "Rosnące rentowności obligacji oraz obawy wokół sektora sztucznej inteligencji wywierają presję spadkową na indeks.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -67,9 +67,9 @@
     },
     {
       "id": "49c515e7fb5570aa",
-      "title_pl": "Nvidia stawia czoła rosnącej konkurencji w segmencie chipów ze strony Google i AMD",
+      "title_pl": "Nvidia staje w obliczu rosnącej konkurencji w segmencie chipów",
       "title_original": "Nvidia faces rising chip competition as customers weigh Google and AMD - Reuters",
-      "summary_pl": "Wzrost rywalizacji w branży AI może ograniczyć dominację rynkową lidera segmentu.",
+      "summary_pl": "Klienci chmurowi coraz częściej rozważają alternatywne procesory od Google i AMD, co dotyka lidera rynku.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -1805,9 +1805,9 @@
     {
       "date": "2026-12-29",
       "date_pl": "wtorek, 29.12.2026",
-      "headline_pl": "Spadki na Wall Street pod presją obaw o sztuczną inteligencję, ograniczeń chipów dla Chin i rentowności obligacji",
+      "headline_pl": "Nasdaq kończy sesję niżej pod presją obaw o sztuczną inteligencję i rosnących rentowności obligacji",
       "headline_source": "gemini",
-      "items_sig": "d753a9954046",
+      "items_sig": "58b45be0cde5",
       "items": [
         {
           "id": "4db61de1a56284e7",
@@ -1828,7 +1828,7 @@
           "id": "231334298e903c70",
           "title_pl": "Wall Street zdecydowanie stoi za sztuczną inteligencją SoundHound (NASDAQ: SOUN) pomimo ostrzeżenia analityka AI i spadku o 73%",
           "title_original": "Wall Street Stands Firmly Behind SoundHound AI (NASDAQ: SOUN) Despite AI Analyst Warning And 73% Plunge",
-          "summary_pl": "Istotna wiadomość rynkowa (Google News Fed / www.foreignpolicyjournal.com) – warto obserwować reakcję US100.",
+          "summary_pl": "Istotna wiadomość rynkowa (Google News Fed / Foreign Policy Journal) – warto obserwować reakcję US100.",
           "category": "RYNEK",
           "impact": 3,
           "direction": "SPADKOWY",
@@ -1841,9 +1841,9 @@
         },
         {
           "id": "03cd988b619346a1",
-          "title_pl": "S&P 500 i Nasdaq kończą niżej z powodu obaw o AI i rosnących rentowności",
+          "title_pl": "Nasdaq kończy sesję niżej przez obawy o AI i rosnące rentowności",
           "title_original": "S&P 500, Nasdaq end lower as AI worries, rising yields stir caution",
-          "summary_pl": "Obawy o sztuczną inteligencję oraz wzrost rentowności obligacji ściągają indeks w dół.",
+          "summary_pl": "Rosnące rentowności obligacji oraz obawy wokół sektora sztucznej inteligencji wywierają presję spadkową na indeks.",
           "category": "RYNEK",
           "impact": 3,
           "direction": "SPADKOWY",
@@ -1871,9 +1871,9 @@
         },
         {
           "id": "49c515e7fb5570aa",
-          "title_pl": "Nvidia stawia czoła rosnącej konkurencji w segmencie chipów ze strony Google i AMD",
+          "title_pl": "Nvidia staje w obliczu rosnącej konkurencji w segmencie chipów",
           "title_original": "Nvidia faces rising chip competition as customers weigh Google and AMD - Reuters",
-          "summary_pl": "Wzrost rywalizacji w branży AI może ograniczyć dominację rynkową lidera segmentu.",
+          "summary_pl": "Klienci chmurowi coraz częściej rozważają alternatywne procesory od Google i AMD, co dotyka lidera rynku.",
           "category": "RYNEK",
           "impact": 3,
           "direction": "NEUTRALNY",
