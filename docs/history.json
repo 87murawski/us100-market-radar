@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T12:46:12+01:00",
-  "updated_label": "Historia zaktualizowana: 29.12.2026 12:46 (czas PL)",
+  "updated_at": "2026-12-29T12:55:58+01:00",
+  "updated_label": "Historia zaktualizowana: 29.12.2026 12:55 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2026-12-29T11:46:12+00:00",
   "items": [
@@ -36,6 +36,38 @@
       "ai": "fallback"
     },
     {
+      "id": "ab2704ea24b74e82",
+      "title_pl": "Polska dostarczy Rosji dowody w sprawie incydentu z dronem – Tusk",
+      "title_original": "Poland to provide evidence of drone incident to Russia - Tusk",
+      "summary_pl": "Wiadomość rynkowa (FinancialJuice) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "category": "RYNEK",
+      "impact": 3,
+      "direction": "NEUTRALNY",
+      "sentiment_pl": "NEUTRALNA",
+      "published_at": "2026-12-29T12:10+01:00",
+      "datetime_pl": "29.12.2026 12:10",
+      "source": "FinancialJuice",
+      "url": "https://www.financialjuice.com/News/9910341/Poland-to-provide-evidence-of-drone-incident-to-Russia---Tusk.aspx?xy=rss",
+      "ai": "fallback",
+      "translated_by": "gemini"
+    },
+    {
+      "id": "e64fc1f531ea916b",
+      "title_pl": "Tusk: Dron, który rozbił się w Polsce, był rosyjski",
+      "title_original": "Tusk: Drone that crashed in Poland was Russian",
+      "summary_pl": "Wiadomość rynkowa (FinancialJuice) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "category": "RYNEK",
+      "impact": 3,
+      "direction": "SPADKOWY",
+      "sentiment_pl": "NIEKORZYSTNA",
+      "published_at": "2026-12-29T12:09+01:00",
+      "datetime_pl": "29.12.2026 12:09",
+      "source": "FinancialJuice",
+      "url": "https://www.financialjuice.com/News/9910339/Tusk-Drone-that-crashed-in-Poland-was-Russian.aspx?xy=rss",
+      "ai": "fallback",
+      "translated_by": "gemini"
+    },
+    {
       "id": "598730d2d066d5bd",
       "title_pl": "Amerykański regulator rozszerza dochodzenie w sprawie klamek w 3,7 miliona pojazdów Tesla",
       "title_original": "US regulator expands Tesla door handle probe to 3.7 million vehicles",
@@ -49,6 +81,22 @@
       "source": "Investing.com Stocks",
       "url": "https://www.investing.com/news/stock-market-news/us-expands-tesla-door-handle-probe-to-37-million-vehicles-5105818",
       "ai": "gemini"
+    },
+    {
+      "id": "721060ef3ed631c8",
+      "title_pl": "Rów obronny Nvidii jest atakowany. Ale niezależnie od tego, kto wygra w dziedzinie sztucznej inteligencji, te 3 generujące gotówkę spółki półprzewodnikowe mogą na tym skorzystać",
+      "title_original": "Nvidia's Moat Is Under Assault. But No Matter Who Wins AI, These 3 Cash-Cow Semiconductor Stocks Are Poised to Benefit",
+      "summary_pl": "Wiadomość rynkowa (Yahoo Finance NVDA) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "category": "RYNEK",
+      "impact": 3,
+      "direction": "NEUTRALNY",
+      "sentiment_pl": "NEUTRALNA",
+      "published_at": "2026-12-29T10:50+01:00",
+      "datetime_pl": "29.12.2026 10:50",
+      "source": "Yahoo Finance NVDA",
+      "url": "https://www.fool.com/investing/2026/12/29/nvidia-s-moat-is-under-assault-but-no-matter-who-wins-ai-these-3-cash-cow-semiconductor-stocks-are-poised-to-benefit/?.tsrc=rss",
+      "ai": "fallback",
+      "translated_by": "gemini"
     },
     {
       "id": "68a45e60d16f62f1",
@@ -154,6 +202,22 @@
       "source": "FinancialJuice",
       "url": "https://www.financialjuice.com/News/9909921/Chinas-foreign-minister-we-continue-advancing-peace-talks-and-political-resolution-of-hotspot-issues.aspx?xy=rss",
       "ai": "fallback"
+    },
+    {
+      "id": "364c38021fe66746",
+      "title_pl": "Dyrektor generalny Microsoftu studzi zapał wobec największego zakładu Wall Street",
+      "title_original": "Microsoft CEO pours cold water on Wall Street’s biggest bet",
+      "summary_pl": "Wiadomość rynkowa (Yahoo Finance MSFT) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "category": "RYNEK",
+      "impact": 3,
+      "direction": "NEUTRALNY",
+      "sentiment_pl": "NEUTRALNA",
+      "published_at": "2026-12-29T02:03+01:00",
+      "datetime_pl": "29.12.2026 02:03",
+      "source": "Yahoo Finance MSFT",
+      "url": "https://www.thestreet.com/technology/microsoft-ceo-satya-nadella-cools-wall-street-ai-hype?.tsrc=rss",
+      "ai": "fallback",
+      "translated_by": "gemini"
     },
     {
       "id": "37f238256503655c",
@@ -274,6 +338,22 @@
       "source": "FinancialJuice",
       "url": "https://www.financialjuice.com/feed.ashx?xy=rss",
       "ai": "fallback"
+    },
+    {
+      "id": "76816e93ddbd76fd",
+      "title_pl": "Od inwestycji w sztuczną inteligencję po szok naftowy: Burzliwy rok 2026 na sześciu wykresach",
+      "title_original": "From AI bets to oil shocks: Turbulent 2026 in six charts",
+      "summary_pl": "Istotna wiadomość rynkowa (CNBC Top News) – warto obserwować reakcję US100.",
+      "category": "WAŻNE",
+      "impact": 4,
+      "direction": "NEUTRALNY",
+      "sentiment_pl": "NEUTRALNA",
+      "published_at": "2026-12-28T18:31+01:00",
+      "datetime_pl": "28.12.2026 18:31",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
+      "ai": "fallback",
+      "translated_by": "gemini"
     },
     {
       "id": "eb9c315c119e5457",
@@ -1303,9 +1383,9 @@
     {
       "date": "2026-12-29",
       "date_pl": "wtorek, 29.12.2026",
-      "headline_pl": "Kontrakty na Wall Street spadają przez ograniczenia chipowe i obawy o politykę Fed",
-      "headline_source": "gemini",
-      "items_sig": "892e77d372c0",
+      "headline_pl": "Rynki w USA: Akcje spółek surowcowych rosną po eskalacji wojny handlowej na linii USA-Chiny",
+      "headline_source": "fallback",
+      "items_sig": "8f29ab607dc4",
       "items": [
         {
           "id": "dbc7240a4a691b55",
@@ -1338,6 +1418,38 @@
           "ai": "fallback"
         },
         {
+          "id": "ab2704ea24b74e82",
+          "title_pl": "Polska dostarczy Rosji dowody w sprawie incydentu z dronem – Tusk",
+          "title_original": "Poland to provide evidence of drone incident to Russia - Tusk",
+          "summary_pl": "Wiadomość rynkowa (FinancialJuice) dotycząca spółek lub nastrojów na giełdzie USA.",
+          "category": "RYNEK",
+          "impact": 3,
+          "direction": "NEUTRALNY",
+          "sentiment_pl": "NEUTRALNA",
+          "published_at": "2026-12-29T12:10+01:00",
+          "datetime_pl": "29.12.2026 12:10",
+          "source": "FinancialJuice",
+          "url": "https://www.financialjuice.com/News/9910341/Poland-to-provide-evidence-of-drone-incident-to-Russia---Tusk.aspx?xy=rss",
+          "ai": "fallback",
+          "translated_by": "gemini"
+        },
+        {
+          "id": "e64fc1f531ea916b",
+          "title_pl": "Tusk: Dron, który rozbił się w Polsce, był rosyjski",
+          "title_original": "Tusk: Drone that crashed in Poland was Russian",
+          "summary_pl": "Wiadomość rynkowa (FinancialJuice) dotycząca spółek lub nastrojów na giełdzie USA.",
+          "category": "RYNEK",
+          "impact": 3,
+          "direction": "SPADKOWY",
+          "sentiment_pl": "NIEKORZYSTNA",
+          "published_at": "2026-12-29T12:09+01:00",
+          "datetime_pl": "29.12.2026 12:09",
+          "source": "FinancialJuice",
+          "url": "https://www.financialjuice.com/News/9910339/Tusk-Drone-that-crashed-in-Poland-was-Russian.aspx?xy=rss",
+          "ai": "fallback",
+          "translated_by": "gemini"
+        },
+        {
           "id": "598730d2d066d5bd",
           "title_pl": "Amerykański regulator rozszerza dochodzenie w sprawie klamek w 3,7 miliona pojazdów Tesla",
           "title_original": "US regulator expands Tesla door handle probe to 3.7 million vehicles",
@@ -1351,6 +1463,22 @@
           "source": "Investing.com Stocks",
           "url": "https://www.investing.com/news/stock-market-news/us-expands-tesla-door-handle-probe-to-37-million-vehicles-5105818",
           "ai": "gemini"
+        },
+        {
+          "id": "721060ef3ed631c8",
+          "title_pl": "Rów obronny Nvidii jest atakowany. Ale niezależnie od tego, kto wygra w dziedzinie sztucznej inteligencji, te 3 generujące gotówkę spółki półprzewodnikowe mogą na tym skorzystać",
+          "title_original": "Nvidia's Moat Is Under Assault. But No Matter Who Wins AI, These 3 Cash-Cow Semiconductor Stocks Are Poised to Benefit",
+          "summary_pl": "Wiadomość rynkowa (Yahoo Finance NVDA) dotycząca spółek lub nastrojów na giełdzie USA.",
+          "category": "RYNEK",
+          "impact": 3,
+          "direction": "NEUTRALNY",
+          "sentiment_pl": "NEUTRALNA",
+          "published_at": "2026-12-29T10:50+01:00",
+          "datetime_pl": "29.12.2026 10:50",
+          "source": "Yahoo Finance NVDA",
+          "url": "https://www.fool.com/investing/2026/12/29/nvidia-s-moat-is-under-assault-but-no-matter-who-wins-ai-these-3-cash-cow-semiconductor-stocks-are-poised-to-benefit/?.tsrc=rss",
+          "ai": "fallback",
+          "translated_by": "gemini"
         },
         {
           "id": "68a45e60d16f62f1",
@@ -1458,6 +1586,22 @@
           "ai": "fallback"
         },
         {
+          "id": "364c38021fe66746",
+          "title_pl": "Dyrektor generalny Microsoftu studzi zapał wobec największego zakładu Wall Street",
+          "title_original": "Microsoft CEO pours cold water on Wall Street’s biggest bet",
+          "summary_pl": "Wiadomość rynkowa (Yahoo Finance MSFT) dotycząca spółek lub nastrojów na giełdzie USA.",
+          "category": "RYNEK",
+          "impact": 3,
+          "direction": "NEUTRALNY",
+          "sentiment_pl": "NEUTRALNA",
+          "published_at": "2026-12-29T02:03+01:00",
+          "datetime_pl": "29.12.2026 02:03",
+          "source": "Yahoo Finance MSFT",
+          "url": "https://www.thestreet.com/technology/microsoft-ceo-satya-nadella-cools-wall-street-ai-hype?.tsrc=rss",
+          "ai": "fallback",
+          "translated_by": "gemini"
+        },
+        {
           "id": "37f238256503655c",
           "title_pl": "US Central Command zniszczyło irańskiego drona morskiego w Cieśninie Ormuz",
           "title_original": "U.S. Central Command: destroyed iranian sea drone suspected of planting mines in Strait of Hormuz",
@@ -1477,9 +1621,9 @@
     {
       "date": "2026-12-28",
       "date_pl": "poniedziałek, 28.12.2026",
-      "headline_pl": "Kontrakty na Nasdaq 100 spadają pod wpływem ryzyka geopolitycznego po ataku na Kubę oraz słabości producentów chipów",
-      "headline_source": "gemini",
-      "items_sig": "3166c0180768",
+      "headline_pl": "Amerykańskie spółki technologiczne i chińskie akcje spadają wspólnie; Kontrakty na Nasdaq 100 tracą ponad 1%",
+      "headline_source": "fallback",
+      "items_sig": "0121a05b3f86",
       "items": [
         {
           "id": "3ccffc53c25ab2c5",
@@ -1585,6 +1729,22 @@
           "source": "FinancialJuice",
           "url": "https://www.financialjuice.com/feed.ashx?xy=rss",
           "ai": "fallback"
+        },
+        {
+          "id": "76816e93ddbd76fd",
+          "title_pl": "Od inwestycji w sztuczną inteligencję po szok naftowy: Burzliwy rok 2026 na sześciu wykresach",
+          "title_original": "From AI bets to oil shocks: Turbulent 2026 in six charts",
+          "summary_pl": "Istotna wiadomość rynkowa (CNBC Top News) – warto obserwować reakcję US100.",
+          "category": "WAŻNE",
+          "impact": 4,
+          "direction": "NEUTRALNY",
+          "sentiment_pl": "NEUTRALNA",
+          "published_at": "2026-12-28T18:31+01:00",
+          "datetime_pl": "28.12.2026 18:31",
+          "source": "CNBC Top News",
+          "url": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
+          "ai": "fallback",
+          "translated_by": "gemini"
         },
         {
           "id": "eb9c315c119e5457",
