@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T17:21:11+01:00",
-  "updated_label": "Historia zaktualizowana: 29.12.2026 17:21 (czas PL)",
+  "updated_at": "2026-12-29T17:26:00+01:00",
+  "updated_label": "Historia zaktualizowana: 29.12.2026 17:26 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-29T16:21:11+00:00",
+  "last_headline_ai_at": "2026-12-29T16:26:00+00:00",
   "items": [
     {
       "id": "0857220ab826af20",
@@ -22,9 +22,9 @@
     },
     {
       "id": "ea63ef9a88bf127e",
-      "title_pl": "Wall Street waha się, rentowności obligacji USA spadają przed publikacją protokołu Fedu",
+      "title_pl": "Wall Street waha się, a obligacje USA spadają w oczekiwaniu na protokół Fedu",
       "title_original": "Wall Street churns, US bonds fall as Fed minutes awaited",
-      "summary_pl": "Oczekiwanie na zapiski z posiedzenia Rezerwy Federalnej hamuje wyraźniejsze ruchy inwestorów.",
+      "summary_pl": "Oczekiwanie na zapisy z posiedzenia Rezerwy Federalnej hamuje większe ruchy indeksu.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -53,9 +53,9 @@
     },
     {
       "id": "85af1d6c40fed2de",
-      "title_pl": "Nvidia odbija po wyprzedaży, ale główne indeksy ruszają się słabo na otwarciu",
+      "title_pl": "Nvidia odbija po wyprzedaży na otwarciu sesji w USA",
       "title_original": "US Stock Market Today: Nvidia Bounces After Selloff, But Dow, S&P 500 Barely Move At Open",
-      "summary_pl": "Lider sektora AI próbuje odrabiać straty przy neutralnym nastawieniu szerszego rynku.",
+      "summary_pl": "Odbicie cen akcji Nvidii wspiera stabilizację nastrojów w sektorze półprzewodników.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -83,9 +83,9 @@
     },
     {
       "id": "ea11686d0f025c65",
-      "title_pl": "Pentagon usuwa chińskie CXMT z czarnej listy, akcje Micron tracą",
+      "title_pl": "Pentagon usuwa chińskie CXMT z czarnej listy, co ułatwia Apple zakupy pamięci",
       "title_original": "Plot Twist: Trump’s Pentagon Drops China’s CXMT From Its Blacklist. Micron Falls, but CXMT’s HBM Trails by a Generation",
-      "summary_pl": "Zmiana restrykcji ułatwia Apple zakup pamięci z Chin, co wpływa na rynek półprzewodników.",
+      "summary_pl": "Zmiana polityki Pentagonu ułatwia Apple i innym producentom pozyskiwanie komponentów.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -98,9 +98,9 @@
     },
     {
       "id": "74ebbaa5e2f5bdd0",
-      "title_pl": "Cathie Wood stawia 9 milionów dolarów na akcje spółek technologicznych, gdy Nvidia traci na wartości",
+      "title_pl": "Cathie Wood inwestuje 9 milionów dolarów w spółkę techniczną podczas spadków Nvidii",
       "title_original": "Cathie Wood Bets $9 Million on Tech Stock as Nvidia Slumps",
-      "summary_pl": "Wiadomość rynkowa (Google News Big Tech / TradingView) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "summary_pl": "Duże zakupy funduszy na spadkach pokazują selektywne zainteresowanie technologiami.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -109,7 +109,7 @@
       "datetime_pl": "29.12.2026 14:33",
       "source": "Google News Big Tech / TradingView",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOd05jMXE4LTVvcExkaWplVzFUM3FBSUNDdkVNYm1fTmNITEl1TXBxV29MdXdSa1Y3S3Vra0NIRnA1V2VESzUwd2owVnczMWxuR2VMQU8zcnpDMWlTODNjSTNVemtxWW9sUnBaVVMtM0s5Sk5WTTY2ZVJ4UUxjak9MM1FqTU1ZdHh5S0NKWTBOOHh2U3JmdERpc1VhUmFwLUVUUkhPVGxHYlEyRjFCYklPdVNRTHlCZ1N0?oc=5",
-      "ai": "fallback"
+      "ai": "gemini"
     },
     {
       "id": "8f52ffd66d10384d",
@@ -221,9 +221,9 @@
     },
     {
       "id": "ab43cde65dd4dc9e",
-      "title_pl": "Gospodarka USA w 2026 roku: Szok energetyczny podniósł inflację, a Fed podniósł stopy dwukrotnie",
+      "title_pl": "Szok energetyczny podbił inflację, a Fed podniósł stopy procentowe",
       "title_original": "US Economy in 2026: Energy Shock Lifted Inflation and the Fed Raised Rates Twice",
-      "summary_pl": "Wyższa inflacja i zacieśnianie polityki pieniężnej stanowią wyzwanie dla wycen.",
+      "summary_pl": "Wyższa inflacja i zacieśnianie polityki monetarnej obciążają wyceny akcji growth.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -1645,9 +1645,9 @@
     {
       "date": "2026-12-29",
       "date_pl": "wtorek, 29.12.2026",
-      "headline_pl": "Kontrakty na Wall Street spadają pod wpływem ograniczeń chipowych, napięć geopolitycznych i wzrostu rentowności obligacji",
+      "headline_pl": "Kontrakty na Wall Street spadają pod wpływem ograniczeń chipowych, napięć handlowych z Chinami i wzrostu rentowności obligacji",
       "headline_source": "gemini",
-      "items_sig": "88d402712107",
+      "items_sig": "ea10f26b9421",
       "items": [
         {
           "id": "0857220ab826af20",
@@ -1666,9 +1666,9 @@
         },
         {
           "id": "ea63ef9a88bf127e",
-          "title_pl": "Wall Street waha się, rentowności obligacji USA spadają przed publikacją protokołu Fedu",
+          "title_pl": "Wall Street waha się, a obligacje USA spadają w oczekiwaniu na protokół Fedu",
           "title_original": "Wall Street churns, US bonds fall as Fed minutes awaited",
-          "summary_pl": "Oczekiwanie na zapiski z posiedzenia Rezerwy Federalnej hamuje wyraźniejsze ruchy inwestorów.",
+          "summary_pl": "Oczekiwanie na zapisy z posiedzenia Rezerwy Federalnej hamuje większe ruchy indeksu.",
           "category": "RYNEK",
           "impact": 3,
           "direction": "SPADKOWY",
@@ -1697,9 +1697,9 @@
         },
         {
           "id": "85af1d6c40fed2de",
-          "title_pl": "Nvidia odbija po wyprzedaży, ale główne indeksy ruszają się słabo na otwarciu",
+          "title_pl": "Nvidia odbija po wyprzedaży na otwarciu sesji w USA",
           "title_original": "US Stock Market Today: Nvidia Bounces After Selloff, But Dow, S&P 500 Barely Move At Open",
-          "summary_pl": "Lider sektora AI próbuje odrabiać straty przy neutralnym nastawieniu szerszego rynku.",
+          "summary_pl": "Odbicie cen akcji Nvidii wspiera stabilizację nastrojów w sektorze półprzewodników.",
           "category": "RYNEK",
           "impact": 3,
           "direction": "SPADKOWY",
@@ -1727,9 +1727,9 @@
         },
         {
           "id": "ea11686d0f025c65",
-          "title_pl": "Pentagon usuwa chińskie CXMT z czarnej listy, akcje Micron tracą",
+          "title_pl": "Pentagon usuwa chińskie CXMT z czarnej listy, co ułatwia Apple zakupy pamięci",
           "title_original": "Plot Twist: Trump’s Pentagon Drops China’s CXMT From Its Blacklist. Micron Falls, but CXMT’s HBM Trails by a Generation",
-          "summary_pl": "Zmiana restrykcji ułatwia Apple zakup pamięci z Chin, co wpływa na rynek półprzewodników.",
+          "summary_pl": "Zmiana polityki Pentagonu ułatwia Apple i innym producentom pozyskiwanie komponentów.",
           "category": "MAKRO",
           "impact": 3,
           "direction": "SPADKOWY",
@@ -1742,9 +1742,9 @@
         },
         {
           "id": "74ebbaa5e2f5bdd0",
-          "title_pl": "Cathie Wood stawia 9 milionów dolarów na akcje spółek technologicznych, gdy Nvidia traci na wartości",
+          "title_pl": "Cathie Wood inwestuje 9 milionów dolarów w spółkę techniczną podczas spadków Nvidii",
           "title_original": "Cathie Wood Bets $9 Million on Tech Stock as Nvidia Slumps",
-          "summary_pl": "Wiadomość rynkowa (Google News Big Tech / TradingView) dotycząca spółek lub nastrojów na giełdzie USA.",
+          "summary_pl": "Duże zakupy funduszy na spadkach pokazują selektywne zainteresowanie technologiami.",
           "category": "RYNEK",
           "impact": 3,
           "direction": "SPADKOWY",
@@ -1753,7 +1753,7 @@
           "datetime_pl": "29.12.2026 14:33",
           "source": "Google News Big Tech / TradingView",
           "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOd05jMXE4LTVvcExkaWplVzFUM3FBSUNDdkVNYm1fTmNITEl1TXBxV29MdXdSa1Y3S3Vra0NIRnA1V2VESzUwd2owVnczMWxuR2VMQU8zcnpDMWlTODNjSTNVemtxWW9sUnBaVVMtM0s5Sk5WTTY2ZVJ4UUxjak9MM1FqTU1ZdHh5S0NKWTBOOHh2U3JmdERpc1VhUmFwLUVUUkhPVGxHYlEyRjFCYklPdVNRTHlCZ1N0?oc=5",
-          "ai": "fallback"
+          "ai": "gemini"
         },
         {
           "id": "8f52ffd66d10384d",
@@ -1865,9 +1865,9 @@
         },
         {
           "id": "ab43cde65dd4dc9e",
-          "title_pl": "Gospodarka USA w 2026 roku: Szok energetyczny podniósł inflację, a Fed podniósł stopy dwukrotnie",
+          "title_pl": "Szok energetyczny podbił inflację, a Fed podniósł stopy procentowe",
           "title_original": "US Economy in 2026: Energy Shock Lifted Inflation and the Fed Raised Rates Twice",
-          "summary_pl": "Wyższa inflacja i zacieśnianie polityki pieniężnej stanowią wyzwanie dla wycen.",
+          "summary_pl": "Wyższa inflacja i zacieśnianie polityki monetarnej obciążają wyceny akcji growth.",
           "category": "MAKRO",
           "impact": 3,
           "direction": "NEUTRALNY",
