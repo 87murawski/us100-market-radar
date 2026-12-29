@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T10:11:08+01:00",
-  "updated_label": "Historia zaktualizowana: 29.12.2026 10:11 (czas PL)",
+  "updated_at": "2026-12-29T10:16:04+01:00",
+  "updated_label": "Historia zaktualizowana: 29.12.2026 10:16 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2026-12-29T09:11:08+00:00",
   "items": [
@@ -9,7 +9,7 @@
       "id": "8fd4d5dcae7c4ea3",
       "title_pl": "Nasdaq spada w obliczu ograniczeń wobec Chin i ataku na Kubę",
       "title_original": "Nasdaq Falls Amid China Curbs, Cuba Strike: Fear & Greed Index Remains In ‘Neutral’ Zone",
-      "summary_pl": "Połączenie czynników geopolitycznych i restrykcji technologicznych ciąży notowaniom.",
+      "summary_pl": "Pogorszenie nastrojów wywołane polityką handlową i militarną obniża apetyt na ryzyko.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "SPADKOWY",
@@ -1221,7 +1221,7 @@
           "id": "8fd4d5dcae7c4ea3",
           "title_pl": "Nasdaq spada w obliczu ograniczeń wobec Chin i ataku na Kubę",
           "title_original": "Nasdaq Falls Amid China Curbs, Cuba Strike: Fear & Greed Index Remains In ‘Neutral’ Zone",
-          "summary_pl": "Połączenie czynników geopolitycznych i restrykcji technologicznych ciąży notowaniom.",
+          "summary_pl": "Pogorszenie nastrojów wywołane polityką handlową i militarną obniża apetyt na ryzyko.",
           "category": "WAŻNE",
           "impact": 4,
           "direction": "SPADKOWY",
