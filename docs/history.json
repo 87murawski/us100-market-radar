@@ -1,13 +1,13 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T14:21:06+01:00",
-  "updated_label": "Historia zaktualizowana: 29.12.2026 14:21 (czas PL)",
+  "updated_at": "2026-12-29T14:25:51+01:00",
+  "updated_label": "Historia zaktualizowana: 29.12.2026 14:25 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-29T13:21:06+00:00",
+  "last_headline_ai_at": "2026-12-29T13:25:51+00:00",
   "items": [
     {
       "id": "8f52ffd66d10384d",
-      "title_pl": "Rentowności obligacji rosną, a 10-letnie papiery przekraczają 5% przed publikacją protokołu Fed",
+      "title_pl": "Rentowności obligacji rosną, a 10-latki pozostają powyżej 5% przed publikacją protokołu Fed",
       "title_original": "Treasury yields rise, leaving 10-year yield above 5%, as investors look ahead to Fed minutes",
       "summary_pl": "Wyższe rentowności obligacji zwiększają presję na wyceny spółek wzrostowych w indeksie US100.",
       "category": "MAKRO",
@@ -84,9 +84,9 @@
     },
     {
       "id": "ab43cde65dd4dc9e",
-      "title_pl": "Amerykańska gospodarka w 2026: Szok energetyczny podbił inflację, a Fed podniósł stopy dwukrotnie",
+      "title_pl": "Gospodarka USA w 2026 roku: Szok energetyczny podbił inflację, a Fed podniósł stopy dwukrotnie",
       "title_original": "US Economy in 2026: Energy Shock Lifted Inflation and the Fed Raised Rates Twice",
-      "summary_pl": "Wyższe stopy procentowe i inflacja stanowią fundamentalne obciążenie dla wycen na rynku akcji.",
+      "summary_pl": "Wyższa inflacja i podwyżki stóp proc. przez Fed stanowią fundamentalne obciążenie dla akcji.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -285,9 +285,9 @@
     },
     {
       "id": "712bfffb8d089d38",
-      "title_pl": "Akcje metali ziem rzadkich w USA rosną po eskalacji wojny handlowej z Chinami",
+      "title_pl": "Akcje metali ziem rzadkich w USA rosną po eskalacji wojny handlowej USA-Chiny",
       "title_original": "US markets today: USA Rare Earth, MP Materials and other rare earth stocks jump after escalation in US-China trade war",
-      "summary_pl": "Napięcia na linii USA-Chinami wspierają wybrane surowcowe spółki alternatywne.",
+      "summary_pl": "Eskalacja konfliktu handlowego wspiera wybrane surowce, lecz obciąża szerszy sentyment giełdowy.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "SPADKOWY",
@@ -1493,13 +1493,13 @@
     {
       "date": "2026-12-29",
       "date_pl": "wtorek, 29.12.2026",
-      "headline_pl": "Spadki na Wall Street i wzrost rentowności obligacji w obliczu obaw o inflację oraz restrykcji handlowych z Chinami",
+      "headline_pl": "Spadki na Wall Street i wzrost rentowności obligacji, zaostrzenie restrykcji chipowych wobec Chin oraz przecena akcji Nvidii",
       "headline_source": "gemini",
-      "items_sig": "057120dce3b9",
+      "items_sig": "33112a52e32a",
       "items": [
         {
           "id": "8f52ffd66d10384d",
-          "title_pl": "Rentowności obligacji rosną, a 10-letnie papiery przekraczają 5% przed publikacją protokołu Fed",
+          "title_pl": "Rentowności obligacji rosną, a 10-latki pozostają powyżej 5% przed publikacją protokołu Fed",
           "title_original": "Treasury yields rise, leaving 10-year yield above 5%, as investors look ahead to Fed minutes",
           "summary_pl": "Wyższe rentowności obligacji zwiększają presję na wyceny spółek wzrostowych w indeksie US100.",
           "category": "MAKRO",
@@ -1576,9 +1576,9 @@
         },
         {
           "id": "ab43cde65dd4dc9e",
-          "title_pl": "Amerykańska gospodarka w 2026: Szok energetyczny podbił inflację, a Fed podniósł stopy dwukrotnie",
+          "title_pl": "Gospodarka USA w 2026 roku: Szok energetyczny podbił inflację, a Fed podniósł stopy dwukrotnie",
           "title_original": "US Economy in 2026: Energy Shock Lifted Inflation and the Fed Raised Rates Twice",
-          "summary_pl": "Wyższe stopy procentowe i inflacja stanowią fundamentalne obciążenie dla wycen na rynku akcji.",
+          "summary_pl": "Wyższa inflacja i podwyżki stóp proc. przez Fed stanowią fundamentalne obciążenie dla akcji.",
           "category": "MAKRO",
           "impact": 3,
           "direction": "NEUTRALNY",
@@ -1777,9 +1777,9 @@
         },
         {
           "id": "712bfffb8d089d38",
-          "title_pl": "Akcje metali ziem rzadkich w USA rosną po eskalacji wojny handlowej z Chinami",
+          "title_pl": "Akcje metali ziem rzadkich w USA rosną po eskalacji wojny handlowej USA-Chiny",
           "title_original": "US markets today: USA Rare Earth, MP Materials and other rare earth stocks jump after escalation in US-China trade war",
-          "summary_pl": "Napięcia na linii USA-Chinami wspierają wybrane surowcowe spółki alternatywne.",
+          "summary_pl": "Eskalacja konfliktu handlowego wspiera wybrane surowce, lecz obciąża szerszy sentyment giełdowy.",
           "category": "WAŻNE",
           "impact": 4,
           "direction": "SPADKOWY",
