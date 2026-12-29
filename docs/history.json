@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T15:11:04+01:00",
-  "updated_label": "Historia zaktualizowana: 29.12.2026 15:11 (czas PL)",
+  "updated_at": "2026-12-29T15:16:10+01:00",
+  "updated_label": "Historia zaktualizowana: 29.12.2026 15:16 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-29T14:11:04+00:00",
+  "last_headline_ai_at": "2026-12-29T14:16:10+00:00",
   "items": [
     {
       "id": "dbc7240a4a691b55",
@@ -22,9 +22,9 @@
     },
     {
       "id": "8f52ffd66d10384d",
-      "title_pl": "Rentowności obligacji skarbowych rosną przed publikacją protokołu z posiedzenia Fed",
+      "title_pl": "Rentowności obligacji skarbowych rosną powyżej 5% przed publikacją protokołu Fed",
       "title_original": "Treasury yields rise, leaving 10-year yield above 5%, as investors look ahead to Fed minutes",
-      "summary_pl": "Wyższe rentowności obligacji mogą ograniczać wyceny spółek technologicznych o wysokim wzroście.",
+      "summary_pl": "Wyższe rentowności obligacji wywierają presję spadkową na wyceny spółek wzrostowych w US100.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -37,9 +37,9 @@
     },
     {
       "id": "b2fb14efdefb2239",
-      "title_pl": "Usunięcie CXMT z czarnej listy ułatwia Apple zakup chińskich pamięci",
+      "title_pl": "Usunięcie CXMT z czarnej listy ułatwia Apple zakup pamięci z Chin",
       "title_original": "Dropping CXMT From the Blacklist Makes It Easier for Apple to Buy Chinese Memory. Micron’s Phone Pullback Looks Timely",
-      "summary_pl": "Zmiana polityki Pentagonu może obniżyć koszty komponentów dla Apple.",
+      "summary_pl": "Decyzja Pentagonu otwiera Apple drogę do tańszych komponentów, co wspiera spółkę.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -83,9 +83,9 @@
     },
     {
       "id": "64055f43437f4270",
-      "title_pl": "Akcje Nvidia ostro w dół po skandalu z Jensenem Huangiem i federalnych dochodzeniach",
+      "title_pl": "Akcje Nvidia mocno w dół po skandalu z Jensenem Huangiem i śledztwie",
       "title_original": "Nvidia shares slide sharply as Jensen Huang scandal and federal probes rattle investors",
-      "summary_pl": "Problemy regulacyjne i wokół kadry zarządzającej mocno obciążają lidera segmentu AI.",
+      "summary_pl": "Problemy wokół szefa Nvidii obciążają lidera indeksu US100 i nastroje inwestorów.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -224,9 +224,9 @@
     },
     {
       "id": "9cdb9feaa8c3cb8b",
-      "title_pl": "Jensen Huang przekazuje akcje Nvidii pod koniec roku, zwiększając udziały trustu",
+      "title_pl": "Jensen Huang przekazał 933 tysiące akcji Nvidia na koniec roku",
       "title_original": "Jensen Huang Transfers 933,000 Nvidia Shares for No Consideration at Year-End; Family Trust Holdings Rise by 32.96 Million Shares",
-      "summary_pl": "Wewnętrzne przesunięcia akcji przez dyrektorów rzadko zmieniają długoterminowy trend indeksu.",
+      "summary_pl": "Transfer akcji przez dyrektora generalnego Nvidii nie zmienia fundamentalnej sytuacji spółki.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "WZROSTOWY",
@@ -1508,9 +1508,9 @@
     {
       "date": "2026-12-29",
       "date_pl": "wtorek, 29.12.2026",
-      "headline_pl": "Spadki kontraktów na Wall Street przez ograniczenia chipów AI, rosnące rentowności obligacji i przecenę akcji Nvidii",
+      "headline_pl": "Spadki kontraktów na Wall Street przez rosnące rentowności obligacji i ograniczenia chipów AI dla Chin",
       "headline_source": "gemini",
-      "items_sig": "015dd08525bb",
+      "items_sig": "918e89d08f87",
       "items": [
         {
           "id": "dbc7240a4a691b55",
@@ -1529,9 +1529,9 @@
         },
         {
           "id": "8f52ffd66d10384d",
-          "title_pl": "Rentowności obligacji skarbowych rosną przed publikacją protokołu z posiedzenia Fed",
+          "title_pl": "Rentowności obligacji skarbowych rosną powyżej 5% przed publikacją protokołu Fed",
           "title_original": "Treasury yields rise, leaving 10-year yield above 5%, as investors look ahead to Fed minutes",
-          "summary_pl": "Wyższe rentowności obligacji mogą ograniczać wyceny spółek technologicznych o wysokim wzroście.",
+          "summary_pl": "Wyższe rentowności obligacji wywierają presję spadkową na wyceny spółek wzrostowych w US100.",
           "category": "MAKRO",
           "impact": 3,
           "direction": "SPADKOWY",
@@ -1544,9 +1544,9 @@
         },
         {
           "id": "b2fb14efdefb2239",
-          "title_pl": "Usunięcie CXMT z czarnej listy ułatwia Apple zakup chińskich pamięci",
+          "title_pl": "Usunięcie CXMT z czarnej listy ułatwia Apple zakup pamięci z Chin",
           "title_original": "Dropping CXMT From the Blacklist Makes It Easier for Apple to Buy Chinese Memory. Micron’s Phone Pullback Looks Timely",
-          "summary_pl": "Zmiana polityki Pentagonu może obniżyć koszty komponentów dla Apple.",
+          "summary_pl": "Decyzja Pentagonu otwiera Apple drogę do tańszych komponentów, co wspiera spółkę.",
           "category": "MAKRO",
           "impact": 3,
           "direction": "SPADKOWY",
@@ -1590,9 +1590,9 @@
         },
         {
           "id": "64055f43437f4270",
-          "title_pl": "Akcje Nvidia ostro w dół po skandalu z Jensenem Huangiem i federalnych dochodzeniach",
+          "title_pl": "Akcje Nvidia mocno w dół po skandalu z Jensenem Huangiem i śledztwie",
           "title_original": "Nvidia shares slide sharply as Jensen Huang scandal and federal probes rattle investors",
-          "summary_pl": "Problemy regulacyjne i wokół kadry zarządzającej mocno obciążają lidera segmentu AI.",
+          "summary_pl": "Problemy wokół szefa Nvidii obciążają lidera indeksu US100 i nastroje inwestorów.",
           "category": "RYNEK",
           "impact": 3,
           "direction": "SPADKOWY",
@@ -1731,9 +1731,9 @@
         },
         {
           "id": "9cdb9feaa8c3cb8b",
-          "title_pl": "Jensen Huang przekazuje akcje Nvidii pod koniec roku, zwiększając udziały trustu",
+          "title_pl": "Jensen Huang przekazał 933 tysiące akcji Nvidia na koniec roku",
           "title_original": "Jensen Huang Transfers 933,000 Nvidia Shares for No Consideration at Year-End; Family Trust Holdings Rise by 32.96 Million Shares",
-          "summary_pl": "Wewnętrzne przesunięcia akcji przez dyrektorów rzadko zmieniają długoterminowy trend indeksu.",
+          "summary_pl": "Transfer akcji przez dyrektora generalnego Nvidii nie zmienia fundamentalnej sytuacji spółki.",
           "category": "RYNEK",
           "impact": 3,
           "direction": "WZROSTOWY",
