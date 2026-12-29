@@ -1,63 +1,63 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T12:05:58+01:00",
-  "updated_time_pl": "12:05",
-  "updated_label": "Aktualizacja: 12:05 (czas PL)",
+  "updated_at": "2026-12-29T12:11:11+01:00",
+  "updated_time_pl": "12:11",
+  "updated_label": "Aktualizacja: 12:11 (czas PL)",
   "market": {
     "symbol": "NQ=F",
     "label": "US100 (NQ=F · opóźnienie ok. 10 min · nie XTB)",
-    "price": 28133.5,
-    "price_pl": "28 133,5",
+    "price": 28121.5,
+    "price_pl": "28 121,5",
     "prev_close": 28184.75,
-    "change_pct": -0.182,
-    "change_pl": "-0,18% · vs poprzednie rozliczenie NQ=F",
+    "change_pct": -0.224,
+    "change_pl": "-0,22% · vs poprzednie rozliczenie NQ=F",
     "market_open": true,
     "data_stale": false,
     "status": "OTWARTY",
-    "last_trade_pl": "29.12.2026 11:55",
-    "last_trade_ts": 1798541753,
+    "last_trade_pl": "29.12.2026 12:01",
+    "last_trade_ts": 1798542063,
     "day_high": 28262.25,
     "day_low": 28097.25,
     "data_ok": true,
     "note": "Cena kontraktu futures NQ=F z Yahoo Finance jest opóźniona o ok. 10 min i może różnić się od XTB. Tendencja i strzałka 'teraz' są liczone na żywo z QQQ. Zmiana vs poprzednie rozliczenie NQ=F: 28 184,75.",
     "live_qqq": {
       "symbol": "QQQ",
-      "price": 676.76,
+      "price": 676.25,
       "prev_close": 680.84,
-      "change_pct": -0.599,
-      "time_pl": "12:05",
-      "time_ts": 1798542354,
-      "label": "QQQ na żywo: -0,60% (12:05) · nie XTB",
-      "change_15m_pct": -0.09,
-      "change_15m_label": "15 min: -0,09%"
+      "change_pct": -0.675,
+      "time_pl": "12:11",
+      "time_ts": 1798542669,
+      "label": "QQQ na żywo: -0,67% (12:11) · nie XTB",
+      "change_15m_pct": -0.165,
+      "change_15m_label": "15 min: -0,17%"
     },
     "change_reference": "vs poprzednie rozliczenie NQ=F",
     "delay_minutes": 10
   },
   "trend": {
     "status": "SPADKOWY",
-    "basis": "Trend na żywo: QQQ 12:05",
-    "detail": "Cena < EMA20 · RSI 40 (tło: EMA20 > EMA50) · QQQ -0,60% (przed sesją)",
-    "ema5": 676.98,
-    "ema20": 677.63,
-    "ema50": 677.53,
-    "rsi14": 39.8,
-    "atr14": 0.67,
-    "ema_gap_atr": 0.143,
-    "ema20_slope_1h": -0.35,
-    "close_15m": 676.76,
-    "strength": 43,
+    "basis": "Trend na żywo: QQQ 12:11",
+    "detail": "Cena < EMA20 · RSI 36 (tło: EMA20 > EMA50) · QQQ -0,67% (przed sesją)",
+    "ema5": 676.69,
+    "ema20": 677.54,
+    "ema50": 677.5,
+    "rsi14": 36.2,
+    "atr14": 0.71,
+    "ema_gap_atr": 0.06,
+    "ema20_slope_1h": -0.44,
+    "close_15m": 676.25,
+    "strength": 38,
     "interval": "15m",
     "source": "QQQ",
-    "source_time_pl": "12:05",
-    "source_change_pct": -0.599,
+    "source_time_pl": "12:11",
+    "source_change_pct": -0.675,
     "move_now": {
-      "status": "KONSOLIDACJA",
+      "status": "SPADKOWY",
       "label": "teraz",
       "basis": "1m · ostatnie 25 min",
-      "bar_ts": 1798542354,
+      "bar_ts": 1798542669,
       "range_high": 677.43,
-      "range_low": 676.76
+      "range_low": 676.25
     }
   },
   "news": [
@@ -98,8 +98,8 @@
       "title_original": "US markets today: USA Rare Earth, MP Materials and other rare earth stocks jump after escalation in US-China trade war",
       "published_at": "2026-12-29T03:31+01:00",
       "time_pl": "03:31",
-      "title_pl": "Akcje spółek metali ziem rzadkich zyskują po zaostrzeniu wojny handlowej USA-Chiny",
-      "summary_pl": "Kolejna faza napięć handlowych rodzi ryzyka łańcucha dostaw dla amerykańskich gigantów technologicznych.",
+      "title_pl": "Rynki w USA: Akcje spółek surowcowych rosną po eskalacji wojny handlowej na linii USA-Chiny",
+      "summary_pl": "Napięcia handlowe wspierają wybrane sektory surowcowe, kosztem szerokiego rynku akcji.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "WZROSTOWY",
@@ -113,13 +113,12 @@
       "title_original": "Treasury yields rise as investors await Fed Minutes",
       "published_at": "2026-12-29T10:23+01:00",
       "time_pl": "10:23",
-      "title_pl": "Rentowności obligacji skarbowych rosną w oczekiwaniu na protokół Fed",
-      "summary_pl": "Informacja makroekonomiczna (CNBC Top News), która może wpłynąć na nastroje na Nasdaq 100.",
+      "title_pl": "Rentowności obligacji skarbowych rosną, gdy inwestorzy oczekują na protokół z posiedzenia Fed",
+      "summary_pl": "Wyższe rentowności obligacji mogą ograniczać apetyt na ryzykowne aktywa technologiczne.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "WZROSTOWY",
-      "ai": "fallback",
-      "translated_by": "mt",
+      "ai": "gemini",
       "sentiment_pl": "KORZYSTNA"
     },
     {
@@ -373,7 +372,7 @@
     }
   ],
   "analysis": {
-    "text_pl": "Fundusz QQQ notowany jest poniżej średniej EMA20 przy wskaźniku RSI na poziomie 40, co odzwierciedla krótkoterminową presję sprzedażową. Sentyment na rynkach pozostaje pod silnym wpływem amerykańskiego ataku na Kubę oraz obaw o nowe ograniczenia w eksporcie chipów do Chin.",
+    "text_pl": "Instrument QQQ notowany jest poniżej średniej EMA20 przy wskaźniku RSI na poziomie 36, co odzwierciedla utrzymującą się presję podażową. Głównymi czynnikami wywołującymi niepokój na rynkach pozostają eskalacja napięć geopolitycznych wokół Kuby oraz obawy przed nowymi ograniczeniami eksportu chipów do Chin.",
     "source": "gemini"
   },
   "meta": {
@@ -403,9 +402,9 @@
     "push_sent": [],
     "generator": "us100-market-radar backend",
     "ai_state": {
-      "last_attempt_at": "2026-12-29T11:05:58+00:00",
+      "last_attempt_at": "2026-12-29T11:11:11+00:00",
       "last_ok": true,
-      "last_success_at": "2026-12-29T11:05:58+00:00"
+      "last_success_at": "2026-12-29T11:11:11+00:00"
     }
   }
 }
