@@ -1,15 +1,30 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-29T06:00:00+01:00",
-  "updated_label": "Historia zaktualizowana: 29.12.2026 06:00 (czas PL)",
+  "updated_at": "2026-12-29T06:05:52+01:00",
+  "updated_label": "Historia zaktualizowana: 29.12.2026 06:05 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-29T05:00:00+00:00",
+  "last_headline_ai_at": "2026-12-29T05:05:52+00:00",
   "items": [
     {
+      "id": "59ba34098f2c66d7",
+      "title_pl": "Kingdom Holding pozbywa się udziałów w Meta Platforms i innych gigantach",
+      "title_original": "Kingdom Holding: disposed shares in Citigroup, Meta Platforms, Uber, Lyft, JD.com, Alibaba, Baidu, Tencent, Didi, Rio Tinto, BHP, Telefonica",
+      "summary_pl": "Duża wyprzedaż akcji technologicznych przez fundusz może wywrzeć presję na spółki.",
+      "category": "RYNEK",
+      "impact": 3,
+      "direction": "NEUTRALNY",
+      "sentiment_pl": "NEUTRALNA",
+      "published_at": "2026-12-29T06:01+01:00",
+      "datetime_pl": "29.12.2026 06:01",
+      "source": "FinancialJuice",
+      "url": "https://www.financialjuice.com/News/9910075/Kingdom-Holding-disposed-shares-in-Citigroup-Meta-Platforms-Uber-Lyft-JDcom-Alibaba-Baidu-Tencent-Didi-Rio-Tinto-BHP-Telefonica.aspx?xy=rss",
+      "ai": "gemini"
+    },
+    {
       "id": "c8193fa8d9c4dcb5",
-      "title_pl": "Atak USA na Kubę powoduje wzrost dolara i spadek kontraktów terminowych na akcje",
+      "title_pl": "Amerykański atak na Kubę winduje dolara i sprowadza w dół kontrakty terminowe",
       "title_original": "US Strike on Cuba Sends Dollar Higher, Equity Futures Lower",
-      "summary_pl": "Wiadomość rynkowa (Google News Geopolitics / Bloomberg.com) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "summary_pl": "Awersja do ryzyka wspiera walutę USA kosztem kontraktów na indeksy.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "SPADKOWY",
@@ -18,7 +33,7 @@
       "datetime_pl": "29.12.2026 04:57",
       "source": "Google News Geopolitics / Bloomberg.com",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeGJKNDhFR1NReEpINGF1RU5pNGpRRXJxNmFSWHlzRUhkQW5jd0MxYTY4WU5fZ3pFLTh6OWxNOXhsMDd6NzhsRzJHdkozeU50dGlFS0RsMFBjejZ3dXpYUzFmVkdwNEFfZWNGWkR2VlBraDV6VWY0cGF5YXpWcUktbkZyMHg4MVRwX2l4WktJSktvdUdOMWRGb0V4MVVRVXlLU0c3aXd1aUEzN1h6YTF3R3hn?oc=5",
-      "ai": "fallback"
+      "ai": "gemini"
     },
     {
       "id": "6aa9ee4e931412a7",
@@ -217,9 +232,9 @@
     },
     {
       "id": "6c817ced7d62ec97",
-      "title_pl": "Trump w sprawie Kuby: faza pierwsza rusza teraz, ale to nie koniec",
+      "title_pl": "Trump ws. Kuby: faza pierwsza się zaczyna, ale to nie koniec",
       "title_original": "Trump on Cuba: Phase one starts now, but it's not the end",
-      "summary_pl": "Groźba eskalacji konfliktu ogranicza ochotę na zakupy ryzykownych aktywów.",
+      "summary_pl": "Zapowiedź dalszych kroków militarnych zwiększa niepewność wśród inwestorów.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "SPADKOWY",
@@ -1183,15 +1198,30 @@
     {
       "date": "2026-12-29",
       "date_pl": "wtorek, 29.12.2026",
-      "headline_pl": "Atak USA na Kubę i wojna handlowa wpływają na kontrakty terminowe i spółki surowcowe",
+      "headline_pl": "Atak USA na Kubę i wojna handlowa wpływają na wyceny kontraktów oraz spółek technologicznych",
       "headline_source": "gemini",
-      "items_sig": "414522aa2d68",
+      "items_sig": "83559cd4f858",
       "items": [
         {
+          "id": "59ba34098f2c66d7",
+          "title_pl": "Kingdom Holding pozbywa się udziałów w Meta Platforms i innych gigantach",
+          "title_original": "Kingdom Holding: disposed shares in Citigroup, Meta Platforms, Uber, Lyft, JD.com, Alibaba, Baidu, Tencent, Didi, Rio Tinto, BHP, Telefonica",
+          "summary_pl": "Duża wyprzedaż akcji technologicznych przez fundusz może wywrzeć presję na spółki.",
+          "category": "RYNEK",
+          "impact": 3,
+          "direction": "NEUTRALNY",
+          "sentiment_pl": "NEUTRALNA",
+          "published_at": "2026-12-29T06:01+01:00",
+          "datetime_pl": "29.12.2026 06:01",
+          "source": "FinancialJuice",
+          "url": "https://www.financialjuice.com/News/9910075/Kingdom-Holding-disposed-shares-in-Citigroup-Meta-Platforms-Uber-Lyft-JDcom-Alibaba-Baidu-Tencent-Didi-Rio-Tinto-BHP-Telefonica.aspx?xy=rss",
+          "ai": "gemini"
+        },
+        {
           "id": "c8193fa8d9c4dcb5",
-          "title_pl": "Atak USA na Kubę powoduje wzrost dolara i spadek kontraktów terminowych na akcje",
+          "title_pl": "Amerykański atak na Kubę winduje dolara i sprowadza w dół kontrakty terminowe",
           "title_original": "US Strike on Cuba Sends Dollar Higher, Equity Futures Lower",
-          "summary_pl": "Wiadomość rynkowa (Google News Geopolitics / Bloomberg.com) dotycząca spółek lub nastrojów na giełdzie USA.",
+          "summary_pl": "Awersja do ryzyka wspiera walutę USA kosztem kontraktów na indeksy.",
           "category": "WAŻNE",
           "impact": 4,
           "direction": "SPADKOWY",
@@ -1200,7 +1230,7 @@
           "datetime_pl": "29.12.2026 04:57",
           "source": "Google News Geopolitics / Bloomberg.com",
           "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQeGJKNDhFR1NReEpINGF1RU5pNGpRRXJxNmFSWHlzRUhkQW5jd0MxYTY4WU5fZ3pFLTh6OWxNOXhsMDd6NzhsRzJHdkozeU50dGlFS0RsMFBjejZ3dXpYUzFmVkdwNEFfZWNGWkR2VlBraDV6VWY0cGF5YXpWcUktbkZyMHg4MVRwX2l4WktJSktvdUdOMWRGb0V4MVVRVXlLU0c3aXd1aUEzN1h6YTF3R3hn?oc=5",
-          "ai": "fallback"
+          "ai": "gemini"
         },
         {
           "id": "6aa9ee4e931412a7",
@@ -1267,9 +1297,9 @@
     {
       "date": "2026-12-28",
       "date_pl": "poniedziałek, 28.12.2026",
-      "headline_pl": "Atak USA na Kubę oraz napięcia wokół Rezerwy Federalnej wywołują spadki na rynkach i w sektorze technologicznym",
+      "headline_pl": "Spadek kontraktów na Nasdaq 100 i wyprzedaż w sektorze chipów po amerykańskim ataku na Kubę",
       "headline_source": "gemini",
-      "items_sig": "741242fd1747",
+      "items_sig": "11dce75fc5ed",
       "items": [
         {
           "id": "3ccffc53c25ab2c5",
@@ -1408,9 +1438,9 @@
         },
         {
           "id": "6c817ced7d62ec97",
-          "title_pl": "Trump w sprawie Kuby: faza pierwsza rusza teraz, ale to nie koniec",
+          "title_pl": "Trump ws. Kuby: faza pierwsza się zaczyna, ale to nie koniec",
           "title_original": "Trump on Cuba: Phase one starts now, but it's not the end",
-          "summary_pl": "Groźba eskalacji konfliktu ogranicza ochotę na zakupy ryzykownych aktywów.",
+          "summary_pl": "Zapowiedź dalszych kroków militarnych zwiększa niepewność wśród inwestorów.",
           "category": "WAŻNE",
           "impact": 4,
           "direction": "SPADKOWY",
