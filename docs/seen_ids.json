@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-30T20:11:04+00:00",
+  "updated_at": "2026-12-30T20:16:07+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -426,7 +426,8 @@
     "6dfe2e60419f6453": "2026-12-30T19:16:03+00:00",
     "603d67c327295464": "2026-12-30T19:18:38+00:00",
     "fb505fae394f431c": "2026-12-30T19:18:38+00:00",
-    "05a9c4c6d6112491": "2026-12-30T19:41:09+00:00"
+    "05a9c4c6d6112491": "2026-12-30T19:41:09+00:00",
+    "7af4700e620fc6ef": "2026-12-30T20:16:07+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -835,7 +836,8 @@
     "Fed Officials See More Rate Hikes As Inflation Progress Stalls": "Urzędnicy Fed widzą więcej podwyżek stóp procentowych w miarę zatrzymywania się inflacji",
     "Fed Minutes: All participants supported a 25-basis-point rate hike": "Protokół z posiedzenia Fed: wszyscy uczestnicy poparli podwyżkę stóp procentowych o 25 punktów bazowych",
     "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern": "Z protokołu grudniowego posiedzenia Fed wynika, że istnieje silna skłonność do dalszego podnoszenia stóp procentowych i wzrosło zaniepokojenie inflacją.",
-    "Fed officials backed December rate hike, signaled support for future increases after inflation ‘stalled,’ minutes show": "Z protokołu wynika, że urzędnicy Fed poparli grudniową podwyżkę stóp procentowych i zasygnalizowali poparcie dla przyszłych podwyżek po „zatrzymaniu się” inflacji."
+    "Fed officials backed December rate hike, signaled support for future increases after inflation ‘stalled,’ minutes show": "Z protokołu wynika, że urzędnicy Fed poparli grudniową podwyżkę stóp procentowych i zasygnalizowali poparcie dla przyszłych podwyżek po „zatrzymaniu się” inflacji.",
+    "Short-term Treasury yields inch lower as investors assess Fed minutes": "Rentowności krótkoterminowych obligacji skarbowych spadają, gdy inwestorzy analizują protokół z posiedzenia Fed"
   },
   "notified_events": [
     {
@@ -2076,6 +2078,14 @@
       "title_pl": "Z protokołu wynika, że urzędnicy Fed poparli grudniową podwyżkę stóp procentowych i zasygnalizowali poparcie dla przyszłych podwyżek po „zatrzymaniu się” inflacji.",
       "url": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories",
       "published_at": "2026-12-30T20:10+01:00",
+      "impact": 3
+    },
+    {
+      "id": "7af4700e620fc6ef",
+      "title_original": "Short-term Treasury yields inch lower as investors assess Fed minutes",
+      "title_pl": "Rentowności krótkoterminowych obligacji skarbowych spadają, gdy inwestorzy analizują protokół z posiedzenia Fed",
+      "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
+      "published_at": "2026-12-30T21:12+01:00",
       "impact": 3
     }
   ],
