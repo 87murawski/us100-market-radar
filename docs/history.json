@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T20:56:00+01:00",
-  "updated_label": "Historia zaktualizowana: 30.12.2026 20:56 (czas PL)",
+  "updated_at": "2026-12-30T20:58:39+01:00",
+  "updated_label": "Historia zaktualizowana: 30.12.2026 20:58 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-30T19:01:41+00:00",
-  "last_headline_attempt_at": "2026-12-30T19:01:41+00:00",
+  "last_headline_ai_at": "2026-12-30T19:58:39+00:00",
+  "last_headline_attempt_at": "2026-12-30T19:58:39+00:00",
   "last_history_translation_at": "2026-12-30T18:05:55+00:00",
   "items": [
     {
@@ -3918,8 +3918,8 @@
     {
       "date": "2026-12-30",
       "date_pl": "środa, 30.12.2026",
-      "headline_pl": "Wall Street szuka wskazówek co do kolejnej podwyżki stóp; PKB Finlandii w listopadzie wzrasta o 0,4% rok do roku: Statistics Finland",
-      "headline_source": "fallback",
+      "headline_pl": "Spadki na Wall Street i protokół Fed wskazujący na obawy o inflację oraz możliwe podwyżki stóp procentowych",
+      "headline_source": "gemini",
       "items_sig": "b7136811dc90",
       "items": [
         {
@@ -5368,8 +5368,8 @@
     {
       "date": "2026-12-29",
       "date_pl": "wtorek, 29.12.2026",
-      "headline_pl": "Metali krytyczne rosną o 17%, gdy Trump pozwala, by zakaz chipów w Chinach stał się prawem",
-      "headline_source": "fallback",
+      "headline_pl": "Nasdaq i S&P 500 kończą sesję na minusie przez obawy wokół AI, ograniczenia dla chipów Nvidias i wzrost rentowności",
+      "headline_source": "gemini",
       "items_sig": "15000e14dcea",
       "items": [
         {
