@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T17:02:15+01:00",
-  "updated_label": "Kalendarz zaktualizowany: 30.12.2026 17:02 (czas PL)",
+  "updated_at": "2026-12-30T17:04:39+01:00",
+  "updated_label": "Kalendarz zaktualizowany: 30.12.2026 17:04 (czas PL)",
   "timezone": "Europe/Warsaw",
   "note": "Godziny w czasie polskim. Przypomnienie ok. 15 minut przed wydarzeniami o wysokiej ważności.",
   "sources": [
@@ -12,6 +12,48 @@
     "Fed: ok"
   ],
   "events": [
+    {
+      "id": "9686f79bd12b",
+      "title_pl": "Ceny domów S&P/Case-Shiller",
+      "time_utc": "2026-12-29T14:00+00:00",
+      "time_pl": "2026-12-29T15:00+01:00",
+      "date": "2026-12-29",
+      "hour_pl": "15:00",
+      "date_pl": "wtorek, 29.12.2026",
+      "importance": "średnia",
+      "reminder": false,
+      "forecast": "2.4%",
+      "previous": "2.6%",
+      "source": "Forex Factory"
+    },
+    {
+      "id": "5b79e56fef42",
+      "title_pl": "Chicago PMI",
+      "time_utc": "2026-12-30T14:45+00:00",
+      "time_pl": "2026-12-30T15:45+01:00",
+      "date": "2026-12-30",
+      "hour_pl": "15:45",
+      "date_pl": "środa, 30.12.2026",
+      "importance": "średnia",
+      "reminder": false,
+      "forecast": "56.2",
+      "previous": "57.4",
+      "source": "Forex Factory"
+    },
+    {
+      "id": "95021e833c38",
+      "title_pl": "Zapasy ropy w USA (EIA)",
+      "time_utc": "2026-12-30T15:30+00:00",
+      "time_pl": "2026-12-30T16:30+01:00",
+      "date": "2026-12-30",
+      "hour_pl": "16:30",
+      "date_pl": "środa, 30.12.2026",
+      "importance": "średnia",
+      "reminder": false,
+      "forecast": "0.5M",
+      "previous": "0.8M",
+      "source": "Forex Factory"
+    },
     {
       "id": "e2072f8c7582",
       "title_pl": "Protokół z posiedzenia Fed (FOMC)",
@@ -36,9 +78,23 @@
       "date_pl": "czwartek, 31.12.2026",
       "importance": "średnia",
       "reminder": false,
-      "forecast": "",
-      "previous": "",
-      "source": "Departament Pracy USA (publikacja co czwartek)"
+      "forecast": "188K",
+      "previous": "181K",
+      "source": "Forex Factory"
+    },
+    {
+      "id": "73021ebd59b2",
+      "title_pl": "Zapasy gazu w USA (EIA)",
+      "time_utc": "2026-12-31T15:30+00:00",
+      "time_pl": "2026-12-31T16:30+01:00",
+      "date": "2026-12-31",
+      "hour_pl": "16:30",
+      "date_pl": "czwartek, 31.12.2026",
+      "importance": "średnia",
+      "reminder": false,
+      "forecast": "-92B",
+      "previous": "-101B",
+      "source": "Forex Factory"
     },
     {
       "id": "1ea47c1d9e41",
@@ -67,6 +123,20 @@
       "forecast": "",
       "previous": "",
       "source": "BLS (harmonogram 2027)"
+    },
+    {
+      "id": "20721cb17a27",
+      "title_pl": "Zapasy ropy w USA (EIA)",
+      "time_utc": "2027-01-06T15:30+00:00",
+      "time_pl": "2027-01-06T16:30+01:00",
+      "date": "2027-01-06",
+      "hour_pl": "16:30",
+      "date_pl": "środa, 06.01.2027",
+      "importance": "średnia",
+      "reminder": false,
+      "forecast": "",
+      "previous": "",
+      "source": "EIA (publikacja co środę)"
     },
     {
       "id": "fe181e41d4e4",
@@ -125,6 +195,20 @@
       "source": "BLS (harmonogram 2027)"
     },
     {
+      "id": "90452138781a",
+      "title_pl": "Zapasy ropy w USA (EIA)",
+      "time_utc": "2027-01-13T15:30+00:00",
+      "time_pl": "2027-01-13T16:30+01:00",
+      "date": "2027-01-13",
+      "hour_pl": "16:30",
+      "date_pl": "środa, 13.01.2027",
+      "importance": "średnia",
+      "reminder": false,
+      "forecast": "",
+      "previous": "",
+      "source": "EIA (publikacja co środę)"
+    },
+    {
       "id": "b02556308492",
       "title_pl": "Inflacja PPI (ceny producentów)",
       "time_utc": "2027-01-14T13:30+00:00",
@@ -179,6 +263,34 @@
       "forecast": "",
       "previous": "",
       "source": "Departament Pracy USA (publikacja co czwartek)"
+    },
+    {
+      "id": "a2f08e2c1121",
+      "title_pl": "Zapasy ropy w USA (EIA)",
+      "time_utc": "2027-01-21T16:00+00:00",
+      "time_pl": "2027-01-21T17:00+01:00",
+      "date": "2027-01-21",
+      "hour_pl": "17:00",
+      "date_pl": "czwartek, 21.01.2027",
+      "importance": "średnia",
+      "reminder": false,
+      "forecast": "",
+      "previous": "",
+      "source": "EIA (publikacja co środę)"
+    },
+    {
+      "id": "bd5bd38fbd4f",
+      "title_pl": "Zapasy ropy w USA (EIA)",
+      "time_utc": "2027-01-27T15:30+00:00",
+      "time_pl": "2027-01-27T16:30+01:00",
+      "date": "2027-01-27",
+      "hour_pl": "16:30",
+      "date_pl": "środa, 27.01.2027",
+      "importance": "średnia",
+      "reminder": false,
+      "forecast": "",
+      "previous": "",
+      "source": "EIA (publikacja co środę)"
     },
     {
       "id": "a7ceeb5ce19f",
@@ -251,6 +363,20 @@
       "source": "Departament Pracy USA (publikacja co czwartek)"
     },
     {
+      "id": "f5184546a682",
+      "title_pl": "Zapasy ropy w USA (EIA)",
+      "time_utc": "2027-02-03T15:30+00:00",
+      "time_pl": "2027-02-03T16:30+01:00",
+      "date": "2027-02-03",
+      "hour_pl": "16:30",
+      "date_pl": "środa, 03.02.2027",
+      "importance": "średnia",
+      "reminder": false,
+      "forecast": "",
+      "previous": "",
+      "source": "EIA (publikacja co środę)"
+    },
+    {
       "id": "f95a92fb655e",
       "title_pl": "Bilans handlowy USA",
       "time_utc": "2027-02-04T13:30+00:00",
@@ -291,6 +417,20 @@
       "forecast": "",
       "previous": "",
       "source": "BLS (harmonogram 2027)"
+    },
+    {
+      "id": "101df8758428",
+      "title_pl": "Zapasy ropy w USA (EIA)",
+      "time_utc": "2027-02-10T15:30+00:00",
+      "time_pl": "2027-02-10T16:30+01:00",
+      "date": "2027-02-10",
+      "hour_pl": "16:30",
+      "date_pl": "środa, 10.02.2027",
+      "importance": "średnia",
+      "reminder": false,
+      "forecast": "",
+      "previous": "",
+      "source": "EIA (publikacja co środę)"
     },
     {
       "id": "05e8b37783d1",
