@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T20:53:51+01:00",
-  "updated_time_pl": "20:53",
-  "updated_label": "Aktualizacja: 20:53 (czas PL)",
+  "updated_at": "2026-12-30T20:56:00+01:00",
+  "updated_time_pl": "20:56",
+  "updated_label": "Aktualizacja: 20:56 (czas PL)",
   "market": {
     "symbol": "^NDX",
     "label": "US100 (^NDX · na żywo · nie XTB)",
-    "price": 27457.25,
+    "price": 27457.15,
     "price_pl": "27 457,2",
     "prev_close": 27755.77,
     "change_pct": -1.076,
@@ -14,8 +14,8 @@
     "market_open": true,
     "data_stale": false,
     "status": "NA ŻYWO",
-    "last_trade_pl": "30.12.2026 20:53",
-    "last_trade_ts": 1798660426,
+    "last_trade_pl": "30.12.2026 20:56",
+    "last_trade_ts": 1798660561,
     "day_high": 27887.639,
     "day_low": 27374.352,
     "data_ok": true,
@@ -26,29 +26,29 @@
   },
   "trend": {
     "status": "SPADKOWY",
-    "basis": "Trend na żywo: ^NDX 20:53",
+    "basis": "Trend na żywo: ^NDX 20:56",
     "detail": "EMA20 < EMA50 · RSI 32",
-    "ema5": 27455.35,
+    "ema5": 27455.32,
     "ema20": 27546.75,
     "ema50": 27660.34,
     "rsi14": 32.3,
-    "atr14": 48.36,
-    "ema_gap_atr": -2.349,
-    "ema20_slope_1h": -53.16,
-    "close_15m": 27457.25,
+    "atr14": 48.84,
+    "ema_gap_atr": -2.326,
+    "ema20_slope_1h": -53.17,
+    "close_15m": 27457.15,
     "strength": 0,
     "confirmed": true,
     "edge_strong": true,
     "interval": "15m",
     "source": "^NDX",
-    "source_time_pl": "20:53",
+    "source_time_pl": "20:56",
     "source_change_pct": -1.076,
     "move_now": {
       "status": "WZROSTOWY",
       "label": "teraz",
       "basis": "1m · ostatnie 25 min · QQQ",
-      "bar_ts": 1798660432,
-      "range_high": 667.61,
+      "bar_ts": 1798660559,
+      "range_high": 667.64,
       "range_low": 665.42,
       "source": "QQQ"
     }
@@ -104,7 +104,7 @@
       "title_original": "Fed Officials See More Rate Hikes As Inflation Progress Stalls",
       "published_at": "2026-12-30T20:04+01:00",
       "time_pl": "20:04",
-      "title_pl": "Urzędnicy Fed widzą więcej podwyżek stóp procentowych , ponieważ postępy w walce z inflacją wyhamowały",
+      "title_pl": "Urzędnicy Fed widzą więcej podwyżek stóp procentowych, ponieważ postępy w walce z inflacją wyhamowały",
       "summary_pl": "Informacja makroekonomiczna (Google News Fed / Forbes Middle East), która może wpłynąć na nastroje na Nasdaq 100.",
       "category": "MAKRO",
       "impact": 3,
@@ -302,7 +302,7 @@
       "title_original": "Fed Minutes: A couple of participants judged that rate hikes greater than 25 basis points might become appropriate if inflation failed to show convincing progress to 2%",
       "published_at": "2026-12-30T20:00+01:00",
       "time_pl": "20:00",
-      "title_pl": "Protokoły Fed: Kilkoro uczestników uznało, że konieczne mogą być podwyżki stóp o ponad 25 pb",
+      "title_pl": "Protokoły Fed: Kilku uczestników uznało, że konieczne mogą być podwyżki stóp o ponad 25 pb",
       "summary_pl": "Jastrzębie nastawienie części członków Fed negatywnie wpływa na nastroje na giełdzie.",
       "category": "RYNEK",
       "impact": 3,
@@ -509,8 +509,6 @@
       ]
     },
     "refresh_reason": "zmiana wybranej wiadomości",
-    "macro_release_pl": "Protokół z posiedzenia Fed (FOMC) (20:00), według FinancialJuice: „Protokół Fed: Większość uczestników oceniła, że postęp w kierunku celu inflacyjnego na poziomie 2% utknął w martwym punkcie”.",
-    "macro_release_event": "e2072f8c7582",
     "verified_levels": [
       27457.25,
       27755.77,
@@ -521,7 +519,9 @@
       27546.8,
       27583.6,
       27374.6
-    ]
+    ],
+    "macro_release_pl": "Protokół z posiedzenia Fed (FOMC) (20:00), według FinancialJuice: „Protokół Fed: Większość uczestników oceniła, że postęp w kierunku celu inflacyjnego na poziomie 2% utknął w martwym punkcie”.",
+    "macro_release_event": "e2072f8c7582"
   },
   "meta": {
     "ai": "gemini",
@@ -544,7 +544,7 @@
       "Google News Nasdaq: 100",
       "Google News Fed: 100",
       "Google News Big Tech: 100",
-      "Google News Geopolitics: 53",
+      "Google News Geopolitics: 54",
       "Federal Reserve: 20"
     ],
     "push_sent": [],
@@ -712,22 +712,17 @@
   },
   "health": {
     "status": "ok",
-    "checked_at": "2026-12-30T20:53:54+01:00",
+    "checked_at": "2026-12-30T20:56:03+01:00",
     "message_pl": "Automatyczna kontrola danych: wszystko w porządku.",
     "issues": [],
-    "auto_fixes": [],
+    "auto_fixes": [
+      "poprawiono zapis ceny"
+    ],
     "price_checks": [
       {
         "source": "QQQ",
         "type": "zmiana dzienna",
-        "difference_pp": 0.022,
-        "ok": true
-      },
-      {
-        "source": "CNBC",
-        "type": "ta sama cena",
-        "price": 27457.138,
-        "difference_pct": 0.0,
+        "difference_pp": 0.004,
         "ok": true
       }
     ],

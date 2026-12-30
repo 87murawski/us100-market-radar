@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T20:53:51+01:00",
-  "updated_label": "Historia zaktualizowana: 30.12.2026 20:53 (czas PL)",
+  "updated_at": "2026-12-30T20:56:00+01:00",
+  "updated_label": "Historia zaktualizowana: 30.12.2026 20:56 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2026-12-30T19:01:41+00:00",
   "last_headline_attempt_at": "2026-12-30T19:01:41+00:00",
@@ -69,7 +69,7 @@
     },
     {
       "id": "6dfe2e60419f6453",
-      "title_pl": "Urzędnicy Fed widzą więcej podwyżek stóp procentowych , ponieważ postępy w walce z inflacją wyhamowały",
+      "title_pl": "Urzędnicy Fed widzą więcej podwyżek stóp procentowych, ponieważ postępy w walce z inflacją wyhamowały",
       "title_original": "Fed Officials See More Rate Hikes As Inflation Progress Stalls",
       "summary_pl": "Informacja makroekonomiczna (Google News Fed / Forbes Middle East), która może wpłynąć na nastroje na Nasdaq 100.",
       "category": "MAKRO",
@@ -229,7 +229,7 @@
     },
     {
       "id": "3bd4d0b4ad3df8e7",
-      "title_pl": "Protokoły Fed: Kilkoro uczestników uznało, że konieczne mogą być podwyżki stóp o ponad 25 pb",
+      "title_pl": "Protokoły Fed: Kilku uczestników uznało, że konieczne mogą być podwyżki stóp o ponad 25 pb",
       "title_original": "Fed Minutes: A couple of participants judged that rate hikes greater than 25 basis points might become appropriate if inflation failed to show convincing progress to 2%",
       "summary_pl": "Jastrzębie nastawienie części członków Fed negatywnie wpływa na nastroje na giełdzie.",
       "category": "RYNEK",
@@ -3920,7 +3920,7 @@
       "date_pl": "środa, 30.12.2026",
       "headline_pl": "Wall Street szuka wskazówek co do kolejnej podwyżki stóp; PKB Finlandii w listopadzie wzrasta o 0,4% rok do roku: Statistics Finland",
       "headline_source": "fallback",
-      "items_sig": "239f4e1f49de",
+      "items_sig": "b7136811dc90",
       "items": [
         {
           "id": "05a9c4c6d6112491",
@@ -3984,7 +3984,7 @@
         },
         {
           "id": "6dfe2e60419f6453",
-          "title_pl": "Urzędnicy Fed widzą więcej podwyżek stóp procentowych , ponieważ postępy w walce z inflacją wyhamowały",
+          "title_pl": "Urzędnicy Fed widzą więcej podwyżek stóp procentowych, ponieważ postępy w walce z inflacją wyhamowały",
           "title_original": "Fed Officials See More Rate Hikes As Inflation Progress Stalls",
           "summary_pl": "Informacja makroekonomiczna (Google News Fed / Forbes Middle East), która może wpłynąć na nastroje na Nasdaq 100.",
           "category": "MAKRO",
@@ -4144,7 +4144,7 @@
         },
         {
           "id": "3bd4d0b4ad3df8e7",
-          "title_pl": "Protokoły Fed: Kilkoro uczestników uznało, że konieczne mogą być podwyżki stóp o ponad 25 pb",
+          "title_pl": "Protokoły Fed: Kilku uczestników uznało, że konieczne mogą być podwyżki stóp o ponad 25 pb",
           "title_original": "Fed Minutes: A couple of participants judged that rate hikes greater than 25 basis points might become appropriate if inflation failed to show convincing progress to 2%",
           "summary_pl": "Jastrzębie nastawienie części członków Fed negatywnie wpływa na nastroje na giełdzie.",
           "category": "RYNEK",
