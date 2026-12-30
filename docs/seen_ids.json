@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-30T22:31:47+00:00",
+  "updated_at": "2026-12-30T22:35:53+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -433,7 +433,8 @@
     "bb4bc9e7a65bc1ea": "2026-12-30T21:36:08+00:00",
     "c37eae3ce513e80f": "2026-12-30T21:41:05+00:00",
     "3fab9b17c9e4af90": "2026-12-30T22:01:32+00:00",
-    "22314c6777f3cb28": "2026-12-30T22:16:11+00:00"
+    "22314c6777f3cb28": "2026-12-30T22:16:11+00:00",
+    "fd03d91648810734": "2026-12-30T22:35:53+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -846,7 +847,8 @@
     "Short-term Treasury yields inch lower as investors assess Fed minutes": "Rentowności krótkoterminowych obligacji skarbowych spadają, gdy inwestorzy analizują protokół z posiedzenia Fed",
     "Wall Street ends lower after FOMC minutes land (DJI)": "Wall Street kończy się spadkiem po wygłoszeniu protokołu FOMC (DJI)",
     "Gold and silver extend losses as hawkish Fed minutes sink Wall Street, crude oil tumbles – Kitco PM Report": "Złoto i srebro pogłębiają straty po jastrzębich minutach Fed pogrążają Wall Street i spadają ceny ropy – raport premiera Kitco",
-    "Canadian yields drop as hawkish Fed minutes, equity losses spur move to bonds": "Rentowności w Kanadzie spadają po jastrzębich protokołach Fed, straty na akcjach zachęcają do przejścia na obligacje"
+    "Canadian yields drop as hawkish Fed minutes, equity losses spur move to bonds": "Rentowności w Kanadzie spadają po jastrzębich protokołach Fed, straty na akcjach zachęcają do przejścia na obligacje",
+    "Trump Signs Law Banning War and Death Bets on Regulated Markets": "Trump podpisuje ustawę zakazującą zakładów wojennych i śmierci na rynkach regulowanych"
   },
   "notified_events": [
     {
@@ -2128,6 +2130,14 @@
       "url": "https://www.investing.com/news/stock-market-news/canadian-yields-drop-as-hawkish-fed-minutes-equity-losses-spur-move-to-bonds-5108047",
       "published_at": "2026-12-30T22:54+01:00",
       "impact": 2
+    },
+    {
+      "id": "fd03d91648810734",
+      "title_original": "Trump Signs Law Banning War and Death Bets on Regulated Markets",
+      "title_pl": "Trump podpisuje ustawę zakazującą zakładów wojennych i śmierci na rynkach regulowanych",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBoR05udGhHaURIaWd3SGlmN1NmbkRoQW13T25sTHZtTXNXdER2MTc0SDdLa3AxaUhWWHhpZ2FHeDVwdHc3Q0dEZjJnS0RwWGhPQnZsSVpKQUFEMHM?oc=5",
+      "published_at": "2026-12-30T23:19+01:00",
+      "impact": 1
     }
   ],
   "push_retry": {}
