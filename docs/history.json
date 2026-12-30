@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T18:06:15+01:00",
-  "updated_label": "Historia zaktualizowana: 30.12.2026 18:06 (czas PL)",
+  "updated_at": "2026-12-30T18:21:01+01:00",
+  "updated_label": "Historia zaktualizowana: 30.12.2026 18:21 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2026-12-30T16:02:15+00:00",
   "last_headline_attempt_at": "2026-12-30T17:01:58+00:00",
@@ -36,6 +36,21 @@
       "source": "FinancialJuice",
       "url": "https://www.financialjuice.com/News/9911830/EIA-Crude-Cushing-Inventories--Actual--0039M-Forecast---Previous-1218M.aspx?xy=rss",
       "ai": "macro"
+    },
+    {
+      "id": "ad3daf0b5d55ff72",
+      "title_pl": "Inwestorzy przygotowują się na protokół Fed, który rzuci światło na walkę z inflacją",
+      "title_original": "Investors brace for Fed minutes that could give insight on inflation battle",
+      "summary_pl": "Może wywołać podwyższoną zmienność na indeksie US100 w oczekiwaniu na wskazówki dotyczące stóp.",
+      "category": "MAKRO",
+      "impact": 3,
+      "direction": "NEUTRALNY",
+      "sentiment_pl": "NEUTRALNA",
+      "published_at": "2026-12-30T16:30+01:00",
+      "datetime_pl": "30.12.2026 16:30",
+      "source": "Google News Fed / CBS News",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNnplakhraVl2b2dfSXliS2xiQUd0Y1NEV0YyaE54NTRDN3lvZ2V6Nl91UXZKWnFKVkFUSG5udlB0OHNmUXFGMkQtdmE2a1YzaFlNOThxLS16aW9YVkVlaFJ3MTFIMEUyTERZZTJCTGJNa2FwWkhPV28xNm0xX1J1UEViNFJudHY5UG1pcUhMMEMzc0RLQXVWeFlETHRyYUktSUZhWU42NTREQQ?oc=5",
+      "ai": "gemini"
     },
     {
       "id": "bb90eef6ca80781a",
@@ -536,9 +551,9 @@
     },
     {
       "id": "61b4ce9ad02f825f",
-      "title_pl": "Rentowności obligacji rosną przed protokołami Fed",
+      "title_pl": "Rentowności obligacji rosną przed protokołem Fed, a traderzy rozważają podwyżkę w styczniu",
       "title_original": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
-      "summary_pl": "Wyższe rentowności obligacji negatywnie wpływają na wyceny spółek wzrostowych w indeksie.",
+      "summary_pl": "Wyższe rentowności obligacji skarbowych tradycyjnie negatywnie wpływają na wyceny spółek z US100.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -551,9 +566,9 @@
     },
     {
       "id": "3bfd6e1c580eb409",
-      "title_pl": "Pentagon usuwa spółkę CXMT z amerykańskiej listy chińskich firm powiązanych z wojskiem",
+      "title_pl": "Apple chce chipów CXMT, a Pentagon usunął tę firmę z amerykańskiej listy chińskich firm powiązanych z wojskiem",
       "title_original": "Apple Wants CXMT Chips, and The Pentagon Just Took It Off the China Military List",
-      "summary_pl": "Decyzja Pentagonu otwiera drogę dla dostaw chipów, co może wpłynąć na łańcuch dostaw Apple.",
+      "summary_pl": "Zmiana sankcji ułatwia Apple potencjalną dywersyfikację łańcucha dostaw półprzewodników.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -2606,7 +2621,7 @@
       "date_pl": "środa, 30.12.2026",
       "headline_pl": "Akcje Lam Research spadają po decyzji ws. chipów z Chin; Akcje Micron tracą 4,5% w obliczu przeceny spółek pamięci",
       "headline_source": "fallback",
-      "items_sig": "3bd9ef83f916",
+      "items_sig": "a3e821875869",
       "items": [
         {
           "id": "30be73650dd18f3b",
@@ -2637,6 +2652,21 @@
           "source": "FinancialJuice",
           "url": "https://www.financialjuice.com/News/9911830/EIA-Crude-Cushing-Inventories--Actual--0039M-Forecast---Previous-1218M.aspx?xy=rss",
           "ai": "macro"
+        },
+        {
+          "id": "ad3daf0b5d55ff72",
+          "title_pl": "Inwestorzy przygotowują się na protokół Fed, który rzuci światło na walkę z inflacją",
+          "title_original": "Investors brace for Fed minutes that could give insight on inflation battle",
+          "summary_pl": "Może wywołać podwyższoną zmienność na indeksie US100 w oczekiwaniu na wskazówki dotyczące stóp.",
+          "category": "MAKRO",
+          "impact": 3,
+          "direction": "NEUTRALNY",
+          "sentiment_pl": "NEUTRALNA",
+          "published_at": "2026-12-30T16:30+01:00",
+          "datetime_pl": "30.12.2026 16:30",
+          "source": "Google News Fed / CBS News",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNnplakhraVl2b2dfSXliS2xiQUd0Y1NEV0YyaE54NTRDN3lvZ2V6Nl91UXZKWnFKVkFUSG5udlB0OHNmUXFGMkQtdmE2a1YzaFlNOThxLS16aW9YVkVlaFJ3MTFIMEUyTERZZTJCTGJNa2FwWkhPV28xNm0xX1J1UEViNFJudHY5UG1pcUhMMEMzc0RLQXVWeFlETHRyYUktSUZhWU42NTREQQ?oc=5",
+          "ai": "gemini"
         },
         {
           "id": "bb90eef6ca80781a",
@@ -3137,9 +3167,9 @@
         },
         {
           "id": "61b4ce9ad02f825f",
-          "title_pl": "Rentowności obligacji rosną przed protokołami Fed",
+          "title_pl": "Rentowności obligacji rosną przed protokołem Fed, a traderzy rozważają podwyżkę w styczniu",
           "title_original": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
-          "summary_pl": "Wyższe rentowności obligacji negatywnie wpływają na wyceny spółek wzrostowych w indeksie.",
+          "summary_pl": "Wyższe rentowności obligacji skarbowych tradycyjnie negatywnie wpływają na wyceny spółek z US100.",
           "category": "MAKRO",
           "impact": 3,
           "direction": "NEUTRALNY",
@@ -3152,9 +3182,9 @@
         },
         {
           "id": "3bfd6e1c580eb409",
-          "title_pl": "Pentagon usuwa spółkę CXMT z amerykańskiej listy chińskich firm powiązanych z wojskiem",
+          "title_pl": "Apple chce chipów CXMT, a Pentagon usunął tę firmę z amerykańskiej listy chińskich firm powiązanych z wojskiem",
           "title_original": "Apple Wants CXMT Chips, and The Pentagon Just Took It Off the China Military List",
-          "summary_pl": "Decyzja Pentagonu otwiera drogę dla dostaw chipów, co może wpłynąć na łańcuch dostaw Apple.",
+          "summary_pl": "Zmiana sankcji ułatwia Apple potencjalną dywersyfikację łańcucha dostaw półprzewodników.",
           "category": "RYNEK",
           "impact": 3,
           "direction": "NEUTRALNY",
