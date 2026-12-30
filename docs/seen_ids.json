@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-30T19:35:47+00:00",
+  "updated_at": "2026-12-30T19:41:09+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -425,7 +425,8 @@
     "9fd4230f1942a7f4": "2026-12-30T19:05:43+00:00",
     "6dfe2e60419f6453": "2026-12-30T19:16:03+00:00",
     "603d67c327295464": "2026-12-30T19:18:38+00:00",
-    "fb505fae394f431c": "2026-12-30T19:18:38+00:00"
+    "fb505fae394f431c": "2026-12-30T19:18:38+00:00",
+    "05a9c4c6d6112491": "2026-12-30T19:41:09+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -833,7 +834,8 @@
     "Fed Minutes: Most participants assessed progress toward the 2% inflation goal had stalled": "Protokół Fed: Większość uczestników oceniła, że ​​postęp w kierunku celu inflacyjnego na poziomie 2% utknął w martwym punkcie",
     "Fed Officials See More Rate Hikes As Inflation Progress Stalls": "Urzędnicy Fed widzą więcej podwyżek stóp procentowych w miarę zatrzymywania się inflacji",
     "Fed Minutes: All participants supported a 25-basis-point rate hike": "Protokół z posiedzenia Fed: wszyscy uczestnicy poparli podwyżkę stóp procentowych o 25 punktów bazowych",
-    "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern": "Z protokołu grudniowego posiedzenia Fed wynika, że istnieje silna skłonność do dalszego podnoszenia stóp procentowych i wzrosło zaniepokojenie inflacją."
+    "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern": "Z protokołu grudniowego posiedzenia Fed wynika, że istnieje silna skłonność do dalszego podnoszenia stóp procentowych i wzrosło zaniepokojenie inflacją.",
+    "Fed officials backed December rate hike, signaled support for future increases after inflation ‘stalled,’ minutes show": "Z protokołu wynika, że urzędnicy Fed poparli grudniową podwyżkę stóp procentowych i zasygnalizowali poparcie dla przyszłych podwyżek po „zatrzymaniu się” inflacji."
   },
   "notified_events": [
     {
@@ -1917,14 +1919,6 @@
       "impact": 1
     },
     {
-      "id": "fe4404097e9d5ce8",
-      "title_original": "Microsoft Corp. (MSFT) Surged as Azure Acceleration Calms AI Spending Fears",
-      "title_pl": "Microsoft rośnie dzięki przyspieszeniu usługi Azure i mniejszym obawom o wydatki na AI",
-      "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-corp-msft-surged-azure-193848264.html?.tsrc=rss",
-      "published_at": "2026-12-28T20:38+01:00",
-      "impact": 3
-    },
-    {
       "id": "27ab1ab84ce0a951",
       "title_original": "EIA: US distillate stocks hit 10-mth high, PADD3 nears pre-war levels",
       "title_pl": "EIA: Zapasy olejów opałowych w USA osiągnęły najwyższy poziom od 10 miesięcy, PADD3 zbliża się do poziomów sprzed wojny",
@@ -2083,6 +2077,14 @@
       "url": "https://www.financialjuice.com/News/9912007/Fed-Minutes-All-participants-supported-a-25-basis-point-rate-hike.aspx?xy=rss",
       "published_at": "2026-12-30T20:00+01:00",
       "impact": 2
+    },
+    {
+      "id": "05a9c4c6d6112491",
+      "title_original": "Fed officials backed December rate hike, signaled support for future increases after inflation ‘stalled,’ minutes show",
+      "title_pl": "Z protokołu wynika, że urzędnicy Fed poparli grudniową podwyżkę stóp procentowych i zasygnalizowali poparcie dla przyszłych podwyżek po „zatrzymaniu się” inflacji.",
+      "url": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories",
+      "published_at": "2026-12-30T20:10+01:00",
+      "impact": 3
     }
   ]
 }
