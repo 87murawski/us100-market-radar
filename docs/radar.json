@@ -1,21 +1,21 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T09:46:05+01:00",
-  "updated_time_pl": "09:46",
-  "updated_label": "Aktualizacja: 09:46 (czas PL)",
+  "updated_at": "2026-12-30T09:51:06+01:00",
+  "updated_time_pl": "09:51",
+  "updated_label": "Aktualizacja: 09:51 (czas PL)",
   "market": {
     "symbol": "NQ=F",
     "label": "US100 (NQ=F · opóźnienie ok. 10 min · nie XTB)",
-    "price": 28065.75,
-    "price_pl": "28 065,8",
+    "price": 28061.5,
+    "price_pl": "28 061,5",
     "prev_close": 28020.75,
-    "change_pct": 0.161,
-    "change_pl": "+0,16% · vs poprzednie rozliczenie NQ=F",
+    "change_pct": 0.145,
+    "change_pl": "+0,15% · vs poprzednie rozliczenie NQ=F",
     "market_open": true,
     "data_stale": false,
     "status": "OTWARTY",
-    "last_trade_pl": "30.12.2026 09:36",
-    "last_trade_ts": 1798619760,
+    "last_trade_pl": "30.12.2026 09:41",
+    "last_trade_ts": 1798620063,
     "day_high": 28169.5,
     "day_low": 27973.5,
     "data_ok": true,
@@ -27,23 +27,23 @@
   "trend": {
     "status": "SPADKOWY",
     "basis": "Trend: NQ=F (opóźnienie ok. 10 min) · 15m",
-    "detail": "Cena < EMA20 · RSI 45 (tło: EMA20 > EMA50)",
-    "ema5": 28073.81,
-    "ema20": 28089.49,
-    "ema50": 28081.8,
-    "rsi14": 44.8,
+    "detail": "Cena < EMA20 · RSI 44 (tło: EMA20 > EMA50)",
+    "ema5": 28072.39,
+    "ema20": 28089.08,
+    "ema50": 28081.64,
+    "rsi14": 43.7,
     "atr14": 30.17,
-    "ema_gap_atr": 0.255,
-    "ema20_slope_1h": -10.45,
-    "close_15m": 28065.75,
-    "strength": 51,
+    "ema_gap_atr": 0.247,
+    "ema20_slope_1h": -10.85,
+    "close_15m": 28061.5,
+    "strength": 50,
     "interval": "15m",
     "source": "NQ=F",
     "move_now": {
       "status": "KONSOLIDACJA",
       "label": "teraz",
       "basis": "1m · ostatnie 25 min",
-      "bar_ts": 1798619760,
+      "bar_ts": 1798620063,
       "range_high": 28073.0,
       "range_low": 28045.5
     }
@@ -113,21 +113,6 @@
       "sentiment_pl": "KORZYSTNA"
     },
     {
-      "id": "61b4ce9ad02f825f",
-      "source": "CNBC Top News",
-      "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
-      "title_original": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
-      "published_at": "2026-12-30T08:49+01:00",
-      "time_pl": "08:49",
-      "title_pl": "Rentowności obligacji rosną przed publikacją protokołu Fed, a inwestorzy rozważają podwyżkę w styczniu",
-      "summary_pl": "Wyższe rentowności obligacji wywierają presję na wyceny spółek technologicznych o wysokiej kapitalizacji w US100.",
-      "category": "MAKRO",
-      "impact": 3,
-      "direction": "NEUTRALNY",
-      "ai": "gemini",
-      "sentiment_pl": "NEUTRALNA"
-    },
-    {
       "id": "6b13d19a2d1dfdfb",
       "source": "Google News Nasdaq / Investor's Business Daily",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdnVGWWdoZ3VDRDY0S2tEU1pqeW56QjNUN1hmQl9USjBDdGN2S19zWnZ0Nkk5YWRzUXQxbEwzRTQ0X3Qtb3p2RUhlNlNYUmpkeHBYdTctRERTdEFiS1pZbFFKcUQ5ZE5pdHR3bi1PN0QzZGt5bDl5Sjl1MHE0U3RTeUJLd185SXVIdFk1SFpXZ282QzFhZnZjM3F0STRHYTh0ZmhseGhaVVdoWGZHTEx5UW5n?oc=5",
@@ -166,12 +151,13 @@
       "title_original": "U.S. stock futures muted after Wall St ends lower; Fed mins awaited",
       "published_at": "2026-12-30T01:45+01:00",
       "time_pl": "01:45",
-      "title_pl": "Kontrakty terminowe na akcje USA stabilne po spadkach na Wall Street w oczekiwaniu na protokół Fed",
-      "summary_pl": "Oczekiwanie na sygnały z Fed utrzymuje ostrożność inwestorów na kontraktach US100.",
+      "title_pl": "Kontrakty terminowe na amerykańskie akcje przyćmione po spadkach na Wall St; Minusy Fed oczekiwane",
+      "summary_pl": "Informacja makroekonomiczna (Google News Nasdaq / Yahoo Finance), która może wpłynąć na nastroje na Nasdaq 100.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "SPADKOWY",
-      "ai": "gemini",
+      "ai": "fallback",
+      "translated_by": "mt",
       "sentiment_pl": "NIEKORZYSTNA"
     },
     {
@@ -316,6 +302,38 @@
       "sentiment_pl": "NIEKORZYSTNA"
     },
     {
+      "id": "94bc1ee388169a06",
+      "source": "Google News Nasdaq / The Seattle Times",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNbWR6cU8wSDBTUDh2V1lUYWxCd1dTQzZMbTg4N0V6Vm5XMklQMTN4RUdDUno1cnR2MGQyVTlHekJ5WWljWVprNFJER2duMkd6OGdmWXV2Q2FBbS1DX2lVd3MxYkRJUXhHdzVlQW1fSXYtQWZtSDRzOHFGZWRwOW5pZldnaUk0enR2U0EtZFNRbmRJNHYzVFFCU1kzdTlGMWlQM0J0T0xYWEhlYWhzeFRLOVNUQzItbVJSeG5nN0JEeUUtU0xJSHpaOHFFYk9mNGUxT2Nmcw?oc=5",
+      "title_original": "Judge says Trump likely violates Constitution with Truth Social posts fed first to Wall Street",
+      "published_at": "2026-12-30T09:00+01:00",
+      "time_pl": "09:00",
+      "title_pl": "Sędzia twierdzi, że Trump prawdopodobnie narusza konstytucję, publikując posty na Truth Social, które są najpierw udostępniane Wall Street.",
+      "summary_pl": "Informacja makroekonomiczna (Google News Nasdaq / The Seattle Times), która może wpłynąć na nastroje na Nasdaq 100.",
+      "category": "MAKRO",
+      "impact": 3,
+      "direction": "NEUTRALNY",
+      "ai": "fallback",
+      "translated_by": "mt",
+      "sentiment_pl": "NEUTRALNA"
+    },
+    {
+      "id": "61b4ce9ad02f825f",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
+      "title_original": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
+      "published_at": "2026-12-30T08:49+01:00",
+      "time_pl": "08:49",
+      "title_pl": "Rentowności obligacji skarbowych rosną przed publikacją protokołu z posiedzenia Fed, gdyż inwestorzy rozważają podwyżkę stóp procentowych w styczniu.",
+      "summary_pl": "Informacja makroekonomiczna (CNBC Top News), która może wpłynąć na nastroje na Nasdaq 100.",
+      "category": "MAKRO",
+      "impact": 3,
+      "direction": "NEUTRALNY",
+      "ai": "fallback",
+      "translated_by": "mt",
+      "sentiment_pl": "NEUTRALNA"
+    },
+    {
       "id": "8b689f649508503c",
       "source": "FinancialJuice",
       "url": "https://www.financialjuice.com/News/9911348/Finnish-November-GDP-rises-04-year-on-year-Statistics-Finland.aspx?xy=rss",
@@ -346,21 +364,6 @@
       "ai": "fallback",
       "translated_by": "mt",
       "sentiment_pl": "NEUTRALNA"
-    },
-    {
-      "id": "94bc1ee388169a06",
-      "source": "Google News Fed / AP News",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQR294THNrZzE4RFBKelhJRGNNNVlVSmtyU1RIdnI4bzBLVXFjWkxVdldDdVJMTjJ5dW1iVi1yRTZfR25sQ3IyaFRGWW5fYm1iS1FTMWN4dmNISDFCQjZFQ2tFVlB2WEpEak5RNjhTUjltc1BtWXZVWkEyUTk0elRyRWdOOXBLdDdXTTYwMEVXUmJENnNQSEYtVEg2UFVXNG90?oc=5",
-      "title_original": "Judge says Trump likely violates Constitution with Truth Social posts fed first to Wall Street",
-      "published_at": "2026-12-30T03:09+01:00",
-      "time_pl": "03:09",
-      "title_pl": "Sędzia uznaje, że posty Trumpa na Truth Social naruszają konstytucję",
-      "summary_pl": "Kwestie prawne wokół mediów społecznościowych wprowadzają element niepewności regulacyjnej.",
-      "category": "MAKRO",
-      "impact": 3,
-      "direction": "NEUTRALNY",
-      "ai": "gemini",
-      "sentiment_pl": "NEUTRALNA"
     }
   ],
   "analysis": {
@@ -384,8 +387,8 @@
     "refresh_reason": "zmiana strzałki teraz"
   },
   "meta": {
-    "ai": "gemini",
-    "ai_note": "gemini-3.5-flash-lite",
+    "ai": "fallback",
+    "ai_note": "gemini-flash-latest: HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
     "news_count": 20,
     "feeds": [
       "FinancialJuice: 100",
@@ -402,7 +405,7 @@
       "Yahoo Finance AAPL: 19",
       "Yahoo Finance MSFT: 19",
       "Google News Nasdaq: 100",
-      "Google News Fed: BLAD HTTPError",
+      "Google News Fed: 100",
       "Google News Big Tech: 100",
       "Google News Geopolitics: BLAD HTTPError",
       "Federal Reserve: 20"
@@ -410,8 +413,8 @@
     "push_sent": [],
     "generator": "us100-market-radar backend",
     "ai_state": {
-      "last_attempt_at": "2026-12-30T08:46:05+00:00",
-      "last_ok": true,
+      "last_attempt_at": "2026-12-30T08:51:06+00:00",
+      "last_ok": false,
       "last_success_at": "2026-12-30T08:46:05+00:00"
     }
   }
