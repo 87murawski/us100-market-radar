@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-30T18:25:57+00:00",
+  "updated_at": "2026-12-30T18:30:11+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -410,7 +410,8 @@
     "848b791706fccaa9": "2026-12-30T18:05:55+00:00",
     "35c51af2bbea7460": "2026-12-30T18:11:03+00:00",
     "c1e319a9bcabd092": "2026-12-30T18:16:09+00:00",
-    "8995b7c2fdeb1d80": "2026-12-30T18:16:09+00:00"
+    "8995b7c2fdeb1d80": "2026-12-30T18:16:09+00:00",
+    "34ca29a12f3803d2": "2026-12-30T18:30:11+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -802,7 +803,8 @@
     "EIA: US distillate stocks hit 10-mth high, PADD3 nears pre-war levels": "EIA: Zapasy olejów opałowych w USA osiągnęły najwyższy poziom od 10 miesięcy, PADD3 zbliża się do poziomów sprzed wojny",
     "CrowdStrike, Cyber Stocks Rally as Hacks Spread, Nvidia Slips: Stock Market Today": "CrowdStrike, wzrost cen akcji cybernetycznych w miarę rozprzestrzeniania się hacków, wpadki Nvidii: dzisiejsza giełda",
     "Wall Street falls, putting Santa rally under threat; eyes on upcoming Fed minutes": "Upadek Wall Street, co zagraża wiecowi Świętego Mikołaja; z uwagą przyglądać się nadchodzącym protokołom Fed",
-    "Paul Krugman Says Markets See Trump as an 'Impotent Clown' Over His Federal Reserve Attacks": "Paul Krugman mówi, że rynki postrzegają Trumpa jako „bezsilnego klauna” w związku z jego atakami na Rezerwę Federalną"
+    "Paul Krugman Says Markets See Trump as an 'Impotent Clown' Over His Federal Reserve Attacks": "Paul Krugman mówi, że rynki postrzegają Trumpa jako „bezsilnego klauna” w związku z jego atakami na Rezerwę Federalną",
+    "Stock Market Today, December 30, 2026: Wall Street Slips Ahead of Fed Minutes as Santa Rally Fades": "Giełda dzisiaj, 30 grudnia 2026 r.: spadki na Wall Street przed protokołem Fed w miarę wygasania rajdu Świętego Mikołaja"
   },
   "notified_events": [
     {
@@ -1890,14 +1892,6 @@
       "impact": 3
     },
     {
-      "id": "backfill-cuba-dialogue-20261228",
-      "title_original": "Cuba's Diaz-Canel: Cuba willing to establish constructive dialogue with US",
-      "title_pl": "Díaz-Canel: Kuba jest gotowa na konstruktywny dialog z USA",
-      "url": "https://www.financialjuice.com/feed.ashx?xy=rss",
-      "published_at": "2026-12-28T19:28+01:00",
-      "impact": 4
-    },
-    {
       "id": "27ab1ab84ce0a951",
       "title_original": "EIA: US distillate stocks hit 10-mth high, PADD3 nears pre-war levels",
       "title_pl": "EIA: Zapasy olejów opałowych w USA osiągnęły najwyższy poziom od 10 miesięcy, PADD3 zbliża się do poziomów sprzed wojny",
@@ -1935,6 +1929,14 @@
       "title_pl": "Paul Krugman mówi, że rynki postrzegają Trumpa jako „bezsilnego klauna” w związku z jego atakami na Rezerwę Federalną",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPX2JSeGw4aGFpdW01Q0hfMUpWUUJjTWpteGYtVndnbjVfamdZbU8zY1d6YVJsSFZaTXg4NVdrY2pYVHV3RDVnVGk3ZTRGUDBKLWJSUzFRQ2UwV21fUUdzN1BIYUxwMHh3d0lkVEtVdVZHNFJNQTlja1pKZzQteUpQcGFHYw?oc=5",
       "published_at": "2026-12-30T16:36+01:00",
+      "impact": 3
+    },
+    {
+      "id": "34ca29a12f3803d2",
+      "title_original": "Stock Market Today, December 30, 2026: Wall Street Slips Ahead of Fed Minutes as Santa Rally Fades",
+      "title_pl": "Giełda dzisiaj, 30 grudnia 2026 r.: spadki na Wall Street przed protokołem Fed w miarę wygasania rajdu Świętego Mikołaja",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQQ0tOTklWNHpiTWtmN0NMYlZsMlVSTlZaOTl2M0ZLWEVfT3ZReWpLdDZyN0NIZHFRczdOQXVQWXJXTTBEQ0lCRWlVZElMbThpUm1KVjlTampXX1RhV0VrZm8yNFU2VERyOVp3TDBXS284TmNWS1owMnRaUFhrVnBMMnNxZ3pkbE9YMExnYXNIUkF1bnFtdWRGMl9lWVRNSnVValM1YnN0cDdYZXBjQmNsZDB3TWh2azA5dF9QbncwdlV5dXRFaXNtX1Q3VDc5RkFuZ2lJYi1R?oc=5",
+      "published_at": "2026-12-30T17:05+01:00",
       "impact": 3
     }
   ]

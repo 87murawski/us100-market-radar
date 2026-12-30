@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T19:21:11+01:00",
-  "updated_label": "Historia zaktualizowana: 30.12.2026 19:21 (czas PL)",
+  "updated_at": "2026-12-30T19:30:11+01:00",
+  "updated_label": "Historia zaktualizowana: 30.12.2026 19:30 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2026-12-30T18:01:40+00:00",
   "last_headline_attempt_at": "2026-12-30T18:01:40+00:00",
@@ -67,6 +67,21 @@
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZmRjTnYwa1g4WUsxTi11OE1UMW43RTdOM1R3cUVNc2UtbUY2VjM0YWwyR1VkLWRhbHVYdFAxcVJKUWQxU2g2LVY3X3hGb0h6eUpmalpqSUNhb3Y1bFZSblJaRlV3RHk1c2V3WHk5blIxVC1sdEdKRklQVElsa2lvUUo0MnhpSUx4YkJIV0xRWGxhTWM?oc=5",
       "ai": "fallback",
       "translated_by": "gemini"
+    },
+    {
+      "id": "34ca29a12f3803d2",
+      "title_pl": "Giełda dzisiaj, 30 grudnia 2026 r.: spadki na Wall Street przed protokołem Fed w miarę wygasania rajdu Świętego Mikołaja",
+      "title_original": "Stock Market Today, December 30, 2026: Wall Street Slips Ahead of Fed Minutes as Santa Rally Fades",
+      "summary_pl": "Informacja makroekonomiczna (Google News Nasdaq / Eurasia Business News), która może wpłynąć na nastroje na Nasdaq 100.",
+      "category": "RYNEK",
+      "impact": 3,
+      "direction": "NEUTRALNY",
+      "sentiment_pl": "NEUTRALNA",
+      "published_at": "2026-12-30T17:05+01:00",
+      "datetime_pl": "30.12.2026 17:05",
+      "source": "Google News Nasdaq / Eurasia Business News",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQQ0tOTklWNHpiTWtmN0NMYlZsMlVSTlZaOTl2M0ZLWEVfT3ZReWpLdDZyN0NIZHFRczdOQXVQWXJXTTBEQ0lCRWlVZElMbThpUm1KVjlTampXX1RhV0VrZm8yNFU2VERyOVp3TDBXS284TmNWS1owMnRaUFhrVnBMMnNxZ3pkbE9YMExnYXNIUkF1bnFtdWRGMl9lWVRNSnVValM1YnN0cDdYZXBjQmNsZDB3TWh2azA5dF9QbncwdlV5dXRFaXNtX1Q3VDc5RkFuZ2lJYi1R?oc=5",
+      "ai": "fallback"
     },
     {
       "id": "30be73650dd18f3b",
@@ -2760,7 +2775,7 @@
       "date_pl": "środa, 30.12.2026",
       "headline_pl": "Eksport rosyjskiej ropy z portów zachodnich ma spadki; S&P 500 Death Cross znajduje się poniżej 7430 godzin przed protokołem Fed",
       "headline_source": "fallback",
-      "items_sig": "0f0f2ab61bc4",
+      "items_sig": "dcbb2cb3a75f",
       "items": [
         {
           "id": "c1e319a9bcabd092",
@@ -2822,6 +2837,21 @@
           "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZmRjTnYwa1g4WUsxTi11OE1UMW43RTdOM1R3cUVNc2UtbUY2VjM0YWwyR1VkLWRhbHVYdFAxcVJKUWQxU2g2LVY3X3hGb0h6eUpmalpqSUNhb3Y1bFZSblJaRlV3RHk1c2V3WHk5blIxVC1sdEdKRklQVElsa2lvUUo0MnhpSUx4YkJIV0xRWGxhTWM?oc=5",
           "ai": "fallback",
           "translated_by": "gemini"
+        },
+        {
+          "id": "34ca29a12f3803d2",
+          "title_pl": "Giełda dzisiaj, 30 grudnia 2026 r.: spadki na Wall Street przed protokołem Fed w miarę wygasania rajdu Świętego Mikołaja",
+          "title_original": "Stock Market Today, December 30, 2026: Wall Street Slips Ahead of Fed Minutes as Santa Rally Fades",
+          "summary_pl": "Informacja makroekonomiczna (Google News Nasdaq / Eurasia Business News), która może wpłynąć na nastroje na Nasdaq 100.",
+          "category": "RYNEK",
+          "impact": 3,
+          "direction": "NEUTRALNY",
+          "sentiment_pl": "NEUTRALNA",
+          "published_at": "2026-12-30T17:05+01:00",
+          "datetime_pl": "30.12.2026 17:05",
+          "source": "Google News Nasdaq / Eurasia Business News",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQQ0tOTklWNHpiTWtmN0NMYlZsMlVSTlZaOTl2M0ZLWEVfT3ZReWpLdDZyN0NIZHFRczdOQXVQWXJXTTBEQ0lCRWlVZElMbThpUm1KVjlTampXX1RhV0VrZm8yNFU2VERyOVp3TDBXS284TmNWS1owMnRaUFhrVnBMMnNxZ3pkbE9YMExnYXNIUkF1bnFtdWRGMl9lWVRNSnVValM1YnN0cDdYZXBjQmNsZDB3TWh2azA5dF9QbncwdlV5dXRFaXNtX1Q3VDc5RkFuZ2lJYi1R?oc=5",
+          "ai": "fallback"
         },
         {
           "id": "30be73650dd18f3b",
