@@ -1,35 +1,35 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-31T00:51:06+01:00",
-  "updated_time_pl": "00:51",
-  "updated_label": "Aktualizacja: 00:51 (czas PL)",
+  "updated_at": "2026-12-31T00:55:54+01:00",
+  "updated_time_pl": "00:55",
+  "updated_label": "Aktualizacja: 00:55 (czas PL)",
   "market": {
     "symbol": "NQ=F",
-    "label": "US100 (NQ=F · CNBC · notowanie z 00:50, sprzed 1 min · nie XTB)",
-    "price": 27779.75,
-    "price_pl": "27 779,8",
-    "prev_close": 28013.95,
-    "change_pct": -0.836,
-    "change_pl": "-0,84% · zmiana QQQ vs zamknięcie QQQ",
+    "label": "US100 (NQ=F · CNBC · notowanie z 00:54, sprzed 1 min · nie XTB)",
+    "price": 27797.25,
+    "price_pl": "27 797,2",
+    "prev_close": 28008.43,
+    "change_pct": -0.754,
+    "change_pl": "-0,75% · zmiana QQQ vs zamknięcie QQQ",
     "market_open": true,
     "data_stale": false,
     "status": "OTWARTY",
-    "last_trade_pl": "31.12.2026 00:50",
-    "last_trade_ts": 1798674600,
+    "last_trade_pl": "31.12.2026 00:54",
+    "last_trade_ts": 1798674840,
     "day_high": 27843.75,
     "day_low": 27764.5,
     "data_ok": true,
-    "note": "Cena kontraktu futures NQ=F z CNBC: notowanie z 00:50, sprzed 1 min; może różnić się od XTB. Tendencja i strzałka 'teraz' są liczone na żywo z QQQ. Podana zmiana procentowa dotyczy QQQ względem jego poprzedniego zamknięcia (674,72), a nie NQ=F.",
+    "note": "Cena kontraktu futures NQ=F z CNBC: notowanie z 00:54, sprzed 1 min; może różnić się od XTB. Tendencja i strzałka 'teraz' są liczone na żywo z QQQ. Podana zmiana procentowa dotyczy QQQ względem jego poprzedniego zamknięcia (674,72), a nie NQ=F.",
     "live_qqq": {
       "symbol": "QQQ",
-      "price": 669.08,
+      "price": 669.63,
       "prev_close": 674.72,
-      "change_pct": -0.836,
-      "time_pl": "00:50",
-      "time_ts": 1798674633,
-      "label": "QQQ na żywo: -0,84% (00:50) · nie XTB",
-      "change_15m_pct": -0.064,
-      "change_15m_label": "15 min: -0,06%"
+      "change_pct": -0.754,
+      "time_pl": "00:55",
+      "time_ts": 1798674934,
+      "label": "QQQ na żywo: -0,75% (00:55) · nie XTB",
+      "change_15m_pct": -0.049,
+      "change_15m_label": "15 min: -0,05%"
     },
     "change_reference": "zmiana QQQ vs zamknięcie QQQ",
     "delay_minutes": 1,
@@ -39,11 +39,11 @@
     "change_from": "QQQ",
     "change_basis": {
       "symbol": "QQQ",
-      "price": 669.08,
+      "price": 669.63,
       "reference": 674.72
     },
     "futures_feed": {
-      "problem": "cena NQ=F z Yahoo ma 46 min",
+      "problem": "cena NQ=F z Yahoo ma 50 min",
       "attempts": [
         "Yahoo 5m/2d: błąd ValueError",
         "Yahoo 15m/1d query2: błąd ValueError",
@@ -55,30 +55,30 @@
   },
   "trend": {
     "status": "SPADKOWY",
-    "basis": "Trend na żywo: QQQ 00:50",
-    "detail": "EMA20 < EMA50 · RSI 43 · QQQ -0,84% (po sesji)",
-    "ema5": 669.24,
-    "ema20": 669.46,
-    "ema50": 671.08,
-    "rsi14": 43.4,
-    "atr14": 0.94,
-    "ema_gap_atr": -1.729,
-    "ema20_slope_1h": -0.13,
-    "close_15m": 669.08,
-    "strength": 0,
+    "basis": "Trend na żywo: QQQ 00:55",
+    "detail": "EMA20 < EMA50 · RSI 48 · QQQ -0,75% (po sesji)",
+    "ema5": 669.44,
+    "ema20": 669.52,
+    "ema50": 671.11,
+    "rsi14": 48.0,
+    "atr14": 0.96,
+    "ema_gap_atr": -1.657,
+    "ema20_slope_1h": -0.07,
+    "close_15m": 669.63,
+    "strength": 7,
     "confirmed": true,
     "edge_strong": false,
     "interval": "15m",
     "source": "QQQ",
-    "source_time_pl": "00:50",
-    "source_change_pct": -0.836,
+    "source_time_pl": "00:55",
+    "source_change_pct": -0.754,
     "move_now": {
       "status": "KONSOLIDACJA",
       "label": "teraz",
       "basis": "1m · ostatnie 25 min · QQQ",
-      "bar_ts": 1798674633,
+      "bar_ts": 1798674934,
       "range_high": 670.5,
-      "range_low": 668.76,
+      "range_low": 668.87,
       "source": "QQQ"
     }
   },
@@ -131,7 +131,7 @@
     {
       "id": "57d9c1163f6f51c1",
       "source": "FinancialJuice",
-      "url": "https://www.financialjuice.com/News/9912222/Yemens-Houthis-demand-evacuation-of-commercial-tower-in-Riyadh-military-spokesperson-says-it-is-a-military-target.aspx?xy=rss",
+      "url": "https://www.financialjuice.com/News/9912222/Yemens-Houthis-demand-evacuation-of-commercial-tower-in-Riyadh-military-spokesperson-says-it-is-a-military-target.aspx",
       "title_original": "Yemen's Houthis demand evacuation of commercial tower in Riyadh: military spokesperson says it is a military target",
       "published_at": "2026-12-30T23:53+01:00",
       "time_pl": "30.12 23:53",
@@ -303,7 +303,7 @@
     {
       "id": "2a55d59910379f5f",
       "source": "FinancialJuice",
-      "url": "https://www.financialjuice.com/News/9912017/Fed-Minutes-Many-participants-observed-financial-conditions-had-tightened-somewhat-but-on-balance-were-not-restraining-aggregate-demand.aspx?xy=rss",
+      "url": "https://www.financialjuice.com/News/9912017/Fed-Minutes-Many-participants-observed-financial-conditions-had-tightened-somewhat-but-on-balance-were-not-restraining-aggregate-demand.aspx",
       "title_original": "Fed Minutes: Many participants observed financial conditions had tightened somewhat, but on balance were not restraining aggregate demand",
       "published_at": "2026-12-30T20:02+01:00",
       "time_pl": "30.12 20:02",
@@ -325,7 +325,7 @@
     {
       "id": "9fd4230f1942a7f4",
       "source": "FinancialJuice",
-      "url": "https://www.financialjuice.com/News/9912015/Fed-Minutes-Most-participants-assessed-progress-toward-the-2-inflation-goal-had-stalled.aspx?xy=rss",
+      "url": "https://www.financialjuice.com/News/9912015/Fed-Minutes-Most-participants-assessed-progress-toward-the-2-inflation-goal-had-stalled.aspx",
       "title_original": "Fed Minutes: Most participants assessed progress toward the 2% inflation goal had stalled",
       "published_at": "2026-12-30T20:01+01:00",
       "time_pl": "30.12 20:01",
@@ -346,7 +346,7 @@
     {
       "id": "7d8ee7c64e79b84c",
       "source": "FinancialJuice",
-      "url": "https://www.financialjuice.com/News/9912013/Fed-Minutes-A-few-participants-noted-that-a-policy-stance-sufficiently-restrictive-to-achieve-the-2-inflation-goal-may-be-associated-with-softening-labor-market-conditions.aspx?xy=rss",
+      "url": "https://www.financialjuice.com/News/9912013/Fed-Minutes-A-few-participants-noted-that-a-policy-stance-sufficiently-restrictive-to-achieve-the-2-inflation-goal-may-be-associated-with-softening-labor-market-conditions.aspx",
       "title_original": "Fed Minutes: A few participants noted that a policy stance sufficiently restrictive to achieve the 2% inflation goal may be associated with softening labor market conditions",
       "published_at": "2026-12-30T20:01+01:00",
       "time_pl": "30.12 20:01",
@@ -367,7 +367,7 @@
     {
       "id": "a322db9b6064a159",
       "source": "FinancialJuice",
-      "url": "https://www.financialjuice.com/News/9912012/Fed-minutes-Participants-also-noted-downside-risks-from-a-reassessment-of-tech-sector-prospects-financial-market-volatility-and-geopolitical-developments.aspx?xy=rss",
+      "url": "https://www.financialjuice.com/News/9912012/Fed-minutes-Participants-also-noted-downside-risks-from-a-reassessment-of-tech-sector-prospects-financial-market-volatility-and-geopolitical-developments.aspx",
       "title_original": "Fed minutes: Participants also noted downside risks from a reassessment of tech-sector prospects, financial market volatility, and geopolitical developments",
       "published_at": "2026-12-30T20:01+01:00",
       "time_pl": "30.12 20:01",
@@ -388,7 +388,7 @@
     {
       "id": "24cc84b260aaad8a",
       "source": "FinancialJuice",
-      "url": "https://www.financialjuice.com/News/9912011/Fed-Minutes-participants-noted-considerable-uncertainty-about-the-extent-to-which-lower-energy-prices-moderation-in-AI-investment-could-help-reduce-inflation.aspx?xy=rss",
+      "url": "https://www.financialjuice.com/News/9912011/Fed-Minutes-participants-noted-considerable-uncertainty-about-the-extent-to-which-lower-energy-prices-moderation-in-AI-investment-could-help-reduce-inflation.aspx",
       "title_original": "Fed Minutes: participants noted 'considerable uncertainty' about the extent to which lower energy prices, moderation in AI investment could help reduce inflation",
       "published_at": "2026-12-30T20:01+01:00",
       "time_pl": "30.12 20:01",
@@ -409,7 +409,7 @@
     {
       "id": "5b56f45714f6944b",
       "source": "FinancialJuice",
-      "url": "https://www.financialjuice.com/News/9912016/Fed-Minutes-Several-participants-noted-that-recent-price-pressures-had-become-more-widespread-across-sectors.aspx?xy=rss",
+      "url": "https://www.financialjuice.com/News/9912016/Fed-Minutes-Several-participants-noted-that-recent-price-pressures-had-become-more-widespread-across-sectors.aspx",
       "title_original": "Fed Minutes: Several participants noted that recent price pressures had become more widespread across sectors",
       "published_at": "2026-12-30T20:01+01:00",
       "time_pl": "30.12 20:01",
@@ -431,7 +431,7 @@
     {
       "id": "b92ae5c695795a98",
       "source": "FinancialJuice",
-      "url": "https://www.financialjuice.com/News/9912014/Fed-Minutes-A-number-of-participants-noted-cybersecurity-incidents-could-exacerbate-downside-risks.aspx?xy=rss",
+      "url": "https://www.financialjuice.com/News/9912014/Fed-Minutes-A-number-of-participants-noted-cybersecurity-incidents-could-exacerbate-downside-risks.aspx",
       "title_original": "Fed Minutes: A number of participants noted cybersecurity incidents could exacerbate downside risks",
       "published_at": "2026-12-30T20:01+01:00",
       "time_pl": "30.12 20:01",
@@ -453,7 +453,7 @@
     {
       "id": "3bd4d0b4ad3df8e7",
       "source": "FinancialJuice",
-      "url": "https://www.financialjuice.com/News/9912009/Fed-Minutes-A-couple-of-participants-judged-that-rate-hikes-greater-than-25-basis-points-might-become-appropriate-if-inflation-failed-to-show-convincing-progress-to-2.aspx?xy=rss",
+      "url": "https://www.financialjuice.com/News/9912009/Fed-Minutes-A-couple-of-participants-judged-that-rate-hikes-greater-than-25-basis-points-might-become-appropriate-if-inflation-failed-to-show-convincing-progress-to-2.aspx",
       "title_original": "Fed Minutes: A couple of participants judged that rate hikes greater than 25 basis points might become appropriate if inflation failed to show convincing progress to 2%",
       "published_at": "2026-12-30T20:00+01:00",
       "time_pl": "30.12 20:00",
@@ -474,7 +474,7 @@
     {
       "id": "864be976fc43d956",
       "source": "FinancialJuice",
-      "url": "https://www.financialjuice.com/News/9911990/Hackers-unsuccessfully-tried-to-compromise-Anthropic-at-the-same-time-as-Googles-breach---Source-GOOGL-ANT.aspx?xy=rss",
+      "url": "https://www.financialjuice.com/News/9911990/Hackers-unsuccessfully-tried-to-compromise-Anthropic-at-the-same-time-as-Googles-breach---Source-GOOGL-ANT.aspx",
       "title_original": "Hackers unsuccessfully tried to compromise Anthropic at the same time as Google's breach - Source $GOOGL $ANT",
       "published_at": "2026-12-30T19:32+01:00",
       "time_pl": "30.12 19:32",
@@ -568,7 +568,7 @@
       "Google News Nasdaq: 100",
       "Google News Fed: 100",
       "Google News Big Tech: 100",
-      "Google News Geopolitics: BLAD HTTPError",
+      "Google News Geopolitics: 53",
       "Federal Reserve: 20"
     ],
     "push_sent": [],
@@ -752,20 +752,15 @@
   },
   "health": {
     "status": "warning",
-    "checked_at": "2026-12-31T00:51:10+01:00",
-    "message_pl": "Radar działa z ograniczeniami: Problem z podstawowym kanałem kontraktów: cena NQ=F z Yahoo ma 46 min. Radar automatycznie używa zapasowych danych: CNBC @ND.1 1D. Niedostępne źródła wiadomości: 1 z 18.",
+    "checked_at": "2026-12-31T00:55:58+01:00",
+    "message_pl": "Radar działa z ograniczeniami: Problem z podstawowym kanałem kontraktów: cena NQ=F z Yahoo ma 50 min. Radar automatycznie używa zapasowych danych: CNBC @ND.1 1D.",
     "issues": [
       {
         "code": "futures_feed",
         "severity": "critical",
-        "message": "Problem z podstawowym kanałem kontraktów: cena NQ=F z Yahoo ma 46 min. Radar automatycznie używa zapasowych danych: CNBC @ND.1 1D.",
+        "message": "Problem z podstawowym kanałem kontraktów: cena NQ=F z Yahoo ma 50 min. Radar automatycznie używa zapasowych danych: CNBC @ND.1 1D.",
         "auto_fallback": true,
         "fallback_source": "CNBC @ND.1 1D"
-      },
-      {
-        "code": "feeds_partial",
-        "severity": "warning",
-        "message": "Niedostępne źródła wiadomości: 1 z 18."
       }
     ],
     "auto_fixes": [
@@ -775,14 +770,7 @@
       {
         "source": "^NDX",
         "type": "cena kontraktu względem indeksu",
-        "difference_pct": 0.815,
-        "ok": true
-      },
-      {
-        "source": "CNBC",
-        "type": "ta sama cena",
-        "price": 27821.25,
-        "difference_pct": 0.149,
+        "difference_pct": 0.878,
         "ok": true
       }
     ],
