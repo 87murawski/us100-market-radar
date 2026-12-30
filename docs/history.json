@@ -1,12 +1,27 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T15:51:09+01:00",
-  "updated_label": "Historia zaktualizowana: 30.12.2026 15:51 (czas PL)",
+  "updated_at": "2026-12-30T15:55:53+01:00",
+  "updated_label": "Historia zaktualizowana: 30.12.2026 15:55 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2026-12-30T14:01:46+00:00",
   "last_headline_attempt_at": "2026-12-30T14:01:46+00:00",
   "last_history_translation_at": "2026-12-30T14:36:19+00:00",
   "items": [
+    {
+      "id": "3fba13e6c764ff27",
+      "title_pl": "S&P 500 i Nasdaq-100: Kontrakty terminowe rosną po otwarciu, gdy inwestorzy czekają na protokoły Fed",
+      "title_original": "S&P 500 and Nasdaq-100: Futures Rise on Opening as Traders Await Fed Minutes",
+      "summary_pl": "Informacja makroekonomiczna (Google News Nasdaq / FXEmpire), która może wpłynąć na nastroje na Nasdaq 100.",
+      "category": "RYNEK",
+      "impact": 3,
+      "direction": "WZROSTOWY",
+      "sentiment_pl": "KORZYSTNA",
+      "published_at": "2026-12-30T15:47+01:00",
+      "datetime_pl": "30.12.2026 15:47",
+      "source": "Google News Nasdaq / FXEmpire",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMWlaeVlHb3JDMlNGMktOWlhCUG1lSnVHZW8wZkNUMTNkNEs0c29hQTg5a3lvdlU1aDhxYTdiZ25ibWw3VHlwT0V6dVdCNFFzR0FqSnlNU2dTQlZhMDJIMXp5SnczYVBxYzNWTnk3SzNlOXNXRTJqZ2FJdW5IVDl4R2NtT19Jc2o4Z2FZTVFiUUMzeEhGd2tobnBtLVc4RUt3SFpIVkJGSmpERmRIdXpxSHRSUzZMSzdBc2ZPX0JIX29DMlU?oc=5",
+      "ai": "fallback"
+    },
     {
       "id": "dc4a418432be0924",
       "title_pl": "S&P i Nasdaq otwierają się wyżej w związku ze wzrostem cen akcji spółek z branży chipów i cyberbezpieczeństwa — śledź na żywo",
@@ -367,21 +382,6 @@
       "source": "Google News Big Tech / The New Voice of Ukraine",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQa29hUTN0aTNUQjREOHV3MUJFNENteFFlSVZ5ZlhuZ1Y0Sk9GZmpjOE51S3JUQ0ZTWGc5RmhySV9OWVl6c1d0VzFGS1UyNHpJUlRMOThVd05XR2JYU0F6clBjUnJKVkZPLXk2dmIxeUlJZC1Hamd1eTFQVWh3WUhOcDY5M09oYVltRk5BTUtGUTBzQUnSAY8BQVVfeXFMTVRhSFQ4V0JidGhxaXo0RTV1cHgwekxlYnV0MmhGZmhYV1dxbG5XLXppT3M1Ui1ZQTFNczkyb2tqanJaZ2hpRi1Xam5ma2psOWxycTdtelZHX3B4N3B0bkJvS1lWbUllWmYxeDJsYnBMN2hVcTlRTTBHOHhxWGZuUkJrekRkaXlsSnNRRFdjRTA?oc=5",
       "ai": "gemini"
-    },
-    {
-      "id": "d5c14ae55dda5178",
-      "title_pl": "Kontrakty terminowe na akcje mieszane w miarę oczekiwania inwestorów na protokół Fed (SPX)",
-      "title_original": "Stock futures mixed as investors await Fed minutes (SPX)",
-      "summary_pl": "Informacja makroekonomiczna (Google News Nasdaq / Seeking Alpha), która może wpłynąć na nastroje na Nasdaq 100.",
-      "category": "MAKRO",
-      "impact": 3,
-      "direction": "NEUTRALNY",
-      "sentiment_pl": "NEUTRALNA",
-      "published_at": "2026-12-30T10:08+01:00",
-      "datetime_pl": "30.12.2026 10:08",
-      "source": "Google News Nasdaq / Seeking Alpha",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNQTB6eGVIU3R1eXQzQ1ZmZkY2UlJnSksyZkhEazQ1THJ6dTNLaFdSU3k5R3ZNSTI1QkxWRWN4RlpHZS1YcVFscWVYbndGRWFBQ2RPbkVjSVpSWTFIZlZhRHZvVXB0ZHFtdEY1eXdmVENwOHZId1hVa3RYX29EaTVxWmxGWXVDZE5WWHVVOG95RVFKV2ZRY25CcEVPWUNfLXY1NThrODRkdi1sdVFBVDVGY1RqandrUGVvYzkyWHVpUG1yNTFHNWFfZ0hKcHJpWnN1ekNnaUpUeFFKalNweUJn?oc=5",
-      "ai": "fallback"
     },
     {
       "id": "99f8a5bf896d29c7",
@@ -2500,8 +2500,23 @@
       "date_pl": "środa, 30.12.2026",
       "headline_pl": "Akcje Lam Research spadają po decyzji ws. chipów z Chin; Akcje Micron tracą 4,5% w obliczu przeceny spółek pamięci",
       "headline_source": "fallback",
-      "items_sig": "a5b96a889e16",
+      "items_sig": "cde0924229ec",
       "items": [
+        {
+          "id": "3fba13e6c764ff27",
+          "title_pl": "S&P 500 i Nasdaq-100: Kontrakty terminowe rosną po otwarciu, gdy inwestorzy czekają na protokoły Fed",
+          "title_original": "S&P 500 and Nasdaq-100: Futures Rise on Opening as Traders Await Fed Minutes",
+          "summary_pl": "Informacja makroekonomiczna (Google News Nasdaq / FXEmpire), która może wpłynąć na nastroje na Nasdaq 100.",
+          "category": "RYNEK",
+          "impact": 3,
+          "direction": "WZROSTOWY",
+          "sentiment_pl": "KORZYSTNA",
+          "published_at": "2026-12-30T15:47+01:00",
+          "datetime_pl": "30.12.2026 15:47",
+          "source": "Google News Nasdaq / FXEmpire",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMWlaeVlHb3JDMlNGMktOWlhCUG1lSnVHZW8wZkNUMTNkNEs0c29hQTg5a3lvdlU1aDhxYTdiZ25ibWw3VHlwT0V6dVdCNFFzR0FqSnlNU2dTQlZhMDJIMXp5SnczYVBxYzNWTnk3SzNlOXNXRTJqZ2FJdW5IVDl4R2NtT19Jc2o4Z2FZTVFiUUMzeEhGd2tobnBtLVc4RUt3SFpIVkJGSmpERmRIdXpxSHRSUzZMSzdBc2ZPX0JIX29DMlU?oc=5",
+          "ai": "fallback"
+        },
         {
           "id": "dc4a418432be0924",
           "title_pl": "S&P i Nasdaq otwierają się wyżej w związku ze wzrostem cen akcji spółek z branży chipów i cyberbezpieczeństwa — śledź na żywo",
@@ -2862,21 +2877,6 @@
           "source": "Google News Big Tech / The New Voice of Ukraine",
           "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQa29hUTN0aTNUQjREOHV3MUJFNENteFFlSVZ5ZlhuZ1Y0Sk9GZmpjOE51S3JUQ0ZTWGc5RmhySV9OWVl6c1d0VzFGS1UyNHpJUlRMOThVd05XR2JYU0F6clBjUnJKVkZPLXk2dmIxeUlJZC1Hamd1eTFQVWh3WUhOcDY5M09oYVltRk5BTUtGUTBzQUnSAY8BQVVfeXFMTVRhSFQ4V0JidGhxaXo0RTV1cHgwekxlYnV0MmhGZmhYV1dxbG5XLXppT3M1Ui1ZQTFNczkyb2tqanJaZ2hpRi1Xam5ma2psOWxycTdtelZHX3B4N3B0bkJvS1lWbUllWmYxeDJsYnBMN2hVcTlRTTBHOHhxWGZuUkJrekRkaXlsSnNRRFdjRTA?oc=5",
           "ai": "gemini"
-        },
-        {
-          "id": "d5c14ae55dda5178",
-          "title_pl": "Kontrakty terminowe na akcje mieszane w miarę oczekiwania inwestorów na protokół Fed (SPX)",
-          "title_original": "Stock futures mixed as investors await Fed minutes (SPX)",
-          "summary_pl": "Informacja makroekonomiczna (Google News Nasdaq / Seeking Alpha), która może wpłynąć na nastroje na Nasdaq 100.",
-          "category": "MAKRO",
-          "impact": 3,
-          "direction": "NEUTRALNY",
-          "sentiment_pl": "NEUTRALNA",
-          "published_at": "2026-12-30T10:08+01:00",
-          "datetime_pl": "30.12.2026 10:08",
-          "source": "Google News Nasdaq / Seeking Alpha",
-          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNQTB6eGVIU3R1eXQzQ1ZmZkY2UlJnSksyZkhEazQ1THJ6dTNLaFdSU3k5R3ZNSTI1QkxWRWN4RlpHZS1YcVFscWVYbndGRWFBQ2RPbkVjSVpSWTFIZlZhRHZvVXB0ZHFtdEY1eXdmVENwOHZId1hVa3RYX29EaTVxWmxGWXVDZE5WWHVVOG95RVFKV2ZRY25CcEVPWUNfLXY1NThrODRkdi1sdVFBVDVGY1RqandrUGVvYzkyWHVpUG1yNTFHNWFfZ0hKcHJpWnN1ekNnaUpUeFFKalNweUJn?oc=5",
-          "ai": "fallback"
         },
         {
           "id": "99f8a5bf896d29c7",
