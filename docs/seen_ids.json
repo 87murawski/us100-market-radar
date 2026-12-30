@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-30T07:51:04+00:00",
+  "updated_at": "2026-12-30T07:55:52+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -353,7 +353,8 @@
     "7febd355e9db07aa": "2026-12-30T06:21:07+00:00",
     "9b6058283ff7a02c": "2026-12-30T06:25:50+00:00",
     "4a3dbc4f19ea40fa": "2026-12-30T06:31:22+00:00",
-    "bf124c38a672d75e": "2026-12-30T06:55:52+00:00"
+    "bf124c38a672d75e": "2026-12-30T06:55:52+00:00",
+    "61b4ce9ad02f825f": "2026-12-30T07:55:52+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -682,7 +683,8 @@
     "AI Chip Stocks Fall as Google Cyberattack, US-China Export Curbs and Rising Treasury Yields Weigh on Semiconductor Shares": "Spadek wartości akcji firm produkujących chipy AI w związku z cyberatakiem na Google, ograniczeniami eksportowymi między USA a Chinami oraz rosnącymi rentownościami obligacji skarbowych, które wywierają presję na akcje producentów półprzewodników",
     "At 3 a.m. tonight, the Federal Reserve's final meeting minutes of the year may reveal the pace of interest-rate hikes, with markets pricing in roughly an 85% probability of a rate increase in January.": "Dziś o 3 nad ranem protokół z ostatniego w tym roku posiedzenia Rezerwy Federalnej może ujawnić tempo podwyżek stóp procentowych, przy czym rynki wyceniają prawdopodobieństwo podwyżki stóp w styczniu na około 85%.",
     "US Treasuries Fall as Attack on Cuba Fuels Fiscal, Inflation Fears": "Obligacje skarbowe USA spadają, ponieważ atak na Kubę podsyca obawy związane z finansami publicznymi i inflacją",
-    "Judge says Trump likely violates Constitution with Truth Social posts fed first to Wall Street": "Sędzia twierdzi, że Trump prawdopodobnie narusza konstytucję, publikując posty na Truth Social, które są najpierw udostępniane Wall Street."
+    "Judge says Trump likely violates Constitution with Truth Social posts fed first to Wall Street": "Sędzia twierdzi, że Trump prawdopodobnie narusza konstytucję, publikując posty na Truth Social, które są najpierw udostępniane Wall Street.",
+    "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike": "Rentowności obligacji skarbowych rosną przed publikacją protokołu z posiedzenia Fed, gdyż inwestorzy rozważają podwyżkę stóp procentowych w styczniu."
   },
   "notified_events": [
     {

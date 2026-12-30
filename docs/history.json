@@ -1,10 +1,25 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T08:25:59+01:00",
-  "updated_label": "Historia zaktualizowana: 30.12.2026 08:25 (czas PL)",
+  "updated_at": "2026-12-30T08:55:52+01:00",
+  "updated_label": "Historia zaktualizowana: 30.12.2026 08:55 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2026-12-30T07:25:59+00:00",
   "items": [
+    {
+      "id": "61b4ce9ad02f825f",
+      "title_pl": "Rentowności obligacji skarbowych rosną przed publikacją protokołu z posiedzenia Fed, gdyż inwestorzy rozważają podwyżkę stóp procentowych w styczniu.",
+      "title_original": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
+      "summary_pl": "Informacja makroekonomiczna (CNBC Top News), która może wpłynąć na nastroje na Nasdaq 100.",
+      "category": "MAKRO",
+      "impact": 3,
+      "direction": "NEUTRALNY",
+      "sentiment_pl": "NEUTRALNA",
+      "published_at": "2026-12-30T08:49+01:00",
+      "datetime_pl": "30.12.2026 08:49",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
+      "ai": "fallback"
+    },
     {
       "id": "bf124c38a672d75e",
       "title_pl": "Obligacje skarbowe USA spadają, ponieważ atak na Kubę podsyca obawy związane z finansami publicznymi i inflacją",
@@ -2060,10 +2075,25 @@
     {
       "date": "2026-12-30",
       "date_pl": "środa, 30.12.2026",
-      "headline_pl": "Nasdaq liderem spadków przez przecenę spółek technologicznych, chipów AI i obawy o finanse publiczne",
-      "headline_source": "gemini",
-      "items_sig": "be95cf3c5ef1",
+      "headline_pl": "Spadek wartości akcji firm produkujących chipy AI w związku z cyberatakiem na Google",
+      "headline_source": "fallback",
+      "items_sig": "a75dbd201c3a",
       "items": [
+        {
+          "id": "61b4ce9ad02f825f",
+          "title_pl": "Rentowności obligacji skarbowych rosną przed publikacją protokołu z posiedzenia Fed, gdyż inwestorzy rozważają podwyżkę stóp procentowych w styczniu.",
+          "title_original": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
+          "summary_pl": "Informacja makroekonomiczna (CNBC Top News), która może wpłynąć na nastroje na Nasdaq 100.",
+          "category": "MAKRO",
+          "impact": 3,
+          "direction": "NEUTRALNY",
+          "sentiment_pl": "NEUTRALNA",
+          "published_at": "2026-12-30T08:49+01:00",
+          "datetime_pl": "30.12.2026 08:49",
+          "source": "CNBC Top News",
+          "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
+          "ai": "fallback"
+        },
         {
           "id": "bf124c38a672d75e",
           "title_pl": "Obligacje skarbowe USA spadają, ponieważ atak na Kubę podsyca obawy związane z finansami publicznymi i inflacją",
