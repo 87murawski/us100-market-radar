@@ -86,7 +86,7 @@ MEGA = _rx(
     r"(\bnvidia\b|\bnvda\b|\bapple\b|\baapl\b|\bmicrosoft\b|\bmsft\b|\balphabet\b|\bgoogle\b|\bamazon\b|\bmeta\b|facebook|"
     r"\btesla\b|\btsla\b|\bbroadcom\b|\bavgo\b|\bamd\b|\bmicron\b|\bnetflix\b|\bcostco\b|\bpalantir\b|magnificent (seven|7)|megacaps?|mega-caps?|big tech)")
 AI_LEADERS = _rx(
-    r"\b(nvidia|nvda|apple|aapl|microsoft|msft|alphabet|google|amazon|amzn|meta|tesla|tsla|spacex|openai|anthropic)\b")
+    r"\b(nvidia|nvda|apple|aapl|microsoft|msft|alphabet|google|amazon|amzn|meta|tesla|tsla|spacex|spcx|openai|anthropic|claude|grok)\b")
 MAJOR_OUTLET = _rx(
     r"\b(nyt|new york times|wsj|wall street journal|bloomberg|reuters|financial times|ft|the information)\b")
 SEMIS = _rx(r"(semiconductors?|chip ?(makers?|stocks|shares)|chips?\b|\basml\b|\btsmc\b|\bintel\b|chip sector|ai stocks|ai chip)")
@@ -271,6 +271,49 @@ def _pl_val(s: str) -> str:
     return re.sub(r"\s+", "", (s or "").strip()).replace(".", ",")
 
 
+MINOR_MACRO_DATA = _rx(
+    r"(\bcushing\w*|"
+    r"\b(gasoline|diesel|distillates?|distillate fuel|heating oil|natural gas|nat ?gas|lng|refined products?|refinery)\b"
+    r".{0,45}\b(inventor\w*|stocks?|storage|utili[sz]ation)\b|"
+    r"zapas\w* (benzyny|destylat\w*|gazu|oleju opałowego)|"
+    r"\bsofr\b|secured overnight financing|"
+    r"effective (fed(eral)? funds|federal funds)|\beffr\b|efektywn\w* stop\w*|"
+    r"\bfed\b.{0,50}\b(bills?|t-bills?)\b|"
+    r"\b(fed|ny fed|new york fed|federal reserve)\b.{0,45}\b(reverse repo|repo operations?|bill purchases?)\b|"
+    r"\bbill (purchases?|operations?|offer\w*)\b)")
+HEADLINE_CRUDE = _rx(r"(\beia\b.{0,30}\bcrude\b|\bcrude oil inventories\b|\bus crude (oil )?(inventories|stocks?)\b|\beia oil inventories\b)")
+FED_ROUTINE = _rx(r"(\bsofr\b|secured overnight financing|effective (fed(eral)? funds)|\beffr\b|\bfed\b.{0,50}\b(bills?|t-bills?)\b)")
+
+
+def is_minor_macro(title: str) -> bool:
+    t = (title or "").lower()
+    if not MINOR_MACRO_DATA.search(t):
+        return False
+    data = bool(DATA_PRINT.search(t)) or bool(FED_ROUTINE.search(t)) or bool(re.search(r"\bfed\b|\bcushing\b|w cushingu", t))
+    if not data:
+        return False
+    if not DATA_PRINT.search(t) and re.search(r"\b(nasdaq|s&p 500|wall street|us stocks)\b", t):
+        return False
+    return True
+
+
+def missing_value(v) -> bool:
+    return str(v if v is not None else "").strip().lower() in (
+        "", "-", "--", "---", "–", "—", "n/a", "na", "none", "null", "?", "brak")
+
+
+def remove_missing_forecast(text: str) -> str:
+    if not text:
+        return text
+    missing = r"(?:--|[-–—?]|n/a|brak)"
+    # usuń brakującą prognozę, ale zachowaj prawdziwe wartości, także ujemne
+    s = re.sub(r",\s*prognoza\s*:?\s*" + missing + r"(?=\s*(?:[,);.]|$))", "", text, flags=re.I)
+    s = re.sub(r"\bprognoza\s*:?\s*" + missing + r"\s*,\s*", "", s, flags=re.I)
+    s = re.sub(r"\s*\(\s*prognoza\s*:?\s*" + missing + r"\s*\)", "", s, flags=re.I)
+    s = re.sub(r"\s*[;,]?\s*\bprognoza\s*:?\s*" + missing + r"(?=\s*(?:[;.)]|$))", "", s, flags=re.I)
+    return s.replace("(,", "(").strip()
+
+
 def parse_macro_actual(title: str) -> dict | None:
     """Parsuje odczyty makro z depesz FinancialJuice: 'Actual X (Forecast Y, Previous Z)'.
     Zwraca słownik z oceną zaskoczenia, wpływem (3 lub 4), kierunkiem i czystym tytułem PL, albo None."""
@@ -281,12 +324,13 @@ def parse_macro_actual(title: str) -> dict | None:
     ma = _ACTUAL_RE.search(raw)
     if not ma:
         return None
-    us_like = bool(US_MARK.search(t)) or bool(re.search(r"chicago pmi|eia crude|philly fed|empire state|ism |jolts|nonfarm|non-farm", t))
+    minor = is_minor_macro(raw)
+    us_like = minor or bool(US_MARK.search(t)) or bool(re.search(r"chicago pmi|eia crude|philly fed|empire state|ism |jolts|nonfarm|non-farm", t))
     if not us_like:
         return None
     if FOREIGN_ECON.search(t) and not US_MARK.search(t):
         return None
-    if not (MAJOR_US_PRINT.search(t) or MACRO.search(t)):
+    if not minor and not (MAJOR_US_PRINT.search(t) or MACRO.search(t)):
         return None
 
     actual_str = ma.group(1).strip()
@@ -348,6 +392,18 @@ def parse_macro_actual(title: str) -> dict | None:
             if rel >= 0.05:
                 direction = "WZROSTOWY" if diff > 0 else "SPADKOWY"
 
+    headline_crude = bool(HEADLINE_CRUDE.search(t)) and not minor
+    extreme = False
+    if headline_crude:
+        # Zapasy ropy są dla US100 tylko pośrednim, drugorzędnym czynnikiem.
+        factor = {"K": 0.001, "B": 1000.0}.get(a_unit, 1.0)
+        extreme = diff is not None and abs(diff) * factor >= 4.0
+        big_surprise = False
+        direction = "NEUTRALNY"
+    if minor:
+        big_surprise = False
+        direction = "NEUTRALNY"
+
     label_pl = None
     for pat, pl in _MACRO_PL_NAMES:
         if re.search(pat, t):
@@ -365,8 +421,12 @@ def parse_macro_actual(title: str) -> dict | None:
     paren = f" ({', '.join(details)})" if details else ""
     tail = f" – {surprise_pl}" if surprise_pl else ""
     title_pl = f"{label_pl}: {_pl_val(actual_str)}{paren}{tail}"
+    if minor:
+        prefix = raw[:ma.start()].strip(" :-–")
+        label_pl = prefix or label_pl
+        title_pl = f"{label_pl}: {_pl_val(actual_str)}{paren}{tail}"
 
-    return {
+    result = {
         "label_pl": label_pl,
         "actual": actual_str,
         "forecast": forecast_str,
@@ -374,10 +434,14 @@ def parse_macro_actual(title: str) -> dict | None:
         "diff": diff,
         "big_surprise": big_surprise,
         "surprise_pl": surprise_pl,
-        "impact": 4 if big_surprise else 3,
+        "impact": 2 if minor else (4 if big_surprise else 3),
         "direction": direction,
         "title_pl": title_pl,
     }
+    if headline_crude:
+        result["secondary"] = True
+        result["extreme_surprise"] = bool(extreme)
+    return result
 
 
 def classify(title: str, desc: str = "") -> dict:
@@ -397,6 +461,9 @@ def classify(title: str, desc: str = "") -> dict:
 
     if len(t) < 12:
         return drop("za krótki")
+    if is_minor_macro(raw_with_outlet):
+        res["impact"] = 2
+        return drop("drobny odczyt bez istotnego wpływu na US100")
     # wersja 1.11: kluczowe depesze geopolityczne zawsze zostają (także gdy zawierają "could")
     if is_geo_keep(raw):
         if GEO_POSITIVE_111.search(t) and not GEO_NEGATIVE_111.search(t):
@@ -551,6 +618,11 @@ def classify(title: str, desc: str = "") -> dict:
 
     if has_major_outlet and AI_LEADERS.search(t) and impact < 4 and re.search(r"cut(s|ting)? off|cuts? access|ban(s|ned)?|breach|hack|probe|lawsuit|antitrust|covert|secret", t):
         impact = 4
+        if not topic:
+            topic = "megaspółka"
+    if has_major_outlet and AI_LEADERS.search(t) and re.search(
+            r"\bcut(?:s|ting)?\b.{0,60}\boff\b|\b(?:cuts?|cut|suspend\w*|block\w*|restrict\w*)\b.{0,40}\baccess\b", t):
+        impact = max(impact, 4)
         if not topic:
             topic = "megaspółka"
     if impact < MIN_SHOW_IMPACT:
@@ -1004,3 +1076,22 @@ def fix_market_translation(original: str, polish: str) -> str:
     if re.search(r"\bodds\b|\bchance\w*\b|\bprobabilit\w*\b", o) and re.search(r"\b(?:climb|rise|jump|increase|surge)s?\s+to\b", o) and not re.search(r"\b(?:will|could|may|expected)\b", o):
         s = re.sub(r"\bwzrosną do (\d+(?:[,.]\d+)?\s?%)", r"rosną do \1", s, flags=re.I)
     return s
+
+
+_fix_market_translation_3012 = fix_market_translation
+
+
+def fix_market_translation(original: str, polish: str) -> str:
+    return remove_missing_forecast(_fix_market_translation_3012(original, polish))
+
+
+_story_key_3012 = story_key
+
+
+def story_key(title: str) -> str:
+    t = (title or "").lower()
+    if "spacex" in t and re.search(r"\bgrok\b", t) and re.search(r"\b(claude|anthropic)\b", t):
+        return "spacex-claude-grok-training"
+    if re.search(r"\banthropic\b", t) and "spacex" in t and re.search(r"\bcut\w*\b.*\boff\b|\bcuts? access\b|\bblocked\b", t):
+        return "spacex-anthropic-cutoff"
+    return _story_key_3012(title)

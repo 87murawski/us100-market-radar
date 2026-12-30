@@ -1890,7 +1890,7 @@ def macro_reminder_items(calendar: dict | None, now: datetime) -> list:
         mins = (t - now).total_seconds() / 60.0
         if 0 <= mins <= 15.5:
             m_int = max(1, int(round(mins)))
-            fc = f" (prognoza {e['forecast']})" if e.get("forecast") else ""
+            fc = f" (prognoza {e['forecast']})" if not news_filter.missing_value(e.get("forecast")) else ""
             out.append({
                 "id": f"cal_rem_{e.get('id') or e.get('hour_pl')}",
                 "source": "Kalendarz makro",
@@ -2200,6 +2200,12 @@ def should_refresh_news_ai(state: dict, candidates: list, now: datetime) -> bool
     return since_ok >= interval
 
 
+def _analysis_frequent_window(now: datetime) -> bool:
+    """Cała sesja USA oraz czas przed otwarciem, według godzin giełdy."""
+    phase = us_session_phase(now)
+    return phase == "regular" or (_us_open_window(now) and phase != "closed_day")
+
+
 def should_refresh_analysis_ai(state: dict, now: datetime) -> bool:
     last = state.get("analysis_ai_attempt_at")
     if _minutes_since(state.get("last_attempt_at"), now) < 29 and state.get("rate_limited") and state.get("last_ok") is False:
@@ -2208,7 +2214,10 @@ def should_refresh_analysis_ai(state: dict, now: datetime) -> bool:
             return False
     if _needs_preentry_ai(now, last):
         return True
-    interval = 59 if _night_ai(now) else (14 if _us_open_window(now) else 29)
+    interval = 59 if _night_ai(now) else (14 if _analysis_frequent_window(now) else 29)
+    if _analysis_frequent_window(now) and state.get("analysis_ai_failed") and _minutes_since(last, now) >= 9:
+        # Po przejściowym błędzie spróbuj ponownie nieco wcześniej.
+        return True
     return _minutes_since(last, now) >= interval
 
 
@@ -2236,6 +2245,172 @@ def cached_news_translation(it: dict, prev_news: dict, history_by_title: dict) -
             if out.get(k) is None:
                 out[k] = rules.get(k)
         out["ai"] = out.get("ai") or "fallback"
+    return out
+
+
+def select_news_candidates(relevant: list, now: datetime) -> list:
+    """Top 35 plus najnowsze ważne depesze, które nie mogą zginąć przez ranking słów kluczowych."""
+    out = list(relevant[:35])
+    ids = {it["id"] for it in out}
+    extra = []
+    for it in relevant[35:]:
+        c = it.get("_rel") or news_filter.classify(it["title"])
+        age = (now - it["published"]).total_seconds() / 3600.0
+        if -0.1 <= age <= 3 and c.get("keep") and (
+                int(c.get("impact") or 0) >= 4 or
+                (c.get("macro_actual") and int(c["macro_actual"].get("impact") or 0) >= 3)):
+            extra.append(it)
+    extra.sort(key=lambda it: (int((it.get("_rel") or {}).get("impact") or 0), it["published"].timestamp()), reverse=True)
+    for it in extra[:10]:
+        if it["id"] not in ids:
+            out.append(it)
+            ids.add(it["id"])
+    return out
+
+
+def apply_oil_reaction(news: list, now: datetime) -> None:
+    """Główny odczyt EIA ma wpływ 4 tylko przy skrajnym zaskoczeniu i wyraźnym ruchu ropy."""
+    pending = []
+    for n in news:
+        ma = n.get("macro_actual")
+        if isinstance(ma, dict) and ma.get("secondary") and ma.get("extreme_surprise"):
+            t = _news_time(n)
+            if t is not None and -5 * 60 <= (now - t).total_seconds() <= 3 * 3600:
+                pending.append((n, t))
+    if not pending:
+        return
+    bars = None
+    for symbol in ("CL=F", "BZ=F"):
+        try:
+            c = fetch_chart(symbol, "5m", "1d")
+            if c.get("bars"):
+                bars = c["bars"]
+                break
+        except Exception as e:  # noqa
+            log("Notowania ropy niedostępne:", symbol, repr(e))
+    if not bars:
+        return
+    for n, t in pending:
+        ts = t.timestamp()
+        before = [b for b in bars if ts - 20 * 60 <= b["t"] < ts]
+        after = [b for b in bars if ts <= b["t"] <= min(now.timestamp(), ts + 60 * 60)]
+        if not before or not after or not before[-1]["c"]:
+            continue
+        base = float(before[-1]["c"])
+        move = max(((float(b["c"]) / base - 1.0) * 100.0 for b in after), key=abs)
+        if abs(move) >= 2.0:
+            ma = dict(n["macro_actual"])
+            ma["impact"] = 4
+            ma["oil_move_pct"] = round(move, 2)
+            n["macro_actual"] = ma
+            n["impact"] = 4
+            n["category"] = "WAŻNE"
+
+
+NYT_BACKFILL = [
+    {
+        "title_original": "SpaceX covertly used Claude to train Grok. SpaceX and Tesla relied on Claude to help with work and coding - NYT. $SPCX $ANT $TSLA",
+        "title_pl": "NYT: SpaceX potajemnie używał modelu Claude do trenowania Groka; SpaceX i Tesla korzystały z Claude przy pracy i programowaniu",
+        "summary_pl": "Doniesienie zwiększyło niepewność wokół korzystania z modeli AI przez firmy technologiczne.",
+        "published_at": "2026-12-30T16:32+01:00",
+        "url": "https://www.financialjuice.com/News/9911836/SpaceX-covertly-used-Claude-to-train-Grok-SpaceX-and-Tesla-relied-on-Claude-to-help-with-work-and-coding---NYT-SPCX-ANT-TSLA.aspx?xy=rss",
+    },
+    {
+        "title_original": "Anthropic cut SpaceX, Tesla off from models last month - NYT $SPCX $ANT $TSLA",
+        "title_pl": "NYT: Anthropic w zeszłym miesiącu odciął SpaceX i Teslę od swoich modeli",
+        "summary_pl": "Utrata dostępu do modeli AI może być niekorzystna dla firm, które z nich korzystały.",
+        "published_at": "2026-12-30T16:34+01:00",
+        "url": "https://www.financialjuice.com/News/9911837/Anthropic-cut-SpaceX-Tesla-off-from-models-last-month---NYT-SPCX-ANT-TSLA.aspx?xy=rss",
+    },
+]
+
+
+def is_nyt_backfill_story(n: dict) -> bool:
+    t = _news_time(n)
+    if t is None or t.astimezone(WARSAW).date().isoformat() != "2026-12-30":
+        return False
+    return news_filter.story_key(n.get("title_original") or "") in (
+        "spacex-claude-grok-training", "spacex-anthropic-cutoff")
+
+
+def nyt_backfill_items(now: datetime) -> list:
+    out = []
+    for b in NYT_BACKFILL:
+        dt = datetime.fromisoformat(b["published_at"])
+        out.append({
+            "id": item_id({"title": b["title_original"], "url": b["url"]}),
+            **b,
+            "time_pl": pl_datetime_short(dt, now),
+            "datetime_pl": dt.strftime("%d.%m.%Y %H:%M"),
+            "source": "FinancialJuice",
+            "category": "WAŻNE",
+            "impact": 4,
+            "direction": "SPADKOWY",
+            "sentiment_pl": "NIEKORZYSTNA",
+            "ai": "fallback",
+            "translated_by": "manual",
+        })
+    return out
+
+
+def apply_nyt_backfill(items: list, now: datetime, with_published: bool = False) -> list:
+    """Uzupełnia dwie depesze NYT i zachowuje ich poprawne polskie tłumaczenia."""
+    canonical = {news_filter.story_key(b["title_original"]): b for b in nyt_backfill_items(now)}
+    out = []
+    present = set()
+    for n in items:
+        t = _news_time(n)
+        key = news_filter.story_key(n.get("title_original") or "")
+        if key in canonical and t is not None and t.astimezone(WARSAW).date().isoformat() == "2026-12-30":
+            if key not in present:
+                b = dict(canonical[key])
+                if not with_published:
+                    b.pop("time_pl", None)
+                    b.pop("translated_by", None)
+                if with_published:
+                    b.pop("datetime_pl", None)
+                    b["_published"] = datetime.fromisoformat(b["published_at"])
+                    b["_driver"] = 0
+                out.append(b)
+                present.add(key)
+            continue
+        out.append(n)
+    for key, b0 in canonical.items():
+        if key in present:
+            continue
+        dt = datetime.fromisoformat(b0["published_at"])
+        age = (now - dt).total_seconds()
+        limit = 6 * 3600 if with_published else HISTORY_KEEP_DAYS * 86400
+        if 0 <= age <= limit:
+            b = dict(b0)
+            if with_published:
+                b.pop("datetime_pl", None)
+                b["_published"] = dt
+                b["_driver"] = 0
+            else:
+                b.pop("time_pl", None)
+                b.pop("translated_by", None)
+            out.insert(0, b)
+    return out
+
+
+def limit_news(news: list, now: datetime, limit: int = MAX_NEWS) -> list:
+    """Zachowuje limit, ale nie usuwa świeżych, uzupełnionych depesz."""
+    if len(news) <= limit:
+        return news
+    pinned_ids = set()
+    for b in nyt_backfill_items(now):
+        age = (now - datetime.fromisoformat(b["published_at"])).total_seconds()
+        if 0 <= age <= 6 * 3600:
+            pinned_ids.add(b["id"])
+    out = list(news[:limit])
+    missing = [n for n in news[limit:] if n.get("id") in pinned_ids]
+    for n in missing:
+        for i in range(len(out) - 1, -1, -1):
+            if out[i].get("id") not in pinned_ids and not out[i].get("synthetic"):
+                out.pop(i)
+                break
+        out.append(n)
     return out
 
 
@@ -2330,7 +2505,7 @@ def main() -> int:
             relevant_raw.append(it)
     relevant_raw.sort(key=rank, reverse=True)
     log(f"Filtr istotności: zostaje {len(relevant_raw)} z {len(raw_news)} nagłówków")
-    candidates = relevant_raw[:35]
+    candidates = select_news_candidates(relevant_raw, now)
     by_id = {it["id"]: it for it in raw_news}
 
     prev_news = {n.get("id"): n for n in (prev.get("news") or []) if isinstance(n, dict)}
@@ -2425,7 +2600,9 @@ def main() -> int:
     if ai_items:
         chosen = [n for n in news_out if n["id"] in ai_items]
         rest = [n for n in news_out if n["id"] not in ai_items]
-        news_out = chosen + (rest if len(chosen) < 10 else [])
+        # Gemini tłumaczy tylko część nagłówków; pominięcie nie oznacza, że wiadomość jest nieistotna.
+        # O publikacji decyduje wspólna ocena i ranking poniżej.
+        news_out = chosen + rest
 
     # wcześniejsze newsy z historii (do 48h), żeby lista nie skakała
     ids_now = {n["id"] for n in news_out}
@@ -2458,6 +2635,14 @@ def main() -> int:
             age_h = (now - n["_published"]).total_seconds() / 3600.0
         except Exception:
             age_h = 0.0
+        # Rankuj według tej samej oceny, która później trafia do opublikowanych danych.
+        initial_c = news_filter.classify(t) if t else None
+        if initial_c and initial_c.get("keep"):
+            n["impact"] = initial_c["impact"]
+            n["category"] = news_filter.category_for(initial_c)
+            if initial_c.get("macro_actual"):
+                n["_driver"] = 0
+                continue
         if drv >= 3 and age_h <= 12:
             n["impact"] = max(int(n.get("impact") or 2), 5)
             n["category"] = "WAŻNE"
@@ -2469,8 +2654,14 @@ def main() -> int:
         age_h = (now - n["_published"]).total_seconds() / 3600.0
         evergreen_penalty = 6.0 if n.get("_evergreen") else 0.0
         driver_bonus = 1.5 * n.get("_driver", 0) if age_h <= 12 else 0.0
-        macro_actual_bonus = 6.0 if (age_h <= 2.0 and news_filter.parse_macro_actual(n.get("title_original") or "")) else 0.0
-        return n.get("impact", 2) * 1.2 + max(0.0, 6.0 - age_h / 4.0) + (0.5 if n.get("ai") == "gemini" else 0) - evergreen_penalty + driver_bonus + macro_actual_bonus
+        ma = news_filter.parse_macro_actual(n.get("title_original") or "")
+        macro_actual_bonus = 0.0
+        if age_h <= 2.0 and ma and int(ma.get("impact") or 0) >= 3:
+            macro_actual_bonus = 4.0 if ma.get("secondary") else 6.0
+        fresh_important = 0.0
+        if -0.1 <= age_h <= 3.0 and int(n.get("impact") or 0) >= 4:
+            fresh_important = 3.0
+        return fresh_important + n.get("impact", 2) * 1.2 + max(0.0, 6.0 - age_h / 4.0) + (0.5 if n.get("ai") == "gemini" else 0) - evergreen_penalty + driver_bonus + macro_actual_bonus
 
     news_out.sort(key=final_rank, reverse=True)
     # wersja 1.6.1: podobne nagłówki o tym samym wydarzeniu z różnych redakcji -> jeden reprezentant
@@ -2494,8 +2685,11 @@ def main() -> int:
         if c.get("macro_actual"):
             ma = c["macro_actual"]
             n["macro_actual"] = ma
-            n["title_pl"] = ma["title_pl"]
-            n["summary_pl"] = f"Odczyt makro USA ({n.get('source', 'FinancialJuice')}): {ma['title_pl']}."
+            n["title_pl"] = analysis_concrete.format_macro(ma)
+            n.pop("translated_by", None)
+            n["summary_pl"] = f"Odczyt makro USA ({n.get('source', 'FinancialJuice')}): {n['title_pl']}."
+            if ma.get("secondary"):
+                n["summary_pl"] = "Drugorzędny odczyt z rynku ropy, tylko pośrednio wpływający na US100."
             n["ai"] = "macro"
         n.pop("_evergreen", None)
         kept.append(n)
@@ -2514,7 +2708,11 @@ def main() -> int:
         news_out = [n for n in news_out if not PREMARKET_TITLE_PAT.search(n.get("title_original") or "")]
         if len(news_out) < before_pm:
             log(f"Po sesji: pominięto {before_pm - len(news_out)} nagłówków przedsesyjnych")
-    news_out = news_out[:MAX_NEWS]
+    apply_oil_reaction(news_out, now)
+    news_out.sort(key=final_rank, reverse=True)
+    news_out = apply_nyt_backfill(news_out, now, with_published=True)
+    news_out.sort(key=final_rank, reverse=True)
+    news_out = limit_news(news_out, now)
 
     # jeśli wszystkie kanały padły i nie ma nic - zostaw poprzednią listę (też po filtrze)
     if not news_out and not feeds_ok and prev.get("news"):
@@ -2529,7 +2727,7 @@ def main() -> int:
 
     # Przywróć też wcześniejsze tłumaczenia Gemini dla wiadomości przeniesionych z poprzedniej listy.
     for n in news_out:
-        if n.get("ai") != "gemini":
+        if n.get("ai") not in ("gemini", "macro") and n.get("translated_by") != "manual":
             old = translation_history.get(n.get("title_original") or "")
             if old:
                 cached = cached_news_translation(
@@ -2624,13 +2822,31 @@ def main() -> int:
         changed, why = analysis_concrete.material_change(prev_analysis, facts, now)
         if api_key and _needs_preentry_ai(now, ai_state.get("analysis_ai_attempt_at")):
             changed, why = True, "analiza przed otwarciem sesji USA"
+        urgent_ai = False
+        if api_key and _analysis_frequent_window(now):
+            if should_refresh_analysis_ai(ai_state, now):
+                if not changed:
+                    changed, why = True, "cykliczna analiza AI w sesji USA"
+            else:
+                prev_sig = prev_analysis.get("facts_sig") or {}
+                sig_now = analysis_concrete.facts_sig(facts)
+                important_change = (
+                    prev_analysis.get("analysis_version") != analysis_concrete.ANALYSIS_VERSION
+                    or prev_sig.get("trend") != sig_now.get("trend")
+                    or prev_sig.get("price_symbol") != sig_now.get("price_symbol")
+                    or prev_sig.get("selected_news") != sig_now.get("selected_news")
+                )
+                limited = all(m in _GEMINI_LIMITS for m in gemini_models())
+                min_urgent = 9 if ai_state.get("analysis_ai_failed") else 4
+                if changed and important_change and not limited and _minutes_since(ai_state.get("analysis_ai_attempt_at"), now) >= min_urgent:
+                    urgent_ai = True
         if not changed:
             analysis = dict(prev_analysis)
             log("Analiza: bez istotnych zmian, zostaje poprzednia (", why, ")")
         else:
             text = None
             src = "fallback"
-            use_analysis_ai = bool(api_key) and should_refresh_analysis_ai(ai_state, now)
+            use_analysis_ai = bool(api_key) and (urgent_ai or should_refresh_analysis_ai(ai_state, now))
             if use_analysis_ai:
                 ai_state["analysis_ai_attempt_at"] = now.isoformat(timespec="seconds")
                 prev_text = prev_analysis.get("text_pl") if isinstance(prev_analysis, dict) else None
@@ -2650,21 +2866,42 @@ def main() -> int:
                     else:
                         log("Analiza Gemini niedostępna:", info_a)
                         break
-            if not text:
+            if use_analysis_ai:
+                ai_state["analysis_ai_failed"] = not bool(text)
+            keep_previous = False
+            if not text and not use_analysis_ai and prev_analysis.get("source") == "gemini":
+                prev_sig = prev_analysis.get("facts_sig") or {}
+                sig_now = analysis_concrete.facts_sig(facts)
+                keep_previous = (
+                    prev_analysis.get("analysis_version") == analysis_concrete.ANALYSIS_VERSION
+                    and _minutes_since(prev_analysis.get("generated_at"), now) < 30
+                    and _analysis_frequent_window(now)
+                    and prev_sig.get("trend") == sig_now.get("trend")
+                    and prev_sig.get("price_symbol") == sig_now.get("price_symbol")
+                    and prev_sig.get("selected_news") == sig_now.get("selected_news")
+                    and bool(prev_sig.get("price"))
+                    and abs(float(sig_now.get("price") or 0) / float(prev_sig["price"]) - 1.0) < 0.003
+                )
+            if keep_previous:
+                # Między zaplanowanymi wywołaniami zostaje ostatnia analiza Gemini z jej własną godziną.
+                analysis = dict(prev_analysis)
+                log("Analiza: zostaje poprzednia analiza Gemini do następnego cyklu (", why, ")")
+            elif not text:
                 text = analysis_concrete.fallback_concrete(facts)
                 src = "fallback"
-            gen_pl = pl_time(now)
-            analysis = {
-                "text_pl": f"({gen_pl}) {text}",
-                "source": src,
-                "generated_at_pl": gen_pl,
-                "generated_at": now.isoformat(timespec="seconds"),
-                "concrete": True,
-                "analysis_version": analysis_concrete.ANALYSIS_VERSION,
-                "facts_sig": analysis_concrete.facts_sig(facts),
-                "refresh_reason": why,
-            }
-            log("Analiza odświeżona (", why, ",", src, ")")
+            if not keep_previous:
+                gen_pl = pl_time(now)
+                analysis = {
+                    "text_pl": f"({gen_pl}) {text}",
+                    "source": src,
+                    "generated_at_pl": gen_pl,
+                    "generated_at": now.isoformat(timespec="seconds"),
+                    "concrete": True,
+                    "analysis_version": analysis_concrete.ANALYSIS_VERSION,
+                    "facts_sig": analysis_concrete.facts_sig(facts),
+                    "refresh_reason": why,
+                }
+                log("Analiza odświeżona (", why, ",", src, ")")
     if analysis is None:
         if ai_analysis:
             analysis = {"text_pl": ai_analysis, "source": "gemini"}
@@ -2709,7 +2946,7 @@ def main() -> int:
                 log("Wykryto NAGŁY RUCH:", sudden_item["title_pl"], "|", sudden_item["summary_pl"])
     except Exception as e:  # noqa
         log("Alert nagłego ruchu błąd:", repr(e))
-    news_out = news_out[:MAX_NEWS]
+    news_out = limit_news(news_out, now)
 
     # --- push ntfy ---
     topic = (os.environ.get("NTFY_TOPIC") or "").strip()
@@ -2749,6 +2986,10 @@ def main() -> int:
     skipped_same_event = 0
     for n in news_out:
         if n.get("synthetic"):
+            continue
+        # Uzupełnione, starsze depesze nie wywołują opóźnionego powiadomienia.
+        if is_nyt_backfill_story(n):
+            notified.setdefault(n["id"], stamp)
             continue
         age_h = (now - n["_published"]).total_seconds() / 3600.0
         if (n.get("impact") or 0) >= NOTIFY_MIN_IMPACT and n["id"] not in notified and not first_run and age_h <= NOTIFY_MAX_AGE_H and not n.get("_evergreen"):
@@ -3365,6 +3606,8 @@ def update_history(radar: dict, prev_radar: dict, now: datetime) -> dict:
         deduped.extend(cluster_similar_news(day_items, window_h=24.0))
     items = sorted(deduped, key=lambda n: n.get("published_at", ""), reverse=True)
     items = backfill_geo_history(items)
+    items = apply_nyt_backfill(items, now)
+    items.sort(key=lambda n: n.get("published_at", ""), reverse=True)
 
     api_key = (os.environ.get("GEMINI_API_KEY") or "").strip()
     last_history_translation = stored.get("last_history_translation_at") if isinstance(stored, dict) else None

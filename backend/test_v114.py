@@ -168,7 +168,7 @@ class MacroAndBreakingNewsV114Test(unittest.TestCase):
 
         c2 = nf.classify("FinancialJuice: US EIA Crude Oil Inventories Actual 4.96M (Forecast 0.5M, Previous -1.2M)")
         self.assertTrue(c2["keep"])
-        self.assertEqual(4, c2["impact"])
+        self.assertEqual(3, c2["impact"])
         self.assertIn("4,96M", c2["macro_actual"]["title_pl"])
 
     def test_nyt_1632_spacex_claude_anthropic_tesla_kept(self):

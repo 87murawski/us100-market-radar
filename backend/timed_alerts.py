@@ -252,7 +252,7 @@ def reminder_text(e: dict, mins: int = REMIND_BEFORE_MIN) -> tuple[str, str]:
     title = f"US100: za {mins} min – {e['title_pl']}"
     body = f"{e['title_pl']}\nPublikacja: {e['date_pl']}, {e['hour_pl']} (czas PL)"
     extra = []
-    if e.get("forecast"):
+    if e.get("forecast") and str(e["forecast"]).strip().lower() not in ("-", "--", "–", "n/a", "none", "brak"):
         extra.append("prognoza: " + e["forecast"])
     if e.get("previous"):
         extra.append("poprzednio: " + e["previous"])

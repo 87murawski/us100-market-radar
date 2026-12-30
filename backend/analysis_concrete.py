@@ -14,7 +14,9 @@ import json
 import re
 from datetime import datetime, timedelta, timezone
 
-ANALYSIS_VERSION = 4
+import news_filter
+
+ANALYSIS_VERSION = 5
 WARSAW = None
 pl_number = None
 pl_pct = None
@@ -106,6 +108,139 @@ def swing_levels(bars15: list, lookback: int = 64, k: int = 2) -> tuple[list, li
         if all(l <= b[j]["l"] for j in range(i - k, i + k + 1)):
             lows.append((float(l), int(b[i]["t"])))
     return highs, lows
+
+
+def _item_time(n: dict):
+    t = n.get("_published")
+    if not isinstance(t, datetime):
+        try:
+            t = datetime.fromisoformat(n.get("published_at"))
+        except Exception:
+            return None
+    if t.tzinfo is None:
+        t = t.replace(tzinfo=timezone.utc)
+    return t
+
+
+_CORE_MACRO = [
+    (100, r"\bcpi\b|consumer price|\bpce\b|personal consumption|non[- ]?farm|\bnfp\b|payrolls?|jobs report|"
+          r"fed(eral)? (funds|interest) rate|fomc|fed (rate )?decision|\bfed\b.{0,20}\brate\b"),
+    (90, r"\bppi\b|producer price|\bgdp\b|\bpkb\b|retail sales|sprzedaż detaliczna|\bism\b"),
+    (80, r"jobless claims|unemployment claims|initial claims|continuing claims|unemployment rate|\bjolts\b|wnioski o zasiłek"),
+    (70, r"\bpmi\b"),
+    (60, r"\badp\b|consumer confidence|consumer sentiment|university of michigan|\bmichigan\b"),
+]
+
+_DIRECT_TOPIC = re.compile(
+    r"(\bnvidia\b|\bnvda\b|\bapple\b|\baapl\b|\bmicrosoft\b|\bmsft\b|\balphabet\b|\bgoogle\b|\bamazon\b|\bamzn\b|"
+    r"\bmeta\b|\btesla\b|\btsla\b|\bspacex\b|\bopenai\b|\banthropic\b|\bclaude\b|\bgrok\b|\bbroadcom\b|\bamd\b|"
+    r"\bmicron\b|\bnetflix\b|\bintel\b|\btsmc\b|\bai\b|artificial intelligence|\bsemiconductors?\b|\bchips?\b|"
+    r"\bfed\b|federal reserve|\bfomc\b|\bpowell\b|\bwarsh\b|interest rates?|rate (cuts?|hikes?)|"
+    r"\bcpi\b|\bpce\b|\bppi\b|inflation|payrolls?|\bgdp\b|\bpmi\b|\bism\b|retail sales|jobless|treasury yields?|"
+    r"tariffs?|export (curbs?|controls?|restrictions?)|chip (bill|law)|trade war|trade deal|"
+    r"sztuczn\w* inteligencj|półprzewodnik|cła|inflacj)", re.I)
+_GEO_TOPIC = re.compile(
+    r"(\btrump\b|\bputin\b|russia|ukraine|\bcuba|cuban|\biran\b|israel|\bgaza\b|taiwan|\bwar\b|military|"
+    r"missile|airstrike|houthi|ceasefire|diplomatic|georgia|\bkorea\b|kuba|rosj|ukrain|wojn)", re.I)
+_MAJOR_GEO = re.compile(
+    r"(invad\w*|invasion|declares? war|nuclear (strike|attack|test|weapon)|"
+    r"\b(us|u\.s\.|american|united states|israel\w*)\s+(forces\s+|military\s+)?(launch\w*|starts?|start\w*|begin\w*|begins|strike\w*|struck|attack\w*|bomb\w*|hit\w*)\b|"
+    r"sever\w* diplomatic|clos\w* (the )?strait of hormuz|hormuz.{0,20}clos\w*|"
+    r"(sign\w*|agree\w*|reach\w*).{0,20}ceasefire|ceasefire (deal|agreement) signed|"
+    r"(nasdaq|s&p 500|us stocks|wall street).{0,30}(plung\w*|crash\w*|soar\w*))", re.I)
+_ROUTINE = re.compile(
+    r"(ahead of|before (the )?fed|await\w*|brace\w*|investors look|eyes? on|what to watch|"
+    r"little changed|small moves|muted|follow live|przed publikacją|w oczekiwaniu)", re.I)
+
+
+def macro_priority(n: dict, ma: dict) -> int:
+    title = (n.get("title_original") or n.get("title_pl") or ma.get("label_pl") or "").lower()
+    if news_filter.is_minor_macro(title):
+        return 0
+    if news_filter.FOREIGN_ECON.search(title) and not news_filter.US_MARK.search(title):
+        return 0
+    if ma.get("secondary") or news_filter.HEADLINE_CRUDE.search(title):
+        return 20 if int(ma.get("impact") or 0) >= 4 else 0
+    if int(ma.get("impact") or n.get("impact") or 0) < 3:
+        return 0
+    for score, pat in _CORE_MACRO:
+        if re.search(pat, title):
+            return score
+    return 30
+
+
+def _macro_number(v) -> str:
+    v = re.sub(r"\s+", "", str(v or "")).replace(".", ",")
+    return re.sub(r"([KMB])$", lambda m: {"K": " tys.", "M": " mln", "B": " mld"}[m.group(1)], v)
+
+
+def format_macro(ma: dict) -> str:
+    label = ma.get("label_pl") or "Odczyt makro USA"
+    details = []
+    if not news_filter.missing_value(ma.get("forecast")):
+        details.append("prognoza " + _macro_number(ma.get("forecast")))
+    if not news_filter.missing_value(ma.get("previous")):
+        details.append("poprzednio " + _macro_number(ma.get("previous")))
+    text = label + ": " + _macro_number(ma.get("actual"))
+    if details:
+        text += " (" + ", ".join(details) + ")"
+    if ma.get("surprise_pl") and not news_filter.missing_value(ma.get("forecast")):
+        text += ", " + ma["surprise_pl"]
+    if ma.get("secondary"):
+        text += ", pośredni wpływ na US100"
+    return news_filter.remove_missing_forecast(text)
+
+
+def _headline_bucket(n: dict) -> int | None:
+    title = (n.get("title_original") or n.get("title_pl") or "").strip()
+    low = title.lower()
+    imp = int(n.get("impact") or 0)
+    if imp < 3 or n.get("_evergreen") or n.get("synthetic"):
+        return None
+    if news_filter.is_minor_macro(title):
+        return None
+    ma = n.get("macro_actual")
+    if isinstance(ma, dict):
+        pr = macro_priority(n, ma)
+        if pr <= 20:
+            return None
+    c = news_filter.classify(title) if title else {"keep": False, "topic": ""}
+    topic = c.get("topic") or ""
+    if news_filter.HEADLINE_CRUDE.search(low) and news_filter.DATA_PRINT.search(low):
+        return None
+    if topic == "ropa" and imp < 4:
+        return None
+    geo = topic in ("geopolityka", "deeskalacja") or bool(_GEO_TOPIC.search(low))
+    major_geo = geo and (imp >= 5 or bool(_MAJOR_GEO.search(low)))
+    direct = bool(_DIRECT_TOPIC.search(low)) or topic in ("Fed/stopy", "makro USA", "megaspółka", "półprzewodniki", "cła/eksport")
+    foreign = bool(news_filter.FOREIGN_ECON.search(low)) and not bool(
+        re.search(r"\b(us|u\.s\.|united states|american|fed|nasdaq|wall street)\b", low)) and not news_filter.AI_LEADERS.search(low)
+    if foreign and not major_geo and not c.get("keep"):
+        return None
+    routine = bool(_ROUTINE.search(low))
+    # Geopolityka niższa niż główne wydarzenie nie staje się ważniejsza tylko dlatego, że wspomina spółki.
+    company = bool(news_filter.AI_LEADERS.search(low)) or bool(news_filter.MEGA.search(low))
+    if topic in ("geopolityka", "deeskalacja") and not major_geo:
+        direct = False
+    if geo and not major_geo and not company and topic not in ("Fed/stopy", "makro USA", "cła/eksport"):
+        direct = False
+    foreign_macro = bool(news_filter.FOREIGN_ECON.search(low[:30])) and topic == "makro USA" and not news_filter.US_MARK.search(low)
+    if foreign_macro:
+        direct = False
+    primary = (direct or major_geo) and not foreign_macro
+    if primary and imp >= 4 and not routine:
+        return 0
+    if imp >= 4 and not geo:
+        return 1
+    if primary and not routine:
+        return 1 if imp >= 4 else 2
+    if geo and major_geo:
+        return 1
+    if geo:
+        return 4 if imp >= 4 else 5
+    if primary:
+        return 3
+    return 3 if imp >= 3 else None
 
 
 def _fmt_pts(x: float) -> str:
@@ -235,39 +370,40 @@ def build_facts(market: dict, trend: dict, news: list, now: datetime, *, price_b
         if n.get("_evergreen"):
             continue
         imp = int(n.get("impact") or 0)
-        if imp < 4:
-            continue
-        t = n.get("_published")
+        t = _item_time(n)
         if t is None:
-            try:
-                t = datetime.fromisoformat(n.get("published_at"))
-            except Exception:
-                continue
-        if t.tzinfo is None:
-            t = t.replace(tzinfo=timezone.utc)
-        if (now - t).total_seconds() > 20 * 3600:
             continue
-        items.append((t, imp, n))
-    newer = [x for x in items if prev_at is not None and x[0] > prev_at and x[1] >= 3]
-    pool = newer if newer else items
-    pool = sorted(pool, key=lambda x: (x[0].timestamp(), x[1]), reverse=True)
+        age = (now - t).total_seconds()
+        if age > 3 * 3600 or age < -5 * 60:
+            continue
+        bucket = _headline_bucket(n)
+        if bucket is None:
+            continue
+        items.append((bucket, t, imp, n))
+    # Najpierw megaspółki/AI, makro i Fed (oraz bardzo ważna geopolityka); w grupie najnowsza wiadomość.
+    pool = sorted(items, key=lambda x: (x[0], -x[1].timestamp(), -x[2]))
     heads = []
     seen_titles = set()
-    for t, imp, n in pool:
-        title = (n.get("title_pl") or "").strip()
+    for bucket, t, imp, n in pool:
+        title = news_filter.remove_missing_forecast((n.get("title_pl") or "").strip())
         key = title.lower()[:40]
         if not title or key in seen_titles:
             continue
         seen_titles.add(key)
+        # Gemini dostaje tylko wiadomości o tej samej wadze, żeby nie wracał do mniej istotnych tematów.
+        if heads and bucket != heads[0].get("_bucket"):
+            break
         heads.append({"time_pl": t.astimezone(WARSAW).strftime("%H:%M"), "title_pl": title,
                       "impact": imp, "direction": n.get("direction"),
                       "sentiment": n.get("sentiment_pl"),
                       "new_since_prev": bool(prev_at is not None and t > prev_at),
-                      "id": n.get("id")})
-        if len(heads) >= 2:
+                      "id": n.get("id"), "_bucket": bucket})
+        if len(heads) >= 1:
             break
     f["headlines"] = heads
-    f["headline_ids_all"] = sorted({n.get("id") for _, imp, n in items if imp >= 4 and n.get("id")})
+    for h in f["headlines"]:
+        h.pop("_bucket", None)
+    f["headline_ids_all"] = sorted({n.get("id") for _, _, imp, n in items if imp >= 4 and n.get("id")})
 
     st_val = f.get("trend") or "BRAK PRZEWAGI"
     trend_confirmed = st_val in ("WZROSTOWY", "SPADKOWY") and bool(trend.get("confirmed", True))
@@ -296,35 +432,59 @@ def build_facts(market: dict, trend: dict, news: list, now: datetime, *, price_b
     f["trend_confirmed"] = trend_confirmed
     f["trend_strong"] = trend_strong
 
-    # Ostatni odczyt makro z wartością rzeczywistą i zaskoczeniem względem prognozy (do 6h wstecz)
+    # Najważniejszy odczyt makro USA z ostatnich 2 godzin (nie po prostu najnowszy).
     latest_macro = None
+    best_macro = None
     for n in news or []:
         ma = n.get("macro_actual")
+        original = n.get("title_original") or ""
+        if not isinstance(ma, dict):
+            ma = news_filter.parse_macro_actual(original) if original else None
         if not isinstance(ma, dict):
             continue
-        t = n.get("_published")
+        t = _item_time(n)
         if t is None:
-            try:
-                t = datetime.fromisoformat(n.get("published_at"))
-            except Exception:
-                continue
-        if t.tzinfo is None:
-            t = t.replace(tzinfo=timezone.utc)
-        age_h = (now - t).total_seconds() / 3600.0
-        if not (-0.25 <= age_h <= 6.0):
             continue
-        if latest_macro is None or t > latest_macro[0]:
+        age_h = (now - t).total_seconds() / 3600.0
+        if not (-0.1 <= age_h <= 2.0):
+            continue
+        priority = macro_priority(n, ma)
+        if priority <= 0:
+            continue
+        forecast = "" if news_filter.missing_value(ma.get("forecast")) else ma.get("forecast")
+        key = (1 if forecast else 0, priority, int(ma.get("impact") or 0), t.timestamp())
+        if best_macro is None or key > best_macro:
+            best_macro = key
+            cleaned = dict(ma)
+            cleaned["forecast"] = forecast
+            if not cleaned.get("label_pl"):
+                cleaned["label_pl"] = news_filter.remove_missing_forecast(n.get("title_pl") or "")
+            title = format_macro(cleaned) if ma.get("actual") not in (None, "") else news_filter.remove_missing_forecast(n.get("title_pl") or ma.get("title_pl") or "")
             latest_macro = (t, {
                 "time_pl": t.astimezone(WARSAW).strftime("%H:%M"),
                 "label_pl": ma.get("label_pl") or n.get("title_pl"),
                 "actual": ma.get("actual"),
-                "forecast": ma.get("forecast"),
+                "forecast": forecast,
                 "previous": ma.get("previous"),
-                "surprise_pl": ma.get("surprise_pl") or "",
-                "title_pl": n.get("title_pl") or ma.get("title_pl") or "",
+                "surprise_pl": (ma.get("surprise_pl") or "") if forecast else "",
+                "title_pl": title,
+                "id": n.get("id"),
             })
     if latest_macro:
         f["latest_macro_actual"] = latest_macro[1]
+        # Nie powtarzaj tego samego odczytu jako wiadomości, jeśli jest inna ważna wiadomość.
+        if f["headlines"] and latest_macro[1].get("id") and f["headlines"][0].get("id") == latest_macro[1]["id"]:
+            for bucket, t, imp, n in pool:
+                if n.get("id") != latest_macro[1]["id"] and (n.get("title_pl") or "").strip() and bucket <= 3:
+                    f["headlines"] = [{"time_pl": t.astimezone(WARSAW).strftime("%H:%M"),
+                                       "title_pl": news_filter.remove_missing_forecast(n["title_pl"].strip()),
+                                       "impact": imp, "direction": n.get("direction"),
+                                       "sentiment": n.get("sentiment_pl"),
+                                       "new_since_prev": bool(prev_at is not None and t > prev_at),
+                                       "id": n.get("id")}]
+                    break
+            else:
+                f["headlines"] = []
 
     ev = None
     macro_60 = []
@@ -344,7 +504,7 @@ def build_facts(market: dict, trend: dict, news: list, now: datetime, *, price_b
                     "minutes": int(round(dt_min)),
                     "forecast": e.get("forecast") or "",
                 }))
-            if -0.25 <= dt_h <= 6:
+            if 0 <= dt_h <= 6:
                 if ev is None or t < ev[0]:
                     ev = (t, e)
     if macro_60:
@@ -393,7 +553,7 @@ def facts_for_prompt(f: dict) -> dict:
     if f.get("macro_next_60m"):
         out["makro_za_60_min"] = [
             e["time_pl"] + " " + str(e["title_pl"]) + " (za " + str(e["minutes"]) + " min"
-            + (", prognoza " + e["forecast"] if e.get("forecast") else "") + ")"
+            + (", prognoza " + str(e["forecast"]) if not news_filter.missing_value(e.get("forecast")) else "") + ")"
             for e in f["macro_next_60m"]
         ]
     if f.get("latest_macro_actual"):
@@ -424,7 +584,11 @@ def build_analysis_prompt(f: dict, prev_text: str | None) -> str:
         "jeśli tendencja_15m to BRAK PRZEWAGI/KONSOLIDACJA albo przewaga_potwierdzona = false; wtedy napisz wprost: „brak wyraźnej przewagi”. "
         "Przy tendencja_15m = SPADKOWY nie pisz o tendencji wzrostowej; przy WZROSTOWY odwrotnie.\n"
         "- Jeśli w danych jest pole makro_za_60_min, ZAWSZE wymień zaplanowane publikacje z godziną. "
-        "Jeśli jest pole ostatni_odczyt_makro, podaj wynik i zaskoczenie względem prognozy.\n"
+        "Jeśli jest pole ostatni_odczyt_makro, podaj wynik i, tylko gdy podano prognozę, zaskoczenie względem prognozy. "
+        "Nie wspominaj o brakującej prognozie.\n"
+        "- Wiadomość w analizie ma być tą z pola najnowsze_wazne_wiadomosci, z jej godziną. "
+        "Nie wracaj do wiadomości z poprzedniej analizy, których nie ma w aktualnych danych. "
+        "Nie przedstawiaj zapasów ropy jako głównej przyczyny ruchu US100.\n"
         "- Bez ogólników typu „kierunek warto potwierdzić na wykresie”, „inwestorzy oceniają sytuację”. Bez rekomendacji kupna/sprzedaży.\n"
         "- Nie powtarzaj poprzedniej analizy; jeśli coś się zmieniło (cena, poziomy, nowa wiadomość), napisz co.\n"
         "- Nie używaj długich myślników.\n"
@@ -494,6 +658,10 @@ def validate_analysis(text: str, f: dict) -> tuple[bool, str]:
     if f.get("macro_next_60m"):
         if not any(e.get("time_pl") and e["time_pl"] in t for e in f["macro_next_60m"]):
             return False, "brak godziny nadchodzącego odczytu makro (za <= 60 min)"
+    if news_filter.remove_missing_forecast(t) != t:
+        return False, "brakująca prognoza w tekście"
+    if re.search(r"cushing|zapas\w* (benzyny|destylat\w*|gazu)|\bsofr\b|efektywn\w* stop\w* fed", t, re.I):
+        return False, "nieistotny odczyt makro"
     if re.search(r"\bXTB\b", t) and not re.search(r"nie\s+XTB", t):
         return False, "wspomina XTB"
     if "\u2014" in t:
@@ -577,7 +745,7 @@ def fallback_concrete(f: dict) -> str:
     hs = f.get("headlines") or []
     lm = f.get("latest_macro_actual")
     if lm:
-        s3 = "Ostatni odczyt makro (" + lm["time_pl"] + "): " + lm["title_pl"]
+        s3 = "Ważny odczyt makro (" + lm["time_pl"] + "): " + news_filter.remove_missing_forecast(lm["title_pl"])
         if hs and hs[0]["title_pl"] != lm["title_pl"]:
             s3 += "; wiadomość (" + hs[0]["time_pl"] + "): „" + hs[0]["title_pl"] + "”"
     elif hs:
@@ -635,7 +803,9 @@ def material_change(prev_analysis: dict | None, f: dict, now: datetime) -> tuple
 
 def facts_sig(f: dict) -> dict:
     return {"price": f.get("price"), "trend": f.get("trend"), "move_now": f.get("move_now"),
-            "price_symbol": f.get("price_symbol"), "headline_ids": f.get("headline_ids_all") or []}
+            "price_symbol": f.get("price_symbol"), "headline_ids": f.get("headline_ids_all") or [],
+            "selected_news": [str(h.get("id") or h.get("title_pl")) for h in f.get("headlines") or []]
+            + [str((f.get("latest_macro_actual") or {}).get("title_pl") or "")]}
 
 
 _TYPOS = {"wzrosł": "wzrósł", "Wzrosł": "Wzrósł", "wzrosła ": "wzrosła ", "spadł ": "spadł "}
