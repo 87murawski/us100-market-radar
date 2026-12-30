@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T11:56:05+01:00",
-  "updated_label": "Historia zaktualizowana: 30.12.2026 11:56 (czas PL)",
+  "updated_at": "2026-12-30T12:03:07+01:00",
+  "updated_label": "Historia zaktualizowana: 30.12.2026 12:03 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2026-12-30T10:56:05+00:00",
   "items": [
@@ -19,6 +19,21 @@
       "source": "Google News Nasdaq / NewsBreak: Local News & Alerts",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNYmR3NmdScVlodkE5UEptUVB5TzcxcWRRZ0JKbkdvRWd3bnZJUjdJcXpYbzYwUFpwRjhaMVFUM2lqMllJXzVlNVpLY1ZVbkg0T3BVTTgwTEF1ZmVCZllvNmxEU3FBR2xmVDlBakVfZk9nVWJtQ0xRUUxCd0liYTF4N0RfV21kRjhpMlRYOXl1NWtXU2FoR0dJcXJXRVBpemtaVnJRWGtpdWxKLXVfMDl4blBYU0NOMWdwVFR6RWpndjVkbUlYQlE?oc=5",
       "ai": "fallback"
+    },
+    {
+      "id": "e4ec46abc121e5a1",
+      "title_pl": "Czas oczekiwania na iPhone'y spada, popyt zbliża się do równowagi",
+      "title_original": "Apple’s iPhone Duo Lead Times Plunge as Gene Munster Says Supply-Demand Nearing 'Equilibrium,' Predicts 2",
+      "summary_pl": "Unormowanie czasu dostaw nowych modeli iPhone'ów sygnalizuje stabilizację popytu na kluczowe produkty Apple.",
+      "category": "RYNEK",
+      "impact": 3,
+      "direction": "SPADKOWY",
+      "sentiment_pl": "NIEKORZYSTNA",
+      "published_at": "2026-12-30T10:44+01:00",
+      "datetime_pl": "30.12.2026 10:44",
+      "source": "Google News Big Tech / Benzinga",
+      "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQeFFxTmZsZmtpVnJtWnlDVFNrNUo4OHNqOGRia213M2xSZ2F1Qmtod3ZwX1lDMkd0V1QzbGNNUFhLNUhvTW4zMUdCQkNXTHFsaUZvUWQ2SjFoa3d3X0FlMktLbk1JTzIzSnJqSnZHTzBTZW50YklaNndscndFWFdBOHkxaEw1c21iWDUwUkVHZG13eW51SXBOWHZFSFVDQ04xWU1mRVF3bVVMam5ZY2pyOHNBUDNVMlktMjRza3oyRFZEc05va3ZselNLTEZGU3l4aHN6bkJrTDAwSEF6clVJWGZJN3FpclFfUnVWNGZWVFZ0TXZwMWh0c3dIMzEyenVYWENTNHB2QUdXVFRXcy1nYnRtS1dIYUlLc1VMZQ?oc=5",
+      "ai": "gemini"
     },
     {
       "id": "86cf7b0ad07b0985",
@@ -114,7 +129,7 @@
       "id": "61b4ce9ad02f825f",
       "title_pl": "Rentowności obligacji rosną przed publikacją protokołu Fed",
       "title_original": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
-      "summary_pl": "Wyższe rentowności i wyceniana podwyżka stóp obniżają wyceny spółek technologicznych.",
+      "summary_pl": "Wyższe rentowności obligacji skarbowych i oczekiwania na ruchy Fed stymulują ostrożność w sektorze tech.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -2180,9 +2195,9 @@
     {
       "date": "2026-12-30",
       "date_pl": "środa, 30.12.2026",
-      "headline_pl": "Spadek akcji technologicznych i chipów AI przed publikacją protokołu Fed oraz przy rosnących rentownościach obligacji",
-      "headline_source": "gemini",
-      "items_sig": "d75f008caee1",
+      "headline_pl": "Eksport rosyjskiej ropy z portów zachodnich ma spadki; S&P 500 Death Cross znajduje się poniżej 7430 godzin przed protokołem Fed",
+      "headline_source": "fallback",
+      "items_sig": "7522eb34b36c",
       "items": [
         {
           "id": "741e11d5a11328d6",
@@ -2198,6 +2213,21 @@
           "source": "Google News Nasdaq / NewsBreak: Local News & Alerts",
           "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNYmR3NmdScVlodkE5UEptUVB5TzcxcWRRZ0JKbkdvRWd3bnZJUjdJcXpYbzYwUFpwRjhaMVFUM2lqMllJXzVlNVpLY1ZVbkg0T3BVTTgwTEF1ZmVCZllvNmxEU3FBR2xmVDlBakVfZk9nVWJtQ0xRUUxCd0liYTF4N0RfV21kRjhpMlRYOXl1NWtXU2FoR0dJcXJXRVBpemtaVnJRWGtpdWxKLXVfMDl4blBYU0NOMWdwVFR6RWpndjVkbUlYQlE?oc=5",
           "ai": "fallback"
+        },
+        {
+          "id": "e4ec46abc121e5a1",
+          "title_pl": "Czas oczekiwania na iPhone'y spada, popyt zbliża się do równowagi",
+          "title_original": "Apple’s iPhone Duo Lead Times Plunge as Gene Munster Says Supply-Demand Nearing 'Equilibrium,' Predicts 2",
+          "summary_pl": "Unormowanie czasu dostaw nowych modeli iPhone'ów sygnalizuje stabilizację popytu na kluczowe produkty Apple.",
+          "category": "RYNEK",
+          "impact": 3,
+          "direction": "SPADKOWY",
+          "sentiment_pl": "NIEKORZYSTNA",
+          "published_at": "2026-12-30T10:44+01:00",
+          "datetime_pl": "30.12.2026 10:44",
+          "source": "Google News Big Tech / Benzinga",
+          "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQeFFxTmZsZmtpVnJtWnlDVFNrNUo4OHNqOGRia213M2xSZ2F1Qmtod3ZwX1lDMkd0V1QzbGNNUFhLNUhvTW4zMUdCQkNXTHFsaUZvUWQ2SjFoa3d3X0FlMktLbk1JTzIzSnJqSnZHTzBTZW50YklaNndscndFWFdBOHkxaEw1c21iWDUwUkVHZG13eW51SXBOWHZFSFVDQ04xWU1mRVF3bVVMam5ZY2pyOHNBUDNVMlktMjRza3oyRFZEc05va3ZselNLTEZGU3l4aHN6bkJrTDAwSEF6clVJWGZJN3FpclFfUnVWNGZWVFZ0TXZwMWh0c3dIMzEyenVYWENTNHB2QUdXVFRXcy1nYnRtS1dIYUlLc1VMZQ?oc=5",
+          "ai": "gemini"
         },
         {
           "id": "86cf7b0ad07b0985",
@@ -2293,7 +2323,7 @@
           "id": "61b4ce9ad02f825f",
           "title_pl": "Rentowności obligacji rosną przed publikacją protokołu Fed",
           "title_original": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
-          "summary_pl": "Wyższe rentowności i wyceniana podwyżka stóp obniżają wyceny spółek technologicznych.",
+          "summary_pl": "Wyższe rentowności obligacji skarbowych i oczekiwania na ruchy Fed stymulują ostrożność w sektorze tech.",
           "category": "MAKRO",
           "impact": 3,
           "direction": "NEUTRALNY",
