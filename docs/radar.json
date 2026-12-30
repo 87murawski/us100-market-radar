@@ -1,21 +1,21 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T07:46:08+01:00",
-  "updated_time_pl": "07:46",
-  "updated_label": "Aktualizacja: 07:46 (czas PL)",
+  "updated_at": "2026-12-30T07:51:08+01:00",
+  "updated_time_pl": "07:51",
+  "updated_label": "Aktualizacja: 07:51 (czas PL)",
   "market": {
     "symbol": "NQ=F",
     "label": "US100 (NQ=F · opóźnienie ok. 10 min · nie XTB)",
-    "price": 28135.75,
-    "price_pl": "28 135,8",
+    "price": 28135.5,
+    "price_pl": "28 135,5",
     "prev_close": 28020.75,
     "change_pct": 0.41,
     "change_pl": "+0,41% · vs poprzednie rozliczenie NQ=F",
     "market_open": true,
     "data_stale": false,
     "status": "OTWARTY",
-    "last_trade_pl": "30.12.2026 07:36",
-    "last_trade_ts": 1798612564,
+    "last_trade_pl": "30.12.2026 07:41",
+    "last_trade_ts": 1798612866,
     "day_high": 28169.5,
     "day_low": 27973.5,
     "data_ok": true,
@@ -28,24 +28,24 @@
     "status": "WZROSTOWY",
     "basis": "Trend: NQ=F (opóźnienie ok. 10 min) · 15m",
     "detail": "EMA20 > EMA50 · RSI 61",
-    "ema5": 28138.74,
-    "ema20": 28099.28,
-    "ema50": 28081.0,
+    "ema5": 28138.66,
+    "ema20": 28099.26,
+    "ema50": 28080.99,
     "rsi14": 60.8,
-    "atr14": 32.72,
-    "ema_gap_atr": 0.559,
-    "ema20_slope_1h": 22.83,
-    "close_15m": 28135.75,
+    "atr14": 32.93,
+    "ema_gap_atr": 0.555,
+    "ema20_slope_1h": 22.81,
+    "close_15m": 28135.5,
     "strength": 75,
     "interval": "15m",
     "source": "NQ=F",
     "move_now": {
-      "status": "KONSOLIDACJA",
+      "status": "SPADKOWY",
       "label": "teraz",
       "basis": "1m · ostatnie 25 min",
-      "bar_ts": 1798612564,
+      "bar_ts": 1798612866,
       "range_high": 28163.25,
-      "range_low": 28132.5
+      "range_low": 28129.5
     }
   },
   "news": [
@@ -303,21 +303,6 @@
       "sentiment_pl": "NIEKORZYSTNA"
     },
     {
-      "id": "209e5f2463448c5e",
-      "source": "Google News Big Tech / 24/7 Wall St.",
-      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQdzZjRjdWMmRJa0ZUcmFhbGJmVllsX29aUDNhdUtSVG01ZGZfZ2h0UGxLX1BOc2pwcVVKWm1nN3ZUOHhvekN4N2NaMU43ekJPUUo5QXVERmRFRnh1eXlkWW95QkhETHVkUGVSZFQzbXhyX05vM0dwMVVrbGNabFZESXhXUDJNZG50WGs1ZWRLVV9jelNpTmVWMXQxTXBLeUNsa2w5OGlyU3NYMkRTallOLUFPX21aZjJucEw5WFhpeXlzQW1oeVROaFc0ekt5d1Y0b0NqNTl3bXk2OGstTWtTYVJscmFMNXlhdHhPYkZBZEJmQ3NRVGFucXItT0xSRHQ1NmtkVHlRRQ?oc=5",
-      "title_original": "SK Hynix Slides 4% Alongside Micron as China's CXMT Comes Off a Pentagon Blacklist, Despite Starting HBM4E Production Ahead of Schedule",
-      "published_at": "2026-12-29T19:48+01:00",
-      "time_pl": "29.12 19:48",
-      "title_pl": "SK Hynix spada o 4% obok Micronu po usunięciu CXMT z czarnej listy",
-      "summary_pl": "Zmiany w polityce amerykańskiego Pentagonu wobec chińskiej konkurencji wywołują przecenę producentów pamięci.",
-      "category": "WAŻNE",
-      "impact": 4,
-      "direction": "SPADKOWY",
-      "ai": "gemini",
-      "sentiment_pl": "NIEKORZYSTNA"
-    },
-    {
       "id": "5f7bee0a0b6a2211",
       "source": "Yahoo Finance MSFT",
       "url": "https://stocktwits.com/news-articles/markets/equity/google-amd-reportedly-gain-ground-on-nvidia-as-huang-faces-washington-fallout/cNdDcoKRafJ?.tsrc=rss",
@@ -364,33 +349,48 @@
       "ai": "fallback",
       "translated_by": "mt",
       "sentiment_pl": "NIEKORZYSTNA"
+    },
+    {
+      "id": "8b689f649508503c",
+      "source": "FinancialJuice",
+      "url": "https://www.financialjuice.com/News/9911348/Finnish-November-GDP-rises-04-year-on-year-Statistics-Finland.aspx?xy=rss",
+      "title_original": "Finnish November GDP rises 0.4% year on year: Statistics Finland",
+      "published_at": "2026-12-30T07:00+01:00",
+      "time_pl": "07:00",
+      "title_pl": "PKB Finlandii w listopadzie wzrasta o 0,4% rok do roku: Statistics Finland",
+      "summary_pl": "Informacja makroekonomiczna (FinancialJuice), która może wpłynąć na nastroje na Nasdaq 100.",
+      "category": "MAKRO",
+      "impact": 3,
+      "direction": "WZROSTOWY",
+      "ai": "fallback",
+      "translated_by": "mt",
+      "sentiment_pl": "KORZYSTNA"
     }
   ],
   "analysis": {
-    "text_pl": "(07:25) NQ=F: 28 143,8 (+0,44% dziś) [opóźnienie ok. 10 min), nie XTB; ostatnio -7 pkt w 30 min, -7 pkt w 60 min; zakres dnia 27 973,5 (01:15) do 28 169,5 (06:30). Najbliższe poziomy: wsparcie 28 120,8 (lokalny szczyt 15m z 02:45), opór 28 157,2 (lokalny szczyt 15m z 17:45). Tendencja 15m jest wzrostowa, przewagę mają kupujący, a strzałka „teraz” pokazuje ruch w bok (RSI 64). Ostatnia ważna wiadomość (06:02): „Spadek wartości akcji firm produkujących chipy AI w związku z cyberatakiem na Google, ograniczeniami eksportowymi między USA a Chinami oraz rosnącymi rentownościami obligacji skarbowych, które wywiera”; dalej liczy się utrzymanie 28 120,8 lub wybicie 28 157,2.",
+    "text_pl": "(07:51) NQ=F: 28 135,5 (+0,41% dziś) [opóźnienie ok. 10 min), nie XTB; ostatnio -11 pkt w 30 min, -6 pkt w 60 min; zakres dnia 27 973,5 (01:15) do 28 169,5 (06:30). Najbliższe poziomy: wsparcie 28 120,8 (lokalny szczyt 15m z 02:45), opór 28 157,2 (lokalny szczyt 15m z 17:45). Tendencja 15m jest wzrostowa, przewagę mają kupujący, a strzałka „teraz” pokazuje ruch w dół (RSI 61). Ostatnia ważna wiadomość (06:02): „Spadek wartości akcji firm produkujących chipy AI w związku z cyberatakiem na Google, ograniczeniami eksportowymi między USA a Chinami oraz rosnącymi rentownościami obligacji skarbowych, które wywiera”; dalej liczy się utrzymanie 28 120,8 lub wybicie 28 157,2.",
     "source": "fallback",
-    "generated_at_pl": "07:25",
-    "generated_at": "2026-12-30T06:25:50+00:00",
+    "generated_at_pl": "07:51",
+    "generated_at": "2026-12-30T06:51:08+00:00",
     "concrete": true,
     "analysis_version": 3,
     "facts_sig": {
-      "price": 28143.75,
+      "price": 28135.5,
       "trend": "WZROSTOWY",
-      "move_now": "KONSOLIDACJA",
+      "move_now": "SPADKOWY",
       "price_symbol": "NQ=F",
       "headline_ids": [
         "10d01aee912c579a",
-        "209e5f2463448c5e",
         "9b6058283ff7a02c",
         "bc681657f4d19588",
         "f8ea91e1410b7fd7"
       ]
     },
-    "refresh_reason": "nowa ważna wiadomość"
+    "refresh_reason": "zmiana strzałki teraz"
   },
   "meta": {
     "ai": "fallback",
-    "ai_note": "gemini-flash-latest: HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do",
+    "ai_note": "gemini-flash-latest: HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do | ponowienie Gemini najwcześniej po 10 min",
     "news_count": 20,
     "feeds": [
       "FinancialJuice: 100",
@@ -409,7 +409,7 @@
       "Google News Nasdaq: 100",
       "Google News Fed: 100",
       "Google News Big Tech: 100",
-      "Google News Geopolitics: BLAD HTTPError",
+      "Google News Geopolitics: 64",
       "Federal Reserve: 20"
     ],
     "push_sent": [],
