@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T14:21:19+01:00",
-  "updated_label": "Historia zaktualizowana: 30.12.2026 14:21 (czas PL)",
+  "updated_at": "2026-12-30T14:31:30+01:00",
+  "updated_label": "Historia zaktualizowana: 30.12.2026 14:31 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2026-12-30T13:01:39+00:00",
   "last_headline_attempt_at": "2026-12-30T13:01:39+00:00",
@@ -425,6 +425,21 @@
       "datetime_pl": "30.12.2026 06:02",
       "source": "Google News Big Tech / Kotak Neo",
       "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOWVlMVnczMEM0eDViNTZiVHJucnBvM3k3WGk2UnFINlNLa2xCR041ZDMzM0EwWkp2VHE2MWpTZzFzcXdsa1RHV3JpTHVoSVNaZVR3Nm80ZGZpbDd5QlZTamwtN1Q5UUF2Tzc5ZXRIeXFRNFloUVdlX1IyQnd1RWlZTXl0blUyM2dsOS1tRHRrQnZNMlZuNWI2cFl3ejc1cmtsT09qZFZCZlFvQTVUSDNMREVZMVpseGxsVXl0WHdFU3pJQVNuSHRtbXZ1MlY2ekpNV0U4V3lsUTRmR1NHNGw1anB1Q2FqbE5nOVNhSFR1T2FOVHpKanpyMA?oc=5",
+      "ai": "fallback"
+    },
+    {
+      "id": "c1ebdd010066ea76",
+      "title_pl": "Wojna w Iranie testuje rynki ropy, podczas gdy Wenezuela zmienia handel światowy",
+      "title_original": "Iran War Tests Oil Markets as Venezuela Reshapes Global Trade",
+      "summary_pl": "Istotna wiadomość rynkowa (Google News Geopolitics / BeritaJejaring.co.id) – warto obserwować reakcję US100.",
+      "category": "RYNEK",
+      "impact": 3,
+      "direction": "NEUTRALNY",
+      "sentiment_pl": "NEUTRALNA",
+      "published_at": "2026-12-30T05:07+01:00",
+      "datetime_pl": "30.12.2026 05:07",
+      "source": "Google News Geopolitics / BeritaJejaring.co.id",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1LazR4U1NXM2hBeTJVV1RQNmk0d1A1WXM2d2RCWDhPUkpuX0lYbEVkR2tLaDduYnp1d0VxQk9fV1RUZVg1eXIzOWRNdmp5RTdZdzNPN0pUNlBLQUphUkhaX3NhejUzalZFd1JYTzNyUQ?oc=5",
       "ai": "fallback"
     },
     {
@@ -2394,7 +2409,7 @@
       "date_pl": "środa, 30.12.2026",
       "headline_pl": "Akcje Lam Research spadają po decyzji ws. chipów z Chin; Micron spada o 4,5% w obliczu przeceny spółek pamięci i magazynów danych",
       "headline_source": "fallback",
-      "items_sig": "ec6a3038229b",
+      "items_sig": "e3d115d4345a",
       "items": [
         {
           "id": "ac60f3349c23f5e5",
@@ -2814,6 +2829,21 @@
           "datetime_pl": "30.12.2026 06:02",
           "source": "Google News Big Tech / Kotak Neo",
           "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOWVlMVnczMEM0eDViNTZiVHJucnBvM3k3WGk2UnFINlNLa2xCR041ZDMzM0EwWkp2VHE2MWpTZzFzcXdsa1RHV3JpTHVoSVNaZVR3Nm80ZGZpbDd5QlZTamwtN1Q5UUF2Tzc5ZXRIeXFRNFloUVdlX1IyQnd1RWlZTXl0blUyM2dsOS1tRHRrQnZNMlZuNWI2cFl3ejc1cmtsT09qZFZCZlFvQTVUSDNMREVZMVpseGxsVXl0WHdFU3pJQVNuSHRtbXZ1MlY2ekpNV0U4V3lsUTRmR1NHNGw1anB1Q2FqbE5nOVNhSFR1T2FOVHpKanpyMA?oc=5",
+          "ai": "fallback"
+        },
+        {
+          "id": "c1ebdd010066ea76",
+          "title_pl": "Wojna w Iranie testuje rynki ropy, podczas gdy Wenezuela zmienia handel światowy",
+          "title_original": "Iran War Tests Oil Markets as Venezuela Reshapes Global Trade",
+          "summary_pl": "Istotna wiadomość rynkowa (Google News Geopolitics / BeritaJejaring.co.id) – warto obserwować reakcję US100.",
+          "category": "RYNEK",
+          "impact": 3,
+          "direction": "NEUTRALNY",
+          "sentiment_pl": "NEUTRALNA",
+          "published_at": "2026-12-30T05:07+01:00",
+          "datetime_pl": "30.12.2026 05:07",
+          "source": "Google News Geopolitics / BeritaJejaring.co.id",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1LazR4U1NXM2hBeTJVV1RQNmk0d1A1WXM2d2RCWDhPUkpuX0lYbEVkR2tLaDduYnp1d0VxQk9fV1RUZVg1eXIzOWRNdmp5RTdZdzNPN0pUNlBLQUphUkhaX3NhejUzalZFd1JYTzNyUQ?oc=5",
           "ai": "fallback"
         },
         {
