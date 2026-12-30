@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T05:16:10+01:00",
-  "updated_label": "Historia zaktualizowana: 30.12.2026 05:16 (czas PL)",
+  "updated_at": "2026-12-30T05:31:43+01:00",
+  "updated_label": "Historia zaktualizowana: 30.12.2026 05:31 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2026-12-30T04:11:07+00:00",
   "items": [
@@ -67,9 +67,9 @@
     },
     {
       "id": "a17937c201cbb228",
-      "title_pl": "Nasdaq prowadzi spadki na Wall Street w obliczu zniżki akcji technologicznych",
+      "title_pl": "Nasdaq liderem spadków na Wall Street w obliczu przeceny akcji technologicznych",
       "title_original": "Nasdaq Leads Wall Street Losses As Tech Shares Slide",
-      "summary_pl": "Słabość sektora technologicznego ciąży w dół całemu indeksowi Nasdaq 100.",
+      "summary_pl": "Wyraźna wyprzedaż liderów technologicznych negatywnie wpływa na cały indeks Nasdaq 100.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -82,9 +82,9 @@
     },
     {
       "id": "7c1b294e949da4d8",
-      "title_pl": "Kontrakty terminowe na akcje w USA bez wyraźnego kierunku po spadkowym zamknięciu Wall Street; inwestorzy czekają na protokół Fed",
+      "title_pl": "Kontrakty terminowe w USA stabilne po spadkach na Wall Street",
       "title_original": "U.S. stock futures muted after Wall St ends lower; Fed mins awaited",
-      "summary_pl": "Oczekiwanie na zapiski z posiedzenia Rezerwy Federalnej ogranicza zmienność przed sesją.",
+      "summary_pl": "Rynek oczekuje na publikację protokołu z posiedzenia Fed, co tonuje zmienność w handlu.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -112,9 +112,9 @@
     },
     {
       "id": "788c27a28f53d87f",
-      "title_pl": "Spadek Nasdaq i S&P 500 przez obawy o AI i rosnące rentowności obligacji",
+      "title_pl": "S&P 500 i Nasdaq spadają przez obawy o AI i rosnące rentowności obligacji",
       "title_original": "S&P 500 and Nasdaq fall on AI worries and rising Treasury yields",
-      "summary_pl": "Rosnące rentowności amerykańskich obligacji skarbowych wywierają presję spadkową na wyceny spółek z sektora AI.",
+      "summary_pl": "Presja na sektor technologiczny wywołana rosnącymi rentownościami obligacji obciąża wyceny spółek z indeksu.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -307,9 +307,9 @@
     },
     {
       "id": "5f7bee0a0b6a2211",
-      "title_pl": "Google i AMD zyskują kosztem Nvidii, podczas gdy Huang mierzy się z problemami w Waszyngtonie",
+      "title_pl": "Google i AMD zyskują kosztem Nvidias, podczas gdy Huang mierzy się z presją w Waszyngtonie",
       "title_original": "Google, AMD Reportedly Gain Ground On Nvidia As Huang Faces Washington Fallout",
-      "summary_pl": "Przerzucanie budżetów AI do konkurencji zmienia układ sił wewnątrz indeksu Nasdaq 100.",
+      "summary_pl": "Przejście klientów na alternatywne chipy zmienia układ sił w segmencie sztucznej inteligencji.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -1970,9 +1970,9 @@
     {
       "date": "2026-12-30",
       "date_pl": "środa, 30.12.2026",
-      "headline_pl": "Sędzia uznaje, że posty Trumpa na Truth Social naruszają Konstytucję",
+      "headline_pl": "Sędzia uznaje, że posty Trumpa na Truth Social naruszają Konstytucję; Kontrakty terminowe w USA stabilne po spadkach na Wall Street",
       "headline_source": "fallback",
-      "items_sig": "4ff58ccb8973",
+      "items_sig": "ae004d90d49e",
       "items": [
         {
           "id": "526d31986af55226",
@@ -2036,9 +2036,9 @@
         },
         {
           "id": "a17937c201cbb228",
-          "title_pl": "Nasdaq prowadzi spadki na Wall Street w obliczu zniżki akcji technologicznych",
+          "title_pl": "Nasdaq liderem spadków na Wall Street w obliczu przeceny akcji technologicznych",
           "title_original": "Nasdaq Leads Wall Street Losses As Tech Shares Slide",
-          "summary_pl": "Słabość sektora technologicznego ciąży w dół całemu indeksowi Nasdaq 100.",
+          "summary_pl": "Wyraźna wyprzedaż liderów technologicznych negatywnie wpływa na cały indeks Nasdaq 100.",
           "category": "RYNEK",
           "impact": 3,
           "direction": "SPADKOWY",
@@ -2051,9 +2051,9 @@
         },
         {
           "id": "7c1b294e949da4d8",
-          "title_pl": "Kontrakty terminowe na akcje w USA bez wyraźnego kierunku po spadkowym zamknięciu Wall Street; inwestorzy czekają na protokół Fed",
+          "title_pl": "Kontrakty terminowe w USA stabilne po spadkach na Wall Street",
           "title_original": "U.S. stock futures muted after Wall St ends lower; Fed mins awaited",
-          "summary_pl": "Oczekiwanie na zapiski z posiedzenia Rezerwy Federalnej ogranicza zmienność przed sesją.",
+          "summary_pl": "Rynek oczekuje na publikację protokołu z posiedzenia Fed, co tonuje zmienność w handlu.",
           "category": "MAKRO",
           "impact": 3,
           "direction": "SPADKOWY",
@@ -2086,13 +2086,13 @@
       "date_pl": "wtorek, 29.12.2026",
       "headline_pl": "Bank Of Montreal (BMO): Obligacje oferują do 62% zwrotu, jeśli S&P 500 wzrośnie do 2032 r",
       "headline_source": "fallback",
-      "items_sig": "7fc25abe8cb6",
+      "items_sig": "1068f9dafe64",
       "items": [
         {
           "id": "788c27a28f53d87f",
-          "title_pl": "Spadek Nasdaq i S&P 500 przez obawy o AI i rosnące rentowności obligacji",
+          "title_pl": "S&P 500 i Nasdaq spadają przez obawy o AI i rosnące rentowności obligacji",
           "title_original": "S&P 500 and Nasdaq fall on AI worries and rising Treasury yields",
-          "summary_pl": "Rosnące rentowności amerykańskich obligacji skarbowych wywierają presję spadkową na wyceny spółek z sektora AI.",
+          "summary_pl": "Presja na sektor technologiczny wywołana rosnącymi rentownościami obligacji obciąża wyceny spółek z indeksu.",
           "category": "RYNEK",
           "impact": 3,
           "direction": "SPADKOWY",
@@ -2285,9 +2285,9 @@
         },
         {
           "id": "5f7bee0a0b6a2211",
-          "title_pl": "Google i AMD zyskują kosztem Nvidii, podczas gdy Huang mierzy się z problemami w Waszyngtonie",
+          "title_pl": "Google i AMD zyskują kosztem Nvidias, podczas gdy Huang mierzy się z presją w Waszyngtonie",
           "title_original": "Google, AMD Reportedly Gain Ground On Nvidia As Huang Faces Washington Fallout",
-          "summary_pl": "Przerzucanie budżetów AI do konkurencji zmienia układ sił wewnątrz indeksu Nasdaq 100.",
+          "summary_pl": "Przejście klientów na alternatywne chipy zmienia układ sił w segmencie sztucznej inteligencji.",
           "category": "RYNEK",
           "impact": 3,
           "direction": "NEUTRALNY",
