@@ -1,12 +1,27 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T13:51:07+01:00",
-  "updated_label": "Historia zaktualizowana: 30.12.2026 13:51 (czas PL)",
+  "updated_at": "2026-12-30T14:01:39+01:00",
+  "updated_label": "Historia zaktualizowana: 30.12.2026 14:01 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-30T12:05:53+00:00",
-  "last_headline_attempt_at": "2026-12-30T12:05:53+00:00",
+  "last_headline_ai_at": "2026-12-30T13:01:39+00:00",
+  "last_headline_attempt_at": "2026-12-30T13:01:39+00:00",
   "last_history_translation_at": null,
   "items": [
+    {
+      "id": "a130270b2a06b360",
+      "title_pl": "Kanadyjskie kontrakty terminowe bez zmian przed protokołami Fed; testuje roczny wzrost TSX o 12%.",
+      "title_original": "Canada futures flat ahead of Fed minutes; tests TSX’s 12% annual rally",
+      "summary_pl": "Informacja makroekonomiczna (Investing.com Stocks), która może wpłynąć na nastroje na Nasdaq 100.",
+      "category": "RYNEK",
+      "impact": 3,
+      "direction": "WZROSTOWY",
+      "sentiment_pl": "KORZYSTNA",
+      "published_at": "2026-12-30T13:54+01:00",
+      "datetime_pl": "30.12.2026 13:54",
+      "source": "Investing.com Stocks",
+      "url": "https://www.investing.com/news/stock-market-news/canada-futures-flat-ahead-of-fed-minutes-tests-tsxs-12-annual-rally-5107307",
+      "ai": "fallback"
+    },
     {
       "id": "7f6e4a8973c34f84",
       "title_pl": "Micron traci 4,5% w obliczu spadków spółek pamięci",
@@ -2347,10 +2362,25 @@
     {
       "date": "2026-12-30",
       "date_pl": "środa, 30.12.2026",
-      "headline_pl": "Akcje Lam Research spadają po decyzji ws. chipów z Chin; Micron traci 4,5% w obliczu spadków spółek pamięci",
-      "headline_source": "fallback",
-      "items_sig": "f83590bcedf8",
+      "headline_pl": "Spadki spółek technologicznych i chipów AI przed publikacją protokołu z posiedzenia Fed",
+      "headline_source": "gemini",
+      "items_sig": "0aeac0b07029",
       "items": [
+        {
+          "id": "a130270b2a06b360",
+          "title_pl": "Kanadyjskie kontrakty terminowe bez zmian przed protokołami Fed; testuje roczny wzrost TSX o 12%.",
+          "title_original": "Canada futures flat ahead of Fed minutes; tests TSX’s 12% annual rally",
+          "summary_pl": "Informacja makroekonomiczna (Investing.com Stocks), która może wpłynąć na nastroje na Nasdaq 100.",
+          "category": "RYNEK",
+          "impact": 3,
+          "direction": "WZROSTOWY",
+          "sentiment_pl": "KORZYSTNA",
+          "published_at": "2026-12-30T13:54+01:00",
+          "datetime_pl": "30.12.2026 13:54",
+          "source": "Investing.com Stocks",
+          "url": "https://www.investing.com/news/stock-market-news/canada-futures-flat-ahead-of-fed-minutes-tests-tsxs-12-annual-rally-5107307",
+          "ai": "fallback"
+        },
         {
           "id": "7f6e4a8973c34f84",
           "title_pl": "Micron traci 4,5% w obliczu spadków spółek pamięci",

@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-30T12:56:10+00:00",
+  "updated_at": "2026-12-30T13:01:39+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -377,7 +377,9 @@
     "1993e16281b0cacb": "2026-12-30T12:46:01+00:00",
     "d1468fda3082120d": "2026-12-30T12:46:01+00:00",
     "7f6e4a8973c34f84": "2026-12-30T12:51:07+00:00",
-    "723aef637781aea1": "2026-12-30T12:51:07+00:00"
+    "723aef637781aea1": "2026-12-30T12:51:07+00:00",
+    "d4e57972bb19b0a6": "2026-12-30T13:01:39+00:00",
+    "a130270b2a06b360": "2026-12-30T13:01:39+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -531,7 +533,8 @@
     "d1468fda3082120d": "2026-12-30T12:46:01+00:00",
     "1993e16281b0cacb": "2026-12-30T12:46:01+00:00",
     "7f6e4a8973c34f84": "2026-12-30T12:51:07+00:00",
-    "723aef637781aea1": "2026-12-30T12:51:07+00:00"
+    "723aef637781aea1": "2026-12-30T12:51:07+00:00",
+    "d4e57972bb19b0a6": "2026-12-30T13:01:39+00:00"
   },
   "translations": {
     "Stock Market Today, Dec. 28: Markets Weigh Cuba Strike and Trump’s Chip Bill Reversal as Final Trading Week Begins": "Giełda dzisiaj, 28 grudnia: Rynki grożą strajkiem Kuby i cofnięciem ustawy o chipach Trumpa wraz z rozpoczęciem ostatniego tygodnia handlowego",
@@ -732,7 +735,9 @@
     "Stocks Drift Toward Year-End as Fed Minutes Loom: Markets Wrap": "Giełdy dryfują w kierunku końca roku w miarę wyłaniania się protokołu Fed: zamknięcie rynków",
     "Stock Futures Rise Ahead of Fed Meeting Minutes": "Kontrakty terminowe na akcje rosną przed protokołami posiedzeń Fed",
     "Wall Street Sees 81% Upside for Micron Despite 17% Slide": "Wall Street widzi 81% wzrost dla Microna pomimo 17% spadku",
-    "Trump's Cuba strikes raise stakes for Rubio in 2028": "Ataki Trumpa na Kubie podnoszą stawkę Rubio w 2028 r"
+    "Trump's Cuba strikes raise stakes for Rubio in 2028": "Ataki Trumpa na Kubie podnoszą stawkę Rubio w 2028 r",
+    "Singapore shares fall; STI down 0.6% as uncertainty follows US strike on Cuba": "Spadają akcje Singapuru; STI spadło o 0,6% w związku z niepewnością po ataku USA na Kubę",
+    "Canada futures flat ahead of Fed minutes; tests TSX’s 12% annual rally": "Kanadyjskie kontrakty terminowe bez zmian przed protokołami Fed; testuje roczny wzrost TSX o 12%."
   },
   "notified_events": [
     {
