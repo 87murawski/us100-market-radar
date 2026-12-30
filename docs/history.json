@@ -1,15 +1,15 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T09:41:06+01:00",
-  "updated_label": "Historia zaktualizowana: 30.12.2026 09:41 (czas PL)",
+  "updated_at": "2026-12-30T09:46:05+01:00",
+  "updated_label": "Historia zaktualizowana: 30.12.2026 09:46 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-30T08:41:06+00:00",
+  "last_headline_ai_at": "2026-12-30T08:46:05+00:00",
   "items": [
     {
       "id": "61b4ce9ad02f825f",
-      "title_pl": "Rentowności obligacji skarbowych rosną przed publikacją protokołu Fed, a inwestorzy rozważają podwyżkę w styczniu",
+      "title_pl": "Rentowności obligacji rosną przed publikacją protokołu Fed, a inwestorzy rozważają podwyżkę w styczniu",
       "title_original": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
-      "summary_pl": "Wyższe rentowności obligacji wywołują presję na wyceny technologicznych spółek wzrostowych w US100.",
+      "summary_pl": "Wyższe rentowności obligacji wywierają presję na wyceny spółek technologicznych o wysokiej kapitalizacji w US100.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -2075,15 +2075,15 @@
     {
       "date": "2026-12-30",
       "date_pl": "środa, 30.12.2026",
-      "headline_pl": "Nasdaq liderem spadków na Wall Street przez obawy o stopy Fed i przecenę akcji technologicznych",
+      "headline_pl": "Nasdaq liderem spadków na Wall Street w obliczu przeceny akcji technologicznych i obaw wokół polityki Fed",
       "headline_source": "gemini",
-      "items_sig": "e13d4959b55b",
+      "items_sig": "ac1a70608576",
       "items": [
         {
           "id": "61b4ce9ad02f825f",
-          "title_pl": "Rentowności obligacji skarbowych rosną przed publikacją protokołu Fed, a inwestorzy rozważają podwyżkę w styczniu",
+          "title_pl": "Rentowności obligacji rosną przed publikacją protokołu Fed, a inwestorzy rozważają podwyżkę w styczniu",
           "title_original": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
-          "summary_pl": "Wyższe rentowności obligacji wywołują presję na wyceny technologicznych spółek wzrostowych w US100.",
+          "summary_pl": "Wyższe rentowności obligacji wywierają presję na wyceny spółek technologicznych o wysokiej kapitalizacji w US100.",
           "category": "MAKRO",
           "impact": 3,
           "direction": "NEUTRALNY",
