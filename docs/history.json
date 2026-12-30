@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T18:32:02+01:00",
-  "updated_label": "Historia zaktualizowana: 30.12.2026 18:32 (czas PL)",
+  "updated_at": "2026-12-30T18:35:58+01:00",
+  "updated_label": "Historia zaktualizowana: 30.12.2026 18:35 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2026-12-30T16:02:15+00:00",
   "last_headline_attempt_at": "2026-12-30T17:01:58+00:00",
@@ -84,7 +84,7 @@
     },
     {
       "id": "f09f32654bf2b6d5",
-      "title_pl": "Kreml: Celem Rosji nie jest krótkotrwały zawieszenie broni, ale kompleksowe rozwiązanie konfliktu.",
+      "title_pl": "Kreml: Celem Rosji nie jest krótkoterminowe zawieszenie broni, ale kompleksowe rozwiązanie konfliktu.",
       "title_original": "Kremlin: Russia's aim is not a short-term ceasefire, but a comprehensive settlement.",
       "summary_pl": "Wiadomość rynkowa (FinancialJuice) dotycząca spółek lub nastrojów na giełdzie USA.",
       "category": "WAŻNE",
@@ -2666,7 +2666,7 @@
       "date_pl": "środa, 30.12.2026",
       "headline_pl": "Akcje Lam Research spadają po decyzji ws. chipów z Chin; Akcje Micron tracą 4,5% w obliczu przeceny spółek pamięci",
       "headline_source": "fallback",
-      "items_sig": "c4ee9d1d73f5",
+      "items_sig": "4ffa0d53181a",
       "items": [
         {
           "id": "30be73650dd18f3b",
@@ -2745,7 +2745,7 @@
         },
         {
           "id": "f09f32654bf2b6d5",
-          "title_pl": "Kreml: Celem Rosji nie jest krótkotrwały zawieszenie broni, ale kompleksowe rozwiązanie konfliktu.",
+          "title_pl": "Kreml: Celem Rosji nie jest krótkoterminowe zawieszenie broni, ale kompleksowe rozwiązanie konfliktu.",
           "title_original": "Kremlin: Russia's aim is not a short-term ceasefire, but a comprehensive settlement.",
           "summary_pl": "Wiadomość rynkowa (FinancialJuice) dotycząca spółek lub nastrojów na giełdzie USA.",
           "category": "WAŻNE",
