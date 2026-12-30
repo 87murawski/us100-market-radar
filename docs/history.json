@@ -1,10 +1,25 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T04:46:02+01:00",
-  "updated_label": "Historia zaktualizowana: 30.12.2026 04:46 (czas PL)",
+  "updated_at": "2026-12-30T05:11:07+01:00",
+  "updated_label": "Historia zaktualizowana: 30.12.2026 05:11 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-30T03:46:02+00:00",
+  "last_headline_ai_at": "2026-12-30T04:11:07+00:00",
   "items": [
+    {
+      "id": "526d31986af55226",
+      "title_pl": "Wzrost kontraktów futures; Pięć akcji w pobliżu punktów zakupu",
+      "title_original": "Futures Rise; Five Stocks Near Buy Points",
+      "summary_pl": "Wiadomość rynkowa (Google News Nasdaq / Investor's Business Daily) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "category": "RYNEK",
+      "impact": 3,
+      "direction": "WZROSTOWY",
+      "sentiment_pl": "KORZYSTNA",
+      "published_at": "2026-12-30T05:02+01:00",
+      "datetime_pl": "30.12.2026 05:02",
+      "source": "Google News Nasdaq / Investor's Business Daily",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdnVGWWdoZ3VDRDY0S2tEU1pqeW56QjNUN1hmQl9USjBDdGN2S19zWnZ0Nkk5YWRzUXQxbEwzRTQ0X3Qtb3p2RUhlNlNYUmpkeHBYdTctRERTdEFiS1pZbFFKcUQ5ZE5pdHR3bi1PN0QzZGt5bDl5Sjl1MHE0U3RTeUJLd185SXVIdFk1SFpXZ282QzFhZnZjM3F0STRHYTh0ZmhseGhaVVdoWGZHTEx5UW5n?oc=5",
+      "ai": "fallback"
+    },
     {
       "id": "6b13d19a2d1dfdfb",
       "title_pl": "Kontrakty rosną po tym, jak S&P 500 testuje wsparcie; spółki blisko punktów kupna",
@@ -1955,10 +1970,25 @@
     {
       "date": "2026-12-30",
       "date_pl": "środa, 30.12.2026",
-      "headline_pl": "Nasdaq liderem spadków na Wall Street w obliczu przeceny spółek technologicznych i oczekiwania na protokół Fed",
+      "headline_pl": "Nasdaq liderem spadków na Wall Street w obliczu przeceny spółek technologicznych przy stonowanych kontraktach",
       "headline_source": "gemini",
-      "items_sig": "05c6dcd5a7d8",
+      "items_sig": "bea37328fe51",
       "items": [
+        {
+          "id": "526d31986af55226",
+          "title_pl": "Wzrost kontraktów futures; Pięć akcji w pobliżu punktów zakupu",
+          "title_original": "Futures Rise; Five Stocks Near Buy Points",
+          "summary_pl": "Wiadomość rynkowa (Google News Nasdaq / Investor's Business Daily) dotycząca spółek lub nastrojów na giełdzie USA.",
+          "category": "RYNEK",
+          "impact": 3,
+          "direction": "WZROSTOWY",
+          "sentiment_pl": "KORZYSTNA",
+          "published_at": "2026-12-30T05:02+01:00",
+          "datetime_pl": "30.12.2026 05:02",
+          "source": "Google News Nasdaq / Investor's Business Daily",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdnVGWWdoZ3VDRDY0S2tEU1pqeW56QjNUN1hmQl9USjBDdGN2S19zWnZ0Nkk5YWRzUXQxbEwzRTQ0X3Qtb3p2RUhlNlNYUmpkeHBYdTctRERTdEFiS1pZbFFKcUQ5ZE5pdHR3bi1PN0QzZGt5bDl5Sjl1MHE0U3RTeUJLd185SXVIdFk1SFpXZ282QzFhZnZjM3F0STRHYTh0ZmhseGhaVVdoWGZHTEx5UW5n?oc=5",
+          "ai": "fallback"
+        },
         {
           "id": "6b13d19a2d1dfdfb",
           "title_pl": "Kontrakty rosną po tym, jak S&P 500 testuje wsparcie; spółki blisko punktów kupna",
