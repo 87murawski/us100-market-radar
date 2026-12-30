@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-30T22:51:09+00:00",
+  "updated_at": "2026-12-30T22:55:55+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -434,7 +434,8 @@
     "c37eae3ce513e80f": "2026-12-30T21:41:05+00:00",
     "3fab9b17c9e4af90": "2026-12-30T22:01:32+00:00",
     "22314c6777f3cb28": "2026-12-30T22:16:11+00:00",
-    "fd03d91648810734": "2026-12-30T22:35:53+00:00"
+    "fd03d91648810734": "2026-12-30T22:35:53+00:00",
+    "57d9c1163f6f51c1": "2026-12-30T22:55:55+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -848,7 +849,8 @@
     "Wall Street ends lower after FOMC minutes land (DJI)": "Wall Street kończy się spadkiem po wygłoszeniu protokołu FOMC (DJI)",
     "Gold and silver extend losses as hawkish Fed minutes sink Wall Street, crude oil tumbles – Kitco PM Report": "Złoto i srebro pogłębiają straty po jastrzębich minutach Fed pogrążają Wall Street i spadają ceny ropy – raport premiera Kitco",
     "Canadian yields drop as hawkish Fed minutes, equity losses spur move to bonds": "Rentowności w Kanadzie spadają po jastrzębich protokołach Fed, straty na akcjach zachęcają do przejścia na obligacje",
-    "Trump Signs Law Banning War and Death Bets on Regulated Markets": "Trump podpisuje ustawę zakazującą zakładów wojennych i śmierci na rynkach regulowanych"
+    "Trump Signs Law Banning War and Death Bets on Regulated Markets": "Trump podpisuje ustawę zakazującą zakładów wojennych i śmierci na rynkach regulowanych",
+    "Yemen's Houthis demand evacuation of commercial tower in Riyadh: military spokesperson says it is a military target": "Hutsi z Jemenu żądają ewakuacji wieżowca komercyjnego w Rijadzie: rzecznik wojskowy twierdzi, że jest to cel wojskowy"
   },
   "notified_events": [
     {
@@ -2138,6 +2140,14 @@
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBoR05udGhHaURIaWd3SGlmN1NmbkRoQW13T25sTHZtTXNXdER2MTc0SDdLa3AxaUhWWHhpZ2FHeDVwdHc3Q0dEZjJnS0RwWGhPQnZsSVpKQUFEMHM?oc=5",
       "published_at": "2026-12-30T23:19+01:00",
       "impact": 1
+    },
+    {
+      "id": "57d9c1163f6f51c1",
+      "title_original": "Yemen's Houthis demand evacuation of commercial tower in Riyadh: military spokesperson says it is a military target",
+      "title_pl": "Hutsi z Jemenu żądają ewakuacji wieżowca komercyjnego w Rijadzie: rzecznik wojskowy twierdzi, że jest to cel wojskowy",
+      "url": "https://www.financialjuice.com/News/9912222/Yemens-Houthis-demand-evacuation-of-commercial-tower-in-Riyadh-military-spokesperson-says-it-is-a-military-target.aspx?xy=rss",
+      "published_at": "2026-12-30T23:53+01:00",
+      "impact": 3
     }
   ],
   "push_retry": {}
