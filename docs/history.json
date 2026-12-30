@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T13:41:08+01:00",
-  "updated_label": "Historia zaktualizowana: 30.12.2026 13:41 (czas PL)",
+  "updated_at": "2026-12-30T13:46:01+01:00",
+  "updated_label": "Historia zaktualizowana: 30.12.2026 13:46 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2026-12-30T12:05:53+00:00",
   "last_headline_attempt_at": "2026-12-30T12:05:53+00:00",
@@ -20,6 +20,51 @@
       "datetime_pl": "30.12.2026 13:34",
       "source": "Yahoo Finance NDX",
       "url": "https://finance.yahoo.com/markets/stocks/articles/stock-futures-rise-ahead-fed-123447240.html?.tsrc=rss",
+      "ai": "fallback"
+    },
+    {
+      "id": "39e51988b7a76885",
+      "title_pl": "Kontrakty terminowe na akcje stabilne, inwestorzy patrzą na protokoły Fed",
+      "title_original": "Stock Futures Steady as Investors Look to Fed Minutes",
+      "summary_pl": "Informacja makroekonomiczna (Google News Nasdaq / WSJ), która może wpłynąć na nastroje na Nasdaq 100.",
+      "category": "MAKRO",
+      "impact": 3,
+      "direction": "NEUTRALNY",
+      "sentiment_pl": "NEUTRALNA",
+      "published_at": "2026-12-30T13:17+01:00",
+      "datetime_pl": "30.12.2026 13:17",
+      "source": "Google News Nasdaq / WSJ",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYldOWjhwemlvWDFUM0VpbEE3MEZIekFJLThZMTMzb2NtY1VwWk1MNHdEaE13NnV1NHpYdUQ3Qm95RE1EZ0VVMjJHN1VZQno1cnFzYjdkWU43YXJLbU9pZUxJajhrQ2RLYzlLcDBRQTNoc1VBOHI0bVl2T0Z2ZWhPSDExNUwzRnpPeWdyczdmcGJyelZ0NzB4QjhvQXo0UQ?oc=5",
+      "ai": "fallback"
+    },
+    {
+      "id": "d1468fda3082120d",
+      "title_pl": "Ataki Trumpa na Kubie podnoszą stawkę Rubio w 2028 r",
+      "title_original": "Trump's Cuba strikes raise stakes for Rubio in 2028",
+      "summary_pl": "Istotna wiadomość rynkowa (CNBC Top News) – warto obserwować reakcję US100.",
+      "category": "WAŻNE",
+      "impact": 4,
+      "direction": "SPADKOWY",
+      "sentiment_pl": "NIEKORZYSTNA",
+      "published_at": "2026-12-30T13:00+01:00",
+      "datetime_pl": "30.12.2026 13:00",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/12/30/trump-cuba-rubio-vance-2028-republican-megadonors.html",
+      "ai": "fallback"
+    },
+    {
+      "id": "1993e16281b0cacb",
+      "title_pl": "Wall Street widzi 81% wzrost dla Microna pomimo 17% spadku",
+      "title_original": "Wall Street Sees 81% Upside for Micron Despite 17% Slide",
+      "summary_pl": "Wiadomość rynkowa (Google News Fed / TradingView) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "category": "WAŻNE",
+      "impact": 4,
+      "direction": "SPADKOWY",
+      "sentiment_pl": "NIEKORZYSTNA",
+      "published_at": "2026-12-30T12:57+01:00",
+      "datetime_pl": "30.12.2026 12:57",
+      "source": "Google News Fed / TradingView",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPazFzd2UxWG5oMjFONl9mX0RwS0FHYTBtbXN2bmZEUkd3R0k5aTNaWk9BUWdvckNLci1IVHMyRVBmX29UVUpUX3hUUmtfTHRHN2V3MVlmdW8tN1ZrOW94VzlZQThJXzZKcC04QlNJZm04WWJxWnRjUHprRHVYMVllSXVYVmtIVzBmaFgxaGx1ZE41dzRrdkwzOG1BMGQ2cE1rWVVHU3A0VDZYVlhTV2ZjZHFKa0s?oc=5",
       "ai": "fallback"
     },
     {
@@ -51,21 +96,6 @@
       "source": "Google News Nasdaq / CNBC",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSDRVTlNhNHBoS190X0M2cGVKa3hkZWNQUks0anVmeERubG5Ca1VqdEtlTm1FTEdRUnl2RlhFR01sZzRfMWcycC1wVXJBSzB6TFJhbGxuUVdxN2otYjJBbG1IZEplRE55Y3RMRDdhMEdVRXFRQ09IVGUyM3g0VndZT3pR0gGHAUFVX3lxTE9DNTZJTHZtUHczcXB4NnN1VWRoTUtWSEtSQng0aEZxVkRZX252eE9xX3Rnd1V5OWFUQmRjVGcwRUdlZFFCWGhkSC1aNFpOMkU5alF0RmVrckZybnBjT29CdTlncmVyS0xrVXJqSEpJSXBkbFR0dmIybzFNUW40MmZVbFdQcGZzRQ?oc=5",
       "ai": "gemini"
-    },
-    {
-      "id": "c629b1204f60edb4",
-      "title_pl": "Kontrakty terminowe na amerykańskie akcje stabilne przed protokołami Fed",
-      "title_original": "US Stock Futures Steady Ahead Of Fed Minutes",
-      "summary_pl": "Informacja makroekonomiczna (Google News Nasdaq / Finimize), która może wpłynąć na nastroje na Nasdaq 100.",
-      "category": "MAKRO",
-      "impact": 3,
-      "direction": "NEUTRALNY",
-      "sentiment_pl": "NEUTRALNA",
-      "published_at": "2026-12-30T12:18+01:00",
-      "datetime_pl": "30.12.2026 12:18",
-      "source": "Google News Nasdaq / Finimize",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBLRjI1dTd0VjQ2cDRnRUhpcTM2aFFQV09Day1YWmFaSDZNZjk3Z1ZJZ3lOLVhLcExqYVJRT1RGVlRGbzBQQ2lRQTQyVzRUQmt4aTJBeGR3NE4ydDF1M1hPeFRnTzZzOTdGRVlSNC1OeE5MWndCb2l1ZW00RGk2UQ?oc=5",
-      "ai": "fallback"
     },
     {
       "id": "0f8ca4d812ed4b9a",
@@ -246,21 +276,6 @@
       "source": "CNBC Top News",
       "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
       "ai": "gemini"
-    },
-    {
-      "id": "bf124c38a672d75e",
-      "title_pl": "Obligacje skarbowe USA spadają, ponieważ atak na Kubę podsyca obawy związane z finansami publicznymi i inflacją",
-      "title_original": "US Treasuries Fall as Attack on Cuba Fuels Fiscal, Inflation Fears",
-      "summary_pl": "Istotna wiadomość rynkowa (Google News Fed / اسلام تايمز) – warto obserwować reakcję US100.",
-      "category": "WAŻNE",
-      "impact": 4,
-      "direction": "SPADKOWY",
-      "sentiment_pl": "NIEKORZYSTNA",
-      "published_at": "2026-12-30T07:55+01:00",
-      "datetime_pl": "30.12.2026 07:55",
-      "source": "Google News Fed / اسلام تايمز",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMDR3bks2YUhhaVBMRlR4SXpidzBEdUtnaGFyV3dOMWd2bXFwSVN1NXNjR1ItdC1nR2dHYi1YSGlTb2VPcDEwcUFiR3hGZk9wQ3lEYWtuMUJSUFc0SXdIUXk1SnRGdXloTkxLcVp0VGtpNlBjY0NadHBYbzRFaWlHUFRmMm5YdjhwWFBVQkl6bS1LNkkxbjlmUnZxWXM4aklYek8wZ2ZxRjNORkxV?oc=5",
-      "ai": "fallback"
     },
     {
       "id": "4a3dbc4f19ea40fa",
@@ -2304,7 +2319,7 @@
       "date_pl": "środa, 30.12.2026",
       "headline_pl": "Eksport rosyjskiej ropy z portów zachodnich ma spadki; S&P 500 Death Cross znajduje się poniżej 7430 godzin przed protokołem Fed",
       "headline_source": "fallback",
-      "items_sig": "fcfe7a05731d",
+      "items_sig": "65c58d179c62",
       "items": [
         {
           "id": "8d092fc63e286bad",
@@ -2319,6 +2334,51 @@
           "datetime_pl": "30.12.2026 13:34",
           "source": "Yahoo Finance NDX",
           "url": "https://finance.yahoo.com/markets/stocks/articles/stock-futures-rise-ahead-fed-123447240.html?.tsrc=rss",
+          "ai": "fallback"
+        },
+        {
+          "id": "39e51988b7a76885",
+          "title_pl": "Kontrakty terminowe na akcje stabilne, inwestorzy patrzą na protokoły Fed",
+          "title_original": "Stock Futures Steady as Investors Look to Fed Minutes",
+          "summary_pl": "Informacja makroekonomiczna (Google News Nasdaq / WSJ), która może wpłynąć na nastroje na Nasdaq 100.",
+          "category": "MAKRO",
+          "impact": 3,
+          "direction": "NEUTRALNY",
+          "sentiment_pl": "NEUTRALNA",
+          "published_at": "2026-12-30T13:17+01:00",
+          "datetime_pl": "30.12.2026 13:17",
+          "source": "Google News Nasdaq / WSJ",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYldOWjhwemlvWDFUM0VpbEE3MEZIekFJLThZMTMzb2NtY1VwWk1MNHdEaE13NnV1NHpYdUQ3Qm95RE1EZ0VVMjJHN1VZQno1cnFzYjdkWU43YXJLbU9pZUxJajhrQ2RLYzlLcDBRQTNoc1VBOHI0bVl2T0Z2ZWhPSDExNUwzRnpPeWdyczdmcGJyelZ0NzB4QjhvQXo0UQ?oc=5",
+          "ai": "fallback"
+        },
+        {
+          "id": "d1468fda3082120d",
+          "title_pl": "Ataki Trumpa na Kubie podnoszą stawkę Rubio w 2028 r",
+          "title_original": "Trump's Cuba strikes raise stakes for Rubio in 2028",
+          "summary_pl": "Istotna wiadomość rynkowa (CNBC Top News) – warto obserwować reakcję US100.",
+          "category": "WAŻNE",
+          "impact": 4,
+          "direction": "SPADKOWY",
+          "sentiment_pl": "NIEKORZYSTNA",
+          "published_at": "2026-12-30T13:00+01:00",
+          "datetime_pl": "30.12.2026 13:00",
+          "source": "CNBC Top News",
+          "url": "https://www.cnbc.com/2026/12/30/trump-cuba-rubio-vance-2028-republican-megadonors.html",
+          "ai": "fallback"
+        },
+        {
+          "id": "1993e16281b0cacb",
+          "title_pl": "Wall Street widzi 81% wzrost dla Microna pomimo 17% spadku",
+          "title_original": "Wall Street Sees 81% Upside for Micron Despite 17% Slide",
+          "summary_pl": "Wiadomość rynkowa (Google News Fed / TradingView) dotycząca spółek lub nastrojów na giełdzie USA.",
+          "category": "WAŻNE",
+          "impact": 4,
+          "direction": "SPADKOWY",
+          "sentiment_pl": "NIEKORZYSTNA",
+          "published_at": "2026-12-30T12:57+01:00",
+          "datetime_pl": "30.12.2026 12:57",
+          "source": "Google News Fed / TradingView",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPazFzd2UxWG5oMjFONl9mX0RwS0FHYTBtbXN2bmZEUkd3R0k5aTNaWk9BUWdvckNLci1IVHMyRVBmX29UVUpUX3hUUmtfTHRHN2V3MVlmdW8tN1ZrOW94VzlZQThJXzZKcC04QlNJZm04WWJxWnRjUHprRHVYMVllSXVYVmtIVzBmaFgxaGx1ZE41dzRrdkwzOG1BMGQ2cE1rWVVHU3A0VDZYVlhTV2ZjZHFKa0s?oc=5",
           "ai": "fallback"
         },
         {
@@ -2350,21 +2410,6 @@
           "source": "Google News Nasdaq / CNBC",
           "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSDRVTlNhNHBoS190X0M2cGVKa3hkZWNQUks0anVmeERubG5Ca1VqdEtlTm1FTEdRUnl2RlhFR01sZzRfMWcycC1wVXJBSzB6TFJhbGxuUVdxN2otYjJBbG1IZEplRE55Y3RMRDdhMEdVRXFRQ09IVGUyM3g0VndZT3pR0gGHAUFVX3lxTE9DNTZJTHZtUHczcXB4NnN1VWRoTUtWSEtSQng0aEZxVkRZX252eE9xX3Rnd1V5OWFUQmRjVGcwRUdlZFFCWGhkSC1aNFpOMkU5alF0RmVrckZybnBjT29CdTlncmVyS0xrVXJqSEpJSXBkbFR0dmIybzFNUW40MmZVbFdQcGZzRQ?oc=5",
           "ai": "gemini"
-        },
-        {
-          "id": "c629b1204f60edb4",
-          "title_pl": "Kontrakty terminowe na amerykańskie akcje stabilne przed protokołami Fed",
-          "title_original": "US Stock Futures Steady Ahead Of Fed Minutes",
-          "summary_pl": "Informacja makroekonomiczna (Google News Nasdaq / Finimize), która może wpłynąć na nastroje na Nasdaq 100.",
-          "category": "MAKRO",
-          "impact": 3,
-          "direction": "NEUTRALNY",
-          "sentiment_pl": "NEUTRALNA",
-          "published_at": "2026-12-30T12:18+01:00",
-          "datetime_pl": "30.12.2026 12:18",
-          "source": "Google News Nasdaq / Finimize",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBLRjI1dTd0VjQ2cDRnRUhpcTM2aFFQV09Day1YWmFaSDZNZjk3Z1ZJZ3lOLVhLcExqYVJRT1RGVlRGbzBQQ2lRQTQyVzRUQmt4aTJBeGR3NE4ydDF1M1hPeFRnTzZzOTdGRVlSNC1OeE5MWndCb2l1ZW00RGk2UQ?oc=5",
-          "ai": "fallback"
         },
         {
           "id": "0f8ca4d812ed4b9a",
@@ -2545,21 +2590,6 @@
           "source": "CNBC Top News",
           "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
           "ai": "gemini"
-        },
-        {
-          "id": "bf124c38a672d75e",
-          "title_pl": "Obligacje skarbowe USA spadają, ponieważ atak na Kubę podsyca obawy związane z finansami publicznymi i inflacją",
-          "title_original": "US Treasuries Fall as Attack on Cuba Fuels Fiscal, Inflation Fears",
-          "summary_pl": "Istotna wiadomość rynkowa (Google News Fed / اسلام تايمز) – warto obserwować reakcję US100.",
-          "category": "WAŻNE",
-          "impact": 4,
-          "direction": "SPADKOWY",
-          "sentiment_pl": "NIEKORZYSTNA",
-          "published_at": "2026-12-30T07:55+01:00",
-          "datetime_pl": "30.12.2026 07:55",
-          "source": "Google News Fed / اسلام تايمز",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMDR3bks2YUhhaVBMRlR4SXpidzBEdUtnaGFyV3dOMWd2bXFwSVN1NXNjR1ItdC1nR2dHYi1YSGlTb2VPcDEwcUFiR3hGZk9wQ3lEYWtuMUJSUFc0SXdIUXk1SnRGdXloTkxLcVp0VGtpNlBjY0NadHBYbzRFaWlHUFRmMm5YdjhwWFBVQkl6bS1LNkkxbjlmUnZxWXM4aklYek8wZ2ZxRjNORkxV?oc=5",
-          "ai": "fallback"
         },
         {
           "id": "4a3dbc4f19ea40fa",

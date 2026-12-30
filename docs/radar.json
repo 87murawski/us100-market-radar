@@ -1,63 +1,63 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T13:41:08+01:00",
-  "updated_time_pl": "13:41",
-  "updated_label": "Aktualizacja: 13:41 (czas PL)",
+  "updated_at": "2026-12-30T13:46:01+01:00",
+  "updated_time_pl": "13:46",
+  "updated_label": "Aktualizacja: 13:46 (czas PL)",
   "market": {
     "symbol": "NQ=F",
     "label": "US100 (NQ=F · opóźnienie ok. 10 min · nie XTB)",
-    "price": 28147.5,
-    "price_pl": "28 147,5",
-    "prev_close": 28184.75,
-    "change_pct": -0.132,
-    "change_pl": "-0,13% · vs poprzednie rozliczenie NQ=F",
+    "price": 28161.75,
+    "price_pl": "28 161,8",
+    "prev_close": 28020.75,
+    "change_pct": 0.503,
+    "change_pl": "+0,50% · vs poprzednie rozliczenie NQ=F",
     "market_open": true,
-    "data_stale": true,
-    "status": "STARE DANE",
-    "last_trade_pl": "30.12.2026 13:04",
-    "last_trade_ts": 1798632297,
-    "day_high": null,
-    "day_low": null,
+    "data_stale": false,
+    "status": "OTWARTY",
+    "last_trade_pl": "30.12.2026 13:35",
+    "last_trade_ts": 1798634156,
+    "day_high": 28173.0,
+    "day_low": 27973.5,
     "data_ok": true,
-    "note": "Cena kontraktu futures NQ=F z Yahoo Finance jest opóźniona o ok. 10 min i może różnić się od XTB. Tendencja i strzałka 'teraz' są liczone na żywo z QQQ. Zmiana vs poprzednie rozliczenie NQ=F: 28 184,75.",
+    "note": "Cena kontraktu futures NQ=F z Yahoo Finance jest opóźniona o ok. 10 min i może różnić się od XTB. Tendencja i strzałka 'teraz' są liczone na żywo z QQQ. Zmiana vs poprzednie rozliczenie NQ=F: 28 020,75.",
     "live_qqq": {
       "symbol": "QQQ",
-      "price": 678.16,
+      "price": 678.69,
       "prev_close": 678.67,
-      "change_pct": -0.075,
-      "time_pl": "13:41",
-      "time_ts": 1798634463,
-      "label": "QQQ na żywo: -0,08% (13:41) · nie XTB",
-      "change_15m_pct": -0.024,
-      "change_15m_label": "15 min: -0,02%"
+      "change_pct": 0.003,
+      "time_pl": "13:45",
+      "time_ts": 1798634743,
+      "label": "QQQ na żywo: +0,00% (13:45) · nie XTB",
+      "change_15m_pct": 0.088,
+      "change_15m_label": "15 min: +0,09%"
     },
     "change_reference": "vs poprzednie rozliczenie NQ=F",
     "delay_minutes": 10
   },
   "trend": {
     "status": "WZROSTOWY",
-    "basis": "Trend na żywo: QQQ 13:41",
-    "detail": "EMA20 > EMA50 · RSI 68 · QQQ -0,08% (przed sesją)",
-    "ema5": 677.95,
-    "ema20": 676.84,
-    "ema50": 676.22,
-    "rsi14": 68.2,
-    "atr14": 0.6,
-    "ema_gap_atr": 1.045,
-    "ema20_slope_1h": 0.62,
-    "close_15m": 678.16,
-    "strength": 94,
+    "basis": "Trend na żywo: QQQ 13:45",
+    "detail": "EMA20 > EMA50 · RSI 72 · QQQ +0,00% (przed sesją)",
+    "ema5": 678.24,
+    "ema20": 676.94,
+    "ema50": 676.26,
+    "rsi14": 71.7,
+    "atr14": 0.63,
+    "ema_gap_atr": 1.079,
+    "ema20_slope_1h": 0.72,
+    "close_15m": 678.69,
+    "strength": 99,
     "interval": "15m",
     "source": "QQQ",
-    "source_time_pl": "13:41",
-    "source_change_pct": -0.075,
+    "source_time_pl": "13:45",
+    "source_change_pct": 0.003,
     "move_now": {
       "status": "KONSOLIDACJA",
       "label": "teraz",
       "basis": "1m · ostatnie 25 min",
-      "bar_ts": 1798634463,
-      "range_high": 678.41,
-      "range_low": 677.99
+      "bar_ts": 1798634743,
+      "range_high": 678.8,
+      "range_low": 678.0
     }
   },
   "news": [
@@ -107,6 +107,22 @@
       "ai": "fallback",
       "translated_by": "mt",
       "sentiment_pl": "KORZYSTNA"
+    },
+    {
+      "id": "1993e16281b0cacb",
+      "source": "Google News Fed / TradingView",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPazFzd2UxWG5oMjFONl9mX0RwS0FHYTBtbXN2bmZEUkd3R0k5aTNaWk9BUWdvckNLci1IVHMyRVBmX29UVUpUX3hUUmtfTHRHN2V3MVlmdW8tN1ZrOW94VzlZQThJXzZKcC04QlNJZm04WWJxWnRjUHprRHVYMVllSXVYVmtIVzBmaFgxaGx1ZE41dzRrdkwzOG1BMGQ2cE1rWVVHU3A0VDZYVlhTV2ZjZHFKa0s?oc=5",
+      "title_original": "Wall Street Sees 81% Upside for Micron Despite 17% Slide",
+      "published_at": "2026-12-30T12:57+01:00",
+      "time_pl": "12:57",
+      "title_pl": "Wall Street widzi 81% wzrost dla Microna pomimo 17% spadku",
+      "summary_pl": "Wiadomość rynkowa (Google News Fed / TradingView) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "category": "WAŻNE",
+      "impact": 4,
+      "direction": "SPADKOWY",
+      "ai": "fallback",
+      "translated_by": "mt",
+      "sentiment_pl": "NIEKORZYSTNA"
     },
     {
       "id": "db1fb2512cfe1568",
@@ -170,6 +186,22 @@
       "sentiment_pl": "KORZYSTNA"
     },
     {
+      "id": "d1468fda3082120d",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/12/30/trump-cuba-rubio-vance-2028-republican-megadonors.html",
+      "title_original": "Trump's Cuba strikes raise stakes for Rubio in 2028",
+      "published_at": "2026-12-30T13:00+01:00",
+      "time_pl": "13:00",
+      "title_pl": "Ataki Trumpa na Kubie podnoszą stawkę Rubio w 2028 r",
+      "summary_pl": "Istotna wiadomość rynkowa (CNBC Top News) – warto obserwować reakcję US100.",
+      "category": "WAŻNE",
+      "impact": 4,
+      "direction": "SPADKOWY",
+      "ai": "fallback",
+      "translated_by": "mt",
+      "sentiment_pl": "NIEKORZYSTNA"
+    },
+    {
       "id": "6b13d19a2d1dfdfb",
       "source": "Google News Nasdaq / Investor's Business Daily",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdnVGWWdoZ3VDRDY0S2tEU1pqeW56QjNUN1hmQl9USjBDdGN2S19zWnZ0Nkk5YWRzUXQxbEwzRTQ0X3Qtb3p2RUhlNlNYUmpkeHBYdTctRERTdEFiS1pZbFFKcUQ5ZE5pdHR3bi1PN0QzZGt5bDl5Sjl1MHE0U3RTeUJLd185SXVIdFk1SFpXZ282QzFhZnZjM3F0STRHYTh0ZmhseGhaVVdoWGZHTEx5UW5n?oc=5",
@@ -198,22 +230,6 @@
       "direction": "WZROSTOWY",
       "ai": "gemini",
       "sentiment_pl": "KORZYSTNA"
-    },
-    {
-      "id": "bf124c38a672d75e",
-      "source": "Google News Fed / اسلام تايمز",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMDR3bks2YUhhaVBMRlR4SXpidzBEdUtnaGFyV3dOMWd2bXFwSVN1NXNjR1ItdC1nR2dHYi1YSGlTb2VPcDEwcUFiR3hGZk9wQ3lEYWtuMUJSUFc0SXdIUXk1SnRGdXloTkxLcVp0VGtpNlBjY0NadHBYbzRFaWlHUFRmMm5YdjhwWFBVQkl6bS1LNkkxbjlmUnZxWXM4aklYek8wZ2ZxRjNORkxV?oc=5",
-      "title_original": "US Treasuries Fall as Attack on Cuba Fuels Fiscal, Inflation Fears",
-      "published_at": "2026-12-30T07:55+01:00",
-      "time_pl": "07:55",
-      "title_pl": "Obligacje skarbowe USA spadają, ponieważ atak na Kubę podsyca obawy związane z finansami publicznymi i inflacją",
-      "summary_pl": "Istotna wiadomość rynkowa (Google News Fed / اسلام تايمز) – warto obserwować reakcję US100.",
-      "category": "WAŻNE",
-      "impact": 4,
-      "direction": "SPADKOWY",
-      "ai": "fallback",
-      "translated_by": "mt",
-      "sentiment_pl": "NIEKORZYSTNA"
     },
     {
       "id": "7febd355e9db07aa",
@@ -277,6 +293,22 @@
       "sentiment_pl": "NEUTRALNA"
     },
     {
+      "id": "39e51988b7a76885",
+      "source": "Google News Nasdaq / WSJ",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYldOWjhwemlvWDFUM0VpbEE3MEZIekFJLThZMTMzb2NtY1VwWk1MNHdEaE13NnV1NHpYdUQ3Qm95RE1EZ0VVMjJHN1VZQno1cnFzYjdkWU43YXJLbU9pZUxJajhrQ2RLYzlLcDBRQTNoc1VBOHI0bVl2T0Z2ZWhPSDExNUwzRnpPeWdyczdmcGJyelZ0NzB4QjhvQXo0UQ?oc=5",
+      "title_original": "Stock Futures Steady as Investors Look to Fed Minutes",
+      "published_at": "2026-12-30T13:17+01:00",
+      "time_pl": "13:17",
+      "title_pl": "Kontrakty terminowe na akcje stabilne, inwestorzy patrzą na protokoły Fed",
+      "summary_pl": "Informacja makroekonomiczna (Google News Nasdaq / WSJ), która może wpłynąć na nastroje na Nasdaq 100.",
+      "category": "MAKRO",
+      "impact": 3,
+      "direction": "NEUTRALNY",
+      "ai": "fallback",
+      "translated_by": "mt",
+      "sentiment_pl": "NEUTRALNA"
+    },
+    {
       "id": "61b4ce9ad02f825f",
       "source": "CNBC Top News",
       "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
@@ -289,22 +321,6 @@
       "impact": 3,
       "direction": "NEUTRALNY",
       "ai": "gemini",
-      "sentiment_pl": "NEUTRALNA"
-    },
-    {
-      "id": "c629b1204f60edb4",
-      "source": "Google News Nasdaq / Finimize",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBLRjI1dTd0VjQ2cDRnRUhpcTM2aFFQV09Day1YWmFaSDZNZjk3Z1ZJZ3lOLVhLcExqYVJRT1RGVlRGbzBQQ2lRQTQyVzRUQmt4aTJBeGR3NE4ydDF1M1hPeFRnTzZzOTdGRVlSNC1OeE5MWndCb2l1ZW00RGk2UQ?oc=5",
-      "title_original": "US Stock Futures Steady Ahead Of Fed Minutes",
-      "published_at": "2026-12-30T12:18+01:00",
-      "time_pl": "12:18",
-      "title_pl": "Kontrakty terminowe na amerykańskie akcje stabilne przed protokołami Fed",
-      "summary_pl": "Informacja makroekonomiczna (Google News Nasdaq / Finimize), która może wpłynąć na nastroje na Nasdaq 100.",
-      "category": "MAKRO",
-      "impact": 3,
-      "direction": "NEUTRALNY",
-      "ai": "fallback",
-      "translated_by": "mt",
       "sentiment_pl": "NEUTRALNA"
     },
     {
@@ -353,44 +369,29 @@
       "direction": "SPADKOWY",
       "ai": "gemini",
       "sentiment_pl": "NIEKORZYSTNA"
-    },
-    {
-      "id": "741e11d5a11328d6",
-      "source": "Google News Nasdaq / NewsBreak: Local News & Alerts",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNYmR3NmdScVlodkE5UEptUVB5TzcxcWRRZ0JKbkdvRWd3bnZJUjdJcXpYbzYwUFpwRjhaMVFUM2lqMllJXzVlNVpLY1ZVbkg0T3BVTTgwTEF1ZmVCZllvNmxEU3FBR2xmVDlBakVfZk9nVWJtQ0xRUUxCd0liYTF4N0RfV21kRjhpMlRYOXl1NWtXU2FoR0dJcXJXRVBpemtaVnJRWGtpdWxKLXVfMDl4blBYU0NOMWdwVFR6RWpndjVkbUlYQlE?oc=5",
-      "title_original": "S&P 500 Death Cross Lands Under 7,430 Hours Before the Fed Minutes",
-      "published_at": "2026-12-30T10:49+01:00",
-      "time_pl": "10:49",
-      "title_pl": "S&P 500 Death Cross znajduje się poniżej 7430 godzin przed protokołem Fed",
-      "summary_pl": "Informacja makroekonomiczna (Google News Nasdaq / NewsBreak: Local News & Alerts), która może wpłynąć na nastroje na Nasdaq 100.",
-      "category": "MAKRO",
-      "impact": 3,
-      "direction": "NEUTRALNY",
-      "ai": "fallback",
-      "translated_by": "mt",
-      "sentiment_pl": "NEUTRALNA"
     }
   ],
   "analysis": {
-    "text_pl": "(13:35) NQ=F: 28 164,0 (+0,51% dziś) (opóźnienie ok. 10 min), nie XTB; ostatnio +8 pkt w 30 min, +47 pkt w 60 min; zakres dnia 27 973,5 (01:15) do 28 169,5 (06:30). Najbliższe poziomy: wsparcie 28 156,1 (lokalny szczyt 15m z 17:45), opór 28 174,4 (lokalny szczyt 15m z 13:15). Tendencja 15m jest wzrostowa, przewagę mają kupujący, a strzałka „teraz” pokazuje ruch w bok (RSI 68). Ostatnia ważna wiadomość (10:40): „Eksport rosyjskiej ropy z portów zachodnich ma spadki”; dalej liczy się utrzymanie 28 156,1 lub wybicie 28 174,4.",
+    "text_pl": "(13:46) NQ=F: 28 161,8 (+0,50% dziś) (opóźnienie ok. 10 min), nie XTB; ostatnio +34 pkt w 30 min, +69 pkt w 60 min; zakres dnia 27 973,5 (01:15) do 28 173,0 (13:15). Najbliższe poziomy: wsparcie 28 131,9 (lokalny szczyt 15m z 17:45), opór 28 173,0 (szczyt dnia z 13:15 / lokalny szczyt 15m z 16:30). Tendencja 15m jest wzrostowa, przewagę mają kupujący, a strzałka „teraz” pokazuje ruch w bok (RSI 72). Ostatnia ważna wiadomość (13:00): „Ataki Trumpa na Kubie podnoszą stawkę Rubio w 2028 r”; dalej liczy się utrzymanie 28 131,9 lub wybicie 28 173,0.",
     "source": "fallback",
-    "generated_at_pl": "13:35",
-    "generated_at": "2026-12-30T12:35:54+00:00",
+    "generated_at_pl": "13:46",
+    "generated_at": "2026-12-30T12:46:01+00:00",
     "concrete": true,
     "analysis_version": 3,
     "facts_sig": {
-      "price": 28164.0,
+      "price": 28161.75,
       "trend": "WZROSTOWY",
       "move_now": "KONSOLIDACJA",
       "price_symbol": "NQ=F",
       "headline_ids": [
+        "1993e16281b0cacb",
         "86cf7b0ad07b0985",
         "8ce0e994e56fa8b8",
         "9b6058283ff7a02c",
-        "bf124c38a672d75e"
+        "d1468fda3082120d"
       ]
     },
-    "refresh_reason": "zmiana strzałki teraz"
+    "refresh_reason": "nowa ważna wiadomość"
   },
   "meta": {
     "ai": "gemini",
@@ -412,11 +413,13 @@
       "Yahoo Finance MSFT: 19",
       "Google News Nasdaq: 100",
       "Google News Fed: 100",
-      "Google News Big Tech: 100",
+      "Google News Big Tech: BLAD HTTPError",
       "Google News Geopolitics: BLAD HTTPError",
       "Federal Reserve: 20"
     ],
-    "push_sent": [],
+    "push_sent": [
+      "Wall Street widzi 81% wzrost dla Microna pomimo 17% spadku"
+    ],
     "generator": "us100-market-radar backend",
     "ai_state": {
       "last_attempt_at": "2026-12-30T12:25:56+00:00",
