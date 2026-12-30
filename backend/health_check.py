@@ -522,6 +522,95 @@ def update_alerts(previous: dict, issues: list, now: datetime, sender=None) -> t
     return state, delivered
 
 
+def change_reference_issues(u, market, live_info, now, fixes):
+    """Porównuje zmianę procentową z instrumentem i punktem odniesienia podanym w opisie."""
+    problems = []
+    price = finite(market.get("price"))
+    change = finite(market.get("change_pct"))
+    if not price or change is None:
+        return problems
+    symbol = market.get("symbol") or "NQ=F"
+    ref = str(market.get("change_reference") or "")
+    source = market.get("change_from")
+    shown = str(market.get("change_pl") or "")
+
+    def differs(actual, expected):
+        return abs(actual - expected) > 0.03
+
+    def calc(a, b):
+        a, b = finite(a), finite(b)
+        if a and b and a > 0 and b > 0:
+            return (a / b - 1.0) * 100.0
+        return None
+
+    corrected = None
+    if source == "QQQ" and ref != u.QQQ_CHANGE_REF:
+        corrected = u.QQQ_CHANGE_REF
+    elif symbol == "NQ=F" and "^NDX" in ref:
+        # Stare zapisy: zmiana NQ=F względem kontraktu z chwili zamknięcia sesji kasowej.
+        corrected = "vs zapisany punkt odniesienia NQ=F"
+    elif symbol == "^NDX" and ("NQ=F" in ref or "QQQ" in ref):
+        corrected = "vs zapisany punkt odniesienia ^NDX"
+
+    if corrected:
+        market["change_reference"] = corrected
+        market["change_pl"] = f"{u.pl_pct(change)} · {corrected}"
+        fixes.append(f"poprawiono opis punktu odniesienia zmiany: {ref or 'brak'} -> {corrected}")
+        note = str(market.get("note") or "")
+        if ref and ("Zmiana " + ref + ":") in note:
+            market["note"] = note.replace("Zmiana " + ref + ":", "Poziom odniesienia przeliczony dla wyświetlanej ceny:")
+        ref = corrected
+        shown = market["change_pl"]
+
+    if ref and shown and ref not in shown:
+        problems.append("wyświetlany opis zmiany nie odpowiada zapisanemu punktowi odniesienia")
+
+    basis = market.get("change_basis") if isinstance(market.get("change_basis"), dict) else {}
+    expected_symbol = None
+    if "QQQ" in ref:
+        expected_symbol = "QQQ"
+    elif "^NDX" in ref:
+        expected_symbol = "^NDX"
+    elif "NQ=F" in ref:
+        expected_symbol = "NQ=F"
+
+    if basis and expected_symbol and basis.get("symbol") != expected_symbol:
+        problems.append("źródło obliczenia zmiany jest inne niż w jej opisie")
+
+    actual = None
+    if expected_symbol == "QQQ":
+        q = live_info.get("qqq") if isinstance(live_info.get("qqq"), dict) else None
+        if q:
+            qp, _, _ = u.qqq_extended_quote(q)
+            actual = calc(qp, q.get("prev_close"))
+        if actual is None and basis.get("symbol") == "QQQ":
+            actual = calc(basis.get("price"), basis.get("reference"))
+        if actual is None:
+            lq = market.get("live_qqq") if isinstance(market.get("live_qqq"), dict) else {}
+            actual = calc(lq.get("price"), lq.get("prev_close"))
+    elif expected_symbol == "^NDX":
+        n = live_info.get("ndx") if isinstance(live_info.get("ndx"), dict) else None
+        if n:
+            actual = calc(price, n.get("prev_close"))
+        elif basis.get("symbol") == "^NDX":
+            actual = calc(price, basis.get("reference"))
+    elif expected_symbol == "NQ=F":
+        if basis.get("symbol") == "NQ=F":
+            actual = calc(price, basis.get("reference"))
+        else:
+            actual = calc(price, market.get("prev_close"))
+
+    if actual is not None and differs(change, actual):
+        problems.append(
+            f"zmiana {u.pl_pct(change)} nie odpowiada punktowi odniesienia {expected_symbol} "
+            f"({u.pl_pct(actual)})")
+
+    published = calc(price, market.get("prev_close"))
+    if published is not None and differs(change, published):
+        problems.append("zmiana procentowa nie zgadza się z ceną i zapisanym punktem odniesienia")
+    return list(dict.fromkeys(problems))
+
+
 def run(u, radar: dict, prev: dict, now: datetime, *, facts=None, calendar=None, live_info=None,
         network: bool = False, dry: bool = True, ntfy_failures: int = 0) -> tuple[dict, dict | None]:
     now = now.astimezone(timezone.utc)
@@ -568,6 +657,10 @@ def run(u, radar: dict, prev: dict, now: datetime, *, facts=None, calendar=None,
         if displayed is None or abs(displayed - price) > 0.055:
             market["price_pl"] = u.pl_number(price, 1)
             fixes.append("poprawiono zapis ceny")
+        reference_problems = change_reference_issues(u, market, live_info, now, fixes)
+        if reference_problems:
+            add("change_reference", "warning",
+                "Niezgodność dziennej zmiany: " + "; ".join(reference_problems) + ".")
         if prev_close and prev_close > 0:
             calculated = (price / prev_close - 1) * 100
             if change is None or abs(calculated - change) > 0.03:

@@ -305,6 +305,7 @@ def build_facts(market: dict, trend: dict, news: list, now: datetime, *, price_b
         "price_symbol": psym,
         "change_pct": round(float(market.get("change_pct") or 0.0), 2),
         "change_reference": market.get("change_reference") or "",
+        "change_from": market.get("change_from"),
         "prev_close": round(float(market["prev_close"]), 2) if market.get("prev_close") else None,
         "trend": trend.get("status"),
         "trend_source": tsrc,
@@ -885,7 +886,8 @@ def _edge_sentence(f: dict) -> str:
 def fallback_concrete(f: dict) -> str:
     src = f["price_source"]
     name = src.split(" (")[0]
-    s1 = name + ": " + pl_number(f["price"], 1) + " (" + pl_pct(f["change_pct"]) + " dziś)"
+    day_change = pl_pct(f["change_pct"]) + (" wg QQQ" if f.get("change_from") == "QQQ" else " dziś")
+    s1 = name + ": " + pl_number(f["price"], 1) + " (" + day_change + ")"
     if " (" in src:
         s1 += ", " + src.split(" (", 1)[1].rstrip(")")
     s1 += ", nie XTB"

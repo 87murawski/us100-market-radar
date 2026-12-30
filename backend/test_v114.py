@@ -132,7 +132,7 @@ class DayChangeReferenceV114Test(unittest.TestCase):
         self.assertEqual("NQ=F", m["symbol"])
         self.assertIn("opóźnienie", m["label"])
         self.assertIn("nie XTB", m["label"])
-        self.assertEqual("vs zamknięcie ^NDX", m["change_reference"])
+        self.assertEqual("zmiana QQQ vs zamknięcie QQQ", m["change_reference"])
         self.assertAlmostEqual(-0.091, m["change_pct"], places=2)
 
 

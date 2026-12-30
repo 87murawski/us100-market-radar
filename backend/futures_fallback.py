@@ -365,7 +365,7 @@ def apply(u, market, now, out, ndx, qqq):
             market["prev_close"] = float(chosen["prev_close"])
             market["change_pct"] = (price / float(chosen["prev_close"]) - 1.0) * 100.0
             market["change_reference"] = u.NQ_CHANGE_REF
-        elif market.get("change_reference") != u.NDX_CHANGE_REF or not market.get("prev_close"):
+        elif market.get("change_reference") != u.NQ_SESSION_CHANGE_REF or not market.get("prev_close"):
             cash = u.nq_cash_close_ref(market.get("m15"), now)
             if cash:
                 market["prev_close"] = float(cash)
@@ -429,7 +429,7 @@ def initial_fallback(u, now):
                 ref = u.NQ_CHANGE_REF
                 if not prev:
                     prev = u.nq_cash_close_ref(f, now)
-                    ref = u.NDX_CHANGE_REF
+                    ref = u.NQ_SESSION_CHANGE_REF
                 if not prev:
                     prev = float(f["Close"].iloc[0])
                     ref = "vs wcześniejsze notowanie NQ=F"

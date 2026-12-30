@@ -171,6 +171,8 @@ NQ_DELAYED_LABEL = "US100 (NQ=F · opóźnienie ok. 10 min · nie XTB)"
 NQ_CLOSED_LABEL = "US100 (NQ=F · ostatnie notowanie · nie XTB)"
 NQ_CHANGE_REF = "vs poprzednie rozliczenie NQ=F"
 NDX_CHANGE_REF = "vs zamknięcie ^NDX"
+QQQ_CHANGE_REF = "zmiana QQQ vs zamknięcie QQQ"
+NQ_SESSION_CHANGE_REF = "vs NQ=F na zamknięciu sesji USA"
 NQ_STALE_MIN = 25.0  # Yahoo opóźnia NQ=F o ok. 10 min
 
 
@@ -393,7 +395,7 @@ def _fetch_market_chart_fallback() -> dict:
     ref = NQ_CHANGE_REF
     if not prev:
         prev = nq_cash_close_ref(frame, now)
-        ref = NDX_CHANGE_REF
+        ref = NQ_SESSION_CHANGE_REF
     if not prev:
         raise RuntimeError("Brak poziomu odniesienia dla zapasowej ceny NQ=F")
     return {
@@ -2851,6 +2853,8 @@ def apply_realtime_sources(market: dict, now: datetime) -> dict:
         market["day_low"] = ndx.get("day_low")
         market["data_stale"] = False
         market["change_reference"] = NDX_CHANGE_REF
+        market.pop("change_from", None)
+        market.pop("change_basis", None)
         market["price_provider"] = "Yahoo Finance"
         if out.get("primary_futures_problem"):
             market["futures_feed"] = {
@@ -2878,24 +2882,38 @@ def apply_realtime_sources(market: dict, now: datetime) -> dict:
         market.pop("session_closed", None)
         market["market_open"] = schedule_open(now)
         market["data_stale"] = futures_price_stale(now, market["last_trade_time"])
-        # wersja 1.14: dzienna zmiana % zawsze względem poprzedniego zamknięcia kasowego ^NDX
+        market.pop("change_from", None)
+        market.pop("change_basis", None)
         qqq_live = qqq_live_change(qqq, now)
         if qqq_live is not None and qqq_live.get("change_pct") is not None:
             market["change_pct"] = float(qqq_live["change_pct"])
-            market["change_reference"] = NDX_CHANGE_REF
+            market["change_reference"] = QQQ_CHANGE_REF
             # Zmiana pochodzi z QQQ: równoważny poziom odniesienia w skali NQ=F.
             factor = 1.0 + float(qqq_live["change_pct"]) / 100.0
             if factor > 0 and market.get("price"):
                 market["prev_close"] = float(market["price"]) / factor
             market["change_from"] = "QQQ"
+            market["change_basis"] = {
+                "symbol": "QQQ",
+                "price": round(float(qqq_live["price"]), 4),
+                "reference": round(float(qqq_live["prev_close"]), 4),
+            }
         else:
             cash_ref = nq_cash_close_ref(market.get("m15"), now)
             if cash_ref and cash_ref > 0:
                 market["prev_close"] = float(cash_ref)
                 market["change_pct"] = (float(market["price"]) - float(cash_ref)) / float(cash_ref) * 100.0
-                market["change_reference"] = NDX_CHANGE_REF
+                market["change_reference"] = NQ_SESSION_CHANGE_REF
             else:
-                market["change_reference"] = NDX_CHANGE_REF
+                original = str(market.get("change_reference") or "")
+                if not original or "NDX" in original or "QQQ" in original:
+                    market["change_reference"] = "vs wcześniejsze notowanie NQ=F"
+        if not market.get("change_basis") and market.get("prev_close") and market.get("price"):
+            market["change_basis"] = {
+                "symbol": "NQ=F",
+                "price": round(float(market["price"]), 4),
+                "reference": round(float(market["prev_close"]), 4),
+            }
         provider = market.get("price_provider") or "Yahoo Finance"
         if market["market_open"]:
             _, desc = futures_fallback_age(market, now)
@@ -2914,7 +2932,11 @@ def apply_realtime_sources(market: dict, now: datetime) -> dict:
             out["move_bars"] = None
             note += " Tendencja i strzałka 'teraz' są liczone z NQ=F."
         ref = market.get("change_reference")
-        if ref and market.get("prev_close"):
+        if market.get("change_from") == "QQQ" and market.get("change_basis"):
+            b = market["change_basis"]
+            note += (" Podana zmiana procentowa dotyczy QQQ względem jego poprzedniego zamknięcia ("
+                     + pl_number(float(b["reference"]), 2) + "), a nie NQ=F.")
+        elif ref and market.get("prev_close"):
             note += f" Zmiana {ref}: {pl_number(float(market['prev_close']), 2)}."
         market["note"] = note
     return out
@@ -3385,6 +3407,9 @@ def main() -> int:
         }
         if pm.get("change_reference"):
             market["change_reference"] = pm["change_reference"]
+        for key in ("change_from", "change_basis"):
+            if pm.get(key):
+                market[key] = pm[key]
         old_symbol = pm.get("symbol") or "NQ=F"
         market["symbol"] = old_symbol
         market["label"] = f"US100 ({old_symbol} · ostatnie dostępne notowanie · nie XTB)"
@@ -4159,6 +4184,8 @@ def main() -> int:
     radar["news"] = [{k: v for k, v in n.items() if not k.startswith("_")} for n in news_out]
     if market.get("change_from"):
         radar["market"]["change_from"] = market["change_from"]
+    if market.get("change_basis"):
+        radar["market"]["change_basis"] = dict(market["change_basis"])
     if market.get("futures_feed"):
         radar["market"]["futures_feed"] = market["futures_feed"]
     if market.get("index_close_fallback"):
