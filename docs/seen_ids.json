@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-30T18:11:03+00:00",
+  "updated_at": "2026-12-30T18:16:09+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -408,7 +408,9 @@
     "92523ab9abe548bf": "2026-12-30T17:50:19+00:00",
     "27ab1ab84ce0a951": "2026-12-30T18:01:40+00:00",
     "848b791706fccaa9": "2026-12-30T18:05:55+00:00",
-    "35c51af2bbea7460": "2026-12-30T18:11:03+00:00"
+    "35c51af2bbea7460": "2026-12-30T18:11:03+00:00",
+    "c1e319a9bcabd092": "2026-12-30T18:16:09+00:00",
+    "8995b7c2fdeb1d80": "2026-12-30T18:16:09+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -798,7 +800,9 @@
     "Kremlin: Russia's aim is not a short-term ceasefire, but a comprehensive settlement.": "Kreml: Celem Rosji nie jest krótkoterminowe zawieszenie broni, ale kompleksowe rozwiązanie konfliktu.",
     "AI Stocks Rally at US Market Open; Cybersecurity Names Lead Gains as CrowdStrike Jumps 3.67%": "Rally akcji związanych ze sztuczną inteligencją na otwarciu rynku amerykańskiego; spółki z branży cyberbezpieczeństwa na czele wzrostów, a akcje CrowdStrike drożeją o 3,67%",
     "EIA: US distillate stocks hit 10-mth high, PADD3 nears pre-war levels": "EIA: Zapasy olejów opałowych w USA osiągnęły najwyższy poziom od 10 miesięcy, PADD3 zbliża się do poziomów sprzed wojny",
-    "CrowdStrike, Cyber Stocks Rally as Hacks Spread, Nvidia Slips: Stock Market Today": "CrowdStrike, wzrost cen akcji cybernetycznych w miarę rozprzestrzeniania się hacków, wpadki Nvidii: dzisiejsza giełda"
+    "CrowdStrike, Cyber Stocks Rally as Hacks Spread, Nvidia Slips: Stock Market Today": "CrowdStrike, wzrost cen akcji cybernetycznych w miarę rozprzestrzeniania się hacków, wpadki Nvidii: dzisiejsza giełda",
+    "Wall Street falls, putting Santa rally under threat; eyes on upcoming Fed minutes": "Upadek Wall Street, co zagraża wiecowi Świętego Mikołaja; z uwagą przyglądać się nadchodzącym protokołom Fed",
+    "Paul Krugman Says Markets See Trump as an 'Impotent Clown' Over His Federal Reserve Attacks": "Paul Krugman mówi, że rynki postrzegają Trumpa jako „bezsilnego klauna” w związku z jego atakami na Rezerwę Federalną"
   },
   "notified_events": [
     {
@@ -1912,9 +1916,25 @@
     {
       "id": "35c51af2bbea7460",
       "title_original": "CrowdStrike, Cyber Stocks Rally as Hacks Spread, Nvidia Slips: Stock Market Today",
-      "title_pl": "CrowdStrike, wzrost cen akcji cybernetycznych w miarę rozprzestrzeniania się hacków, wpadki Nvidii: dzisiejsza giełda",
+      "title_pl": "CrowdStrike i firmy z branży cyberbezpieczeństwa zyskują wraz z nasileniem ataków hakerskich, Nvidia traci: dzisiejsza giełda",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcVh3T1diTFVXcWhUMXYxb0hTTHlvblhna0puV3hXczdYdmNOQkRTejAwcGJ0R05VWHFfR0dYMERYRlBubE1BeTludkhCQlBKajRoajA4eno1bTJ5WjBoT2NDem5tU1NwMHZNbW5qSEZmNDdOaWFtV01xdGJNUU1vTTdxclRVSzJjdVU1VHJLb1I1WDNmMWRTYnlUN2FxOFlZMTQ4cWgtZ3Zha293eWI2ODdsbw?oc=5",
       "published_at": "2026-12-30T18:54+01:00",
+      "impact": 3
+    },
+    {
+      "id": "c1e319a9bcabd092",
+      "title_original": "Wall Street falls, putting Santa rally under threat; eyes on upcoming Fed minutes",
+      "title_pl": "Upadek Wall Street, co zagraża wiecowi Świętego Mikołaja; z uwagą przyglądać się nadchodzącym protokołom Fed",
+      "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-muted-after-wall-st-ends-lower-fed-mins-awaited-5106941",
+      "published_at": "2026-12-30T19:01+01:00",
+      "impact": 3
+    },
+    {
+      "id": "8995b7c2fdeb1d80",
+      "title_original": "Paul Krugman Says Markets See Trump as an 'Impotent Clown' Over His Federal Reserve Attacks",
+      "title_pl": "Paul Krugman mówi, że rynki postrzegają Trumpa jako „bezsilnego klauna” w związku z jego atakami na Rezerwę Federalną",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPX2JSeGw4aGFpdW01Q0hfMUpWUUJjTWpteGYtVndnbjVfamdZbU8zY1d6YVJsSFZaTXg4NVdrY2pYVHV3RDVnVGk3ZTRGUDBKLWJSUzFRQ2UwV21fUUdzN1BIYUxwMHh3d0lkVEtVdVZHNFJNQTlja1pKZzQteUpQcGFHYw?oc=5",
+      "published_at": "2026-12-30T16:36+01:00",
       "impact": 3
     }
   ]
