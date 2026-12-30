@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T15:41:10+01:00",
-  "updated_label": "Historia zaktualizowana: 30.12.2026 15:41 (czas PL)",
+  "updated_at": "2026-12-30T15:51:09+01:00",
+  "updated_label": "Historia zaktualizowana: 30.12.2026 15:51 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2026-12-30T14:01:46+00:00",
   "last_headline_attempt_at": "2026-12-30T14:01:46+00:00",
@@ -25,9 +25,9 @@
     },
     {
       "id": "9015f357d0d4315b",
-      "title_pl": "Inflacja w USA pozostaje gorąca: dlaczego Rezerwa Federalna może dłużej utrzymywać stopy procentowe na wyższym poziomie",
+      "title_pl": "Inflacja w USA pozostaje na wysokim poziomie",
       "title_original": "US Inflation Stays Hot: Why the Federal Reserve May Keep Interest Rates Higher for Longer",
-      "summary_pl": "Informacja makroekonomiczna (Google News Fed / kalkine.ca), która może wpłynąć na nastroje na Nasdaq 100.",
+      "summary_pl": "Utrzymująca się presja cenowa zwiększa ryzyko dłużej utrzymywanych wyższych stóp procentowych.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "WZROSTOWY",
@@ -36,7 +36,7 @@
       "datetime_pl": "30.12.2026 14:58",
       "source": "Google News Fed / kalkine.ca",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOYUVxTnc5VlFFeWk3NzBUTEV4V0tyY2F0cEl3SnFReTV2bUhvNGZOVk5yUTN3cjFoWEtacE9mSDFvZ1FEb3p2R2VrN29DTGU5Ukctck00cldRQUJTcllaVnF0RUFlMklLamhWNlRUZ1NjUnpyWm1ITWdSYkhraVJOekliQ3E1T3FfQ0diVEhlY1h5bkF1T2FvYUxDSHJJTTBiaU9nQzJtVi1ibFM5SEJxZl9wNlJSOFctRjgzMGl1c21oR1Y5?oc=5",
-      "ai": "fallback"
+      "ai": "gemini"
     },
     {
       "id": "7f0271bba23201d7",
@@ -54,10 +54,10 @@
       "ai": "fallback"
     },
     {
-      "id": "06c6d3cdbf3b5ea2",
-      "title_pl": "Trump: Właśnie rozmawiałem z prezydentem Władimirem Putinem na temat wojny między Rosją a Ukrainą. Mam silne przeczucie, że Putin chciałby zakończyć wojnę – Truth Social",
-      "title_original": "Trump: I just spoke to President Vladimir Putin concerning the war between Russia and Ukraine. I get a strong feeling Putin would like to end the war - Truth Social",
-      "summary_pl": "Istotna wiadomość rynkowa (FinancialJuice) – warto obserwować reakcję US100.",
+      "id": "4ccb6c26f24105d3",
+      "title_pl": "Trump rozmawiał z Putinem o wojnie w Ukrainie",
+      "title_original": "Trump: I just spoke to Putin concerning the war between Russia and Ukraine. I get a strong feeling Putin would like to end the war - Truth Social",
+      "summary_pl": "Sygnały o możliwym dążeniu do zakończenia konfliktu mogą poprawić globalny apetyt na ryzyko.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "NEUTRALNY",
@@ -65,8 +65,8 @@
       "published_at": "2026-12-30T14:50+01:00",
       "datetime_pl": "30.12.2026 14:50",
       "source": "FinancialJuice",
-      "url": "https://www.financialjuice.com/News/9911728/Trump-I-just-spoke-to-President-Vladimir-Putin-concerning-the-war-between-Russia-and-Ukraine-I-get-a-strong-feeling-Putin-would-like-to-end-the-war---Truth-Social.aspx?xy=rss",
-      "ai": "fallback"
+      "url": "https://www.financialjuice.com/News/9911728/Trump-I-just-spoke-to-Putin-concerning-the-war-between-Russia-and-Ukraine-I-get-a-strong-feeling-Putin-would-like-to-end-the-war---Truth-Social.aspx",
+      "ai": "gemini"
     },
     {
       "id": "d1468fda3082120d",
@@ -100,9 +100,9 @@
     },
     {
       "id": "ac60f3349c23f5e5",
-      "title_pl": "Silny dolar blisko 22-miesięcznego maksimum przed protokołem Fed",
+      "title_pl": "Silny dolar blisko 22-miesięcznego maksimum",
       "title_original": "Stronger dollar hovers near 22-month high ahead of Fed minutes while yen firms",
-      "summary_pl": "Mocna amerykańska waluta ogranicza potencjał wzrostowy dla spółek o globalnym zasięgu.",
+      "summary_pl": "Mocna amerykańska waluta może negatywnie wpłynąć na wyniki międzynarodowych gigantów z US100.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -205,9 +205,9 @@
     },
     {
       "id": "db1fb2512cfe1568",
-      "title_pl": "Kontrakty na Nasdaq lekko w górę przed publikacją protokołu Fed",
+      "title_pl": "Kontrakty na Nasdaq rosną przed publikacją protokołu Fed",
       "title_original": "Nasdaq futures edge up as investors brace for Fed minutes after two-day slide By Investing.com",
-      "summary_pl": "Inwestorzy wyczekują protokołu z posiedzenia Fed, co może wywołać wahania na technologicznych kontraktach.",
+      "summary_pl": "Odbicie w sektorze technologicznym przed kluczowymi zapisek Fed wspiera nastroje na US100.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -415,9 +415,9 @@
     },
     {
       "id": "61b4ce9ad02f825f",
-      "title_pl": "Rentowności obligacji rosną przed protokołem Fed, trwają spekulacje o podwyżce",
+      "title_pl": "Rentowności obligacji rosną przed protokołem Fed",
       "title_original": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
-      "summary_pl": "Rosnące rentowności obligacji i obawy przed podwyżką stóp w styczniu obciążają technologiczny Nasdaq.",
+      "summary_pl": "Wyższe rentowności długu stanowią obciążenie dla wycen spółek technologicznych z indeksu US100.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -430,9 +430,9 @@
     },
     {
       "id": "3bfd6e1c580eb409",
-      "title_pl": "Apple chce chipów CXMT, a Pentagon właśnie usunął je z amerykańskiej listy chińskich firm powiązanych z wojskiem",
+      "title_pl": "Pentagon usuwa CXMT z amerykańskiej listy chińskich firm powiązanych z wojskiem",
       "title_original": "Apple Wants CXMT Chips, and The Pentagon Just Took It Off the China Military List",
-      "summary_pl": "Wiadomość rynkowa (Google News Big Tech / The Globe and Mail) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "summary_pl": "Decyzja ułatwia potencjalną współpracę chipową, co może wpłynąć na łańcuchy dostaw Apple.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -441,7 +441,7 @@
       "datetime_pl": "30.12.2026 08:11",
       "source": "Google News Big Tech / The Globe and Mail",
       "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQNURUazFSc1U5eG5EcEhHbGZDbERkLU1XT3ZLUEU5ZndHT204cEhOQlozZnNVVkJUQ2hmNlBCb3hNYW9na0N4Y2hUYTlvdldaM0xkbW9Va2xHWHlOazFhbmhlSmxacGVBNm9PaWZWQXc4alFjUmI2cTBmLWRYT1dIb1VyOW5FRTFoM1N2SDJmcG5kN0dZclM5NlVZeWUzb0hwYzc4MFpHT1p3SnFnRmpjMG5sWWdDVU9BUWNveTJkeXYzZUM0Rm1yY05ERnpqcnBSSGNZOVQyRkNrQVFYeHdBOUlJdTFUMlBMWUdYdWJmM19pMDBpUzBZ?oc=5",
-      "ai": "fallback"
+      "ai": "gemini"
     },
     {
       "id": "4a3dbc4f19ea40fa",
@@ -2500,7 +2500,7 @@
       "date_pl": "środa, 30.12.2026",
       "headline_pl": "Akcje Lam Research spadają po decyzji ws. chipów z Chin; Akcje Micron tracą 4,5% w obliczu przeceny spółek pamięci",
       "headline_source": "fallback",
-      "items_sig": "ccb5a7867e1c",
+      "items_sig": "a5b96a889e16",
       "items": [
         {
           "id": "dc4a418432be0924",
@@ -2520,9 +2520,9 @@
         },
         {
           "id": "9015f357d0d4315b",
-          "title_pl": "Inflacja w USA pozostaje gorąca: dlaczego Rezerwa Federalna może dłużej utrzymywać stopy procentowe na wyższym poziomie",
+          "title_pl": "Inflacja w USA pozostaje na wysokim poziomie",
           "title_original": "US Inflation Stays Hot: Why the Federal Reserve May Keep Interest Rates Higher for Longer",
-          "summary_pl": "Informacja makroekonomiczna (Google News Fed / kalkine.ca), która może wpłynąć na nastroje na Nasdaq 100.",
+          "summary_pl": "Utrzymująca się presja cenowa zwiększa ryzyko dłużej utrzymywanych wyższych stóp procentowych.",
           "category": "MAKRO",
           "impact": 3,
           "direction": "WZROSTOWY",
@@ -2531,7 +2531,7 @@
           "datetime_pl": "30.12.2026 14:58",
           "source": "Google News Fed / kalkine.ca",
           "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOYUVxTnc5VlFFeWk3NzBUTEV4V0tyY2F0cEl3SnFReTV2bUhvNGZOVk5yUTN3cjFoWEtacE9mSDFvZ1FEb3p2R2VrN29DTGU5Ukctck00cldRQUJTcllaVnF0RUFlMklLamhWNlRUZ1NjUnpyWm1ITWdSYkhraVJOekliQ3E1T3FfQ0diVEhlY1h5bkF1T2FvYUxDSHJJTTBiaU9nQzJtVi1ibFM5SEJxZl9wNlJSOFctRjgzMGl1c21oR1Y5?oc=5",
-          "ai": "fallback"
+          "ai": "gemini"
         },
         {
           "id": "7f0271bba23201d7",
@@ -2549,10 +2549,10 @@
           "ai": "fallback"
         },
         {
-          "id": "06c6d3cdbf3b5ea2",
-          "title_pl": "Trump: Właśnie rozmawiałem z prezydentem Władimirem Putinem na temat wojny między Rosją a Ukrainą. Mam silne przeczucie, że Putin chciałby zakończyć wojnę – Truth Social",
-          "title_original": "Trump: I just spoke to President Vladimir Putin concerning the war between Russia and Ukraine. I get a strong feeling Putin would like to end the war - Truth Social",
-          "summary_pl": "Istotna wiadomość rynkowa (FinancialJuice) – warto obserwować reakcję US100.",
+          "id": "4ccb6c26f24105d3",
+          "title_pl": "Trump rozmawiał z Putinem o wojnie w Ukrainie",
+          "title_original": "Trump: I just spoke to Putin concerning the war between Russia and Ukraine. I get a strong feeling Putin would like to end the war - Truth Social",
+          "summary_pl": "Sygnały o możliwym dążeniu do zakończenia konfliktu mogą poprawić globalny apetyt na ryzyko.",
           "category": "WAŻNE",
           "impact": 4,
           "direction": "NEUTRALNY",
@@ -2560,8 +2560,8 @@
           "published_at": "2026-12-30T14:50+01:00",
           "datetime_pl": "30.12.2026 14:50",
           "source": "FinancialJuice",
-          "url": "https://www.financialjuice.com/News/9911728/Trump-I-just-spoke-to-President-Vladimir-Putin-concerning-the-war-between-Russia-and-Ukraine-I-get-a-strong-feeling-Putin-would-like-to-end-the-war---Truth-Social.aspx?xy=rss",
-          "ai": "fallback"
+          "url": "https://www.financialjuice.com/News/9911728/Trump-I-just-spoke-to-Putin-concerning-the-war-between-Russia-and-Ukraine-I-get-a-strong-feeling-Putin-would-like-to-end-the-war---Truth-Social.aspx",
+          "ai": "gemini"
         },
         {
           "id": "d1468fda3082120d",
@@ -2595,9 +2595,9 @@
         },
         {
           "id": "ac60f3349c23f5e5",
-          "title_pl": "Silny dolar blisko 22-miesięcznego maksimum przed protokołem Fed",
+          "title_pl": "Silny dolar blisko 22-miesięcznego maksimum",
           "title_original": "Stronger dollar hovers near 22-month high ahead of Fed minutes while yen firms",
-          "summary_pl": "Mocna amerykańska waluta ogranicza potencjał wzrostowy dla spółek o globalnym zasięgu.",
+          "summary_pl": "Mocna amerykańska waluta może negatywnie wpłynąć na wyniki międzynarodowych gigantów z US100.",
           "category": "MAKRO",
           "impact": 3,
           "direction": "NEUTRALNY",
@@ -2700,9 +2700,9 @@
         },
         {
           "id": "db1fb2512cfe1568",
-          "title_pl": "Kontrakty na Nasdaq lekko w górę przed publikacją protokołu Fed",
+          "title_pl": "Kontrakty na Nasdaq rosną przed publikacją protokołu Fed",
           "title_original": "Nasdaq futures edge up as investors brace for Fed minutes after two-day slide By Investing.com",
-          "summary_pl": "Inwestorzy wyczekują protokołu z posiedzenia Fed, co może wywołać wahania na technologicznych kontraktach.",
+          "summary_pl": "Odbicie w sektorze technologicznym przed kluczowymi zapisek Fed wspiera nastroje na US100.",
           "category": "RYNEK",
           "impact": 3,
           "direction": "SPADKOWY",
@@ -2910,9 +2910,9 @@
         },
         {
           "id": "61b4ce9ad02f825f",
-          "title_pl": "Rentowności obligacji rosną przed protokołem Fed, trwają spekulacje o podwyżce",
+          "title_pl": "Rentowności obligacji rosną przed protokołem Fed",
           "title_original": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
-          "summary_pl": "Rosnące rentowności obligacji i obawy przed podwyżką stóp w styczniu obciążają technologiczny Nasdaq.",
+          "summary_pl": "Wyższe rentowności długu stanowią obciążenie dla wycen spółek technologicznych z indeksu US100.",
           "category": "MAKRO",
           "impact": 3,
           "direction": "NEUTRALNY",
@@ -2925,9 +2925,9 @@
         },
         {
           "id": "3bfd6e1c580eb409",
-          "title_pl": "Apple chce chipów CXMT, a Pentagon właśnie usunął je z amerykańskiej listy chińskich firm powiązanych z wojskiem",
+          "title_pl": "Pentagon usuwa CXMT z amerykańskiej listy chińskich firm powiązanych z wojskiem",
           "title_original": "Apple Wants CXMT Chips, and The Pentagon Just Took It Off the China Military List",
-          "summary_pl": "Wiadomość rynkowa (Google News Big Tech / The Globe and Mail) dotycząca spółek lub nastrojów na giełdzie USA.",
+          "summary_pl": "Decyzja ułatwia potencjalną współpracę chipową, co może wpłynąć na łańcuchy dostaw Apple.",
           "category": "RYNEK",
           "impact": 3,
           "direction": "NEUTRALNY",
@@ -2936,7 +2936,7 @@
           "datetime_pl": "30.12.2026 08:11",
           "source": "Google News Big Tech / The Globe and Mail",
           "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQNURUazFSc1U5eG5EcEhHbGZDbERkLU1XT3ZLUEU5ZndHT204cEhOQlozZnNVVkJUQ2hmNlBCb3hNYW9na0N4Y2hUYTlvdldaM0xkbW9Va2xHWHlOazFhbmhlSmxacGVBNm9PaWZWQXc4alFjUmI2cTBmLWRYT1dIb1VyOW5FRTFoM1N2SDJmcG5kN0dZclM5NlVZeWUzb0hwYzc4MFpHT1p3SnFnRmpjMG5sWWdDVU9BUWNveTJkeXYzZUM0Rm1yY05ERnpqcnBSSGNZOVQyRkNrQVFYeHdBOUlJdTFUMlBMWUdYdWJmM19pMDBpUzBZ?oc=5",
-          "ai": "fallback"
+          "ai": "gemini"
         },
         {
           "id": "4a3dbc4f19ea40fa",
