@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T11:41:05+01:00",
-  "updated_label": "Historia zaktualizowana: 30.12.2026 11:41 (czas PL)",
+  "updated_at": "2026-12-30T11:46:05+01:00",
+  "updated_label": "Historia zaktualizowana: 30.12.2026 11:46 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-30T10:41:05+00:00",
+  "last_headline_ai_at": "2026-12-30T10:46:05+00:00",
   "items": [
     {
       "id": "86cf7b0ad07b0985",
@@ -97,9 +97,9 @@
     },
     {
       "id": "61b4ce9ad02f825f",
-      "title_pl": "Rentowności obligacji USA rosną przed protokołem Fed, inwestorzy wyceniają podwyżkę w styczniu",
+      "title_pl": "Rentowności obligacji rosną przed publikacją protokołu Fed, a inwestorzy rozważają podwyżkę w styczniu",
       "title_original": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
-      "summary_pl": "Wzrost rentowności i obawy o podwyżkę stóp przez Fed wywierają silną presję spadkową na wyceny spółek technologicznych.",
+      "summary_pl": "Wyższe rentowności obligacji i obawy przed jastrzębim stanowiskiem Fed wywierają presję na wyceny technologiczne.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -144,7 +144,7 @@
       "id": "7febd355e9db07aa",
       "title_pl": "BlackBerry ma na oku koronę kanadyjskiej giełdy po rajdzie Wall Street w 2026 r. – inwestorzy detaliczni stawiają na sztuczną inteligencję opartą na technologii Nvidii na targach CES",
       "title_original": "BlackBerry Eyes Canada’s Stock Market Crown After 2026 Wall Street Rally — Retail Bets On Nvidia-Powered AI At CES",
-      "summary_pl": "Wiadomość rynkowa (Yahoo Finance NVDA) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "summary_pl": "Wiadomość rynkowa (Google News Nasdaq / Yahoo Finance) dotycząca spółek lub nastrojów na giełdzie USA.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "WZROSTOWY",
@@ -172,9 +172,9 @@
     },
     {
       "id": "ba521e0d35febdb9",
-      "title_pl": "Amerykańskie kontrakty terminowe rosną przed publikacją protokołu Fed",
+      "title_pl": "Kontrakty terminowe na akcje w USA rosną przed publikacją protokołu Fed",
       "title_original": "U.S. stock futures tick higher ahead of Fed minutes",
-      "summary_pl": "Lekkie odbicie kontraktów futures odzwierciedla oczekiwanie inwestorów na nowe wskazówki o stopach.",
+      "summary_pl": "Lekkie ożywienie kontraktów odzwierciedla wyczekiwanie inwestorów na sygnały dotyczące stóp procentowych.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "WZROSTOWY",
@@ -2165,9 +2165,9 @@
     {
       "date": "2026-12-30",
       "date_pl": "środa, 30.12.2026",
-      "headline_pl": "Spadek akcji technologicznych i chipów AI w obliczu wzrostu rentowności obligacji oraz oczekiwań na protokół Fed",
+      "headline_pl": "Spadek akcji spółek technologicznych i chipów AI przed publikacją protokołu Fed",
       "headline_source": "gemini",
-      "items_sig": "4aee8c37356c",
+      "items_sig": "7a5af6876f06",
       "items": [
         {
           "id": "86cf7b0ad07b0985",
@@ -2261,9 +2261,9 @@
         },
         {
           "id": "61b4ce9ad02f825f",
-          "title_pl": "Rentowności obligacji USA rosną przed protokołem Fed, inwestorzy wyceniają podwyżkę w styczniu",
+          "title_pl": "Rentowności obligacji rosną przed publikacją protokołu Fed, a inwestorzy rozważają podwyżkę w styczniu",
           "title_original": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
-          "summary_pl": "Wzrost rentowności i obawy o podwyżkę stóp przez Fed wywierają silną presję spadkową na wyceny spółek technologicznych.",
+          "summary_pl": "Wyższe rentowności obligacji i obawy przed jastrzębim stanowiskiem Fed wywierają presję na wyceny technologiczne.",
           "category": "MAKRO",
           "impact": 3,
           "direction": "NEUTRALNY",
@@ -2308,7 +2308,7 @@
           "id": "7febd355e9db07aa",
           "title_pl": "BlackBerry ma na oku koronę kanadyjskiej giełdy po rajdzie Wall Street w 2026 r. – inwestorzy detaliczni stawiają na sztuczną inteligencję opartą na technologii Nvidii na targach CES",
           "title_original": "BlackBerry Eyes Canada’s Stock Market Crown After 2026 Wall Street Rally — Retail Bets On Nvidia-Powered AI At CES",
-          "summary_pl": "Wiadomość rynkowa (Yahoo Finance NVDA) dotycząca spółek lub nastrojów na giełdzie USA.",
+          "summary_pl": "Wiadomość rynkowa (Google News Nasdaq / Yahoo Finance) dotycząca spółek lub nastrojów na giełdzie USA.",
           "category": "RYNEK",
           "impact": 3,
           "direction": "WZROSTOWY",
@@ -2336,9 +2336,9 @@
         },
         {
           "id": "ba521e0d35febdb9",
-          "title_pl": "Amerykańskie kontrakty terminowe rosną przed publikacją protokołu Fed",
+          "title_pl": "Kontrakty terminowe na akcje w USA rosną przed publikacją protokołu Fed",
           "title_original": "U.S. stock futures tick higher ahead of Fed minutes",
-          "summary_pl": "Lekkie odbicie kontraktów futures odzwierciedla oczekiwanie inwestorów na nowe wskazówki o stopach.",
+          "summary_pl": "Lekkie ożywienie kontraktów odzwierciedla wyczekiwanie inwestorów na sygnały dotyczące stóp procentowych.",
           "category": "MAKRO",
           "impact": 3,
           "direction": "WZROSTOWY",
