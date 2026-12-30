@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T15:36:19+01:00",
-  "updated_label": "Historia zaktualizowana: 30.12.2026 15:36 (czas PL)",
+  "updated_at": "2026-12-30T15:41:10+01:00",
+  "updated_label": "Historia zaktualizowana: 30.12.2026 15:41 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2026-12-30T14:01:46+00:00",
   "last_headline_attempt_at": "2026-12-30T14:01:46+00:00",
@@ -9,7 +9,7 @@
   "items": [
     {
       "id": "dc4a418432be0924",
-      "title_pl": "S&P i Nasdaq otwierają się na plusie dzięki wzrostom akcji spółek produkujących czipy oraz z branży cyberbezpieczeństwa – śledź relację na żywo",
+      "title_pl": "S&P i Nasdaq otwierają się wyżej w związku ze wzrostem cen akcji spółek z branży chipów i cyberbezpieczeństwa — śledź na żywo",
       "title_original": "S&P and Nasdaq open higher as chip and cybersecurity stocks rally — follow live",
       "summary_pl": "Wiadomość rynkowa (MarketWatch Bulletins) dotycząca spółek lub nastrojów na giełdzie USA.",
       "category": "RYNEK",
@@ -66,6 +66,21 @@
       "datetime_pl": "30.12.2026 14:50",
       "source": "FinancialJuice",
       "url": "https://www.financialjuice.com/News/9911728/Trump-I-just-spoke-to-President-Vladimir-Putin-concerning-the-war-between-Russia-and-Ukraine-I-get-a-strong-feeling-Putin-would-like-to-end-the-war---Truth-Social.aspx?xy=rss",
+      "ai": "fallback"
+    },
+    {
+      "id": "d1468fda3082120d",
+      "title_pl": "Ataki Trumpa na Kubie podnoszą stawkę Rubio w 2028 r",
+      "title_original": "Trump's Cuba strikes raise stakes for Rubio in 2028",
+      "summary_pl": "Istotna wiadomość rynkowa (CNBC Top News) – warto obserwować reakcję US100.",
+      "category": "WAŻNE",
+      "impact": 4,
+      "direction": "SPADKOWY",
+      "sentiment_pl": "NIEKORZYSTNA",
+      "published_at": "2026-12-30T14:48+01:00",
+      "datetime_pl": "30.12.2026 14:48",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/12/30/trump-cuba-rubio-vance-2028-republican-megadonors.html",
       "ai": "fallback"
     },
     {
@@ -142,21 +157,6 @@
       "source": "Google News Nasdaq / Opening Bell Daily",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9QTGI2bnJDZDJrNmhmN204UGRNZ05ZVTlIdUM2alhmR2lxSDFNYzMyY0lFY3NES0FFSDJVaUtDN0c4a3p3Zy0xYVAyWHhZeE1lczV4Q1lPTVo0Wk9IX2xoSG8yWWlzWHZOQVJOdllQVHJsMzFBckx0aGlIUQ?oc=5",
       "ai": "gemini"
-    },
-    {
-      "id": "9c368ced8dc51468",
-      "title_pl": "Trump udostępnia wprowadzający w błąd wykres rynkowy „rajdu Kuby” po atakach w Hawanie",
-      "title_original": "Trump Shares Misleading ‘Cuba Rally’ Markets Chart Following Havana Strikes",
-      "summary_pl": "Wiadomość rynkowa (Google News Geopolitics / Newsweek) dotycząca spółek lub nastrojów na giełdzie USA.",
-      "category": "WAŻNE",
-      "impact": 4,
-      "direction": "WZROSTOWY",
-      "sentiment_pl": "KORZYSTNA",
-      "published_at": "2026-12-30T13:36+01:00",
-      "datetime_pl": "30.12.2026 13:36",
-      "source": "Google News Geopolitics / Newsweek",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYXBYMm1zX3FfVUFHLVRkLTFVeDdzbXlEbDA1UU9vM3lYU0Y1ckx6VjVCMnNFMFlackhXWGFfMG1JTXZzdjFzVnR5YlNfdHV0eHBfamdkdW1fSTlzdFBkOWVUTG8xamdYODNXOFhLNlZxSHBkVG85R182VmlhamhzZEl0NVJTUzctaXYzeVlfQko2TE1RclFJWjRjWmhuUQ?oc=5",
-      "ai": "fallback"
     },
     {
       "id": "8d092fc63e286bad",
@@ -2500,11 +2500,11 @@
       "date_pl": "środa, 30.12.2026",
       "headline_pl": "Akcje Lam Research spadają po decyzji ws. chipów z Chin; Akcje Micron tracą 4,5% w obliczu przeceny spółek pamięci",
       "headline_source": "fallback",
-      "items_sig": "a8d2e475d090",
+      "items_sig": "ccb5a7867e1c",
       "items": [
         {
           "id": "dc4a418432be0924",
-          "title_pl": "S&P i Nasdaq otwierają się na plusie dzięki wzrostom akcji spółek produkujących czipy oraz z branży cyberbezpieczeństwa – śledź relację na żywo",
+          "title_pl": "S&P i Nasdaq otwierają się wyżej w związku ze wzrostem cen akcji spółek z branży chipów i cyberbezpieczeństwa — śledź na żywo",
           "title_original": "S&P and Nasdaq open higher as chip and cybersecurity stocks rally — follow live",
           "summary_pl": "Wiadomość rynkowa (MarketWatch Bulletins) dotycząca spółek lub nastrojów na giełdzie USA.",
           "category": "RYNEK",
@@ -2561,6 +2561,21 @@
           "datetime_pl": "30.12.2026 14:50",
           "source": "FinancialJuice",
           "url": "https://www.financialjuice.com/News/9911728/Trump-I-just-spoke-to-President-Vladimir-Putin-concerning-the-war-between-Russia-and-Ukraine-I-get-a-strong-feeling-Putin-would-like-to-end-the-war---Truth-Social.aspx?xy=rss",
+          "ai": "fallback"
+        },
+        {
+          "id": "d1468fda3082120d",
+          "title_pl": "Ataki Trumpa na Kubie podnoszą stawkę Rubio w 2028 r",
+          "title_original": "Trump's Cuba strikes raise stakes for Rubio in 2028",
+          "summary_pl": "Istotna wiadomość rynkowa (CNBC Top News) – warto obserwować reakcję US100.",
+          "category": "WAŻNE",
+          "impact": 4,
+          "direction": "SPADKOWY",
+          "sentiment_pl": "NIEKORZYSTNA",
+          "published_at": "2026-12-30T14:48+01:00",
+          "datetime_pl": "30.12.2026 14:48",
+          "source": "CNBC Top News",
+          "url": "https://www.cnbc.com/2026/12/30/trump-cuba-rubio-vance-2028-republican-megadonors.html",
           "ai": "fallback"
         },
         {
@@ -2637,21 +2652,6 @@
           "source": "Google News Nasdaq / Opening Bell Daily",
           "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9QTGI2bnJDZDJrNmhmN204UGRNZ05ZVTlIdUM2alhmR2lxSDFNYzMyY0lFY3NES0FFSDJVaUtDN0c4a3p3Zy0xYVAyWHhZeE1lczV4Q1lPTVo0Wk9IX2xoSG8yWWlzWHZOQVJOdllQVHJsMzFBckx0aGlIUQ?oc=5",
           "ai": "gemini"
-        },
-        {
-          "id": "9c368ced8dc51468",
-          "title_pl": "Trump udostępnia wprowadzający w błąd wykres rynkowy „rajdu Kuby” po atakach w Hawanie",
-          "title_original": "Trump Shares Misleading ‘Cuba Rally’ Markets Chart Following Havana Strikes",
-          "summary_pl": "Wiadomość rynkowa (Google News Geopolitics / Newsweek) dotycząca spółek lub nastrojów na giełdzie USA.",
-          "category": "WAŻNE",
-          "impact": 4,
-          "direction": "WZROSTOWY",
-          "sentiment_pl": "KORZYSTNA",
-          "published_at": "2026-12-30T13:36+01:00",
-          "datetime_pl": "30.12.2026 13:36",
-          "source": "Google News Geopolitics / Newsweek",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYXBYMm1zX3FfVUFHLVRkLTFVeDdzbXlEbDA1UU9vM3lYU0Y1ckx6VjVCMnNFMFlackhXWGFfMG1JTXZzdjFzVnR5YlNfdHV0eHBfamdkdW1fSTlzdFBkOWVUTG8xamdYODNXOFhLNlZxSHBkVG85R182VmlhamhzZEl0NVJTUzctaXYzeVlfQko2TE1RclFJWjRjWmhuUQ?oc=5",
-          "ai": "fallback"
         },
         {
           "id": "8d092fc63e286bad",
