@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T10:16:08+01:00",
-  "updated_label": "Historia zaktualizowana: 30.12.2026 10:16 (czas PL)",
+  "updated_at": "2026-12-30T10:21:09+01:00",
+  "updated_label": "Historia zaktualizowana: 30.12.2026 10:21 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2026-12-30T09:11:14+00:00",
   "items": [
@@ -39,7 +39,7 @@
       "id": "61b4ce9ad02f825f",
       "title_pl": "Rentowności obligacji rosną przed publikacją protokołu Fed",
       "title_original": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
-      "summary_pl": "Wyższe rentowności obligacji wywierają presję na wyceny spółek wzrostowych.",
+      "summary_pl": "Wyższe rentowności obligacji i oczekiwania na podwyżkę stóp obciążają wyceny spółek tech.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -2143,7 +2143,7 @@
           "id": "61b4ce9ad02f825f",
           "title_pl": "Rentowności obligacji rosną przed publikacją protokołu Fed",
           "title_original": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
-          "summary_pl": "Wyższe rentowności obligacji wywierają presję na wyceny spółek wzrostowych.",
+          "summary_pl": "Wyższe rentowności obligacji i oczekiwania na podwyżkę stóp obciążają wyceny spółek tech.",
           "category": "MAKRO",
           "impact": 3,
           "direction": "NEUTRALNY",
