@@ -1,10 +1,25 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T10:31:28+01:00",
-  "updated_label": "Historia zaktualizowana: 30.12.2026 10:31 (czas PL)",
+  "updated_at": "2026-12-30T10:40:58+01:00",
+  "updated_label": "Historia zaktualizowana: 30.12.2026 10:40 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-30T09:31:28+00:00",
+  "last_headline_ai_at": "2026-12-30T09:40:58+00:00",
   "items": [
+    {
+      "id": "86cf7b0ad07b0985",
+      "title_pl": "Oczekuje się, że styczniowy eksport rosyjskiej ropy z zachodnich portów spadnie o 10% w porównaniu z grudniem – dwóch Traderów.",
+      "title_original": "Russia's January oil exports from western ports expected to decline by 10% from December - two Traders.",
+      "summary_pl": "Informacja makroekonomiczna (FinancialJuice), która może wpłynąć na nastroje na Nasdaq 100.",
+      "category": "WAŻNE",
+      "impact": 4,
+      "direction": "SPADKOWY",
+      "sentiment_pl": "NIEKORZYSTNA",
+      "published_at": "2026-12-30T10:40+01:00",
+      "datetime_pl": "30.12.2026 10:40",
+      "source": "FinancialJuice",
+      "url": "https://www.financialjuice.com/News/9911525/Russias-January-oil-exports-from-western-ports-expected-to-decline-by-10-from-December---two-Traders.aspx?xy=rss",
+      "ai": "fallback"
+    },
     {
       "id": "d5c14ae55dda5178",
       "title_pl": "Kontrakty terminowe na akcje mieszane w miarę oczekiwania inwestorów na protokół Fed (SPX)",
@@ -2120,10 +2135,25 @@
     {
       "date": "2026-12-30",
       "date_pl": "środa, 30.12.2026",
-      "headline_pl": "Spadek akcji technologicznych i chipów AI pod presją obligacji oraz obaw o Fed i ograniczenia eksportu",
+      "headline_pl": "Spadek akcji technologicznych i chipów AI przed publikacją protokołu Fed",
       "headline_source": "gemini",
-      "items_sig": "d64643bd72fa",
+      "items_sig": "d78b2bf74373",
       "items": [
+        {
+          "id": "86cf7b0ad07b0985",
+          "title_pl": "Oczekuje się, że styczniowy eksport rosyjskiej ropy z zachodnich portów spadnie o 10% w porównaniu z grudniem – dwóch Traderów.",
+          "title_original": "Russia's January oil exports from western ports expected to decline by 10% from December - two Traders.",
+          "summary_pl": "Informacja makroekonomiczna (FinancialJuice), która może wpłynąć na nastroje na Nasdaq 100.",
+          "category": "WAŻNE",
+          "impact": 4,
+          "direction": "SPADKOWY",
+          "sentiment_pl": "NIEKORZYSTNA",
+          "published_at": "2026-12-30T10:40+01:00",
+          "datetime_pl": "30.12.2026 10:40",
+          "source": "FinancialJuice",
+          "url": "https://www.financialjuice.com/News/9911525/Russias-January-oil-exports-from-western-ports-expected-to-decline-by-10-from-December---two-Traders.aspx?xy=rss",
+          "ai": "fallback"
+        },
         {
           "id": "d5c14ae55dda5178",
           "title_pl": "Kontrakty terminowe na akcje mieszane w miarę oczekiwania inwestorów na protokół Fed (SPX)",

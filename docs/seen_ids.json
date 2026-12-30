@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-30T09:35:56+00:00",
+  "updated_at": "2026-12-30T09:40:58+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -357,7 +357,8 @@
     "61b4ce9ad02f825f": "2026-12-30T07:55:52+00:00",
     "99f8a5bf896d29c7": "2026-12-30T09:11:14+00:00",
     "d5c14ae55dda5178": "2026-12-30T09:16:08+00:00",
-    "d61bd87dbb552b30": "2026-12-30T09:31:28+00:00"
+    "d61bd87dbb552b30": "2026-12-30T09:31:28+00:00",
+    "86cf7b0ad07b0985": "2026-12-30T09:40:58+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -505,7 +506,8 @@
     "ed0d3c51a6c2047f": "2026-12-30T02:25:54+00:00",
     "bc681657f4d19588": "2026-12-30T05:19:37+00:00",
     "9b6058283ff7a02c": "2026-12-30T06:25:50+00:00",
-    "bf124c38a672d75e": "2026-12-30T06:55:52+00:00"
+    "bf124c38a672d75e": "2026-12-30T06:55:52+00:00",
+    "86cf7b0ad07b0985": "2026-12-30T09:40:58+00:00"
   },
   "translations": {
     "Stock Market Today, Dec. 28: Markets Weigh Cuba Strike and Trump’s Chip Bill Reversal as Final Trading Week Begins": "Giełda dzisiaj, 28 grudnia: Rynki grożą strajkiem Kuby i cofnięciem ustawy o chipach Trumpa wraz z rozpoczęciem ostatniego tygodnia handlowego",
@@ -690,7 +692,8 @@
     "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike": "Rentowności obligacji skarbowych rosną przed publikacją protokołu z posiedzenia Fed, gdyż inwestorzy rozważają podwyżkę stóp procentowych w styczniu.",
     "Stock Market Today: Nasdaq eyes gains as tech stocks rise, but Dow and S&P 500 called flat as Treasury yields hold recent highs with Fed minutes on tap: live updates": "Dzisiejsza giełda: Nasdaq spodziewa się zysków w miarę wzrostu cen akcji spółek technologicznych, ale indeksy Dow i S&P 500 pozostają bez zmian, ponieważ rentowności obligacji skarbowych utrzymują się na ostatnich najwyższych poziomach, a minuty Fed są na bieżąco: aktualizacje na żywo",
     "Stock futures mixed as investors await Fed minutes (SPX)": "Kontrakty terminowe na akcje mieszane w miarę oczekiwania inwestorów na protokół Fed (SPX)",
-    "Jensen Huang gifts 933,000 Nvidia shares to his foundation and a donor fund": "Jensen Huang przekazuje 933 000 akcji Nvidii swojej fundacji i funduszowi darczyńców"
+    "Jensen Huang gifts 933,000 Nvidia shares to his foundation and a donor fund": "Jensen Huang przekazuje 933 000 akcji Nvidii swojej fundacji i funduszowi darczyńców",
+    "Russia's January oil exports from western ports expected to decline by 10% from December - two Traders.": "Oczekuje się, że styczniowy eksport rosyjskiej ropy z zachodnich portów spadnie o 10% w porównaniu z grudniem – dwóch Traderów."
   },
   "notified_events": [
     {
@@ -872,6 +875,11 @@
       "id": "ed0d3c51a6c2047f",
       "title": "Trump Weighs Military Force in Cuba as Top Advisers Warn of Risks",
       "at": "2026-12-30T02:25:54+00:00"
+    },
+    {
+      "id": "86cf7b0ad07b0985",
+      "title": "Russia's January oil exports from western ports expected to decline by 10% from December - two Traders.",
+      "at": "2026-12-30T09:40:58+00:00"
     }
   ]
 }
