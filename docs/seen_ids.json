@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-30T16:11:27+00:00",
+  "updated_at": "2026-12-30T16:16:02+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -397,7 +397,8 @@
     "7f1383a302158a6d": "2026-12-30T15:21:05+00:00",
     "bb90eef6ca80781a": "2026-12-30T15:25:50+00:00",
     "3cd983910982c45d": "2026-12-30T15:51:05+00:00",
-    "30be73650dd18f3b": "2026-12-30T15:56:01+00:00"
+    "30be73650dd18f3b": "2026-12-30T15:56:01+00:00",
+    "baaaea05a3be02af": "2026-12-30T16:16:02+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -774,7 +775,8 @@
     "Wall Street opens little changed after two-day slide, with focus on Fed minutes": "Otwarcie Wall Street niewiele się zmieniło po dwudniowym spadku, ze szczególnym uwzględnieniem minut Fed",
     "Stock Market Today: S&P 500, Nasdaq Futures Rise After Two Days of Losses as Traders Await Fed Meeting Minutes": "Dzisiejsza giełda: Kontrakty terminowe S&P 500 i Nasdaq rosną po dwóch dniach strat w oczekiwaniu na protokół z posiedzenia Fed",
     "Cybersecurity Stocks Rise After Alphabet Discloses Google Gemini Breach": "Akcje cyberbezpieczeństwa rosną po tym, jak Alphabet ujawnił naruszenie Google Gemini",
-    "Wall Street turns lower amid small moves as investors look ahead to Fed minutes": "Wall Street traci w wyniku niewielkich ruchów, gdy inwestorzy wyczekują protokołów Fed"
+    "Wall Street turns lower amid small moves as investors look ahead to Fed minutes": "Wall Street traci w wyniku niewielkich ruchów, gdy inwestorzy wyczekują protokołów Fed",
+    "EIA Crude Cushing Inventories Actual -0.039M (Forecast -, Previous 1.218M)": "Ropa naftowa EIA – zapasy w Cushingu, faktyczne -0,039 mln (prognoza -, poprzednio 1,218 mln)"
   },
   "notified_events": [
     {

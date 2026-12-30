@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T17:02:15+01:00",
-  "updated_label": "Historia zaktualizowana: 30.12.2026 17:02 (czas PL)",
+  "updated_at": "2026-12-30T17:16:02+01:00",
+  "updated_label": "Historia zaktualizowana: 30.12.2026 17:16 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2026-12-30T16:02:15+00:00",
   "last_headline_attempt_at": "2026-12-30T16:02:15+00:00",
@@ -21,6 +21,21 @@
       "source": "Investing.com Stocks",
       "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-muted-after-wall-st-ends-lower-fed-mins-awaited-5106941",
       "ai": "fallback"
+    },
+    {
+      "id": "baaaea05a3be02af",
+      "title_pl": "Ropa naftowa EIA – zapasy w Cushingu, faktyczne -0,039 mln (prognoza -, poprzednio 1,218 mln)",
+      "title_original": "EIA Crude Cushing Inventories Actual -0.039M (Forecast -, Previous 1.218M)",
+      "summary_pl": "Odczyt makro USA (FinancialJuice): Zapasy ropy w USA (EIA): -0,039M (poprzednio 1,218M).",
+      "category": "MAKRO",
+      "impact": 3,
+      "direction": "NEUTRALNY",
+      "sentiment_pl": "NEUTRALNA",
+      "published_at": "2026-12-30T16:31+01:00",
+      "datetime_pl": "30.12.2026 16:31",
+      "source": "FinancialJuice",
+      "url": "https://www.financialjuice.com/News/9911830/EIA-Crude-Cushing-Inventories--Actual--0039M-Forecast---Previous-1218M.aspx?xy=rss",
+      "ai": "macro"
     },
     {
       "id": "bb90eef6ca80781a",
@@ -2573,9 +2588,9 @@
     {
       "date": "2026-12-30",
       "date_pl": "środa, 30.12.2026",
-      "headline_pl": "Nasdaq rośnie przed publikacją protokołu Fed, mimo presji na spółki technologiczne i chipy AI",
-      "headline_source": "gemini",
-      "items_sig": "8628e4339c8e",
+      "headline_pl": "Akcje Lam Research spadają po decyzji ws. chipów z Chin; Akcje Micron tracą 4,5% w obliczu przeceny spółek pamięci",
+      "headline_source": "fallback",
+      "items_sig": "362fa7619821",
       "items": [
         {
           "id": "30be73650dd18f3b",
@@ -2591,6 +2606,21 @@
           "source": "Investing.com Stocks",
           "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-muted-after-wall-st-ends-lower-fed-mins-awaited-5106941",
           "ai": "fallback"
+        },
+        {
+          "id": "baaaea05a3be02af",
+          "title_pl": "Ropa naftowa EIA – zapasy w Cushingu, faktyczne -0,039 mln (prognoza -, poprzednio 1,218 mln)",
+          "title_original": "EIA Crude Cushing Inventories Actual -0.039M (Forecast -, Previous 1.218M)",
+          "summary_pl": "Odczyt makro USA (FinancialJuice): Zapasy ropy w USA (EIA): -0,039M (poprzednio 1,218M).",
+          "category": "MAKRO",
+          "impact": 3,
+          "direction": "NEUTRALNY",
+          "sentiment_pl": "NEUTRALNA",
+          "published_at": "2026-12-30T16:31+01:00",
+          "datetime_pl": "30.12.2026 16:31",
+          "source": "FinancialJuice",
+          "url": "https://www.financialjuice.com/News/9911830/EIA-Crude-Cushing-Inventories--Actual--0039M-Forecast---Previous-1218M.aspx?xy=rss",
+          "ai": "macro"
         },
         {
           "id": "bb90eef6ca80781a",
