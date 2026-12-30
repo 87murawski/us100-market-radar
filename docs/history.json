@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T12:25:54+01:00",
-  "updated_label": "Historia zaktualizowana: 30.12.2026 12:25 (czas PL)",
+  "updated_at": "2026-12-30T12:36:04+01:00",
+  "updated_label": "Historia zaktualizowana: 30.12.2026 12:36 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2026-12-30T11:10:49+00:00",
   "last_headline_attempt_at": "2026-12-30T11:10:49+00:00",
@@ -20,6 +20,21 @@
       "datetime_pl": "30.12.2026 12:18",
       "source": "Google News Nasdaq / Finimize",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBLRjI1dTd0VjQ2cDRnRUhpcTM2aFFQV09Day1YWmFaSDZNZjk3Z1ZJZ3lOLVhLcExqYVJRT1RGVlRGbzBQQ2lRQTQyVzRUQmt4aTJBeGR3NE4ydDF1M1hPeFRnTzZzOTdGRVlSNC1OeE5MWndCb2l1ZW00RGk2UQ?oc=5",
+      "ai": "fallback"
+    },
+    {
+      "id": "0f8ca4d812ed4b9a",
+      "title_pl": "Kontrakty terminowe na Wall St przyćmione w związku z utrzymującymi się wahaniami związanymi ze sztuczną inteligencją; Fed minut z beczki",
+      "title_original": "Wall St futures subdued as AI jitters persist; Fed minutes on tap",
+      "summary_pl": "Informacja makroekonomiczna (Investing.com Economy), która może wpłynąć na nastroje na Nasdaq 100.",
+      "category": "MAKRO",
+      "impact": 3,
+      "direction": "SPADKOWY",
+      "sentiment_pl": "NIEKORZYSTNA",
+      "published_at": "2026-12-30T12:18+01:00",
+      "datetime_pl": "30.12.2026 12:18",
+      "source": "Investing.com Economy",
+      "url": "https://www.investing.com/news/economy-news/wall-st-futures-subdued-as-ai-jitters-persist-fed-minutes-on-tap-5107219",
       "ai": "fallback"
     },
     {
@@ -2244,7 +2259,7 @@
       "date_pl": "środa, 30.12.2026",
       "headline_pl": "Eksport rosyjskiej ropy z portów zachodnich ma spadki; S&P 500 Death Cross znajduje się poniżej 7430 godzin przed protokołem Fed",
       "headline_source": "fallback",
-      "items_sig": "3a111119a9a9",
+      "items_sig": "39d440aa872f",
       "items": [
         {
           "id": "c629b1204f60edb4",
@@ -2259,6 +2274,21 @@
           "datetime_pl": "30.12.2026 12:18",
           "source": "Google News Nasdaq / Finimize",
           "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBLRjI1dTd0VjQ2cDRnRUhpcTM2aFFQV09Day1YWmFaSDZNZjk3Z1ZJZ3lOLVhLcExqYVJRT1RGVlRGbzBQQ2lRQTQyVzRUQmt4aTJBeGR3NE4ydDF1M1hPeFRnTzZzOTdGRVlSNC1OeE5MWndCb2l1ZW00RGk2UQ?oc=5",
+          "ai": "fallback"
+        },
+        {
+          "id": "0f8ca4d812ed4b9a",
+          "title_pl": "Kontrakty terminowe na Wall St przyćmione w związku z utrzymującymi się wahaniami związanymi ze sztuczną inteligencją; Fed minut z beczki",
+          "title_original": "Wall St futures subdued as AI jitters persist; Fed minutes on tap",
+          "summary_pl": "Informacja makroekonomiczna (Investing.com Economy), która może wpłynąć na nastroje na Nasdaq 100.",
+          "category": "MAKRO",
+          "impact": 3,
+          "direction": "SPADKOWY",
+          "sentiment_pl": "NIEKORZYSTNA",
+          "published_at": "2026-12-30T12:18+01:00",
+          "datetime_pl": "30.12.2026 12:18",
+          "source": "Investing.com Economy",
+          "url": "https://www.investing.com/news/economy-news/wall-st-futures-subdued-as-ai-jitters-persist-fed-minutes-on-tap-5107219",
           "ai": "fallback"
         },
         {
