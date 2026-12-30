@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-30T19:31:20+00:00",
+  "updated_at": "2026-12-30T19:35:47+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -1923,14 +1923,6 @@
       "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-corp-msft-surged-azure-193848264.html?.tsrc=rss",
       "published_at": "2026-12-28T20:38+01:00",
       "impact": 3
-    },
-    {
-      "id": "97c79f82a7acc251",
-      "title_original": "NVIDIA (NVDA): Underweight Stance Detracts as AI Infrastructure Demand Fuels Share Rally",
-      "title_pl": "NVIDIA (NVDA): Postawa niedowagi szkodzi, ponieważ popyt na infrastrukturę AI napędza wzrost akcji",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZjFYTGFWU1FvOU9nbGY5bHcwRzNFQjhubWt4LWhib1RjZGRjRHVQS0RtWkl6UkZlR3BKNl9MMjlZNUs2UEdwTjFSOGNSMFJ1TWxVVjJRSTVkREh5RkFJV05CNmdSMjRUNzRLSGp2R0lRRV9xdmoyRVFWMWVMU2JRaXJtSjFXZFJyT2thRWdlblUtQV9JMnJ1Vk1qWkpfdWowNkdQa0U3Zw?oc=5",
-      "published_at": "2026-12-28T20:33+01:00",
-      "impact": 2
     },
     {
       "id": "27ab1ab84ce0a951",
