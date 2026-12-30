@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-30T18:30:11+00:00",
+  "updated_at": "2026-12-30T18:33:38+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -411,7 +411,8 @@
     "35c51af2bbea7460": "2026-12-30T18:11:03+00:00",
     "c1e319a9bcabd092": "2026-12-30T18:16:09+00:00",
     "8995b7c2fdeb1d80": "2026-12-30T18:16:09+00:00",
-    "34ca29a12f3803d2": "2026-12-30T18:30:11+00:00"
+    "34ca29a12f3803d2": "2026-12-30T18:30:11+00:00",
+    "864be976fc43d956": "2026-12-30T18:33:38+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -575,7 +576,8 @@
     "f09f32654bf2b6d5": "2026-12-30T17:35:58+00:00",
     "7f1383a302158a6d": "2026-12-30T17:35:58+00:00",
     "92523ab9abe548bf": "2026-12-30T17:50:19+00:00",
-    "1b810900bb431e81": "2026-12-30T18:01:40+00:00"
+    "1b810900bb431e81": "2026-12-30T18:01:40+00:00",
+    "864be976fc43d956": "2026-12-30T18:33:38+00:00"
   },
   "translations": {
     "Stock Market Today, Dec. 28: Markets Weigh Cuba Strike and Trump’s Chip Bill Reversal as Final Trading Week Begins": "Giełda dzisiaj, 28 grudnia: Rynki grożą strajkiem Kuby i cofnięciem ustawy o chipach Trumpa wraz z rozpoczęciem ostatniego tygodnia handlowego",
@@ -804,7 +806,8 @@
     "CrowdStrike, Cyber Stocks Rally as Hacks Spread, Nvidia Slips: Stock Market Today": "CrowdStrike, wzrost cen akcji cybernetycznych w miarę rozprzestrzeniania się hacków, wpadki Nvidii: dzisiejsza giełda",
     "Wall Street falls, putting Santa rally under threat; eyes on upcoming Fed minutes": "Upadek Wall Street, co zagraża wiecowi Świętego Mikołaja; z uwagą przyglądać się nadchodzącym protokołom Fed",
     "Paul Krugman Says Markets See Trump as an 'Impotent Clown' Over His Federal Reserve Attacks": "Paul Krugman mówi, że rynki postrzegają Trumpa jako „bezsilnego klauna” w związku z jego atakami na Rezerwę Federalną",
-    "Stock Market Today, December 30, 2026: Wall Street Slips Ahead of Fed Minutes as Santa Rally Fades": "Giełda dzisiaj, 30 grudnia 2026 r.: spadki na Wall Street przed protokołem Fed w miarę wygasania rajdu Świętego Mikołaja"
+    "Stock Market Today, December 30, 2026: Wall Street Slips Ahead of Fed Minutes as Santa Rally Fades": "Giełda dzisiaj, 30 grudnia 2026 r.: spadki na Wall Street przed protokołem Fed w miarę wygasania rajdu Świętego Mikołaja",
+    "Hackers unsuccessfully tried to compromise Anthropic at the same time as Google's breach - Source $GOOGL $ANT": "Hakerzy bezskutecznie próbowali złamać zabezpieczenia Anthropic w tym samym czasie, gdy włamano się do Google – źródło $GOOGL $ANT"
   },
   "notified_events": [
     {
@@ -1031,6 +1034,16 @@
       "id": "92523ab9abe548bf",
       "title": "AI Stocks Rally at US Market Open; Cybersecurity Names Lead Gains as CrowdStrike Jumps 3.67%",
       "at": "2026-12-30T17:50:19+00:00"
+    },
+    {
+      "id": "864be976fc43d956",
+      "title_original": "Hackers unsuccessfully tried to compromise Anthropic at the same time as Google's breach - Source $GOOGL $ANT",
+      "title_pl": "Hakerzy bezskutecznie próbowali złamać zabezpieczenia Anthropic w tym samym czasie, gdy włamano się do Google – źródło $GOOGL $ANT",
+      "url": "https://www.financialjuice.com/News/9911990/Hackers-unsuccessfully-tried-to-compromise-Anthropic-at-the-same-time-as-Googles-breach---Source-GOOGL-ANT.aspx?xy=rss",
+      "published_at": "2026-12-30T19:32+01:00",
+      "impact": 4,
+      "title": "Hackers unsuccessfully tried to compromise Anthropic at the same time as Google's breach - Source $GOOGL $ANT",
+      "at": "2026-12-30T18:33:38+00:00"
     }
   ],
   "sudden_move_alerts": [],
@@ -1041,7 +1054,7 @@
       "title_pl": "Trump udostępnia mylący wykres rynkowy po atakach na Hawanę",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYXBYMm1zX3FfVUFHLVRkLTFVeDdzbXlEbDA1UU9vM3lYU0Y1ckx6VjVCMnNFMFlackhXWGFfMG1JTXZzdjFzVnR5YlNfdHV0eHBfamdkdW1fSTlzdFBkOWVUTG8xamdYODNXOFhLNlZxSHBkVG85R182VmlhamhzZEl0NVJTUzctaXYzeVlfQko2TE1RclFJWjRjWmhuUQ?oc=5",
       "published_at": "2026-12-30T13:36+01:00",
-      "impact": 3
+      "impact": 2
     },
     {
       "id": "92523ab9abe548bf",
@@ -1081,7 +1094,7 @@
       "title_pl": "Akcje Micron tracą 4,5% w obliczu przeceny spółek pamięci",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9QTGI2bnJDZDJrNmhmN204UGRNZ05ZVTlIdUM2alhmR2lxSDFNYzMyY0lFY3NES0FFSDJVaUtDN0c4a3p3Zy0xYVAyWHhZeE1lczV4Q1lPTVo0Wk9IX2xoSG8yWWlzWHZOQVJOdllQVHJsMzFBckx0aGlIUQ?oc=5",
       "published_at": "2026-12-30T13:48+01:00",
-      "impact": 3
+      "impact": 1
     },
     {
       "id": "723aef637781aea1",
@@ -1097,7 +1110,7 @@
       "title_pl": "Spółki cyberbezpieczeństwa rosną po ujawnieniu przez Alphabet naruszenia Google Gemini",
       "url": "https://finance.yahoo.com/technology/ai/articles/cybersecurity-stocks-rise-alphabet-discloses-150744207.html?.tsrc=rss",
       "published_at": "2026-12-30T16:07+01:00",
-      "impact": 3
+      "impact": 2
     },
     {
       "id": "1993e16281b0cacb",
@@ -1129,7 +1142,7 @@
       "title_pl": "Wall Street traci w wyniku niewielkich ruchów, gdy inwestorzy wyczekują protokołów Fed",
       "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-muted-after-wall-st-ends-lower-fed-mins-awaited-5106941",
       "published_at": "2026-12-30T16:49+01:00",
-      "impact": 3
+      "impact": 2
     },
     {
       "id": "ff287eedfa09b69e",
@@ -1153,7 +1166,7 @@
       "title_pl": "S&P 500 i Nasdaq-100: Kontrakty rosną na otwarciu w oczekiwaniu na protokół Fed",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMWlaeVlHb3JDMlNGMktOWlhCUG1lSnVHZW8wZkNUMTNkNEs0c29hQTg5a3lvdlU1aDhxYTdiZ25ibWw3VHlwT0V6dVdCNFFzR0FqSnlNU2dTQlZhMDJIMXp5SnczYVBxYzNWTnk3SzNlOXNXRTJqZ2FJdW5IVDl4R2NtT19Jc2o4Z2FZTVFiUUMzeEhGd2tobnBtLVc4RUt3SFpIVkJGSmpERmRIdXpxSHRSUzZMSzdBc2ZPX0JIX29DMlU?oc=5",
       "published_at": "2026-12-30T15:47+01:00",
-      "impact": 3
+      "impact": 1
     },
     {
       "id": "a2324a51631fd3c8",
@@ -1161,7 +1174,7 @@
       "title_pl": "Giełdy w Kanadzie lekko w górę przed protokołami Fed; ustawiony na 12% roczny wzrost",
       "url": "https://www.investing.com/news/stock-market-news/canada-futures-flat-ahead-of-fed-minutes-tests-tsxs-12-annual-rally-5107307",
       "published_at": "2026-12-30T15:44+01:00",
-      "impact": 3
+      "impact": 2
     },
     {
       "id": "4ccb6c26f24105d3",
@@ -1169,7 +1182,7 @@
       "title_pl": "Trump: Rozmawiałem z Putinem o wojnie w Ukrainie i czuję, że chce jej końca",
       "url": "https://www.financialjuice.com/News/9911728/Trump-I-just-spoke-to-Putin-concerning-the-war-between-Russia-and-Ukraine-I-get-a-strong-feeling-Putin-would-like-to-end-the-war---Truth-Social.aspx?xy=rss",
       "published_at": "2026-12-30T14:50+01:00",
-      "impact": 4
+      "impact": 3
     },
     {
       "id": "c01c5378ae09e56a",
@@ -1177,7 +1190,7 @@
       "title_pl": "Otwarcie Wall Street niewiele się zmieniło po dwudniowym spadku, ze szczególnym uwzględnieniem minut Fed",
       "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-muted-after-wall-st-ends-lower-fed-mins-awaited-5106941",
       "published_at": "2026-12-30T15:35+01:00",
-      "impact": 3
+      "impact": 2
     },
     {
       "id": "dc4a418432be0924",
@@ -1185,7 +1198,7 @@
       "title_pl": "S&P i Nasdaq otwierają się wyżej w związku ze wzrostem cen akcji spółek z branży chipów i cyberbezpieczeństwa — śledź na żywo",
       "url": "https://www.marketwatch.com/bulletins/redirect/go?g=af5e23d5-2dad-43c1-aa9a-d812ae0393fc&mod=mw_rss_bulletins",
       "published_at": "2026-12-30T15:32+01:00",
-      "impact": 3
+      "impact": 2
     },
     {
       "id": "db1fb2512cfe1568",
@@ -1303,7 +1316,7 @@
       "id": "bd71e04023a2a2ae",
       "title_original": "Fed minutes to detail debate over inflation, longer-term economic changes",
       "title_pl": "Protokoły Fed szczegółowo opisujące debatu o inflacji",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOb0VORjF0NlN4VGdKZ0NLY1EzQ2RKeEdEQ1dEOGtNaExSYUhvUlhuRmRRUGw0N2llUGdwN0ZmRWJubkFMWFlDbUlrS2lvY0l4ZFFlSTVYakZNRWNBN1NhUG92VjFBMjQyVlpoYUJlelJndG55ZDVpTGRGSTRrZkUxU0NIX1J0QjEwY3BWaWx4OFNsa2JqdWdYMTZqMA?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOEVIUWxKaG53UXROWGlEUllCOU5lZWZiX1JVbGFTZHVxN21rNGRUR0gxd0g3c3hHWEUtcmU3SWFEQi16VUNJNmJQSWFCSllxRFdrTmRRekhsd0xwRWM0THo2RUgwaTJzSVJwa2FyTWc0WC1kSTB5LTJpZEZQS19iR0I0TFE2Q1E1TTNUNTVCMlg0OE5VbV9iSkplY3dlczVqdVdOaGMwbUtYVjdhNHB4NHZGMlk?oc=5",
       "published_at": "2026-12-30T12:01+01:00",
       "impact": 3
     },
@@ -1897,7 +1910,7 @@
       "title_pl": "EIA: Zapasy olejów opałowych w USA osiągnęły najwyższy poziom od 10 miesięcy, PADD3 zbliża się do poziomów sprzed wojny",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUkNjckpMM3FqN0JTSFpqMnh1Sjc4LU02WDJWWjVjanJTeVJidVVmVk43VlVSa2MybkhxaE1rQmZXYTdQdzZPLTVZNlFUd2NKZ2dvUlZuOVd3NWttYzJoY25fM3ZOb2Q5RTRMWnlFOG04d19PM2xCUU5ISW82ZVRMZDJFZnphenNweG91d1VOMEh5Sl81NjNBVlFhbFd2NzNyRDMwd21ReU4xRUdzRmM4?oc=5",
       "published_at": "2026-12-30T18:35+01:00",
-      "impact": 3
+      "impact": 1
     },
     {
       "id": "848b791706fccaa9",
@@ -1905,7 +1918,7 @@
       "title_pl": "Spadek Dow Jones o 368 punktów napędzany stratami akcji NVIDIA Corp. i Nike",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZmRjTnYwa1g4WUsxTi11OE1UMW43RTdOM1R3cUVNc2UtbUY2VjM0YWwyR1VkLWRhbHVYdFAxcVJKUWQxU2g2LVY3X3hGb0h6eUpmalpqSUNhb3Y1bFZSblJaRlV3RHk1c2V3WHk5blIxVC1sdEdKRklQVElsa2lvUUo0MnhpSUx4YkJIV0xRWGxhTWM?oc=5",
       "published_at": "2026-12-30T18:13+01:00",
-      "impact": 3
+      "impact": 2
     },
     {
       "id": "35c51af2bbea7460",
@@ -1913,7 +1926,7 @@
       "title_pl": "CrowdStrike i firmy z branży cyberbezpieczeństwa zyskują wraz z nasileniem ataków hakerskich, Nvidia traci: dzisiejsza giełda",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcVh3T1diTFVXcWhUMXYxb0hTTHlvblhna0puV3hXczdYdmNOQkRTejAwcGJ0R05VWHFfR0dYMERYRlBubE1BeTludkhCQlBKajRoajA4eno1bTJ5WjBoT2NDem5tU1NwMHZNbW5qSEZmNDdOaWFtV01xdGJNUU1vTTdxclRVSzJjdVU1VHJLb1I1WDNmMWRTYnlUN2FxOFlZMTQ4cWgtZ3Zha293eWI2ODdsbw?oc=5",
       "published_at": "2026-12-30T18:54+01:00",
-      "impact": 3
+      "impact": 1
     },
     {
       "id": "c1e319a9bcabd092",
@@ -1921,7 +1934,7 @@
       "title_pl": "Wall Street spada, stawiając pod znakiem zapytania rajd św. Mikołaja; uwaga na protokół Fed",
       "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-muted-after-wall-st-ends-lower-fed-mins-awaited-5106941",
       "published_at": "2026-12-30T19:01+01:00",
-      "impact": 3
+      "impact": 2
     },
     {
       "id": "8995b7c2fdeb1d80",
@@ -1937,7 +1950,15 @@
       "title_pl": "Giełda dzisiaj, 30 grudnia 2026 r.: spadki na Wall Street przed protokołem Fed w miarę wygasania rajdu Świętego Mikołaja",
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQQ0tOTklWNHpiTWtmN0NMYlZsMlVSTlZaOTl2M0ZLWEVfT3ZReWpLdDZyN0NIZHFRczdOQXVQWXJXTTBEQ0lCRWlVZElMbThpUm1KVjlTampXX1RhV0VrZm8yNFU2VERyOVp3TDBXS284TmNWS1owMnRaUFhrVnBMMnNxZ3pkbE9YMExnYXNIUkF1bnFtdWRGMl9lWVRNSnVValM1YnN0cDdYZXBjQmNsZDB3TWh2azA5dF9QbncwdlV5dXRFaXNtX1Q3VDc5RkFuZ2lJYi1R?oc=5",
       "published_at": "2026-12-30T17:05+01:00",
-      "impact": 3
+      "impact": 1
+    },
+    {
+      "id": "864be976fc43d956",
+      "title_original": "Hackers unsuccessfully tried to compromise Anthropic at the same time as Google's breach - Source $GOOGL $ANT",
+      "title_pl": "Hakerzy bezskutecznie próbowali złamać zabezpieczenia Anthropic w tym samym czasie, gdy włamano się do Google – źródło $GOOGL $ANT",
+      "url": "https://www.financialjuice.com/News/9911990/Hackers-unsuccessfully-tried-to-compromise-Anthropic-at-the-same-time-as-Googles-breach---Source-GOOGL-ANT.aspx?xy=rss",
+      "published_at": "2026-12-30T19:32+01:00",
+      "impact": 4
     }
   ]
 }
