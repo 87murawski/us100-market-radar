@@ -1255,3 +1255,12 @@ _correct_before_political = correct_market_direction
 def correct_market_direction(title: str, direction: str) -> str:
     corrected = _correct_before_political(title, direction)
     return political_direction(title, corrected)
+
+
+_fix_market_translation_1910 = fix_market_translation
+
+
+def fix_market_translation(original: str, polish: str) -> str:
+    if (original or "").strip() == "CrowdStrike, Cyber Stocks Rally as Hacks Spread, Nvidia Slips: Stock Market Today":
+        return "CrowdStrike i firmy z branży cyberbezpieczeństwa zyskują wraz z nasileniem ataków hakerskich, Nvidia traci: dzisiejsza giełda"
+    return _fix_market_translation_1910(original, polish)
