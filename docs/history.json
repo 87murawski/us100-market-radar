@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T11:31:21+01:00",
-  "updated_label": "Historia zaktualizowana: 30.12.2026 11:31 (czas PL)",
+  "updated_at": "2026-12-30T11:35:52+01:00",
+  "updated_label": "Historia zaktualizowana: 30.12.2026 11:35 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-30T10:31:21+00:00",
+  "last_headline_ai_at": "2026-12-30T10:35:52+00:00",
   "items": [
     {
       "id": "86cf7b0ad07b0985",
@@ -67,9 +67,9 @@
     },
     {
       "id": "d61bd87dbb552b30",
-      "title_pl": "Jensen Huang przekazuje akcje Nvidii na cele dobroczynne",
+      "title_pl": "Jensen Huang przekazuje akcje Nvidii na cele charytatywne",
       "title_original": "Jensen Huang gifts 933,000 Nvidia shares to his foundation and a donor fund",
-      "summary_pl": "Darczyńca przekazuje blisko milion akcji spółki na fundację i fundusz.",
+      "summary_pl": "Darowizna akcji przez szefa Nvidii to istotna transakcja insidera, choć o ograniczonym wpływie na sesję.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -82,9 +82,9 @@
     },
     {
       "id": "61b4ce9ad02f825f",
-      "title_pl": "Rentowności obligacji skarbowych rosną przed publikacją protokołu Fed",
+      "title_pl": "Rentowność obligacji rośnie przed protokołem Fed",
       "title_original": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
-      "summary_pl": "Wyższe rentowności obligacji obniżają wyceny spółek wzrostowych z sektora technologicznego i obciążają US100.",
+      "summary_pl": "Wyższe rentowności obligacji skarbowych USA negatywnie wpływają na wyceny spółek technologicznych.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -2150,9 +2150,9 @@
     {
       "date": "2026-12-30",
       "date_pl": "środa, 30.12.2026",
-      "headline_pl": "Nasdaq liderem spadków na Wall Street w obliczu przeceny akcji technologicznych i oczekiwań na protokół Fed",
+      "headline_pl": "Spadek akcji technologicznych i chipów AI przed publikacją protokołu Fed oraz przy rosnących rentownościach obligacji",
       "headline_source": "gemini",
-      "items_sig": "2d51bb77ba2c",
+      "items_sig": "1eb56e4bff22",
       "items": [
         {
           "id": "86cf7b0ad07b0985",
@@ -2216,9 +2216,9 @@
         },
         {
           "id": "d61bd87dbb552b30",
-          "title_pl": "Jensen Huang przekazuje akcje Nvidii na cele dobroczynne",
+          "title_pl": "Jensen Huang przekazuje akcje Nvidii na cele charytatywne",
           "title_original": "Jensen Huang gifts 933,000 Nvidia shares to his foundation and a donor fund",
-          "summary_pl": "Darczyńca przekazuje blisko milion akcji spółki na fundację i fundusz.",
+          "summary_pl": "Darowizna akcji przez szefa Nvidii to istotna transakcja insidera, choć o ograniczonym wpływie na sesję.",
           "category": "RYNEK",
           "impact": 3,
           "direction": "NEUTRALNY",
@@ -2231,9 +2231,9 @@
         },
         {
           "id": "61b4ce9ad02f825f",
-          "title_pl": "Rentowności obligacji skarbowych rosną przed publikacją protokołu Fed",
+          "title_pl": "Rentowność obligacji rośnie przed protokołem Fed",
           "title_original": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
-          "summary_pl": "Wyższe rentowności obligacji obniżają wyceny spółek wzrostowych z sektora technologicznego i obciążają US100.",
+          "summary_pl": "Wyższe rentowności obligacji skarbowych USA negatywnie wpływają na wyceny spółek technologicznych.",
           "category": "MAKRO",
           "impact": 3,
           "direction": "NEUTRALNY",
