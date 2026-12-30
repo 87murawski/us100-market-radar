@@ -1,66 +1,78 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T22:11:06+01:00",
-  "updated_time_pl": "22:11",
-  "updated_label": "Aktualizacja: 22:11 (czas PL) · UWAGA: problem z danymi",
+  "updated_at": "2026-12-30T22:14:31+01:00",
+  "updated_time_pl": "22:14",
+  "updated_label": "Aktualizacja: 22:14 (czas PL)",
   "market": {
     "symbol": "NQ=F",
-    "label": "US100 (NQ=F · opóźnienie ok. 10 min · nie XTB)",
-    "price": 27698.25,
-    "price_pl": "27 698,2",
-    "prev_close": 27911.21,
-    "change_pct": -0.763,
-    "change_pl": "-0,76% · vs zamknięcie ^NDX",
+    "label": "US100 (NQ=F · CNBC · notowanie z 22:13, sprzed 1 min · nie XTB)",
+    "price": 27797.25,
+    "price_pl": "27 797,2",
+    "prev_close": 28020.29,
+    "change_pct": -0.796,
+    "change_pl": "-0,80% · vs zamknięcie ^NDX",
     "market_open": true,
-    "data_stale": true,
-    "status": "STARE DANE",
-    "last_trade_pl": "30.12.2026 21:04",
-    "last_trade_ts": 1798661099,
-    "day_high": null,
-    "day_low": null,
+    "data_stale": false,
+    "status": "OTWARTY",
+    "last_trade_pl": "30.12.2026 22:13",
+    "last_trade_ts": 1798665180,
+    "day_high": 28196.0,
+    "day_low": 27631.0,
     "data_ok": true,
-    "note": "Uwaga: Notowania US100 są nieaktualne, mimo że rynek jest otwarty. Cena kontraktu futures NQ=F z Yahoo Finance jest opóźniona o ok. 10 min i może różnić się od XTB. Tendencja i strzałka 'teraz' są liczone na żywo z QQQ. Zmiana vs zamknięcie ^NDX: 27 911,21.",
+    "note": "Cena kontraktu futures NQ=F z CNBC: notowanie z 22:13, sprzed 1 min; może różnić się od XTB. Tendencja i strzałka 'teraz' są liczone na żywo z QQQ. Zmiana vs zamknięcie ^NDX: 28 020,29.",
     "live_qqq": {
       "symbol": "QQQ",
-      "price": 669.57,
+      "price": 669.35,
       "prev_close": 674.72,
-      "change_pct": -0.763,
-      "time_pl": "22:10",
-      "time_ts": 1798665055,
-      "label": "QQQ na żywo: -0,76% (22:10) · nie XTB",
-      "change_15m_pct": -0.048,
-      "change_15m_label": "15 min: -0,05%"
+      "change_pct": -0.796,
+      "time_pl": "22:14",
+      "time_ts": 1798665269,
+      "label": "QQQ na żywo: -0,80% (22:14) · nie XTB",
+      "change_15m_pct": -0.03,
+      "change_15m_label": "15 min: -0,03%"
     },
     "change_reference": "vs zamknięcie ^NDX",
-    "delay_minutes": 10,
-    "change_from": "QQQ"
+    "delay_minutes": 1,
+    "price_provider": "CNBC",
+    "day_range_source": "NQ=F",
+    "change_from": "QQQ",
+    "futures_feed": {
+      "problem": "cena NQ=F z Yahoo ma 69 min",
+      "attempts": [
+        "Yahoo 5m/2d: błąd ValueError",
+        "Yahoo 15m/1d query2: błąd ValueError",
+        "CNBC 1m: aktualne",
+        "CNBC notowanie: aktualne"
+      ],
+      "resolved_by": "CNBC @ND.1 1D"
+    }
   },
   "trend": {
     "status": "SPADKOWY",
-    "basis": "Trend na żywo: QQQ 22:10",
-    "detail": "EMA20 < EMA50 · RSI 45 · QQQ -0,76% (po sesji)",
-    "ema5": 669.16,
-    "ema20": 669.62,
-    "ema50": 672.0,
-    "rsi14": 45.2,
-    "atr14": 1.35,
-    "ema_gap_atr": -1.757,
-    "ema20_slope_1h": -0.07,
-    "close_15m": 669.57,
-    "strength": 1,
+    "basis": "Trend na żywo: QQQ 22:14",
+    "detail": "EMA20 < EMA50 · RSI 44 · QQQ -0,80% (po sesji)",
+    "ema5": 669.09,
+    "ema20": 669.6,
+    "ema50": 671.99,
+    "rsi14": 43.9,
+    "atr14": 1.36,
+    "ema_gap_atr": -1.765,
+    "ema20_slope_1h": -0.09,
+    "close_15m": 669.35,
+    "strength": 0,
     "confirmed": true,
     "edge_strong": false,
     "interval": "15m",
     "source": "QQQ",
-    "source_time_pl": "22:10",
-    "source_change_pct": -0.763,
+    "source_time_pl": "22:14",
+    "source_change_pct": -0.796,
     "move_now": {
       "status": "KONSOLIDACJA",
       "label": "teraz",
       "basis": "1m · ostatnie 25 min · QQQ",
-      "bar_ts": 1798665055,
+      "bar_ts": 1798665269,
       "range_high": 671.07,
-      "range_low": 668.93,
+      "range_low": 669.09,
       "source": "QQQ"
     }
   },
@@ -100,9 +112,9 @@
       "impact": 1,
       "direction": "SPADKOWY",
       "ai": "gemini",
-      "sentiment_pl": "NIEKORZYSTNA",
       "pierwsza_publikacja": "2026-12-30T21:11+00:00",
       "wplyw_spozniona": true,
+      "sentiment_pl": "NIEKORZYSTNA",
       "wplyw": 1,
       "wplyw_pl": "minimalny",
       "wplyw_powod": "zapowiedź protokołu Fed (spóźniona, agregator)",
@@ -496,14 +508,14 @@
     }
   ],
   "analysis": {
-    "text_pl": "(22:01) NQ=F: 27 698,2 (-0,80% dziś), opóźnienie ok. 10 min, nie XTB; ostatnio +15 pkt w 30 min, +87 pkt w 60 min; zakres dnia 27 631,0 (20:30) do 28 196,0 (13:45). Najbliższe poziomy: wsparcie 27 631,0 (dołek dnia z 20:30), opór 27 708,6 (EMA20). Tendencja 15m jest umiarkowanie spadkowa, ale bez wyraźnej przewagi sprzedających (RSI 44). Ostatnia ważna wiadomość (19:32): „Hakerzy bezskutecznie próbowali przejąć Anthropic w tym samym czasie co Google”; dalej liczy się utrzymanie 27 631,0 lub wybicie 27 708,6. Uwaga: dane rynkowe lub połączenie wymagają sprawdzenia.",
+    "text_pl": "(22:14) NQ=F: 27 797,2 (-0,80% dziś), CNBC, notowanie z 22:13, sprzed 1 min, nie XTB; ostatnio +2 pkt w 30 min, +96 pkt w 60 min; zakres dnia 27 631,0 (20:42) do 28 196,0 (13:46) według NQ=F. Najbliższe poziomy w skali NQ=F: wsparcie 27 631,0 (lokalny dołek 15m z 20:30 / dołek dnia z 20:42), opór 27 807,6 (EMA20). Tendencja 15m jest umiarkowanie spadkowa, ale bez wyraźnej przewagi sprzedających (RSI 44). Ostatnia ważna wiadomość (19:32): „Hakerzy bezskutecznie próbowali skompromitować Anthropic w tym samym czasie co Google”; dalej liczy się utrzymanie 27 631,0 lub wybicie 27 807,6.",
     "source": "fallback",
-    "generated_at_pl": "22:01",
-    "generated_at": "2026-12-30T21:01:35+00:00",
+    "generated_at_pl": "22:14",
+    "generated_at": "2026-12-30T21:14:31+00:00",
     "concrete": true,
     "analysis_version": 8,
     "facts_sig": {
-      "price": 27698.25,
+      "price": 27797.25,
       "trend": "SPADKOWY",
       "move_now": "KONSOLIDACJA",
       "price_symbol": "NQ=F",
@@ -515,24 +527,22 @@
         ""
       ]
     },
-    "refresh_reason": "zmiana tendencji",
+    "refresh_reason": "ruch ceny",
     "verified_levels": [
-      27698.25,
-      27920.5,
+      27797.25,
+      28020.29,
       28196.0,
       27631.0,
-      27708.6,
-      27807.9,
-      27708.6,
-      27745.8,
-      27631.0,
-      27535.6
-    ],
-    "health_warning_pl": "Uwaga: dane rynkowe lub połączenie wymagają sprawdzenia."
+      27807.6,
+      27906.9,
+      27807.6,
+      27845.0,
+      27631.0
+    ]
   },
   "meta": {
     "ai": "gemini",
-    "ai_note": "gemini-3.5-flash-lite",
+    "ai_note": "bez nowych zapytań do Gemini (oszczędzanie limitu)",
     "news_count": 20,
     "feeds": [
       "FinancialJuice: 100",
@@ -551,7 +561,7 @@
       "Google News Nasdaq: 100",
       "Google News Fed: 100",
       "Google News Big Tech: 100",
-      "Google News Geopolitics: 51",
+      "Google News Geopolitics: 49",
       "Federal Reserve: 20"
     ],
     "push_sent": [],
@@ -723,22 +733,26 @@
     "push_retry": {}
   },
   "health": {
-    "status": "error",
-    "checked_at": "2026-12-30T22:11:21+01:00",
-    "message_pl": "Uwaga: Notowania US100 są nieaktualne, mimo że rynek jest otwarty.",
+    "status": "warning",
+    "checked_at": "2026-12-30T22:14:36+01:00",
+    "message_pl": "Radar działa z ograniczeniami: Problem z podstawowym kanałem kontraktów: cena NQ=F z Yahoo ma 69 min. Radar automatycznie używa zapasowych danych: CNBC @ND.1 1D.",
     "issues": [
       {
-        "code": "market_stale",
+        "code": "futures_feed",
         "severity": "critical",
-        "message": "Notowania US100 są nieaktualne, mimo że rynek jest otwarty."
+        "message": "Problem z podstawowym kanałem kontraktów: cena NQ=F z Yahoo ma 69 min. Radar automatycznie używa zapasowych danych: CNBC @ND.1 1D.",
+        "auto_fallback": true,
+        "fallback_source": "CNBC @ND.1 1D"
       }
     ],
-    "auto_fixes": [],
+    "auto_fixes": [
+      "automatyczne źródło zapasowe: CNBC @ND.1 1D"
+    ],
     "price_checks": [
       {
         "source": "^NDX",
         "type": "cena kontraktu względem indeksu",
-        "difference_pct": 0.519,
+        "difference_pct": 0.878,
         "ok": true
       }
     ],
@@ -775,9 +789,9 @@
     "alerts": {
       "market_stale": {
         "since": "2026-12-30T21:01:38+00:00",
-        "count": 4,
+        "count": 0,
         "sent_at": "2026-12-30T21:06:01+00:00",
-        "healthy": 0
+        "healthy": 1
       }
     }
   }
