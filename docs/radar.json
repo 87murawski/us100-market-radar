@@ -1,49 +1,49 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-31T00:31:22+01:00",
-  "updated_time_pl": "00:31",
-  "updated_label": "Aktualizacja: 00:31 (czas PL)",
+  "updated_at": "2026-12-31T00:35:52+01:00",
+  "updated_time_pl": "00:35",
+  "updated_label": "Aktualizacja: 00:36 (czas PL)",
   "market": {
     "symbol": "NQ=F",
-    "label": "US100 (NQ=F · CNBC · notowanie z 00:29, sprzed 2 min · nie XTB)",
-    "price": 27776.5,
-    "price_pl": "27 776,5",
-    "prev_close": 28018.3,
-    "change_pct": -0.863,
-    "change_pl": "-0,86% · zmiana QQQ vs zamknięcie QQQ",
+    "label": "US100 (NQ=F · CNBC · notowanie z 00:34, sprzed 1 min · nie XTB)",
+    "price": 27803.0,
+    "price_pl": "27 803,0",
+    "prev_close": 28019.59,
+    "change_pct": -0.773,
+    "change_pl": "-0,77% · zmiana QQQ vs zamknięcie QQQ",
     "market_open": true,
     "data_stale": false,
     "status": "OTWARTY",
-    "last_trade_pl": "31.12.2026 00:29",
-    "last_trade_ts": 1798673340,
+    "last_trade_pl": "31.12.2026 00:34",
+    "last_trade_ts": 1798673640,
     "day_high": 27835.0,
     "day_low": 27764.5,
     "data_ok": true,
-    "note": "Cena kontraktu futures NQ=F z CNBC: notowanie z 00:29, sprzed 2 min; może różnić się od XTB. Tendencja i strzałka 'teraz' są liczone na żywo z QQQ. Podana zmiana procentowa dotyczy QQQ względem jego poprzedniego zamknięcia (674,72), a nie NQ=F.",
+    "note": "Cena kontraktu futures NQ=F z CNBC: notowanie z 00:34, sprzed 1 min; może różnić się od XTB. Tendencja i strzałka 'teraz' są liczone na żywo z QQQ. Podana zmiana procentowa dotyczy QQQ względem jego poprzedniego zamknięcia (674,72), a nie NQ=F.",
     "live_qqq": {
       "symbol": "QQQ",
-      "price": 668.9,
+      "price": 669.51,
       "prev_close": 674.72,
-      "change_pct": -0.863,
-      "time_pl": "00:30",
-      "time_ts": 1798673426,
-      "label": "QQQ na żywo: -0,86% (00:30) · nie XTB",
-      "change_15m_pct": 0.001,
-      "change_15m_label": "15 min: +0,00%"
+      "change_pct": -0.773,
+      "time_pl": "00:35",
+      "time_ts": 1798673752,
+      "label": "QQQ na żywo: -0,77% (00:35) · nie XTB",
+      "change_15m_pct": 0.111,
+      "change_15m_label": "15 min: +0,11%"
     },
     "change_reference": "zmiana QQQ vs zamknięcie QQQ",
-    "delay_minutes": 2,
+    "delay_minutes": 1,
     "price_provider": "CNBC",
     "day_range_source": "NQ=F",
     "day_range_provider": "CNBC",
     "change_from": "QQQ",
     "change_basis": {
       "symbol": "QQQ",
-      "price": 668.9,
+      "price": 669.51,
       "reference": 674.72
     },
     "futures_feed": {
-      "problem": "cena NQ=F z Yahoo ma 26 min",
+      "problem": "cena NQ=F z Yahoo ma 30 min",
       "attempts": [
         "Yahoo 5m/2d: błąd ValueError",
         "Yahoo 15m/1d query2: błąd ValueError",
@@ -55,29 +55,29 @@
   },
   "trend": {
     "status": "SPADKOWY",
-    "basis": "Trend na żywo: QQQ 00:30",
-    "detail": "EMA20 < EMA50 · RSI 41 · QQQ -0,86% (po sesji)",
-    "ema5": 669.14,
-    "ema20": 669.47,
-    "ema50": 671.22,
-    "rsi14": 41.5,
-    "atr14": 0.94,
-    "ema_gap_atr": -1.856,
-    "ema20_slope_1h": -0.19,
-    "close_15m": 668.9,
-    "strength": 0,
+    "basis": "Trend na żywo: QQQ 00:35",
+    "detail": "EMA20 < EMA50 · RSI 47 · QQQ -0,77% (po sesji)",
+    "ema5": 669.34,
+    "ema20": 669.5,
+    "ema50": 671.17,
+    "rsi14": 46.9,
+    "atr14": 0.91,
+    "ema_gap_atr": -1.821,
+    "ema20_slope_1h": -0.16,
+    "close_15m": 669.51,
+    "strength": 1,
     "confirmed": true,
-    "edge_strong": true,
+    "edge_strong": false,
     "interval": "15m",
     "source": "QQQ",
-    "source_time_pl": "00:30",
-    "source_change_pct": -0.863,
+    "source_time_pl": "00:35",
+    "source_change_pct": -0.773,
     "move_now": {
       "status": "KONSOLIDACJA",
       "label": "teraz",
       "basis": "1m · ostatnie 25 min · QQQ",
-      "bar_ts": 1798673426,
-      "range_high": 670.16,
+      "bar_ts": 1798673752,
+      "range_high": 669.64,
       "range_low": 668.74,
       "source": "QQQ"
     }
@@ -517,14 +517,14 @@
     }
   ],
   "analysis": {
-    "text_pl": "(00:31) NQ=F: 27 776,5 (-0,86% wg QQQ), CNBC, notowanie z 00:29, sprzed 2 min, nie XTB; ostatnio -46 pkt w 30 min, -36 pkt w 60 min; zakres dnia 27 764,5 (00:15) do 27 835,0 (00:00) według NQ=F. Najbliższe poziomy w skali NQ=F: wsparcie 27 764,5 (dołek dnia z 00:15), opór 27 800,2 (EMA20). Tendencja 15m jest spadkowa, przewagę mają sprzedający (RSI 42). Ostatnia ważna wiadomość (23:53): „Hutsi z Jemenu żądają ewakuacji wieżowca komercyjnego w Rijadzie: rzecznik wojskowy twierdzi, że jest to cel wojskowy”; dalej liczy się utrzymanie 27 764,5 lub wybicie 27 800,2.",
-    "source": "fallback",
-    "generated_at_pl": "00:31",
-    "generated_at": "2026-12-30T23:31:22+00:00",
+    "text_pl": "(00:35) Od 23:35 cena wzrosła o -12 pkt (-0,04%) do poziomu 27 803,0 (NQ=F (CNBC, notowanie z 00:34, sprzed 1 min), nie XTB). Szczyt dnia wyniósł 27 835,0 o 00:00, a dołek 27 633,2 (według NQ=F); najbliższy opór to 27 835,0, a wsparcie 27 764,5 w skali NQ=F, przy czym brak wyraźnej przewagi ze względu na brak potwierdzenia. O godzinie 23:53 podano wiadomość: „Hutsi z Jemenu żądają ewakuacji wieżowca komercyjnego w Rijadzie: rzecznik wojskowy twierdzi, że jest to cel wojskowy”; dalej liczy się pilnowanie poziomu 27 764,5 lub wybicie 27 835,0.",
+    "source": "gemini",
+    "generated_at_pl": "00:35",
+    "generated_at": "2026-12-30T23:35:52+00:00",
     "concrete": true,
     "analysis_version": 8,
     "facts_sig": {
-      "price": 27776.5,
+      "price": 27803.0,
       "trend": "SPADKOWY",
       "move_now": "KONSOLIDACJA",
       "price_symbol": "NQ=F",
@@ -535,18 +535,18 @@
       ],
       "price_provider": "CNBC"
     },
-    "refresh_reason": "zmiana strzałki teraz",
+    "refresh_reason": "ruch ceny",
     "verified_levels": [
-      27776.5,
-      28018.3,
+      27803.0,
+      28019.59,
       27835.0,
       27764.5,
-      27800.2,
-      27872.8,
-      27800.2,
+      27802.6,
+      27871.9,
       27835.0,
+      27867.6,
       27764.5,
-      27632.0
+      27633.2
     ]
   },
   "meta": {
@@ -568,7 +568,7 @@
       "Yahoo Finance AAPL: 20",
       "Yahoo Finance MSFT: 20",
       "Google News Nasdaq: 100",
-      "Google News Fed: BLAD HTTPError",
+      "Google News Fed: 100",
       "Google News Big Tech: 100",
       "Google News Geopolitics: 53",
       "Federal Reserve: 20"
@@ -579,7 +579,7 @@
       "last_attempt_at": "2026-12-30T22:41:02+00:00",
       "last_ok": true,
       "last_success_at": "2026-12-30T22:41:02+00:00",
-      "analysis_ai_attempt_at": "2026-12-30T22:35:53+00:00",
+      "analysis_ai_attempt_at": "2026-12-30T23:35:52+00:00",
       "limited_models": {},
       "rate_limited": false,
       "submitted_news": [
@@ -750,20 +750,15 @@
   },
   "health": {
     "status": "warning",
-    "checked_at": "2026-12-31T00:31:29+01:00",
-    "message_pl": "Radar działa z ograniczeniami: Problem z podstawowym kanałem kontraktów: cena NQ=F z Yahoo ma 26 min. Radar automatycznie używa zapasowych danych: CNBC @ND.1 1D. Niedostępne źródła wiadomości: 1 z 18.",
+    "checked_at": "2026-12-31T00:36:00+01:00",
+    "message_pl": "Radar działa z ograniczeniami: Problem z podstawowym kanałem kontraktów: cena NQ=F z Yahoo ma 30 min. Radar automatycznie używa zapasowych danych: CNBC @ND.1 1D.",
     "issues": [
       {
         "code": "futures_feed",
         "severity": "critical",
-        "message": "Problem z podstawowym kanałem kontraktów: cena NQ=F z Yahoo ma 26 min. Radar automatycznie używa zapasowych danych: CNBC @ND.1 1D.",
+        "message": "Problem z podstawowym kanałem kontraktów: cena NQ=F z Yahoo ma 30 min. Radar automatycznie używa zapasowych danych: CNBC @ND.1 1D.",
         "auto_fallback": true,
         "fallback_source": "CNBC @ND.1 1D"
-      },
-      {
-        "code": "feeds_partial",
-        "severity": "warning",
-        "message": "Niedostępne źródła wiadomości: 1 z 18."
       }
     ],
     "auto_fixes": [
@@ -773,7 +768,7 @@
       {
         "source": "^NDX",
         "type": "cena kontraktu względem indeksu",
-        "difference_pct": 0.803,
+        "difference_pct": 0.899,
         "ok": true
       }
     ],
