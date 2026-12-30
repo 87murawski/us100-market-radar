@@ -1,21 +1,21 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T07:51:08+01:00",
-  "updated_time_pl": "07:51",
-  "updated_label": "Aktualizacja: 07:51 (czas PL)",
+  "updated_at": "2026-12-30T07:55:52+01:00",
+  "updated_time_pl": "07:55",
+  "updated_label": "Aktualizacja: 07:55 (czas PL)",
   "market": {
     "symbol": "NQ=F",
     "label": "US100 (NQ=F · opóźnienie ok. 10 min · nie XTB)",
-    "price": 28135.5,
-    "price_pl": "28 135,5",
+    "price": 28132.5,
+    "price_pl": "28 132,5",
     "prev_close": 28020.75,
-    "change_pct": 0.41,
-    "change_pl": "+0,41% · vs poprzednie rozliczenie NQ=F",
+    "change_pct": 0.399,
+    "change_pl": "+0,40% · vs poprzednie rozliczenie NQ=F",
     "market_open": true,
     "data_stale": false,
     "status": "OTWARTY",
-    "last_trade_pl": "30.12.2026 07:41",
-    "last_trade_ts": 1798612866,
+    "last_trade_pl": "30.12.2026 07:45",
+    "last_trade_ts": 1798613142,
     "day_high": 28169.5,
     "day_low": 27973.5,
     "data_ok": true,
@@ -27,25 +27,25 @@
   "trend": {
     "status": "WZROSTOWY",
     "basis": "Trend: NQ=F (opóźnienie ok. 10 min) · 15m",
-    "detail": "EMA20 > EMA50 · RSI 61",
-    "ema5": 28138.66,
-    "ema20": 28099.26,
-    "ema50": 28080.99,
-    "rsi14": 60.8,
-    "atr14": 32.93,
-    "ema_gap_atr": 0.555,
-    "ema20_slope_1h": 22.81,
-    "close_15m": 28135.5,
-    "strength": 75,
+    "detail": "EMA20 > EMA50 · RSI 60",
+    "ema5": 28136.36,
+    "ema20": 28099.76,
+    "ema50": 28083.43,
+    "rsi14": 60.2,
+    "atr14": 33.08,
+    "ema_gap_atr": 0.494,
+    "ema20_slope_1h": 19.64,
+    "close_15m": 28132.5,
+    "strength": 73,
     "interval": "15m",
     "source": "NQ=F",
     "move_now": {
       "status": "SPADKOWY",
       "label": "teraz",
       "basis": "1m · ostatnie 25 min",
-      "bar_ts": 1798612866,
-      "range_high": 28163.25,
-      "range_low": 28129.5
+      "bar_ts": 1798613142,
+      "range_high": 28161.0,
+      "range_low": 28126.5
     }
   },
   "news": [
@@ -66,20 +66,20 @@
       "sentiment_pl": "NIEKORZYSTNA"
     },
     {
-      "id": "bc681657f4d19588",
-      "source": "Google News Geopolitics / GV Wire",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPb1BiVVdmNW03cHVFRWRBYkk0aHZzeGFrZEl2dHAxcGd3VFFWYUl4ZUNyWVFFUWdCYTZydlM5dnVWOGZFY2w3T3F0QUZQeVI1UTV3STcyY251cVhWVElpTEFYMkNfZWNuZEZWZHpRQXYyWWk2NXhJUWRHQXoydmI5ZHEwOTVVMGxnakQ0bWgxRDJmXzktOVZ3anVyd2xQNDZj?oc=5",
-      "title_original": "Trump Touts Potential 15% Stock Market Rally After US Strikes on Cuba",
-      "published_at": "2026-12-30T03:13+01:00",
-      "time_pl": "03:13",
-      "title_pl": "Trump zachwala potencjalny 15% wzrost na giełdzie po atakach USA na Kubę",
-      "summary_pl": "Wiadomość rynkowa (Google News Geopolitics / GV Wire) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "id": "bf124c38a672d75e",
+      "source": "Google News Fed / اسلام تايمز",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMDR3bks2YUhhaVBMRlR4SXpidzBEdUtnaGFyV3dOMWd2bXFwSVN1NXNjR1ItdC1nR2dHYi1YSGlTb2VPcDEwcUFiR3hGZk9wQ3lEYWtuMUJSUFc0SXdIUXk1SnRGdXloTkxLcVp0VGtpNlBjY0NadHBYbzRFaWlHUFRmMm5YdjhwWFBVQkl6bS1LNkkxbjlmUnZxWXM4aklYek8wZ2ZxRjNORkxV?oc=5",
+      "title_original": "US Treasuries Fall as Attack on Cuba Fuels Fiscal, Inflation Fears",
+      "published_at": "2026-12-30T07:55+01:00",
+      "time_pl": "07:55",
+      "title_pl": "Obligacje skarbowe USA spadają, ponieważ atak na Kubę podsyca obawy związane z finansami publicznymi i inflacją",
+      "summary_pl": "Istotna wiadomość rynkowa (Google News Fed / اسلام تايمز) – warto obserwować reakcję US100.",
       "category": "WAŻNE",
       "impact": 4,
-      "direction": "NEUTRALNY",
+      "direction": "SPADKOWY",
       "ai": "fallback",
       "translated_by": "mt",
-      "sentiment_pl": "NEUTRALNA"
+      "sentiment_pl": "NIEKORZYSTNA"
     },
     {
       "id": "f8ea91e1410b7fd7",
@@ -368,29 +368,29 @@
     }
   ],
   "analysis": {
-    "text_pl": "(07:51) NQ=F: 28 135,5 (+0,41% dziś) [opóźnienie ok. 10 min), nie XTB; ostatnio -11 pkt w 30 min, -6 pkt w 60 min; zakres dnia 27 973,5 (01:15) do 28 169,5 (06:30). Najbliższe poziomy: wsparcie 28 120,8 (lokalny szczyt 15m z 02:45), opór 28 157,2 (lokalny szczyt 15m z 17:45). Tendencja 15m jest wzrostowa, przewagę mają kupujący, a strzałka „teraz” pokazuje ruch w dół (RSI 61). Ostatnia ważna wiadomość (06:02): „Spadek wartości akcji firm produkujących chipy AI w związku z cyberatakiem na Google, ograniczeniami eksportowymi między USA a Chinami oraz rosnącymi rentownościami obligacji skarbowych, które wywiera”; dalej liczy się utrzymanie 28 120,8 lub wybicie 28 157,2.",
+    "text_pl": "(07:55) NQ=F: 28 132,5 (+0,40% dziś) [opóźnienie ok. 10 min), nie XTB; ostatnio -19 pkt w 30 min, -18 pkt w 60 min; zakres dnia 27 973,5 (01:15) do 28 169,5 (06:30). Najbliższe poziomy: wsparcie 28 120,8 (lokalny szczyt 15m z 02:45), opór 28 157,2 (lokalny szczyt 15m z 17:45 / lokalny szczyt 15m z 07:15). Tendencja 15m jest wzrostowa, przewagę mają kupujący, a strzałka „teraz” pokazuje ruch w dół (RSI 60). Ostatnia ważna wiadomość (07:55): „Obligacje skarbowe USA spadają, ponieważ atak na Kubę podsyca obawy związane z finansami publicznymi i inflacją”; dalej liczy się utrzymanie 28 120,8 lub wybicie 28 157,2.",
     "source": "fallback",
-    "generated_at_pl": "07:51",
-    "generated_at": "2026-12-30T06:51:08+00:00",
+    "generated_at_pl": "07:55",
+    "generated_at": "2026-12-30T06:55:52+00:00",
     "concrete": true,
     "analysis_version": 3,
     "facts_sig": {
-      "price": 28135.5,
+      "price": 28132.5,
       "trend": "WZROSTOWY",
       "move_now": "SPADKOWY",
       "price_symbol": "NQ=F",
       "headline_ids": [
         "10d01aee912c579a",
         "9b6058283ff7a02c",
-        "bc681657f4d19588",
+        "bf124c38a672d75e",
         "f8ea91e1410b7fd7"
       ]
     },
-    "refresh_reason": "zmiana strzałki teraz"
+    "refresh_reason": "nowa ważna wiadomość"
   },
   "meta": {
     "ai": "fallback",
-    "ai_note": "gemini-flash-latest: HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do | ponowienie Gemini najwcześniej po 10 min",
+    "ai_note": "gemini-flash-latest: HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do | ponowienie Gemini najwcześniej po 10 min | ponowienie Gemini najwcześniej po 10 min",
     "news_count": 20,
     "feeds": [
       "FinancialJuice: 100",
@@ -409,7 +409,7 @@
       "Google News Nasdaq: 100",
       "Google News Fed: 100",
       "Google News Big Tech: 100",
-      "Google News Geopolitics: 64",
+      "Google News Geopolitics: 62",
       "Federal Reserve: 20"
     ],
     "push_sent": [],

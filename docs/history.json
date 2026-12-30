@@ -1,10 +1,25 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T07:31:22+01:00",
-  "updated_label": "Historia zaktualizowana: 30.12.2026 07:31 (czas PL)",
+  "updated_at": "2026-12-30T07:55:52+01:00",
+  "updated_label": "Historia zaktualizowana: 30.12.2026 07:55 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2026-12-30T05:31:19+00:00",
   "items": [
+    {
+      "id": "bf124c38a672d75e",
+      "title_pl": "Obligacje skarbowe USA spadają, ponieważ atak na Kubę podsyca obawy związane z finansami publicznymi i inflacją",
+      "title_original": "US Treasuries Fall as Attack on Cuba Fuels Fiscal, Inflation Fears",
+      "summary_pl": "Istotna wiadomość rynkowa (Google News Fed / اسلام تايمز) – warto obserwować reakcję US100.",
+      "category": "WAŻNE",
+      "impact": 4,
+      "direction": "SPADKOWY",
+      "sentiment_pl": "NIEKORZYSTNA",
+      "published_at": "2026-12-30T07:55+01:00",
+      "datetime_pl": "30.12.2026 07:55",
+      "source": "Google News Fed / اسلام تايمز",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMDR3bks2YUhhaVBMRlR4SXpidzBEdUtnaGFyV3dOMWd2bXFwSVN1NXNjR1ItdC1nR2dHYi1YSGlTb2VPcDEwcUFiR3hGZk9wQ3lEYWtuMUJSUFc0SXdIUXk1SnRGdXloTkxLcVp0VGtpNlBjY0NadHBYbzRFaWlHUFRmMm5YdjhwWFBVQkl6bS1LNkkxbjlmUnZxWXM4aklYek8wZ2ZxRjNORkxV?oc=5",
+      "ai": "fallback"
+    },
     {
       "id": "4a3dbc4f19ea40fa",
       "title_pl": "Dziś o 3 nad ranem protokół z ostatniego w tym roku posiedzenia Rezerwy Federalnej może ujawnić tempo podwyżek stóp procentowych, przy czym rynki wyceniają prawdopodobieństwo podwyżki stóp w styczniu",
@@ -124,21 +139,6 @@
       "source": "Google News Nasdaq / 5 EYEWITNESS NEWS",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNclUwX0JkOF9pSFNIS1ZORmdrQ2VOMnR0cEMzU2ZlTHlOS2FiLVNtSmpvMHRmNzVNdEZURWV1N29vMVVBNWc0Q05IMUNESE5CWkdTR3VWT1ZidVdZSGF0cHp6Njcwa3Y1d0FHdHZaUHk0OUZkdFhFZWRScXRaUFRwYklqdUpwbDIxNXl2MzUyUkJkNmJKY2xTSVRqM0FqRUFQTTFEUUw4V2tMZjh3Y2c5TnpzMDNxYVQtRUF4N1RR?oc=5",
       "ai": "gemini"
-    },
-    {
-      "id": "bc681657f4d19588",
-      "title_pl": "Trump zachwala potencjalny 15% wzrost na giełdzie po atakach USA na Kubę",
-      "title_original": "Trump Touts Potential 15% Stock Market Rally After US Strikes on Cuba",
-      "summary_pl": "Wiadomość rynkowa (Google News Geopolitics / GV Wire) dotycząca spółek lub nastrojów na giełdzie USA.",
-      "category": "WAŻNE",
-      "impact": 4,
-      "direction": "NEUTRALNY",
-      "sentiment_pl": "NEUTRALNA",
-      "published_at": "2026-12-30T03:13+01:00",
-      "datetime_pl": "30.12.2026 03:13",
-      "source": "Google News Geopolitics / GV Wire",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPb1BiVVdmNW03cHVFRWRBYkk0aHZzeGFrZEl2dHAxcGd3VFFWYUl4ZUNyWVFFUWdCYTZydlM5dnVWOGZFY2w3T3F0QUZQeVI1UTV3STcyY251cVhWVElpTEFYMkNfZWNuZEZWZHpRQXYyWWk2NXhJUWRHQXoydmI5ZHEwOTVVMGxnakQ0bWgxRDJmXzktOVZ3anVyd2xQNDZj?oc=5",
-      "ai": "fallback"
     },
     {
       "id": "a17937c201cbb228",
@@ -2060,10 +2060,25 @@
     {
       "date": "2026-12-30",
       "date_pl": "środa, 30.12.2026",
-      "headline_pl": "Trump zachwala potencjalny 15% wzrost na giełdzie po atakach USA na Kubę",
+      "headline_pl": "Spadek wartości akcji firm produkujących chipy AI w związku z cyberatakiem na Google",
       "headline_source": "fallback",
-      "items_sig": "a902f9e1148c",
+      "items_sig": "be95cf3c5ef1",
       "items": [
+        {
+          "id": "bf124c38a672d75e",
+          "title_pl": "Obligacje skarbowe USA spadają, ponieważ atak na Kubę podsyca obawy związane z finansami publicznymi i inflacją",
+          "title_original": "US Treasuries Fall as Attack on Cuba Fuels Fiscal, Inflation Fears",
+          "summary_pl": "Istotna wiadomość rynkowa (Google News Fed / اسلام تايمز) – warto obserwować reakcję US100.",
+          "category": "WAŻNE",
+          "impact": 4,
+          "direction": "SPADKOWY",
+          "sentiment_pl": "NIEKORZYSTNA",
+          "published_at": "2026-12-30T07:55+01:00",
+          "datetime_pl": "30.12.2026 07:55",
+          "source": "Google News Fed / اسلام تايمز",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMDR3bks2YUhhaVBMRlR4SXpidzBEdUtnaGFyV3dOMWd2bXFwSVN1NXNjR1ItdC1nR2dHYi1YSGlTb2VPcDEwcUFiR3hGZk9wQ3lEYWtuMUJSUFc0SXdIUXk1SnRGdXloTkxLcVp0VGtpNlBjY0NadHBYbzRFaWlHUFRmMm5YdjhwWFBVQkl6bS1LNkkxbjlmUnZxWXM4aklYek8wZ2ZxRjNORkxV?oc=5",
+          "ai": "fallback"
+        },
         {
           "id": "4a3dbc4f19ea40fa",
           "title_pl": "Dziś o 3 nad ranem protokół z ostatniego w tym roku posiedzenia Rezerwy Federalnej może ujawnić tempo podwyżek stóp procentowych, przy czym rynki wyceniają prawdopodobieństwo podwyżki stóp w styczniu",
@@ -2183,21 +2198,6 @@
           "source": "Google News Nasdaq / 5 EYEWITNESS NEWS",
           "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNclUwX0JkOF9pSFNIS1ZORmdrQ2VOMnR0cEMzU2ZlTHlOS2FiLVNtSmpvMHRmNzVNdEZURWV1N29vMVVBNWc0Q05IMUNESE5CWkdTR3VWT1ZidVdZSGF0cHp6Njcwa3Y1d0FHdHZaUHk0OUZkdFhFZWRScXRaUFRwYklqdUpwbDIxNXl2MzUyUkJkNmJKY2xTSVRqM0FqRUFQTTFEUUw4V2tMZjh3Y2c5TnpzMDNxYVQtRUF4N1RR?oc=5",
           "ai": "gemini"
-        },
-        {
-          "id": "bc681657f4d19588",
-          "title_pl": "Trump zachwala potencjalny 15% wzrost na giełdzie po atakach USA na Kubę",
-          "title_original": "Trump Touts Potential 15% Stock Market Rally After US Strikes on Cuba",
-          "summary_pl": "Wiadomość rynkowa (Google News Geopolitics / GV Wire) dotycząca spółek lub nastrojów na giełdzie USA.",
-          "category": "WAŻNE",
-          "impact": 4,
-          "direction": "NEUTRALNY",
-          "sentiment_pl": "NEUTRALNA",
-          "published_at": "2026-12-30T03:13+01:00",
-          "datetime_pl": "30.12.2026 03:13",
-          "source": "Google News Geopolitics / GV Wire",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPb1BiVVdmNW03cHVFRWRBYkk0aHZzeGFrZEl2dHAxcGd3VFFWYUl4ZUNyWVFFUWdCYTZydlM5dnVWOGZFY2w3T3F0QUZQeVI1UTV3STcyY251cVhWVElpTEFYMkNfZWNuZEZWZHpRQXYyWWk2NXhJUWRHQXoydmI5ZHEwOTVVMGxnakQ0bWgxRDJmXzktOVZ3anVyd2xQNDZj?oc=5",
-          "ai": "fallback"
         },
         {
           "id": "a17937c201cbb228",
