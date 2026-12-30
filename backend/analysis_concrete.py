@@ -16,7 +16,7 @@ from datetime import datetime, timedelta, timezone
 
 import news_filter
 
-ANALYSIS_VERSION = 5
+ANALYSIS_VERSION = 6
 WARSAW = None
 pl_number = None
 pl_pct = None
@@ -150,7 +150,9 @@ _MAJOR_GEO = re.compile(
     r"(nasdaq|s&p 500|us stocks|wall street).{0,30}(plung\w*|crash\w*|soar\w*))", re.I)
 _ROUTINE = re.compile(
     r"(ahead of|before (the )?fed|await\w*|brace\w*|investors look|eyes? on|what to watch|"
-    r"little changed|small moves|muted|follow live|przed publikacją|w oczekiwaniu)", re.I)
+    r"little changed|small moves|muted|follow live|przed publikacją|w oczekiwaniu|"
+    r"at (the )?(us |u\.s\. )?(market )?open|(stocks|shares|futures|wall street).{0,30}\bopen(s|ed)?\b|"
+    r"\b(ai stocks|tech stocks|stock market today)\b)", re.I)
 
 
 def macro_priority(n: dict, ma: dict) -> int:
@@ -197,6 +199,8 @@ def _headline_bucket(n: dict) -> int | None:
     imp = int(n.get("impact") or 0)
     if imp < 3 or n.get("_evergreen") or n.get("synthetic"):
         return None
+    if n.get("market_contradiction") or n.get("stale_duplicate_push"):
+        return None
     if news_filter.is_minor_macro(title):
         return None
     ma = n.get("macro_actual")
@@ -217,7 +221,7 @@ def _headline_bucket(n: dict) -> int | None:
         re.search(r"\b(us|u\.s\.|united states|american|fed|nasdaq|wall street)\b", low)) and not news_filter.AI_LEADERS.search(low)
     if foreign and not major_geo and not c.get("keep"):
         return None
-    routine = bool(_ROUTINE.search(low))
+    routine = bool(_ROUTINE.search(low)) or bool(news_filter.market_colour(title))
     # Geopolityka niższa niż główne wydarzenie nie staje się ważniejsza tylko dlatego, że wspomina spółki.
     company = bool(news_filter.AI_LEADERS.search(low)) or bool(news_filter.MEGA.search(low))
     if topic in ("geopolityka", "deeskalacja") and not major_geo:
@@ -784,6 +788,8 @@ def material_change(prev_analysis: dict | None, f: dict, now: datetime) -> tuple
         age = 1e9
     if sig.get("trend") != f.get("trend"):
         return True, "zmiana tendencji"
+    if sig.get("selected_news") is not None and sig.get("selected_news") != facts_sig(f).get("selected_news"):
+        return True, "zmiana wybranej wiadomości"
     if sig.get("move_now") != f.get("move_now"):
         return True, "zmiana strzałki teraz"
     if sig.get("price_symbol") != f.get("price_symbol"):

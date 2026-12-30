@@ -128,6 +128,23 @@ class MacroSelectionTests(unittest.TestCase):
         f = facts([one, two, major], at(18, 16))
         self.assertEqual("war", f["headlines"][0]["id"])
 
+    def test_specific_event_beats_generic_opening_rally(self):
+        two = news("b", T2, at(16, 34))
+        rally = news("r", "AI stocks rally at US market open, led by cybersecurity firms", at(16, 35), impact=4)
+        self.assertEqual("b", facts([two, rally], at(18, 16))["headlines"][0]["id"])
+
+    def test_sync_conflict_preserves_fresh_data(self):
+        import timed_alerts as ta
+        with tempfile.TemporaryDirectory() as tmp:
+            p = Path(tmp) / "radar.json"
+            p.write_text("<<<<<<< Updated upstream\n{}\n=======\n{}\n>>>>>>> Stashed changes\n")
+            q = Path(tmp) / "history.json"
+            q.write_text('{"remote": true}')
+            restored = ta.restore_sync_conflicts({p: b'{"fresh": true}', q: b'{}'})
+            self.assertEqual([p], restored)
+            self.assertEqual({"fresh": True}, json.loads(p.read_text()))
+            self.assertEqual({"remote": True}, json.loads(q.read_text()))
+
     def test_stale_headline_is_not_used(self):
         putin = news("p", "Trump: I just spoke to Putin concerning the war between Russia and Ukraine", at(14, 50))
         self.assertEqual([], facts([putin], at(18, 16))["headlines"])

@@ -64,16 +64,54 @@ def log(*a):
     print("[timed]", *a, flush=True)
 
 
+def _has_conflicts(data: bytes) -> bool:
+    for line in data.decode("utf-8", errors="replace").splitlines():
+        if line.startswith(("<<<<<<<", ">>>>>>>")) or line.rstrip() == "=======":
+            return True
+    return False
+
+
+def restore_sync_conflicts(saved: dict) -> list:
+    """Zachowaj dane wygenerowane w tym uruchomieniu, jeśli synchronizacja zostawiła konflikt."""
+    restored = []
+    for path, data in saved.items():
+        if path.exists() and _has_conflicts(path.read_bytes()):
+            path.write_bytes(data)
+            restored.append(path)
+            log("Konflikt synchronizacji: zachowano świeże dane", path.name)
+    return restored
+
+
 def sync_from_remote() -> None:
     """Pobierz aktualny stan z GitHuba (inny workflow mógł już zaplanować alert)."""
     if os.environ.get("GITHUB_ACTIONS") != "true":
         return
     import subprocess
+    saved = {}
+    for name in ("radar.json", "history.json", "calendar.json", "index.html", "seen_ids.json", "notify_state.json"):
+        path = DOCS / name
+        try:
+            data = path.read_bytes()
+            if not _has_conflicts(data):
+                saved[path] = data
+        except OSError:
+            pass
     try:
         subprocess.run(["git", "pull", "--rebase", "--autostash", "origin", os.environ.get("GITHUB_REF_NAME", "main")],
                        cwd=str(ur.ROOT), capture_output=True, text=True, timeout=60)
     except Exception as e:  # noqa
         log("git pull nie powiódł się:", e)
+    finally:
+        restored = restore_sync_conflicts(saved)
+        if STATE_PATH in restored:
+            try:
+                remote = subprocess.run(["git", "show", "HEAD:docs/notify_state.json"],
+                                        cwd=str(ur.ROOT), capture_output=True, text=True, timeout=30)
+                if remote.returncode == 0:
+                    merged = merge_states(json.loads(remote.stdout), json.loads(saved[STATE_PATH]))
+                    ur.save_json(STATE_PATH, merged)
+            except Exception as e:  # noqa
+                log("Nie udało się scalić stanu powiadomień:", e)
 
 
 def load_state() -> dict:

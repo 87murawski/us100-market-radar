@@ -1063,11 +1063,24 @@ def fetch_news():
     for it in all_items:
         if it["published"] is None:
             it["published"] = now
+            it["published_missing"] = True
         age_h = (now - it["published"]).total_seconds() / 3600.0
         if age_h > 72 or age_h < -2:
             continue
         nu, nt = norm_url(it["url"]), norm_title(it["title"])
         if nu in seen_urls or nt in seen_titles or len(nt) < 8:
+            if len(nt) >= 8 and news_filter.is_major_wire(it):
+                for idx, previous in enumerate(uniq):
+                    if norm_title(previous["title"]) == nt and news_filter.is_aggregator(previous):
+                        it["id"] = item_id(it)
+                        it["relevance"] = relevance(it)
+                        it["age_h"] = age_h
+                        if previous["published"] < it["published"] and not previous.get("published_missing"):
+                            it["published"] = previous["published"]
+                            it["age_h"] = (now - it["published"]).total_seconds() / 3600.0
+                        uniq[idx] = it
+                        seen_urls.add(nu)
+                        break
             continue
         seen_urls.add(nu)
         seen_titles.add(nt)
@@ -1749,7 +1762,394 @@ def align_analysis_source(analysis: dict, trend: dict, market: dict, news: list)
     return analysis
 
 
+# ----------------------------------------------------------------------------
+# Kontrola jakości i twarde zabezpieczenie powiadomień
+# ----------------------------------------------------------------------------
+TARGET_1635_ID = "92523ab9abe548bf"
+_PUSH_CONTEXT: dict | None = None
+_PUSH_SENT_PROCESS: list = []
+
+
+def is_target_1635(n: dict) -> bool:
+    if n.get("id") == TARGET_1635_ID:
+        return True
+    t = _news_time(n)
+    if t is None or t.astimezone(WARSAW).date().isoformat() != "2026-12-30":
+        return False
+    for key in ("title_original", "title_pl", "title"):
+        s = norm_title(str(n.get(key) or ""))
+        if s.startswith("ai stocks rally at us market open") or s.startswith("akcje ai rosną na otwarciu") or (
+                "crowdstrike" in s and ("rally akcji" in s or "ai stocks rally" in s)):
+            return True
+    return False
+
+
+def news_market_state(market: dict, live_info: dict | None, now: datetime) -> dict:
+    li = live_info if isinstance(live_info, dict) else {}
+    ndx = li.get("ndx") if isinstance(li.get("ndx"), dict) else {}
+    day = None
+    bars = []
+    phase = us_session_phase(now)
+    if phase in ("regular", "post") and ndx:
+        day = ndx.get("change_pct")
+        if day is None and ndx.get("price") and ndx.get("prev_close"):
+            day = (float(ndx["price"]) / float(ndx["prev_close"]) - 1.0) * 100.0
+        bars = ndx.get("bars") or []
+    if day is None:
+        day = market.get("change_pct")
+    if not bars:
+        bars = li.get("move_bars") or []
+    today = now.astimezone(WARSAW).date()
+    bars = sorted(
+        [b for b in bars if isinstance(b, dict) and b.get("t") and b.get("c")
+         and datetime.fromtimestamp(int(b["t"]), tz=timezone.utc).astimezone(WARSAW).date() == today],
+        key=lambda b: int(b["t"]))
+    move30 = None
+    if bars and now.timestamp() - int(bars[-1]["t"]) <= 30 * 60:
+        last = bars[-1]
+        target = int(last["t"]) - 30 * 60
+        before = [b for b in bars if int(b["t"]) <= target]
+        ref = before[-1] if before else bars[0]
+        if ref is not last and ref.get("c"):
+            end = float(last["c"])
+            if phase in ("regular",) and ndx.get("price") and ndx.get("bars"):
+                end = float(ndx["price"])
+            move30 = (end / float(ref["c"]) - 1.0) * 100.0
+    try:
+        day = float(day) if day is not None else None
+    except (TypeError, ValueError):
+        day = None
+    return {"day_pct": day, "move30_pct": move30}
+
+
+def _news_evidence(raw: list) -> list:
+    out = []
+    for it in raw or []:
+        if not isinstance(it, dict):
+            continue
+        p = it.get("published")
+        out.append({
+            "id": it.get("id"), "source": it.get("source"), "url": it.get("url"),
+            "title_original": it.get("title") or "", "_published": p,
+        })
+    return out
+
+
+def apply_news_quality(items: list, now: datetime, state: dict | None = None, evidence: list | None = None,
+                       historical: bool = False) -> None:
+    wires = [e for e in list(evidence or []) + list(items or [])
+             if isinstance(e, dict) and news_filter.is_major_wire(e) and not e.get("synthetic")]
+    for n in items or []:
+        if not isinstance(n, dict) or n.get("synthetic"):
+            continue
+        title = n.get("title_original") or n.get("title_pl") or ""
+        colour = news_filter.market_colour(title)
+        if not colour and n.get("title_pl"):
+            colour = news_filter.market_colour(n.get("title_pl"))
+        cap = bool(colour)
+        if news_filter.is_aggregator(n):
+            t = _news_time(n)
+            corroboration = None
+            for w in wires:
+                if w is n:
+                    continue
+                wt = _news_time(w)
+                if t is None or wt is None or abs((t - wt).total_seconds()) > 12 * 3600:
+                    continue
+                other = _news_title_for_match(w)
+                if not other:
+                    continue
+                k1, k2 = news_filter.story_key(title), news_filter.story_key(other)
+                if norm_title(title) == norm_title(other) or (k1 and k1 == k2) or same_event(title, other):
+                    d1 = news_filter.classify(title).get("direction")
+                    d2 = news_filter.classify(other).get("direction")
+                    if d1 != d2:
+                        continue
+                    corroboration = news_filter.source_publisher(w)
+                    break
+            if not corroboration and historical and n.get("corroborated_by"):
+                corroboration = n.get("corroborated_by")
+            if corroboration:
+                n["corroborated_by"] = corroboration
+            else:
+                n.pop("corroborated_by", None)
+                cap = True
+        if cap:
+            n["impact"] = min(int(n.get("impact") or 3), 3)
+            if n.get("category") == "WAŻNE":
+                n["category"] = "MAKRO" if n.get("macro_actual") else "RYNEK"
+            if isinstance(n.get("macro_actual"), dict):
+                n["macro_actual"] = dict(n["macro_actual"])
+                n["macro_actual"]["impact"] = min(int(n["macro_actual"].get("impact") or 3), 3)
+
+        contradiction = False
+        if colour and state:
+            day, m30 = state.get("day_pct"), state.get("move30_pct")
+            rising = colour == "WZROSTOWY" or n.get("direction") == "WZROSTOWY"
+            falling = colour == "SPADKOWY" or n.get("direction") == "SPADKOWY"
+            if rising and ((day is not None and day < -0.3) or (m30 is not None and m30 < 0)):
+                contradiction = True
+            elif falling and not rising and day is not None and day > 0.3 and m30 is not None and m30 > 0:
+                contradiction = True
+        target = is_target_1635(n)
+        if target:
+            n.update({
+                "impact": min(int(n.get("impact") or 3), 3),
+                "category": "RYNEK",
+                "direction": "NEUTRALNY",
+                "sentiment_pl": "NEUTRALNA",
+                "no_push": True,
+                "stale_duplicate_push": True,
+                "correction_note": "Skorygowano: spóźnione i zdublowane powiadomienie o otwarciu sesji; opis niezgodny z późniejszym spadkiem ^NDX.",
+            })
+            orig = norm_title(n.get("title_original") or "")
+            if orig.startswith("ai stocks rally at us market open") and "crowdstrike" in orig:
+                n["title_pl"] = "Akcje AI rosły na otwarciu sesji w USA; na czele wzrostów sektor cyberbezpieczeństwa, CrowdStrike +3,67%"
+                n["translated_by"] = "manual"
+            n["summary_pl"] = "Opis ruchu z otwarcia sesji. Później indeks Nasdaq 100 spadał; wiadomość nie wskazuje obecnego kierunku rynku."
+            n["market_contradiction"] = True
+        elif contradiction:
+            n["direction"] = "NEUTRALNY"
+            n["sentiment_pl"] = "NEUTRALNA"
+            n["market_contradiction"] = True
+            n["summary_pl"] = "Ogólny opis ruchu rynku z chwili publikacji; nie odpowiada obecnemu ruchowi indeksu."
+        elif n.get("market_contradiction"):
+            # Nie przywracaj starego korzystnego opisu tylko dlatego, że brak danych lub wpis jest historyczny.
+            if historical or not state:
+                n["direction"] = "NEUTRALNY"
+                n["sentiment_pl"] = "NEUTRALNA"
+            else:
+                n.pop("market_contradiction", None)
+                n["summary_pl"] = f"Ogólny opis ruchu rynku ({n.get('source') or 'źródło rynkowe'})."
+        elif colour and n.get("direction") and not historical:
+            # Utrzymaj spójność etykiet.
+            n["sentiment_pl"] = sentiment_label(n.get("direction"))
+
+
+def _push_dt(v):
+    if isinstance(v, datetime):
+        return v if v.tzinfo else v.replace(tzinfo=WARSAW)
+    if not v or not isinstance(v, str):
+        return None
+    try:
+        dt = datetime.fromisoformat(v.replace("Z", "+00:00"))
+        return dt if dt.tzinfo else dt.replace(tzinfo=WARSAW)
+    except ValueError:
+        return None
+
+
+def _push_macro(n: dict):
+    if isinstance(n.get("macro_actual"), dict) and n.get("macro_actual"):
+        return n["macro_actual"]
+    for k in ("title_original", "title"):
+        if n.get(k):
+            ma = news_filter.parse_macro_actual(str(n[k]))
+            if ma:
+                return ma
+    return None
+
+
+def _push_titles(n: dict) -> list:
+    out = []
+    for k in ("title_original", "title_pl", "title"):
+        s = str(n.get(k) or "").strip()
+        if not s:
+            continue
+        s = re.sub(r"^(?:(?:financialjuice|reuters|bloomberg|breaking|update(?:\s*\d+)?|just in|alert)\s*[:\-–]\s*)+", "", s, flags=re.I)
+        s = re.sub(r"(?:\s+\$[A-Za-z.]+)+\s*$", "", s)
+        s = re.sub(r"\s+-\s+(?:reuters|bloomberg|financialjuice|cnbc|wsj)\s*$", "", s, flags=re.I)
+        if s and s not in out:
+            out.append(s)
+    return out
+
+
+def _is_generic_ai_rally(n: dict) -> bool:
+    for t in _push_titles(n):
+        if news_filter.market_colour(t) == "WZROSTOWY" and re.search(
+                r"\bai\b|artificial intelligence|sztuczn\w* inteligencj", t, re.I):
+            return True
+    return False
+
+
+def push_variant(a: dict, b: dict) -> bool:
+    if a.get("id") and a.get("id") == b.get("id"):
+        return True
+    ta = _news_time(a)
+    tb = _news_time(b)
+    if tb is None:
+        tb = _push_dt(b.get("at"))
+    if ta and tb and abs((ta - tb).total_seconds()) > 24 * 3600:
+        return False
+    ua, ub = str(a.get("url") or ""), str(b.get("url") or "")
+    if ua and ub and norm_url(ua) == norm_url(ub):
+        return True
+    ma, mb = _push_macro(a), _push_macro(b)
+    if ma and mb:
+        la, lb = norm_title(str(ma.get("label_pl") or "")), norm_title(str(mb.get("label_pl") or ""))
+        if la and la == lb:
+            return True
+    if ma or mb:
+        # Polski nagłówek poprzednio zapisanego odczytu może być jedynym śladem.
+        macro = ma or mb
+        other = b if ma else a
+        label = norm_title(str(macro.get("label_pl") or ""))
+        if label and any(norm_title(t).startswith(label + " ") for t in _push_titles(other)):
+            return True
+    if _is_generic_ai_rally(a) and _is_generic_ai_rally(b):
+        return True
+    at, bt = _push_titles(a), _push_titles(b)
+    for x in at:
+        for y in bt:
+            if norm_title(x) == norm_title(y) or same_event(x, y):
+                return True
+    xa = a.get("title_original") or a.get("title") or a.get("title_pl") or ""
+    xb = b.get("title_original") or b.get("title") or b.get("title_pl") or ""
+    ka, kb = news_filter.story_key(xa), news_filter.story_key(xb)
+    return bool(ka and ka == kb)
+
+
+def _push_compact(n: dict) -> dict:
+    d = {k: n[k] for k in ("id", "title_original", "title_pl", "title", "url", "published_at", "at", "impact", "macro_actual")
+         if n.get(k) is not None}
+    if isinstance(n.get("_published"), datetime):
+        d.setdefault("published_at", n["_published"].isoformat())
+    return d
+
+
+def push_block_reason(item: dict, now: datetime | None = None, remote: bool = False) -> str:
+    """Przyczyna zablokowania pusha albo pusty tekst. Brak wiarygodnego czasu blokuje wysyłkę."""
+    now = now or now_utc()
+    ctx = _PUSH_CONTEXT or {}
+    for flag in ("backfilled", "backfill", "_backfill", "rescored", "_rescored", "no_push", "_evergreen", "published_missing"):
+        if item.get(flag):
+            return f"oznaczona jako {flag}"
+    if is_nyt_backfill_story(item) or is_target_1635(item):
+        return "wiadomość uzupełniona lub skorygowana"
+
+    ma = _push_macro(item)
+    limit = 10 if ma else 15
+    exact = _push_dt(item.get("_published"))
+    stored = _push_dt(item.get("published_at"))
+    if exact is None and stored is None:
+        return "brak czasu publikacji"
+    pub = exact or stored
+    if exact is not None and stored is not None and stored < exact - timedelta(minutes=1):
+        pub = stored
+    if exact is not None and stored is not None and exact < stored - timedelta(minutes=1):
+        pub = exact
+    if (pub - now).total_seconds() > 60:
+        return "czas publikacji w przyszłości"
+
+    try:
+        seen_doc = load_json(SEEN_PATH, {}) or {}
+        radar_doc = load_json(RADAR_PATH, {}) or {}
+        history_doc = load_json(HISTORY_PATH, {}) or {}
+        cal_doc = load_json(DOCS / "calendar.json", {}) or {}
+    except Exception:
+        return "nie można odczytać stanu powiadomień"
+
+    if ma:
+        release = _push_dt(item.get("released_at")) or _push_dt(ma.get("released_at"))
+        if release is not None and release < pub:
+            pub = release
+        label = norm_title(str(ma.get("label_pl") or ""))
+        for e in (cal_doc.get("events") or []) if isinstance(cal_doc, dict) else []:
+            if not isinstance(e, dict):
+                continue
+            et = _push_dt(e.get("time_utc") or e.get("time_pl"))
+            el = norm_title(str(e.get("title_pl") or ""))
+            if et and label and el and et <= now and et.astimezone(WARSAW).date() == pub.astimezone(WARSAW).date():
+                # Tylko dokładna nazwa, aby nie łączyć różnych odczytów CPI.
+                if el == label and et < pub:
+                    pub = et
+    age = (now - pub).total_seconds()
+    if age > limit * 60:
+        return f"stara wiadomość ({age / 60:.1f} min; limit {limit} min)"
+
+    states = [seen_doc, ctx.get("state") or {}]
+    previous = list(ctx.get("previous") or []) + list(_PUSH_SENT_PROCESS)
+    if isinstance(radar_doc, dict):
+        previous += list(radar_doc.get("news") or [])
+    if isinstance(history_doc, dict):
+        previous += list(history_doc.get("items") or [])
+
+    if remote and os.environ.get("GITHUB_ACTIONS") == "true":
+        import subprocess
+        try:
+            branch = os.environ.get("GITHUB_REF_NAME") or "main"
+            subprocess.run(["git", "fetch", "-q", "origin", branch],
+                           cwd=str(ROOT), check=True, capture_output=True, timeout=30)
+            remote_docs = []
+            for name in ("seen_ids.json", "radar.json", "history.json"):
+                r = subprocess.run(["git", "show", f"FETCH_HEAD:docs/{name}"],
+                                   cwd=str(ROOT), check=True, capture_output=True, text=True, timeout=15)
+                remote_docs.append(json.loads(r.stdout))
+            states.append(remote_docs[0])
+            previous += list(remote_docs[1].get("news") or [])
+            previous += list(remote_docs[2].get("items") or [])
+        except Exception as e:
+            log("Push: nie udało się sprawdzić zdalnego stanu:", type(e).__name__)
+            return "brak potwierdzenia zdalnego stanu powiadomień"
+
+    sudden = bool(item.get("synthetic") and str(item.get("id") or "").startswith("sudden_"))
+    nid = item.get("id")
+    if sudden:
+        for st in states:
+            if not isinstance(st, dict):
+                continue
+            for a in list(st.get("sudden_move_alerts") or []):
+                if isinstance(a, dict) and a.get("id") == nid:
+                    return "powtórzony alert ruchu"
+        if any(p.get("id") == nid for p in _PUSH_SENT_PROCESS):
+            return "powtórzony alert ruchu"
+        return ""
+    if item.get("synthetic"):
+        return "element syntetyczny"
+
+    for st in states:
+        if not isinstance(st, dict):
+            continue
+        for ev in st.get("notified_events") or []:
+            if isinstance(ev, dict) and push_variant(item, ev):
+                return "wcześniej wysłane powiadomienie o tym wydarzeniu"
+        for key in ("notified", "seen"):
+            mapping = st.get(key) or {}
+            if nid and nid in mapping:
+                return "wcześniej wysłana wiadomość" if key == "notified" else "wcześniej znana lub ponownie oceniona wiadomość"
+        for old in st.get("seen_news") or []:
+            if isinstance(old, dict) and push_variant(item, old):
+                return "wcześniej znany wariant wiadomości"
+
+    for old in previous:
+        if isinstance(old, dict) and not old.get("synthetic") and push_variant(item, old):
+            return "wcześniej znana lub ponownie oceniona wiadomość"
+    return ""
+
+
 def send_ntfy(topic: str, item: dict) -> bool:
+    try:
+        reason = push_block_reason(item, now_utc(), remote=True)
+    except Exception as e:
+        reason = "błąd kontroli powiadomienia: " + type(e).__name__
+    if not reason:
+        title_check = item.get("title_original") or item.get("title_pl") or ""
+        if int(item.get("impact") or 0) < NOTIFY_MIN_IMPACT:
+            reason = "wpływ poniżej progu powiadomienia"
+        elif news_filter.market_colour(title_check):
+            reason = "ogólny opis ruchu rynku"
+        elif news_filter.is_aggregator(item) and not item.get("corroborated_by"):
+            reason = "agregator bez potwierdzenia agencji"
+    if reason:
+        log(f"Push zablokowany ({reason}):", item.get("title_original") or item.get("title_pl") or "")
+        return False
+    ctx = _PUSH_CONTEXT or {}
+    market_state = ctx.get("market_state")
+    if market_state and not item.get("synthetic"):
+        probe = dict(item)
+        apply_news_quality([probe], now_utc(), market_state, ctx.get("evidence"))
+        if probe.get("market_contradiction") or int(probe.get("impact") or 0) < NOTIFY_MIN_IMPACT:
+            log("Push zablokowany (ocena jakości):", item.get("title_pl"))
+            return False
     server = (os.environ.get("NTFY_SERVER") or "https://ntfy.sh").rstrip("/")
     url = f"{server}/{urllib.parse.quote(topic)}"
     arrow = {"WZROSTOWY": "↗", "SPADKOWY": "↘"}.get(item.get("direction"), "→")
@@ -1771,7 +2171,10 @@ def send_ntfy(topic: str, item: dict) -> bool:
     try:
         req = urllib.request.Request(url, data=body.encode("utf-8"), headers=headers, method="POST")
         with urllib.request.urlopen(req, timeout=20) as resp:
-            return 200 <= resp.status < 300
+            ok = 200 <= resp.status < 300
+            if ok:
+                _PUSH_SENT_PROCESS.append(_push_compact(item))
+            return ok
     except Exception as e:  # noqa
         log("ntfy błąd:", e)
         return False
@@ -2437,6 +2840,20 @@ def main() -> int:
     notified: dict = seen_doc.get("notified", {}) or {}
     notified_events: list = [e for e in (seen_doc.get("notified_events") or []) if isinstance(e, dict)]
     first_run = not bool(seen_doc.get("initialized"))
+    global _PUSH_CONTEXT
+    _PUSH_SENT_PROCESS.clear()
+    initial_history = load_json(HISTORY_PATH, {}) or {}
+    _PUSH_CONTEXT = {
+        "state": {
+            "seen": dict(seen), "notified": notified, "notified_events": notified_events,
+            "sudden_move_alerts": list(seen_doc.get("sudden_move_alerts") or []),
+            "seen_news": list(seen_doc.get("seen_news") or []),
+        },
+        "previous": [_push_compact(n) for n in
+                     list(prev.get("news") or []) +
+                     list(initial_history.get("items") or [] if isinstance(initial_history, dict) else [])
+                     if isinstance(n, dict)],
+    }
 
     # --- rynek ---
     market_ok = True
@@ -2578,6 +2995,8 @@ def main() -> int:
             "time_pl": pl_datetime_short(it["published"], now),
             "_published": it["published"],
         }
+        if it.get("published_missing"):
+            base["published_missing"] = True
         if it["id"] in ai_items:
             rr = ai_items[it["id"]]
             base.update({
@@ -2709,6 +3128,11 @@ def main() -> int:
         if len(news_out) < before_pm:
             log(f"Po sesji: pominięto {before_pm - len(news_out)} nagłówków przedsesyjnych")
     apply_oil_reaction(news_out, now)
+    quality_market = news_market_state(market, live_info, now)
+    quality_evidence = _news_evidence(raw_news)
+    _PUSH_CONTEXT["market_state"] = quality_market
+    _PUSH_CONTEXT["evidence"] = quality_evidence
+    apply_news_quality(news_out, now, quality_market, quality_evidence)
     news_out.sort(key=final_rank, reverse=True)
     news_out = apply_nyt_backfill(news_out, now, with_published=True)
     news_out.sort(key=final_rank, reverse=True)
@@ -2982,22 +3406,34 @@ def main() -> int:
                 return True
         return False
 
+    for n in news_out:
+        n["direction"] = clean_dir(n.get("direction"))
+        n["direction"] = news_filter.correct_market_direction(n.get("title_original") or n.get("title_pl") or "", n["direction"])
+        n["sentiment_pl"] = sentiment_label(n["direction"])
+    apply_news_quality(news_out, now, quality_market, quality_evidence)
+
     eligible = []
     skipped_same_event = 0
+    blocked_pushes = 0
     for n in news_out:
         if n.get("synthetic"):
             continue
-        # Uzupełnione, starsze depesze nie wywołują opóźnionego powiadomienia.
-        if is_nyt_backfill_story(n):
-            notified.setdefault(n["id"], stamp)
-            continue
         age_h = (now - n["_published"]).total_seconds() / 3600.0
-        if (n.get("impact") or 0) >= NOTIFY_MIN_IMPACT and n["id"] not in notified and not first_run and age_h <= NOTIFY_MAX_AGE_H and not n.get("_evergreen"):
+        if (n.get("impact") or 0) >= NOTIFY_MIN_IMPACT and not first_run and not n.get("_evergreen"):
+            reason = push_block_reason(n, now)
+            if not reason:
+                reason = push_block_reason(n, now_utc())
+            if reason:
+                notified.setdefault(n["id"], stamp)
+                blocked_pushes += 1
+                log(f"Push zablokowany ({reason}):", _news_title_for_match(n))
+                continue
             if already_notified_event(n):
                 notified[n["id"]] = stamp
                 skipped_same_event += 1
                 continue
             eligible.append(n)
+    log(f"Push: zablokowano {blocked_pushes}; kwalifikuje się {len(eligible)}")
     if skipped_same_event:
         log(f"Push: pominięto {skipped_same_event} powtórzeń wydarzeń, o których już powiadomiono")
     eligible.sort(key=lambda n: (n.get("impact", 0), n.get("_driver", 0), n["_published"].timestamp()), reverse=True)
@@ -3006,7 +3442,7 @@ def main() -> int:
     for n in eligible:
         if len(chosen) >= 3:
             break
-        if any(same_event(_news_title_for_match(n), _news_title_for_match(c)) for c in chosen):
+        if any(push_variant(n, c) for c in chosen):
             notified[n["id"]] = stamp
             continue
         chosen.append(n)
@@ -3022,11 +3458,11 @@ def main() -> int:
             if topic and not dry:
                 if send_ntfy(topic, n):
                     notified[nid] = stamp
-                    notified_events.append({"id": nid, "title": _news_title_for_match(n), "at": stamp})
+                    notified_events.append(dict(_push_compact(n), title=_news_title_for_match(n), at=stamp))
                     pushed.append(n["title_pl"])
             else:
                 notified[nid] = stamp
-                notified_events.append({"id": nid, "title": _news_title_for_match(n), "at": stamp})
+                notified_events.append(dict(_push_compact(n), title=_news_title_for_match(n), at=stamp))
                 pushed.append("(bez wysyłki) " + n["title_pl"])
     if sudden_item is not None and not first_run:
         if topic and not dry:
@@ -3108,6 +3544,8 @@ def main() -> int:
         n["direction"] = clean_dir(n.get("direction"))
         n["direction"] = news_filter.correct_market_direction(n.get("title_original") or n.get("title_pl") or "", n["direction"])
         n["sentiment_pl"] = sentiment_label(n["direction"])
+    apply_news_quality(news_out, now, quality_market, quality_evidence)
+    radar["meta"]["push_blocked"] = blocked_pushes
     radar["news"] = [{k: v for k, v in n.items() if not k.startswith("_")} for n in news_out]
     save_json(RADAR_PATH, radar)
     try:
@@ -3133,8 +3571,19 @@ def main() -> int:
                     sm_keep.append(a)
             except Exception:
                 pass
+        known_news = {}
+        for old in list(seen_doc.get("seen_news") or []) + _PUSH_CONTEXT["previous"] + [_push_compact(n) for n in news_out if not n.get("synthetic")]:
+            if not isinstance(old, dict) or not old.get("id"):
+                continue
+            ot = _push_dt(old.get("published_at"))
+            if ot is not None and ot >= now - timedelta(days=2):
+                prev_record = known_news.get(old["id"])
+                if prev_record and _push_dt(prev_record.get("published_at")) < ot:
+                    old = dict(old, published_at=prev_record["published_at"])
+                known_news[old["id"]] = _push_compact(old)
         save_json(SEEN_PATH, {"initialized": True, "updated_at": stamp, "seen": seen, "notified": notified, "translations": tr,
-                              "notified_events": ev_keep[-300:], "sudden_move_alerts": sm_keep[-50:]})
+                              "notified_events": ev_keep[-300:], "sudden_move_alerts": sm_keep[-50:],
+                              "seen_news": list(known_news.values())[-600:]})
     write_index(radar)
 
     # Kalendarz odświeżony wcześniej (przed analizą i przypomnieniami)
@@ -3177,6 +3626,8 @@ def _history_record(n: dict) -> dict | None:
     if dt is None or not n.get("id"):
         return None
     return {
+        **{k: n[k] for k in ("no_push", "stale_duplicate_push", "correction_note", "market_contradiction", "corroborated_by")
+           if k in n},
         "id": n.get("id"),
         "title_pl": n.get("title_pl") or n.get("title_original") or "",
         "title_original": n.get("title_original", ""),
@@ -3623,6 +4074,18 @@ def update_history(radar: dict, prev_radar: dict, now: datetime) -> dict:
         rec["title_pl"] = news_filter.fix_market_translation(rec.get("title_original") or "", rec["title_pl"])
         rec["direction"] = news_filter.correct_market_direction(rec.get("title_original") or rec.get("title_pl") or "", clean_dir(rec.get("direction")))
         rec["sentiment_pl"] = sentiment_label(rec.get("direction"))
+
+    ctx = _PUSH_CONTEXT or {}
+    hist_state = ctx.get("market_state")
+    today_items, older_items = [], []
+    for rec in items:
+        rt = _hist_dt(rec)
+        if rt is not None and rt.astimezone(WARSAW).date() == now.astimezone(WARSAW).date():
+            today_items.append(rec)
+        else:
+            older_items.append(rec)
+    apply_news_quality(today_items, now, hist_state, ctx.get("evidence"), historical=True)
+    apply_news_quality(older_items, now, None, ctx.get("evidence"), historical=True)
 
     by_day: dict = {}
     for rec in items:

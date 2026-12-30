@@ -1095,3 +1095,76 @@ def story_key(title: str) -> str:
     if re.search(r"\banthropic\b", t) and "spacex" in t and re.search(r"\bcut\w*\b.*\boff\b|\bcuts? access\b|\bblocked\b", t):
         return "spacex-anthropic-cutoff"
     return _story_key_3012(title)
+
+
+# --- 30.12: ograniczenie wpływu agregatorów i ogólnych opisów rynku ---
+_LOW_QUALITY_SOURCE = re.compile(
+    r"google news|biggo|trefis|opening bell daily|newsbreak|quantisnow|moomoo|富途|富途牛牛|"
+    r"brief[s]? finance|fxempire|kalkine|marketscreener|msn\b|cryptobriefing|crypto briefing|"
+    r"newscord|howl\.link|thestreet|benzinga|seeking alpha|24/7 wall st", re.I)
+_MAJOR_WIRE = re.compile(r"^(reuters|bloomberg(?:\.com)?|ap|ap news|associated press|financialjuice|dow jones(?: newswires)?|federal reserve)$", re.I)
+
+_UP = r"(?:rally|rallies|rallied|rallying|rise|rises|rising|rose|gains?|gain(?:ed|ing)?|jump(?:s|ed)?|surge[sd]?|soar(?:s|ed)?|climb(?:s|ed)?|higher|rebound(?:s|ed)?|recover(?:s|ed)?|advanc(?:e|es|ed)|up|green|rosn\w*|wzros\w*|wyżej|drożej\w*|zyskuj\w*|odbi\w*|rajd\w*|podnosz\w*)"
+_DOWN = r"(?:fall(?:s|ing|en)?|fell|drop(?:s|ped)?|slid(?:e|es)?|slip(?:s|ped)?|declin\w*|sink(?:s)?|sank|slump\w*|tumbl\w*|lower|los(?:e|es)|plung\w*|retreat\w*|sell-?off|down|mixed|little changed|flat|spad\w*|obniż\w*|taniej\w*|traci\w*|tracą)"
+_MOVE = "(?:" + _UP + "|" + _DOWN + r"|\bopen(?:s|ed)?\b|\bturn(?:s|ed)?\b)"
+_GROUP = (
+    r"(?:(?:ai|artificial intelligence|tech|technology|chip|chips|semiconductor|cybersecurity|us|u\.s\.|american|growth|mega-?cap|big tech|energy|banking|canada|european|asian)[ -]+(?:stocks|shares|equities|names)"
+    r"|stocks|shares|equities|stock markets?|markets|futures|nasdaq(?:[- ]100)?(?: futures)?"
+    r"|s&p(?: 500)?(?: futures)?|dow(?: jones)?(?: futures)?|wall street"
+    r"|akcje(?: ai| spółek ai| technologiczne| sektora ai)?|giełd\w*|kontrakty(?: terminowe)?)"
+)
+
+
+def source_publisher(n: dict) -> str:
+    s = str(n.get("source") or "").strip()
+    if s.lower().startswith("google news"):
+        return s.split("/", 1)[1].strip() if "/" in s else ""
+    return s
+
+
+def is_major_wire(n: dict) -> bool:
+    return bool(_MAJOR_WIRE.match(source_publisher(n)))
+
+
+def is_aggregator(n: dict) -> bool:
+    s = str(n.get("source") or "")
+    u = str(n.get("url") or "").lower()
+    if "biggo" in s.lower() or "biggo.com" in u:
+        return True
+    # Depesza samej agencji pozostaje depeszą agencji także wtedy, gdy dostarcza ją Google News.
+    if is_major_wire(n):
+        return False
+    return bool(_LOW_QUALITY_SOURCE.search(s)) or "news.google.com/" in u
+
+
+def market_colour(title: str) -> str:
+    """Zwraca WZROSTOWY/SPADKOWY/NEUTRALNY dla ogólnego opisu ruchu rynku, inaczej pusty tekst."""
+    t = (title or "").lower().replace("’", "'").strip()
+    t = re.sub(r"^(?:snapshot|breaking|update(?: \d+)?|live|stock market today)\s*[:\-–]?\s*", "", t)
+    if re.match(r"(?:a |the )?(?:rally|surge|rebound|sell-?off) (?:of|in) (?:ai |tech |us |u\.s\. )?(?:stocks|shares)", t) or re.match(
+            r"(?:rally|rajd|wzrost|wzrosty|odbici\w*|spad\w*) (?:akcji|na giełd\w*|nasdaq\w*)", t):
+        return "SPADKOWY" if re.match(r"sell-?off|spad", t) else "WZROSTOWY"
+    # Temat ruchu musi zaczynać nagłówek, ewentualnie po krótkim określeniu czasu.
+    t2 = re.sub(r"^(?:early |late |premarket |after-hours |u\.s\.\s+(?=stock futures))", "", t)
+    m = re.match(
+        r"(?:the )?(" + _GROUP + r"(?:\s*(?:,|and|&|oraz|i)\s*" + _GROUP + r")*)\b", t2)
+    if not m:
+        return ""
+    rest = t2[m.end():]
+    clause = re.split(r";|\bas\b|\bafter\b|\bahead\b|\bbefore\b|\bamid\b|\bmimo\b|(?<=\w)\.\s", rest, maxsplit=1)[0]
+    head = " ".join(clause.split()[:9])
+    if re.search(r"\b(sees|expects?|forecasts?|predicts?|analysts?)\b", head):
+        return ""
+    up = re.search(r"\b" + _UP + r"\b", head)
+    down = re.search(r"\b" + _DOWN + r"\b", head)
+    if not up and not down:
+        if (title or "").lower().startswith("stock market today"):
+            return "NEUTRALNY"
+        return ""
+    if up and down:
+        if re.search(r"\bmixed\b|\blittle changed\b", head):
+            return "NEUTRALNY"
+        return "WZROSTOWY" if up.start() < down.start() else "SPADKOWY"
+    if down and re.fullmatch(r"mixed|little changed|flat", down.group(0)):
+        return "NEUTRALNY"
+    return "WZROSTOWY" if up else "SPADKOWY"
