@@ -1,16 +1,16 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T22:01:35+01:00",
-  "updated_time_pl": "22:01",
-  "updated_label": "Aktualizacja: 22:01 (czas PL) · UWAGA: problem z danymi",
+  "updated_at": "2026-12-30T22:03:53+01:00",
+  "updated_time_pl": "22:03",
+  "updated_label": "Aktualizacja: 22:03 (czas PL) · UWAGA: problem z danymi",
   "market": {
     "symbol": "NQ=F",
     "label": "US100 (NQ=F · opóźnienie ok. 10 min · nie XTB)",
     "price": 27698.25,
     "price_pl": "27 698,2",
-    "prev_close": 27920.5,
-    "change_pct": -0.796,
-    "change_pl": "-0,80% · vs zamknięcie ^NDX",
+    "prev_close": 27918.81,
+    "change_pct": -0.79,
+    "change_pl": "-0,79% · vs zamknięcie ^NDX",
     "market_open": true,
     "data_stale": true,
     "status": "STARE DANE",
@@ -19,17 +19,17 @@
     "day_high": null,
     "day_low": null,
     "data_ok": true,
-    "note": "Uwaga: Notowania US100 są nieaktualne, mimo że rynek jest otwarty. Cena kontraktu futures NQ=F z Yahoo Finance jest opóźniona o ok. 10 min i może różnić się od XTB. Tendencja i strzałka 'teraz' są liczone na żywo z QQQ. Zmiana vs zamknięcie ^NDX: 27 920,50.",
+    "note": "Uwaga: Notowania US100 są nieaktualne, mimo że rynek jest otwarty. Cena kontraktu futures NQ=F z Yahoo Finance jest opóźniona o ok. 10 min i może różnić się od XTB. Tendencja i strzałka 'teraz' są liczone na żywo z QQQ. Zmiana vs zamknięcie ^NDX: 27 918,81.",
     "live_qqq": {
       "symbol": "QQQ",
-      "price": 669.35,
+      "price": 669.39,
       "prev_close": 674.72,
-      "change_pct": -0.796,
-      "time_pl": "22:01",
-      "time_ts": 1798664493,
-      "label": "QQQ na żywo: -0,80% (22:01) · nie XTB",
-      "change_15m_pct": 0.013,
-      "change_15m_label": "15 min: +0,01%"
+      "change_pct": -0.79,
+      "time_pl": "22:03",
+      "time_ts": 1798664628,
+      "label": "QQQ na żywo: -0,79% (22:03) · nie XTB",
+      "change_15m_pct": -0.055,
+      "change_15m_label": "15 min: -0,06%"
     },
     "change_reference": "vs zamknięcie ^NDX",
     "delay_minutes": 10,
@@ -37,28 +37,28 @@
   },
   "trend": {
     "status": "SPADKOWY",
-    "basis": "Trend na żywo: QQQ 22:01",
-    "detail": "EMA20 < EMA50 · RSI 44 · QQQ -0,80% (po sesji)",
-    "ema5": 669.09,
+    "basis": "Trend na żywo: QQQ 22:03",
+    "detail": "EMA20 < EMA50 · RSI 44 · QQQ -0,79% (po sesji)",
+    "ema5": 669.1,
     "ema20": 669.6,
     "ema50": 672.0,
-    "rsi14": 43.9,
-    "atr14": 1.36,
-    "ema_gap_atr": -1.762,
+    "rsi14": 44.2,
+    "atr14": 1.35,
+    "ema_gap_atr": -1.773,
     "ema20_slope_1h": -0.09,
-    "close_15m": 669.35,
+    "close_15m": 669.39,
     "strength": 0,
     "confirmed": true,
     "edge_strong": false,
     "interval": "15m",
     "source": "QQQ",
-    "source_time_pl": "22:01",
-    "source_change_pct": -0.796,
+    "source_time_pl": "22:03",
+    "source_change_pct": -0.79,
     "move_now": {
       "status": "KONSOLIDACJA",
       "label": "teraz",
       "basis": "1m · ostatnie 25 min · QQQ",
-      "bar_ts": 1798664493,
+      "bar_ts": 1798664628,
       "range_high": 671.07,
       "range_low": 668.8,
       "source": "QQQ"
@@ -154,7 +154,7 @@
     {
       "id": "2a55d59910379f5f",
       "source": "FinancialJuice",
-      "url": "https://www.financialjuice.com/News/9912017/Fed-Minutes-Many-participants-observed-financial-conditions-had-tightened-somewhat-but-on-balance-were-not-restraining-aggregate-demand.aspx",
+      "url": "https://www.financialjuice.com/News/9912017/Fed-Minutes-Many-participants-observed-financial-conditions-had-tightened-somewhat-but-on-balance-were-not-restraining-aggregate-demand.aspx?xy=rss",
       "title_original": "Fed Minutes: Many participants observed financial conditions had tightened somewhat, but on balance were not restraining aggregate demand",
       "published_at": "2026-12-30T20:02+01:00",
       "time_pl": "20:02",
@@ -176,7 +176,7 @@
     {
       "id": "9fd4230f1942a7f4",
       "source": "FinancialJuice",
-      "url": "https://www.financialjuice.com/News/9912015/Fed-Minutes-Most-participants-assessed-progress-toward-the-2-inflation-goal-had-stalled.aspx",
+      "url": "https://www.financialjuice.com/News/9912015/Fed-Minutes-Most-participants-assessed-progress-toward-the-2-inflation-goal-had-stalled.aspx?xy=rss",
       "title_original": "Fed Minutes: Most participants assessed progress toward the 2% inflation goal had stalled",
       "published_at": "2026-12-30T20:01+01:00",
       "time_pl": "20:01",
@@ -197,7 +197,7 @@
     {
       "id": "7d8ee7c64e79b84c",
       "source": "FinancialJuice",
-      "url": "https://www.financialjuice.com/News/9912013/Fed-Minutes-A-few-participants-noted-that-a-policy-stance-sufficiently-restrictive-to-achieve-the-2-inflation-goal-may-be-associated-with-softening-labor-market-conditions.aspx",
+      "url": "https://www.financialjuice.com/News/9912013/Fed-Minutes-A-few-participants-noted-that-a-policy-stance-sufficiently-restrictive-to-achieve-the-2-inflation-goal-may-be-associated-with-softening-labor-market-conditions.aspx?xy=rss",
       "title_original": "Fed Minutes: A few participants noted that a policy stance sufficiently restrictive to achieve the 2% inflation goal may be associated with softening labor market conditions",
       "published_at": "2026-12-30T20:01+01:00",
       "time_pl": "20:01",
@@ -218,7 +218,7 @@
     {
       "id": "24cc84b260aaad8a",
       "source": "FinancialJuice",
-      "url": "https://www.financialjuice.com/News/9912011/Fed-Minutes-participants-noted-considerable-uncertainty-about-the-extent-to-which-lower-energy-prices-moderation-in-AI-investment-could-help-reduce-inflation.aspx",
+      "url": "https://www.financialjuice.com/News/9912011/Fed-Minutes-participants-noted-considerable-uncertainty-about-the-extent-to-which-lower-energy-prices-moderation-in-AI-investment-could-help-reduce-inflation.aspx?xy=rss",
       "title_original": "Fed Minutes: participants noted 'considerable uncertainty' about the extent to which lower energy prices, moderation in AI investment could help reduce inflation",
       "published_at": "2026-12-30T20:01+01:00",
       "time_pl": "20:01",
@@ -239,7 +239,7 @@
     {
       "id": "5b56f45714f6944b",
       "source": "FinancialJuice",
-      "url": "https://www.financialjuice.com/News/9912016/Fed-Minutes-Several-participants-noted-that-recent-price-pressures-had-become-more-widespread-across-sectors.aspx",
+      "url": "https://www.financialjuice.com/News/9912016/Fed-Minutes-Several-participants-noted-that-recent-price-pressures-had-become-more-widespread-across-sectors.aspx?xy=rss",
       "title_original": "Fed Minutes: Several participants noted that recent price pressures had become more widespread across sectors",
       "published_at": "2026-12-30T20:01+01:00",
       "time_pl": "20:01",
@@ -261,7 +261,7 @@
     {
       "id": "b92ae5c695795a98",
       "source": "FinancialJuice",
-      "url": "https://www.financialjuice.com/News/9912014/Fed-Minutes-A-number-of-participants-noted-cybersecurity-incidents-could-exacerbate-downside-risks.aspx",
+      "url": "https://www.financialjuice.com/News/9912014/Fed-Minutes-A-number-of-participants-noted-cybersecurity-incidents-could-exacerbate-downside-risks.aspx?xy=rss",
       "title_original": "Fed Minutes: A number of participants noted cybersecurity incidents could exacerbate downside risks",
       "published_at": "2026-12-30T20:01+01:00",
       "time_pl": "20:01",
@@ -283,7 +283,7 @@
     {
       "id": "a322db9b6064a159",
       "source": "FinancialJuice",
-      "url": "https://www.financialjuice.com/News/9912012/Fed-minutes-Participants-also-noted-downside-risks-from-a-reassessment-of-tech-sector-prospects-financial-market-volatility-and-geopolitical-developments.aspx",
+      "url": "https://www.financialjuice.com/News/9912012/Fed-minutes-Participants-also-noted-downside-risks-from-a-reassessment-of-tech-sector-prospects-financial-market-volatility-and-geopolitical-developments.aspx?xy=rss",
       "title_original": "Fed minutes: Participants also noted downside risks from a reassessment of tech-sector prospects, financial market volatility, and geopolitical developments",
       "published_at": "2026-12-30T20:01+01:00",
       "time_pl": "20:01",
@@ -305,7 +305,7 @@
     {
       "id": "3bd4d0b4ad3df8e7",
       "source": "FinancialJuice",
-      "url": "https://www.financialjuice.com/News/9912009/Fed-Minutes-A-couple-of-participants-judged-that-rate-hikes-greater-than-25-basis-points-might-become-appropriate-if-inflation-failed-to-show-convincing-progress-to-2.aspx",
+      "url": "https://www.financialjuice.com/News/9912009/Fed-Minutes-A-couple-of-participants-judged-that-rate-hikes-greater-than-25-basis-points-might-become-appropriate-if-inflation-failed-to-show-convincing-progress-to-2.aspx?xy=rss",
       "title_original": "Fed Minutes: A couple of participants judged that rate hikes greater than 25 basis points might become appropriate if inflation failed to show convincing progress to 2%",
       "published_at": "2026-12-30T20:00+01:00",
       "time_pl": "20:00",
@@ -326,7 +326,7 @@
     {
       "id": "864be976fc43d956",
       "source": "FinancialJuice",
-      "url": "https://www.financialjuice.com/News/9911990/Hackers-unsuccessfully-tried-to-compromise-Anthropic-at-the-same-time-as-Googles-breach---Source-GOOGL-ANT.aspx",
+      "url": "https://www.financialjuice.com/News/9911990/Hackers-unsuccessfully-tried-to-compromise-Anthropic-at-the-same-time-as-Googles-breach---Source-GOOGL-ANT.aspx?xy=rss",
       "title_original": "Hackers unsuccessfully tried to compromise Anthropic at the same time as Google's breach - Source $GOOGL $ANT",
       "published_at": "2026-12-30T19:32+01:00",
       "time_pl": "19:32",
@@ -346,8 +346,8 @@
     },
     {
       "id": "35c51af2bbea7460",
-      "source": "Google News Big Tech / TradingView",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQRzJwV1F4cWNqY3BHd0Q3Nmk1VUhJdzc5bHdCWUJoVXVPVkk5RXhXcW9lWVNuOHdkX1RUeXhWRHlISWRQU3FGTk1aMkdDNFMwYVJjSnQ2WFVIT084WHBxSW4zQ19UYWxTNV9aMjBiTThYUERqZGxkaHRYYkxxVVp5dDg3NXpyRzZlc0x1R2ppNWtpZ3dFQnNZSjBndlprbXBvU3pldlJRWE1JemdRd202OWk3NlBwTzlhVTZnVWw0eGV6R0hjQVlTcFJTYlRrd25tSkVJ?oc=5",
+      "source": "Google News Big Tech / Benzinga",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcVh3T1diTFVXcWhUMXYxb0hTTHlvblhna0puV3hXczdYdmNOQkRTejAwcGJ0R05VWHFfR0dYMERYRlBubE1BeTludkhCQlBKajRoajA4eno1bTJ5WjBoT2NDem5tU1NwMHZNbW5qSEZmNDdOaWFtV01xdGJNUU1vTTdxclRVSzJjdVU1VHJLb1I1WDNmMWRTYnlUN2FxOFlZMTQ4cWgtZ3Zha293eWI2ODdsbw?oc=5",
       "title_original": "CrowdStrike, Cyber Stocks Rally as Hacks Spread, Nvidia Slips: Stock Market Today",
       "published_at": "2026-12-30T18:54+01:00",
       "time_pl": "18:54",
@@ -551,7 +551,7 @@
       "Google News Nasdaq: 100",
       "Google News Fed: 100",
       "Google News Big Tech: 100",
-      "Google News Geopolitics: BLAD HTTPError",
+      "Google News Geopolitics: 50",
       "Federal Reserve: 20"
     ],
     "push_sent": [],
@@ -721,18 +721,13 @@
   },
   "health": {
     "status": "error",
-    "checked_at": "2026-12-30T22:01:38+01:00",
+    "checked_at": "2026-12-30T22:03:57+01:00",
     "message_pl": "Uwaga: Notowania US100 są nieaktualne, mimo że rynek jest otwarty.",
     "issues": [
       {
         "code": "market_stale",
         "severity": "critical",
         "message": "Notowania US100 są nieaktualne, mimo że rynek jest otwarty."
-      },
-      {
-        "code": "feeds_partial",
-        "severity": "warning",
-        "message": "Niedostępne źródła wiadomości: 1 z 18."
       }
     ],
     "auto_fixes": [],
@@ -777,7 +772,7 @@
     "alerts": {
       "market_stale": {
         "since": "2026-12-30T21:01:38+00:00",
-        "count": 1,
+        "count": 2,
         "sent_at": null,
         "healthy": 0
       }
