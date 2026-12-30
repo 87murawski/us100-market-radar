@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T14:16:17+01:00",
-  "updated_label": "Historia zaktualizowana: 30.12.2026 14:16 (czas PL)",
+  "updated_at": "2026-12-30T14:21:19+01:00",
+  "updated_label": "Historia zaktualizowana: 30.12.2026 14:21 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2026-12-30T13:01:39+00:00",
   "last_headline_attempt_at": "2026-12-30T13:01:39+00:00",
@@ -24,9 +24,9 @@
     },
     {
       "id": "9d9f5e8035e5fb05",
-      "title_pl": "Protokoły z posiedzeń Rezerwy Federalnej zostaną opublikowane dziś wieczorem, ponieważ rentowność 10-letnich amerykańskich obligacji skarbowych zbliża się do progu 5,1%, a prawdopodobieństwo podwyżki",
+      "title_pl": "Protokół Fed i rentowności 10-latek blisko 5,1% przy rosnącym prawdopodobieństwie podwyżki",
       "title_original": "The Federal Reserve's meeting minutes are set to be released tonight, as the yield on the 10-year U.S. Treasury note approaches the 5.1% threshold, with the probability of a rate hike in January nearing 90%.",
-      "summary_pl": "Informacja makroekonomiczna (Google News Fed / 富途牛牛), która może wpłynąć na nastroje na Nasdaq 100.",
+      "summary_pl": "Wysokie prawdopodobieństwo podwyżki stóp i rosnące rentowności tworzą silne barierę dla wzrostów indeksu.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -35,7 +35,7 @@
       "datetime_pl": "30.12.2026 14:04",
       "source": "Google News Fed / 富途牛牛",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNXZRRjR3LWZaVzRvT2xuS0VYampELXVkWTVGUnRGWFd1RzhzUHlZeFlHOEttaklVck1yV0V6UUhFM0NMMEdDbUtJT3RQYzlqSG9XR3RoT1NFemNZQW1DZnBMbEk5WlZwOEZyR1JxeXBoblRGV2Jyd1RzVVc4cjE0YkpuWFk1UzZjMUgxTGVNb1BINkc3clNZWllR?oc=5",
-      "ai": "fallback"
+      "ai": "gemini"
     },
     {
       "id": "a130270b2a06b360",
@@ -54,9 +54,9 @@
     },
     {
       "id": "7f6e4a8973c34f84",
-      "title_pl": "Micron traci 4,5% w obliczu spadków spółek pamięci",
+      "title_pl": "Micron spada o 4,5% w obliczu przeceny spółek pamięci i magazynów danych",
       "title_original": "Micron falls 4.5% as memory and storage stocks decline",
-      "summary_pl": "Przecena w sektorze półprzewodników negatywnie wpływa na cały indeks.",
+      "summary_pl": "Słabość producentów półprzewodników negatywnie wpływa na szeroki sentyment w segmencie technologicznym.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "SPADKOWY",
@@ -189,9 +189,9 @@
     },
     {
       "id": "bd71e04023a2a2ae",
-      "title_pl": "Protokół Fed ujawni debatę o inflacji",
+      "title_pl": "Minutki Fed szczegółowo pokażą debatę o inflacji i zmianach gospodarczych",
       "title_original": "Fed minutes to detail debate over inflation, longer-term economic changes",
-      "summary_pl": "Szczegóły dyskusji Fed o stopach procentowych rzutują na kontrakty na Nasdaq.",
+      "summary_pl": "Publikacja protokołu z posiedzenia Fed może wywołać silną zmienność w reakcji na wskazówki dotyczące stóp.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -339,9 +339,9 @@
     },
     {
       "id": "61b4ce9ad02f825f",
-      "title_pl": "Rentowności obligacji rosną przed protokołem Fed",
+      "title_pl": "Rentowności obligacji skarbowych rosną przed publikacją minutek Fed",
       "title_original": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
-      "summary_pl": "Wyższe rentowności obligacji USA wywierają presję spadkową na spółki wzrostowe.",
+      "summary_pl": "Wyższe rentowności obligacji ze względu na obawy o podwyżki stóp obciążają wyceny spółek technologicznych.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -2392,9 +2392,9 @@
     {
       "date": "2026-12-30",
       "date_pl": "środa, 30.12.2026",
-      "headline_pl": "Akcje Lam Research spadają po decyzji ws. chipów z Chin; Micron traci 4,5% w obliczu spadków spółek pamięci",
+      "headline_pl": "Akcje Lam Research spadają po decyzji ws. chipów z Chin; Micron spada o 4,5% w obliczu przeceny spółek pamięci i magazynów danych",
       "headline_source": "fallback",
-      "items_sig": "8744c7fb3410",
+      "items_sig": "ec6a3038229b",
       "items": [
         {
           "id": "ac60f3349c23f5e5",
@@ -2413,9 +2413,9 @@
         },
         {
           "id": "9d9f5e8035e5fb05",
-          "title_pl": "Protokoły z posiedzeń Rezerwy Federalnej zostaną opublikowane dziś wieczorem, ponieważ rentowność 10-letnich amerykańskich obligacji skarbowych zbliża się do progu 5,1%, a prawdopodobieństwo podwyżki",
+          "title_pl": "Protokół Fed i rentowności 10-latek blisko 5,1% przy rosnącym prawdopodobieństwie podwyżki",
           "title_original": "The Federal Reserve's meeting minutes are set to be released tonight, as the yield on the 10-year U.S. Treasury note approaches the 5.1% threshold, with the probability of a rate hike in January nearing 90%.",
-          "summary_pl": "Informacja makroekonomiczna (Google News Fed / 富途牛牛), która może wpłynąć na nastroje na Nasdaq 100.",
+          "summary_pl": "Wysokie prawdopodobieństwo podwyżki stóp i rosnące rentowności tworzą silne barierę dla wzrostów indeksu.",
           "category": "MAKRO",
           "impact": 3,
           "direction": "NEUTRALNY",
@@ -2424,7 +2424,7 @@
           "datetime_pl": "30.12.2026 14:04",
           "source": "Google News Fed / 富途牛牛",
           "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNXZRRjR3LWZaVzRvT2xuS0VYampELXVkWTVGUnRGWFd1RzhzUHlZeFlHOEttaklVck1yV0V6UUhFM0NMMEdDbUtJT3RQYzlqSG9XR3RoT1NFemNZQW1DZnBMbEk5WlZwOEZyR1JxeXBoblRGV2Jyd1RzVVc4cjE0YkpuWFk1UzZjMUgxTGVNb1BINkc3clNZWllR?oc=5",
-          "ai": "fallback"
+          "ai": "gemini"
         },
         {
           "id": "a130270b2a06b360",
@@ -2443,9 +2443,9 @@
         },
         {
           "id": "7f6e4a8973c34f84",
-          "title_pl": "Micron traci 4,5% w obliczu spadków spółek pamięci",
+          "title_pl": "Micron spada o 4,5% w obliczu przeceny spółek pamięci i magazynów danych",
           "title_original": "Micron falls 4.5% as memory and storage stocks decline",
-          "summary_pl": "Przecena w sektorze półprzewodników negatywnie wpływa na cały indeks.",
+          "summary_pl": "Słabość producentów półprzewodników negatywnie wpływa na szeroki sentyment w segmencie technologicznym.",
           "category": "WAŻNE",
           "impact": 4,
           "direction": "SPADKOWY",
@@ -2578,9 +2578,9 @@
         },
         {
           "id": "bd71e04023a2a2ae",
-          "title_pl": "Protokół Fed ujawni debatę o inflacji",
+          "title_pl": "Minutki Fed szczegółowo pokażą debatę o inflacji i zmianach gospodarczych",
           "title_original": "Fed minutes to detail debate over inflation, longer-term economic changes",
-          "summary_pl": "Szczegóły dyskusji Fed o stopach procentowych rzutują na kontrakty na Nasdaq.",
+          "summary_pl": "Publikacja protokołu z posiedzenia Fed może wywołać silną zmienność w reakcji na wskazówki dotyczące stóp.",
           "category": "MAKRO",
           "impact": 3,
           "direction": "NEUTRALNY",
@@ -2728,9 +2728,9 @@
         },
         {
           "id": "61b4ce9ad02f825f",
-          "title_pl": "Rentowności obligacji rosną przed protokołem Fed",
+          "title_pl": "Rentowności obligacji skarbowych rosną przed publikacją minutek Fed",
           "title_original": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
-          "summary_pl": "Wyższe rentowności obligacji USA wywierają presję spadkową na spółki wzrostowe.",
+          "summary_pl": "Wyższe rentowności obligacji ze względu na obawy o podwyżki stóp obciążają wyceny spółek technologicznych.",
           "category": "MAKRO",
           "impact": 3,
           "direction": "NEUTRALNY",
