@@ -1,15 +1,15 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T09:26:08+01:00",
-  "updated_label": "Historia zaktualizowana: 30.12.2026 09:26 (czas PL)",
+  "updated_at": "2026-12-30T09:31:13+01:00",
+  "updated_label": "Historia zaktualizowana: 30.12.2026 09:31 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-30T08:26:08+00:00",
+  "last_headline_ai_at": "2026-12-30T08:31:13+00:00",
   "items": [
     {
       "id": "61b4ce9ad02f825f",
-      "title_pl": "Rentowności obligacji rosną przed protokołem Fed, a traderzy uwzględniają podwyżkę w styczniu",
+      "title_pl": "Rentowności obligacji rosną przed publikacją protokołu Fed",
       "title_original": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
-      "summary_pl": "Wyższe rentowności długu i obawy przed podwyżkami stóp Fed obniżają atrakcyjność akcji z US100.",
+      "summary_pl": "Wyższe rentowności wywierają presję spadkową na wyceny spółek technologicznych.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -2075,15 +2075,15 @@
     {
       "date": "2026-12-30",
       "date_pl": "środa, 30.12.2026",
-      "headline_pl": "Nasdaq liderem spadków na Wall Street w obliczu przeceny akcji technologicznych i obaw wokół Fed",
+      "headline_pl": "Nasdaq liderem spadków na Wall Street w obliczu przeceny akcji technologicznych i rosnących rentowności obligacji",
       "headline_source": "gemini",
-      "items_sig": "1c62cbced878",
+      "items_sig": "8d3a2a8333e4",
       "items": [
         {
           "id": "61b4ce9ad02f825f",
-          "title_pl": "Rentowności obligacji rosną przed protokołem Fed, a traderzy uwzględniają podwyżkę w styczniu",
+          "title_pl": "Rentowności obligacji rosną przed publikacją protokołu Fed",
           "title_original": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
-          "summary_pl": "Wyższe rentowności długu i obawy przed podwyżkami stóp Fed obniżają atrakcyjność akcji z US100.",
+          "summary_pl": "Wyższe rentowności wywierają presję spadkową na wyceny spółek technologicznych.",
           "category": "MAKRO",
           "impact": 3,
           "direction": "NEUTRALNY",
