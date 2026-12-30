@@ -1,22 +1,22 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T06:19:37+01:00",
-  "updated_time_pl": "06:19",
-  "updated_label": "Aktualizacja: 06:19 (czas PL)",
+  "updated_at": "2026-12-30T06:25:53+01:00",
+  "updated_time_pl": "06:25",
+  "updated_label": "Aktualizacja: 06:25 (czas PL)",
   "market": {
     "symbol": "NQ=F",
     "label": "US100 (NQ=F · opóźnienie ok. 10 min · nie XTB)",
-    "price": 28109.25,
-    "price_pl": "28 109,2",
+    "price": 28140.25,
+    "price_pl": "28 140,2",
     "prev_close": 28020.75,
-    "change_pct": 0.316,
-    "change_pl": "+0,32% · vs poprzednie rozliczenie NQ=F",
+    "change_pct": 0.426,
+    "change_pl": "+0,43% · vs poprzednie rozliczenie NQ=F",
     "market_open": true,
     "data_stale": false,
     "status": "OTWARTY",
-    "last_trade_pl": "30.12.2026 06:09",
-    "last_trade_ts": 1798607376,
-    "day_high": 28120.75,
+    "last_trade_pl": "30.12.2026 06:15",
+    "last_trade_ts": 1798607753,
+    "day_high": 28141.75,
     "day_low": 27973.5,
     "data_ok": true,
     "note": "Cena kontraktu futures NQ=F z Yahoo Finance jest opóźniona o ok. 10 min i może różnić się od XTB. Tendencja i strzałka 'teraz' są liczone z NQ=F. Zmiana vs poprzednie rozliczenie NQ=F: 28 020,75.",
@@ -27,25 +27,25 @@
   "trend": {
     "status": "WZROSTOWY",
     "basis": "Trend: NQ=F (opóźnienie ok. 10 min) · 15m",
-    "detail": "Cena > EMA20 · RSI 62 (tło: EMA20 < EMA50)",
-    "ema5": 28084.77,
-    "ema20": 28053.57,
-    "ema50": 28062.95,
-    "rsi14": 61.5,
-    "atr14": 37.27,
-    "ema_gap_atr": -0.252,
-    "ema20_slope_1h": 16.53,
-    "close_15m": 28109.25,
-    "strength": 55,
+    "detail": "Cena > EMA20 · RSI 65 (tło: EMA20 < EMA50)",
+    "ema5": 28109.87,
+    "ema20": 28064.39,
+    "ema50": 28067.1,
+    "rsi14": 65.5,
+    "atr14": 37.22,
+    "ema_gap_atr": -0.073,
+    "ema20_slope_1h": 21.9,
+    "close_15m": 28140.25,
+    "strength": 64,
     "interval": "15m",
     "source": "NQ=F",
     "move_now": {
-      "status": "KONSOLIDACJA",
+      "status": "WZROSTOWY",
       "label": "teraz",
       "basis": "1m · ostatnie 25 min",
-      "bar_ts": 1798605960,
-      "range_high": 28063.5,
-      "range_low": 28035.0
+      "bar_ts": 1798607753,
+      "range_high": 28141.75,
+      "range_low": 28104.25
     }
   },
   "news": [
@@ -366,16 +366,16 @@
     }
   ],
   "analysis": {
-    "text_pl": "(06:19) NQ=F: 28 109,2 (+0,32% dziś) [opóźnienie ok. 10 min), nie XTB; zakres dnia 27 973,5 (01:15) do 28 120,8 (02:45). Najbliższe poziomy: wsparcie 28 095,8 (lokalny dołek 15m z 14:30 / lokalny dołek 15m z 15:15), opór 28 120,8 (lokalny szczyt 15m z 02:45 / szczyt dnia z 02:45). Tendencja 15m jest wzrostowa, przewagę mają kupujący, a strzałka „teraz” pokazuje ruch w bok (RSI 62). Ostatnia ważna wiadomość (03:13): „Trump zachwala potencjalny 15% wzrost na giełdzie po atakach USA na Kubę”; dalej liczy się utrzymanie 28 095,8 lub wybicie 28 120,8.",
+    "text_pl": "(06:25) NQ=F: 28 140,2 (+0,43% dziś) [opóźnienie ok. 10 min), nie XTB; zakres dnia 27 973,5 (01:15) do 28 141,8 (06:15). Najbliższe poziomy: wsparcie 28 120,8 (lokalny szczyt 15m z 02:45), opór 28 157,2 (lokalny szczyt 15m z 17:45). Tendencja 15m jest wzrostowa, przewagę mają kupujący (RSI 66). Ostatnia ważna wiadomość (03:13): „Trump zachwala potencjalny 15% wzrost na giełdzie po atakach USA na Kubę”; dalej liczy się utrzymanie 28 120,8 lub wybicie 28 157,2.",
     "source": "fallback",
-    "generated_at_pl": "06:19",
-    "generated_at": "2026-12-30T05:19:37+00:00",
+    "generated_at_pl": "06:25",
+    "generated_at": "2026-12-30T05:25:53+00:00",
     "concrete": true,
     "analysis_version": 3,
     "facts_sig": {
-      "price": 28109.25,
+      "price": 28140.25,
       "trend": "WZROSTOWY",
-      "move_now": "KONSOLIDACJA",
+      "move_now": "WZROSTOWY",
       "price_symbol": "NQ=F",
       "headline_ids": [
         "10d01aee912c579a",
@@ -385,11 +385,11 @@
         "f8ea91e1410b7fd7"
       ]
     },
-    "refresh_reason": "zmiana tendencji"
+    "refresh_reason": "zmiana strzałki teraz"
   },
   "meta": {
     "ai": "fallback",
-    "ai_note": "gemini-flash-latest: HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do | ponowienie Gemini najwcześniej po 10 min",
+    "ai_note": "gemini-flash-latest: HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do | ponowienie Gemini najwcześniej po 10 min | ponowienie Gemini najwcześniej po 10 min",
     "news_count": 20,
     "feeds": [
       "FinancialJuice: 100",
@@ -408,7 +408,7 @@
       "Google News Nasdaq: 100",
       "Google News Fed: 100",
       "Google News Big Tech: 100",
-      "Google News Geopolitics: 100",
+      "Google News Geopolitics: 70",
       "Federal Reserve: 20"
     ],
     "push_sent": [],
