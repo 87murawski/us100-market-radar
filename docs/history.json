@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T03:16:11+01:00",
-  "updated_label": "Historia zaktualizowana: 30.12.2026 03:16 (czas PL)",
+  "updated_at": "2026-12-30T03:21:00+01:00",
+  "updated_label": "Historia zaktualizowana: 30.12.2026 03:21 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-30T02:11:06+00:00",
+  "last_headline_ai_at": "2026-12-30T02:21:00+00:00",
   "items": [
     {
       "id": "6ebd35966246d3de",
@@ -262,9 +262,9 @@
     },
     {
       "id": "5f7bee0a0b6a2211",
-      "title_pl": "Google i AMD zyskują kosztem Nvidie, podczas gdy Jensen Huang mierzy się z presją w Waszyngtonie",
+      "title_pl": "Google i AMD zyskują udziały kosztem Nvidias w obliczu problemów politycznych",
       "title_original": "Google, AMD Reportedly Gain Ground On Nvidia As Huang Faces Washington Fallout",
-      "summary_pl": "Zawirowania wokół lidera rynku GPU wspierają jego technologicznych rywali w ramach indeksu.",
+      "summary_pl": "Zwiększona konkurencja i presja polityczna na szefa Nvidias mogą zmienić układ sił w sektorze Big Tech.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -1925,8 +1925,8 @@
     {
       "date": "2026-12-30",
       "date_pl": "środa, 30.12.2026",
-      "headline_pl": "Kontrakty na akcje w USA bez wyraźnego kierunku po spadkach na Wall Street; Nasdaq liderem spadków na Wall Street w obliczu wyprzedaży technologicznej",
-      "headline_source": "fallback",
+      "headline_pl": "Nasdaq liderem spadków na Wall Street w obliczu wyprzedaży akcji technologicznych",
+      "headline_source": "gemini",
       "items_sig": "c70d3d5c1c9e",
       "items": [
         {
@@ -1994,9 +1994,9 @@
     {
       "date": "2026-12-29",
       "date_pl": "wtorek, 29.12.2026",
-      "headline_pl": "Bank Of Montreal (BMO): Obligacje oferują do 62% zwrotu, jeśli S&P 500 wzrośnie do 2032 r",
-      "headline_source": "fallback",
-      "items_sig": "5cba5fba3c4f",
+      "headline_pl": "Nasdaq i S&P 500 tracą pod wpływem obaw o sztuczną inteligencję oraz ograniczeń dotyczących chipów dla Chin",
+      "headline_source": "gemini",
+      "items_sig": "8395cbacaa9a",
       "items": [
         {
           "id": "788c27a28f53d87f",
@@ -2195,9 +2195,9 @@
         },
         {
           "id": "5f7bee0a0b6a2211",
-          "title_pl": "Google i AMD zyskują kosztem Nvidie, podczas gdy Jensen Huang mierzy się z presją w Waszyngtonie",
+          "title_pl": "Google i AMD zyskują udziały kosztem Nvidias w obliczu problemów politycznych",
           "title_original": "Google, AMD Reportedly Gain Ground On Nvidia As Huang Faces Washington Fallout",
-          "summary_pl": "Zawirowania wokół lidera rynku GPU wspierają jego technologicznych rywali w ramach indeksu.",
+          "summary_pl": "Zwiększona konkurencja i presja polityczna na szefa Nvidias mogą zmienić układ sił w sektorze Big Tech.",
           "category": "RYNEK",
           "impact": 3,
           "direction": "NEUTRALNY",

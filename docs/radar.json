@@ -1,21 +1,21 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T03:16:11+01:00",
-  "updated_time_pl": "03:16",
-  "updated_label": "Aktualizacja: 03:16 (czas PL)",
+  "updated_at": "2026-12-30T03:21:00+01:00",
+  "updated_time_pl": "03:21",
+  "updated_label": "Aktualizacja: 03:21 (czas PL)",
   "market": {
     "symbol": "NQ=F",
     "label": "US100 (NQ=F · opóźnienie ok. 10 min · nie XTB)",
-    "price": 28082.0,
-    "price_pl": "28 082,0",
+    "price": 28081.5,
+    "price_pl": "28 081,5",
     "prev_close": 28020.75,
-    "change_pct": 0.219,
+    "change_pct": 0.217,
     "change_pl": "+0,22% · vs poprzednie rozliczenie NQ=F",
     "market_open": true,
     "data_stale": false,
     "status": "OTWARTY",
-    "last_trade_pl": "30.12.2026 03:06",
-    "last_trade_ts": 1798596370,
+    "last_trade_pl": "30.12.2026 03:11",
+    "last_trade_ts": 1798596661,
     "day_high": 28120.75,
     "day_low": 27973.5,
     "data_ok": true,
@@ -28,14 +28,14 @@
     "status": "WZROSTOWY",
     "basis": "Trend: NQ=F (opóźnienie ok. 10 min) · 15m",
     "detail": "Cena > EMA20 · RSI 59 (tło: EMA20 < EMA50)",
-    "ema5": 28066.95,
-    "ema20": 28037.59,
-    "ema50": 28059.06,
-    "rsi14": 58.8,
-    "atr14": 37.82,
-    "ema_gap_atr": -0.568,
-    "ema20_slope_1h": 17.51,
-    "close_15m": 28082.0,
+    "ema5": 28066.77,
+    "ema20": 28037.46,
+    "ema50": 28058.99,
+    "rsi14": 58.7,
+    "atr14": 38.09,
+    "ema_gap_atr": -0.565,
+    "ema20_slope_1h": 17.5,
+    "close_15m": 28081.5,
     "strength": 45,
     "interval": "15m",
     "source": "NQ=F",
@@ -43,9 +43,9 @@
       "status": "KONSOLIDACJA",
       "label": "teraz",
       "basis": "1m · ostatnie 25 min",
-      "bar_ts": 1798596370,
+      "bar_ts": 1798596661,
       "range_high": 28120.75,
-      "range_low": 28067.75
+      "range_low": 28064.0
     }
   },
   "news": [
@@ -203,6 +203,21 @@
       "sentiment_pl": "NEUTRALNA"
     },
     {
+      "id": "82dc2ccbb162ff74",
+      "source": "Google News Nasdaq / MSN",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRHdJbzh5ckFaUEJBTVZvNWZnUW1MM1Y3ZE9xcWtjQXVKaG9qUkQ3b3AtOHVwS2NvbjA0bHBMWGhGZjM2T0RTUWlmamdUd2V6M0NLMGxIOE11cXdEaFBGWF9jeTB0c2p0b0NocWRUWlZCR1ZCbmxieXZXWlcySy1hY1JGTVhlek1GcTFIejMzVGVxZTZNUWdfLXhZdS1fN0VLWDFhWDFVSTM1M25rYm5hby0yV0xCTzQtVkxwLVpCUUdwUDRneTB3?oc=5",
+      "title_original": "Dow Jones, S&P 500, Nasdaq 100 slip as Trump faces backlash on Cuba attacks",
+      "published_at": "2026-12-29T21:43+01:00",
+      "time_pl": "29.12 21:43",
+      "title_pl": "Dow Jones, S&P 500, Nasdaq 100 spadają w obliczu sprzeciwu wobec ataków USA na Kubę",
+      "summary_pl": "Geopolityczne napięcia wokół ataków USA na Kubę wywierają presję spadkową na indeks US100.",
+      "category": "RYNEK",
+      "impact": 3,
+      "direction": "SPADKOWY",
+      "ai": "gemini",
+      "sentiment_pl": "NIEKORZYSTNA"
+    },
+    {
       "id": "e8710d753502a103",
       "source": "Google News Nasdaq / Quantisnow",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbzRvRDE0LXZ0RnZFVkRMMDIyd2x5R21IejhRN0RqS2RHek9nam01dnlITV8zekVVU0hNazhGcGFqVUVjTHAtNEpWOVNPaU1CSjBzUGpMMnYxMUJ6TDlWOVRPVDNpSVBmNEoxaWIzT0lieGRaQTFnMHdXWW5vcjJwdDc5clpuSWF1UWk2bTd1SUhveVdvNzlJcEp3YlpzRDAxeHhFdGI2QVA?oc=5",
@@ -241,8 +256,8 @@
       "title_original": "Google, AMD Reportedly Gain Ground On Nvidia As Huang Faces Washington Fallout",
       "published_at": "2026-12-29T20:38+01:00",
       "time_pl": "29.12 20:38",
-      "title_pl": "Google i AMD zyskują kosztem Nvidie, podczas gdy Jensen Huang mierzy się z presją w Waszyngtonie",
-      "summary_pl": "Zawirowania wokół lidera rynku GPU wspierają jego technologicznych rywali w ramach indeksu.",
+      "title_pl": "Google i AMD zyskują udziały kosztem Nvidias w obliczu problemów politycznych",
+      "summary_pl": "Zwiększona konkurencja i presja polityczna na szefa Nvidias mogą zmienić układ sił w sektorze Big Tech.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -340,21 +355,6 @@
       "direction": "SPADKOWY",
       "ai": "gemini",
       "sentiment_pl": "NIEKORZYSTNA"
-    },
-    {
-      "id": "b5a823c97969c904",
-      "source": "Google News Geopolitics / The Peninsula Qatar",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMFROam5GbFlORUxTNDdJdkN1ZDZabzJ0YnRTUS1qXzJDV1ZENjVNMHRPUjdfX005ZHRCeXRYV1BsVDFKb3BoUjJiWDBiejk3dXJIVFhXbzVMQ0FXSk1lRV9uQjdPT3prWDZpMGU5Q3A1UnpXRVRZNU1kbDRDZHY5eUxFZ3gtUkFubjZodjlJNlNEc0MxOU5ocjRPRGNKbVdFZjZZME9sNmh2b1U?oc=5",
-      "title_original": "US equity futures fall as China chip curbs and Cuba strike",
-      "published_at": "2026-12-29T07:53+01:00",
-      "time_pl": "29.12 07:53",
-      "title_pl": "Kontrakty terminowe w USA spadają przez restrykcje na chipy i atak na Kubę",
-      "summary_pl": "Połączenie restrykcji technologicznych i działań wojennych osłabia notowania kontraktów.",
-      "category": "WAŻNE",
-      "impact": 4,
-      "direction": "SPADKOWY",
-      "ai": "gemini",
-      "sentiment_pl": "NIEKORZYSTNA"
     }
   ],
   "analysis": {
@@ -399,17 +399,17 @@
       "Yahoo Finance AAPL: 19",
       "Yahoo Finance MSFT: 19",
       "Google News Nasdaq: 100",
-      "Google News Fed: 100",
+      "Google News Fed: BLAD HTTPError",
       "Google News Big Tech: 100",
-      "Google News Geopolitics: 77",
+      "Google News Geopolitics: 83",
       "Federal Reserve: 20"
     ],
     "push_sent": [],
     "generator": "us100-market-radar backend",
     "ai_state": {
-      "last_attempt_at": "2026-12-30T02:16:11+00:00",
+      "last_attempt_at": "2026-12-30T02:21:00+00:00",
       "last_ok": true,
-      "last_success_at": "2026-12-30T02:16:11+00:00"
+      "last_success_at": "2026-12-30T02:21:00+00:00"
     }
   }
 }
