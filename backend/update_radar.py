@@ -1422,9 +1422,26 @@ def gemini_models() -> list:
     return models
 
 
+_GEMINI_LIMITS: dict = {}
+
+
+def _minutes_since(iso, now: datetime) -> float:
+    try:
+        return (now - datetime.fromisoformat(iso)).total_seconds() / 60.0
+    except Exception:
+        return 1e9
+
+
 def gemini_generate(prompt: str, api_key: str):
     last_err = ""
+    current = now_utc()
+    for model in list(_GEMINI_LIMITS):
+        if _minutes_since(_GEMINI_LIMITS[model], current) >= 15:
+            _GEMINI_LIMITS.pop(model, None)
     for model in gemini_models():
+        if model in _GEMINI_LIMITS:
+            last_err = f"{model}: HTTP 429 (przerwa po przekroczeniu limitu)"
+            continue
         url = "https://generativelanguage.googleapis.com/v1beta/models/" + urllib.parse.quote(model) + ":generateContent"
         payload = {
             "contents": [{"role": "user", "parts": [{"text": prompt}]}],
@@ -1452,8 +1469,12 @@ def gemini_generate(prompt: str, api_key: str):
                     pass
                 last_err = f"{model}: HTTP {e.code} {body}"
                 log("Gemini błąd:", last_err)
-                if e.code in (429, 500, 503) and attempt == 0:
-                    time.sleep(4 if e.code != 429 else 8)
+                if e.code == 429:
+                    # Nie ponawiaj natychmiast modelu, który przekroczył limit.
+                    _GEMINI_LIMITS[model] = now_utc().isoformat(timespec="seconds")
+                    break
+                if e.code in (500, 503) and attempt == 0:
+                    time.sleep(4)
                     continue
                 break
             except Exception as e:  # noqa
@@ -1804,6 +1825,101 @@ def apply_realtime_sources(market: dict, now: datetime) -> dict:
     return out
 
 
+def _night_ai(now: datetime) -> bool:
+    h = now.astimezone(WARSAW).hour
+    return h >= 23 or h < 8
+
+
+def _us_open_window(now: datetime) -> bool:
+    t = now.astimezone(WARSAW)
+    m = t.hour * 60 + t.minute
+    return t.weekday() < 5 and 14 * 60 + 30 <= m < 16 * 60 + 30
+
+
+def _needs_preentry_ai(now: datetime, last_at) -> bool:
+    """Jedno odświeżenie AI między 15:15 a 15:25 czasu polskiego."""
+    t = now.astimezone(WARSAW)
+    if t.weekday() >= 5:
+        return False
+    start = t.replace(hour=15, minute=15, second=0, microsecond=0)
+    end = t.replace(hour=15, minute=25, second=0, microsecond=0)
+    if not (start <= t < end):
+        return False
+    try:
+        return datetime.fromisoformat(last_at) < start
+    except Exception:
+        return True
+
+
+def news_ai_key(it: dict) -> str:
+    return str(it.get("id")) + ":" + hashlib.sha1((it.get("title") or "").encode("utf-8")).hexdigest()[:8]
+
+
+def should_refresh_news_ai(state: dict, candidates: list, now: datetime) -> bool:
+    submitted = set(state.get("submitted_news") or [])
+    fresh = [it for it in candidates if news_ai_key(it) not in submitted]
+    if not fresh:
+        return False
+    since_try = _minutes_since(state.get("last_attempt_at"), now)
+    if state.get("last_ok") is False:
+        pause = 29 if state.get("rate_limited") else 9
+        if since_try < pause:
+            return False
+    since_ok = _minutes_since(state.get("last_success_at"), now)
+    if _needs_preentry_ai(now, state.get("last_success_at")):
+        return True
+    interval = 59 if _night_ai(now) else (14 if _us_open_window(now) else 29)
+    urgent = False
+    for it in fresh:
+        pub = it.get("published")
+        recent = isinstance(pub, datetime) and 0 <= (now - pub).total_seconds() <= 2 * 3600
+        if recent and driver_score(it) >= 3:
+            urgent = True
+            break
+    if urgent:
+        interval = min(interval, 29 if _night_ai(now) else (4 if _us_open_window(now) else 14))
+    return since_ok >= interval
+
+
+def should_refresh_analysis_ai(state: dict, now: datetime) -> bool:
+    last = state.get("analysis_ai_attempt_at")
+    if _minutes_since(state.get("last_attempt_at"), now) < 29 and state.get("rate_limited") and state.get("last_ok") is False:
+        # Inny model nadal może być dostępny, jeśli część modeli nie zwróciła 429.
+        if all(m in _GEMINI_LIMITS for m in gemini_models()):
+            return False
+    if _needs_preentry_ai(now, last):
+        return True
+    interval = 59 if _night_ai(now) else (14 if _us_open_window(now) else 29)
+    return _minutes_since(last, now) >= interval
+
+
+def cached_news_translation(it: dict, prev_news: dict, history_by_title: dict) -> dict | None:
+    """Zachowaj wcześniejsze polskie tłumaczenie tego samego nagłówka."""
+    original = it.get("title") or ""
+    valid = []
+    for p in [prev_news.get(it.get("id")), history_by_title.get(original)]:
+        if not isinstance(p, dict) or (p.get("title_original") or "") != original:
+            continue
+        title = p.get("title_pl")
+        if not isinstance(title, str) or not title.strip():
+            continue
+        if p.get("ai") == "gemini" or p.get("translated_by") == "mt":
+            valid.append(p)
+    if not valid:
+        return None
+    chosen = next((p for p in valid if p.get("ai") == "gemini"), valid[0])
+    out = {k: chosen.get(k) for k in ("title_pl", "summary_pl", "category", "impact", "direction", "ai")}
+    if chosen.get("translated_by"):
+        out["translated_by"] = chosen["translated_by"]
+    if any(out.get(k) is None for k in ("category", "impact", "direction", "ai")):
+        rules = rule_classify(it)
+        for k in ("category", "impact", "direction"):
+            if out.get(k) is None:
+                out[k] = rules.get(k)
+        out["ai"] = out.get("ai") or "fallback"
+    return out
+
+
 def main() -> int:
     DOCS.mkdir(parents=True, exist_ok=True)
     dry = os.environ.get("RADAR_DRY_RUN") == "1"
@@ -1910,26 +2026,21 @@ def main() -> int:
                   if it["id"] not in prev_news or prev_news[it["id"]].get("ai") != "gemini"]
     prev_meta = prev.get("meta") or {}
     ai_state = dict(prev_meta.get("ai_state") or {})
-    meaningful_new = [it for it in new_for_ai if driver_score(it) >= 2 or it.get("relevance", 0) >= 12]
-
-    def _age_min(iso):
-        try:
-            return (now - datetime.fromisoformat(iso)).total_seconds() / 60.0
-        except Exception:
-            return 1e9
-
-    since_ok = _age_min(ai_state.get("last_success_at"))
-    since_try = _age_min(ai_state.get("last_attempt_at"))
     prev_is_gemini = (prev.get("analysis") or {}).get("source") == "gemini"
-    # Gemini najwyżej raz na ~15 min, chyba że pojawiła się istotna nowa wiadomość (wtedy nie częściej niż co 4 min).
-    # Po błędzie (np. HTTP 503) ponawiamy najwcześniej po 10 min, żeby nie wydłużać każdego uruchomienia.
-    want_ai = bool(meaningful_new) or since_ok >= 15 or not prev_is_gemini
-    if meaningful_new and since_try < 4:
-        want_ai = False
-    if not meaningful_new and since_ok < 15 and prev_is_gemini:
-        want_ai = False
-    if since_try < 10 and ai_state.get("last_ok") is False:
-        want_ai = False
+    _GEMINI_LIMITS.clear()
+    limits = ai_state.get("limited_models") or {}
+    if isinstance(limits, dict):
+        _GEMINI_LIMITS.update({m: t for m, t in limits.items() if _minutes_since(t, now) < 15})
+
+    translation_history = {}
+    stored_history = load_json(HISTORY_PATH, {})
+    if isinstance(stored_history, dict) and isinstance(stored_history.get("items"), list):
+        for rec in stored_history["items"]:
+            if isinstance(rec, dict) and rec.get("ai") == "gemini" and rec.get("title_original") and rec.get("title_pl"):
+                translation_history[rec["title_original"]] = rec
+
+    # Ceny i wiadomości nadal odświeżają się co 5 minut; Gemini tylko dla nowych nagłówków.
+    want_ai = should_refresh_news_ai(ai_state, candidates, now)
     if api_key and candidates:
         if want_ai:
             ai_state["last_attempt_at"] = now.isoformat(timespec="seconds")
@@ -1943,16 +2054,22 @@ def main() -> int:
                 if isinstance(result.get("analysis_pl"), str) and len(result["analysis_pl"].strip()) > 20:
                     ai_analysis = result["analysis_pl"].strip()
                 ai_state["last_ok"] = True
+                ai_state["rate_limited"] = False
                 ai_state["last_success_at"] = now.isoformat(timespec="seconds")
+                keys = [news_ai_key(it) for it in candidates]
+                old_keys = [k for k in (ai_state.get("submitted_news") or []) if k not in set(keys)]
+                ai_state["submitted_news"] = (old_keys + keys)[-300:]
             else:
                 ai_note = info or "brak odpowiedzi"
                 ai_state["last_ok"] = False
+                ai_state["rate_limited"] = "HTTP 429" in str(info or "")
         else:
-            if prev_is_gemini:
-                ai_used = "gemini"
-                ai_note = "bez zmian (analiza AI odświeżana najwyżej co ok. 15 min)"
+            if ai_state.get("last_ok") is False:
+                ai_note = "Gemini: ostatnie zapytanie nie powiodło się, użyto zapisanych tłumaczeń"
             else:
-                ai_note = (prev_meta.get("ai_note") or "pominięto") + " | ponowienie Gemini najwcześniej po 10 min"
+                if ai_state.get("last_ok") is True:
+                    ai_used = "gemini"
+                ai_note = "bez nowych zapytań do Gemini (oszczędzanie limitu)"
     elif not api_key:
         ai_note = "brak GEMINI_API_KEY"
 
@@ -1977,9 +2094,8 @@ def main() -> int:
                 "direction": clean_dir(rr.get("direction")),
                 "ai": "gemini",
             })
-        elif it["id"] in prev_news and prev_news[it["id"]].get("ai") == "gemini" and ai_used == "gemini":
-            p = prev_news[it["id"]]
-            base.update({k: p.get(k) for k in ("title_pl", "summary_pl", "category", "impact", "direction", "ai")})
+        elif (cached_translation := cached_news_translation(it, prev_news, translation_history)) is not None:
+            base.update(cached_translation)
         else:
             base.update(rule_classify(it))
             base["ai"] = "fallback"
@@ -2085,6 +2201,18 @@ def main() -> int:
                 q["_published"] = now
             news_out.append(q)
 
+    # Przywróć też wcześniejsze tłumaczenia Gemini dla wiadomości przeniesionych z poprzedniej listy.
+    for n in news_out:
+        if n.get("ai") != "gemini":
+            old = translation_history.get(n.get("title_original") or "")
+            if old:
+                cached = cached_news_translation(
+                    {"id": n.get("id"), "title": n.get("title_original") or "", "source": n.get("source") or ""},
+                    {}, {n.get("title_original") or "": old})
+                if cached:
+                    n.update(cached)
+                    n.pop("translated_by", None)
+
     # --- tłumaczenie zapasowe nagłówków na polski (gdy Gemini nie zadziałał) ---
     translated = 0
     for n in news_out:
@@ -2159,13 +2287,17 @@ def main() -> int:
     analysis = None
     if facts and facts.get("price"):
         changed, why = analysis_concrete.material_change(prev_analysis, facts, now)
+        if api_key and _needs_preentry_ai(now, ai_state.get("analysis_ai_attempt_at")):
+            changed, why = True, "analiza przed otwarciem sesji USA"
         if not changed:
             analysis = dict(prev_analysis)
             log("Analiza: bez istotnych zmian, zostaje poprzednia (", why, ")")
         else:
             text = None
             src = "fallback"
-            if api_key:
+            use_analysis_ai = bool(api_key) and should_refresh_analysis_ai(ai_state, now)
+            if use_analysis_ai:
+                ai_state["analysis_ai_attempt_at"] = now.isoformat(timespec="seconds")
                 prev_text = prev_analysis.get("text_pl") if isinstance(prev_analysis, dict) else None
                 prompt = analysis_concrete.build_analysis_prompt(facts, prev_text)
                 for attempt in range(2):
@@ -2311,6 +2443,7 @@ def main() -> int:
     notified = fresh_map(notified)
 
     # --- zapis ---
+    ai_state["limited_models"] = dict(_GEMINI_LIMITS)
     price = market["price"]
     change = market["change_pct"]
     last_trade_date = market["last_trade_time"].astimezone(WARSAW).date()
@@ -2367,6 +2500,9 @@ def main() -> int:
         update_history(radar, prev, now)
     except Exception as e:  # noqa
         log("Historia: błąd, pomijam:", repr(e))
+    if ai_state.get("limited_models") != dict(_GEMINI_LIMITS):
+        ai_state["limited_models"] = dict(_GEMINI_LIMITS)
+        save_json(RADAR_PATH, radar)
     if not dry:
         tr = dict(list(_TRANSLATE_CACHE.items())[-600:])
         ev_keep = []
@@ -2856,7 +2992,14 @@ def update_history(radar: dict, prev_radar: dict, now: datetime) -> dict:
     items = backfill_geo_history(items)
 
     api_key = (os.environ.get("GEMINI_API_KEY") or "").strip()
-    ensure_history_polish(items, api_key)
+    last_history_translation = stored.get("last_history_translation_at") if isinstance(stored, dict) else None
+    history_key = ""
+    if api_key and any(history_title_needs_polish(r) for r in items):
+        if _minutes_since(last_history_translation, now) >= (119 if _night_ai(now) else 59):
+            history_key = api_key
+            last_history_translation = now.isoformat(timespec="seconds")
+    # Pozostałe tytuły nadal są od razu tłumaczone prostszym tłumaczem.
+    ensure_history_polish(items, history_key)
     for rec in items:
         rec["title_pl"] = fix_translation_artifacts(rec.get("title_pl") or "")
         rec["title_pl"] = news_filter.fix_market_translation(rec.get("title_original") or "", rec["title_pl"])
@@ -2906,6 +3049,7 @@ def update_history(radar: dict, prev_radar: dict, now: datetime) -> dict:
     # chyba że to pierwsze utworzenie historii albo któryś nagłówek jest wadliwy
     today = now.astimezone(WARSAW).date().isoformat()
     last_ai = stored.get("last_headline_ai_at") if not first else None
+    last_headline_try = stored.get("last_headline_attempt_at") if isinstance(stored, dict) else None
     allow_ai = first
     try:
         allow_ai = allow_ai or last_ai is None or (now - datetime.fromisoformat(last_ai)) >= timedelta(minutes=55)
@@ -2915,7 +3059,8 @@ def update_history(radar: dict, prev_radar: dict, now: datetime) -> dict:
     if bad:
         allow_ai = True
     ai_done = False
-    if api_key and need_ai and allow_ai:
+    if api_key and need_ai and allow_ai and _minutes_since(last_headline_try, now) >= (119 if _night_ai(now) else 55):
+        last_headline_try = now.isoformat(timespec="seconds")
         heads = gemini_day_headlines(need_ai, api_key)
         for d in days_out:
             if d["date"] in heads:
@@ -2937,6 +3082,8 @@ def update_history(radar: dict, prev_radar: dict, now: datetime) -> dict:
         "updated_label": f"Historia zaktualizowana: {now.astimezone(WARSAW).strftime('%d.%m.%Y %H:%M')} (czas PL)",
         "retention_days": HISTORY_KEEP_DAYS,
         "last_headline_ai_at": last_ai,
+        "last_headline_attempt_at": last_headline_try,
+        "last_history_translation_at": last_history_translation,
         "items": items,
         "days": days_out,
     }

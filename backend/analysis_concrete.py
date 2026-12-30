@@ -466,7 +466,7 @@ def fallback_concrete(f: dict) -> str:
     name = src.split(" (")[0]
     s1 = name + ": " + pl_number(f["price"], 1) + " (" + pl_pct(f["change_pct"]) + " dziś)"
     if " (" in src:
-        s1 += " [" + src.split(" (", 1)[1]
+        s1 += " (" + src.split(" (", 1)[1]
     s1 += ", nie XTB"
     mv = []
     for m in (30, 60):
