@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-30T12:11:06+00:00",
+  "updated_at": "2026-12-30T12:16:12+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -371,7 +371,8 @@
     "0f8ca4d812ed4b9a": "2026-12-30T11:36:04+00:00",
     "bdfb830035f1b15a": "2026-12-30T12:01:39+00:00",
     "d3816c1344dfdec7": "2026-12-30T12:05:53+00:00",
-    "db1fb2512cfe1568": "2026-12-30T12:11:06+00:00"
+    "db1fb2512cfe1568": "2026-12-30T12:11:06+00:00",
+    "02787ed812d21608": "2026-12-30T12:16:12+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -718,7 +719,8 @@
     "Wall St futures subdued as AI jitters persist; Fed minutes on tap": "Kontrakty terminowe na Wall St przyćmione w związku z utrzymującymi się wahaniami związanymi ze sztuczną inteligencją; Fed minut z beczki",
     "Nasdaq futures edge up as investors brace for Fed minutes after two-day slide": "Kontrakty terminowe na Nasdaq rosną, gdy inwestorzy przygotowują się na minuty Fed po dwudniowym spadku",
     "Wall Street looks for clues on next rate hike": "Wall Street szuka wskazówek co do kolejnej podwyżki stóp procentowych",
-    "Nasdaq futures edge up as investors brace for Fed minutes after two-day slide By Investing.com": "Kontrakty terminowe Nasdaq zyskują na wartości, gdy inwestorzy przygotowują się na minuty Fed po dwudniowym spadku Przez Investing.com"
+    "Nasdaq futures edge up as investors brace for Fed minutes after two-day slide By Investing.com": "Kontrakty terminowe Nasdaq zyskują na wartości, gdy inwestorzy przygotowują się na minuty Fed po dwudniowym spadku Przez Investing.com",
+    "Stocks Drift Toward Year-End as Fed Minutes Loom: Markets Wrap": "Giełdy dryfują w kierunku końca roku w miarę wyłaniania się protokołu Fed: zamknięcie rynków"
   },
   "notified_events": [
     {

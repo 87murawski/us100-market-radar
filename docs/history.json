@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T13:11:06+01:00",
-  "updated_label": "Historia zaktualizowana: 30.12.2026 13:11 (czas PL)",
+  "updated_at": "2026-12-30T13:16:12+01:00",
+  "updated_label": "Historia zaktualizowana: 30.12.2026 13:16 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2026-12-30T12:05:53+00:00",
   "last_headline_attempt_at": "2026-12-30T12:05:53+00:00",
@@ -96,6 +96,21 @@
       "source": "Google News Fed / Yahoo Finance",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOb0VORjF0NlN4VGdKZ0NLY1EzQ2RKeEdEQ1dEOGtNaExSYUhvUlhuRmRRUGw0N2llUGdwN0ZmRWJubkFMWFlDbUlrS2lvY0l4ZFFlSTVYakZNRWNBN1NhUG92VjFBMjQyVlpoYUJlelJndG55ZDVpTGRGSTRrZkUxU0NIX1J0QjEwY3BWaWx4OFNsa2JqdWdYMTZqMA?oc=5",
       "ai": "gemini"
+    },
+    {
+      "id": "02787ed812d21608",
+      "title_pl": "Giełdy dryfują w kierunku końca roku w miarę wyłaniania się protokołu Fed: podsumowanie rynków",
+      "title_original": "Stocks Drift Toward Year-End as Fed Minutes Loom: Markets Wrap",
+      "summary_pl": "Informacja makroekonomiczna (Google News Nasdaq / Bloomberg.com), która może wpłynąć na nastroje na Nasdaq 100.",
+      "category": "MAKRO",
+      "impact": 3,
+      "direction": "NEUTRALNY",
+      "sentiment_pl": "NEUTRALNA",
+      "published_at": "2026-12-30T11:33+01:00",
+      "datetime_pl": "30.12.2026 11:33",
+      "source": "Google News Nasdaq / Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTEhrNWZPcVU2VkNFTW5kZzRHMkcxd084cjRPRUlxREFEdXRTdTVkam02d0E1eFVieDVRX0RGbDBTQkRUeGJBcDZFSUNNT0pqc1g3VTJ1YzNyNHVyRERlbTVYcTRfY1d1VFhLVjJjNW5iSUxEeFhlSXZISkJtU3BLSV9JYUZsZVpLcU44VFlIY1c2NlNI?oc=5",
+      "ai": "fallback"
     },
     {
       "id": "741e11d5a11328d6",
@@ -2274,7 +2289,7 @@
       "date_pl": "środa, 30.12.2026",
       "headline_pl": "Eksport rosyjskiej ropy z portów zachodnich ma spadki; S&P 500 Death Cross znajduje się poniżej 7430 godzin przed protokołem Fed",
       "headline_source": "fallback",
-      "items_sig": "c59ddbac11eb",
+      "items_sig": "18d9b9c8199e",
       "items": [
         {
           "id": "db1fb2512cfe1568",
@@ -2365,6 +2380,21 @@
           "source": "Google News Fed / Yahoo Finance",
           "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOb0VORjF0NlN4VGdKZ0NLY1EzQ2RKeEdEQ1dEOGtNaExSYUhvUlhuRmRRUGw0N2llUGdwN0ZmRWJubkFMWFlDbUlrS2lvY0l4ZFFlSTVYakZNRWNBN1NhUG92VjFBMjQyVlpoYUJlelJndG55ZDVpTGRGSTRrZkUxU0NIX1J0QjEwY3BWaWx4OFNsa2JqdWdYMTZqMA?oc=5",
           "ai": "gemini"
+        },
+        {
+          "id": "02787ed812d21608",
+          "title_pl": "Giełdy dryfują w kierunku końca roku w miarę wyłaniania się protokołu Fed: podsumowanie rynków",
+          "title_original": "Stocks Drift Toward Year-End as Fed Minutes Loom: Markets Wrap",
+          "summary_pl": "Informacja makroekonomiczna (Google News Nasdaq / Bloomberg.com), która może wpłynąć na nastroje na Nasdaq 100.",
+          "category": "MAKRO",
+          "impact": 3,
+          "direction": "NEUTRALNY",
+          "sentiment_pl": "NEUTRALNA",
+          "published_at": "2026-12-30T11:33+01:00",
+          "datetime_pl": "30.12.2026 11:33",
+          "source": "Google News Nasdaq / Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTEhrNWZPcVU2VkNFTW5kZzRHMkcxd084cjRPRUlxREFEdXRTdTVkam02d0E1eFVieDVRX0RGbDBTQkRUeGJBcDZFSUNNT0pqc1g3VTJ1YzNyNHVyRERlbTVYcTRfY1d1VFhLVjJjNW5iSUxEeFhlSXZISkJtU3BLSV9JYUZsZVpLcU44VFlIY1c2NlNI?oc=5",
+          "ai": "fallback"
         },
         {
           "id": "741e11d5a11328d6",
