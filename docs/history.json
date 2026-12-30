@@ -1,10 +1,25 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T05:51:05+01:00",
-  "updated_label": "Historia zaktualizowana: 30.12.2026 05:51 (czas PL)",
+  "updated_at": "2026-12-30T06:01:39+01:00",
+  "updated_label": "Historia zaktualizowana: 30.12.2026 06:01 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2026-12-30T04:11:07+00:00",
   "items": [
+    {
+      "id": "5419898f5ad03712",
+      "title_pl": "Chiny obwiniają Tajwan za zdradę własnych interesów w związku z amerykańską ustawą o chipach",
+      "title_original": "China blames Taiwan for betraying its own interests over US chip bill",
+      "summary_pl": "Wiadomość rynkowa (Investing.com Economy) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "category": "MAKRO",
+      "impact": 3,
+      "direction": "NEUTRALNY",
+      "sentiment_pl": "NEUTRALNA",
+      "published_at": "2026-12-30T05:54+01:00",
+      "datetime_pl": "30.12.2026 05:54",
+      "source": "Investing.com Economy",
+      "url": "https://www.investing.com/news/economy-news/china-blames-taiwan-for-betraying-its-own-interests-over-us-chip-bill-5107084",
+      "ai": "fallback"
+    },
     {
       "id": "526d31986af55226",
       "title_pl": "Wzrost kontraktów futures; Pięć akcji w pobliżu punktów zakupu",
@@ -1972,8 +1987,23 @@
       "date_pl": "środa, 30.12.2026",
       "headline_pl": "Sędzia uznaje, że posty Trumpa na Truth Social naruszają Konstytucję",
       "headline_source": "fallback",
-      "items_sig": "c43bdd3dde99",
+      "items_sig": "3b9c296c76d6",
       "items": [
+        {
+          "id": "5419898f5ad03712",
+          "title_pl": "Chiny obwiniają Tajwan za zdradę własnych interesów w związku z amerykańską ustawą o chipach",
+          "title_original": "China blames Taiwan for betraying its own interests over US chip bill",
+          "summary_pl": "Wiadomość rynkowa (Investing.com Economy) dotycząca spółek lub nastrojów na giełdzie USA.",
+          "category": "MAKRO",
+          "impact": 3,
+          "direction": "NEUTRALNY",
+          "sentiment_pl": "NEUTRALNA",
+          "published_at": "2026-12-30T05:54+01:00",
+          "datetime_pl": "30.12.2026 05:54",
+          "source": "Investing.com Economy",
+          "url": "https://www.investing.com/news/economy-news/china-blames-taiwan-for-betraying-its-own-interests-over-us-chip-bill-5107084",
+          "ai": "fallback"
+        },
         {
           "id": "526d31986af55226",
           "title_pl": "Wzrost kontraktów futures; Pięć akcji w pobliżu punktów zakupu",
