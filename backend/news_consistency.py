@@ -104,6 +104,9 @@ def clean_artifacts(text: str, original: str = "") -> str:
         s = re.sub(r"w miarę zatrzymywania się inflacji", ", ponieważ postępy w walce z inflacją wyhamowały", s, flags=re.I)
         s = re.sub(r"w miarę jak inflacja się zatrzymuje", ", ponieważ postępy w walce z inflacją wyhamowały", s, flags=re.I)
     s = re.sub(r"(?<!,)\s+w miarę jak\b", ", w miarę jak", s)
+    s = re.sub(r"\s+,", ",", s)
+    s = re.sub(r"\bKilkoro uczestników\b", "Kilku uczestników", s)
+    s = re.sub(r"\bkilkoro uczestników\b", "kilku uczestników", s)
     return s
 
 

@@ -382,6 +382,9 @@ def build_facts(market: dict, trend: dict, news: list, now: datetime, *, price_b
             if out and abs(out[-1][0] - v) <= tol * 2:
                 if n not in out[-1][1] and len(out[-1][1]) < 2:
                     out[-1][1].append(n)
+                if n.startswith(("dołek dnia", "szczyt dnia")):
+                    # Połączony poziom ma dokładną wartość podanego szczytu lub dołka dnia.
+                    out[-1] = (v, out[-1][1])
                 continue
             out.append((v, [n]))
         return out
