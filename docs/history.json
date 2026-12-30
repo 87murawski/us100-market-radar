@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T20:05:43+01:00",
-  "updated_label": "Historia zaktualizowana: 30.12.2026 20:05 (czas PL)",
+  "updated_at": "2026-12-30T20:16:03+01:00",
+  "updated_label": "Historia zaktualizowana: 30.12.2026 20:16 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2026-12-30T19:01:41+00:00",
   "last_headline_attempt_at": "2026-12-30T19:01:41+00:00",
@@ -25,6 +25,26 @@
       "datetime_pl": "30.12.2026 20:04",
       "source": "CNBC Top News",
       "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
+      "ai": "fallback"
+    },
+    {
+      "id": "6dfe2e60419f6453",
+      "title_pl": "Urzędnicy Fed widzą więcej podwyżek stóp procentowych w miarę zatrzymywania się inflacji",
+      "title_original": "Fed Officials See More Rate Hikes As Inflation Progress Stalls",
+      "summary_pl": "Informacja makroekonomiczna (Google News Fed / Forbes Middle East), która może wpłynąć na nastroje na Nasdaq 100.",
+      "category": "MAKRO",
+      "impact": 3,
+      "direction": "NEUTRALNY",
+      "wplyw": 3,
+      "wplyw_pl": "średni",
+      "wplyw_powod": "decyzja Fed (agregator)",
+      "wplyw_spozniona": false,
+      "pierwsza_publikacja": "2026-12-30T19:16+00:00",
+      "sentiment_pl": "NEUTRALNA",
+      "published_at": "2026-12-30T20:04+01:00",
+      "datetime_pl": "30.12.2026 20:04",
+      "source": "Google News Fed / Forbes Middle East",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNX1YyOUpXMGVpeFY4MUMxMmdPMHZYa1lzUXI5UmlDM3ZMWEpaZU5HY2FkOUZYckY5cThIRlhicUQ4bGE5ZlhoaElCVFhLRGJJdmVPcS12VWNSUjZYR2M3dG1MVmV2UnN4d0hFQ0l5Z0d5QU9vVi1LNnVjSHIzc3pQb0EtZVpQU1FrdGwzRmJNYVM4ZkFMaktwOGlfYkR4TkZqcExUcUxqYlQwWHFxTVU2N1R3aDR6cFIzRnc?oc=5",
       "ai": "fallback"
     },
     {
@@ -3880,7 +3900,7 @@
       "date_pl": "środa, 30.12.2026",
       "headline_pl": "Wall Street szuka wskazówek co do kolejnej podwyżki stóp; PKB Finlandii w listopadzie wzrasta o 0,4% rok do roku: Statistics Finland",
       "headline_source": "fallback",
-      "items_sig": "54c0fc07ad2f",
+      "items_sig": "1cbbac8e7196",
       "items": [
         {
           "id": "8af5d47b4da1a66c",
@@ -3900,6 +3920,26 @@
           "datetime_pl": "30.12.2026 20:04",
           "source": "CNBC Top News",
           "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
+          "ai": "fallback"
+        },
+        {
+          "id": "6dfe2e60419f6453",
+          "title_pl": "Urzędnicy Fed widzą więcej podwyżek stóp procentowych w miarę zatrzymywania się inflacji",
+          "title_original": "Fed Officials See More Rate Hikes As Inflation Progress Stalls",
+          "summary_pl": "Informacja makroekonomiczna (Google News Fed / Forbes Middle East), która może wpłynąć na nastroje na Nasdaq 100.",
+          "category": "MAKRO",
+          "impact": 3,
+          "direction": "NEUTRALNY",
+          "wplyw": 3,
+          "wplyw_pl": "średni",
+          "wplyw_powod": "decyzja Fed (agregator)",
+          "wplyw_spozniona": false,
+          "pierwsza_publikacja": "2026-12-30T19:16+00:00",
+          "sentiment_pl": "NEUTRALNA",
+          "published_at": "2026-12-30T20:04+01:00",
+          "datetime_pl": "30.12.2026 20:04",
+          "source": "Google News Fed / Forbes Middle East",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNX1YyOUpXMGVpeFY4MUMxMmdPMHZYa1lzUXI5UmlDM3ZMWEpaZU5HY2FkOUZYckY5cThIRlhicUQ4bGE5ZlhoaElCVFhLRGJJdmVPcS12VWNSUjZYR2M3dG1MVmV2UnN4d0hFQ0l5Z0d5QU9vVi1LNnVjSHIzc3pQb0EtZVpQU1FrdGwzRmJNYVM4ZkFMaktwOGlfYkR4TkZqcExUcUxqYlQwWHFxTVU2N1R3aDR6cFIzRnc?oc=5",
           "ai": "fallback"
         },
         {
