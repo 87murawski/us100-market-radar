@@ -1,15 +1,15 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T09:16:12+01:00",
-  "updated_label": "Historia zaktualizowana: 30.12.2026 09:16 (czas PL)",
+  "updated_at": "2026-12-30T09:21:04+01:00",
+  "updated_label": "Historia zaktualizowana: 30.12.2026 09:21 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-30T08:11:02+00:00",
+  "last_headline_ai_at": "2026-12-30T08:21:04+00:00",
   "items": [
     {
       "id": "61b4ce9ad02f825f",
-      "title_pl": "Rentowności obligacji rosną przed publikacją protokołu Fed",
+      "title_pl": "Rentowność obligacji skarbowych rośnie przed publikacją protokołu Fed",
       "title_original": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
-      "summary_pl": "Wyższe rentowności obligacji skarbowych tradycyjnie wywierają presję na wyceny spółek technologicznych.",
+      "summary_pl": "Wyższe rentowności obligacji ze względu na obawy o stopy procentowe negatywnie wpływają na wyceny technologiczne.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -2075,15 +2075,15 @@
     {
       "date": "2026-12-30",
       "date_pl": "środa, 30.12.2026",
-      "headline_pl": "Spadek wartości akcji firm produkujących chipy AI w związku z cyberatakiem na Google; Protokół z posiedzenia Fed może wskazać tempo podwyżek stóp",
-      "headline_source": "fallback",
-      "items_sig": "13fdf16a27e5",
+      "headline_pl": "Nasdaq liderem spadków przez przecenę spółek technologicznych, obawy o inflację i rosnące rentowności obligacji",
+      "headline_source": "gemini",
+      "items_sig": "5bb12ab488b5",
       "items": [
         {
           "id": "61b4ce9ad02f825f",
-          "title_pl": "Rentowności obligacji rosną przed publikacją protokołu Fed",
+          "title_pl": "Rentowność obligacji skarbowych rośnie przed publikacją protokołu Fed",
           "title_original": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
-          "summary_pl": "Wyższe rentowności obligacji skarbowych tradycyjnie wywierają presję na wyceny spółek technologicznych.",
+          "summary_pl": "Wyższe rentowności obligacji ze względu na obawy o stopy procentowe negatywnie wpływają na wyceny technologiczne.",
           "category": "MAKRO",
           "impact": 3,
           "direction": "NEUTRALNY",
