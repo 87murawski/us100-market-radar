@@ -1,10 +1,27 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T12:06:02+01:00",
-  "updated_label": "Historia zaktualizowana: 30.12.2026 12:06 (czas PL)",
+  "updated_at": "2026-12-30T12:10:49+01:00",
+  "updated_label": "Historia zaktualizowana: 30.12.2026 12:10 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-30T11:06:02+00:00",
+  "last_headline_ai_at": "2026-12-30T11:10:49+00:00",
+  "last_headline_attempt_at": "2026-12-30T11:10:49+00:00",
+  "last_history_translation_at": null,
   "items": [
+    {
+      "id": "bd71e04023a2a2ae",
+      "title_pl": "Protokół Fed zawierający szczegółowe informacje na temat debaty na temat inflacji i długoterminowych zmian gospodarczych",
+      "title_original": "Fed minutes to detail debate over inflation, longer-term economic changes",
+      "summary_pl": "Informacja makroekonomiczna (Google News Fed / Yahoo Finance), która może wpłynąć na nastroje na Nasdaq 100.",
+      "category": "MAKRO",
+      "impact": 3,
+      "direction": "NEUTRALNY",
+      "sentiment_pl": "NEUTRALNA",
+      "published_at": "2026-12-30T12:01+01:00",
+      "datetime_pl": "30.12.2026 12:01",
+      "source": "Google News Fed / Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOb0VORjF0NlN4VGdKZ0NLY1EzQ2RKeEdEQ1dEOGtNaExSYUhvUlhuRmRRUGw0N2llUGdwN0ZmRWJubkFMWFlDbUlrS2lvY0l4ZFFlSTVYakZNRWNBN1NhUG92VjFBMjQyVlpoYUJlelJndG55ZDVpTGRGSTRrZkUxU0NIX1J0QjEwY3BWaWx4OFNsa2JqdWdYMTZqMA?oc=5",
+      "ai": "fallback"
+    },
     {
       "id": "741e11d5a11328d6",
       "title_pl": "S&P 500 Death Cross znajduje się poniżej 7430 godzin przed protokołem Fed",
@@ -2195,10 +2212,25 @@
     {
       "date": "2026-12-30",
       "date_pl": "środa, 30.12.2026",
-      "headline_pl": "Spadek akcji spółek technologicznych i chipów AI przed publikacją protokołu z posiedzenia Fed",
+      "headline_pl": "Spadek akcji spółek technologicznych i chipów AI przed publikacją protokołu Fed oraz przy rosnących rentownościach obligacji",
       "headline_source": "gemini",
-      "items_sig": "7522eb34b36c",
+      "items_sig": "4fd036d58683",
       "items": [
+        {
+          "id": "bd71e04023a2a2ae",
+          "title_pl": "Protokół Fed zawierający szczegółowe informacje na temat debaty na temat inflacji i długoterminowych zmian gospodarczych",
+          "title_original": "Fed minutes to detail debate over inflation, longer-term economic changes",
+          "summary_pl": "Informacja makroekonomiczna (Google News Fed / Yahoo Finance), która może wpłynąć na nastroje na Nasdaq 100.",
+          "category": "MAKRO",
+          "impact": 3,
+          "direction": "NEUTRALNY",
+          "sentiment_pl": "NEUTRALNA",
+          "published_at": "2026-12-30T12:01+01:00",
+          "datetime_pl": "30.12.2026 12:01",
+          "source": "Google News Fed / Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOb0VORjF0NlN4VGdKZ0NLY1EzQ2RKeEdEQ1dEOGtNaExSYUhvUlhuRmRRUGw0N2llUGdwN0ZmRWJubkFMWFlDbUlrS2lvY0l4ZFFlSTVYakZNRWNBN1NhUG92VjFBMjQyVlpoYUJlelJndG55ZDVpTGRGSTRrZkUxU0NIX1J0QjEwY3BWaWx4OFNsa2JqdWdYMTZqMA?oc=5",
+          "ai": "fallback"
+        },
         {
           "id": "741e11d5a11328d6",
           "title_pl": "S&P 500 Death Cross znajduje się poniżej 7430 godzin przed protokołem Fed",
