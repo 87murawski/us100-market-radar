@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T05:46:20+01:00",
-  "updated_label": "Historia zaktualizowana: 30.12.2026 05:46 (czas PL)",
+  "updated_at": "2026-12-30T05:51:05+01:00",
+  "updated_label": "Historia zaktualizowana: 30.12.2026 05:51 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2026-12-30T04:11:07+00:00",
   "items": [
@@ -213,6 +213,21 @@
       "datetime_pl": "29.12.2026 22:50",
       "source": "Google News Fed / www.foreignpolicyjournal.com",
       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxObVNUcTdRVC02WklCWGRIdmhZZVJDNUx2ZUUzY2VFOE9uYmNDZ0Y3YlNvSUl0d081STRwb0RvNHByS1d3VDJwU1RYZ2xPaG9YUUlSS3ExeVNITlU0Uk9reHJ2cnk2ZmNQbG9RRTZRYm5IRXBJWjl1YjFVcGp0WTBlMFlDNWo2MzBKNXl5YXN2eHo0SFRsalo4QmIzNnZVWURwVTE4M2xFaXRpMDZ5LUJDN2F4enI3RXhWblYxNlI3bTJ6TXBUOVhiSElKLW1GbjlyQUludm9uQ2sybmNLMXpma2V3?oc=5",
+      "ai": "fallback"
+    },
+    {
+      "id": "0d6b903c228d0801",
+      "title_pl": "Amerykańskie chipy AI znalezione w irańskich dronach bojowych pomimo zakazu eksportu",
+      "title_original": "American AI chips found inside Iranian attack drones despite an export ban",
+      "summary_pl": "Istotna wiadomość rynkowa (Google News Big Tech / TechRadar) – warto obserwować reakcję US100.",
+      "category": "WAŻNE",
+      "impact": 4,
+      "direction": "SPADKOWY",
+      "sentiment_pl": "NIEKORZYSTNA",
+      "published_at": "2026-12-29T22:25+01:00",
+      "datetime_pl": "29.12.2026 22:25",
+      "source": "Google News Big Tech / TechRadar",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQZFhWNkR6cTBWcFJwOGhJcEh1OWpRV2NpcjUwRUVrTXhrYjdTMVR5WlJxdlI5Rjl4cndHeDFkWks3X011RVpBTjVEWnl5bHBRM3E2azRkaVdYNER0bDl5cElhT1BKUmxyYWNwN0dldHZWNmdsLXkxSXJfZ3FnUHlyekxUX3RrZi11cGdvamJzcHE4UkY0TnFheXZUb1BUS1FMODI0cWh3dEdkMzZITFJCQWJMdkZHOXMwM3UzR2ZQbWhJZmQ0NVktM3l2NGwxbWs?oc=5",
       "ai": "fallback"
     },
     {
@@ -529,21 +544,6 @@
       "source": "Google News Nasdaq / Yahoo Finance Singapore",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9JMS1TV0FqeEc3MURmbHNOeXVsSlRRTUJJSGpsNXlZWlBVdjA2cGhTN0QwenE2ekc2VWJEQk1lSXN2VDdrNERmVDY5SEhrWE9PU3JHOVFHXzNVRVRKYVhVS25YZERKU1ZrZTJwSkczd2hNZGR3SG5PdUxtT1FNLWc?oc=5",
       "ai": "gemini"
-    },
-    {
-      "id": "6b6dcc648b04e94a",
-      "title_pl": "S&P 500 traci na otwarciu pod presją ograniczeń dotyczących chipów dla Chin i rentowności amerykańskich obligacji",
-      "title_original": "S&P 500 slips at the open as China chip curbs and Treasury yields weigh on Wall Street",
-      "summary_pl": "Informacja makroekonomiczna (Google News Nasdaq / PrimeXBT), która może wpłynąć na nastroje na Nasdaq 100.",
-      "category": "WAŻNE",
-      "impact": 4,
-      "direction": "SPADKOWY",
-      "sentiment_pl": "NIEKORZYSTNA",
-      "published_at": "2026-12-29T16:02+01:00",
-      "datetime_pl": "29.12.2026 16:02",
-      "source": "Google News Nasdaq / PrimeXBT",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNN1ZvTWZCSnhvVTM0R0d3ODB4QV9FX0UzYXE4cEpKMS1FazR1NXl4cXBOLTJHZURWSUdKaVUyajhOd2tYeWpzYnA2SFo2alN2WU96YU8zQUJYWlB4NE9oNkJhWmtLRG0tc0NqV0RDZEZOem9mWlRpZ0pBTWU2N0lSZWgtWXhVc0F6Z3dfRW1meW5adkNjUHAyaG9acDZ6bHFGc2paS3Vua0xPVGs?oc=5",
-      "ai": "fallback"
     },
     {
       "id": "e48c649af52fc560",
@@ -2086,7 +2086,7 @@
       "date_pl": "wtorek, 29.12.2026",
       "headline_pl": "Bank Of Montreal (BMO): Obligacje oferują do 62% zwrotu, jeśli S&P 500 wzrośnie do 2032 r",
       "headline_source": "fallback",
-      "items_sig": "78a667440a9f",
+      "items_sig": "fa91579515b5",
       "items": [
         {
           "id": "788c27a28f53d87f",
@@ -2191,6 +2191,21 @@
           "datetime_pl": "29.12.2026 22:50",
           "source": "Google News Fed / www.foreignpolicyjournal.com",
           "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxObVNUcTdRVC02WklCWGRIdmhZZVJDNUx2ZUUzY2VFOE9uYmNDZ0Y3YlNvSUl0d081STRwb0RvNHByS1d3VDJwU1RYZ2xPaG9YUUlSS3ExeVNITlU0Uk9reHJ2cnk2ZmNQbG9RRTZRYm5IRXBJWjl1YjFVcGp0WTBlMFlDNWo2MzBKNXl5YXN2eHo0SFRsalo4QmIzNnZVWURwVTE4M2xFaXRpMDZ5LUJDN2F4enI3RXhWblYxNlI3bTJ6TXBUOVhiSElKLW1GbjlyQUludm9uQ2sybmNLMXpma2V3?oc=5",
+          "ai": "fallback"
+        },
+        {
+          "id": "0d6b903c228d0801",
+          "title_pl": "Amerykańskie chipy AI znalezione w irańskich dronach bojowych pomimo zakazu eksportu",
+          "title_original": "American AI chips found inside Iranian attack drones despite an export ban",
+          "summary_pl": "Istotna wiadomość rynkowa (Google News Big Tech / TechRadar) – warto obserwować reakcję US100.",
+          "category": "WAŻNE",
+          "impact": 4,
+          "direction": "SPADKOWY",
+          "sentiment_pl": "NIEKORZYSTNA",
+          "published_at": "2026-12-29T22:25+01:00",
+          "datetime_pl": "29.12.2026 22:25",
+          "source": "Google News Big Tech / TechRadar",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQZFhWNkR6cTBWcFJwOGhJcEh1OWpRV2NpcjUwRUVrTXhrYjdTMVR5WlJxdlI5Rjl4cndHeDFkWks3X011RVpBTjVEWnl5bHBRM3E2azRkaVdYNER0bDl5cElhT1BKUmxyYWNwN0dldHZWNmdsLXkxSXJfZ3FnUHlyekxUX3RrZi11cGdvamJzcHE4UkY0TnFheXZUb1BUS1FMODI0cWh3dEdkMzZITFJCQWJMdkZHOXMwM3UzR2ZQbWhJZmQ0NVktM3l2NGwxbWs?oc=5",
           "ai": "fallback"
         },
         {
@@ -2507,21 +2522,6 @@
           "source": "Google News Nasdaq / Yahoo Finance Singapore",
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9JMS1TV0FqeEc3MURmbHNOeXVsSlRRTUJJSGpsNXlZWlBVdjA2cGhTN0QwenE2ekc2VWJEQk1lSXN2VDdrNERmVDY5SEhrWE9PU3JHOVFHXzNVRVRKYVhVS25YZERKU1ZrZTJwSkczd2hNZGR3SG5PdUxtT1FNLWc?oc=5",
           "ai": "gemini"
-        },
-        {
-          "id": "6b6dcc648b04e94a",
-          "title_pl": "S&P 500 traci na otwarciu pod presją ograniczeń dotyczących chipów dla Chin i rentowności amerykańskich obligacji",
-          "title_original": "S&P 500 slips at the open as China chip curbs and Treasury yields weigh on Wall Street",
-          "summary_pl": "Informacja makroekonomiczna (Google News Nasdaq / PrimeXBT), która może wpłynąć na nastroje na Nasdaq 100.",
-          "category": "WAŻNE",
-          "impact": 4,
-          "direction": "SPADKOWY",
-          "sentiment_pl": "NIEKORZYSTNA",
-          "published_at": "2026-12-29T16:02+01:00",
-          "datetime_pl": "29.12.2026 16:02",
-          "source": "Google News Nasdaq / PrimeXBT",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNN1ZvTWZCSnhvVTM0R0d3ODB4QV9FX0UzYXE4cEpKMS1FazR1NXl4cXBOLTJHZURWSUdKaVUyajhOd2tYeWpzYnA2SFo2alN2WU96YU8zQUJYWlB4NE9oNkJhWmtLRG0tc0NqV0RDZEZOem9mWlRpZ0pBTWU2N0lSZWgtWXhVc0F6Z3dfRW1meW5adkNjUHAyaG9acDZ6bHFGc2paS3Vua0xPVGs?oc=5",
-          "ai": "fallback"
         },
         {
           "id": "e48c649af52fc560",

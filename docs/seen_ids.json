@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-30T04:46:20+00:00",
+  "updated_at": "2026-12-30T04:51:05+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -342,7 +342,8 @@
     "7d81cad1b3156203": "2026-12-30T03:15:50+00:00",
     "6b13d19a2d1dfdfb": "2026-12-30T03:21:06+00:00",
     "526d31986af55226": "2026-12-30T04:11:07+00:00",
-    "ecad7aa3290ab882": "2026-12-30T04:41:05+00:00"
+    "ecad7aa3290ab882": "2026-12-30T04:41:05+00:00",
+    "0d6b903c228d0801": "2026-12-30T04:51:05+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -656,7 +657,8 @@
     "Trump Let the Chip Export Bill Move Forward—Why I’m Still Buying Nvidia Around $140": "Trump pozwolił, aby ustawa o eksporcie chipów posunęła się do przodu — dlaczego nadal kupuję Nvidię za około 140 dolarów",
     "Dow Jones Futures Rise After S&P 500 Tests Support; SpaceX, Amazon, Meta Near Buy Points": "Kontrakty terminowe Dow Jones rosną po wsparciu testów S&P 500; SpaceX, Amazon, Meta w pobliżu punktów zakupu",
     "Futures Rise; Five Stocks Near Buy Points": "Wzrost kontraktów futures; Pięć akcji w pobliżu punktów zakupu",
-    "Trump likely violates Constitution with posts fed to Wall Street – judge": "Trump prawdopodobnie łamie konstytucję, wysyłając posty na Wall Street – sędzia"
+    "Trump likely violates Constitution with posts fed to Wall Street – judge": "Trump prawdopodobnie łamie konstytucję, wysyłając posty na Wall Street – sędzia",
+    "American AI chips found inside Iranian attack drones despite an export ban": "Amerykańskie chipy AI znalezione w irańskich dronach bojowych pomimo zakazu eksportu"
   },
   "notified_events": [
     {
