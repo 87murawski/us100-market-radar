@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T10:46:10+01:00",
-  "updated_label": "Historia zaktualizowana: 30.12.2026 10:46 (czas PL)",
+  "updated_at": "2026-12-30T10:51:14+01:00",
+  "updated_label": "Historia zaktualizowana: 30.12.2026 10:51 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-30T09:40:58+00:00",
+  "last_headline_ai_at": "2026-12-30T09:51:14+00:00",
   "items": [
     {
       "id": "86cf7b0ad07b0985",
@@ -2150,8 +2150,8 @@
     {
       "date": "2026-12-30",
       "date_pl": "środa, 30.12.2026",
-      "headline_pl": "Spadek wartości akcji firm produkujących chipy AI w związku z cyberatakiem na Google; Rynki wyceniają 85% szans na podwyżkę stóp przez Fed w styczniu",
-      "headline_source": "fallback",
+      "headline_pl": "Spadek akcji technologicznych i chipów AI przed protokołem Fed oraz wzrost rentowności obligacji",
+      "headline_source": "gemini",
       "items_sig": "6192272d50db",
       "items": [
         {
