@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T01:21:08+01:00",
-  "updated_label": "Historia zaktualizowana: 30.12.2026 01:21 (czas PL)",
+  "updated_at": "2026-12-30T01:25:54+01:00",
+  "updated_label": "Historia zaktualizowana: 30.12.2026 01:25 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-30T00:21:08+00:00",
+  "last_headline_ai_at": "2026-12-30T00:25:54+00:00",
   "items": [
     {
       "id": "7c1b294e949da4d8",
@@ -37,9 +37,9 @@
     },
     {
       "id": "788c27a28f53d87f",
-      "title_pl": "S&P 500 i Nasdaq spadają z powodu obaw o sztuczną inteligencję i rosnących rentowności obligacji",
+      "title_pl": "S&P 500 i Nasdaq spadają z powodu obaw o sztuczną inteligencję i rentowności obligacji",
       "title_original": "S&P 500 and Nasdaq fall on AI worries and rising Treasury yields",
-      "summary_pl": "Rosnące rentowności obligacji skarbowych i obawy o rynek AI obciążają wyceny spółek z US100.",
+      "summary_pl": "Rosnące rentowności amerykańskich obligacji skarbowych i obawy o rynek AI negatywnie odbijają się na wycenach spółek technologicznych.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -307,9 +307,9 @@
     },
     {
       "id": "209e5f2463448c5e",
-      "title_pl": "SK Hynix i Micron spadają, gdyż CXMT schodzi z czarnej listy Pentagonu",
+      "title_pl": "SK Hynix spada o 4% obok Micronu po usunięciu CXMT z czarnej listy",
       "title_original": "SK Hynix Slides 4% Alongside Micron as China's CXMT Comes Off a Pentagon Blacklist, Despite Starting HBM4E Production Ahead of Schedule",
-      "summary_pl": "Zmiany w polityce amerykańskiego resortu obrony redefiniują pozycję liderów pamięci w ekosystemie US100.",
+      "summary_pl": "Zmiany w polityce amerykańskiego Pentagonu wobec chińskiej konkurencji wywołują przecenę producentów pamięci.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "SPADKOWY",
@@ -1919,15 +1919,15 @@
     {
       "date": "2026-12-29",
       "date_pl": "wtorek, 29.12.2026",
-      "headline_pl": "Nasdaq i S&P 500 spadają pod wpływem obaw o sztuczną inteligencję, restrykcji dotyczących chipów oraz rosnących rentowności",
+      "headline_pl": "Nasdaq i S&P 500 spadają z powodu obaw o sztuczną inteligencję, rentowności obligacji oraz ograniczeń chipów dla Chin",
       "headline_source": "gemini",
-      "items_sig": "621a516a5068",
+      "items_sig": "e5e2efeb5964",
       "items": [
         {
           "id": "788c27a28f53d87f",
-          "title_pl": "S&P 500 i Nasdaq spadają z powodu obaw o sztuczną inteligencję i rosnących rentowności obligacji",
+          "title_pl": "S&P 500 i Nasdaq spadają z powodu obaw o sztuczną inteligencję i rentowności obligacji",
           "title_original": "S&P 500 and Nasdaq fall on AI worries and rising Treasury yields",
-          "summary_pl": "Rosnące rentowności obligacji skarbowych i obawy o rynek AI obciążają wyceny spółek z US100.",
+          "summary_pl": "Rosnące rentowności amerykańskich obligacji skarbowych i obawy o rynek AI negatywnie odbijają się na wycenach spółek technologicznych.",
           "category": "RYNEK",
           "impact": 3,
           "direction": "SPADKOWY",
@@ -2195,9 +2195,9 @@
         },
         {
           "id": "209e5f2463448c5e",
-          "title_pl": "SK Hynix i Micron spadają, gdyż CXMT schodzi z czarnej listy Pentagonu",
+          "title_pl": "SK Hynix spada o 4% obok Micronu po usunięciu CXMT z czarnej listy",
           "title_original": "SK Hynix Slides 4% Alongside Micron as China's CXMT Comes Off a Pentagon Blacklist, Despite Starting HBM4E Production Ahead of Schedule",
-          "summary_pl": "Zmiany w polityce amerykańskiego resortu obrony redefiniują pozycję liderów pamięci w ekosystemie US100.",
+          "summary_pl": "Zmiany w polityce amerykańskiego Pentagonu wobec chińskiej konkurencji wywołują przecenę producentów pamięci.",
           "category": "WAŻNE",
           "impact": 4,
           "direction": "SPADKOWY",
