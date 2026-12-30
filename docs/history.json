@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T13:16:12+01:00",
-  "updated_label": "Historia zaktualizowana: 30.12.2026 13:16 (czas PL)",
+  "updated_at": "2026-12-30T13:25:56+01:00",
+  "updated_label": "Historia zaktualizowana: 30.12.2026 13:25 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2026-12-30T12:05:53+00:00",
   "last_headline_attempt_at": "2026-12-30T12:05:53+00:00",
@@ -24,9 +24,9 @@
     },
     {
       "id": "d3816c1344dfdec7",
-      "title_pl": "Wall Street szuka wskazówek co do kolejnej podwyżki stóp procentowych",
+      "title_pl": "Wall Street szuka wskazówek co do kolejnej podwyżki stóp",
       "title_original": "Wall Street looks for clues on next rate hike",
-      "summary_pl": "Informacja makroekonomiczna (Google News Nasdaq / CNBC), która może wpłynąć na nastroje na Nasdaq 100.",
+      "summary_pl": "Obawy o zacieśnienie polityki monetarnej przez Fed negatywnie wpływają na wyceny spółek wzrostowych.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -35,7 +35,7 @@
       "datetime_pl": "30.12.2026 12:43",
       "source": "Google News Nasdaq / CNBC",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSDRVTlNhNHBoS190X0M2cGVKa3hkZWNQUks0anVmeERubG5Ca1VqdEtlTm1FTEdRUnl2RlhFR01sZzRfMWcycC1wVXJBSzB6TFJhbGxuUVdxN2otYjJBbG1IZEplRE55Y3RMRDdhMEdVRXFRQ09IVGUyM3g0VndZT3pR0gGHAUFVX3lxTE9DNTZJTHZtUHczcXB4NnN1VWRoTUtWSEtSQng0aEZxVkRZX252eE9xX3Rnd1V5OWFUQmRjVGcwRUdlZFFCWGhkSC1aNFpOMkU5alF0RmVrckZybnBjT29CdTlncmVyS0xrVXJqSEpJSXBkbFR0dmIybzFNUW40MmZVbFdQcGZzRQ?oc=5",
-      "ai": "fallback"
+      "ai": "gemini"
     },
     {
       "id": "c629b1204f60edb4",
@@ -69,9 +69,9 @@
     },
     {
       "id": "7293530e3ddb5861",
-      "title_pl": "Tesla Muska ma zakończyć spadek dostaw dzięki wzrostom w Europie",
+      "title_pl": "Tesla bliska zakończenia spadku dostaw",
       "title_original": "Musk’s Tesla set to end delivery slump as Europe gains offset China, US declines",
-      "summary_pl": "Lepsze wyniki sprzedaży Tesli w Europie mogą wspierać nastroje wokół spółki i całego indeksu.",
+      "summary_pl": "Wzrost sprzedaży w Europie może zrekompensować Tesli słabsze wyniki w Chinach i USA.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -84,9 +84,9 @@
     },
     {
       "id": "bd71e04023a2a2ae",
-      "title_pl": "Protokoły Fed szczegółowo przedstawią debatę o inflacji i zmianach gospodarczych",
+      "title_pl": "Protokoły Fed pokażą debatę o inflacji",
       "title_original": "Fed minutes to detail debate over inflation, longer-term economic changes",
-      "summary_pl": "Publikacja protokołów Fed może wywołać zmienność w US100 ze względu na sygnały dotyczące stóp proc.",
+      "summary_pl": "Oczekiwanie na publikację protokołów Fed podnosi rentowność obligacji i ogranicza apetyt na ryzyko.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -159,9 +159,9 @@
     },
     {
       "id": "8ce0e994e56fa8b8",
-      "title_pl": "Iranyjskie drony atakujące wojska USA napędzane były procesorami Nvidia",
+      "title_pl": "Drony użyte w ataku na żołnierzy USA miały procesory Nvidia",
       "title_original": "Iranian drones that attacked U.S. troops were running on Nvidia processors",
-      "summary_pl": "Wykorzystanie technologii Nvidia w dónach bojowych może wywołać dodatkową presję polityczną.",
+      "summary_pl": "Kontrowersje wokół wykorzystania technologii Nvidia w dronach mogą ściągnąć presję regulacyjną.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "NEUTRALNY",
@@ -2289,7 +2289,7 @@
       "date_pl": "środa, 30.12.2026",
       "headline_pl": "Eksport rosyjskiej ropy z portów zachodnich ma spadki; S&P 500 Death Cross znajduje się poniżej 7430 godzin przed protokołem Fed",
       "headline_source": "fallback",
-      "items_sig": "18d9b9c8199e",
+      "items_sig": "9aa69df0fd68",
       "items": [
         {
           "id": "db1fb2512cfe1568",
@@ -2308,9 +2308,9 @@
         },
         {
           "id": "d3816c1344dfdec7",
-          "title_pl": "Wall Street szuka wskazówek co do kolejnej podwyżki stóp procentowych",
+          "title_pl": "Wall Street szuka wskazówek co do kolejnej podwyżki stóp",
           "title_original": "Wall Street looks for clues on next rate hike",
-          "summary_pl": "Informacja makroekonomiczna (Google News Nasdaq / CNBC), która może wpłynąć na nastroje na Nasdaq 100.",
+          "summary_pl": "Obawy o zacieśnienie polityki monetarnej przez Fed negatywnie wpływają na wyceny spółek wzrostowych.",
           "category": "MAKRO",
           "impact": 3,
           "direction": "NEUTRALNY",
@@ -2319,7 +2319,7 @@
           "datetime_pl": "30.12.2026 12:43",
           "source": "Google News Nasdaq / CNBC",
           "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSDRVTlNhNHBoS190X0M2cGVKa3hkZWNQUks0anVmeERubG5Ca1VqdEtlTm1FTEdRUnl2RlhFR01sZzRfMWcycC1wVXJBSzB6TFJhbGxuUVdxN2otYjJBbG1IZEplRE55Y3RMRDdhMEdVRXFRQ09IVGUyM3g0VndZT3pR0gGHAUFVX3lxTE9DNTZJTHZtUHczcXB4NnN1VWRoTUtWSEtSQng0aEZxVkRZX252eE9xX3Rnd1V5OWFUQmRjVGcwRUdlZFFCWGhkSC1aNFpOMkU5alF0RmVrckZybnBjT29CdTlncmVyS0xrVXJqSEpJSXBkbFR0dmIybzFNUW40MmZVbFdQcGZzRQ?oc=5",
-          "ai": "fallback"
+          "ai": "gemini"
         },
         {
           "id": "c629b1204f60edb4",
@@ -2353,9 +2353,9 @@
         },
         {
           "id": "7293530e3ddb5861",
-          "title_pl": "Tesla Muska ma zakończyć spadek dostaw dzięki wzrostom w Europie",
+          "title_pl": "Tesla bliska zakończenia spadku dostaw",
           "title_original": "Musk’s Tesla set to end delivery slump as Europe gains offset China, US declines",
-          "summary_pl": "Lepsze wyniki sprzedaży Tesli w Europie mogą wspierać nastroje wokół spółki i całego indeksu.",
+          "summary_pl": "Wzrost sprzedaży w Europie może zrekompensować Tesli słabsze wyniki w Chinach i USA.",
           "category": "RYNEK",
           "impact": 3,
           "direction": "SPADKOWY",
@@ -2368,9 +2368,9 @@
         },
         {
           "id": "bd71e04023a2a2ae",
-          "title_pl": "Protokoły Fed szczegółowo przedstawią debatę o inflacji i zmianach gospodarczych",
+          "title_pl": "Protokoły Fed pokażą debatę o inflacji",
           "title_original": "Fed minutes to detail debate over inflation, longer-term economic changes",
-          "summary_pl": "Publikacja protokołów Fed może wywołać zmienność w US100 ze względu na sygnały dotyczące stóp proc.",
+          "summary_pl": "Oczekiwanie na publikację protokołów Fed podnosi rentowność obligacji i ogranicza apetyt na ryzyko.",
           "category": "MAKRO",
           "impact": 3,
           "direction": "NEUTRALNY",
@@ -2443,9 +2443,9 @@
         },
         {
           "id": "8ce0e994e56fa8b8",
-          "title_pl": "Iranyjskie drony atakujące wojska USA napędzane były procesorami Nvidia",
+          "title_pl": "Drony użyte w ataku na żołnierzy USA miały procesory Nvidia",
           "title_original": "Iranian drones that attacked U.S. troops were running on Nvidia processors",
-          "summary_pl": "Wykorzystanie technologii Nvidia w dónach bojowych może wywołać dodatkową presję polityczną.",
+          "summary_pl": "Kontrowersje wokół wykorzystania technologii Nvidia w dronach mogą ściągnąć presję regulacyjną.",
           "category": "WAŻNE",
           "impact": 4,
           "direction": "NEUTRALNY",
