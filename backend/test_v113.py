@@ -151,6 +151,7 @@ def setUpModule():
     import update_radar
     _offline_patches.extend([
         mock.patch.object(futures_fallback, "find_futures", return_value=(None, ["test: brak źródeł"])),
+        mock.patch.object(futures_fallback, "_cnbc_candidates", return_value=(None, {})),
     ])
     for p in _offline_patches:
         p.start()

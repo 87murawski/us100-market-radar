@@ -195,15 +195,20 @@ def find_futures(u, market, now):
         secondary, extra = secondary_futures(u, market, now)
         return secondary, attempts + extra
 
-    # Preferuj źródło z aktualnymi świecami, a następnie najnowszą cenę.
+    # Najnowsze prawidłowe notowanie; przy tym samym czasie pierwszeństwo ma Yahoo.
     def score(item):
         _, c = item
         bars = c.get("bars") or []
-        has_bars = bool(bars) and (now.timestamp() - bars[-1]["t"] <= 40 * 60 or not u.schedule_open(now))
-        return (has_bars, c["time"].timestamp())
+        return (c["time"].timestamp(), c.get("provider") == "Yahoo Finance", bool(bars))
 
     _, chosen = max(usable, key=score)
     chosen = dict(chosen)
+    if not valid_range(chosen.get("day_high"), chosen.get("day_low"), chosen.get("price")):
+        for c in sorted(results.values(), key=lambda x: x["time"].timestamp(), reverse=True):
+            if same_day(u, c.get("time"), chosen.get("time")) and valid_range(c.get("day_high"), c.get("day_low"), chosen.get("price")):
+                chosen["day_high"], chosen["day_low"] = c["day_high"], c["day_low"]
+                chosen["range_provider"] = c["provider"]
+                break
     if chosen["provider"] == "CNBC":
         q = results.get("CNBC notowanie")
         chart = results.get("CNBC 1m")
@@ -324,7 +329,41 @@ def close_label(t, now, warsaw):
     return "zamknięcie " + local.strftime("%d.%m %H:%M")
 
 
-def apply(u, market, now, out, ndx, qqq):
+def use_candidate(u, market, now, out, chosen):
+    bars = chosen.get("bars") or []
+    f = frame_from_bars(bars)
+    old = market.get("m15")
+    if f is not None and len(f) >= 60:
+        market["m15"] = f
+    elif f is not None:
+        # Nie łącz świec z różnych dostawców w jeden trend bez potrzeby.
+        if old is not None and len(old) >= 60:
+            market["m15"] = f if last_frame_time(old) is None or (last_frame_time(f) or now) >= last_frame_time(old) else old
+        else:
+            market["m15"] = f
+    elif old is not None:
+        market["m15"] = old
+    price = float(chosen["price"])
+    market.update({
+        "symbol": "NQ=F", "price": price, "last_trade_time": chosen["time"],
+        "day_high": chosen.get("day_high"), "day_low": chosen.get("day_low"),
+        "data_stale": u.futures_price_stale(now, chosen["time"]),
+        "price_provider": chosen["provider"],
+    })
+    if chosen.get("prev_close"):
+        market["prev_close"] = float(chosen["prev_close"])
+        market["change_pct"] = (price / float(chosen["prev_close"]) - 1.0) * 100.0
+        market["change_reference"] = u.NQ_CHANGE_REF
+    elif market.get("change_reference") != u.NQ_SESSION_CHANGE_REF or not market.get("prev_close"):
+        cash = u.nq_cash_close_ref(market.get("m15"), now)
+        if cash:
+            market["prev_close"] = float(cash)
+    if market.get("prev_close"):
+        market["change_pct"] = (price / float(market["prev_close"]) - 1.0) * 100.0
+    if bars:
+        out["futures_1m"] = bars if "1D" in chosen.get("detail", "") or " 1m" in chosen.get("detail", "") else []
+
+def _apply_fallback(u, market, now, out, ndx, qqq):
     problem = feed_problem(u, market, now)
     last = market.get("last_trade_time")
     # W przerwie CME również można zastąpić starszą cenę nowszą ceną kontraktu z innego źródła.
@@ -341,38 +380,7 @@ def apply(u, market, now, out, ndx, qqq):
     u.log("Kontrola kanału NQ=F:", reason, "|", "; ".join(attempts))
 
     if chosen:
-        bars = chosen.get("bars") or []
-        f = frame_from_bars(bars)
-        old = market.get("m15")
-        if f is not None and len(f) >= 60:
-            market["m15"] = f
-        elif f is not None:
-            # Nie łącz świec z różnych dostawców w jeden trend bez potrzeby.
-            if old is not None and len(old) >= 60:
-                market["m15"] = f if last_frame_time(old) is None or (last_frame_time(f) or now) >= last_frame_time(old) else old
-            else:
-                market["m15"] = f
-        elif old is not None:
-            market["m15"] = old
-        price = float(chosen["price"])
-        market.update({
-            "symbol": "NQ=F", "price": price, "last_trade_time": chosen["time"],
-            "day_high": chosen.get("day_high"), "day_low": chosen.get("day_low"),
-            "data_stale": u.futures_price_stale(now, chosen["time"]),
-            "price_provider": chosen["provider"],
-        })
-        if chosen.get("prev_close"):
-            market["prev_close"] = float(chosen["prev_close"])
-            market["change_pct"] = (price / float(chosen["prev_close"]) - 1.0) * 100.0
-            market["change_reference"] = u.NQ_CHANGE_REF
-        elif market.get("change_reference") != u.NQ_SESSION_CHANGE_REF or not market.get("prev_close"):
-            cash = u.nq_cash_close_ref(market.get("m15"), now)
-            if cash:
-                market["prev_close"] = float(cash)
-        if market.get("prev_close"):
-            market["change_pct"] = (price / float(market["prev_close"]) - 1.0) * 100.0
-        if bars:
-            out["futures_1m"] = bars if "1D" in chosen.get("detail", "") or " 1m" in chosen.get("detail", "") else []
+        use_candidate(u, market, now, out, chosen)
         diag["resolved_by"] = chosen["detail"]
         return market
 
@@ -624,3 +632,167 @@ def secondary_futures(u, market, now):
         return None, attempts
     return max(out, key=lambda c: (bool(c.get("bars")), c["time"])), attempts
 
+
+
+def valid_range(high, low, price):
+    high, low, price = num(high), num(low), num(price)
+    if not high or not low or not price or high < low:
+        return False
+    return abs(high / price - 1) <= 0.10 and abs(low / price - 1) <= 0.10
+
+
+def same_day(u, a, b):
+    return isinstance(a, datetime) and isinstance(b, datetime) and a.astimezone(u.WARSAW).date() == b.astimezone(u.WARSAW).date()
+
+
+def frame_day_range(u, frame, when):
+    bars = []
+    if frame is None or not isinstance(when, datetime):
+        return None
+    try:
+        import analysis_concrete
+        day = when.astimezone(u.WARSAW).date()
+        for b in analysis_concrete.frame_bars(frame):
+            if datetime.fromtimestamp(b["t"], tz=u.WARSAW).date() == day:
+                bars.append(b)
+    except Exception:
+        return None
+    if not bars:
+        return None
+    return {
+        "bars": bars,
+        "day_high": max(b["h"] for b in bars),
+        "day_low": min(b["l"] for b in bars),
+    }
+
+
+def fill_futures_range(u, market, now, alternatives=None):
+    if market.get("symbol") == "^NDX" or market.get("index_close_fallback"):
+        return market
+    price = num(market.get("price"))
+    if not price:
+        return market
+    when = market.get("last_trade_time")
+    provider = market.get("price_provider") or "Yahoo Finance"
+    candidates = []
+    if valid_range(market.get("day_high"), market.get("day_low"), price):
+        candidates.append((market.get("day_high"), market.get("day_low"),
+                           market.get("day_range_provider") or provider, None))
+    for c in alternatives or []:
+        if c and same_day(u, c.get("time"), when) and valid_range(c.get("day_high"), c.get("day_low"), price):
+            candidates.append((c["day_high"], c["day_low"], c.get("provider") or "CNBC", c.get("bars")))
+    if not candidates:
+        derived = frame_day_range(u, market.get("m15"), when)
+        if derived and valid_range(derived["day_high"], derived["day_low"], price):
+            candidates.append((derived["day_high"], derived["day_low"], provider, derived["bars"]))
+    if not candidates:
+        return market
+    high, low, source, bars = candidates[0]
+    high, low = float(high), float(low)
+    high, low = max(high, price), min(low, price)
+    market["day_high"], market["day_low"] = high, low
+    market["day_range_provider"] = source
+    if not bars:
+        frame = frame_day_range(u, market.get("m15"), when)
+        bars = frame["bars"] if frame else []
+    times = {}
+    for key, value, source_key in (("day_high", high, "h"), ("day_low", low, "l")):
+        for b in bars or []:
+            if same_day(u, datetime.fromtimestamp(b["t"], tz=u.WARSAW), when) and abs(float(b[source_key]) - value) <= max(0.5, value * 0.00002):
+                times[key] = datetime.fromtimestamp(b["t"], tz=u.WARSAW).strftime("%H:%M")
+                break
+    market["day_range_times"] = times
+    return market
+
+
+def _cnbc_candidates(u, market, now):
+    jobs = {
+        "CNBC 1m": lambda: _cnbc_chart(u, "1D", now),
+        "CNBC notowanie": lambda: cnbc_quote(u, now),
+    }
+    results = {}
+    with ThreadPoolExecutor(max_workers=2) as ex:
+        fs = {name: ex.submit(fn) for name, fn in jobs.items()}
+        for name, f in fs.items():
+            try:
+                c = f.result()
+                ref = num(market.get("price"))
+                if ref and abs(c["price"] / ref - 1) > 0.05:
+                    u.log("Porównanie źródeł:", name, "cena niezgodna ze skalą")
+                    continue
+                results[name] = c
+            except Exception as e:
+                u.log("Porównanie źródeł:", name, "błąd", type(e).__name__)
+    chart = results.get("CNBC 1m")
+    quote = results.get("CNBC notowanie")
+    valid = [c for c in (chart, quote) if c and fresh(u, c, now)]
+    if not valid:
+        return None, results
+    chosen = dict(max(valid, key=lambda c: (c["time"].timestamp(), bool(c.get("bars")))))
+    if chart:
+        chosen["bars"] = chart["bars"]
+        # Wskaż, że dostępne są świece minutowe.
+        chosen["detail"] = chart["detail"]
+        chosen["day_high"] = chart.get("day_high")
+        chosen["day_low"] = chart.get("day_low")
+    if quote:
+        chosen["prev_close"] = chosen.get("prev_close") or quote.get("prev_close")
+    return chosen, results
+
+
+def apply(u, market, now, out, ndx, qqq):
+    problem = feed_problem(u, market, now)
+    last = market.get("last_trade_time")
+    closed_old = (not u.schedule_open(now) and isinstance(last, datetime)
+                  and (now - last).total_seconds() > 25 * 60)
+    original = {
+        "provider": "Yahoo Finance",
+        "time": last,
+        "day_high": market.get("day_high"),
+        "day_low": market.get("day_low"),
+        "bars": [],
+    }
+
+    if problem or closed_old:
+        _apply_fallback(u, market, now, out, ndx, qqq)
+        if market.get("index_close_fallback"):
+            return market
+        alternatives = [original]
+        if not valid_range(market.get("day_high"), market.get("day_low"), market.get("price")) and not valid_range(
+                original["day_high"], original["day_low"], market.get("price")):
+            _, results = _cnbc_candidates(u, market, now)
+            alternatives.append(results.get("CNBC 1m"))
+        return fill_futures_range(u, market, now, alternatives)
+
+    market["price_provider"] = "Yahoo Finance"
+    cnbc, results = _cnbc_candidates(u, market, now)
+    selection = {
+        "Yahoo Finance": last.astimezone(u.WARSAW).isoformat(timespec="seconds") if isinstance(last, datetime) else None,
+        "CNBC": cnbc["time"].astimezone(u.WARSAW).isoformat(timespec="seconds") if cnbc else None,
+        "selected": "Yahoo Finance",
+    }
+    if cnbc and (not isinstance(last, datetime) or cnbc["time"] > last):
+        f = frame_from_bars(cnbc.get("bars") or [])
+        if f is not None and len(f) < 60:
+            try:
+                older = cnbc_bars(u, "5D", now)
+                first = cnbc["bars"][0]["t"]
+                merged = {b["t"]: b for b in older if b["t"] < first}
+                merged.update({b["t"]: b for b in cnbc["bars"]})
+                cnbc["bars"] = [merged[k] for k in sorted(merged)]
+            except Exception as e:
+                u.log("CNBC 5D niedostępne:", type(e).__name__)
+        use_candidate(u, market, now, out, cnbc)
+        market["_futures_source_changed"] = True
+        selection["selected"] = "CNBC"
+    market["futures_selection"] = selection
+    u.log("Wybór najnowszego notowania NQ=F:", selection)
+    return fill_futures_range(u, market, now, [results.get("CNBC 1m"), original])
+
+
+_use_candidate_base = use_candidate
+
+def use_candidate(u, market, now, out, chosen):
+    market.pop("day_range_provider", None)
+    _use_candidate_base(u, market, now, out, chosen)
+    market["day_range_provider"] = chosen.get("range_provider") or chosen.get("provider") or "Yahoo Finance"

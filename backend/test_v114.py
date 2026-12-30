@@ -128,7 +128,9 @@ class DayChangeReferenceV114Test(unittest.TestCase):
              "change_reference": ur.NQ_CHANGE_REF, "last_trade_time": now - timedelta(minutes=10),
              "market_open": True, "data_stale": False, "m15": _make_15m_frame([28158.0] * 60)}
         with patch.object(ur, "fetch_chart", side_effect=lambda sym, interval, rng: qqq if sym == "QQQ" else ndx):
-            ur.apply_realtime_sources(m, now)
+            import futures_fallback
+            with patch.object(futures_fallback, "_cnbc_candidates", return_value=(None, {})):
+                ur.apply_realtime_sources(m, now)
         self.assertEqual("NQ=F", m["symbol"])
         self.assertIn("opóźnienie", m["label"])
         self.assertIn("nie XTB", m["label"])

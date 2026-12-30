@@ -160,6 +160,9 @@ def analysis_issues(analysis: dict | None, facts: dict | None, market: dict, tre
             issues.append("analiza podaje inne źródło ceny")
         if sig.get("price_symbol") and sig.get("price_symbol") != symbol:
             issues.append("zmiana źródła ceny od poprzedniej analizy")
+        provider = market.get("price_provider") or (facts or {}).get("price_provider")
+        if ac.analysis_provider_changed(analysis, provider):
+            issues.append("zmiana dostawcy ceny od poprzedniej analizy")
 
     if own.count("(") != own.count(")") or own.count("[") != own.count("]"):
         issues.append("niezamknięty nawias")

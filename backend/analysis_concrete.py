@@ -292,10 +292,12 @@ def build_facts(market: dict, trend: dict, news: list, now: datetime, *, price_b
             price_src = f"^NDX (ostatnie dostępne notowanie z {last_index.astimezone(WARSAW):%H:%M})"
     elif not market.get("market_open"):
         price_src = "NQ=F (ostatnie notowanie)"
+        if market.get("price_provider"):
+            price_src = f"NQ=F ({market['price_provider']}, ostatnie notowanie)"
     else:
         _, desc = futures_age(market, now)
-        if market.get("price_provider") == "CNBC":
-            desc = "CNBC, " + desc
+        if market.get("price_provider"):
+            desc = str(market["price_provider"]) + ", " + desc
         price_src = f"NQ=F ({desc})"
     f = {
         "now_pl": now.astimezone(WARSAW).strftime("%H:%M"),
@@ -314,6 +316,8 @@ def build_facts(market: dict, trend: dict, news: list, now: datetime, *, price_b
         "market_open": bool(market.get("market_open")),
     }
     f["day_range_source"] = psym
+    if market.get("price_provider"):
+        f["price_provider"] = market["price_provider"]
     age, _ = futures_age(market, now)
     if psym == "NQ=F":
         f["price_age_min"] = age
@@ -358,6 +362,21 @@ def build_facts(market: dict, trend: dict, news: list, now: datetime, *, price_b
                         f.pop(key + "_time", None)
         except (TypeError, ValueError):
             pass
+
+    if psym == "NQ=F" and market.get("day_range_provider") and market.get("day_high") and market.get("day_low"):
+        times = market.get("day_range_times") or {}
+        for key in ("day_high", "day_low"):
+            value = float(market[key])
+            old = f.get(key)
+            old_time = f.get(key + "_time")
+            f[key] = round(value, 2)
+            f.pop(key + "_time", None)
+            if times.get(key):
+                f[key + "_time"] = times[key]
+            elif old is not None and old_time and abs(float(old) - value) <= max(0.5, value * 0.00002):
+                f[key + "_time"] = old_time
+    if market.get("day_range_provider") and psym == "NQ=F":
+        f["day_range_provider"] = market["day_range_provider"]
 
     mv_bars = price_bars_1m or price_bars_15m or []
     mv_src = psym
@@ -675,7 +694,7 @@ def build_analysis_prompt(f: dict, prev_text: str | None) -> str:
         "- Nie powtarzaj poprzedniej analizy; jeśli coś się zmieniło (cena, poziomy, nowa wiadomość), napisz co.\n"
         "- Nie używaj długich myślników.\n"
         "- Źródło ceny podawaj w nawiasie, np. „27 745,7 (^NDX na żywo, nie XTB)”, a nie jako podmiot zdania.\n"
-        "- Podaj też szczyt i dołek dnia z godzinami, jeśli są w danych, i nazwij ich źródło z pola zrodlo_szczytu_i_dolka w tym samym zdaniu. Przy wsparciu i oporze podaj skalę ceny (NQ=F albo ^NDX). Nigdy nie podawaj szczytu NQ=F jako poziomu ^NDX. Nie przypisuj cenie standardowego opóźnienia ok. 10 min, jeśli zrodlo_ceny podaje inny wiek. Jeśli cena to zamknięcie ^NDX, napisz godzinę zamknięcia i podaj qqq_na_zywo, jeśli istnieje. NIE opisuj strzałki „teraz” ani krótkoterminowego ruchu „teraz” (nie pisz o strzałce, o ruchu w bok/w górę/w dół „teraz”): strzałka zmienia się co kilka minut, a analiza jest zapisywana na dłużej. Opisz tylko tendencję 15m.\n"
+        "- Podaj też szczyt i dołek dnia z godzinami, jeśli są w danych, i nazwij ich źródło z pola zrodlo_szczytu_i_dolka w tym samym zdaniu. Przy wsparciu i oporze podaj skalę ceny (NQ=F albo ^NDX). Nigdy nie podawaj szczytu NQ=F jako poziomu ^NDX. Jeśli zrodlo_ceny zawiera dostawcę (Yahoo Finance, CNBC, Stooq), podaj nazwę tego dostawcy. Nie przypisuj cenie standardowego opóźnienia ok. 10 min, jeśli zrodlo_ceny podaje inny wiek. Jeśli cena to zamknięcie ^NDX, napisz godzinę zamknięcia i podaj qqq_na_zywo, jeśli istnieje. NIE opisuj strzałki „teraz” ani krótkoterminowego ruchu „teraz” (nie pisz o strzałce, o ruchu w bok/w górę/w dół „teraz”): strzałka zmienia się co kilka minut, a analiza jest zapisywana na dłużej. Opisz tylko tendencję 15m.\n"
         "- Trzecie zdanie musi zawierać godzinę najnowszej ważnej wiadomości oraz co obserwować dalej (poziom albo wydarzenie makro).\n\n"
         "POPRZEDNIA ANALIZA:\n" + prev + "\n\n"
         "DANE (czas polski):\n" + data + "\n\n"
@@ -936,6 +955,22 @@ def fallback_concrete(f: dict) -> str:
     return " ".join([s1, s2, s3])
 
 
+def analysis_provider_changed(analysis: dict | None, provider: str | None) -> bool:
+    if not isinstance(analysis, dict) or not provider:
+        return False
+    sig = analysis.get("facts_sig") or {}
+    previous = sig.get("price_provider")
+    if previous:
+        return previous != provider
+    text = str(analysis.get("text_pl") or "")
+    # Saved analyses from before provider tracking. Ignore quoted news headlines.
+    text = re.sub("„[^”]*”", " ", text)
+    for name in ("CNBC", "Yahoo Finance", "Stooq"):
+        if name in text and name != provider:
+            return True
+    return provider == "CNBC" and "CNBC" not in text
+
+
 def material_change(prev_analysis: dict | None, f: dict, now: datetime) -> tuple[bool, str]:
     if not isinstance(prev_analysis, dict) or not prev_analysis.get("facts_sig") or not prev_analysis.get("concrete"):
         return True, "brak poprzedniej konkretnej analizy"
@@ -954,6 +989,8 @@ def material_change(prev_analysis: dict | None, f: dict, now: datetime) -> tuple
         return True, "zmiana strzałki teraz"
     if sig.get("price_symbol") != f.get("price_symbol"):
         return True, "zmiana źródła ceny"
+    if analysis_provider_changed(prev_analysis, f.get("price_provider")):
+        return True, "zmiana dostawcy ceny"
     try:
         if sig.get("price") and abs(f["price"] - float(sig["price"])) / float(sig["price"]) * 100 >= 0.08:
             return True, "ruch ceny"
@@ -968,6 +1005,10 @@ def material_change(prev_analysis: dict | None, f: dict, now: datetime) -> tuple
 
 
 def facts_sig(f: dict) -> dict:
+    return dict(_facts_sig(f), **({"price_provider": f["price_provider"]} if f.get("price_provider") else {}))
+
+
+def _facts_sig(f: dict) -> dict:
     return {"price": f.get("price"), "trend": f.get("trend"), "move_now": f.get("move_now"),
             "price_symbol": f.get("price_symbol"), "headline_ids": f.get("headline_ids_all") or [],
             "selected_news": [str(h.get("id") or h.get("title_pl")) for h in f.get("headlines") or []]

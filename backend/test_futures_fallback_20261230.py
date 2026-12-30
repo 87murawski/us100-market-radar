@@ -132,6 +132,7 @@ class FuturesFallbackTests(unittest.TestCase):
         return result, f
 
     def test_fresh_yahoo_does_not_request_fallback(self):
+        self.cnbc = False
         m = self.market(age=10)
         info = u.apply_realtime_sources(m, self.now)
         self.assertEqual(m["price_provider"], "Yahoo Finance")

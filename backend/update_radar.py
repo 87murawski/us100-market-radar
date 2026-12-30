@@ -1994,6 +1994,20 @@ def reconcile_analysis_with_live(analysis: dict, facts: dict | None, trend: dict
     if not facts or not facts.get("price"):
         return analysis
     sig = analysis.get("facts_sig") or {}
+    if analysis_concrete.analysis_provider_changed(analysis, facts.get("price_provider")):
+        body = analysis_concrete.strip_arrow_mentions(analysis_concrete.fallback_concrete(facts))
+        gen_pl = pl_time(now)
+        log("Analiza: zmienił się dostawca ceny, przeliczono bez Gemini")
+        return {
+            "text_pl": f"({gen_pl}) {analysis_concrete.strip_time_prefix(body)}",
+            "source": "fallback",
+            "generated_at_pl": gen_pl,
+            "generated_at": now.isoformat(timespec="seconds"),
+            "concrete": True,
+            "analysis_version": analysis_concrete.ANALYSIS_VERSION,
+            "facts_sig": analysis_concrete.facts_sig(facts),
+            "refresh_reason": "zmiana dostawcy ceny",
+        }
     age = _minutes_since(analysis.get("generated_at"), now)
     arrow_now = (trend.get("move_now") or {}).get("status")
     arrow_changed = bool(sig) and sig.get("move_now") != facts.get("move_now")
@@ -2866,7 +2880,10 @@ def apply_realtime_sources(market: dict, now: datetime) -> dict:
         initial_bars = market.pop("_initial_futures_1m", None)
         if initial_bars:
             out["futures_1m"] = initial_bars
-        if not market.pop("_initial_fallback", False):
+        initial = bool(market.pop("_initial_fallback", False))
+        if initial and not market.get("index_close_fallback") and market.get("price"):
+            futures_fallback.fill_futures_range(sys.modules[__name__], market, now)
+        if not initial:
             original_market = dict(market)
             try:
                 futures_fallback.apply(sys.modules[__name__], market, now, out, ndx, qqq)
@@ -3344,7 +3361,7 @@ def main() -> int:
         if live_info.get("trend_obj") is not None:
             trend = live_info["trend_obj"]
         else:
-            if (market.get("futures_feed") or {}).get("resolved_by"):
+            if (market.get("futures_feed") or {}).get("resolved_by") or market.get("_futures_source_changed"):
                 trend = compute_trend(market["m15"], market["change_pct"], market["price"])
             if market.get("index_close_fallback"):
                 trend["source"] = "^NDX"
@@ -4141,6 +4158,8 @@ def main() -> int:
                               max(0, int((now - market["last_trade_time"]).total_seconds() // 60))),
             "price_provider": market.get("price_provider") or "Yahoo Finance",
             "day_range_source": market.get("symbol") or "NQ=F",
+            "day_range_provider": ((market.get("day_range_provider") if market.get("symbol") == "NQ=F" else None)
+                                   or market.get("price_provider") or "Yahoo Finance"),
         },
         "trend": trend,
         "news": [{k: v for k, v in n.items() if not k.startswith("_")} for n in news_out],
@@ -4188,6 +4207,8 @@ def main() -> int:
         radar["market"]["change_basis"] = dict(market["change_basis"])
     if market.get("futures_feed"):
         radar["market"]["futures_feed"] = market["futures_feed"]
+    if market.get("futures_selection"):
+        radar["market"]["futures_selection"] = dict(market["futures_selection"])
     if market.get("index_close_fallback"):
         radar["market"]["index_close_fallback"] = True
         radar["market"]["index_close_label"] = market.get("index_close_label")
