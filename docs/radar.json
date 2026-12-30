@@ -1,21 +1,21 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T09:11:02+01:00",
-  "updated_time_pl": "09:11",
-  "updated_label": "Aktualizacja: 09:11 (czas PL)",
+  "updated_at": "2026-12-30T09:16:12+01:00",
+  "updated_time_pl": "09:16",
+  "updated_label": "Aktualizacja: 09:16 (czas PL)",
   "market": {
     "symbol": "NQ=F",
     "label": "US100 (NQ=F · opóźnienie ok. 10 min · nie XTB)",
-    "price": 28090.75,
-    "price_pl": "28 090,8",
+    "price": 28070.25,
+    "price_pl": "28 070,2",
     "prev_close": 28020.75,
-    "change_pct": 0.25,
-    "change_pl": "+0,25% · vs poprzednie rozliczenie NQ=F",
+    "change_pct": 0.177,
+    "change_pl": "+0,18% · vs poprzednie rozliczenie NQ=F",
     "market_open": true,
     "data_stale": false,
     "status": "OTWARTY",
-    "last_trade_pl": "30.12.2026 09:01",
-    "last_trade_ts": 1798617662,
+    "last_trade_pl": "30.12.2026 09:06",
+    "last_trade_ts": 1798617970,
     "day_high": 28169.5,
     "day_low": 27973.5,
     "data_ok": true,
@@ -27,25 +27,25 @@
   "trend": {
     "status": "KONSOLIDACJA",
     "basis": "Trend: NQ=F (opóźnienie ok. 10 min) · 15m",
-    "detail": "EMA20 > EMA50 · RSI 50",
-    "ema5": 28097.83,
-    "ema20": 28098.33,
-    "ema50": 28084.59,
-    "rsi14": 49.6,
-    "atr14": 29.24,
-    "ema_gap_atr": 0.47,
-    "ema20_slope_1h": -2.48,
-    "close_15m": 28090.75,
-    "strength": 61,
+    "detail": "EMA20 > EMA50 · RSI 45",
+    "ema5": 28091.0,
+    "ema20": 28096.38,
+    "ema50": 28083.79,
+    "rsi14": 45.0,
+    "atr14": 30.42,
+    "ema_gap_atr": 0.414,
+    "ema20_slope_1h": -4.43,
+    "close_15m": 28070.25,
+    "strength": 55,
     "interval": "15m",
     "source": "NQ=F",
     "move_now": {
-      "status": "KONSOLIDACJA",
+      "status": "SPADKOWY",
       "label": "teraz",
       "basis": "1m · ostatnie 25 min",
-      "bar_ts": 1798617662,
-      "range_high": 28098.75,
-      "range_low": 28077.0
+      "bar_ts": 1798617970,
+      "range_high": 28094.75,
+      "range_low": 28060.5
     }
   },
   "news": [
@@ -81,29 +81,14 @@
       "sentiment_pl": "NIEKORZYSTNA"
     },
     {
-      "id": "61b4ce9ad02f825f",
-      "source": "CNBC Top News",
-      "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
-      "title_original": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
-      "published_at": "2026-12-30T08:49+01:00",
-      "time_pl": "08:49",
-      "title_pl": "Rentowności obligacji rosną przed publikacją protokołu Fed, a inwestorzy rozważają podwyżkę w styczniu",
-      "summary_pl": "Wyższe rentowności obligacji podnoszą koszt kapitału, co wywiera presję spadkową na technologiczne spółki z US100.",
-      "category": "MAKRO",
-      "impact": 3,
-      "direction": "NEUTRALNY",
-      "ai": "gemini",
-      "sentiment_pl": "NEUTRALNA"
-    },
-    {
       "id": "4a3dbc4f19ea40fa",
       "source": "Google News Fed / 富途牛牛",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOd2FXbjlseFZETkZBQ1VPZ0RJalhCY3BhQUtIeVhfVHRvTXpnd1ZNcWtieVFsX3lfMUczZmMxQXVZYVFnRC1zcEtaeDVDUFozSERKNDVJRHpTbGljY1Z1cnh6NEN6d2lvVktjWWxCRkd1TUR6eDFPR3NrbkFvUXczcUduRVJNVEJRcHBKVVdNbDZJWERENWpKYmVn?oc=5",
       "title_original": "At 3 a.m. tonight, the Federal Reserve's final meeting minutes of the year may reveal the pace of interest-rate hikes, with markets pricing in roughly an 85% probability of a rate increase in January.",
       "published_at": "2026-12-30T07:16+01:00",
       "time_pl": "07:16",
-      "title_pl": "Protokoły Fed mogą ujawnić tempo podwyżek stóp, a rynki wyceniają 85% szans na ruch w styczniu",
-      "summary_pl": "Wysokie prawdopodobieństwo podwyżki stóp procentowych zwiększa presję na drogie akcje technologiczne w US100.",
+      "title_pl": "Protokół z posiedzenia Fed może wskazać tempo podwyżek stóp",
+      "summary_pl": "Wycena 85% szans na podwyżkę stóp w styczniu przez Fed zwiększa presję na technologiczne spółki.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -143,6 +128,21 @@
       "sentiment_pl": "KORZYSTNA"
     },
     {
+      "id": "61b4ce9ad02f825f",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
+      "title_original": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
+      "published_at": "2026-12-30T08:49+01:00",
+      "time_pl": "08:49",
+      "title_pl": "Rentowności obligacji rosną przed publikacją protokołu Fed",
+      "summary_pl": "Wyższe rentowności obligacji skarbowych tradycyjnie wywierają presję na wyceny spółek technologicznych.",
+      "category": "MAKRO",
+      "impact": 3,
+      "direction": "NEUTRALNY",
+      "ai": "gemini",
+      "sentiment_pl": "NEUTRALNA"
+    },
+    {
       "id": "6b13d19a2d1dfdfb",
       "source": "Google News Nasdaq / Investor's Business Daily",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdnVGWWdoZ3VDRDY0S2tEU1pqeW56QjNUN1hmQl9USjBDdGN2S19zWnZ0Nkk5YWRzUXQxbEwzRTQ0X3Qtb3p2RUhlNlNYUmpkeHBYdTctRERTdEFiS1pZbFFKcUQ5ZE5pdHR3bi1PN0QzZGt5bDl5Sjl1MHE0U3RTeUJLd185SXVIdFk1SFpXZ282QzFhZnZjM3F0STRHYTh0ZmhseGhaVVdoWGZHTEx5UW5n?oc=5",
@@ -175,6 +175,21 @@
       "sentiment_pl": "KORZYSTNA"
     },
     {
+      "id": "8b10862547c22686",
+      "source": "Google News Fed / SBS 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1tTmJCbGJtX1hvMWQ2WjZLYVctbG5YcXhPNFJuYWpfbEhBWmM0dm1rNjJmdE54amdwWWtPN2FUNHBuRFBXWWtSYXdBRnJJMzZicGxXRkRzTjY3eFRNVlkyV2FJaW1NVkN2N0VoaEd30gFmQVVfeXFMT1JjQUtkOGtlVjhBOEtRajZTWU9RVW9YQTgxS1lhbXNXbERUZmkxMXpfb3F5UkhOSE9kR2JKTEFWQUEzVXlWLVRVVGZYVTJqeE40dG9tUHJUYlFEbWRaQWRNbmxnWHVR?oc=5",
+      "title_original": "Wall Street's Three Major Indexes Fall for a Second Straight Day as Google Hack Weighs on Sentiment",
+      "published_at": "2026-12-29T23:45+01:00",
+      "time_pl": "29.12 23:45",
+      "title_pl": "Główne indeksy na Wall Street spadają drugi dzień z rzędu z powodu ataku na Google",
+      "summary_pl": "Doniesienia o incydencie cybernetycznym obniżają nastroje wokół spółek Big Tech.",
+      "category": "RYNEK",
+      "impact": 3,
+      "direction": "SPADKOWY",
+      "ai": "gemini",
+      "sentiment_pl": "NIEKORZYSTNA"
+    },
+    {
       "id": "7c1b294e949da4d8",
       "source": "Google News Nasdaq / Yahoo Finance",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZktPVS10SDFCXzdTY252bWFwUmIzTjRDZkJza0JfODV3aXBkamlXdDZyRW91dGRZVjBmSTk5Nm01UWg3TFVDRE1TN0pON3RfeTJ5WHJiWDJ2dVcxb0NvWmU3NjdPVXd2cEJNQU1oT0lsTU5WZkpCTmdVTWZEUGt3SGV5VUFnRnk2YkNzbURaSkhELUVzd2c?oc=5",
@@ -188,21 +203,6 @@
       "direction": "SPADKOWY",
       "ai": "fallback",
       "translated_by": "mt",
-      "sentiment_pl": "NIEKORZYSTNA"
-    },
-    {
-      "id": "8b10862547c22686",
-      "source": "Google News Fed / SBS 뉴스",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1tTmJCbGJtX1hvMWQ2WjZLYVctbG5YcXhPNFJuYWpfbEhBWmM0dm1rNjJmdE54amdwWWtPN2FUNHBuRFBXWWtSYXdBRnJJMzZicGxXRkRzTjY3eFRNVlkyV2FJaW1NVkN2N0VoaEd30gFmQVVfeXFMT1JjQUtkOGtlVjhBOEtRajZTWU9RVW9YQTgxS1lhbXNXbERUZmkxMXpfb3F5UkhOSE9kR2JKTEFWQUEzVXlWLVRVVGZYVTJqeE40dG9tUHJUYlFEbWRaQWRNbmxnWHVR?oc=5",
-      "title_original": "Wall Street's Three Major Indexes Fall for a Second Straight Day as Google Hack Weighs on Sentiment",
-      "published_at": "2026-12-29T23:45+01:00",
-      "time_pl": "29.12 23:45",
-      "title_pl": "Główne indeksy na Wall Street spadają drugi dzień z rzędu z powodu ataku na Google",
-      "summary_pl": "Doniesienia o incydencie cybernetycznym obniżają nastroje wokół spółek Big Tech.",
-      "category": "RYNEK",
-      "impact": 3,
-      "direction": "SPADKOWY",
-      "ai": "gemini",
       "sentiment_pl": "NIEKORZYSTNA"
     },
     {
@@ -365,16 +365,16 @@
     }
   ],
   "analysis": {
-    "text_pl": "(09:11) W ostatnich 60 minutach od 08:00 cena 28 090,8 (NQ=F (opóźnienie ok. 10 min), nie XTB) spadła o -12 pkt (-0,04%), a w ostatnich 30 minutach od 08:30 zyskała +3 pkt (+0,01%), przy szczycie dnia 28 169,5 o 06:30 i dołku 27 973,5 o 01:15. Tendencja 15m to konsolidacja, bez wyraźnej przewagi stron, gdzie najbliższe wsparcie to 28 084,6, a opór to 28 098,3. O godzinie 06:02 podano wiadomość o spadku wartości akcji firm produkujących chipy AI, a dalej warto obserwować utrzymanie wsparcia lub wybicie oporu.",
+    "text_pl": "(09:16) W ostatnich 60 minutach od 08:00 cena 28 070,2 (NQ=F (opóźnienie ok. 10 min), nie XTB) spadła o -32 pkt (-0,11%), a w ostatnich 30 minutach od 08:30 straciła -18 pkt (-0,06%), przy szczycie dnia 28 169,5 o 06:30 i dołku 27 973,5 o 01:15. Tendencja 15m to konsolidacja bez wyraźnej przewagi stron, podczas gdy strzałka teraz wskazuje ruch spadkowy, przy najbliższym oporze 28 083,0 i wsparciu 28 057,0. O godzinie 06:02 podano wiadomość o spadku akcji chipów AI, a dalej warto obserwować utrzymanie wsparcia lub wybicie oporu.",
     "source": "gemini",
-    "generated_at_pl": "09:11",
-    "generated_at": "2026-12-30T08:11:02+00:00",
+    "generated_at_pl": "09:16",
+    "generated_at": "2026-12-30T08:16:12+00:00",
     "concrete": true,
     "analysis_version": 3,
     "facts_sig": {
-      "price": 28090.75,
+      "price": 28070.25,
       "trend": "KONSOLIDACJA",
-      "move_now": "KONSOLIDACJA",
+      "move_now": "SPADKOWY",
       "price_symbol": "NQ=F",
       "headline_ids": [
         "10d01aee912c579a",
@@ -402,18 +402,18 @@
       "Yahoo Finance NVDA: 16",
       "Yahoo Finance AAPL: 19",
       "Yahoo Finance MSFT: 19",
-      "Google News Nasdaq: BLAD HTTPError",
+      "Google News Nasdaq: 100",
       "Google News Fed: 100",
       "Google News Big Tech: 100",
-      "Google News Geopolitics: BLAD HTTPError",
-      "Federal Reserve: 20"
+      "Google News Geopolitics: 59",
+      "Federal Reserve: BLAD HTTPError"
     ],
     "push_sent": [],
     "generator": "us100-market-radar backend",
     "ai_state": {
-      "last_attempt_at": "2026-12-30T08:11:02+00:00",
+      "last_attempt_at": "2026-12-30T08:16:12+00:00",
       "last_ok": true,
-      "last_success_at": "2026-12-30T08:11:02+00:00"
+      "last_success_at": "2026-12-30T08:16:12+00:00"
     }
   }
 }
