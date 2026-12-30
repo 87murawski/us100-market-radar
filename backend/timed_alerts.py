@@ -250,9 +250,11 @@ def build_summary(radar: dict, cal: dict, now: datetime, day: str | None = None)
     market = radar.get("_fresh_market") or radar.get("market") or {}
     st = trend.get("status") or "KONSOLIDACJA"
     detail = trend.get("detail") or ""
-    lines = [f"Tendencja 15m (NQ=F, nie XTB): {st}" + (f" ({detail})" if detail else "")]
+    trend_src = trend.get("source") or market.get("symbol") or "nieznane źródło"
+    price_src = market.get("symbol") or "nieznane źródło"
+    lines = [f"Tendencja 15m ({trend_src}, nie XTB): {st}" + (f" ({detail})" if detail else "")]
     if market.get("price_pl"):
-        lines.append(f"Cena NQ=F: {market.get('price_pl')} ({market.get('change_pl', '')})".replace(" ()", ""))
+        lines.append(f"Cena {price_src}: {market.get('price_pl')} ({market.get('change_pl', '')})".replace(" ()", ""))
     news = [n for n in (radar.get("news") or []) if isinstance(n, dict)]
     news = [n for n in news if not ur._is_clickbait_item(n)] or news
     news = sorted(news, key=lambda n: (n.get("impact") or 0), reverse=True)

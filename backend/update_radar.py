@@ -41,6 +41,7 @@ from zoneinfo import ZoneInfo
 import news_filter
 import analysis_concrete
 import impact_scale
+import macro_release
 
 ROOT = Path(__file__).resolve().parent.parent
 DOCS = ROOT / "docs"
@@ -2482,7 +2483,7 @@ def macro_reminder_items(calendar: dict | None, now: datetime) -> list:
         except Exception:
             continue
         mins = (t - now).total_seconds() / 60.0
-        if 0 <= mins <= 15.5:
+        if 0 < mins <= 15.5:
             m_int = max(1, int(round(mins)))
             fc = f" (prognoza {e['forecast']})" if not news_filter.missing_value(e.get("forecast")) else ""
             out.append({
@@ -2500,9 +2501,22 @@ def macro_reminder_items(calendar: dict | None, now: datetime) -> list:
                 "sentiment_pl": "NEUTRALNA",
                 "ai": "calendar",
                 "synthetic": True,
+                "event_time": t.isoformat(),
                 "_published": now,
             })
     return out
+
+
+def is_macro_countdown(n: dict) -> bool:
+    if not isinstance(n, dict):
+        return False
+    return bool(n.get("ai") == "calendar" or str(n.get("id") or "").startswith("cal_rem_"))
+
+
+def refresh_macro_countdowns(news: list, calendar: dict | None, now: datetime) -> list:
+    """Usuwa wszystkie zapisane odliczania i wstawia aktualne tylko dla przyszłych wydarzeń."""
+    out = [n for n in news if not is_macro_countdown(n)]
+    return macro_reminder_items(calendar, now) + out
 
 
 def detect_sudden_move(
@@ -2988,11 +3002,69 @@ def apply_nyt_backfill(items: list, now: datetime, with_published: bool = False)
     return out
 
 
+def restore_first_release_headlines(news: list, raw: list, previous: list, calendar: dict | None,
+                                    now: datetime) -> list:
+    """Zachowuje pierwszą wiarygodną depeszę każdej niedawnej ważnej publikacji makro."""
+    pool = list(raw or []) + [n for n in previous or [] if isinstance(n, dict)]
+    pool += list(news or [])
+    out = list(news or [])
+    for event, chosen in macro_release.first_headlines(calendar, pool, now, minutes=120):
+        title = macro_release.title_of(chosen)
+        cid = chosen.get("id") or item_id({"title": title, "url": chosen.get("url") or ""})
+        existing = next((n for n in out if n.get("id") == cid or
+                         norm_title(n.get("title_original") or "") == norm_title(title)), None)
+        if existing is not None:
+            existing["_release_first"] = True
+            exact = macro_release.time_of(chosen)
+            if exact is not None:
+                existing["release_published_at"] = exact.astimezone(WARSAW).isoformat(timespec="seconds")
+            continue
+        stored = next((n for n in list(previous or []) if isinstance(n, dict) and
+                       (n.get("id") == cid or norm_title(n.get("title_original") or "") == norm_title(title))), None)
+        t = macro_release.time_of(chosen)
+        if t is None:
+            continue
+        if stored is not None:
+            n = dict(stored)
+            n["_published"] = t
+        else:
+            c = news_filter.classify(title)
+            rr = rule_classify({"title": title, "desc": chosen.get("desc") or "",
+                                "source": chosen.get("source") or "", "relevance": chosen.get("relevance", 0),
+                                "age_h": max(0.0, (now - t).total_seconds() / 3600)})
+            n = {
+                "id": cid,
+                "source": chosen.get("source") or "",
+                "url": chosen.get("url") or "",
+                "title_original": title,
+                "published_at": t.astimezone(WARSAW).isoformat(timespec="minutes"),
+                "time_pl": pl_datetime_short(t, now),
+                "title_pl": rr.get("title_pl") or "",
+                "summary_pl": f"Pierwsza depesza po publikacji: {event.get('title_pl')}.",
+                "category": "MAKRO",
+                "impact": int(c.get("impact") or 3) if c.get("keep") else 3,
+                "direction": c.get("direction") or "NEUTRALNY",
+                "ai": "fallback",
+                "_published": t,
+                "_driver": 0,
+            }
+            ma = c.get("macro_actual") or news_filter.parse_macro_actual(title)
+            if ma:
+                n["macro_actual"] = ma
+                n["title_pl"] = analysis_concrete.format_macro(ma)
+                n["ai"] = "macro"
+        n["_release_first"] = True
+        n["release_published_at"] = t.astimezone(WARSAW).isoformat(timespec="seconds")
+        out.insert(0, n)
+        log("Przywrócono pierwszą depeszę ważnej publikacji makro:", title)
+    return out
+
+
 def limit_news(news: list, now: datetime, limit: int = MAX_NEWS) -> list:
     """Zachowuje limit, ale nie usuwa świeżych, uzupełnionych depesz."""
     if len(news) <= limit:
         return news
-    pinned_ids = set()
+    pinned_ids = {n.get("id") for n in news if n.get("_release_first")}
     for b in nyt_backfill_items(now):
         age = (now - datetime.fromisoformat(b["published_at"])).total_seconds()
         if 0 <= age <= 6 * 3600:
@@ -3217,7 +3289,7 @@ def main() -> int:
     # wcześniejsze newsy z historii (do 48h), żeby lista nie skakała
     ids_now = {n["id"] for n in news_out}
     for pid, p in prev_news.items():
-        if pid in ids_now:
+        if pid in ids_now or is_macro_countdown(p):
             continue
         try:
             pdt = datetime.fromisoformat(p["published_at"])
@@ -3329,12 +3401,21 @@ def main() -> int:
     news_out.sort(key=final_rank, reverse=True)
     news_out = apply_nyt_backfill(news_out, now, with_published=True)
     news_out.sort(key=final_rank, reverse=True)
+    try:
+        _release_cal = load_json(DOCS / "calendar.json", {}) or {}
+        news_out = restore_first_release_headlines(
+            news_out, raw_news, list(prev_news.values()) + list(_prev_hist_items), _release_cal, now)
+        impact_scale.carry_first_publication(news_out, list(prev_news.values()) + list(_prev_hist_items))
+    except Exception as e:  # noqa
+        log("Pierwsze depesze makro: błąd, pomijam:", repr(e))
     news_out = limit_news(news_out, now)
 
     # jeśli wszystkie kanały padły i nie ma nic - zostaw poprzednią listę (też po filtrze)
     if not news_out and not feeds_ok and prev.get("news"):
         news_out = []
         for p in prev["news"]:
+            if is_macro_countdown(p):
+                continue
             q = dict(p)
             try:
                 q["_published"] = datetime.fromisoformat(p["published_at"])
@@ -3395,6 +3476,7 @@ def main() -> int:
     # Konkretna analiza: liczby liczone w kodzie, osobne zapytanie do Gemini tylko dla analizy,
     # walidacja odpowiedzi i konkretna analiza zapasowa.
     prev_analysis = prev.get("analysis") if isinstance(prev.get("analysis"), dict) else {}
+    prev_analysis = macro_release.without_release_sentence(prev_analysis)
     facts = None
     try:
         li = live_info if isinstance(live_info, dict) else {}
@@ -3530,7 +3612,7 @@ def main() -> int:
         if ai_analysis:
             analysis = {"text_pl": ai_analysis, "source": "gemini"}
         elif ai_used == "gemini" and prev_is_gemini:
-            analysis = prev["analysis"]
+            analysis = macro_release.without_release_sentence(prev["analysis"])
         else:
             analysis = {"text_pl": fallback_analysis(trend, market, news_out), "source": "fallback"}
 
@@ -3571,9 +3653,23 @@ def main() -> int:
             log("Analiza zawiera nieprawdziwe wydarzenie Fed, brak danych do przeliczenia")
 
     # --- wersja 1.14: przypomnienia makro (15 min przed) i alert nagłego ruchu ---
-    news_out = [n for n in news_out
-                if not (str(n.get("id") or "").startswith("cal_rem_")
-                        and str(n.get("id"))[len("cal_rem_"):] in _cf_fed.FALSE_FED_EVENT_IDS)]
+    try:
+        _a_cal = load_json(DOCS / "calendar.json", {}) or {}
+        _a_pool = list(news_out) + [
+            h for h in ((load_json(HISTORY_PATH, {}) or {}).get("items") or []) if isinstance(h, dict)]
+        _content = macro_release.content_for_analysis(
+            _a_cal, _a_pool, now,
+            lambda h: bool(h.get("title_pl")) and not title_needs_translation(h))
+        if isinstance(analysis, dict):
+            _text = str(analysis.get("text_pl") or "")
+            if _content and _content["quote"].rstrip(".") in _text:
+                analysis = macro_release.without_release_sentence(analysis)
+            else:
+                analysis = macro_release.add_release_sentence(analysis, _content)
+    except Exception as e:  # noqa
+        log("Analiza: błąd dodawania treści publikacji makro, pomijam:", repr(e))
+
+    news_out = [n for n in news_out if not is_macro_countdown(n)]
     sudden_alerts_state = list(seen_doc.get("sudden_move_alerts") or [])
     try:
         rem_items = macro_reminder_items(load_json(DOCS / "calendar.json", {}), now)
@@ -3780,7 +3876,24 @@ def main() -> int:
         n["sentiment_pl"] = sentiment_label(n["direction"])
     apply_news_quality(news_out, now, quality_market, quality_evidence)
     radar["meta"]["push_blocked"] = blocked_pushes
-    news_out = sort_news_newest([n for n in news_out if not title_needs_translation(n)])
+    # Przed zapisem sprawdź zegar ponownie: wydarzenie mogło się rozpocząć w trakcie przebiegu.
+    _final_now = max(now, now_utc())
+    _final_news = []
+    for n in news_out:
+        if is_macro_countdown(n):
+            et = _push_dt(n.get("event_time"))
+            if et is None or et <= _final_now:
+                continue
+            n = dict(n)
+            ev = next((e for e in ((load_json(DOCS / "calendar.json", {}) or {}).get("events") or [])
+                       if f"cal_rem_{e.get('id')}" == n.get("id")), None)
+            if ev:
+                fresh = macro_reminder_items({"events": [ev]}, _final_now)
+                if not fresh:
+                    continue
+                n["title_pl"] = fresh[0]["title_pl"]
+        _final_news.append(n)
+    news_out = sort_news_newest([n for n in _final_news if not title_needs_translation(n)])
     radar["meta"]["news_count"] = len(news_out)
     radar["news"] = [{k: v for k, v in n.items() if not k.startswith("_")} for n in news_out]
     save_json(RADAR_PATH, radar)
@@ -3829,7 +3942,7 @@ def main() -> int:
     except Exception as e:  # noqa
         log("Powiadomienia czasowe: błąd, pomijam:", repr(e))
 
-    log(f"Cena NQ=F: {radar['market']['price_pl']} ({radar['market']['change_pl']}), status: {radar['market']['status']}, ostatnia transakcja: {radar['market']['last_trade_pl']} PL")
+    log(f"Cena {radar['market'].get('symbol') or 'nieznane źródło'}: {radar['market']['price_pl']} ({radar['market']['change_pl']}), status: {radar['market']['status']}, ostatnia transakcja: {radar['market']['last_trade_pl']} PL")
     log(f"Tendencja: {trend['status']} ({trend.get('detail')}), EMA20={trend.get('ema20')} EMA50={trend.get('ema50')} RSI14={trend.get('rsi14')} ATR14={trend.get('atr14')}")
     log(f"AI: {ai_used} ({ai_note}); newsów w radar.json: {len(news_out)}; push: {len(pushed)}")
     for n in radar["news"][:6]:
@@ -3871,7 +3984,7 @@ def _history_record(n: dict) -> dict | None:
         "category": n.get("category", "RYNEK"),
         "impact": clamp_impact(n.get("impact", 2)),
         "direction": clean_dir(n.get("direction", "NEUTRALNY")),
-        **{k: n[k] for k in ("wplyw", "wplyw_pl", "wplyw_powod", "wplyw_spozniona", "pierwsza_publikacja") if k in n},
+        **{k: n[k] for k in ("wplyw", "wplyw_pl", "wplyw_powod", "wplyw_spozniona", "pierwsza_publikacja", "release_published_at") if k in n},
         "sentiment_pl": sentiment_label(n.get("direction", "NEUTRALNY")),
         "published_at": dt.isoformat(timespec="minutes"),
         "datetime_pl": dt.strftime("%d.%m.%Y %H:%M"),
@@ -4253,7 +4366,7 @@ def update_history(radar: dict, prev_radar: dict, now: datetime) -> dict:
                         if k == "title_pl" and is_polish_text(old.get("title_pl") or "") and not is_polish_text(rec.get("title_pl") or ""):
                             continue
                         old[k] = rec[k]
-            for k in ("direction", "sentiment_pl"):
+            for k in ("direction", "sentiment_pl", "release_published_at"):
                 if rec.get(k):
                     old.setdefault(k, rec[k])
 
