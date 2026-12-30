@@ -1,13 +1,28 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T01:06:05+01:00",
-  "updated_label": "Historia zaktualizowana: 30.12.2026 01:06 (czas PL)",
+  "updated_at": "2026-12-30T01:11:26+01:00",
+  "updated_label": "Historia zaktualizowana: 30.12.2026 01:11 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-30T00:06:05+00:00",
+  "last_headline_ai_at": "2026-12-30T00:11:26+00:00",
   "items": [
     {
+      "id": "7c1b294e949da4d8",
+      "title_pl": "Kontrakty terminowe w USA stabilne po spadkach na Wall Street; w oczekiwaniu na protokół Fed",
+      "title_original": "U.S. stock futures muted after Wall St ends lower; Fed mins awaited",
+      "summary_pl": "Oczekiwanie na protokół z posiedzenia Fed utrzymuje inwestorów US100 w stanie czuwania.",
+      "category": "MAKRO",
+      "impact": 3,
+      "direction": "SPADKOWY",
+      "sentiment_pl": "NIEKORZYSTNA",
+      "published_at": "2026-12-30T01:05+01:00",
+      "datetime_pl": "30.12.2026 01:05",
+      "source": "Google News Nasdaq / Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVmZObGh3R0p4SE1hczFrMkxSV01LUlp2NDl1STVxakFHVGppQ25VNk1Ec19EVjNkTU15Z1puMnlSVzlmM3I1ZzV4WGx1VDNfUlBwS1FiU3R3UTh4OG5DNDc1cjF4VldrN1Bqd1ZsYzFQTXh2U255dnlWWTZBd29GY0hERThhRUJDcXJ0SUJUSjRlRk9RU0l3WWFMTWZQa2M0X01aWjZxNUVjajNSZXFNenlDdWpMZEREc3NhME93?oc=5",
+      "ai": "gemini"
+    },
+    {
       "id": "788c27a28f53d87f",
-      "title_pl": "S&P 500 i Nasdaq spadają z powodu obaw o sztuczną inteligencję i rentowności obligacji",
+      "title_pl": "S&P 500 i Nasdaq spadają z powodu obaw o sztuczną inteligencję i rosnących rentowności obligacji",
       "title_original": "S&P 500 and Nasdaq fall on AI worries and rising Treasury yields",
       "summary_pl": "Rosnące rentowności obligacji skarbowych i obawy o rynek AI obciążają wyceny spółek z US100.",
       "category": "RYNEK",
@@ -22,9 +37,9 @@
     },
     {
       "id": "8b10862547c22686",
-      "title_pl": "Główne indeksy na Wall Street spadają drugi dzień z rzędu przez incydent z Google",
+      "title_pl": "Trzy główne indeksy Wall Street spadają drugi dzień z rzędu, a incydent z Google obciąża nastroje",
       "title_original": "Wall Street's Three Major Indexes Fall for a Second Straight Day as Google Hack Weighs on Sentiment",
-      "summary_pl": "Incydent bezpieczeństwa w Google oraz słaby sentyment pogłębiają spadkową korektę w US100.",
+      "summary_pl": "Kombinacja problemów cybernetycznych giganta technologicznego i spadków uderza w nastroje na US100.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -1848,15 +1863,39 @@
   ],
   "days": [
     {
+      "date": "2026-12-30",
+      "date_pl": "środa, 30.12.2026",
+      "headline_pl": "Kontrakty w USA stabilne przed publikacją protokołu Fed po wcześniejszych spadkach",
+      "headline_source": "gemini",
+      "items_sig": "b7fb1c169cf3",
+      "items": [
+        {
+          "id": "7c1b294e949da4d8",
+          "title_pl": "Kontrakty terminowe w USA stabilne po spadkach na Wall Street; w oczekiwaniu na protokół Fed",
+          "title_original": "U.S. stock futures muted after Wall St ends lower; Fed mins awaited",
+          "summary_pl": "Oczekiwanie na protokół z posiedzenia Fed utrzymuje inwestorów US100 w stanie czuwania.",
+          "category": "MAKRO",
+          "impact": 3,
+          "direction": "SPADKOWY",
+          "sentiment_pl": "NIEKORZYSTNA",
+          "published_at": "2026-12-30T01:05+01:00",
+          "datetime_pl": "30.12.2026 01:05",
+          "source": "Google News Nasdaq / Investing.com",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVmZObGh3R0p4SE1hczFrMkxSV01LUlp2NDl1STVxakFHVGppQ25VNk1Ec19EVjNkTU15Z1puMnlSVzlmM3I1ZzV4WGx1VDNfUlBwS1FiU3R3UTh4OG5DNDc1cjF4VldrN1Bqd1ZsYzFQTXh2U255dnlWWTZBd29GY0hERThhRUJDcXJ0SUJUSjRlRk9RU0l3WWFMTWZQa2M0X01aWjZxNUVjajNSZXFNenlDdWpMZEREc3NhME93?oc=5",
+          "ai": "gemini"
+        }
+      ]
+    },
+    {
       "date": "2026-12-29",
       "date_pl": "wtorek, 29.12.2026",
-      "headline_pl": "Nasdaq i S&P 500 spadają pod wpływem obaw o sztuczną inteligencję, rentowności obligacji oraz ograniczeń na chipy",
+      "headline_pl": "Spadki na Wall Street przez obawy o sztuczną inteligencję i rosnące rentowności obligacji",
       "headline_source": "gemini",
-      "items_sig": "b01a97f3f1b9",
+      "items_sig": "c4682eaf2cec",
       "items": [
         {
           "id": "788c27a28f53d87f",
-          "title_pl": "S&P 500 i Nasdaq spadają z powodu obaw o sztuczną inteligencję i rentowności obligacji",
+          "title_pl": "S&P 500 i Nasdaq spadają z powodu obaw o sztuczną inteligencję i rosnących rentowności obligacji",
           "title_original": "S&P 500 and Nasdaq fall on AI worries and rising Treasury yields",
           "summary_pl": "Rosnące rentowności obligacji skarbowych i obawy o rynek AI obciążają wyceny spółek z US100.",
           "category": "RYNEK",
@@ -1871,9 +1910,9 @@
         },
         {
           "id": "8b10862547c22686",
-          "title_pl": "Główne indeksy na Wall Street spadają drugi dzień z rzędu przez incydent z Google",
+          "title_pl": "Trzy główne indeksy Wall Street spadają drugi dzień z rzędu, a incydent z Google obciąża nastroje",
           "title_original": "Wall Street's Three Major Indexes Fall for a Second Straight Day as Google Hack Weighs on Sentiment",
-          "summary_pl": "Incydent bezpieczeństwa w Google oraz słaby sentyment pogłębiają spadkową korektę w US100.",
+          "summary_pl": "Kombinacja problemów cybernetycznych giganta technologicznego i spadków uderza w nastroje na US100.",
           "category": "RYNEK",
           "impact": 3,
           "direction": "SPADKOWY",
