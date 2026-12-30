@@ -40,6 +40,7 @@ from zoneinfo import ZoneInfo
 
 import news_filter
 import analysis_concrete
+import impact_scale
 
 ROOT = Path(__file__).resolve().parent.parent
 DOCS = ROOT / "docs"
@@ -2039,6 +2040,19 @@ def apply_news_quality(items: list, now: datetime, state: dict | None = None, ev
             n["sentiment_pl"] = sentiment_label(n.get("direction"))
 
 
+    # Skala wpływu 1-5 skalibrowana na historii dużych ruchów ^NDX; nadpisuje wyświetlane "impact",
+    # więc aplikacja pokazuje ją bez zmiany APK. Agregatory i korekty powyżej nadal ograniczają ocenę.
+    impact_scale.apply(items, now)
+    for n in items or []:
+        if isinstance(n, dict) and is_target_1635(n):
+            # skorygowane, zdublowane powiadomienie o otwarciu: zostaje 3/5 i bez pusha
+            n["impact"] = n["wplyw"] = 3
+            n["wplyw_pl"] = impact_scale.LABELS[3]
+    for n in items or []:
+        if isinstance(n, dict) and n.get("synthetic") and str(n.get("id") or "").startswith("cal_rem_"):
+            impact_scale.apply([n], now)
+
+
 def _push_dt(v):
     if isinstance(v, datetime):
         return v if v.tzinfo else v.replace(tzinfo=WARSAW)
@@ -3245,6 +3259,8 @@ def main() -> int:
     quality_evidence = _news_evidence(raw_news)
     _PUSH_CONTEXT["market_state"] = quality_market
     _PUSH_CONTEXT["evidence"] = quality_evidence
+    _prev_hist_items = (load_json(HISTORY_PATH, {}) or {}).get("items") or []
+    impact_scale.carry_first_publication(news_out, list(prev_news.values()) + list(_prev_hist_items))
     apply_news_quality(news_out, now, quality_market, quality_evidence)
     news_out.sort(key=final_rank, reverse=True)
     news_out = apply_nyt_backfill(news_out, now, with_published=True)
@@ -3528,6 +3544,7 @@ def main() -> int:
         n["direction"] = clean_dir(n.get("direction"))
         n["direction"] = news_filter.correct_market_direction(n.get("title_original") or n.get("title_pl") or "", n["direction"])
         n["sentiment_pl"] = sentiment_label(n["direction"])
+    impact_scale.carry_first_publication(news_out, list(prev_news.values()) + list(_prev_hist_items))
     apply_news_quality(news_out, now, quality_market, quality_evidence)
 
     eligible = []
@@ -3756,6 +3773,7 @@ def _history_record(n: dict) -> dict | None:
         "category": n.get("category", "RYNEK"),
         "impact": clamp_impact(n.get("impact", 2)),
         "direction": clean_dir(n.get("direction", "NEUTRALNY")),
+        **{k: n[k] for k in ("wplyw", "wplyw_pl", "wplyw_powod", "wplyw_spozniona", "pierwsza_publikacja") if k in n},
         "sentiment_pl": sentiment_label(n.get("direction", "NEUTRALNY")),
         "published_at": dt.isoformat(timespec="minutes"),
         "datetime_pl": dt.strftime("%d.%m.%Y %H:%M"),
@@ -4206,6 +4224,7 @@ def update_history(radar: dict, prev_radar: dict, now: datetime) -> dict:
             today_items.append(rec)
         else:
             older_items.append(rec)
+    impact_scale.carry_first_publication(items, list((prev_radar.get("news") or [])) + list(stored.get("items") or []) if isinstance(stored, dict) else list(prev_radar.get("news") or []))
     apply_news_quality(today_items, now, hist_state, ctx.get("evidence"), historical=True)
     apply_news_quality(older_items, now, None, ctx.get("evidence"), historical=True)
     items = [rec for rec in items if not title_needs_translation(rec)]
