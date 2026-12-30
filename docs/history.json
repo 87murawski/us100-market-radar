@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T12:03:07+01:00",
-  "updated_label": "Historia zaktualizowana: 30.12.2026 12:03 (czas PL)",
+  "updated_at": "2026-12-30T12:06:02+01:00",
+  "updated_label": "Historia zaktualizowana: 30.12.2026 12:06 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-30T10:56:05+00:00",
+  "last_headline_ai_at": "2026-12-30T11:06:02+00:00",
   "items": [
     {
       "id": "741e11d5a11328d6",
@@ -2195,8 +2195,8 @@
     {
       "date": "2026-12-30",
       "date_pl": "środa, 30.12.2026",
-      "headline_pl": "Eksport rosyjskiej ropy z portów zachodnich ma spadki; S&P 500 Death Cross znajduje się poniżej 7430 godzin przed protokołem Fed",
-      "headline_source": "fallback",
+      "headline_pl": "Spadek akcji spółek technologicznych i chipów AI przed publikacją protokołu z posiedzenia Fed",
+      "headline_source": "gemini",
       "items_sig": "7522eb34b36c",
       "items": [
         {
