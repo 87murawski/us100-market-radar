@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-30T20:16:07+00:00",
+  "updated_at": "2026-12-30T20:21:05+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -427,7 +427,8 @@
     "603d67c327295464": "2026-12-30T19:18:38+00:00",
     "fb505fae394f431c": "2026-12-30T19:18:38+00:00",
     "05a9c4c6d6112491": "2026-12-30T19:41:09+00:00",
-    "7af4700e620fc6ef": "2026-12-30T20:16:07+00:00"
+    "7af4700e620fc6ef": "2026-12-30T20:16:07+00:00",
+    "81cf24dd1405f8b3": "2026-12-30T20:21:05+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -1091,7 +1092,7 @@
     {
       "id": "9c368ced8dc51468",
       "title_original": "Trump Shares Misleading ‘Cuba Rally’ Markets Chart Following Havana Strikes",
-      "title_pl": "Trump udostępnia mylący wykres rynkowy po atakach na Hawanę",
+      "title_pl": "Trump udostępnił mylący wykres rynkowy po atakach w Hawanie",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYXBYMm1zX3FfVUFHLVRkLTFVeDdzbXlEbDA1UU9vM3lYU0Y1ckx6VjVCMnNFMFlackhXWGFfMG1JTXZzdjFzVnR5YlNfdHV0eHBfamdkdW1fSTlzdFBkOWVUTG8xamdYODNXOFhLNlZxSHBkVG85R182VmlhamhzZEl0NVJTUzctaXYzeVlfQko2TE1RclFJWjRjWmhuUQ?oc=5",
       "published_at": "2026-12-30T13:36+01:00",
       "impact": 2
@@ -1163,7 +1164,7 @@
     {
       "id": "1b810900bb431e81",
       "title_original": "One of China’s budding Nvidia challengers debuts a new AI training chip just days before new U.S. export controls take effect",
-      "title_pl": "Chiński rywal Nvidia debiutuje z nowym chipem AI przed kontrolami eksportu USA",
+      "title_pl": "Chiński rywal Nvidii prezentuje nowy chip przed nowymi kontrolami USA",
       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQVzBuRVdDVV8xUm1zaW5JQzNuWUJaMUFwalJ2ZXdYZ01idUtxa2JFcFhRcDAtYlJyYVJFRnRDMWw3ekdOOUY3SEp3LXpiajVaUDdpRFBuZVowU0VnbTA4ZGdGTjY3akpYdDl2V1NwcnRGSElaUzJFR3dxZUxTbDc3cWRNbmxxTnRoUEE5ZG5mdXYtZDMxS0JlZ05IQ1BRNWctdXF1X1BXTjQxbU5KRTBsckw2MERjSHdkOFRkNWxVanlIbWNpX2J0czFQSGJfZ2ZkeHRuak1BQ0EzN2M0cTgxUE5tajJOQQ?oc=5",
       "published_at": "2026-12-30T10:43+01:00",
       "impact": 3
@@ -1358,7 +1359,7 @@
       "title_pl": "Protokoły Fed szczegółowo opisujące debatu o inflacji",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOb0VORjF0NlN4VGdKZ0NLY1EzQ2RKeEdEQ1dEOGtNaExSYUhvUlhuRmRRUGw0N2llUGdwN0ZmRWJubkFMWFlDbUlrS2lvY0l4ZFFlSTVYakZNRWNBN1NhUG92VjFBMjQyVlpoYUJlelJndG55ZDVpTGRGSTRrZkUxU0NIX1J0QjEwY3BWaWx4OFNsa2JqdWdYMTZqMA?oc=5",
       "published_at": "2026-12-30T12:01+01:00",
-      "impact": 3
+      "impact": 2
     },
     {
       "id": "02787ed812d21608",
@@ -1963,7 +1964,7 @@
     {
       "id": "864be976fc43d956",
       "title_original": "Hackers unsuccessfully tried to compromise Anthropic at the same time as Google's breach - Source $GOOGL $ANT",
-      "title_pl": "Hakerzy bezskutecznie próbowali skompromitować Anthropic w czasie naruszenia bezpieczeństwa Google",
+      "title_pl": "Hakerzy próbowali skompromitować Anthropic w tym samym czasie co Google",
       "url": "https://www.financialjuice.com/News/9911990/Hackers-unsuccessfully-tried-to-compromise-Anthropic-at-the-same-time-as-Googles-breach---Source-GOOGL-ANT.aspx?xy=rss",
       "published_at": "2026-12-30T19:32+01:00",
       "impact": 4
@@ -1987,7 +1988,7 @@
     {
       "id": "7d8ee7c64e79b84c",
       "title_original": "Fed Minutes: A few participants noted that a policy stance sufficiently restrictive to achieve the 2% inflation goal may be associated with softening labor market conditions",
-      "title_pl": "Protokoły Fed: Kilku uczestników zauważyło, że stanowisko polityczne wystarczająco restrykcyjne, aby osiągnąć cel inflacyjny na poziomie 2%, może wiązać się z łagodzeniem warunków na rynku pracy",
+      "title_pl": "Protokoły Fed: restrykcyjna polityka może osłabić rynek pracy",
       "url": "https://www.financialjuice.com/News/9912013/Fed-Minutes-A-few-participants-noted-that-a-policy-stance-sufficiently-restrictive-to-achieve-the-2-inflation-goal-may-be-associated-with-softening-labor-market-conditions.aspx?xy=rss",
       "published_at": "2026-12-30T20:01+01:00",
       "impact": 3
@@ -2003,7 +2004,7 @@
     {
       "id": "24cc84b260aaad8a",
       "title_original": "Fed Minutes: participants noted 'considerable uncertainty' about the extent to which lower energy prices, moderation in AI investment could help reduce inflation",
-      "title_pl": "Protokoły Fed: Uczestnicy dostrzegli znaczącą niepewność co do wpływu cen energii i AI na inflację",
+      "title_pl": "Protokoły Fed: niepewność co do wpływu cen energii i AI na inflację",
       "url": "https://www.financialjuice.com/News/9912011/Fed-Minutes-participants-noted-considerable-uncertainty-about-the-extent-to-which-lower-energy-prices-moderation-in-AI-investment-could-help-reduce-inflation.aspx?xy=rss",
       "published_at": "2026-12-30T20:01+01:00",
       "impact": 3
@@ -2011,7 +2012,7 @@
     {
       "id": "3bd4d0b4ad3df8e7",
       "title_original": "Fed Minutes: A couple of participants judged that rate hikes greater than 25 basis points might become appropriate if inflation failed to show convincing progress to 2%",
-      "title_pl": "Protokoły Fed: Kilku uczestników uznało, że konieczne mogą być podwyżki stóp o ponad 25 pb",
+      "title_pl": "Protokoły Fed: możliwość większych podwyżek stóp przy braku spadku inflacji",
       "url": "https://www.financialjuice.com/News/9912009/Fed-Minutes-A-couple-of-participants-judged-that-rate-hikes-greater-than-25-basis-points-might-become-appropriate-if-inflation-failed-to-show-convincing-progress-to-2.aspx?xy=rss",
       "published_at": "2026-12-30T20:00+01:00",
       "impact": 3
@@ -2043,7 +2044,7 @@
     {
       "id": "9fd4230f1942a7f4",
       "title_original": "Fed Minutes: Most participants assessed progress toward the 2% inflation goal had stalled",
-      "title_pl": "Protokół Fed: Większość uczestników oceniła, że postęp w kierunku celu inflacyjnego na poziomie 2% utknął w martwym punkcie",
+      "title_pl": "Protokoły Fed: postępy w zwalczaniu inflacji ustały",
       "url": "https://www.financialjuice.com/News/9912015/Fed-Minutes-Most-participants-assessed-progress-toward-the-2-inflation-goal-had-stalled.aspx?xy=rss",
       "published_at": "2026-12-30T20:01+01:00",
       "impact": 3
@@ -2087,6 +2088,14 @@
       "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
       "published_at": "2026-12-30T21:12+01:00",
       "impact": 3
+    },
+    {
+      "id": "81cf24dd1405f8b3",
+      "title_original": "Wall Street slightly extends losses after Fed minutes, Santa rally under threat",
+      "title_pl": "Wall Street pogłębia spadki po protokołach Fed, rajd św. Mikołaja zagrożony",
+      "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-muted-after-wall-st-ends-lower-fed-mins-awaited-5106941",
+      "published_at": "2026-12-30T20:11+01:00",
+      "impact": 1
     }
   ],
   "push_retry": {}
