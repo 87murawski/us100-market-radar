@@ -1,12 +1,27 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T13:01:39+01:00",
-  "updated_label": "Historia zaktualizowana: 30.12.2026 13:01 (czas PL)",
+  "updated_at": "2026-12-30T13:05:53+01:00",
+  "updated_label": "Historia zaktualizowana: 30.12.2026 13:05 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-30T11:10:49+00:00",
-  "last_headline_attempt_at": "2026-12-30T11:10:49+00:00",
+  "last_headline_ai_at": "2026-12-30T12:05:53+00:00",
+  "last_headline_attempt_at": "2026-12-30T12:05:53+00:00",
   "last_history_translation_at": null,
   "items": [
+    {
+      "id": "d3816c1344dfdec7",
+      "title_pl": "Wall Street szuka wskazówek co do kolejnej podwyżki stóp procentowych",
+      "title_original": "Wall Street looks for clues on next rate hike",
+      "summary_pl": "Informacja makroekonomiczna (Google News Nasdaq / CNBC), która może wpłynąć na nastroje na Nasdaq 100.",
+      "category": "MAKRO",
+      "impact": 3,
+      "direction": "NEUTRALNY",
+      "sentiment_pl": "NEUTRALNA",
+      "published_at": "2026-12-30T12:43+01:00",
+      "datetime_pl": "30.12.2026 12:43",
+      "source": "Google News Nasdaq / CNBC",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSDRVTlNhNHBoS190X0M2cGVKa3hkZWNQUks0anVmeERubG5Ca1VqdEtlTm1FTEdRUnl2RlhFR01sZzRfMWcycC1wVXJBSzB6TFJhbGxuUVdxN2otYjJBbG1IZEplRE55Y3RMRDdhMEdVRXFRQ09IVGUyM3g0VndZT3pR0gGHAUFVX3lxTE9DNTZJTHZtUHczcXB4NnN1VWRoTUtWSEtSQng0aEZxVkRZX252eE9xX3Rnd1V5OWFUQmRjVGcwRUdlZFFCWGhkSC1aNFpOMkU5alF0RmVrckZybnBjT29CdTlncmVyS0xrVXJqSEpJSXBkbFR0dmIybzFNUW40MmZVbFdQcGZzRQ?oc=5",
+      "ai": "fallback"
+    },
     {
       "id": "bdfb830035f1b15a",
       "title_pl": "Kontrakty terminowe na Nasdaq rosną, gdy inwestorzy przygotowują się na minuty Fed po dwudniowym spadku",
@@ -2257,10 +2272,25 @@
     {
       "date": "2026-12-30",
       "date_pl": "środa, 30.12.2026",
-      "headline_pl": "Eksport rosyjskiej ropy z portów zachodnich ma spadki; S&P 500 Death Cross znajduje się poniżej 7430 godzin przed protokołem Fed",
-      "headline_source": "fallback",
-      "items_sig": "ad9299c2d2cd",
+      "headline_pl": "Kontrakty na Nasdaq rosną przed publikacją protokołu Fed pomimo spadków akcji technologicznych",
+      "headline_source": "gemini",
+      "items_sig": "ffc155cce9aa",
       "items": [
+        {
+          "id": "d3816c1344dfdec7",
+          "title_pl": "Wall Street szuka wskazówek co do kolejnej podwyżki stóp procentowych",
+          "title_original": "Wall Street looks for clues on next rate hike",
+          "summary_pl": "Informacja makroekonomiczna (Google News Nasdaq / CNBC), która może wpłynąć na nastroje na Nasdaq 100.",
+          "category": "MAKRO",
+          "impact": 3,
+          "direction": "NEUTRALNY",
+          "sentiment_pl": "NEUTRALNA",
+          "published_at": "2026-12-30T12:43+01:00",
+          "datetime_pl": "30.12.2026 12:43",
+          "source": "Google News Nasdaq / CNBC",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSDRVTlNhNHBoS190X0M2cGVKa3hkZWNQUks0anVmeERubG5Ca1VqdEtlTm1FTEdRUnl2RlhFR01sZzRfMWcycC1wVXJBSzB6TFJhbGxuUVdxN2otYjJBbG1IZEplRE55Y3RMRDdhMEdVRXFRQ09IVGUyM3g0VndZT3pR0gGHAUFVX3lxTE9DNTZJTHZtUHczcXB4NnN1VWRoTUtWSEtSQng0aEZxVkRZX252eE9xX3Rnd1V5OWFUQmRjVGcwRUdlZFFCWGhkSC1aNFpOMkU5alF0RmVrckZybnBjT29CdTlncmVyS0xrVXJqSEpJSXBkbFR0dmIybzFNUW40MmZVbFdQcGZzRQ?oc=5",
+          "ai": "fallback"
+        },
         {
           "id": "bdfb830035f1b15a",
           "title_pl": "Kontrakty terminowe na Nasdaq rosną, gdy inwestorzy przygotowują się na minuty Fed po dwudniowym spadku",
