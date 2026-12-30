@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T16:25:50+01:00",
-  "updated_label": "Historia zaktualizowana: 30.12.2026 16:25 (czas PL)",
+  "updated_at": "2026-12-30T16:51:05+01:00",
+  "updated_label": "Historia zaktualizowana: 30.12.2026 16:51 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2026-12-30T15:01:41+00:00",
   "last_headline_attempt_at": "2026-12-30T15:01:41+00:00",
@@ -9,9 +9,9 @@
   "items": [
     {
       "id": "bb90eef6ca80781a",
-      "title_pl": "Akcje cyberbezpieczeństwa rosną po tym, jak Alphabet ujawnił naruszenie Google Gemini",
+      "title_pl": "Spółki cyberbezpieczeństwa rosną po ujawnieniu przez Alphabet naruszenia Google Gemini",
       "title_original": "Cybersecurity Stocks Rise After Alphabet Discloses Google Gemini Breach",
-      "summary_pl": "Wiadomość rynkowa (Yahoo Finance MSFT) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "summary_pl": "Incydent bezpieczeństwa w Alphabet przekłada się na wzrost akcji spółek z branży cyberbezpieczeństwa.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "WZROSTOWY",
@@ -20,7 +20,7 @@
       "datetime_pl": "30.12.2026 16:07",
       "source": "Yahoo Finance MSFT",
       "url": "https://finance.yahoo.com/technology/ai/articles/cybersecurity-stocks-rise-alphabet-discloses-150744207.html?.tsrc=rss",
-      "ai": "fallback"
+      "ai": "gemini"
     },
     {
       "id": "3fba13e6c764ff27",
@@ -83,6 +83,21 @@
       "ai": "fallback"
     },
     {
+      "id": "3cd983910982c45d",
+      "title_pl": "S&P 500 i Nasdaq rosną na otwarciu dzięki odbiciu spółek AI przed publikacją protokołu Fed",
+      "title_original": "SNAPSHOT S&P 500, Nasdaq open higher as AI stocks recover before Fed minutes",
+      "summary_pl": "Odbicie w sektorze sztucznej inteligencji wspiera Nasdaq 100 w oczekiwaniu na zapisy dyskusji Fed.",
+      "category": "RYNEK",
+      "impact": 3,
+      "direction": "WZROSTOWY",
+      "sentiment_pl": "KORZYSTNA",
+      "published_at": "2026-12-30T15:35+01:00",
+      "datetime_pl": "30.12.2026 15:35",
+      "source": "Google News Nasdaq / Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTWZ0LUpLNE11bGl0Qm1kLUktMUhORGNkUERseUJkdTJHc0ZmZERaOHQzMThScE9ZeFZRbXdEWnQtU0l0a2N1NnlkU0w4aENmX0ZVN0FsZjNIaDJNNFlYTzAwUDlZUTYtY1puSHdZWWVUOE9Ic19Qb0VGZnByVTl1WEhmNHEzUTNWRF9QWklkU3VwRVVLenVuaVJ2M0hlS09fVjI5SGZGQXIzLVNrYTlURQ?oc=5",
+      "ai": "gemini"
+    },
+    {
       "id": "dc4a418432be0924",
       "title_pl": "S&P i Nasdaq otwierają się wyżej w związku ze wzrostem cen akcji spółek z branży chipów i cyberbezpieczeństwa — śledź na żywo",
       "title_original": "S&P and Nasdaq open higher as chip and cybersecurity stocks rally — follow live",
@@ -100,9 +115,9 @@
     },
     {
       "id": "9015f357d0d4315b",
-      "title_pl": "Inflacja w USA pozostaje na wysokim poziomie",
+      "title_pl": "Inflacja w USA pozostajena wysokim poziomie: dlaczego Fed może utrzymać stopy dłużej",
       "title_original": "US Inflation Stays Hot: Why the Federal Reserve May Keep Interest Rates Higher for Longer",
-      "summary_pl": "Utrzymująca się presja cenowa zwiększa ryzyko dłużej utrzymywanych wyższych stóp procentowych.",
+      "summary_pl": "Utrzymująca się inflacja zwiększa ryzyko jastrzębiej polityki banku centralnego.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "WZROSTOWY",
@@ -325,9 +340,9 @@
     },
     {
       "id": "bd71e04023a2a2ae",
-      "title_pl": "Protokoły Fed ujawnią debatę o inflacji i zmianach gospodarczych",
+      "title_pl": "Protokół Fed szczegółowo przedstawi debatę o inflacji i zmianach gospodarczych",
       "title_original": "Fed minutes to detail debate over inflation, longer-term economic changes",
-      "summary_pl": "Kluczowe zapisy Fed mogą wpłynąć na oczekiwania dotyczące stóp procentowych i wycenę technologów.",
+      "summary_pl": "Zapowiedź dyskusji Fed o inflacji może wywołać zmienność i wpłynąć na wycenę indeksu.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -460,9 +475,9 @@
     },
     {
       "id": "61b4ce9ad02f825f",
-      "title_pl": "Rentowności obligacji rosną w obliczu oczekiwań na protokół Fed",
+      "title_pl": "Rentowności obligacji skarbowych rosną przed protokołem Fed, a traderzy analizują styczeń",
       "title_original": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
-      "summary_pl": "Wyższe rentowności długu mogą ograniczać apetyt na ryzykowne aktywa technologiczne.",
+      "summary_pl": "Wyższe rentowności obligacji wywierają presję na wyceny technologicznych spółek wzrostowych.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -2545,13 +2560,13 @@
       "date_pl": "środa, 30.12.2026",
       "headline_pl": "Akcje Lam Research spadają po decyzji ws. chipów z Chin; Akcje Micron tracą 4,5% w obliczu przeceny spółek pamięci",
       "headline_source": "fallback",
-      "items_sig": "76de2af7c6a9",
+      "items_sig": "b5a37ddb5225",
       "items": [
         {
           "id": "bb90eef6ca80781a",
-          "title_pl": "Akcje cyberbezpieczeństwa rosną po tym, jak Alphabet ujawnił naruszenie Google Gemini",
+          "title_pl": "Spółki cyberbezpieczeństwa rosną po ujawnieniu przez Alphabet naruszenia Google Gemini",
           "title_original": "Cybersecurity Stocks Rise After Alphabet Discloses Google Gemini Breach",
-          "summary_pl": "Wiadomość rynkowa (Yahoo Finance MSFT) dotycząca spółek lub nastrojów na giełdzie USA.",
+          "summary_pl": "Incydent bezpieczeństwa w Alphabet przekłada się na wzrost akcji spółek z branży cyberbezpieczeństwa.",
           "category": "RYNEK",
           "impact": 3,
           "direction": "WZROSTOWY",
@@ -2560,7 +2575,7 @@
           "datetime_pl": "30.12.2026 16:07",
           "source": "Yahoo Finance MSFT",
           "url": "https://finance.yahoo.com/technology/ai/articles/cybersecurity-stocks-rise-alphabet-discloses-150744207.html?.tsrc=rss",
-          "ai": "fallback"
+          "ai": "gemini"
         },
         {
           "id": "3fba13e6c764ff27",
@@ -2623,6 +2638,21 @@
           "ai": "fallback"
         },
         {
+          "id": "3cd983910982c45d",
+          "title_pl": "S&P 500 i Nasdaq rosną na otwarciu dzięki odbiciu spółek AI przed publikacją protokołu Fed",
+          "title_original": "SNAPSHOT S&P 500, Nasdaq open higher as AI stocks recover before Fed minutes",
+          "summary_pl": "Odbicie w sektorze sztucznej inteligencji wspiera Nasdaq 100 w oczekiwaniu na zapisy dyskusji Fed.",
+          "category": "RYNEK",
+          "impact": 3,
+          "direction": "WZROSTOWY",
+          "sentiment_pl": "KORZYSTNA",
+          "published_at": "2026-12-30T15:35+01:00",
+          "datetime_pl": "30.12.2026 15:35",
+          "source": "Google News Nasdaq / Reuters",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTWZ0LUpLNE11bGl0Qm1kLUktMUhORGNkUERseUJkdTJHc0ZmZERaOHQzMThScE9ZeFZRbXdEWnQtU0l0a2N1NnlkU0w4aENmX0ZVN0FsZjNIaDJNNFlYTzAwUDlZUTYtY1puSHdZWWVUOE9Ic19Qb0VGZnByVTl1WEhmNHEzUTNWRF9QWklkU3VwRVVLenVuaVJ2M0hlS09fVjI5SGZGQXIzLVNrYTlURQ?oc=5",
+          "ai": "gemini"
+        },
+        {
           "id": "dc4a418432be0924",
           "title_pl": "S&P i Nasdaq otwierają się wyżej w związku ze wzrostem cen akcji spółek z branży chipów i cyberbezpieczeństwa — śledź na żywo",
           "title_original": "S&P and Nasdaq open higher as chip and cybersecurity stocks rally — follow live",
@@ -2640,9 +2670,9 @@
         },
         {
           "id": "9015f357d0d4315b",
-          "title_pl": "Inflacja w USA pozostaje na wysokim poziomie",
+          "title_pl": "Inflacja w USA pozostajena wysokim poziomie: dlaczego Fed może utrzymać stopy dłużej",
           "title_original": "US Inflation Stays Hot: Why the Federal Reserve May Keep Interest Rates Higher for Longer",
-          "summary_pl": "Utrzymująca się presja cenowa zwiększa ryzyko dłużej utrzymywanych wyższych stóp procentowych.",
+          "summary_pl": "Utrzymująca się inflacja zwiększa ryzyko jastrzębiej polityki banku centralnego.",
           "category": "MAKRO",
           "impact": 3,
           "direction": "WZROSTOWY",
@@ -2865,9 +2895,9 @@
         },
         {
           "id": "bd71e04023a2a2ae",
-          "title_pl": "Protokoły Fed ujawnią debatę o inflacji i zmianach gospodarczych",
+          "title_pl": "Protokół Fed szczegółowo przedstawi debatę o inflacji i zmianach gospodarczych",
           "title_original": "Fed minutes to detail debate over inflation, longer-term economic changes",
-          "summary_pl": "Kluczowe zapisy Fed mogą wpłynąć na oczekiwania dotyczące stóp procentowych i wycenę technologów.",
+          "summary_pl": "Zapowiedź dyskusji Fed o inflacji może wywołać zmienność i wpłynąć na wycenę indeksu.",
           "category": "MAKRO",
           "impact": 3,
           "direction": "NEUTRALNY",
@@ -3000,9 +3030,9 @@
         },
         {
           "id": "61b4ce9ad02f825f",
-          "title_pl": "Rentowności obligacji rosną w obliczu oczekiwań na protokół Fed",
+          "title_pl": "Rentowności obligacji skarbowych rosną przed protokołem Fed, a traderzy analizują styczeń",
           "title_original": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
-          "summary_pl": "Wyższe rentowności długu mogą ograniczać apetyt na ryzykowne aktywa technologiczne.",
+          "summary_pl": "Wyższe rentowności obligacji wywierają presję na wyceny technologicznych spółek wzrostowych.",
           "category": "MAKRO",
           "impact": 3,
           "direction": "NEUTRALNY",
