@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T04:11:07+01:00",
-  "updated_label": "Historia zaktualizowana: 30.12.2026 04:11 (czas PL)",
+  "updated_at": "2026-12-30T04:16:43+01:00",
+  "updated_label": "Historia zaktualizowana: 30.12.2026 04:16 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-30T03:11:07+00:00",
+  "last_headline_ai_at": "2026-12-30T03:16:43+00:00",
   "items": [
     {
       "id": "94bc1ee388169a06",
@@ -39,7 +39,7 @@
       "id": "a17937c201cbb228",
       "title_pl": "Nasdaq liderem spadków na Wall Street przez przecenę spółek technologicznych",
       "title_original": "Nasdaq Leads Wall Street Losses As Tech Shares Slide",
-      "summary_pl": "Wyraźna wyprzedaż akcji technologicznych ciąży notowaniom kontraktów US100.",
+      "summary_pl": "Wyprzedaż akcji technologicznych mocno ciąży w dół całemu indeksowi Nasdaq 100.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -52,9 +52,9 @@
     },
     {
       "id": "7c1b294e949da4d8",
-      "title_pl": "Kontrakty terminowe w USA stabilne po niższym zamknięciu Wall Street",
+      "title_pl": "Kontrakty terminowe na amerykańskie akcje stabilne po spadkach",
       "title_original": "U.S. stock futures muted after Wall St ends lower; Fed mins awaited",
-      "summary_pl": "Inwestorzy wstrzymują się z decyzjami przed publikacją protokołów z posiedzenia Fed.",
+      "summary_pl": "Inwestorzy wstrzymują się z większymi ruchami przed publikacją protokołu z posiedzenia Fed.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -277,9 +277,9 @@
     },
     {
       "id": "5f7bee0a0b6a2211",
-      "title_pl": "Google i AMD zyskują kosztem Nvidii w obliczu presji politycznej na Huang",
+      "title_pl": "Google i AMD zyskują kosztem Nvidii w obliczu presji politycznej",
       "title_original": "Google, AMD Reportedly Gain Ground On Nvidia As Huang Faces Washington Fallout",
-      "summary_pl": "Wzmocnienie pozycji konkurencji zmienia układ sił w segmencie sztucznej inteligencji.",
+      "summary_pl": "Problemy regulacyjne Nvidii pomagają jej konkurentom w pozyskiwaniu klientów z sektora AI.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -1940,9 +1940,9 @@
     {
       "date": "2026-12-30",
       "date_pl": "środa, 30.12.2026",
-      "headline_pl": "Nasdaq liderem spadków na Wall Street z powodu przeceny spółek technologicznych",
+      "headline_pl": "Nasdaq liderem spadków na Wall Street w obliczu przeceny spółek technologicznych i napięć wokół polityki Rezerwy Federalnej",
       "headline_source": "gemini",
-      "items_sig": "f33987a69ca9",
+      "items_sig": "bf464a776da7",
       "items": [
         {
           "id": "94bc1ee388169a06",
@@ -1978,7 +1978,7 @@
           "id": "a17937c201cbb228",
           "title_pl": "Nasdaq liderem spadków na Wall Street przez przecenę spółek technologicznych",
           "title_original": "Nasdaq Leads Wall Street Losses As Tech Shares Slide",
-          "summary_pl": "Wyraźna wyprzedaż akcji technologicznych ciąży notowaniom kontraktów US100.",
+          "summary_pl": "Wyprzedaż akcji technologicznych mocno ciąży w dół całemu indeksowi Nasdaq 100.",
           "category": "RYNEK",
           "impact": 3,
           "direction": "SPADKOWY",
@@ -1991,9 +1991,9 @@
         },
         {
           "id": "7c1b294e949da4d8",
-          "title_pl": "Kontrakty terminowe w USA stabilne po niższym zamknięciu Wall Street",
+          "title_pl": "Kontrakty terminowe na amerykańskie akcje stabilne po spadkach",
           "title_original": "U.S. stock futures muted after Wall St ends lower; Fed mins awaited",
-          "summary_pl": "Inwestorzy wstrzymują się z decyzjami przed publikacją protokołów z posiedzenia Fed.",
+          "summary_pl": "Inwestorzy wstrzymują się z większymi ruchami przed publikacją protokołu z posiedzenia Fed.",
           "category": "MAKRO",
           "impact": 3,
           "direction": "SPADKOWY",
@@ -2024,9 +2024,9 @@
     {
       "date": "2026-12-29",
       "date_pl": "wtorek, 29.12.2026",
-      "headline_pl": "Nasdaq i S&P 500 spadają pod presją obaw o sztuczną inteligencję oraz restrykcji dotyczących chipów w Chinach",
+      "headline_pl": "Nasdaq i S&P 500 tracą przez obawy o sztuczną inteligencję, restrykcje dotyczące chipów dla Chin i wzrost rentowności obligacji",
       "headline_source": "gemini",
-      "items_sig": "f166caa7111d",
+      "items_sig": "61c5dccae2d3",
       "items": [
         {
           "id": "788c27a28f53d87f",
@@ -2225,9 +2225,9 @@
         },
         {
           "id": "5f7bee0a0b6a2211",
-          "title_pl": "Google i AMD zyskują kosztem Nvidii w obliczu presji politycznej na Huang",
+          "title_pl": "Google i AMD zyskują kosztem Nvidii w obliczu presji politycznej",
           "title_original": "Google, AMD Reportedly Gain Ground On Nvidia As Huang Faces Washington Fallout",
-          "summary_pl": "Wzmocnienie pozycji konkurencji zmienia układ sił w segmencie sztucznej inteligencji.",
+          "summary_pl": "Problemy regulacyjne Nvidii pomagają jej konkurentom w pozyskiwaniu klientów z sektora AI.",
           "category": "RYNEK",
           "impact": 3,
           "direction": "NEUTRALNY",
