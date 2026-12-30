@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-30T10:46:05+00:00",
+  "updated_at": "2026-12-30T10:51:05+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -361,7 +361,8 @@
     "86cf7b0ad07b0985": "2026-12-30T09:40:58+00:00",
     "39e51988b7a76885": "2026-12-30T09:46:10+00:00",
     "8ce0e994e56fa8b8": "2026-12-30T10:41:05+00:00",
-    "f5ed6ab653fa27a1": "2026-12-30T10:41:05+00:00"
+    "f5ed6ab653fa27a1": "2026-12-30T10:41:05+00:00",
+    "741e11d5a11328d6": "2026-12-30T10:51:05+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -698,7 +699,8 @@
     "Stock futures mixed as investors await Fed minutes (SPX)": "Kontrakty terminowe na akcje mieszane w miarę oczekiwania inwestorów na protokół Fed (SPX)",
     "Jensen Huang gifts 933,000 Nvidia shares to his foundation and a donor fund": "Jensen Huang przekazuje 933 000 akcji Nvidii swojej fundacji i funduszowi darczyńców",
     "Russia's January oil exports from western ports expected to decline by 10% from December - two Traders.": "Oczekuje się, że styczniowy eksport rosyjskiej ropy z zachodnich portów spadnie o 10% w porównaniu z grudniem – dwóch Traderów.",
-    "Stock Futures Steady as Investors Look to Fed Minutes": "Kontrakty terminowe na akcje stabilne, inwestorzy patrzą na protokoły Fed"
+    "Stock Futures Steady as Investors Look to Fed Minutes": "Kontrakty terminowe na akcje stabilne, inwestorzy patrzą na protokoły Fed",
+    "S&P 500 Death Cross Lands Under 7,430 Hours Before the Fed Minutes": "S&P 500 Death Cross znajduje się poniżej 7430 godzin przed protokołem Fed"
   },
   "notified_events": [
     {

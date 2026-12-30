@@ -1,10 +1,25 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T11:46:05+01:00",
-  "updated_label": "Historia zaktualizowana: 30.12.2026 11:46 (czas PL)",
+  "updated_at": "2026-12-30T11:51:05+01:00",
+  "updated_label": "Historia zaktualizowana: 30.12.2026 11:51 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-30T10:46:05+00:00",
+  "last_headline_ai_at": "2026-12-30T10:51:05+00:00",
   "items": [
+    {
+      "id": "741e11d5a11328d6",
+      "title_pl": "S&P 500 Death Cross znajduje się poniżej 7430 godzin przed protokołem Fed",
+      "title_original": "S&P 500 Death Cross Lands Under 7,430 Hours Before the Fed Minutes",
+      "summary_pl": "Informacja makroekonomiczna (Google News Nasdaq / NewsBreak: Local News & Alerts), która może wpłynąć na nastroje na Nasdaq 100.",
+      "category": "MAKRO",
+      "impact": 3,
+      "direction": "NEUTRALNY",
+      "sentiment_pl": "NEUTRALNA",
+      "published_at": "2026-12-30T10:49+01:00",
+      "datetime_pl": "30.12.2026 10:49",
+      "source": "Google News Nasdaq / NewsBreak: Local News & Alerts",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNYmR3NmdScVlodkE5UEptUVB5TzcxcWRRZ0JKbkdvRWd3bnZJUjdJcXpYbzYwUFpwRjhaMVFUM2lqMllJXzVlNVpLY1ZVbkg0T3BVTTgwTEF1ZmVCZllvNmxEU3FBR2xmVDlBakVfZk9nVWJtQ0xRUUxCd0liYTF4N0RfV21kRjhpMlRYOXl1NWtXU2FoR0dJcXJXRVBpemtaVnJRWGtpdWxKLXVfMDl4blBYU0NOMWdwVFR6RWpndjVkbUlYQlE?oc=5",
+      "ai": "fallback"
+    },
     {
       "id": "86cf7b0ad07b0985",
       "title_pl": "Eksport rosyjskiej ropy z portów zachodnich ma spadki",
@@ -97,9 +112,9 @@
     },
     {
       "id": "61b4ce9ad02f825f",
-      "title_pl": "Rentowności obligacji rosną przed publikacją protokołu Fed, a inwestorzy rozważają podwyżkę w styczniu",
+      "title_pl": "Rosnące rentowności obligacji w oczekiwaniu na protokół z posiedzenia Fed",
       "title_original": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
-      "summary_pl": "Wyższe rentowności obligacji i obawy przed jastrzębim stanowiskiem Fed wywierają presję na wyceny technologiczne.",
+      "summary_pl": "Wyższe stopy dyskontowe i rentowności obligacji negatywnie wpływają na wyceny technologicznych gigantów.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -2165,10 +2180,25 @@
     {
       "date": "2026-12-30",
       "date_pl": "środa, 30.12.2026",
-      "headline_pl": "Spadek akcji spółek technologicznych i chipów AI przed publikacją protokołu Fed",
+      "headline_pl": "Spadek akcji technologicznych i spółek AI przed publikacją protokołu z posiedzenia Fed oraz przy rosnących rentownościach obligacji",
       "headline_source": "gemini",
-      "items_sig": "7a5af6876f06",
+      "items_sig": "98173bd4596e",
       "items": [
+        {
+          "id": "741e11d5a11328d6",
+          "title_pl": "S&P 500 Death Cross znajduje się poniżej 7430 godzin przed protokołem Fed",
+          "title_original": "S&P 500 Death Cross Lands Under 7,430 Hours Before the Fed Minutes",
+          "summary_pl": "Informacja makroekonomiczna (Google News Nasdaq / NewsBreak: Local News & Alerts), która może wpłynąć na nastroje na Nasdaq 100.",
+          "category": "MAKRO",
+          "impact": 3,
+          "direction": "NEUTRALNY",
+          "sentiment_pl": "NEUTRALNA",
+          "published_at": "2026-12-30T10:49+01:00",
+          "datetime_pl": "30.12.2026 10:49",
+          "source": "Google News Nasdaq / NewsBreak: Local News & Alerts",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNYmR3NmdScVlodkE5UEptUVB5TzcxcWRRZ0JKbkdvRWd3bnZJUjdJcXpYbzYwUFpwRjhaMVFUM2lqMllJXzVlNVpLY1ZVbkg0T3BVTTgwTEF1ZmVCZllvNmxEU3FBR2xmVDlBakVfZk9nVWJtQ0xRUUxCd0liYTF4N0RfV21kRjhpMlRYOXl1NWtXU2FoR0dJcXJXRVBpemtaVnJRWGtpdWxKLXVfMDl4blBYU0NOMWdwVFR6RWpndjVkbUlYQlE?oc=5",
+          "ai": "fallback"
+        },
         {
           "id": "86cf7b0ad07b0985",
           "title_pl": "Eksport rosyjskiej ropy z portów zachodnich ma spadki",
@@ -2261,9 +2291,9 @@
         },
         {
           "id": "61b4ce9ad02f825f",
-          "title_pl": "Rentowności obligacji rosną przed publikacją protokołu Fed, a inwestorzy rozważają podwyżkę w styczniu",
+          "title_pl": "Rosnące rentowności obligacji w oczekiwaniu na protokół z posiedzenia Fed",
           "title_original": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
-          "summary_pl": "Wyższe rentowności obligacji i obawy przed jastrzębim stanowiskiem Fed wywierają presję na wyceny technologiczne.",
+          "summary_pl": "Wyższe stopy dyskontowe i rentowności obligacji negatywnie wpływają na wyceny technologicznych gigantów.",
           "category": "MAKRO",
           "impact": 3,
           "direction": "NEUTRALNY",
