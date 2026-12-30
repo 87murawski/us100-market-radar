@@ -559,6 +559,7 @@ def process(now: datetime, dry: bool, allow_summary: bool = True, commit_cb=None
 def refresh_calendar(now: datetime, dry: bool = False) -> dict:
     try:
         cal = cf.build_calendar(now)
+        cal = cf.retain_unavailable_calendar(cal, ur.load_json(CAL_PATH, {}) or {}, now)
         if cal.get("events"):
             if not dry:
                 ur.save_json(CAL_PATH, cal)

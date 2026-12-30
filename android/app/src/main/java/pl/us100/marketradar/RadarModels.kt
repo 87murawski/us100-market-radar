@@ -32,6 +32,7 @@ data class NewsItem(
     val url: String,
     val publishedAtMs: Long? = null,
     val titleOriginal: String? = null,
+    val serverVerified: Boolean = false,
 )
 
 data class RadarData(
@@ -68,6 +69,9 @@ data class RadarData(
     /** Skąd pochodzi żywa zmiana: true = policzona na telefonie w tym odświeżeniu. */
     val liveQqqFromPhone: Boolean = false,
     val liveQqqTimeSec: Long? = null,
+    val healthStatus: String = "",
+    val healthMessagePl: String = "",
+    val healthCheckedAt: String = "",
 ) {
     fun withPhoneLabel(label: String): RadarData = if (label.isBlank()) this else copy(phoneNewsLabel = label)
 
@@ -271,6 +275,7 @@ data class RadarData(
                             url = n.optString("url"),
                             publishedAtMs = MarketSchedule.parseIsoInstant(n.optString("published_at"))?.toEpochMilli(),
                             titleOriginal = n.optString("title_original").ifBlank { null },
+                            serverVerified = n.optBoolean("server_verified", false),
                         )
                     )
                 }
@@ -304,6 +309,9 @@ data class RadarData(
                 liveQqqChangePct = if (lqPct.isNaN()) 0.0 else lqPct,
                 liveQqq15mLabel = lq15,
                 liveQqqTimeSec = lqTs,
+                healthStatus = root.optJSONObject("health")?.optString("status", "") ?: "",
+                healthMessagePl = root.optJSONObject("health")?.optString("message_pl", "") ?: "",
+                healthCheckedAt = root.optJSONObject("health")?.optString("checked_at", "") ?: "",
             )
         }
     }

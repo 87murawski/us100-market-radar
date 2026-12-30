@@ -1264,3 +1264,14 @@ def fix_market_translation(original: str, polish: str) -> str:
     if (original or "").strip() == "CrowdStrike, Cyber Stocks Rally as Hacks Spread, Nvidia Slips: Stock Market Today":
         return "CrowdStrike i firmy z branży cyberbezpieczeństwa zyskują wraz z nasileniem ataków hakerskich, Nvidia traci: dzisiejsza giełda"
     return _fix_market_translation_1910(original, polish)
+
+
+_classify_before_promotional = classify
+
+
+def classify(title: str, desc: str = "") -> dict:
+    from news_consistency import is_promotional
+    if is_promotional(title):
+        return {"keep": False, "impact": 1, "direction": "NEUTRALNY", "topic": "",
+                "reason": "reklama produktu inwestycyjnego"}
+    return _classify_before_promotional(title, desc)

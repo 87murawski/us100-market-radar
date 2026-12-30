@@ -77,8 +77,10 @@ def session_window(bars: list, symbol: str) -> list:
         return []
     ref = _w(bars[-1]["t"])
     if symbol == "^NDX":
-        start = ref.replace(hour=15, minute=30, second=0, microsecond=0)
-        if ref < start:
+        from zoneinfo import ZoneInfo
+        ny = ref.astimezone(ZoneInfo("America/New_York"))
+        start = ny.replace(hour=9, minute=30, second=0, microsecond=0)
+        if ny < start:
             start -= timedelta(days=1)
     else:
         start = ref.replace(hour=0, minute=0, second=0, microsecond=0)
@@ -295,12 +297,29 @@ def build_facts(market: dict, trend: dict, news: list, now: datetime, *, price_b
             f["day_high"] = round(float(market["day_high"]), 2)
         if market.get("day_low"):
             f["day_low"] = round(float(market["day_low"]), 2)
-    # meta dnia z Yahoo może być dokładniejsza niż świece
-    for key, fn in (("day_high", max), ("day_low", min)):
-        if market.get(key) and f.get(key):
-            mv_ = float(market[key])
-            if abs(mv_ - f[key]) > 0.5 and psym == "NQ=F":
-                pass
+    # Indeks ^NDX: oficjalne ekstremum sesji i bieżąca cena z Yahoo bywają szersze niż zapisane świece.
+    if psym == "^NDX" and ext:
+        try:
+            for key, pick in (("day_high", max), ("day_low", min)):
+                values = [float(v) for v in (market.get(key), price) if v and float(v) > 0]
+                if not values:
+                    continue
+                v = pick(values)
+                old = float(f[key])
+                wider = v > old + 0.05 if key == "day_high" else v < old - 0.05
+                if wider and abs(v / old - 1) < 0.03:
+                    f[key] = round(v, 2)
+                    if abs(v - price) <= 0.05:
+                        when = market.get("last_trade_time") or now
+                        f[key + "_time"] = when.astimezone(WARSAW).strftime("%H:%M")
+                    elif abs(v - old) <= max(5.0, old * 0.0003):
+                        # Oficjalny tick zwykle pochodzi ze świecy, w której zapisano ekstremum.
+                        pass
+                    else:
+                        # Nie przypisuj oficjalnemu ekstremum godziny innego odczytu.
+                        f.pop(key + "_time", None)
+        except (TypeError, ValueError):
+            pass
 
     mv_bars = price_bars_1m or price_bars_15m or []
     mv_src = psym
@@ -335,10 +354,16 @@ def build_facts(market: dict, trend: dict, news: list, now: datetime, *, price_b
 
     if lb:
         highs, lows = swing_levels(lb)
+        def level_time(t):
+            d = _w(t)
+            if d.date() != now.astimezone(WARSAW).date():
+                return d.strftime("%d.%m %H:%M")
+            return d.strftime("%H:%M")
+
         for h, t in highs[-8:]:
-            add(h * scale, "lokalny szczyt 15m z " + _hhmm(t))
+            add(h * scale, "lokalny szczyt 15m z " + level_time(t))
         for l, t in lows[-8:]:
-            add(l * scale, "lokalny dołek 15m z " + _hhmm(t))
+            add(l * scale, "lokalny dołek 15m z " + level_time(t))
     add(f.get("day_high"), "szczyt dnia" + (" z " + f["day_high_time"] if f.get("day_high_time") else ""))
     add(f.get("day_low"), "dołek dnia" + (" z " + f["day_low_time"] if f.get("day_low_time") else ""))
     add(f.get("prev_close"), "poprzednie zamknięcie")
@@ -797,7 +822,7 @@ def fallback_concrete(f: dict) -> str:
     name = src.split(" (")[0]
     s1 = name + ": " + pl_number(f["price"], 1) + " (" + pl_pct(f["change_pct"]) + " dziś)"
     if " (" in src:
-        s1 += " (" + src.split(" (", 1)[1]
+        s1 += ", " + src.split(" (", 1)[1].rstrip(")")
     s1 += ", nie XTB"
     mv = []
     for m in (30, 60):

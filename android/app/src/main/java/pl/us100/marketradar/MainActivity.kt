@@ -356,7 +356,7 @@ fun RadarScreen() {
                     }
                     Spacer(Modifier.height(8.dp))
                     Text(
-                        text = "Cena kontraktu futures NQ=F (Yahoo Finance) – może różnić się od ceny US100 na XTB. To nie jest rekomendacja inwestycyjna.",
+                        text = "Ceny ^NDX, QQQ i NQ=F pochodzą z Yahoo Finance i nie są cenami US100 na XTB. To nie jest rekomendacja inwestycyjna.",
                         color = Color(0xFF6B7280),
                         fontSize = 11.sp
                     )
@@ -1020,6 +1020,23 @@ private fun AnalysisCard(data: RadarData?) {
             fontSize = 14.sp,
             lineHeight = 20.sp
         )
+        if (!data?.healthMessagePl.isNullOrBlank()) {
+            Spacer(Modifier.height(10.dp))
+            val checked = data?.healthCheckedAt ?: ""
+            val checkedTime = if (checked.length >= 16) " (" + checked.substring(11, 16) + ")" else ""
+            val healthy = data?.healthStatus == "ok"
+            Text(
+                text = (if (healthy) "Kontrola danych" + checkedTime + ": bez problemów."
+                        else "Kontrola danych" + checkedTime + ": " + (data?.healthMessagePl ?: "")),
+                color = when (data?.healthStatus) {
+                    "error" -> Red
+                    "warning" -> Amber
+                    else -> TextMuted
+                },
+                fontSize = 12.sp,
+                lineHeight = 17.sp
+            )
+        }
     }
 }
 

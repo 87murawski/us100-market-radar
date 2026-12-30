@@ -402,9 +402,32 @@ object NewsRelevance {
         val dropPremarket = phase == "post" || phase == "overnight" || phase == "closed_day"
         val premarketRx = Regex("pre-?market|premarket|pre-bell|before the bell|przedsesyjn|przed sesją", RegexOption.IGNORE_CASE)
         for (n in items) {
+            val promo = n.titleOriginal ?: n.titlePl
+            if (rx("\\bstructured\\s+(notes?|products?)\\b|\\bnotes?\\s+(offer\\w*|paying|pay|linked)\\b.{0,80}(return|yield|coupon|%)|\\bautocallable\\b").containsMatchIn(promo)) continue
+            val countdown = Regex("^Za \\d+ min \\((\\d{2}):(\\d{2})\\):").find(n.titlePl)
+            if (n.id.startsWith("cal_rem_") || countdown != null) {
+                val published = n.publishedAtMs
+                if (countdown != null && published != null) {
+                    val pub = java.time.Instant.ofEpochMilli(published).atZone(MarketSchedule.WARSAW)
+                    var event = pub.withHour(countdown.groupValues[1].toInt())
+                        .withMinute(countdown.groupValues[2].toInt()).withSecond(0).withNano(0)
+                    if (event.isBefore(pub.minusHours(12))) event = event.plusDays(1)
+                    val remaining = java.time.Duration.between(java.time.Instant.now(), event.toInstant()).seconds
+                    if (remaining <= 0) continue
+                    val minutes = maxOf(1L, (remaining + 59) / 60)
+                    out.add(n.copy(titlePl = n.titlePl.replaceFirst(Regex("^Za \\d+ min"), "Za " + minutes + " min")))
+                    continue
+                }
+            }
             if (dropPremarket && (premarketRx.containsMatchIn(n.titleOriginal ?: "") || premarketRx.containsMatchIn(n.titlePl))) continue
             val orig = n.titleOriginal?.takeIf { it.isNotBlank() }
             val c = classify(orig ?: n.titlePl)
+            if (n.serverVerified && !NewsTextTools.isPhoneItem(n)) {
+                // v1.15: serwer już sprawdził ocenę, kierunek i podsumowanie.
+                val title = NewsTextTools.fixMarketTranslation(orig, NewsTextTools.fixPolishStrike(orig, n.titlePl))
+                out.add(n.copy(titlePl = title, sentimentPl = sentimentLabel(n.sentimentPl, n.direction)))
+                continue
+            }
             if (!c.keep) {
                 // serwer mógł zapisać tylko polski tytuł; polskie porady też odrzucamy, ale nie odrzucamy polskiego newsa tylko dlatego, że reguły są angielskie
                 if (orig == null && !isPolishAdvice(n.titlePl) && n.impact >= MIN_SHOW_IMPACT && !NewsTextTools.isPhoneItem(n)) {

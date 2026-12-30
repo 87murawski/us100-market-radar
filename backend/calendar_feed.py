@@ -381,6 +381,37 @@ def from_bls_schedule() -> list:
     return out
 
 
+# ISM 2027, oficjalny kalendarz ISM. Oba raporty o 10:00 czasu Nowy Jork.
+ISM_2027 = {
+    "ISM przemysł": [5, 1, 1, 1, 3, 1, 1, 2, 1, 1, 1, 1],
+    "ISM usługi": [7, 3, 3, 5, 3, 3, 6, 4, 3, 5, 3, 3],
+}
+
+HOLIDAY_NAMES = {
+    (1, 1): "Nowy Rok",
+    (12, 25): "Boże Narodzenie",
+    (12, 24): "Boże Narodzenie (dzień wolny)",
+    (7, 4): "Święto Niepodległości USA",
+    (6, 19): "Juneteenth",
+}
+
+
+def official_fallbacks(now: datetime, days_ahead: int = 45) -> list:
+    out = []
+    for title, days in ISM_2027.items():
+        for mo, dd in enumerate(days, 1):
+            out.append(_event(title, _ny(date(2027, mo, dd), 10, 0), "wysoka",
+                              "ISM (harmonogram 2027)", key=title))
+    today = now.astimezone(NEW_YORK).date()
+    for offset in range(-3, days_ahead + 2):
+        d = today + timedelta(days=offset)
+        if d.isoformat() in US_MARKET_HOLIDAYS and d.weekday() < 5:
+            name = HOLIDAY_NAMES.get((d.month, d.day), "giełdy NYSE i Nasdaq zamknięte")
+            out.append(_event("Święto w USA: " + name, _ny(d, 8, 0), "święto",
+                              "NYSE/Nasdaq (kalendarz świąt)", key="holiday:" + d.isoformat()))
+    return out
+
+
 def build_calendar(now: datetime, days_ahead: int = 45, keep_past_days: int = 2) -> dict:
     status: list = []
     events = []
@@ -391,6 +422,11 @@ def build_calendar(now: datetime, days_ahead: int = 45, keep_past_days: int = 2)
     events += from_bls_schedule()
     events += weekly_claims(now, days_ahead)
     events += weekly_eia_crude(now, days_ahead)
+    holiday_days = {e["date"] for e in events if e.get("importance") == "święto"}
+    for e in official_fallbacks(now, days_ahead):
+        if e["importance"] == "święto" and e["date"] in holiday_days:
+            continue
+        events.append(e)
 
     lo = now - timedelta(days=keep_past_days)
     hi = now + timedelta(days=days_ahead)
@@ -437,3 +473,56 @@ def build_calendar(now: datetime, days_ahead: int = 45, keep_past_days: int = 2)
         "sources": status,
         "events": lst,
     }
+
+
+def retain_unavailable_calendar(fresh: dict, previous: dict, now: datetime) -> dict:
+    """Zachowuje wcześniej zapisane wydarzenia ze źródeł, które teraz nie odpowiadają."""
+    if not isinstance(fresh, dict) or not isinstance(previous, dict):
+        return fresh
+    sources = [str(s) for s in fresh.get("sources") or []]
+    failed = []
+    for s in sources:
+        low = s.lower()
+        bad = "niedostępny" in low or ": błąd" in low or ": blad" in low
+        if not bad:
+            continue
+        if s.startswith("ForexFactory"):
+            failed.append("Forex Factory")
+        elif s.startswith("BEA:"):
+            failed.append("BEA")
+        elif s.startswith("Census:"):
+            failed.append("Census Bureau")
+        elif s.startswith("Fed:"):
+            failed.append("Rezerwa Federalna")
+    if not failed:
+        return fresh
+    previous, _ = remove_false_fed_events(previous)
+    out = dict(fresh)
+    events = list(fresh.get("events") or [])
+    keys = {(e.get("title_pl"), e.get("time_utc")) for e in events if isinstance(e, dict)}
+    restored = 0
+    for e in previous.get("events") or []:
+        if not isinstance(e, dict) or e.get("id") in FALSE_FED_EVENT_IDS:
+            continue
+        source = str(e.get("source") or "")
+        if not any(source.startswith(f) for f in failed):
+            continue
+        try:
+            t = datetime.fromisoformat(e.get("time_utc") or e.get("time_pl"))
+        except (TypeError, ValueError):
+            continue
+        if t.tzinfo is None or not (now - timedelta(days=2) <= t <= now + timedelta(days=45)):
+            continue
+        key = (e.get("title_pl"), e.get("time_utc"))
+        if e.get("importance") == "święto" and any(
+                x.get("importance") == "święto" and x.get("date") == e.get("date") for x in events):
+            continue
+        if key not in keys:
+            events.append(dict(e))
+            keys.add(key)
+            restored += 1
+    events.sort(key=lambda e: str(e.get("time_utc") or ""))
+    out["events"] = events
+    if restored:
+        out["retained_from_previous"] = restored
+    return out

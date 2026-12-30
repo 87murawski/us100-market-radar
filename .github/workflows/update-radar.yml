@@ -89,3 +89,10 @@ jobs:
             done
             exit 1
           fi
+
+      - name: Powiadom o powtarzającej się awarii aktualizacji
+        if: ${{ failure() && github.event.inputs.dry_run != '1' }}
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          GH_TOKEN: ${{ github.token }}
+        run: python backend/watchdog.py failure

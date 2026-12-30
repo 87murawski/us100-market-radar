@@ -69,11 +69,14 @@ object MarketSchedule {
         val day = DAY_FMT.format(ny)
 
         if (day in CME_FULL_HOLIDAYS) return "Święto CME"
+        if (minutes >= 18 * 60 && DAY_FMT.format(ny.toLocalDate().plusDays(1)) in CME_FULL_HOLIDAYS) return "Święto CME"
         if (wd == DayOfWeek.SATURDAY) return "Weekend"
         if (wd == DayOfWeek.SUNDAY && minutes < 18 * 60) return "Weekend (otwarcie 18:00 ET)"
         if (wd == DayOfWeek.FRIDAY && minutes >= 17 * 60) return "Weekend"
         // wersja 1.12: po skróconej sesji rynek jest już zamknięty, więc 17:00-18:00 ET to nie zwykła przerwa
         if (minutes in (17 * 60) until (18 * 60)) {
+            val tomorrow = DAY_FMT.format(ny.toLocalDate().plusDays(1))
+            if (tomorrow in CME_FULL_HOLIDAYS) return "Święto CME"
             return if (day in CME_EARLY_CLOSE_1315 || day in CME_EARLY_CLOSE_1300) "Skrócona sesja CME" else "Przerwa dobowa CME"
         }
         if (day in CME_EARLY_CLOSE_1315 && minutes >= 13 * 60 + 15) return "Skrócona sesja CME"

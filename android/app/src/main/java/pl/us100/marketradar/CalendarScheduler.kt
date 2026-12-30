@@ -206,15 +206,29 @@ object CalendarScheduler {
     fun summaryBody(data: RadarData?): String {
         if (data == null) return "Otwórz aplikację, aby pobrać najnowsze dane."
         val sb = StringBuilder()
-        sb.append("Tendencja 15m (NQ=F, nie XTB): ").append(data.trendStatus)
+        val trendSource = when {
+            data.trendBasis.contains("^NDX") -> "^NDX"
+            data.trendBasis.contains("QQQ") -> "QQQ"
+            data.trendBasis.contains("NQ=F") -> "NQ=F"
+            else -> "źródło w analizie"
+        }
+        val priceSource = when {
+            data.priceLabel.contains("^NDX") -> "^NDX"
+            data.priceLabel.contains("NQ=F") -> "NQ=F"
+            else -> "US100"
+        }
+        sb.append("Tendencja 15m (").append(trendSource).append(", nie XTB): ").append(data.trendStatus)
         if (data.trendDetail.isNotBlank()) sb.append(" (").append(data.trendDetail).append(")")
-        sb.append("\nCena NQ=F: ").append(data.pricePl).append(" (").append(data.changePl).append(")")
+        sb.append("\nCena ").append(priceSource).append(" (nie XTB): ").append(data.pricePl).append(" (").append(data.changePl).append(")")
         val news = data.news.take(3)
         if (news.isNotEmpty()) {
             sb.append("\n\nNajważniejsze wiadomości:")
             for (n in news) {
                 sb.append("\n• ").append(n.titlePl).append(" [").append(n.sentimentPl.lowercase()).append("]")
             }
+        }
+        if (data.healthStatus == "error" || data.healthStatus == "warning") {
+            sb.append("\n\n").append(data.healthMessagePl)
         }
         if (data.analysisPl.isNotBlank()) sb.append("\n\n").append(data.analysisPl)
         return sb.toString()

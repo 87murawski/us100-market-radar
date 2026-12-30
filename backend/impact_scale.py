@@ -45,7 +45,10 @@ CHICAGO_ISM = re.compile(r"chicago pmi|\bism\b|pmi\b|consumer confidence|consume
 CPI_PCE = re.compile(r"\bcpi\b|\bpce\b|consumer price|inflation (rate|data|report)", re.I)
 PPI = re.compile(r"\bppi\b|producer price", re.I)
 NFP = re.compile(r"nonfarm|non-farm|\bnfp\b|payrolls", re.I)
-FED_MINUTES = re.compile(r"(fomc|fed|federal reserve)( meeting)? minutes|minutes (of|from) the (fomc|fed)", re.I)
+FED_MINUTES = re.compile(
+    r"(fomc|fed|federal reserve)(?:\s+(?:january|february|march|april|may|june|july|august|september|october|november|december|"
+    r"meeting|policy|latest|its|releases?|released|publishes|published)){0,3}\s+minutes|"
+    r"minutes (of|from) the (fomc|fed)", re.I)
 FED_DECISION = re.compile(r"(fed|fomc|federal reserve|powell)\b.{0,60}(cuts?|raises?|hikes?|holds?|leaves?)\b.{0,30}rates?|"
                           r"rate (cut|hike|decision)|fomc (statement|decision)|emergency (rate )?cut|basis points", re.I)
 FED_PRESSER = re.compile(r"(powell|fed chair|warsh)\b.{0,40}(press conference|speaks|remarks)", re.I)
@@ -102,6 +105,11 @@ def base_score(n: dict) -> tuple[int, str]:
             s, why = base_score({"title_original": str(n.get("title_pl") or "")})
             return max(2, min(s, 4)) if s >= 3 else 2, "przypomnienie makro"
         return int(n.get("impact") or 3), "alert rynkowy"
+
+    if not n.get("synthetic"):
+        from news_consistency import is_promotional
+        if is_promotional(title):
+            return 1, "reklama produktu inwestycyjnego"
 
     if ma:
         label = str(ma.get("label_pl") or "") + " " + t

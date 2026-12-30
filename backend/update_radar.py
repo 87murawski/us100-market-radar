@@ -22,6 +22,7 @@ from __future__ import annotations
 
 import base64
 import hashlib
+import copy
 import html
 import json
 import math
@@ -42,6 +43,7 @@ import news_filter
 import analysis_concrete
 import impact_scale
 import macro_release
+import news_consistency
 
 ROOT = Path(__file__).resolve().parent.parent
 DOCS = ROOT / "docs"
@@ -157,6 +159,7 @@ CME_FULL_HOLIDAYS = {
 CME_EARLY_CLOSE = {  # wcześniejsze zamknięcie ok. 13:15 ET
     "2026-11-27", "2026-12-24",
     "2027-11-26",
+    "2028-07-03", "2028-11-24",
 }
 # Święta federalne: CME kończy handel o 13:00 ET i wznawia o 18:00 ET (zgodnie z Androidem).
 CME_EARLY_CLOSE_1300 = {
@@ -184,6 +187,9 @@ def cme_daily_break(now: datetime) -> bool:
     if day in CME_EARLY_CLOSE and minutes >= 13 * 60 + 15:
         return False
     if day in CME_EARLY_CLOSE_1300:
+        return False
+    # Przed świętem (np. 31.12.2026) kontrakty nie wracają do handlu po godzinnej przerwie.
+    if not schedule_open(ny.replace(hour=18, minute=0, second=0, microsecond=0)):
         return False
     return True
 
@@ -231,6 +237,9 @@ def schedule_open(now: datetime) -> bool:
     minutes = ny.hour * 60 + ny.minute
     day = ny.strftime("%Y-%m-%d")
     if day in CME_FULL_HOLIDAYS:
+        return False
+    # Wieczorna sesja należy do następnego dnia handlowego (np. 31.12 przed Nowym Rokiem).
+    if minutes >= 18 * 60 and (ny + timedelta(days=1)).strftime("%Y-%m-%d") in CME_FULL_HOLIDAYS:
         return False
     if wd == 5:
         return False
@@ -339,6 +348,59 @@ def recover_stale_nq_meta(meta: dict, m15, now: datetime) -> dict:
 
 
 def fetch_market() -> dict:
+    try:
+        return _fetch_market_primary()
+    except Exception as primary_error:  # noqa
+        log("yfinance NQ=F niedostępne, używam zapasowego API wykresów:", primary_error)
+        try:
+            return _fetch_market_chart_fallback()
+        except Exception as fallback_error:  # noqa
+            log("Zapasowe API wykresów NQ=F niedostępne:", fallback_error)
+            raise primary_error
+
+
+def _fetch_market_chart_fallback() -> dict:
+    chart = fetch_chart("NQ=F", "15m", "5d")
+    frame = chart.get("frame")
+    if frame is None or len(frame) < 60 or not chart.get("price"):
+        raise RuntimeError("Brak zapasowych danych 15m NQ=F")
+    now = now_utc()
+    quote = dict(chart)
+    # chartPreviousClose z zakresu 5d dotyczy początku całego zakresu.
+    quote["prev_close"] = None
+    try:
+        intraday = fetch_chart("NQ=F", "1m", "1d")
+        quote["prev_close"] = intraday.get("prev_close")
+        if intraday.get("price") and intraday.get("time", 0) >= chart.get("time", 0):
+            for k in ("price", "time", "day_high", "day_low"):
+                quote[k] = intraday.get(k)
+    except Exception as e:  # noqa
+        log("Zapasowe API NQ=F 1m niedostępne:", e)
+    price = float(quote["price"])
+    last = datetime.fromtimestamp(int(quote.get("time") or chart["last_bar_time"]), tz=timezone.utc)
+    prev = _positive(quote.get("prev_close"))
+    ref = NQ_CHANGE_REF
+    if not prev:
+        prev = nq_cash_close_ref(frame, now)
+        ref = NDX_CHANGE_REF
+    if not prev:
+        raise RuntimeError("Brak poziomu odniesienia dla zapasowej ceny NQ=F")
+    return {
+        "m15": frame,
+        "price": price,
+        "prev_close": float(prev),
+        "change_pct": (price - float(prev)) / float(prev) * 100.0,
+        "change_reference": ref,
+        "last_trade_time": last,
+        "market_open": bool(schedule_open(now)),
+        "data_stale": futures_price_stale(now, last),
+        "day_high": quote.get("day_high"),
+        "day_low": quote.get("day_low"),
+        "fallback_fetch": True,
+    }
+
+
+def _fetch_market_primary() -> dict:
     import yfinance as yf
 
     t = yf.Ticker("NQ=F")
@@ -764,44 +826,73 @@ NDX_FRESH_SEC = 3 * 60
 
 
 def fetch_chart(symbol: str, interval: str, range_: str) -> dict:
-    raw = None
     last_err = None
     sym = urllib.parse.quote(symbol, safe="")
+    res = None
     for host in ("query1", "query2"):
         try:
             raw = http_get(f"https://{host}.finance.yahoo.com/v8/finance/chart/{sym}?interval={interval}&range={range_}&includePrePost=true")
+            candidate = json.loads(raw)["chart"]["result"][0]
+            if not isinstance(candidate, dict):
+                raise ValueError("niepoprawna odpowiedź Yahoo")
+            meta = candidate.get("meta") or {}
+            got = meta.get("symbol")
+            if got and str(got).upper() != symbol.upper():
+                raise ValueError(f"Yahoo zwróciło inny instrument: {got} zamiast {symbol}")
+            q = candidate["indicators"]["quote"][0]
+            if not isinstance(q, dict) or not isinstance(q.get("close"), list):
+                raise ValueError("brak notowań w odpowiedzi Yahoo")
+            res = candidate
             break
         except Exception as e:  # noqa
             last_err = e
-    if raw is None:
+    if res is None:
         raise RuntimeError(f"Brak danych {symbol} {interval}: {last_err}")
-    res = json.loads(raw)["chart"]["result"][0]
     ts = res.get("timestamp") or []
     q = res["indicators"]["quote"][0]
-    bars = []
-    rows = []
+    by_time = {}
+    now_ts = now_utc().timestamp()
+
+    def val(key, i):
+        arr = q.get(key) or []
+        return _positive(arr[i]) if i < len(arr) else None
+
     for i, t in enumerate(ts):
-        c = q["close"][i]
+        c = val("close", i)
         if c is None:
             continue
-        o = q["open"][i] if q["open"][i] is not None else c
-        h = q["high"][i] if q["high"][i] is not None else c
-        l = q["low"][i] if q["low"][i] is not None else c
-        bars.append({"t": int(t), "o": float(o), "h": max(float(h), float(c)), "l": min(float(l), float(c)), "c": float(c)})
-        rows.append((datetime.fromtimestamp(int(t), tz=timezone.utc), float(o), max(float(h), float(c)), min(float(l), float(c)), float(c)))
+        try:
+            ti = int(t)
+        except (TypeError, ValueError, OverflowError):
+            continue
+        if ti <= 0 or ti > now_ts + 300:
+            continue
+        o = val("open", i) or c
+        h = val("high", i) or c
+        l = val("low", i) or c
+        by_time[ti] = {"t": ti, "o": o, "h": max(h, c), "l": min(l, c), "c": c}
+    bars = [by_time[k] for k in sorted(by_time)]
+    rows = [(datetime.fromtimestamp(b["t"], tz=timezone.utc), b["o"], b["h"], b["l"], b["c"]) for b in bars]
     meta = res.get("meta") or {}
-    price = meta.get("regularMarketPrice")
-    tsec = meta.get("regularMarketTime")
+    price = _positive(meta.get("regularMarketPrice"))
+    stamp = _positive(meta.get("regularMarketTime"))
+    tsec = int(stamp) if stamp and stamp <= now_ts + 300 else None
     if price is None and bars:
         price = bars[-1]["c"]
+        tsec = bars[-1]["t"]
     if not tsec and bars:
         tsec = bars[-1]["t"]
-    prev = meta.get("previousClose") or meta.get("chartPreviousClose")
+    prev = _positive(meta.get("previousClose")) or _positive(meta.get("chartPreviousClose"))
     change = None
     if price and prev:
         change = (float(price) - float(prev)) / float(prev) * 100.0
     if meta.get("regularMarketChangePercent") is not None and interval == "1d":
-        change = float(meta["regularMarketChangePercent"])
+        try:
+            v = float(meta["regularMarketChangePercent"])
+            if math.isfinite(v):
+                change = v
+        except (TypeError, ValueError):
+            pass
     frame = None
     if rows:
         import pandas as pd
@@ -814,26 +905,28 @@ def fetch_chart(symbol: str, interval: str, range_: str) -> dict:
         "time": int(tsec) if tsec else 0,
         "prev_close": float(prev) if prev else None,
         "change_pct": change,
-        "day_high": meta.get("regularMarketDayHigh"),
-        "day_low": meta.get("regularMarketDayLow"),
+        "day_high": _positive(meta.get("regularMarketDayHigh")),
+        "day_low": _positive(meta.get("regularMarketDayLow")),
         # wersja 1.11: ostatnia świeca (także pre-market / after-hours); regularMarketTime QQQ stoi na zamknięciu sesji
         "last_bar_time": int(bars[-1]["t"]) if bars else 0,
         "last_bar_price": float(bars[-1]["c"]) if bars else None,
-        "fullday_price": float(meta["fulldayPrice"]) if meta.get("fulldayPrice") else None,
+        "fullday_price": _positive(meta.get("fulldayPrice")),
     }
 
 
 def chart_age_sec(chart: dict | None, now: datetime) -> float:
     if not chart or not chart.get("time"):
         return 1e9
-    return max(0.0, now.timestamp() - float(chart["time"]))
+    age = now.timestamp() - float(chart["time"])
+    return 1e9 if age < -300 else max(0.0, age)
 
 
 def bar_age_sec(chart: dict | None, now: datetime) -> float:
     """Wiek ostatniej świecy (działa też w pre-markecie i po sesji, gdy regularMarketTime stoi)."""
     if not chart or not chart.get("last_bar_time"):
         return 1e9
-    return max(0.0, now.timestamp() - float(chart["last_bar_time"]))
+    age = now.timestamp() - float(chart["last_bar_time"])
+    return 1e9 if age < -300 else max(0.0, age)
 
 
 US_CASH_HOLIDAYS = {
@@ -841,8 +934,10 @@ US_CASH_HOLIDAYS = {
     "2026-09-07", "2026-11-26", "2026-12-25",
     "2027-01-01", "2027-01-18", "2027-02-15", "2027-03-26", "2027-05-31", "2027-06-18", "2027-07-05",
     "2027-09-06", "2027-11-25", "2027-12-24",
+    "2028-01-17", "2028-02-21", "2028-04-14", "2028-05-29", "2028-06-19", "2028-07-04",
+    "2028-09-04", "2028-11-23", "2028-12-25",
 }
-US_CASH_EARLY_CLOSE = {"2026-11-27", "2026-12-24", "2027-11-26"}  # zamknięcie 13:00 ET
+US_CASH_EARLY_CLOSE = {"2026-11-27", "2026-12-24", "2027-11-26", "2028-07-03", "2028-11-24"}  # zamknięcie 13:00 ET
 
 
 def us_session_phase(now: datetime) -> str:
@@ -1723,6 +1818,8 @@ def gemini_generate(prompt: str, api_key: str):
                     pass
                 last_err = f"{model}: HTTP {e.code} {body}"
                 log("Gemini błąd:", last_err)
+                if e.code in (401, 403) or (e.code == 400 and ("API_KEY_INVALID" in body or "API key not valid" in body)):
+                    return None, last_err
                 if e.code == 429:
                     # Nie ponawiaj natychmiast modelu, który przekroczył limit.
                     _GEMINI_LIMITS[model] = now_utc().isoformat(timespec="seconds")
@@ -1944,6 +2041,7 @@ def align_analysis_source(analysis: dict, trend: dict, market: dict, news: list)
 TARGET_1635_ID = "92523ab9abe548bf"
 _PUSH_CONTEXT: dict | None = None
 _PUSH_SENT_PROCESS: list = []
+_NTFY_FAILED: set = set()
 
 
 def is_target_1635(n: dict) -> bool:
@@ -2114,6 +2212,14 @@ def apply_news_quality(items: list, now: datetime, state: dict | None = None, ev
     for n in items or []:
         if isinstance(n, dict) and n.get("synthetic") and str(n.get("id") or "").startswith("cal_rem_"):
             impact_scale.apply([n], now)
+    for n in items or []:
+        if isinstance(n, dict) and not n.get("synthetic"):
+            news_consistency.reconcile(n)
+            if news_consistency.is_promotional(str(n.get("title_original") or "")):
+                n["impact"] = n["wplyw"] = 1
+                n["wplyw_pl"] = impact_scale.LABELS[1]
+                n["wplyw_powod"] = "reklama produktu inwestycyjnego"
+                n["no_push"] = True
 
 
 def _push_dt(v):
@@ -2283,6 +2389,21 @@ def push_block_reason(item: dict, now: datetime | None = None, remote: bool = Fa
 
     sudden = bool(item.get("synthetic") and str(item.get("id") or "").startswith("sudden_"))
     nid = item.get("id")
+    # Only an item whose actual delivery failed may be retried. Freshness and delivered-notification
+    # checks still apply; a different headline about the same event remains blocked.
+    retry = {}
+    for doc in (seen_doc, {"push_retry": (radar_doc.get("meta") or {}).get("push_retry") if isinstance(radar_doc, dict) else {}}):
+        if isinstance(doc, dict) and isinstance(doc.get("push_retry"), dict):
+            retry.update(doc["push_retry"])
+    retry_at = _push_dt(retry.get(nid)) if nid else None
+    if not sudden and retry_at is not None and timedelta(0) <= now - retry_at <= timedelta(minutes=15):
+        states = [dict(st, seen={k: v for k, v in (st.get("seen") or {}).items() if k != nid},
+                       seen_news=[o for o in (st.get("seen_news") or [])
+                                  if not (isinstance(o, dict) and o.get("id") == nid)])
+                  if isinstance(st, dict) else st for st in states]
+        sent_process_ids = {id(p) for p in _PUSH_SENT_PROCESS}
+        previous = [p for p in previous
+                    if not (isinstance(p, dict) and p.get("id") == nid and id(p) not in sent_process_ids)]
     if sudden:
         for st in states:
             if not isinstance(st, dict):
@@ -2362,11 +2483,15 @@ def send_ntfy(topic: str, item: dict) -> bool:
         req = urllib.request.Request(url, data=body.encode("utf-8"), headers=headers, method="POST")
         with urllib.request.urlopen(req, timeout=20) as resp:
             ok = 200 <= resp.status < 300
+            if not ok and item.get("id"):
+                _NTFY_FAILED.add(item["id"])
             if ok:
                 _PUSH_SENT_PROCESS.append(_push_compact(item))
             return ok
     except Exception as e:  # noqa
-        log("ntfy błąd:", e)
+        log("ntfy błąd:", type(e).__name__)
+        if item.get("id"):
+            _NTFY_FAILED.add(item["id"])
         return False
 
 
@@ -2618,7 +2743,7 @@ def detect_sudden_move(
         "title_original": f"Sudden move {symbol} {chg:+.2f}% in {win_min}m",
         "published_at": wnow.isoformat(timespec="minutes"),
         "time_pl": wnow.strftime("%H:%M"),
-        "title_pl": f"NAGŁY RUCH: US100 ({symbol}) {verb} o {pl_pct(chg)} w {win_min} min",
+        "title_pl": f"NAGŁY RUCH: US100 ({symbol}) {verb} o {pl_pct(abs(chg)).lstrip('+')} w {win_min} min",
         "summary_pl": cause_pl,
         "category": "NAGŁY RUCH",
         "impact": 5 if abs(chg) >= 0.80 else 4,
@@ -2724,6 +2849,11 @@ def apply_realtime_sources(market: dict, now: datetime) -> dict:
         if qqq_live is not None and qqq_live.get("change_pct") is not None:
             market["change_pct"] = float(qqq_live["change_pct"])
             market["change_reference"] = NDX_CHANGE_REF
+            # Zmiana pochodzi z QQQ: równoważny poziom odniesienia w skali NQ=F.
+            factor = 1.0 + float(qqq_live["change_pct"]) / 100.0
+            if factor > 0 and market.get("price"):
+                market["prev_close"] = float(market["price"]) / factor
+            market["change_from"] = "QQQ"
         else:
             cash_ref = nq_cash_close_ref(market.get("m15"), now)
             if cash_ref and cash_ref > 0:
@@ -3002,6 +3132,30 @@ def apply_nyt_backfill(items: list, now: datetime, with_published: bool = False)
     return out
 
 
+def preserve_first_news_times(raw: list, previous: list, now: datetime) -> None:
+    known = {}
+    for p in previous or []:
+        if not isinstance(p, dict) or p.get("synthetic"):
+            continue
+        t = _push_dt(p.get("release_published_at")) or _push_dt(p.get("published_at"))
+        if t is None:
+            continue
+        for key in filter(None, (p.get("id"), norm_title(p.get("title_original") or ""))):
+            if key not in known or t < known[key]:
+                known[key] = t
+    for it in raw or []:
+        t = it.get("published")
+        if not isinstance(t, datetime) or it.get("published_missing"):
+            continue
+        candidates = [known[k] for k in (it.get("id"), norm_title(it.get("title") or "")) if k and k in known]
+        if not candidates:
+            continue
+        old = min(candidates)
+        if t.tzinfo is not None and old < t - timedelta(minutes=1) and (now - old) <= timedelta(hours=72):
+            it["published"] = old
+            it["age_h"] = max(0.0, (now - old).total_seconds() / 3600.0)
+
+
 def restore_first_release_headlines(news: list, raw: list, previous: list, calendar: dict | None,
                                     now: datetime) -> list:
     """Zachowuje pierwszą wiarygodną depeszę każdej niedawnej ważnej publikacji makro."""
@@ -3134,16 +3288,30 @@ def main() -> int:
             trend["basis"] = "Trend: NQ=F (opóźnienie ok. 10 min) · 15m" if market.get("market_open") else "Trend: NQ=F (ostatnie notowanie) · 15m"
         try:
             mv = None
+            mv_symbol = live_info.get("source") or "NQ=F"
             if live_info.get("move_bars"):
                 mv = compute_move_now(live_info["move_bars"])
+                if mv_symbol == "^NDX":
+                    q = live_info.get("qqq") or {}
+                    mv_symbol = "QQQ" if q and live_info["move_bars"] is q.get("bars") else "^NDX"
             if mv is None:
                 mv = compute_move_now(fetch_chart("NQ=F", "1m", "1d")["bars"])
+                mv_symbol = "NQ=F"
             if mv:
+                mv = dict(mv)
+                mv["source"] = mv_symbol
+                mv["basis"] = f"1m · ostatnie 25 min · {mv_symbol}"
                 trend["move_now"] = mv
         except Exception as e:  # noqa
             log("Strzałka 1m niedostępna:", e)
         if "move_now" not in trend and isinstance((prev.get("trend") or {}).get("move_now"), dict):
-            trend["move_now"] = prev["trend"]["move_now"]
+            old_mv = prev["trend"]["move_now"]
+            try:
+                mv_age = now.timestamp() - float(old_mv.get("bar_ts") or 0)
+            except (TypeError, ValueError):
+                mv_age = 1e9
+            if not schedule_open(now) or mv_age <= 30 * 60:
+                trend["move_now"] = old_mv
     except Exception as e:  # noqa
         log("Dane rynkowe niedostępne:", e)
         market_ok = False
@@ -3154,20 +3322,32 @@ def main() -> int:
             "change_pct": float(pm.get("change_pct") or 0.0),
             "prev_close": float(pm.get("prev_close") or 0.0),
             "market_open": schedule_open(now),
-            "data_stale": schedule_open(now),
+            "data_stale": True,
             "last_trade_time": datetime.fromtimestamp(int(pm["last_trade_ts"]), tz=timezone.utc) if pm.get("last_trade_ts") else now,
             "day_high": pm.get("day_high"),
             "day_low": pm.get("day_low"),
         }
         if pm.get("change_reference"):
             market["change_reference"] = pm["change_reference"]
+        old_symbol = pm.get("symbol") or "NQ=F"
+        market["symbol"] = old_symbol
+        market["label"] = f"US100 ({old_symbol} · ostatnie dostępne notowanie · nie XTB)"
+        market["note"] = (f"Nie udało się pobrać nowych notowań. Wyświetlana jest ostatnia zapisana cena {old_symbol} "
+                          "z Yahoo Finance – może różnić się od ceny US100 na XTB.")
         live_info = {}
-        trend = pt or {"status": "KONSOLIDACJA", "basis": "15m · EMA20/50 + RSI", "detail": "brak danych"}
+        trend = dict(pt) if pt else {"status": "KONSOLIDACJA", "basis": "15m · EMA20/50 + RSI", "detail": "brak danych"}
+        if pt:
+            trend["edge_strong"] = False
+            trend["confirmed"] = False
         if pm.get("last_trade_pl"):
             market["last_trade_pl_prev"] = pm.get("last_trade_pl")
 
     # --- newsy ---
     raw_news, feed_status = fetch_news()
+    # Odświeżenie tego samego artykułu przez wydawcę nie czyni go nową wiadomością.
+    preserve_first_news_times(raw_news, list(prev.get("news") or []) +
+                              list((initial_history or {}).get("items") or [] if isinstance(initial_history, dict) else []),
+                              now)
     log("Kanały RSS:", "; ".join(feed_status))
     log(f"Unikalne newsy z ostatnich 72h: {len(raw_news)}")
 
@@ -3476,6 +3656,8 @@ def main() -> int:
     # Konkretna analiza: liczby liczone w kodzie, osobne zapytanie do Gemini tylko dla analizy,
     # walidacja odpowiedzi i konkretna analiza zapasowa.
     prev_analysis = prev.get("analysis") if isinstance(prev.get("analysis"), dict) else {}
+    import health_check
+    prev_analysis = health_check.strip_warning(prev_analysis)
     prev_analysis = macro_release.without_release_sentence(prev_analysis)
     facts = None
     try:
@@ -3504,6 +3686,7 @@ def main() -> int:
         try:
             import calendar_feed as _cf
             fresh_cal = _cf.build_calendar(now)
+            fresh_cal = _cf.retain_unavailable_calendar(fresh_cal, cal, now)
             if fresh_cal.get("events"):
                 save_json(DOCS / "calendar.json", fresh_cal)
                 cal = fresh_cal
@@ -3779,6 +3962,16 @@ def main() -> int:
     for n in eligible:
         if n["id"] not in push_ids:
             notified.setdefault(n["id"], stamp)
+    _ntfy_failures = 0
+    _ntfy_retry = set()
+    _pending_retry = {}
+    _old_retry = dict(seen_doc.get("push_retry") or {})
+    _old_retry.update((prev.get("meta") or {}).get("push_retry") or {})
+    for _rid, _rat in _old_retry.items():
+        _rt = _push_dt(_rat)
+        if _rt and timedelta(0) <= now - _rt <= timedelta(minutes=15) and _rid not in notified:
+            _pending_retry[_rid] = _rat
+    _NTFY_FAILED.clear()
     for n in news_out:
         nid = n["id"]
         seen.setdefault(nid, stamp)
@@ -3789,6 +3982,12 @@ def main() -> int:
                     notified[nid] = stamp
                     notified_events.append(dict(_push_compact(n), title=_news_title_for_match(n), at=stamp))
                     pushed.append(n["title_pl"])
+                elif nid in _NTFY_FAILED:
+                    # Chwilowa awaria ntfy: ponów w następnym przebiegu, dopóki wiadomość jest świeża.
+                    _ntfy_failures += 1
+                    seen.pop(nid, None)
+                    _ntfy_retry.add(nid)
+                    _pending_retry.setdefault(nid, stamp)
             else:
                 notified[nid] = stamp
                 notified_events.append(dict(_push_compact(n), title=_news_title_for_match(n), at=stamp))
@@ -3806,6 +4005,7 @@ def main() -> int:
             notified.setdefault(n["id"], stamp)
         log("Pierwsze uruchomienie: oznaczono bieżące newsy jako znane (bez push).")
 
+    _pending_retry = {k: v for k, v in _pending_retry.items() if k not in notified}
     cutoff = now - timedelta(days=SEEN_KEEP_DAYS)
 
     def fresh_map(m):
@@ -3896,6 +4096,37 @@ def main() -> int:
     news_out = sort_news_newest([n for n in _final_news if not title_needs_translation(n)])
     radar["meta"]["news_count"] = len(news_out)
     radar["news"] = [{k: v for k, v in n.items() if not k.startswith("_")} for n in news_out]
+    if market.get("change_from"):
+        radar["market"]["change_from"] = market["change_from"]
+    radar["meta"]["push_retry"] = dict(_pending_retry)
+    _before_check = copy.deepcopy(radar)
+    try:
+        import health_check
+        _saved_cal = load_json(DOCS / "calendar.json", {}) or {}
+        radar, _checked_cal = health_check.run(
+            sys.modules[__name__], radar, prev, _final_now, facts=facts, calendar=_saved_cal or None,
+            live_info=live_info, network=(os.environ.get("GITHUB_ACTIONS") == "true" and not dry),
+            dry=dry, ntfy_failures=_ntfy_failures)
+        if _checked_cal is not None and _checked_cal != _saved_cal:
+            save_json(DOCS / "calendar.json", _checked_cal)
+        analysis = radar.get("analysis") or analysis
+        log("Kontrola automatyczna:", radar["health"]["status"],
+            "; ".join(i["message"] for i in radar["health"]["issues"]),
+            "| poprawki:", "; ".join(radar["health"]["auto_fixes"]))
+    except Exception as e:  # noqa
+        log("Kontrola automatyczna: błąd:", repr(e))
+        radar = _before_check
+        radar["health"] = {
+            "status": "warning",
+            "checked_at": _final_now.astimezone(WARSAW).isoformat(timespec="seconds"),
+            "message_pl": "Automatyczna kontrola danych zakończyła się błędem.",
+            "issues": [{"code": "health_check", "severity": "warning",
+                        "message": "Automatyczna kontrola danych zakończyła się błędem."}],
+            "auto_fixes": [],
+            "alerts": ((prev.get("health") or {}).get("alerts") or {}),
+            "periodic": ((prev.get("health") or {}).get("periodic") or {}),
+        }
+        radar["updated_label"] = str(radar.get("updated_label") or "") + " · kontrola danych niedostępna"
     save_json(RADAR_PATH, radar)
     try:
         update_history(radar, prev, now)
@@ -3932,7 +4163,7 @@ def main() -> int:
                 known_news[old["id"]] = _push_compact(old)
         save_json(SEEN_PATH, {"initialized": True, "updated_at": stamp, "seen": seen, "notified": notified, "translations": tr,
                               "notified_events": ev_keep[-300:], "sudden_move_alerts": sm_keep[-50:],
-                              "seen_news": list(known_news.values())[-600:]})
+                              "seen_news": list(known_news.values())[-600:], "push_retry": dict(_pending_retry)})
     write_index(radar)
 
     # Kalendarz odświeżony wcześniej (przed analizą i przypomnieniami)
