@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-30T18:55:50+00:00",
+  "updated_at": "2026-12-30T19:01:41+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -413,7 +413,12 @@
     "8995b7c2fdeb1d80": "2026-12-30T18:16:09+00:00",
     "34ca29a12f3803d2": "2026-12-30T18:30:11+00:00",
     "864be976fc43d956": "2026-12-30T18:33:38+00:00",
-    "cal_rem_e2072f8c7582": "2026-12-30T18:46:02+00:00"
+    "cal_rem_e2072f8c7582": "2026-12-30T18:46:02+00:00",
+    "b92ae5c695795a98": "2026-12-30T19:01:41+00:00",
+    "7d8ee7c64e79b84c": "2026-12-30T19:01:41+00:00",
+    "a322db9b6064a159": "2026-12-30T19:01:41+00:00",
+    "24cc84b260aaad8a": "2026-12-30T19:01:41+00:00",
+    "3bd4d0b4ad3df8e7": "2026-12-30T19:01:41+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -808,7 +813,12 @@
     "Wall Street falls, putting Santa rally under threat; eyes on upcoming Fed minutes": "Upadek Wall Street, co zagraża wiecowi Świętego Mikołaja; z uwagą przyglądać się nadchodzącym protokołom Fed",
     "Paul Krugman Says Markets See Trump as an 'Impotent Clown' Over His Federal Reserve Attacks": "Paul Krugman mówi, że rynki postrzegają Trumpa jako „bezsilnego klauna” w związku z jego atakami na Rezerwę Federalną",
     "Stock Market Today, December 30, 2026: Wall Street Slips Ahead of Fed Minutes as Santa Rally Fades": "Giełda dzisiaj, 30 grudnia 2026 r.: spadki na Wall Street przed protokołem Fed w miarę wygasania rajdu Świętego Mikołaja",
-    "Hackers unsuccessfully tried to compromise Anthropic at the same time as Google's breach - Source $GOOGL $ANT": "Hakerzy bezskutecznie próbowali złamać zabezpieczenia Anthropic w tym samym czasie, gdy włamano się do Google – źródło $GOOGL $ANT"
+    "Hackers unsuccessfully tried to compromise Anthropic at the same time as Google's breach - Source $GOOGL $ANT": "Hakerzy bezskutecznie próbowali złamać zabezpieczenia Anthropic w tym samym czasie, gdy włamano się do Google – źródło $GOOGL $ANT",
+    "Fed Minutes: A number of participants noted cybersecurity incidents could exacerbate downside risks": "Protokoły Fed: Wielu uczestników zauważyło, że incydenty związane z cyberbezpieczeństwem mogą zaostrzyć ryzyko pogorszenia sytuacji",
+    "Fed Minutes: A few participants noted that a policy stance sufficiently restrictive to achieve the 2% inflation goal may be associated with softening labor market conditions": "Protokoły Fed: Kilku uczestników zauważyło, że stanowisko polityczne wystarczająco restrykcyjne, aby osiągnąć cel inflacyjny na poziomie 2%, może wiązać się z łagodzeniem warunków na rynku pracy",
+    "Fed minutes: Participants also noted downside risks from a reassessment of tech-sector prospects, financial market volatility, and geopolitical developments": "Protokoły Fed: Uczestnicy zauważyli również ryzyko pogorszenia sytuacji wynikające z ponownej oceny perspektyw sektora technologicznego, zmienności rynków finansowych i rozwoju sytuacji geopolitycznej",
+    "Fed Minutes: participants noted 'considerable uncertainty' about the extent to which lower energy prices, moderation in AI investment could help reduce inflation": "Protokół Fed: uczestnicy zauważyli „znaczną niepewność” co do zakresu, w jakim niższe ceny energii i umiarkowane inwestycje w sztuczną inteligencję mogą pomóc w obniżeniu inflacji",
+    "Fed Minutes: A couple of participants judged that rate hikes greater than 25 basis points might become appropriate if inflation failed to show convincing progress to 2%": "Protokół Fed: Kilku uczestników oceniło, że podwyżki stóp procentowych większe niż 25 punktów bazowych mogą okazać się właściwe, jeśli inflacja nie wykazała przekonującego postępu do 2%"
   },
   "notified_events": [
     {
@@ -1967,6 +1977,46 @@
       "title_pl": "Za 14 min (20:00): Protokół z posiedzenia Fed (FOMC)",
       "url": "",
       "published_at": "2026-12-30T19:46+01:00",
+      "impact": 3
+    },
+    {
+      "id": "b92ae5c695795a98",
+      "title_original": "Fed Minutes: A number of participants noted cybersecurity incidents could exacerbate downside risks",
+      "title_pl": "Protokoły Fed: Wielu uczestników zauważyło, że incydenty związane z cyberbezpieczeństwem mogą zaostrzyć ryzyko pogorszenia sytuacji",
+      "url": "https://www.financialjuice.com/News/9912014/Fed-Minutes-A-number-of-participants-noted-cybersecurity-incidents-could-exacerbate-downside-risks.aspx?xy=rss",
+      "published_at": "2026-12-30T20:01+01:00",
+      "impact": 3
+    },
+    {
+      "id": "7d8ee7c64e79b84c",
+      "title_original": "Fed Minutes: A few participants noted that a policy stance sufficiently restrictive to achieve the 2% inflation goal may be associated with softening labor market conditions",
+      "title_pl": "Protokoły Fed: Kilku uczestników zauważyło, że stanowisko polityczne wystarczająco restrykcyjne, aby osiągnąć cel inflacyjny na poziomie 2%, może wiązać się z łagodzeniem warunków na rynku pracy",
+      "url": "https://www.financialjuice.com/News/9912013/Fed-Minutes-A-few-participants-noted-that-a-policy-stance-sufficiently-restrictive-to-achieve-the-2-inflation-goal-may-be-associated-with-softening-labor-market-conditions.aspx?xy=rss",
+      "published_at": "2026-12-30T20:01+01:00",
+      "impact": 3
+    },
+    {
+      "id": "a322db9b6064a159",
+      "title_original": "Fed minutes: Participants also noted downside risks from a reassessment of tech-sector prospects, financial market volatility, and geopolitical developments",
+      "title_pl": "Protokoły Fed: Uczestnicy zauważyli również ryzyko pogorszenia sytuacji wynikające z ponownej oceny perspektyw sektora technologicznego, zmienności rynków finansowych i rozwoju sytuacji geopolitycznej",
+      "url": "https://www.financialjuice.com/News/9912012/Fed-minutes-Participants-also-noted-downside-risks-from-a-reassessment-of-tech-sector-prospects-financial-market-volatility-and-geopolitical-developments.aspx?xy=rss",
+      "published_at": "2026-12-30T20:01+01:00",
+      "impact": 3
+    },
+    {
+      "id": "24cc84b260aaad8a",
+      "title_original": "Fed Minutes: participants noted 'considerable uncertainty' about the extent to which lower energy prices, moderation in AI investment could help reduce inflation",
+      "title_pl": "Protokół Fed: uczestnicy zauważyli „znaczną niepewność” co do zakresu, w jakim niższe ceny energii i umiarkowane inwestycje w sztuczną inteligencję mogą pomóc w obniżeniu inflacji",
+      "url": "https://www.financialjuice.com/News/9912011/Fed-Minutes-participants-noted-considerable-uncertainty-about-the-extent-to-which-lower-energy-prices-moderation-in-AI-investment-could-help-reduce-inflation.aspx?xy=rss",
+      "published_at": "2026-12-30T20:01+01:00",
+      "impact": 3
+    },
+    {
+      "id": "3bd4d0b4ad3df8e7",
+      "title_original": "Fed Minutes: A couple of participants judged that rate hikes greater than 25 basis points might become appropriate if inflation failed to show convincing progress to 2%",
+      "title_pl": "Protokół Fed: Kilku uczestników oceniło, że podwyżki stóp procentowych większe niż 25 punktów bazowych mogą okazać się właściwe, jeśli inflacja nie wykazała przekonującego postępu do 2%",
+      "url": "https://www.financialjuice.com/News/9912009/Fed-Minutes-A-couple-of-participants-judged-that-rate-hikes-greater-than-25-basis-points-might-become-appropriate-if-inflation-failed-to-show-convincing-progress-to-2.aspx?xy=rss",
+      "published_at": "2026-12-30T20:00+01:00",
       "impact": 3
     }
   ]

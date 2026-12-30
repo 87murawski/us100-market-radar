@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T19:55:50+01:00",
-  "updated_label": "Kalendarz zaktualizowany: 30.12.2026 19:55 (czas PL)",
+  "updated_at": "2026-12-30T20:01:41+01:00",
+  "updated_label": "Kalendarz zaktualizowany: 30.12.2026 20:01 (czas PL)",
   "timezone": "Europe/Warsaw",
   "note": "Godziny w czasie polskim. Przypomnienie ok. 15 minut przed wydarzeniami o wysokiej ważności.",
   "sources": [
@@ -67,6 +67,34 @@
       "forecast": "",
       "previous": "",
       "source": "Forex Factory"
+    },
+    {
+      "id": "2ea8ed57b5ba",
+      "title_pl": "Decyzja Fed w sprawie stóp procentowych",
+      "time_utc": "2026-12-30T19:00+00:00",
+      "time_pl": "2026-12-30T20:00+01:00",
+      "date": "2026-12-30",
+      "hour_pl": "20:00",
+      "date_pl": "środa, 30.12.2026",
+      "importance": "wysoka",
+      "reminder": true,
+      "forecast": "",
+      "previous": "",
+      "source": "Rezerwa Federalna"
+    },
+    {
+      "id": "51fd1ab41ed5",
+      "title_pl": "Konferencja prasowa Fed",
+      "time_utc": "2026-12-30T19:30+00:00",
+      "time_pl": "2026-12-30T20:30+01:00",
+      "date": "2026-12-30",
+      "hour_pl": "20:30",
+      "date_pl": "środa, 30.12.2026",
+      "importance": "średnia",
+      "reminder": false,
+      "forecast": "",
+      "previous": "",
+      "source": "Rezerwa Federalna"
     },
     {
       "id": "ccaf9187ee04",
@@ -249,6 +277,20 @@
       "forecast": "",
       "previous": "",
       "source": "Census Bureau"
+    },
+    {
+      "id": "be6f5bc759f1",
+      "title_pl": "Protokół z posiedzenia Fed (FOMC)",
+      "time_utc": "2027-01-20T19:00+00:00",
+      "time_pl": "2027-01-20T20:00+01:00",
+      "date": "2027-01-20",
+      "hour_pl": "20:00",
+      "date_pl": "środa, 20.01.2027",
+      "importance": "wysoka",
+      "reminder": true,
+      "forecast": "",
+      "previous": "",
+      "source": "Rezerwa Federalna (3 tygodnie po posiedzeniu)"
     },
     {
       "id": "68c1bfe1dfd2",
