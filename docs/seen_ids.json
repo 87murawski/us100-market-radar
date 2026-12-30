@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-30T13:01:39+00:00",
+  "updated_at": "2026-12-30T13:05:54+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -379,7 +379,8 @@
     "7f6e4a8973c34f84": "2026-12-30T12:51:07+00:00",
     "723aef637781aea1": "2026-12-30T12:51:07+00:00",
     "d4e57972bb19b0a6": "2026-12-30T13:01:39+00:00",
-    "a130270b2a06b360": "2026-12-30T13:01:39+00:00"
+    "a130270b2a06b360": "2026-12-30T13:01:39+00:00",
+    "9d9f5e8035e5fb05": "2026-12-30T13:05:54+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -737,7 +738,8 @@
     "Wall Street Sees 81% Upside for Micron Despite 17% Slide": "Wall Street widzi 81% wzrost dla Microna pomimo 17% spadku",
     "Trump's Cuba strikes raise stakes for Rubio in 2028": "Ataki Trumpa na Kubie podnoszą stawkę Rubio w 2028 r",
     "Singapore shares fall; STI down 0.6% as uncertainty follows US strike on Cuba": "Spadają akcje Singapuru; STI spadło o 0,6% w związku z niepewnością po ataku USA na Kubę",
-    "Canada futures flat ahead of Fed minutes; tests TSX’s 12% annual rally": "Kanadyjskie kontrakty terminowe bez zmian przed protokołami Fed; testuje roczny wzrost TSX o 12%."
+    "Canada futures flat ahead of Fed minutes; tests TSX’s 12% annual rally": "Kanadyjskie kontrakty terminowe bez zmian przed protokołami Fed; testuje roczny wzrost TSX o 12%.",
+    "The Federal Reserve's meeting minutes are set to be released tonight, as the yield on the 10-year U.S. Treasury note approaches the 5.1% threshold, with the probability of a rate hike in January nearing 90%.": "Protokoły z posiedzeń Rezerwy Federalnej zostaną opublikowane dziś wieczorem, ponieważ rentowność 10-letnich amerykańskich obligacji skarbowych zbliża się do progu 5,1%, a prawdopodobieństwo podwyżki stóp w styczniu zbliża się do 90%."
   },
   "notified_events": [
     {

@@ -1,12 +1,27 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T14:01:39+01:00",
-  "updated_label": "Historia zaktualizowana: 30.12.2026 14:01 (czas PL)",
+  "updated_at": "2026-12-30T14:05:54+01:00",
+  "updated_label": "Historia zaktualizowana: 30.12.2026 14:05 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2026-12-30T13:01:39+00:00",
   "last_headline_attempt_at": "2026-12-30T13:01:39+00:00",
   "last_history_translation_at": null,
   "items": [
+    {
+      "id": "9d9f5e8035e5fb05",
+      "title_pl": "Protokoły z posiedzeń Rezerwy Federalnej zostaną opublikowane dziś wieczorem, ponieważ rentowność 10-letnich amerykańskich obligacji skarbowych zbliża się do progu 5,1%, a prawdopodobieństwo podwyżki",
+      "title_original": "The Federal Reserve's meeting minutes are set to be released tonight, as the yield on the 10-year U.S. Treasury note approaches the 5.1% threshold, with the probability of a rate hike in January nearing 90%.",
+      "summary_pl": "Informacja makroekonomiczna (Google News Fed / 富途牛牛), która może wpłynąć na nastroje na Nasdaq 100.",
+      "category": "MAKRO",
+      "impact": 3,
+      "direction": "NEUTRALNY",
+      "sentiment_pl": "NEUTRALNA",
+      "published_at": "2026-12-30T14:04+01:00",
+      "datetime_pl": "30.12.2026 14:04",
+      "source": "Google News Fed / 富途牛牛",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNXZRRjR3LWZaVzRvT2xuS0VYampELXVkWTVGUnRGWFd1RzhzUHlZeFlHOEttaklVck1yV0V6UUhFM0NMMEdDbUtJT3RQYzlqSG9XR3RoT1NFemNZQW1DZnBMbEk5WlZwOEZyR1JxeXBoblRGV2Jyd1RzVVc4cjE0YkpuWFk1UzZjMUgxTGVNb1BINkc3clNZWllR?oc=5",
+      "ai": "fallback"
+    },
     {
       "id": "a130270b2a06b360",
       "title_pl": "Kanadyjskie kontrakty terminowe bez zmian przed protokołami Fed; testuje roczny wzrost TSX o 12%.",
@@ -2362,10 +2377,25 @@
     {
       "date": "2026-12-30",
       "date_pl": "środa, 30.12.2026",
-      "headline_pl": "Spadki spółek technologicznych i chipów AI przed publikacją protokołu z posiedzenia Fed",
-      "headline_source": "gemini",
-      "items_sig": "0aeac0b07029",
+      "headline_pl": "Akcje Lam Research spadają po decyzji ws. chipów z Chin; Micron traci 4,5% w obliczu spadków spółek pamięci",
+      "headline_source": "fallback",
+      "items_sig": "05a179c51970",
       "items": [
+        {
+          "id": "9d9f5e8035e5fb05",
+          "title_pl": "Protokoły z posiedzeń Rezerwy Federalnej zostaną opublikowane dziś wieczorem, ponieważ rentowność 10-letnich amerykańskich obligacji skarbowych zbliża się do progu 5,1%, a prawdopodobieństwo podwyżki",
+          "title_original": "The Federal Reserve's meeting minutes are set to be released tonight, as the yield on the 10-year U.S. Treasury note approaches the 5.1% threshold, with the probability of a rate hike in January nearing 90%.",
+          "summary_pl": "Informacja makroekonomiczna (Google News Fed / 富途牛牛), która może wpłynąć na nastroje na Nasdaq 100.",
+          "category": "MAKRO",
+          "impact": 3,
+          "direction": "NEUTRALNY",
+          "sentiment_pl": "NEUTRALNA",
+          "published_at": "2026-12-30T14:04+01:00",
+          "datetime_pl": "30.12.2026 14:04",
+          "source": "Google News Fed / 富途牛牛",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNXZRRjR3LWZaVzRvT2xuS0VYampELXVkWTVGUnRGWFd1RzhzUHlZeFlHOEttaklVck1yV0V6UUhFM0NMMEdDbUtJT3RQYzlqSG9XR3RoT1NFemNZQW1DZnBMbEk5WlZwOEZyR1JxeXBoblRGV2Jyd1RzVVc4cjE0YkpuWFk1UzZjMUgxTGVNb1BINkc3clNZWllR?oc=5",
+          "ai": "fallback"
+        },
         {
           "id": "a130270b2a06b360",
           "title_pl": "Kanadyjskie kontrakty terminowe bez zmian przed protokołami Fed; testuje roczny wzrost TSX o 12%.",
