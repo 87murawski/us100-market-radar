@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T06:19:37+01:00",
-  "updated_label": "Historia zaktualizowana: 30.12.2026 06:19 (czas PL)",
+  "updated_at": "2026-12-30T06:31:19+01:00",
+  "updated_label": "Historia zaktualizowana: 30.12.2026 06:31 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-30T05:16:09+00:00",
+  "last_headline_ai_at": "2026-12-30T05:31:19+00:00",
   "items": [
     {
       "id": "5419898f5ad03712",
@@ -2000,8 +2000,8 @@
     {
       "date": "2026-12-30",
       "date_pl": "środa, 30.12.2026",
-      "headline_pl": "Trump zachwala potencjalny 15% wzrost na giełdzie po atakach USA na Kubę; Sędzia uznaje, że posty Trumpa na Truth Social naruszają Konstytucję",
-      "headline_source": "fallback",
+      "headline_pl": "Nasdaq liderem spadków na Wall Street w obliczu przeceny akcji technologicznych i oczekiwania na minuty Fed",
+      "headline_source": "gemini",
       "items_sig": "7516f6da23f3",
       "items": [
         {
@@ -2129,8 +2129,8 @@
     {
       "date": "2026-12-29",
       "date_pl": "wtorek, 29.12.2026",
-      "headline_pl": "Bank Of Montreal (BMO): Obligacje oferują do 62% zwrotu, jeśli S&P 500 wzrośnie do 2032 r",
-      "headline_source": "fallback",
+      "headline_pl": "S&P 500 i Nasdaq spadają z powodu obaw o sztuczną inteligencję, wojny handlowej oraz rosnących rentowności obligacji",
+      "headline_source": "gemini",
       "items_sig": "7066de3c43b6",
       "items": [
         {
