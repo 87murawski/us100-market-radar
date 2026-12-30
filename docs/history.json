@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T01:16:02+01:00",
-  "updated_label": "Historia zaktualizowana: 30.12.2026 01:16 (czas PL)",
+  "updated_at": "2026-12-30T01:21:08+01:00",
+  "updated_label": "Historia zaktualizowana: 30.12.2026 01:21 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-30T00:16:02+00:00",
+  "last_headline_ai_at": "2026-12-30T00:21:08+00:00",
   "items": [
     {
       "id": "7c1b294e949da4d8",
@@ -52,9 +52,9 @@
     },
     {
       "id": "8b10862547c22686",
-      "title_pl": "Trzy główne indeksy Wall Street spadają drugi dzień z rzędu, a incydent z Google obciąża nastroje",
+      "title_pl": "Główne indeksy na Wall Street spadają drugi dzień z rzędu z powodu ataku na Google",
       "title_original": "Wall Street's Three Major Indexes Fall for a Second Straight Day as Google Hack Weighs on Sentiment",
-      "summary_pl": "Kombinacja problemów cybernetycznych giganta technologicznego i spadków uderza w nastroje na US100.",
+      "summary_pl": "Doniesienia o incydencie cybernetycznym obniżają nastroje wokół spółek Big Tech.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -232,9 +232,9 @@
     },
     {
       "id": "5f7bee0a0b6a2211",
-      "title_pl": "Google i AMD zyskują kosztem Nvidias w obliczu presji politycznej na Jensena Huanga",
+      "title_pl": "Google i AMD zyskują kosztem Nvidiae w obliczu presji politycznej",
       "title_original": "Google, AMD Reportedly Gain Ground On Nvidia As Huang Faces Washington Fallout",
-      "summary_pl": "Wzrost konkurencji w sektorze AI i kłopoty polityczne lidera rynku mogą przetasować udziały w branży.",
+      "summary_pl": "Wzrost zainteresowania alternatywami dla chipów Nvidiae może zmienić układ sił w sektorze AI.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -1919,9 +1919,9 @@
     {
       "date": "2026-12-29",
       "date_pl": "wtorek, 29.12.2026",
-      "headline_pl": "Nasdaq i S&P 500 spadają z powodu obaw o sztuczną inteligencję i restrykcji wobec chipów",
+      "headline_pl": "Nasdaq i S&P 500 spadają pod wpływem obaw o sztuczną inteligencję, restrykcji dotyczących chipów oraz rosnących rentowności",
       "headline_source": "gemini",
-      "items_sig": "d789aca07172",
+      "items_sig": "621a516a5068",
       "items": [
         {
           "id": "788c27a28f53d87f",
@@ -1940,9 +1940,9 @@
         },
         {
           "id": "8b10862547c22686",
-          "title_pl": "Trzy główne indeksy Wall Street spadają drugi dzień z rzędu, a incydent z Google obciąża nastroje",
+          "title_pl": "Główne indeksy na Wall Street spadają drugi dzień z rzędu z powodu ataku na Google",
           "title_original": "Wall Street's Three Major Indexes Fall for a Second Straight Day as Google Hack Weighs on Sentiment",
-          "summary_pl": "Kombinacja problemów cybernetycznych giganta technologicznego i spadków uderza w nastroje na US100.",
+          "summary_pl": "Doniesienia o incydencie cybernetycznym obniżają nastroje wokół spółek Big Tech.",
           "category": "RYNEK",
           "impact": 3,
           "direction": "SPADKOWY",
@@ -2120,9 +2120,9 @@
         },
         {
           "id": "5f7bee0a0b6a2211",
-          "title_pl": "Google i AMD zyskują kosztem Nvidias w obliczu presji politycznej na Jensena Huanga",
+          "title_pl": "Google i AMD zyskują kosztem Nvidiae w obliczu presji politycznej",
           "title_original": "Google, AMD Reportedly Gain Ground On Nvidia As Huang Faces Washington Fallout",
-          "summary_pl": "Wzrost konkurencji w sektorze AI i kłopoty polityczne lidera rynku mogą przetasować udziały w branży.",
+          "summary_pl": "Wzrost zainteresowania alternatywami dla chipów Nvidiae może zmienić układ sił w sektorze AI.",
           "category": "RYNEK",
           "impact": 3,
           "direction": "NEUTRALNY",
