@@ -1,16 +1,16 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T23:25:55+01:00",
-  "updated_time_pl": "23:25",
-  "updated_label": "Aktualizacja: 23:25 (czas PL)",
+  "updated_at": "2026-12-30T23:31:47+01:00",
+  "updated_time_pl": "23:31",
+  "updated_label": "Aktualizacja: 23:31 (czas PL)",
   "market": {
     "symbol": "NQ=F",
     "label": "US100 (NQ=F · ostatnie notowanie · nie XTB)",
     "price": 27801.5,
     "price_pl": "27 801,5",
-    "prev_close": 28003.69,
-    "change_pct": -0.722,
-    "change_pl": "-0,72% · zmiana QQQ vs zamknięcie QQQ",
+    "prev_close": 28011.87,
+    "change_pct": -0.751,
+    "change_pl": "-0,75% · zmiana QQQ vs zamknięcie QQQ",
     "market_open": false,
     "data_stale": false,
     "status": "PRZERWA",
@@ -22,24 +22,24 @@
     "note": "Ostatnie notowanie kontraktu futures NQ=F z CNBC; kontrakty CME są teraz nieczynne. Cena może różnić się od XTB. Tendencja i strzałka 'teraz' są liczone na żywo z QQQ. Podana zmiana procentowa dotyczy QQQ względem jego poprzedniego zamknięcia (674,72), a nie NQ=F.",
     "live_qqq": {
       "symbol": "QQQ",
-      "price": 669.85,
+      "price": 669.65,
       "prev_close": 674.72,
-      "change_pct": -0.722,
-      "time_pl": "23:24",
-      "time_ts": 1798669476,
-      "label": "QQQ na żywo: -0,72% (23:24) · nie XTB",
-      "change_15m_pct": 0.032,
-      "change_15m_label": "15 min: +0,03%"
+      "change_pct": -0.751,
+      "time_pl": "23:31",
+      "time_ts": 1798669897,
+      "label": "QQQ na żywo: -0,75% (23:31) · nie XTB",
+      "change_15m_pct": 0.003,
+      "change_15m_label": "15 min: +0,00%"
     },
     "change_reference": "zmiana QQQ vs zamknięcie QQQ",
-    "delay_minutes": 25,
+    "delay_minutes": 31,
     "price_provider": "CNBC",
     "day_range_source": "NQ=F",
     "day_range_provider": "CNBC",
     "change_from": "QQQ",
     "change_basis": {
       "symbol": "QQQ",
-      "price": 669.85,
+      "price": 669.65,
       "reference": 674.72
     },
     "futures_feed": {
@@ -54,31 +54,31 @@
     }
   },
   "trend": {
-    "status": "BRAK PRZEWAGI",
-    "basis": "Trend na żywo: QQQ 23:24",
-    "detail": "EMA20 < EMA50 · RSI 48 · QQQ -0,72% (po sesji)",
-    "ema5": 669.74,
+    "status": "SPADKOWY",
+    "basis": "Trend na żywo: QQQ 23:31",
+    "detail": "EMA20 < EMA50 · RSI 46 · QQQ -0,75% (po sesji)",
+    "ema5": 669.7,
     "ema20": 669.68,
-    "ema50": 671.6,
-    "rsi14": 47.6,
-    "atr14": 1.07,
-    "ema_gap_atr": -1.781,
+    "ema50": 671.52,
+    "rsi14": 46.1,
+    "atr14": 1.02,
+    "ema_gap_atr": -1.813,
     "ema20_slope_1h": 0.08,
-    "close_15m": 669.85,
-    "strength": 50,
-    "confirmed": false,
+    "close_15m": 669.65,
+    "strength": 1,
+    "confirmed": true,
     "edge_strong": false,
     "interval": "15m",
     "source": "QQQ",
-    "source_time_pl": "23:24",
-    "source_change_pct": -0.722,
+    "source_time_pl": "23:31",
+    "source_change_pct": -0.751,
     "move_now": {
-      "status": "WZROSTOWY",
+      "status": "KONSOLIDACJA",
       "label": "teraz",
       "basis": "1m · ostatnie 25 min · QQQ",
-      "bar_ts": 1798669476,
+      "bar_ts": 1798669897,
       "range_high": 670.48,
-      "range_low": 669.42,
+      "range_low": 669.57,
       "source": "QQQ"
     }
   },
@@ -515,16 +515,16 @@
     }
   ],
   "analysis": {
-    "text_pl": "(23:25) NQ=F: 27 801,5 (-0,72% wg QQQ), CNBC, ostatnie notowanie, nie XTB; ostatnio +17 pkt w 30 min, +16 pkt w 60 min; zakres dnia 27 631,0 (20:30) do 28 196,0 (13:45) według NQ=F. Najbliższe poziomy w skali NQ=F: wsparcie 27 794,4 (EMA20), opór 27 827,6 (lokalny szczyt 15m z 23:00 / lokalny dołek 15m z 17:45). Tendencja 15m: brak wyraźnej przewagi żadnej ze stron (RSI 48). Ostatnia ważna wiadomość (21:12): „Rentowności krótkoterminowych obligacji skarbowych spadają, gdy inwestorzy analizują protokół z posiedzenia Fed”; dalej liczy się utrzymanie 27 794,4 lub wybicie 27 827,6.",
+    "text_pl": "(23:31) NQ=F: 27 801,5 (-0,75% wg QQQ), CNBC, ostatnie notowanie, nie XTB; ostatnio +1 pkt w 30 min, -0 pkt w 60 min; zakres dnia 27 631,0 (20:30) do 28 196,0 (13:45) według NQ=F. Najbliższe poziomy w skali NQ=F: wsparcie 27 631,0 (dołek dnia z 20:30 / lokalny dołek 15m z 20:30), opór 27 836,0 (lokalny szczyt 15m z 23:00 / lokalny dołek 15m z 17:45). Tendencja 15m jest umiarkowanie spadkowa, ale bez wyraźnej przewagi sprzedających (RSI 46). Ostatnia ważna wiadomość (21:12): „Rentowności krótkoterminowych obligacji skarbowych spadają, gdy inwestorzy analizują protokół z posiedzenia Fed”; dalej liczy się utrzymanie 27 631,0 lub wybicie 27 836,0.",
     "source": "fallback",
-    "generated_at_pl": "23:25",
-    "generated_at": "2026-12-30T22:25:55+00:00",
+    "generated_at_pl": "23:31",
+    "generated_at": "2026-12-30T22:31:47+00:00",
     "concrete": true,
     "analysis_version": 8,
     "facts_sig": {
       "price": 27801.5,
-      "trend": "BRAK PRZEWAGI",
-      "move_now": "WZROSTOWY",
+      "trend": "SPADKOWY",
+      "move_now": "KONSOLIDACJA",
       "price_symbol": "NQ=F",
       "headline_ids": [],
       "selected_news": [
@@ -533,17 +533,16 @@
       ],
       "price_provider": "CNBC"
     },
-    "refresh_reason": "zmiana dostawcy ceny",
+    "refresh_reason": "zmiana tendencji",
     "verified_levels": [
       27801.5,
-      28003.69,
+      28011.87,
       28196.0,
       27631.0,
-      27794.4,
-      27874.1,
-      27827.6,
-      27851.9,
-      27794.4,
+      27802.7,
+      27879.1,
+      27836.0,
+      27860.2,
       27631.0
     ]
   },
@@ -567,8 +566,8 @@
       "Yahoo Finance MSFT: 20",
       "Google News Nasdaq: 100",
       "Google News Fed: 100",
-      "Google News Big Tech: 100",
-      "Google News Geopolitics: 52",
+      "Google News Big Tech: BLAD HTTPError",
+      "Google News Geopolitics: 49",
       "Federal Reserve: 20"
     ],
     "push_sent": [],
@@ -742,10 +741,16 @@
     "push_retry": {}
   },
   "health": {
-    "status": "ok",
-    "checked_at": "2026-12-30T23:25:59+01:00",
-    "message_pl": "Automatyczna kontrola danych: wszystko w porządku.",
-    "issues": [],
+    "status": "warning",
+    "checked_at": "2026-12-30T23:31:52+01:00",
+    "message_pl": "Radar działa z ograniczeniami: Niedostępne źródła wiadomości: 1 z 18.",
+    "issues": [
+      {
+        "code": "feeds_partial",
+        "severity": "warning",
+        "message": "Niedostępne źródła wiadomości: 1 z 18."
+      }
+    ],
     "auto_fixes": [],
     "price_checks": [
       {
