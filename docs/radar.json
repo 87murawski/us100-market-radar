@@ -1,21 +1,21 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T19:05:55+01:00",
-  "updated_time_pl": "19:05",
-  "updated_label": "Aktualizacja: 19:05 (czas PL)",
+  "updated_at": "2026-12-30T19:11:03+01:00",
+  "updated_time_pl": "19:11",
+  "updated_label": "Aktualizacja: 19:11 (czas PL)",
   "market": {
     "symbol": "^NDX",
     "label": "US100 (^NDX · na żywo · nie XTB)",
-    "price": 27531.67,
-    "price_pl": "27 531,7",
+    "price": 27513.19,
+    "price_pl": "27 513,2",
     "prev_close": 27755.77,
-    "change_pct": -0.807,
-    "change_pl": "-0,81% · vs zamknięcie ^NDX",
+    "change_pct": -0.874,
+    "change_pl": "-0,87% · vs zamknięcie ^NDX",
     "market_open": true,
     "data_stale": false,
     "status": "NA ŻYWO",
-    "last_trade_pl": "30.12.2026 19:05",
-    "last_trade_ts": 1798653955,
+    "last_trade_pl": "30.12.2026 19:11",
+    "last_trade_ts": 1798654262,
     "day_high": 27887.639,
     "day_low": 27509.504,
     "data_ok": true,
@@ -26,33 +26,49 @@
   },
   "trend": {
     "status": "SPADKOWY",
-    "basis": "Trend na żywo: ^NDX 19:05",
-    "detail": "EMA20 < EMA50 · RSI 27",
-    "ema5": 27553.08,
-    "ema20": 27645.61,
-    "ema50": 27728.53,
-    "rsi14": 27.1,
-    "atr14": 47.77,
-    "ema_gap_atr": -1.736,
-    "ema20_slope_1h": -52.41,
-    "close_15m": 27531.67,
+    "basis": "Trend na żywo: ^NDX 19:11",
+    "detail": "EMA20 < EMA50 · RSI 25",
+    "ema5": 27542.64,
+    "ema20": 27642.19,
+    "ema50": 27727.08,
+    "rsi14": 24.7,
+    "atr14": 48.54,
+    "ema_gap_atr": -1.749,
+    "ema20_slope_1h": -55.83,
+    "close_15m": 27513.19,
     "strength": 0,
     "confirmed": true,
     "edge_strong": true,
     "interval": "15m",
     "source": "^NDX",
-    "source_time_pl": "19:05",
-    "source_change_pct": -0.807,
+    "source_time_pl": "19:11",
+    "source_change_pct": -0.874,
     "move_now": {
-      "status": "SPADKOWY",
+      "status": "KONSOLIDACJA",
       "label": "teraz",
       "basis": "1m · ostatnie 25 min",
-      "bar_ts": 1798653946,
-      "range_high": 670.94,
+      "bar_ts": 1798654262,
+      "range_high": 670.37,
       "range_low": 668.65
     }
   },
   "news": [
+    {
+      "id": "35c51af2bbea7460",
+      "source": "Google News Big Tech / Benzinga",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcVh3T1diTFVXcWhUMXYxb0hTTHlvblhna0puV3hXczdYdmNOQkRTejAwcGJ0R05VWHFfR0dYMERYRlBubE1BeTludkhCQlBKajRoajA4eno1bTJ5WjBoT2NDem5tU1NwMHZNbW5qSEZmNDdOaWFtV01xdGJNUU1vTTdxclRVSzJjdVU1VHJLb1I1WDNmMWRTYnlUN2FxOFlZMTQ4cWgtZ3Zha293eWI2ODdsbw?oc=5",
+      "title_original": "CrowdStrike, Cyber Stocks Rally as Hacks Spread, Nvidia Slips: Stock Market Today",
+      "published_at": "2026-12-30T18:54+01:00",
+      "time_pl": "18:54",
+      "title_pl": "CrowdStrike, wzrost cen akcji cybernetycznych w miarę rozprzestrzeniania się hacków, wpadki Nvidii: dzisiejsza giełda",
+      "summary_pl": "Wiadomość rynkowa (Google News Big Tech / Benzinga) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "category": "RYNEK",
+      "impact": 3,
+      "direction": "NEUTRALNY",
+      "ai": "fallback",
+      "translated_by": "mt",
+      "sentiment_pl": "NEUTRALNA"
+    },
     {
       "id": "27ab1ab84ce0a951",
       "source": "Google News Geopolitics / Quantum Commodity Intelligence",
@@ -82,8 +98,7 @@
       "impact": 3,
       "direction": "SPADKOWY",
       "ai": "fallback",
-      "sentiment_pl": "NIEKORZYSTNA",
-      "translated_by": "gemini"
+      "sentiment_pl": "NIEKORZYSTNA"
     },
     {
       "id": "30be73650dd18f3b",
@@ -134,22 +149,6 @@
       "translated_by": "manual"
     },
     {
-      "id": "f09f32654bf2b6d5",
-      "source": "FinancialJuice",
-      "url": "https://www.financialjuice.com/News/9911804/Kremlin-Russias-aim-is-not-a-short-term-ceasefire-but-a-comprehensive-settlement.aspx?xy=rss",
-      "title_original": "Kremlin: Russia's aim is not a short-term ceasefire, but a comprehensive settlement.",
-      "published_at": "2026-12-30T16:08+01:00",
-      "time_pl": "16:08",
-      "title_pl": "Kreml: Celem Rosji nie jest krótkoterminowe zawieszenie broni, ale kompleksowe rozwiązanie konfliktu.",
-      "summary_pl": "Niejednoznaczna wiadomość polityczna; nie wskazuje wyraźnego kierunku dla US100.",
-      "category": "WAŻNE",
-      "impact": 4,
-      "direction": "NEUTRALNY",
-      "ai": "fallback",
-      "translated_by": "mt",
-      "sentiment_pl": "NEUTRALNA"
-    },
-    {
       "id": "bb90eef6ca80781a",
       "source": "Yahoo Finance MSFT",
       "url": "https://finance.yahoo.com/technology/ai/articles/cybersecurity-stocks-rise-alphabet-discloses-150744207.html?.tsrc=rss",
@@ -178,7 +177,6 @@
       "impact": 3,
       "direction": "WZROSTOWY",
       "ai": "fallback",
-      "translated_by": "mt",
       "sentiment_pl": "KORZYSTNA"
     },
     {
@@ -244,7 +242,6 @@
       "impact": 3,
       "direction": "NEUTRALNY",
       "ai": "fallback",
-      "translated_by": "mt",
       "sentiment_pl": "NEUTRALNA",
       "market_contradiction": true
     },
@@ -418,7 +415,7 @@
       "Google News Nasdaq: 100",
       "Google News Fed: 100",
       "Google News Big Tech: 100",
-      "Google News Geopolitics: 57",
+      "Google News Geopolitics: BLAD HTTPError",
       "Federal Reserve: 20"
     ],
     "push_sent": [],
@@ -555,6 +552,6 @@
       ],
       "analysis_ai_failed": false
     },
-    "push_blocked": 4
+    "push_blocked": 3
   }
 }

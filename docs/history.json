@@ -1,12 +1,27 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T19:05:55+01:00",
-  "updated_label": "Historia zaktualizowana: 30.12.2026 19:05 (czas PL)",
+  "updated_at": "2026-12-30T19:11:03+01:00",
+  "updated_label": "Historia zaktualizowana: 30.12.2026 19:11 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2026-12-30T18:01:40+00:00",
   "last_headline_attempt_at": "2026-12-30T18:01:40+00:00",
   "last_history_translation_at": "2026-12-30T18:05:55+00:00",
   "items": [
+    {
+      "id": "35c51af2bbea7460",
+      "title_pl": "CrowdStrike, wzrost cen akcji cybernetycznych w miarę rozprzestrzeniania się hacków, wpadki Nvidii: dzisiejsza giełda",
+      "title_original": "CrowdStrike, Cyber Stocks Rally as Hacks Spread, Nvidia Slips: Stock Market Today",
+      "summary_pl": "Wiadomość rynkowa (Google News Big Tech / Benzinga) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "category": "RYNEK",
+      "impact": 3,
+      "direction": "NEUTRALNY",
+      "sentiment_pl": "NEUTRALNA",
+      "published_at": "2026-12-30T18:54+01:00",
+      "datetime_pl": "30.12.2026 18:54",
+      "source": "Google News Big Tech / Benzinga",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcVh3T1diTFVXcWhUMXYxb0hTTHlvblhna0puV3hXczdYdmNOQkRTejAwcGJ0R05VWHFfR0dYMERYRlBubE1BeTludkhCQlBKajRoajA4eno1bTJ5WjBoT2NDem5tU1NwMHZNbW5qSEZmNDdOaWFtV01xdGJNUU1vTTdxclRVSzJjdVU1VHJLb1I1WDNmMWRTYnlUN2FxOFlZMTQ4cWgtZ3Zha293eWI2ODdsbw?oc=5",
+      "ai": "fallback"
+    },
     {
       "id": "27ab1ab84ce0a951",
       "title_pl": "EIA: Zapasy olejów opałowych w USA osiągnęły najwyższy poziom od 10 miesięcy, PADD3 zbliża się do poziomów sprzed wojny",
@@ -2715,8 +2730,23 @@
       "date_pl": "środa, 30.12.2026",
       "headline_pl": "Eksport rosyjskiej ropy z portów zachodnich ma spadki; S&P 500 Death Cross znajduje się poniżej 7430 godzin przed protokołem Fed",
       "headline_source": "fallback",
-      "items_sig": "373d88bae83b",
+      "items_sig": "b3e0584a68b4",
       "items": [
+        {
+          "id": "35c51af2bbea7460",
+          "title_pl": "CrowdStrike, wzrost cen akcji cybernetycznych w miarę rozprzestrzeniania się hacków, wpadki Nvidii: dzisiejsza giełda",
+          "title_original": "CrowdStrike, Cyber Stocks Rally as Hacks Spread, Nvidia Slips: Stock Market Today",
+          "summary_pl": "Wiadomość rynkowa (Google News Big Tech / Benzinga) dotycząca spółek lub nastrojów na giełdzie USA.",
+          "category": "RYNEK",
+          "impact": 3,
+          "direction": "NEUTRALNY",
+          "sentiment_pl": "NEUTRALNA",
+          "published_at": "2026-12-30T18:54+01:00",
+          "datetime_pl": "30.12.2026 18:54",
+          "source": "Google News Big Tech / Benzinga",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcVh3T1diTFVXcWhUMXYxb0hTTHlvblhna0puV3hXczdYdmNOQkRTejAwcGJ0R05VWHFfR0dYMERYRlBubE1BeTludkhCQlBKajRoajA4eno1bTJ5WjBoT2NDem5tU1NwMHZNbW5qSEZmNDdOaWFtV01xdGJNUU1vTTdxclRVSzJjdVU1VHJLb1I1WDNmMWRTYnlUN2FxOFlZMTQ4cWgtZ3Zha293eWI2ODdsbw?oc=5",
+          "ai": "fallback"
+        },
         {
           "id": "27ab1ab84ce0a951",
           "title_pl": "EIA: Zapasy olejów opałowych w USA osiągnęły najwyższy poziom od 10 miesięcy, PADD3 zbliża się do poziomów sprzed wojny",
