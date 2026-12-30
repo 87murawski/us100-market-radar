@@ -1,21 +1,21 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T19:41:06+01:00",
-  "updated_time_pl": "19:41",
-  "updated_label": "Aktualizacja: 19:41 (czas PL)",
+  "updated_at": "2026-12-30T19:46:02+01:00",
+  "updated_time_pl": "19:46",
+  "updated_label": "Aktualizacja: 19:46 (czas PL)",
   "market": {
     "symbol": "^NDX",
     "label": "US100 (^NDX · na żywo · nie XTB)",
-    "price": 27525.52,
-    "price_pl": "27 525,5",
+    "price": 27497.58,
+    "price_pl": "27 497,6",
     "prev_close": 27755.77,
-    "change_pct": -0.83,
-    "change_pl": "-0,83% · vs zamknięcie ^NDX",
+    "change_pct": -0.93,
+    "change_pl": "-0,93% · vs zamknięcie ^NDX",
     "market_open": true,
     "data_stale": false,
     "status": "NA ŻYWO",
-    "last_trade_pl": "30.12.2026 19:41",
-    "last_trade_ts": 1798656067,
+    "last_trade_pl": "30.12.2026 19:46",
+    "last_trade_ts": 1798656362,
     "day_high": 27887.639,
     "day_low": 27480.215,
     "data_ok": true,
@@ -26,33 +26,52 @@
   },
   "trend": {
     "status": "SPADKOWY",
-    "basis": "Trend na żywo: ^NDX 19:41",
-    "detail": "EMA20 < EMA50 · RSI 31",
-    "ema5": 27532.56,
-    "ema20": 27620.15,
-    "ema50": 27711.11,
-    "rsi14": 30.9,
-    "atr14": 49.21,
-    "ema_gap_atr": -1.848,
-    "ema20_slope_1h": -50.71,
-    "close_15m": 27525.52,
+    "basis": "Trend na żywo: ^NDX 19:46",
+    "detail": "EMA20 < EMA50 · RSI 28",
+    "ema5": 27512.39,
+    "ema20": 27604.83,
+    "ema50": 27701.11,
+    "rsi14": 28.3,
+    "atr14": 46.69,
+    "ema_gap_atr": -2.062,
+    "ema20_slope_1h": -48.32,
+    "close_15m": 27497.58,
     "strength": 0,
     "confirmed": true,
     "edge_strong": true,
     "interval": "15m",
     "source": "^NDX",
-    "source_time_pl": "19:41",
-    "source_change_pct": -0.83,
+    "source_time_pl": "19:46",
+    "source_change_pct": -0.93,
     "move_now": {
       "status": "KONSOLIDACJA",
       "label": "teraz",
       "basis": "1m · ostatnie 25 min",
-      "bar_ts": 1798656067,
+      "bar_ts": 1798656362,
       "range_high": 669.69,
-      "range_low": 668.34
+      "range_low": 668.43
     }
   },
   "news": [
+    {
+      "id": "cal_rem_e2072f8c7582",
+      "source": "Kalendarz makro",
+      "url": "",
+      "title_original": "Macro reminder Protokół z posiedzenia Fed (FOMC) at 20:00",
+      "published_at": "2026-12-30T19:46+01:00",
+      "time_pl": "19:46",
+      "title_pl": "Za 14 min (20:00): Protokół z posiedzenia Fed (FOMC)",
+      "summary_pl": "Zbliża się publikacja danych makroekonomicznych z USA – możliwa podwyższona zmienność na US100.",
+      "category": "MAKRO",
+      "impact": 3,
+      "direction": "NEUTRALNY",
+      "sentiment_pl": "NEUTRALNA",
+      "ai": "calendar",
+      "synthetic": true,
+      "wplyw": 3,
+      "wplyw_pl": "średni",
+      "wplyw_powod": "przypomnienie makro"
+    },
     {
       "id": "864be976fc43d956",
       "source": "FinancialJuice",
@@ -154,27 +173,6 @@
       "wplyw": 2,
       "wplyw_pl": "niski",
       "wplyw_powod": "megaspółka / AI (agregator)"
-    },
-    {
-      "id": "34ca29a12f3803d2",
-      "source": "Google News Nasdaq / Eurasia Business News",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQQ0tOTklWNHpiTWtmN0NMYlZsMlVSTlZaOTl2M0ZLWEVfT3ZReWpLdDZyN0NIZHFRczdOQXVQWXJXTTBEQ0lCRWlVZElMbThpUm1KVjlTampXX1RhV0VrZm8yNFU2VERyOVp3TDBXS284TmNWS1owMnRaUFhrVnBMMnNxZ3pkbE9YMExnYXNIUkF1bnFtdWRGMl9lWVRNSnVValM1YnN0cDdYZXBjQmNsZDB3TWh2azA5dF9QbncwdlV5dXRFaXNtX1Q3VDc5RkFuZ2lJYi1R?oc=5",
-      "title_original": "Stock Market Today, December 30, 2026: Wall Street Slips Ahead of Fed Minutes as Santa Rally Fades",
-      "published_at": "2026-12-30T17:05+01:00",
-      "time_pl": "17:05",
-      "title_pl": "Giełda dzisiaj, 30 grudnia 2026 r.: spadki na Wall Street przed protokołem Fed w miarę wygasania rajdu Świętego Mikołaja",
-      "summary_pl": "Informacja makroekonomiczna (Google News Nasdaq / Eurasia Business News), która może wpłynąć na nastroje na Nasdaq 100.",
-      "category": "RYNEK",
-      "impact": 1,
-      "direction": "NEUTRALNY",
-      "ai": "fallback",
-      "translated_by": "mt",
-      "pierwsza_publikacja": "2026-12-30T19:00",
-      "wplyw_spozniona": false,
-      "sentiment_pl": "NEUTRALNA",
-      "wplyw": 1,
-      "wplyw_pl": "minimalny",
-      "wplyw_powod": "zapowiedź protokołu Fed (agregator)"
     },
     {
       "id": "30be73650dd18f3b",
@@ -468,27 +466,26 @@
     }
   ],
   "analysis": {
-    "text_pl": "(19:33) ^NDX na żywo: 27 533,3 (-0,80% dziś), nie XTB; ostatnio -5 pkt w 30 min, -84 pkt w 60 min; zakres dnia 27 480,2 (19:16) do 27 885,5 (15:48). Najbliższe poziomy: wsparcie 27 480,2 (lokalny dołek 15m z 19:15 / dołek dnia z 19:16), opór 27 583,6 (lokalny dołek 15m z 17:45). Tendencja 15m jest spadkowa, przewagę mają sprzedający, a strzałka „teraz” pokazuje ruch w bok (RSI 32). Ostatnia ważna wiadomość (19:32): „Hakerzy bezskutecznie próbowali złamać zabezpieczenia Anthropic w tym samym czasie, gdy włamano się do Google – źródło $GOOGL $ANT”; w ciągu 60 min makro: Protokół z posiedzenia Fed (FOMC) o 20:00.",
-    "source": "fallback",
-    "generated_at_pl": "19:33",
-    "generated_at": "2026-12-30T18:33:38+00:00",
+    "text_pl": "(19:46) Między 18:46 a 19:46 cena spadła o -75 pkt (-0,27%), osiągając poziom 27 497,6 (^NDX na żywo, nie XTB) przy szczycie dnia 27 885,5 (15:48) i dołku dnia 27 480,2 (19:16). Najbliższe wsparcie to 27 480,2, a opór to 27 583,6; tendencja 15m jest spadkowa, przewagę mają sprzedający, a strzałka „teraz” pokazuje konsolidację. O godzinie 19:32 podano informację o próbie ataku na Anthropic, a o 20:00 odbędzie się publikacja protokołu z posiedzenia Fed (FOMC).",
+    "source": "gemini",
+    "generated_at_pl": "19:46",
+    "generated_at": "2026-12-30T18:46:02+00:00",
     "concrete": true,
     "analysis_version": 6,
     "facts_sig": {
-      "price": 27533.35,
+      "price": 27497.58,
       "trend": "SPADKOWY",
       "move_now": "KONSOLIDACJA",
       "price_symbol": "^NDX",
       "headline_ids": [
-        "864be976fc43d956",
-        "e99b5305fc401364"
+        "864be976fc43d956"
       ],
       "selected_news": [
         "864be976fc43d956",
         ""
       ]
     },
-    "refresh_reason": "zmiana wybranej wiadomości"
+    "refresh_reason": "ruch ceny"
   },
   "meta": {
     "ai": "gemini",
@@ -511,7 +508,7 @@
       "Google News Nasdaq: 100",
       "Google News Fed: 100",
       "Google News Big Tech: 100",
-      "Google News Geopolitics: 60",
+      "Google News Geopolitics: 62",
       "Federal Reserve: 20"
     ],
     "push_sent": [],
@@ -520,7 +517,7 @@
       "last_attempt_at": "2026-12-30T18:21:11+00:00",
       "last_ok": true,
       "last_success_at": "2026-12-30T18:21:11+00:00",
-      "analysis_ai_attempt_at": "2026-12-30T18:30:11+00:00",
+      "analysis_ai_attempt_at": "2026-12-30T18:46:02+00:00",
       "limited_models": {},
       "rate_limited": false,
       "submitted_news": [
