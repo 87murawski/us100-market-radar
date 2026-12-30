@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-30T18:33:38+00:00",
+  "updated_at": "2026-12-30T18:35:50+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -1086,7 +1086,7 @@
       "title_pl": "Kreml: Celem Rosji nie jest krótkoterminowe zawieszenie broni, ale kompleksowe rozwiązanie konfliktu.",
       "url": "https://www.financialjuice.com/News/9911804/Kremlin-Russias-aim-is-not-a-short-term-ceasefire-but-a-comprehensive-settlement.aspx?xy=rss",
       "published_at": "2026-12-30T16:08+01:00",
-      "impact": 4
+      "impact": 3
     },
     {
       "id": "7f6e4a8973c34f84",
@@ -1102,7 +1102,7 @@
       "title_pl": "Akcje Lam Research spadają po decyzji ws. chipów z Chin",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOamhLdEhVYmgzTUJsbXR5eVpGOGxFbDc3aWxmZWxXYXoyMHhvaUZ3d2h1Z1R5Q1RNWDBUTVNMMW5BejZkaDJjWVM0RjMta3dtZXBLS0Y2TjFRaW0zLU9xYWZMZkVYNlVpRUR4dE1rQ0EtbHl1ajJrU1ludkVOamx6U3NJTzFzd29FRDE1NFBJVDBsR0ZCNmV5eGFuSjVJOHRvaVBxRGt4b3lhdTB5dWRoOEwtclFJTU00c1QwQTFVZm5VUFE?oc=5",
       "published_at": "2026-12-30T11:55+01:00",
-      "impact": 3
+      "impact": 2
     },
     {
       "id": "bb90eef6ca80781a",
@@ -1118,7 +1118,7 @@
       "title_pl": "Wall Street widzi 81% wzrost dla Microna pomimo 17% spadku",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPazFzd2UxWG5oMjFONl9mX0RwS0FHYTBtbXN2bmZEUkd3R0k5aTNaWk9BUWdvckNLci1IVHMyRVBmX29UVUpUX3hUUmtfTHRHN2V3MVlmdW8tN1ZrOW94VzlZQThJXzZKcC04QlNJZm04WWJxWnRjUHprRHVYMVllSXVYVmtIVzBmaFgxaGx1ZE41dzRrdkwzOG1BMGQ2cE1rWVVHU3A0VDZYVlhTV2ZjZHFKa0s?oc=5",
       "published_at": "2026-12-30T12:57+01:00",
-      "impact": 3
+      "impact": 1
     },
     {
       "id": "1b810900bb431e81",
@@ -1134,7 +1134,7 @@
       "title_pl": "Drony użyte w ataku na żołnierzy USA miały procesory Nvidia",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQa29hUTN0aTNUQjREOHV3MUJFNENteFFlSVZ5ZlhuZ1Y0Sk9GZmpjOE51S3JUQ0ZTWGc5RmhySV9OWVl6c1d0VzFGS1UyNHpJUlRMOThVd05XR2JYU0F6clBjUnJKVkZPLXk2dmIxeUlJZC1Hamd1eTFQVWh3WUhOcDY5M09oYVltRk5BTUtGUTBzQUnSAY8BQVVfeXFMTVRhSFQ4V0JidGhxaXo0RTV1cHgwekxlYnV0MmhGZmhYV1dxbG5XLXppT3M1Ui1ZQTFNczkyb2tqanJaZ2hpRi1Xam5ma2psOWxycTdtelZHX3B4N3B0bkJvS1lWbUllWmYxeDJsYnBMN2hVcTlRTTBHOHhxWGZuUkJrekRkaXlsSnNRRFdjRTA?oc=5",
       "published_at": "2026-12-30T10:34+01:00",
-      "impact": 3
+      "impact": 2
     },
     {
       "id": "30be73650dd18f3b",
@@ -1150,7 +1150,7 @@
       "title_pl": "Kontrakty terminowe rosną przed publikacją protokołu z posiedzenia Fed",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZFlNaWRzdGpxNG9SZXFjOWlkcmE5THdFZUhLX3FJN1cyZUY0ZmotOVhLNENOTVNLOVkzV3dKamgzLW45YXJjREEydE1kcnBaeXVsbVNKbHd4djJwLXJwLU93bnMtVHBUSEZ4XzdTdl9YbVcyS0pCaGRfdkk0SGpoZEZxdEtvbERXRVRhVDhyc21WdXc?oc=5",
       "published_at": "2026-12-30T14:48+01:00",
-      "impact": 3
+      "impact": 1
     },
     {
       "id": "bce49af3d4126a2e",
@@ -1158,7 +1158,7 @@
       "title_pl": "Yardeni ostrzega, że darmowe modele sztucznej inteligencji Nvidii mogą osłabić pozycję Anthropic po 67-procentowym miesięcznym wzroście",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5oN1pWdGx2STdqem9kNy14amVoNUthTUNJdUxuUVRJbG81MWZOdWtmeV90X3BxTGJPbHVVU213Q3lxT0xhbHZrTDY2NXNqUmI0bTd6Ti1jdWRQNDMwSnhDUXFXVTFDd1FjVGQ4SE0yb3hsWXpjckE?oc=5",
       "published_at": "2026-12-30T15:55+01:00",
-      "impact": 3
+      "impact": 1
     },
     {
       "id": "3fba13e6c764ff27",
@@ -1206,7 +1206,7 @@
       "title_pl": "Kontrakty na Nasdaq rosną przed publikacją protokołu Fed",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVmZObGh3R0p4SE1hczFrMkxSV01LUlp2NDl1STVxakFHVGppQ25VNk1Ec19EVjNkTU15Z1puMnlSVzlmM3I1ZzV4WGx1VDNfUlBwS1FiU3R3UTh4OG5DNDc1cjF4VldrN1Bqd1ZsYzFQTXh2U255dnlWWTZBd29GY0hERThhRUJDcXJ0SUJUSjRlRk9RU0l3WWFMTWZQa2M0X01aWjZxNUVjajNSZXFNenlDdWpMZEREc3NhME93?oc=5",
       "published_at": "2026-12-30T12:46+01:00",
-      "impact": 3
+      "impact": 1
     },
     {
       "id": "ad3daf0b5d55ff72",
@@ -1214,7 +1214,7 @@
       "title_pl": "Inwestorzy przygotowują się na protokół Fed, który rzuci światło na walkę z inflacją",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNnplakhraVl2b2dfSXliS2xiQUd0Y1NEV0YyaE54NTRDN3lvZ2V6Nl91UXZKWnFKVkFUSG5udlB0OHNmUXFGMkQtdmE2a1YzaFlNOThxLS16aW9YVkVlaFJ3MTFIMEUyTERZZTJCTGJNa2FwWkhPV28xNm0xX1J1UEViNFJudHY5UG1pcUhMMEMzc0RLQXVWeFlETHRyYUktSUZhWU42NTREQQ?oc=5",
       "published_at": "2026-12-30T16:30+01:00",
-      "impact": 3
+      "impact": 1
     },
     {
       "id": "7f1383a302158a6d",
@@ -1222,7 +1222,7 @@
       "title_pl": "Wskaźnik PMI dla przemysłu w Chicago wyniósł 53,9 pkt",
       "url": "https://www.financialjuice.com/News/9911775/US-Chicago-PMI-Actual-539-Forecast-56-Previous-574.aspx?xy=rss",
       "published_at": "2026-12-30T15:45+01:00",
-      "impact": 3
+      "impact": 2
     },
     {
       "id": "3cd983910982c45d",
@@ -1230,7 +1230,7 @@
       "title_pl": "S&P 500 i Nasdaq rosną na otwarciu dzięki odbiciu spółek AI przed publikacją protokołu Fed",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTWZ0LUpLNE11bGl0Qm1kLUktMUhORGNkUERseUJkdTJHc0ZmZERaOHQzMThScE9ZeFZRbXdEWnQtU0l0a2N1NnlkU0w4aENmX0ZVN0FsZjNIaDJNNFlYTzAwUDlZUTYtY1puSHdZWWVUOE9Ic19Qb0VGZnByVTl1WEhmNHEzUTNWRF9QWklkU3VwRVVLenVuaVJ2M0hlS09fVjI5SGZGQXIzLVNrYTlURQ?oc=5",
       "published_at": "2026-12-30T15:35+01:00",
-      "impact": 3
+      "impact": 2
     },
     {
       "id": "9015f357d0d4315b",
@@ -1238,7 +1238,7 @@
       "title_pl": "Inflacja w USA pozostajena wysokim poziomie: dlaczego Fed może utrzymać stopy dłużej",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOYUVxTnc5VlFFeWk3NzBUTEV4V0tyY2F0cEl3SnFReTV2bUhvNGZOVk5yUTN3cjFoWEtacE9mSDFvZ1FEb3p2R2VrN29DTGU5Ukctck00cldRQUJTcllaVnF0RUFlMklLamhWNlRUZ1NjUnpyWm1ITWdSYkhraVJOekliQ3E1T3FfQ0diVEhlY1h5bkF1T2FvYUxDSHJJTTBiaU9nQzJtVi1ibFM5SEJxZl9wNlJSOFctRjgzMGl1c21oR1Y5?oc=5",
       "published_at": "2026-12-30T14:58+01:00",
-      "impact": 3
+      "impact": 2
     },
     {
       "id": "7f0271bba23201d7",
@@ -1246,7 +1246,7 @@
       "title_pl": "Kalendarz ekonomiczny: O godzinie 2 dowiemy się, co zostało powiedziane na posiedzeniu Fed w tym miesiącu",
       "url": "https://www.marketwatch.com/bulletins/redirect/go?g=cfe16571-490d-4f7c-aa96-d46d557c1a35&mod=mw_rss_bulletins",
       "published_at": "2026-12-30T14:52+01:00",
-      "impact": 3
+      "impact": 2
     },
     {
       "id": "d1468fda3082120d",
@@ -1254,7 +1254,7 @@
       "title_pl": "Ataki Trumpa na Kubie podnoszą stawkę Rubio w 2028 r",
       "url": "https://www.cnbc.com/2026/12/30/trump-cuba-rubio-vance-2028-republican-megadonors.html",
       "published_at": "2026-12-30T14:48+01:00",
-      "impact": 4
+      "impact": 3
     },
     {
       "id": "420dbe75a85bcf96",
@@ -1270,7 +1270,7 @@
       "title_pl": "Silny dolar blisko 22-miesięcznego maksimum",
       "url": "https://www.investing.com/news/economy-news/dollar-perched-near-22month-high-ahead-of-fed-minutes-5107008",
       "published_at": "2026-12-30T14:06+01:00",
-      "impact": 3
+      "impact": 2
     },
     {
       "id": "9d9f5e8035e5fb05",
@@ -1278,7 +1278,7 @@
       "title_pl": "Protokół Fed i rentowności 10-latek blisko 5,1% przy rosnących szansach na podwyżkę",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNXZRRjR3LWZaVzRvT2xuS0VYampELXVkWTVGUnRGWFd1RzhzUHlZeFlHOEttaklVck1yV0V6UUhFM0NMMEdDbUtJT3RQYzlqSG9XR3RoT1NFemNZQW1DZnBMbEk5WlZwOEZyR1JxeXBoblRGV2Jyd1RzVVc4cjE0YkpuWFk1UzZjMUgxTGVNb1BINkc3clNZWllR?oc=5",
       "published_at": "2026-12-30T14:04+01:00",
-      "impact": 3
+      "impact": 1
     },
     {
       "id": "39e51988b7a76885",
@@ -1286,7 +1286,7 @@
       "title_pl": "Kontrakty terminowe na akcje stabilne, inwestorzy patrzą na protokoły Fed",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYldOWjhwemlvWDFUM0VpbEE3MEZIekFJLThZMTMzb2NtY1VwWk1MNHdEaE13NnV1NHpYdUQ3Qm95RE1EZ0VVMjJHN1VZQno1cnFzYjdkWU43YXJLbU9pZUxJajhrQ2RLYzlLcDBRQTNoc1VBOHI0bVl2T0Z2ZWhPSDExNUwzRnpPeWdyczdmcGJyelZ0NzB4QjhvQXo0UQ?oc=5",
       "published_at": "2026-12-30T13:17+01:00",
-      "impact": 3
+      "impact": 1
     },
     {
       "id": "d3816c1344dfdec7",
@@ -1302,7 +1302,7 @@
       "title_pl": "Kontrakty na Wall Street osłabione przez obawy o AI",
       "url": "https://www.investing.com/news/economy-news/wall-st-futures-subdued-as-ai-jitters-persist-fed-minutes-on-tap-5107219",
       "published_at": "2026-12-30T12:18+01:00",
-      "impact": 3
+      "impact": 2
     },
     {
       "id": "7293530e3ddb5861",
@@ -1310,7 +1310,7 @@
       "title_pl": "Tesla bliska zakończenia spadku dostaw",
       "url": "https://www.investing.com/news/stock-market-news/musks-tesla-set-to-end-delivery-slump-as-europe-gains-offset-china-us-declines-5107188",
       "published_at": "2026-12-30T12:13+01:00",
-      "impact": 3
+      "impact": 2
     },
     {
       "id": "bd71e04023a2a2ae",
@@ -1326,7 +1326,7 @@
       "title_pl": "Giełdy dryfują w kierunku końca roku w miarę wyłaniania się protokołu Fed: podsumowanie rynków",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTEhrNWZPcVU2VkNFTW5kZzRHMkcxd084cjRPRUlxREFEdXRTdTVkam02d0E1eFVieDVRX0RGbDBTQkRUeGJBcDZFSUNNT0pqc1g3VTJ1YzNyNHVyRERlbTVYcTRfY1d1VFhLVjJjNW5iSUxEeFhlSXZISkJtU3BLSV9JYUZsZVpLcU44VFlIY1c2NlNI?oc=5",
       "published_at": "2026-12-30T11:33+01:00",
-      "impact": 3
+      "impact": 2
     },
     {
       "id": "741e11d5a11328d6",
@@ -1334,7 +1334,7 @@
       "title_pl": "S&P 500 Death Cross znajduje się poniżej 7430 godzin przed protokołem Fed",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNYmR3NmdScVlodkE5UEptUVB5TzcxcWRRZ0JKbkdvRWd3bnZJUjdJcXpYbzYwUFpwRjhaMVFUM2lqMllJXzVlNVpLY1ZVbkg0T3BVTTgwTEF1ZmVCZllvNmxEU3FBR2xmVDlBakVfZk9nVWJtQ0xRUUxCd0liYTF4N0RfV21kRjhpMlRYOXl1NWtXU2FoR0dJcXJXRVBpemtaVnJRWGtpdWxKLXVfMDl4blBYU0NOMWdwVFR6RWpndjVkbUlYQlE?oc=5",
       "published_at": "2026-12-30T10:49+01:00",
-      "impact": 3
+      "impact": 1
     },
     {
       "id": "e4ec46abc121e5a1",
@@ -1342,7 +1342,7 @@
       "title_pl": "Czas oczekiwania na iPhone'y spada, popyt zbliża się do równowagi",
       "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQeFFxTmZsZmtpVnJtWnlDVFNrNUo4OHNqOGRia213M2xSZ2F1Qmtod3ZwX1lDMkd0V1QzbGNNUFhLNUhvTW4zMUdCQkNXTHFsaUZvUWQ2SjFoa3d3X0FlMktLbk1JTzIzSnJqSnZHTzBTZW50YklaNndscndFWFdBOHkxaEw1c21iWDUwUkVHZG13eW51SXBOWHZFSFVDQ04xWU1mRVF3bVVMam5ZY2pyOHNBUDNVMlktMjRza3oyRFZEc05va3ZselNLTEZGU3l4aHN6bkJrTDAwSEF6clVJWGZJN3FpclFfUnVWNGZWVFZ0TXZwMWh0c3dIMzEyenVYWENTNHB2QUdXVFRXcy1nYnRtS1dIYUlLc1VMZQ?oc=5",
       "published_at": "2026-12-30T10:44+01:00",
-      "impact": 3
+      "impact": 1
     },
     {
       "id": "86cf7b0ad07b0985",
@@ -1350,7 +1350,7 @@
       "title_pl": "Eksport rosyjskiej ropy z portów zachodnich ma spadki",
       "url": "https://www.financialjuice.com/News/9911525/Russias-January-oil-exports-from-western-ports-expected-to-decline-by-10-from-December---two-Traders.aspx?xy=rss",
       "published_at": "2026-12-30T10:40+01:00",
-      "impact": 4
+      "impact": 2
     },
     {
       "id": "99f8a5bf896d29c7",
@@ -1358,7 +1358,7 @@
       "title_pl": "Nasdaq liczy na zyski dzięki technologii, rynki czekają na protokół Fed",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQaURIQ3lGMGowVk0wa1JaZzkyYUV4Y2puTVJvLXc3Y3VXbUpyalBWVmdoQ095TXRqOC1KamZNSTdCSEZCVGpYQ1BSaW8xbzZIWExSZVRHakxCOTBlZl9yYnFUMHBPOHVhUjlOemFiYzZZaU5XZm1OdnI0aWRzcmtrVHZQcDFyZzRZRmh2NHFtalVTTURkRDd1dnBlQVYwc1RLaGNqNzZvRFNFMG5tUVJCQldrN29YdU5UTDJPVG43Vm5fcVd4djZJ?oc=5",
       "published_at": "2026-12-30T10:07+01:00",
-      "impact": 3
+      "impact": 1
     },
     {
       "id": "d61bd87dbb552b30",
@@ -1366,7 +1366,7 @@
       "title_pl": "Jensen Huang przekazuje akcje Nvidii na cele charytatywne",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNWlLTEZoeWJLWHJsUGUzY3lBaXZqVzBIV2NXWkY5R25CejQxemF0THpnWXZtNWFHbGp5eXlfRzRhWFZyNzRuWlNNN3BvWUNVYlBlNEU0WU5sSG5TTHpCYnBCeXc4THk0emFWeXNpcExaQnlpVW9rdW1FWnIwSlFuWk5IeHdIek9IWWVLVzNCUUxjVm5aY0w1TWtVbw?oc=5",
       "published_at": "2026-12-30T09:40+01:00",
-      "impact": 3
+      "impact": 2
     },
     {
       "id": "61b4ce9ad02f825f",
@@ -1374,7 +1374,7 @@
       "title_pl": "Rentowności obligacji rosną przed protokołem Fed, a traderzy rozważają podwyżkę w styczniu",
       "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
       "published_at": "2026-12-30T08:49+01:00",
-      "impact": 3
+      "impact": 2
     },
     {
       "id": "3bfd6e1c580eb409",
@@ -1382,7 +1382,7 @@
       "title_pl": "Apple chce chipów CXMT, a Pentagon usunął tę firmę z amerykańskiej listy chińskich firm powiązanych z wojskiem",
       "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQNURUazFSc1U5eG5EcEhHbGZDbERkLU1XT3ZLUEU5ZndHT204cEhOQlozZnNVVkJUQ2hmNlBCb3hNYW9na0N4Y2hUYTlvdldaM0xkbW9Va2xHWHlOazFhbmhlSmxacGVBNm9PaWZWQXc4alFjUmI2cTBmLWRYT1dIb1VyOW5FRTFoM1N2SDJmcG5kN0dZclM5NlVZeWUzb0hwYzc4MFpHT1p3SnFnRmpjMG5sWWdDVU9BUWNveTJkeXYzZUM0Rm1yY05ERnpqcnBSSGNZOVQyRkNrQVFYeHdBOUlJdTFUMlBMWUdYdWJmM19pMDBpUzBZ?oc=5",
       "published_at": "2026-12-30T08:11+01:00",
-      "impact": 3
+      "impact": 2
     },
     {
       "id": "4a3dbc4f19ea40fa",
@@ -1390,7 +1390,7 @@
       "title_pl": "Rynki wyceniają 85% szans na podwyżkę stóp przez Fed w styczniu",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOd2FXbjlseFZETkZBQ1VPZ0RJalhCY3BhQUtIeVhfVHRvTXpnd1ZNcWtieVFsX3lfMUczZmMxQXVZYVFnRC1zcEtaeDVDUFozSERKNDVJRHpTbGljY1Z1cnh6NEN6d2lvVktjWWxCRkd1TUR6eDFPR3NrbkFvUXczcUduRVJNVEJRcHBKVVdNbDZJWERENWpKYmVn?oc=5",
       "published_at": "2026-12-30T07:16+01:00",
-      "impact": 3
+      "impact": 1
     },
     {
       "id": "7febd355e9db07aa",
@@ -1398,7 +1398,7 @@
       "title_pl": "BlackBerry ma na oku koronę kanadyjskiej giełdy po rajdzie Wall Street w 2026 r. – inwestorzy detaliczni stawiają na sztuczną inteligencję opartą na technologii Nvidii na targach CES",
       "url": "https://stocktwits.com/news-articles/markets/equity/black-berry-eyes-canada--stock-market-crown-wall-street-rally-nvidia-ai-ces/cNdypEORafD?.tsrc=rss",
       "published_at": "2026-12-30T07:06+01:00",
-      "impact": 3
+      "impact": 2
     },
     {
       "id": "8b689f649508503c",
@@ -1414,7 +1414,7 @@
       "title_pl": "Kontrakty terminowe na akcje w USA rosną przed publikacją protokołu Fed",
       "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-muted-after-wall-st-ends-lower-fed-mins-awaited-5106941",
       "published_at": "2026-12-30T06:40+01:00",
-      "impact": 3
+      "impact": 2
     },
     {
       "id": "c1ebdd010066ea76",
@@ -1422,7 +1422,7 @@
       "title_pl": "Wojna w Iranie testuje rynki ropy, podczas gdy Wenezuela zmienia handel światowy",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1LazR4U1NXM2hBeTJVV1RQNmk0d1A1WXM2d2RCWDhPUkpuX0lYbEVkR2tLaDduYnp1d0VxQk9fV1RUZVg1eXIzOWRNdmp5RTdZdzNPN0pUNlBLQUphUkhaX3NhejUzalZFd1JYTzNyUQ?oc=5",
       "published_at": "2026-12-30T05:07+01:00",
-      "impact": 3
+      "impact": 2
     },
     {
       "id": "526d31986af55226",
@@ -1430,7 +1430,7 @@
       "title_pl": "Kontrakty terminowe rosną, a wybrane akcje zbliżają się do poziomów kupna",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdnVGWWdoZ3VDRDY0S2tEU1pqeW56QjNUN1hmQl9USjBDdGN2S19zWnZ0Nkk5YWRzUXQxbEwzRTQ0X3Qtb3p2RUhlNlNYUmpkeHBYdTctRERTdEFiS1pZbFFKcUQ5ZE5pdHR3bi1PN0QzZGt5bDl5Sjl1MHE0U3RTeUJLd185SXVIdFk1SFpXZ282QzFhZnZjM3F0STRHYTh0ZmhseGhaVVdoWGZHTEx5UW5n?oc=5",
       "published_at": "2026-12-30T05:02+01:00",
-      "impact": 3
+      "impact": 1
     },
     {
       "id": "6b13d19a2d1dfdfb",
@@ -1438,7 +1438,7 @@
       "title_pl": "Kontrakty rosną po tym, jak S&P 500 testuje wsparcie; spółki blisko punktów kupna",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdnVGWWdoZ3VDRDY0S2tEU1pqeW56QjNUN1hmQl9USjBDdGN2S19zWnZ0Nkk5YWRzUXQxbEwzRTQ0X3Qtb3p2RUhlNlNYUmpkeHBYdTctRERTdEFiS1pZbFFKcUQ5ZE5pdHR3bi1PN0QzZGt5bDl5Sjl1MHE0U3RTeUJLd185SXVIdFk1SFpXZ282QzFhZnZjM3F0STRHYTh0ZmhseGhaVVdoWGZHTEx5UW5n?oc=5",
       "published_at": "2026-12-30T04:15+01:00",
-      "impact": 3
+      "impact": 1
     },
     {
       "id": "94bc1ee388169a06",
@@ -1446,7 +1446,7 @@
       "title_pl": "Sędzia uznaje posty Trumpa na Truth Social za niezgodne z konstytucją",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNclUwX0JkOF9pSFNIS1ZORmdrQ2VOMnR0cEMzU2ZlTHlOS2FiLVNtSmpvMHRmNzVNdEZURWV1N29vMVVBNWc0Q05IMUNESE5CWkdTR3VWT1ZidVdZSGF0cHp6Njcwa3Y1d0FHdHZaUHk0OUZkdFhFZWRScXRaUFRwYklqdUpwbDIxNXl2MzUyUkJkNmJKY2xTSVRqM0FqRUFQTTFEUUw4V2tMZjh3Y2c5TnpzMDNxYVQtRUF4N1RR?oc=5",
       "published_at": "2026-12-30T03:17+01:00",
-      "impact": 3
+      "impact": 1
     },
     {
       "id": "a17937c201cbb228",
@@ -1454,7 +1454,7 @@
       "title_pl": "Nasdaq liderem spadków na Wall Street w obliczu przeceny akcji technologicznych",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUkEtQWUtV1phTU9Lcy1UZEYwdXMtSHJ6NGFESmNDT2FRNE5NVkNqbU1kRTNKRU5YbTdNMzM4VmR5VzZ4Q3pnWEVBRWZBQVpqRERhTVhacmxwenE5ODNzNWZLbF9jWnZtUXp1MWtnbzVfeURVeEdUMHFabnV1dk5YazdkdGV6OFZLLVJjamZnUkVzRmpiaHRydE9jMUFUQQ?oc=5",
       "published_at": "2026-12-30T01:15+01:00",
-      "impact": 3
+      "impact": 1
     },
     {
       "id": "7c1b294e949da4d8",
@@ -1462,7 +1462,7 @@
       "title_pl": "Kontrakty terminowe na akcje USA stabilne po spadkach na Wall Street w oczekiwaniu na protokół Fed",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVmZObGh3R0p4SE1hczFrMkxSV01LUlp2NDl1STVxakFHVGppQ25VNk1Ec19EVjNkTU15Z1puMnlSVzlmM3I1ZzV4WGx1VDNfUlBwS1FiU3R3UTh4OG5DNDc1cjF4VldrN1Bqd1ZsYzFQTXh2U255dnlWWTZBd29GY0hERThhRUJDcXJ0SUJUSjRlRk9RU0l3WWFMTWZQa2M0X01aWjZxNUVjajNSZXFNenlDdWpMZEREc3NhME93?oc=5",
       "published_at": "2026-12-30T01:05+01:00",
-      "impact": 3
+      "impact": 1
     },
     {
       "id": "f5ed6ab653fa27a1",
@@ -1470,7 +1470,7 @@
       "title_pl": "Trump nazywa Rezerwę Federalną „największym i najbardziej niebezpiecznym wrogiem” USA",
       "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxOcGtnMXJvSTROTXg1N0w2TU9PUUlqNkJxWXdvSG96LXlQZnBjaVdBalRhUngxbnBaOE56Q2R6ajdLRW55bGUwUTJmakpNVHBfaEcwWFN4Nll1ODF3cmZFN19YRmVBNmJnb0N6YWJlUl9yY1dsSm8wbGhlbmpEU0RsdVRxOGptWEJReFVDOGJDbWxfejhpRDJrb0d0MmNVQ0NpRm9VNWYxQXZsY09TRFliOFVGeE1aOG1yTXJQSHlLWkxzamFUQ1ZKZ2dyNlFnb3EyNnR6SjhfcTdCQU1NRWVTQmMwTUpMRmp5Rk10UFJpS3V6NVpDMUZfYjM3RHNkd05hNXNtV0Y1eTZ2Zmg0RjA4d0FZSmVrNS1pWU5SMHh4TTIzZk5qNUVtWUhMbGs4R3Nfdnc1LWhPYXdwaWxaSUNZQzhBcHBoUi1aVEdLUTRibTlfR0U?oc=5",
       "published_at": "2026-12-30T00:32+01:00",
-      "impact": 3
+      "impact": 1
     },
     {
       "id": "788c27a28f53d87f",
@@ -1478,7 +1478,7 @@
       "title_pl": "S&P 500 i Nasdaq spadają z powodu obaw o sztuczną inteligencję i rosnących rentowności obligacji",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYTVmd1RReGpOa2pob25VNkYyZV9BWWlJcXRsTS15TFBRc1EyVmhJUUZQQ3NEWHlpY3pIdFJrbmVlWFJfRk9IY01xdVhmLUtiWWtJNTNVNlk5anBOcmpkUW85bXNvdUJWdGdJMXd4NjAxTjNiQV9jdlVyZXhQWF9DWHdqVHpmbnF3UUNtNU50MTZGQ2hSa0VhSm90VWk4X1E?oc=5",
       "published_at": "2026-12-29T23:46+01:00",
-      "impact": 3
+      "impact": 1
     },
     {
       "id": "8b10862547c22686",
@@ -1486,7 +1486,7 @@
       "title_pl": "Główne indeksy na Wall Street spadają drugi dzień z rzędu z powodu ataku na Google",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1tTmJCbGJtX1hvMWQ2WjZLYVctbG5YcXhPNFJuYWpfbEhBWmM0dm1rNjJmdE54amdwWWtPN2FUNHBuRFBXWWtSYXdBRnJJMzZicGxXRkRzTjY3eFRNVlkyV2FJaW1NVkN2N0VoaEd30gFmQVVfeXFMT1JjQUtkOGtlVjhBOEtRajZTWU9RVW9YQTgxS1lhbXNXbERUZmkxMXpfb3F5UkhOSE9kR2JKTEFWQUEzVXlWLVRVVGZYVTJqeE40dG9tUHJUYlFEbWRaQWRNbmxnWHVR?oc=5",
       "published_at": "2026-12-29T23:45+01:00",
-      "impact": 3
+      "impact": 1
     },
     {
       "id": "10d01aee912c579a",
@@ -1494,7 +1494,7 @@
       "title_pl": "Bank Of Montreal (BMO): Obligacje oferują do 62% zwrotu, jeśli S&P 500 wzrośnie do 2032 r.",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOFc1b01Vb2F2cjYwVGRNamdKWmVjd0NKYzIxV2Qydm5uS0ZkeE1ZUHBmNVNqYnd2Yk9UNDFEd0NFZFNzajZYWEN3RUJHbmhNenVwSU96YmFxYTdSdVF4RktnMzhzeXlmZk5XMEM2cEJ1WnNTN3pLbTNnYVNMWjhfZk5Jd0MyQ0Rs?oc=5",
       "published_at": "2026-12-29T23:24+01:00",
-      "impact": 3
+      "impact": 2
     },
     {
       "id": "903f2499c8c193ff",
@@ -1502,7 +1502,7 @@
       "title_pl": "Trump sugeruje motyw giełdowy za swoimi uderzeniami wojskowymi: 'raj na Kubie?'",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVWRDRExVTzBtSWRIWFBXaDF4eEEyVW44YnFSbWVmakFEMjdycTFtMHR3ekY4MXVnNnFQU1F6WWpzbnptTU9iNDJPX1E3Q285ODRnMVRwQllLUGZPcGhUNjBXZmpJNGlyNjl3bEJCUUgzeFZ5M1NyRUppa2ZRRzdxSmFhUXZHbWNCQnBoTndXTXVlZUV6MVl1Z1AxZEhReW9Idkd5NWdzem1ndw?oc=5",
       "published_at": "2026-12-29T23:16+01:00",
-      "impact": 3
+      "impact": 2
     },
     {
       "id": "4db61de1a56284e7",
@@ -1518,7 +1518,7 @@
       "title_pl": "Sędzia uznaje, że Trump prawdopodobnie narusza konstytucję wpisami na Truth Social przekazywanymi Wall Street",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZWk4cWZiTnR1YjhuUzBmMTFOaUFxS3puRFJtY1VYUjM2OU5ZQ091ZmtzUEtsTWhkTm5YcXRwV05OUUswakZEb3JDYTlPWmhlOHE5STVuUGtQN1NFUDVjR0RJU192SWl6WnVtVGFlcFkyWUNOclRLRWdIbG83d1BjVmdkZXc2MTI1aUk1eg?oc=5",
       "published_at": "2026-12-29T22:59+01:00",
-      "impact": 3
+      "impact": 1
     },
     {
       "id": "231334298e903c70",
@@ -1526,7 +1526,7 @@
       "title_pl": "Wall Street zdecydowanie stoi za sztuczną inteligencją SoundHound (NASDAQ: SOUN) pomimo ostrzeżenia analityka AI i spadku o 73%",
       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxObVNUcTdRVC02WklCWGRIdmhZZVJDNUx2ZUUzY2VFOE9uYmNDZ0Y3YlNvSUl0d081STRwb0RvNHByS1d3VDJwU1RYZ2xPaG9YUUlSS3ExeVNITlU0Uk9reHJ2cnk2ZmNQbG9RRTZRYm5IRXBJWjl1YjFVcGp0WTBlMFlDNWo2MzBKNXl5YXN2eHo0SFRsalo4QmIzNnZVWURwVTE4M2xFaXRpMDZ5LUJDN2F4enI3RXhWblYxNlI3bTJ6TXBUOVhiSElKLW1GbjlyQUludm9uQ2sybmNLMXpma2V3?oc=5",
       "published_at": "2026-12-29T22:50+01:00",
-      "impact": 3
+      "impact": 1
     },
     {
       "id": "884796cf1443dc20",
@@ -1534,7 +1534,7 @@
       "title_pl": "Giełdy w USA spadają wraz ze wzrostem rentowności obligacji przed protokołami Fed",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRlFLYWdUQk5JdUY4dHpQNFhkMlhPQ0dkcUhsTnpKaW1MbXlHUm1JcVQxVFc3TlpHVTNVX0VSLURMdk9nTFRjQkZDUVpDdXhpZWtkUkU3NmotZnpxMG5aekxDSFNPclZOUVI1N1o3LVFWdzM3WEl3T2h6bGd5aEhscU1DeXk1c2pqSEE?oc=5",
       "published_at": "2026-12-29T22:43+01:00",
-      "impact": 3
+      "impact": 1
     },
     {
       "id": "0d6b903c228d0801",
@@ -1542,7 +1542,7 @@
       "title_pl": "Amerykańskie chipy AI znalezione w irańskich dronach bojowych pomimo zakazu eksportu",
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQZFhWNkR6cTBWcFJwOGhJcEh1OWpRV2NpcjUwRUVrTXhrYjdTMVR5WlJxdlI5Rjl4cndHeDFkWks3X011RVpBTjVEWnl5bHBRM3E2azRkaVdYNER0bDl5cElhT1BKUmxyYWNwN0dldHZWNmdsLXkxSXJfZ3FnUHlyekxUX3RrZi11cGdvamJzcHE4UkY0TnFheXZUb1BUS1FMODI0cWh3dEdkMzZITFJCQWJMdkZHOXMwM3UzR2ZQbWhJZmQ0NVktM3l2NGwxbWs?oc=5",
       "published_at": "2026-12-29T22:25+01:00",
-      "impact": 3
+      "impact": 2
     },
     {
       "id": "03cd988b619346a1",
@@ -1566,7 +1566,7 @@
       "title_pl": "Akcje AI o wartości 2,6 miliarda dolarów powiązane z Nvidią odbiły po spadku o 11%.",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORHRKTkV3VTdLcDB4WUg0ZDA3eGtaQXh6aTdhTUJxMTRlX2xhNWVvZ2lYZFN6dzlXYlpYRlBadFF4VGxzZlhDdm9nUDBJSGlMYkxXLXE1YWc2QldLU1VsRmZrbTFUUU1yMThOVF9YUjBmZlhuaWZtTFl1SDE4ZTNYb1NkT3ZTNk1UTU5XMEJJOFFfVldzUDc0bkZXWllXOVU?oc=5",
       "published_at": "2026-12-29T21:07+01:00",
-      "impact": 3
+      "impact": 2
     },
     {
       "id": "f8ea91e1410b7fd7",
@@ -1582,7 +1582,7 @@
       "title_pl": "„NVIDIA rygorystycznie przestrzega stałych cen” – mówi Elon Musk, wycofując się z rozmów o rabacie SpaceX. Akcje NVDA straciły w tym roku 25%.",
       "url": "https://247wallst.com/investing/2026/12/29/nvidia-is-rigorous-about-consistent-pricing-says-elon-musk-pushing-back-on-talk-of-a-spacex-discount-nvda-stock-has-lost-25-this-year/?.tsrc=rss",
       "published_at": "2026-12-29T20:55+01:00",
-      "impact": 3
+      "impact": 2
     },
     {
       "id": "2781a00dd5908995",
@@ -1590,7 +1590,7 @@
       "title_pl": "Ropa Brent spada na zamknięciu o 0,87% do 89,37 USD za baryłkę",
       "url": "https://www.financialjuice.com/News/9910832/Brent-crude-futures-settle-at-8937bbl-down-78-cents-087.aspx?xy=rss",
       "published_at": "2026-12-29T20:40+01:00",
-      "impact": 3
+      "impact": 1
     },
     {
       "id": "5f7bee0a0b6a2211",
@@ -1606,7 +1606,7 @@
       "title_pl": "Kontrakty na ropę WTI zamykają się na poziomie 78,93 USD za baryłkę",
       "url": "https://www.financialjuice.com/News/9910823/NYMEX-WTI-crude-futures-settle-at-7893-a-barrel-down-96-cents-120.aspx?xy=rss",
       "published_at": "2026-12-29T20:30+01:00",
-      "impact": 3
+      "impact": 1
     },
     {
       "id": "6e850498fa3bfcc0",
@@ -1614,7 +1614,7 @@
       "title_pl": "S&P 500 stracił 200-dniowy okres 229 razy. 22 Doprowadziło do 10% spadku SP:SPX przez AlgoNexta",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQUotbGl0Q3NIeWp4c3FEaFRRUHNQTVJpVTBTOGNYWGFBYWowRk5CVkdtOHVtQ29qdzY3S241b0lqejY1SW1TaEU3SHdBa0wyWVJoWGRubzBMRzBnQ25mV1l2NHgxcWplMDY0XzVDc0ExU0tuekNKdzJZUEJQV3lEcFJZZ0h2ME9UYXFwd3ZxblVKSTVYTU0weXk3TVBWTFJ2WElIZA?oc=5",
       "published_at": "2026-12-29T20:23+01:00",
-      "impact": 3
+      "impact": 2
     },
     {
       "id": "ded5e865ecff2d5c",
@@ -1630,7 +1630,7 @@
       "title_pl": "Protokoły FOMC i zapasy ropy wśród kluczowych danych opublikowanych w środę",
       "url": "https://www.investing.com/news/stock-market-news/fomc-minutes-and-oil-inventories-among-key-data-due-wednesday-93CH-5106393",
       "published_at": "2026-12-29T20:00+01:00",
-      "impact": 3
+      "impact": 2
     },
     {
       "id": "209e5f2463448c5e",
@@ -1638,7 +1638,7 @@
       "title_pl": "SK Hynix spada o 4% obok Micronu po usunięciu CXMT z czarnej listy",
       "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQdzZjRjdWMmRJa0ZUcmFhbGJmVllsX29aUDNhdUtSVG01ZGZfZ2h0UGxLX1BOc2pwcVVKWm1nN3ZUOHhvekN4N2NaMU43ekJPUUo5QXVERmRFRnh1eXlkWW95QkhETHVkUGVSZFQzbXhyX05vM0dwMVVrbGNabFZESXhXUDJNZG50WGs1ZWRLVV9jelNpTmVWMXQxTXBLeUNsa2w5OGlyU3NYMkRTallOLUFPX21aZjJucEw5WFhpeXlzQW1oeVROaFc0ekt5d1Y0b0NqNTl3bXk2OGstTWtTYVJscmFMNXlhdHhPYkZBZEJmQ3NRVGFucXItT0xSRHQ1NmtkVHlRRQ?oc=5",
       "published_at": "2026-12-29T19:48+01:00",
-      "impact": 3
+      "impact": 1
     },
     {
       "id": "49acfae0fe76184e",
@@ -1646,7 +1646,7 @@
       "title_pl": "Gospodarka zerowa netto? PKB może nie wykazywać wzrostu na koniec 2026 r. – ale nie dajcie się zwieść.",
       "url": "https://www.marketwatch.com/story/net-zero-economy-gdp-could-show-no-growth-at-the-end-of-2026-but-dont-be-fooled-19fd449b?mod=mw_rss_topstories",
       "published_at": "2026-12-29T19:43+01:00",
-      "impact": 3
+      "impact": 2
     },
     {
       "id": "e8710d753502a103",
@@ -1654,7 +1654,7 @@
       "title_pl": "Spadek indeksu S&P 500 IonQ oznacza 10% wzrost zamiast wyprzedaży",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbzRvRDE0LXZ0RnZFVkRMMDIyd2x5R21IejhRN0RqS2RHek9nam01dnlITV8zekVVU0hNazhGcGFqVUVjTHAtNEpWOVNPaU1CSjBzUGpMMnYxMUJ6TDlWOVRPVDNpSVBmNEoxaWIzT0lieGRaQTFnMHdXWW5vcjJwdDc5clpuSWF1UWk2bTd1SUhveVdvNzlJcEp3YlpzRDAxeHhFdGI2QVA?oc=5",
       "published_at": "2026-12-29T18:43+01:00",
-      "impact": 3
+      "impact": 2
     },
     {
       "id": "6904a5f11cb7e804",
@@ -1662,7 +1662,7 @@
       "title_pl": "Akcje wahają się, a obligacje spadają przed publikacją protokołu Fed",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObW5ScWRHSXlYcDlyVkFCTzRERkNQYzlDeHJqa1o2U2dlTENfTWVoc1FINkxDVF81a0cyUktPTWZnTWdOM1pWVS1oUWo3dVd2VE1qaGlFdjRJSE0xdmh2ZzlrQ29VU3dHSXZEWTA5UnF4ZWxfcVBORDRHUjZIX196QzEwcVBUQ0cteUhuQmxheU53ODVH?oc=5",
       "published_at": "2026-12-29T18:27+01:00",
-      "impact": 3
+      "impact": 2
     },
     {
       "id": "76cb3271fc9cf5a8",
@@ -1686,7 +1686,7 @@
       "title_pl": "Akcje spółek cybernetycznych rosną w związku z naruszeniem sztucznej inteligencji Alphabet, a także nasze kolejne posunięcia w sprawie Anthropic i SpaceX",
       "url": "https://www.cnbc.com/investingclub/2026/12/29/cyber-stocks-up-on-alphabet-ai-breach-next-moves-on-anthropic-spacex.html",
       "published_at": "2026-12-29T17:16+01:00",
-      "impact": 3
+      "impact": 4
     },
     {
       "id": "7bfadcaacfa114b9",
@@ -1694,7 +1694,7 @@
       "title_pl": "Wiceprezydent USA Vance i Alon z Izraela omówią dalsze kroki w wojnie z Iranem",
       "url": "https://www.financialjuice.com/News/9910647/US-VP-Vance-and-Israels-Alon-to-discuss-way-forward-in-Iran-war---Axios.aspx?xy=rss",
       "published_at": "2026-12-29T16:52+01:00",
-      "impact": 4
+      "impact": 3
     },
     {
       "id": "0857220ab826af20",
@@ -1734,7 +1734,7 @@
       "title_pl": "Nvidia odbija po wyprzedaży na otwarciu sesji w USA",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQcTNWaEFJczJqa1QwdmdFUHd1eUE3OHg5M2NCbUNsSFRlYkxQNjk1RUcteWtKX3lNOE14WG9NVGdRR3BGd1lBV09rNGQ5dmpCX1QyeWwtMVVuLXJucEZPaWlmUXdWdEM2SDFwbFRJaC1uMUtUSFRoMTVtU2ZmYUhtdkR6dWVhMEdCdVJwbmdmMEpFbklWekV2Znl0cmxvWWlycEFENjRiU3BxeHJVMTBNdGItM3l3MWdKbUlpdlR6cDRYWE9ta3c3Ti130gHSAUFVX3lxTE55SWxpdGdWbFZwUDBSWmhmSXFtUktoNDhYQzdCaGUxLXEtWl9JNmViLWtuWUQ0V3F5bnRnYmk5eWR3WjVBTVZMMS1XVHlLTUtXZ1BQMGtaY3o2SnFydG5DNDNGcHJXU1dJbnFNZk1Odi1Vb1pkbGRDd2pjZTRkLW5ZTFV1c0hManhyaXBPVi00RlhGb3dpdm1hNFVkQmNwSFFXaVZKUjBDX1cyb0I0ellzbTc3ZFEtRUlCYTZEQnVpQTlBWHczN0ZKbk1DOUxzRW9xZw?oc=5",
       "published_at": "2026-12-29T15:39+01:00",
-      "impact": 3
+      "impact": 1
     },
     {
       "id": "8f52ffd66d10384d",
@@ -1742,7 +1742,7 @@
       "title_pl": "Rentowności obligacji skarbowych rosną powyżej 5% przed publikacją protokołu Fed",
       "url": "https://www.cnbc.com/2026/12/29/treasury-yields-holiday-week.html",
       "published_at": "2026-12-29T14:09+01:00",
-      "impact": 3
+      "impact": 2
     },
     {
       "id": "2ea286c4aae1ce81",
@@ -1750,7 +1750,7 @@
       "title_pl": "Kontrakty na akcje spadają, gdyż inwestorów niepokoją odnowione napięcia geopolityczne",
       "url": "https://finance.yahoo.com/markets/articles/stock-futures-fall-investors-assess-123722585.html?.tsrc=rss",
       "published_at": "2026-12-29T13:37+01:00",
-      "impact": 3
+      "impact": 2
     },
     {
       "id": "91a84c408ee1c8be",
@@ -1758,7 +1758,7 @@
       "title_pl": "Spadek kontraktów terminowych na S&P 500; największe spadki notują Lincoln National i IonQ",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNXpTLTRZcmt5cVU5UDcySmxJdXp5dnVtVkpVd0JwNTVqTTFNOElMY3JySUhVbEpXdlRqTkZQbzYwLWMtUldtQ3lXRlU1UGRXY0ZwX3ZsOWJVRTdEUkxqSUxNNzBjTTE2QXNkaV9MXzZSeEVfR2dOdWlEcUZGNXJuNE9OVU9wc1FVVm85SFRZNmxhVERaSW9XTF9LZWhuZloyNXU2X2JDVHN6anRnUjFJ?oc=5",
       "published_at": "2026-12-29T13:30+01:00",
-      "impact": 3
+      "impact": 1
     },
     {
       "id": "fd5ad7bc9eca8a29",
@@ -1766,7 +1766,7 @@
       "title_pl": "Kontrakty terminowe na Wall Street niżej w obliczu rosnących rentowności obligacji",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRTVZQ281N1pVQUl2NXJGTzNDUVlLSHljNERhSmR0QzlESTZjTXJoVGlBLTVhUVNFMENxSk1KUkJpUVhBNkpLRjBhbU1sejVXOW0ybEg4bDBkci1DZS1jNERaamE5YnJRak5udERHWTUydXBNcDVoZHFVLTRGajBydUowQmZvWGwzbi1nVGxaUE5VbjlwOFhwd0I4MmpKLXM?oc=5",
       "published_at": "2026-12-29T13:22+01:00",
-      "impact": 3
+      "impact": 1
     },
     {
       "id": "64055f43437f4270",
@@ -1782,7 +1782,7 @@
       "title_pl": "Amerykańska gospodarka w 2026 roku: Szok energetyczny podbił inflację, a Fed podniósł stopy",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcUU2WEhDM0FTak9DcENXOHBtTGNTQktCTW14di04YXpRSEN4QllIOGsyMWFVV0FTZ0tIVEJrRFRxT2RqQ3F5U1RMMUZ4OWJaU1cyQUN1QkJTdXlWdFVkWW9ONS1wZEp6SlVfY3BIbTlfYmlFNmxPdGJFZTZnVXJDTVJSSDZMWmx5WjE1Rm5IME9GVFc1a05zV2s5REo1TWlSY3pZb0xPVkRkQQ?oc=5",
       "published_at": "2026-12-29T13:02+01:00",
-      "impact": 3
+      "impact": 2
     },
     {
       "id": "69f01e09e2f73547",
@@ -1790,7 +1790,7 @@
       "title_pl": "Akcje Nvidii stawiają czoła większemu zagrożeniu niż skandal z udziałem szefa spółki",
       "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPWmdQSUx3N0w0akJYdHZ1MWw0NWQtLXVUYko1cmdvaXFvVU0zeG5zalpRaFJndHpmMl9pUHdMWFZhN0hUUFRwenRqalhfLTE0VzM2NUNQdnZ6UHowRDgtSXRlZGMzYmJhanRMUEE1N3RLM2R4NHIxU3ZNWXNOLVdrUW1CWXk0V3RlQ0oxcnFweC1icTgyZnphV2NiMjJlX2JkSGRYenZoQnBuN29hUUx2ZUpOSm5TM2xmNlFnRmp6UW8wWUtMNnV6c0VlTVpESjNZb2FiNDNsSklKYmMwNnJXWmN4eFFUemZjNE5VM0paZndROEZDdFF0X0ZLZlVlUllrX281UEhjamJKalJjdzNz?oc=5",
       "published_at": "2026-12-29T11:45+01:00",
-      "impact": 3
+      "impact": 2
     },
     {
       "id": "879b37ea83c8b92c",
@@ -1798,7 +1798,7 @@
       "title_pl": "Prognozy finansowe: co dalej z inflacją, stopami procentowymi, cenami nieruchomości i scoringiem kredytowym",
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNdlNLTU4xdG1wUWVUbkZVM2ZEeW9Oa1hfUUk1ai1ETlRlM1BOazJPc1RUWHd1ZjVhcWRYNEdvempTMVl1aTdYeUhmYTF1alRUeGZzdDA2T1VxTWlmbTdxX0psaEQwV1hxQ2VCMF9ZTW9iUFBFR3dOYnV0N1NoWGVUUjczSTZtVzZCRFN0UjEwc2JLbVZTcTgtTWJrb1pyajZPNFdQNnlVT0RNRy1qbVpSbXVzRmY0VFNleThrNDFEbDJ3ZTFyd1ppSnV4M0RXZ1Y2ZXFfNGYzc3IxMVRld2c?oc=5",
       "published_at": "2026-12-29T10:48+01:00",
-      "impact": 3
+      "impact": 2
     },
     {
       "id": "89b7294216f002e8",
@@ -1814,7 +1814,7 @@
       "title_pl": "SpaceX potrzebuje kapitału na zakupy chipów Nvidia o wartości 250 miliardów dolarów",
       "url": "https://www.tikr.com/blog/take-the-capital-when-its-available-says-goldmans-ceo-spacex-needs-it-for-a-reported-250-billion-of-nvidia-chips?ref=yahoofinance&tlnk=yf-261229-hppfp7g6&.tsrc=rss",
       "published_at": "2026-12-29T07:42+01:00",
-      "impact": 3
+      "impact": 2
     },
     {
       "id": "e115b76ab63ef96b",
@@ -1830,7 +1830,7 @@
       "title_pl": "Rynki w USA dziś: USA Rare Earth, MP Materials i inne spółki metali ziem rzadkich rosną po eskalacji wojny handlowej USA-Chiny",
       "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQTTlQNHhKeU56MEhsU3BYSjdJeGRHM0NndWFHT2FzOVNYYmdsWnJiSEdDZk5MMEh2QkxmZnpNY0gzRHlYYldkRjQ2dWc0ZDBubFdkUkR2UDg5cy1ST0pvWmZ5bXA0NkZlSU5odmpiLUxsOXhqdkNUTTloM3RwLUVIUGFQczBNbmhzM3BtUG9VWTdlV1YxczJ3SUtNM3dFM2lsbUdOYU01emtxelFuMG1TNzU4bzNNN2VPMFpoOFJSVkMyczJsNDJBSjllamN2NFFfdnVjSm5uWHdYTGFwcE9hM0ZKMzVIcTFFNG1CblpkZV9Pd0FxOTg4aHcyNDRvenlEWWg0ZUpvbFMxLW56Q28tbHZCaXXSAZoCQVVfeXFMTUpJZmxzdXU3SmFlRUFqT09yOFVORTBnclVaNEEtM0lvNlZYNEVHVGt4TWZJYk1JWFczR05IcU1HTF9IXzZzS1gxejdldURPM1hYRURFMTBxYWdQREVWSWNYdDVnU041WVpYU084TUZCeDBWMlcyRGg0X0hWcDBSenlEaV8xTEJvcHJwZGg4d2hjSWpVOEc3dVVkaEZPSExFcGNHNzJ4Z1AyNm5GMUd1Mk1ueDRSLTJkZFVBQzZuV1JyUGFvbmxpMlUwb2E3SkM5ZTdoV2x3aDR2WVM0V2cwTURFS3ZJSnJERUx2azBGT3g0Uzh1MHBFUll0S0hJaUtwYVhrZXd3SzRoVWozS2c2NXpPZXhLUjBrb0RB?oc=5",
       "published_at": "2026-12-29T03:31+01:00",
-      "impact": 3
+      "impact": 2
     },
     {
       "id": "80baaf167fbc72a0",
@@ -1838,7 +1838,7 @@
       "title_pl": "Minister spraw zagranicznych Chin dąży do pokojowego rozwiązania sporów",
       "url": "https://www.financialjuice.com/News/9909921/Chinas-foreign-minister-we-continue-advancing-peace-talks-and-political-resolution-of-hotspot-issues.aspx?xy=rss",
       "published_at": "2026-12-29T03:01+01:00",
-      "impact": 4
+      "impact": 2
     },
     {
       "id": "364c38021fe66746",
@@ -1846,7 +1846,7 @@
       "title_pl": "Dyrektor generalny Microsoftu ostudza największy zakład Wall Street",
       "url": "https://www.thestreet.com/technology/microsoft-ceo-satya-nadella-cools-wall-street-ai-hype?.tsrc=rss",
       "published_at": "2026-12-29T02:03+01:00",
-      "impact": 3
+      "impact": 2
     },
     {
       "id": "37f238256503655c",
@@ -1854,7 +1854,7 @@
       "title_pl": "Dowództwo Centcom USA zniszczyło irańskiego drona morskiego w Cieśninie Ormuz",
       "url": "https://www.financialjuice.com/News/9909788/US-Central-Command-destroyed-iranian-sea-drone-suspected-of-planting-mines-in-Strait-of-Hormuz.aspx?xy=rss",
       "published_at": "2026-12-29T00:32+01:00",
-      "impact": 4
+      "impact": 3
     },
     {
       "id": "3ccffc53c25ab2c5",
@@ -1862,7 +1862,7 @@
       "title_pl": "Notowania indeksów: Nasdaq traci 97 punktów",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdzVzWV9DQWw5NkRvWENab3YyWXd4OHdyRERZb2dkQkNGUmg5c3JjMWNGSF9UeFpnZWRVRWpiMUtVaE1hTE43bFVoZElDRVlrNmFnemtKWVpuS21DMkUxcFJWdWVsXzhlcjFKVFdNRHRGRWk1bmFpQzFTSzNQLWx1blBZR2xWRW5LeksyZEdBZXQ?oc=5",
       "published_at": "2026-12-28T22:34+01:00",
-      "impact": 3
+      "impact": 2
     },
     {
       "id": "fb0e3f5b62e6cf86",
@@ -1870,7 +1870,7 @@
       "title_pl": "Trump chce niższych stóp procentowych, Wall Street debatuje nad ich poziomem",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZHV2ZnBLV2NpaExLUkJnaEFGUUpNNnQzdmhRZzNTY3F1SXp4S015ZkxRSWlvVVhZelJSZjNSV2RGbVJKMUZhV0VJRlZVb2Q1V0hrZGg0SHBobTJNYWotM1dzeDFKZ2QzSElsemdHRVV4aFFVV2tBRXhWT2h2ZUxfQUNGRWprdw?oc=5",
       "published_at": "2026-12-28T22:21+01:00",
-      "impact": 3
+      "impact": 1
     },
     {
       "id": "e720d0b9bece37af",
@@ -1878,7 +1878,7 @@
       "title_pl": "Kontrakty terminowe na ropę Brent ustalają się na poziomie 90,15 USD/bbl, co oznacza spadek o 65 centów, 0,72%",
       "url": "https://www.financialjuice.com/News/9909647/Brent-crude-futures-settle-at-9015bbl-down-65-cents-072.aspx?xy=rss",
       "published_at": "2026-12-28T20:53+01:00",
-      "impact": 3
+      "impact": 1
     },
     {
       "id": "fe4404097e9d5ce8",
@@ -1894,7 +1894,7 @@
       "title_pl": "NVIDIA (NVDA): Postawa niedowagi szkodzi, ponieważ popyt na infrastrukturę AI napędza wzrost akcji",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZjFYTGFWU1FvOU9nbGY5bHcwRzNFQjhubWt4LWhib1RjZGRjRHVQS0RtWkl6UkZlR3BKNl9MMjlZNUs2UEdwTjFSOGNSMFJ1TWxVVjJRSTVkREh5RkFJV05CNmdSMjRUNzRLSGp2R0lRRV9xdmoyRVFWMWVMU2JRaXJtSjFXZFJyT2thRWdlblUtQV9JMnJ1Vk1qWkpfdWowNkdQa0U3Zw?oc=5",
       "published_at": "2026-12-28T20:33+01:00",
-      "impact": 3
+      "impact": 2
     },
     {
       "id": "f712332791f24c69",
@@ -1902,7 +1902,7 @@
       "title_pl": "Kontrakty terminowe na ropę NYMEX WTI ustalają się na poziomie 79,89 dolarów za baryłkę, co oznacza spadek o 1,04 dolarów, 1,29%",
       "url": "https://www.financialjuice.com/News/9909632/NYMEX-WTI-crude-futures-settle-at-7989-a-barrel-down-104-129.aspx?xy=rss",
       "published_at": "2026-12-28T20:31+01:00",
-      "impact": 3
+      "impact": 1
     },
     {
       "id": "27ab1ab84ce0a951",
@@ -1942,7 +1942,7 @@
       "title_pl": "Paul Krugman mówi, że rynki postrzegają Trumpa jako „bezsilnego klauna” w związku z jego atakami na Rezerwę Federalną",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPX2JSeGw4aGFpdW01Q0hfMUpWUUJjTWpteGYtVndnbjVfamdZbU8zY1d6YVJsSFZaTXg4NVdrY2pYVHV3RDVnVGk3ZTRGUDBKLWJSUzFRQ2UwV21fUUdzN1BIYUxwMHh3d0lkVEtVdVZHNFJNQTlja1pKZzQteUpQcGFHYw?oc=5",
       "published_at": "2026-12-30T16:36+01:00",
-      "impact": 3
+      "impact": 1
     },
     {
       "id": "34ca29a12f3803d2",

@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T19:33:38+01:00",
-  "updated_label": "Historia zaktualizowana: 30.12.2026 19:33 (czas PL)",
+  "updated_at": "2026-12-30T19:35:50+01:00",
+  "updated_label": "Historia zaktualizowana: 30.12.2026 19:35 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2026-12-30T18:01:40+00:00",
   "last_headline_attempt_at": "2026-12-30T18:01:40+00:00",
@@ -446,7 +446,7 @@
       "title_original": "US Inflation Stays Hot: Why the Federal Reserve May Keep Interest Rates Higher for Longer",
       "summary_pl": "Utrzymująca się inflacja zwiększa ryzyko jastrzębiej polityki banku centralnego.",
       "category": "MAKRO",
-      "impact": 2,
+      "impact": 1,
       "direction": "WZROSTOWY",
       "sentiment_pl": "KORZYSTNA",
       "published_at": "2026-12-30T14:58+01:00",
@@ -456,8 +456,8 @@
       "ai": "gemini",
       "pierwsza_publikacja": "2026-12-30T19:00",
       "wplyw_spozniona": false,
-      "wplyw": 2,
-      "wplyw_pl": "niski",
+      "wplyw": 1,
+      "wplyw_pl": "minimalny",
       "wplyw_powod": "pozostałe (agregator)"
     },
     {
@@ -1254,7 +1254,7 @@
       "title_original": "Bank Of Montreal (BMO): Notes offer up to 62% return if S&P 500 rises through 2032",
       "summary_pl": "Wiadomość rynkowa (Google News Nasdaq / Quantisnow) dotycząca spółek lub nastrojów na giełdzie USA.",
       "category": "RYNEK",
-      "impact": 2,
+      "impact": 1,
       "direction": "WZROSTOWY",
       "sentiment_pl": "KORZYSTNA",
       "published_at": "2026-12-29T23:24+01:00",
@@ -1264,8 +1264,8 @@
       "ai": "fallback",
       "pierwsza_publikacja": "2026-12-30T19:00",
       "wplyw_spozniona": false,
-      "wplyw": 2,
-      "wplyw_pl": "niski",
+      "wplyw": 1,
+      "wplyw_pl": "minimalny",
       "wplyw_powod": "pozostałe (agregator)"
     },
     {
@@ -1554,7 +1554,7 @@
       "title_original": "S&P 500 Lost Its 200-Day 229 Times. 22 Led to a 10% Fall for SP:SPX by AlgoNexta",
       "summary_pl": "Wiadomość rynkowa (Google News Nasdaq / TradingView) dotycząca spółek lub nastrojów na giełdzie USA.",
       "category": "RYNEK",
-      "impact": 2,
+      "impact": 1,
       "direction": "SPADKOWY",
       "sentiment_pl": "NIEKORZYSTNA",
       "published_at": "2026-12-29T20:23+01:00",
@@ -1564,8 +1564,8 @@
       "ai": "fallback",
       "pierwsza_publikacja": "2026-12-30T19:00",
       "wplyw_spozniona": false,
-      "wplyw": 2,
-      "wplyw_pl": "niski",
+      "wplyw": 1,
+      "wplyw_pl": "minimalny",
       "wplyw_powod": "pozostałe (agregator)"
     },
     {
@@ -1654,7 +1654,7 @@
       "title_original": "IonQ's S&P 500 demotion lands as a 10% rally instead of a selloff",
       "summary_pl": "Istotna wiadomość rynkowa (Google News Nasdaq / Quantisnow) – warto obserwować reakcję US100.",
       "category": "RYNEK",
-      "impact": 2,
+      "impact": 1,
       "direction": "WZROSTOWY",
       "sentiment_pl": "KORZYSTNA",
       "published_at": "2026-12-29T18:43+01:00",
@@ -1664,8 +1664,8 @@
       "ai": "fallback",
       "pierwsza_publikacja": "2026-12-30T19:00",
       "wplyw_spozniona": false,
-      "wplyw": 2,
-      "wplyw_pl": "niski",
+      "wplyw": 1,
+      "wplyw_pl": "minimalny",
       "wplyw_powod": "pozostałe (agregator)"
     },
     {
@@ -1977,7 +1977,7 @@
       "title_original": "US Economy in 2026: Energy Shock Lifted Inflation and the Fed Raised Rates Twice",
       "summary_pl": "Wyższa inflacja i zacieśnianie polityki monetarnej przez Fed negatywnie oddziałują na wyceny spółek wzrostowych.",
       "category": "MAKRO",
-      "impact": 2,
+      "impact": 1,
       "direction": "NEUTRALNY",
       "sentiment_pl": "NEUTRALNA",
       "published_at": "2026-12-29T13:02+01:00",
@@ -1988,8 +1988,8 @@
       "translated_by": "gemini",
       "pierwsza_publikacja": "2026-12-30T19:00",
       "wplyw_spozniona": false,
-      "wplyw": 2,
-      "wplyw_pl": "niski",
+      "wplyw": 1,
+      "wplyw_pl": "minimalny",
       "wplyw_powod": "pozostałe (agregator)"
     },
     {
@@ -2019,7 +2019,7 @@
       "title_original": "Financial predictions: What's next for inflation, interest rates, home prices and credit scores",
       "summary_pl": "Informacja makroekonomiczna (Google News Fed / ABC17NEWS), która może wpłynąć na nastroje na Nasdaq 100.",
       "category": "MAKRO",
-      "impact": 2,
+      "impact": 1,
       "direction": "NEUTRALNY",
       "sentiment_pl": "NEUTRALNA",
       "published_at": "2026-12-29T10:48+01:00",
@@ -2029,8 +2029,8 @@
       "ai": "fallback",
       "pierwsza_publikacja": "2026-12-30T19:00",
       "wplyw_spozniona": false,
-      "wplyw": 2,
-      "wplyw_pl": "niski",
+      "wplyw": 1,
+      "wplyw_pl": "minimalny",
       "wplyw_powod": "pozostałe (agregator)"
     },
     {
@@ -2180,7 +2180,7 @@
       "title_original": "Dow Drops 57, Nasdaq Slides 97, S&P 500 Loses 12",
       "summary_pl": "Korekta na technologicznych spółkach sprowadziła Nasdaq na niższe poziomy.",
       "category": "RYNEK",
-      "impact": 2,
+      "impact": 1,
       "direction": "SPADKOWY",
       "sentiment_pl": "NIEKORZYSTNA",
       "published_at": "2026-12-28T22:34+01:00",
@@ -2190,8 +2190,8 @@
       "ai": "gemini",
       "pierwsza_publikacja": "2026-12-30T19:00",
       "wplyw_spozniona": false,
-      "wplyw": 2,
-      "wplyw_pl": "niski",
+      "wplyw": 1,
+      "wplyw_pl": "minimalny",
       "wplyw_powod": "pozostałe (agregator)"
     },
     {
@@ -2542,7 +2542,7 @@
       "title_original": "S&P 500 Futures Drop in Premarket Trading; Public Storage, Liberty Live Holdings A Lead",
       "summary_pl": "Wiadomość rynkowa (Google News Nasdaq / Barron's) dotycząca spółek lub nastrojów na giełdzie USA.",
       "category": "RYNEK",
-      "impact": 2,
+      "impact": 1,
       "direction": "SPADKOWY",
       "sentiment_pl": "NIEKORZYSTNA",
       "published_at": "2026-12-28T13:30+01:00",
@@ -2552,8 +2552,8 @@
       "ai": "fallback",
       "pierwsza_publikacja": "2026-12-30T19:00",
       "wplyw_spozniona": false,
-      "wplyw": 2,
-      "wplyw_pl": "niski",
+      "wplyw": 1,
+      "wplyw_pl": "minimalny",
       "wplyw_powod": "pozostałe (agregator)"
     },
     {
@@ -2622,7 +2622,7 @@
       "title_original": "Trump Calls Fed 'Most Dangerous' and Seeks Rate Cuts",
       "summary_pl": "Informacja makroekonomiczna (Google News Fed / Briefs Finance), która może wpłynąć na nastroje na Nasdaq 100.",
       "category": "MAKRO",
-      "impact": 2,
+      "impact": 1,
       "direction": "WZROSTOWY",
       "sentiment_pl": "KORZYSTNA",
       "published_at": "2026-12-28T12:00+01:00",
@@ -2632,8 +2632,8 @@
       "ai": "fallback",
       "pierwsza_publikacja": "2026-12-30T19:00",
       "wplyw_spozniona": false,
-      "wplyw": 2,
-      "wplyw_pl": "niski",
+      "wplyw": 1,
+      "wplyw_pl": "minimalny",
       "wplyw_powod": "pozostałe (agregator)"
     },
     {
@@ -2742,7 +2742,7 @@
       "title_original": "‘Biggest And Most Dangerous Enemy’: Trump's Fresh Attack On US Federal Reserve",
       "summary_pl": "Istotna wiadomość rynkowa (Google News Fed / News18) – warto obserwować reakcję US100.",
       "category": "RYNEK",
-      "impact": 2,
+      "impact": 1,
       "direction": "NEUTRALNY",
       "sentiment_pl": "NEUTRALNA",
       "published_at": "2026-12-28T03:29+01:00",
@@ -2752,8 +2752,8 @@
       "ai": "fallback",
       "pierwsza_publikacja": "2026-12-30T19:00",
       "wplyw_spozniona": false,
-      "wplyw": 2,
-      "wplyw_pl": "niski",
+      "wplyw": 1,
+      "wplyw_pl": "minimalny",
       "wplyw_powod": "pozostałe (agregator)"
     },
     {
@@ -2822,7 +2822,7 @@
       "title_original": "Trump calls Federal Reserve nation’s ‘most dangerous enemy’; renews demand for lowest interest | Hindustan Times",
       "summary_pl": "Ostre słowa pod adresem banku centralnego zwiększają niepewność polityczną wokół polityki monetarnej.",
       "category": "MAKRO",
-      "impact": 2,
+      "impact": 1,
       "direction": "SPADKOWY",
       "sentiment_pl": "NIEKORZYSTNA",
       "published_at": "2026-12-27T23:41+01:00",
@@ -2832,8 +2832,8 @@
       "ai": "gemini",
       "pierwsza_publikacja": "2026-12-30T19:00",
       "wplyw_spozniona": false,
-      "wplyw": 2,
-      "wplyw_pl": "niski",
+      "wplyw": 1,
+      "wplyw_pl": "minimalny",
       "wplyw_powod": "pozostałe (agregator)"
     },
     {
@@ -3203,7 +3203,7 @@
       "title_original": "U.S. Treasury Yield Spread Narrows to Two-Year Low on Prospect of More Fed Hikes",
       "summary_pl": "Informacja makroekonomiczna (Google News Nasdaq / WSJ), która może wpłynąć na nastroje na Nasdaq 100.",
       "category": "MAKRO",
-      "impact": 2,
+      "impact": 1,
       "direction": "NEUTRALNY",
       "published_at": "2026-12-26T07:07+01:00",
       "datetime_pl": "26.12.2026 07:07",
@@ -3213,8 +3213,8 @@
       "sentiment_pl": "NEUTRALNA",
       "pierwsza_publikacja": "2026-12-30T19:00",
       "wplyw_spozniona": false,
-      "wplyw": 2,
-      "wplyw_pl": "niski",
+      "wplyw": 1,
+      "wplyw_pl": "minimalny",
       "wplyw_powod": "pozostałe (agregator)"
     },
     {
@@ -3243,7 +3243,7 @@
       "title_original": "Fed’s favored inflation measure shows prices climbed 3.8% last month, above central bank’s target",
       "summary_pl": "Podwyższona inflacja oddala perspektywy obniżek stóp procentowych.",
       "category": "MAKRO",
-      "impact": 2,
+      "impact": 1,
       "direction": "SPADKOWY",
       "published_at": "2026-12-26T06:00+01:00",
       "datetime_pl": "26.12.2026 06:00",
@@ -3253,8 +3253,8 @@
       "sentiment_pl": "NIEKORZYSTNA",
       "pierwsza_publikacja": "2026-12-30T19:00",
       "wplyw_spozniona": false,
-      "wplyw": 2,
-      "wplyw_pl": "niski",
+      "wplyw": 1,
+      "wplyw_pl": "minimalny",
       "wplyw_powod": "pozostałe (agregator)"
     },
     {
@@ -3283,7 +3283,7 @@
       "title_original": "US companies keep raising prices, adding to inflation pressures on Fed",
       "summary_pl": "Informacja makroekonomiczna (Google News Fed / BGNES), która może wpłynąć na nastroje na Nasdaq 100.",
       "category": "MAKRO",
-      "impact": 2,
+      "impact": 1,
       "direction": "NEUTRALNY",
       "published_at": "2026-12-26T04:30+01:00",
       "datetime_pl": "26.12.2026 04:30",
@@ -3294,8 +3294,8 @@
       "sentiment_pl": "NEUTRALNA",
       "pierwsza_publikacja": "2026-12-30T19:00",
       "wplyw_spozniona": false,
-      "wplyw": 2,
-      "wplyw_pl": "niski",
+      "wplyw": 1,
+      "wplyw_pl": "minimalny",
       "wplyw_powod": "pozostałe (agregator)"
     },
     {
@@ -3365,7 +3365,7 @@
       "title_original": "Dow Drops 100, Nasdaq Adds 84, S&P 500 Inches Up 5",
       "summary_pl": "Wiadomość rynkowa (Google News Nasdaq / TV News Check) dotycząca spółek lub nastrojów na giełdzie USA.",
       "category": "RYNEK",
-      "impact": 2,
+      "impact": 1,
       "direction": "SPADKOWY",
       "published_at": "2026-12-25T23:33+01:00",
       "datetime_pl": "25.12.2026 23:33",
@@ -3375,8 +3375,8 @@
       "sentiment_pl": "NIEKORZYSTNA",
       "pierwsza_publikacja": "2026-12-30T19:00",
       "wplyw_spozniona": false,
-      "wplyw": 2,
-      "wplyw_pl": "niski",
+      "wplyw": 1,
+      "wplyw_pl": "minimalny",
       "wplyw_powod": "pozostałe (agregator)"
     },
     {
@@ -3385,7 +3385,7 @@
       "title_original": "US Stocks Rally as Tech Shares Rebound and Inflation Rises",
       "summary_pl": "Informacja makroekonomiczna (Google News Fed / cwibc.co.id), która może wpłynąć na nastroje na Nasdaq 100.",
       "category": "MAKRO",
-      "impact": 2,
+      "impact": 1,
       "direction": "WZROSTOWY",
       "published_at": "2026-12-25T23:22+01:00",
       "datetime_pl": "25.12.2026 23:22",
@@ -3396,8 +3396,8 @@
       "sentiment_pl": "KORZYSTNA",
       "pierwsza_publikacja": "2026-12-30T19:00",
       "wplyw_spozniona": false,
-      "wplyw": 2,
-      "wplyw_pl": "niski",
+      "wplyw": 1,
+      "wplyw_pl": "minimalny",
       "wplyw_powod": "pozostałe (agregator)"
     },
     {
@@ -3594,7 +3594,7 @@
       "title_original": "Fed Gets Another Warning As Inflation Reaches A 3-Year High - TalkMarkets",
       "summary_pl": "Informacja makroekonomiczna (Google News Fed / Howl.link), która może wpłynąć na nastroje na Nasdaq 100.",
       "category": "MAKRO",
-      "impact": 2,
+      "impact": 1,
       "direction": "NEUTRALNY",
       "published_at": "2026-12-25T13:53+01:00",
       "datetime_pl": "25.12.2026 13:53",
@@ -3605,8 +3605,8 @@
       "sentiment_pl": "NEUTRALNA",
       "pierwsza_publikacja": "2026-12-30T19:00",
       "wplyw_spozniona": false,
-      "wplyw": 2,
-      "wplyw_pl": "niski",
+      "wplyw": 1,
+      "wplyw_pl": "minimalny",
       "wplyw_powod": "pozostałe (agregator)"
     },
     {
@@ -4141,7 +4141,7 @@
           "title_original": "US Inflation Stays Hot: Why the Federal Reserve May Keep Interest Rates Higher for Longer",
           "summary_pl": "Utrzymująca się inflacja zwiększa ryzyko jastrzębiej polityki banku centralnego.",
           "category": "MAKRO",
-          "impact": 2,
+          "impact": 1,
           "direction": "WZROSTOWY",
           "sentiment_pl": "KORZYSTNA",
           "published_at": "2026-12-30T14:58+01:00",
@@ -4151,8 +4151,8 @@
           "ai": "gemini",
           "pierwsza_publikacja": "2026-12-30T19:00",
           "wplyw_spozniona": false,
-          "wplyw": 2,
-          "wplyw_pl": "niski",
+          "wplyw": 1,
+          "wplyw_pl": "minimalny",
           "wplyw_powod": "pozostałe (agregator)"
         },
         {
@@ -4958,7 +4958,7 @@
           "title_original": "Bank Of Montreal (BMO): Notes offer up to 62% return if S&P 500 rises through 2032",
           "summary_pl": "Wiadomość rynkowa (Google News Nasdaq / Quantisnow) dotycząca spółek lub nastrojów na giełdzie USA.",
           "category": "RYNEK",
-          "impact": 2,
+          "impact": 1,
           "direction": "WZROSTOWY",
           "sentiment_pl": "KORZYSTNA",
           "published_at": "2026-12-29T23:24+01:00",
@@ -4968,8 +4968,8 @@
           "ai": "fallback",
           "pierwsza_publikacja": "2026-12-30T19:00",
           "wplyw_spozniona": false,
-          "wplyw": 2,
-          "wplyw_pl": "niski",
+          "wplyw": 1,
+          "wplyw_pl": "minimalny",
           "wplyw_powod": "pozostałe (agregator)"
         },
         {
@@ -5258,7 +5258,7 @@
           "title_original": "S&P 500 Lost Its 200-Day 229 Times. 22 Led to a 10% Fall for SP:SPX by AlgoNexta",
           "summary_pl": "Wiadomość rynkowa (Google News Nasdaq / TradingView) dotycząca spółek lub nastrojów na giełdzie USA.",
           "category": "RYNEK",
-          "impact": 2,
+          "impact": 1,
           "direction": "SPADKOWY",
           "sentiment_pl": "NIEKORZYSTNA",
           "published_at": "2026-12-29T20:23+01:00",
@@ -5268,8 +5268,8 @@
           "ai": "fallback",
           "pierwsza_publikacja": "2026-12-30T19:00",
           "wplyw_spozniona": false,
-          "wplyw": 2,
-          "wplyw_pl": "niski",
+          "wplyw": 1,
+          "wplyw_pl": "minimalny",
           "wplyw_powod": "pozostałe (agregator)"
         },
         {
@@ -5358,7 +5358,7 @@
           "title_original": "IonQ's S&P 500 demotion lands as a 10% rally instead of a selloff",
           "summary_pl": "Istotna wiadomość rynkowa (Google News Nasdaq / Quantisnow) – warto obserwować reakcję US100.",
           "category": "RYNEK",
-          "impact": 2,
+          "impact": 1,
           "direction": "WZROSTOWY",
           "sentiment_pl": "KORZYSTNA",
           "published_at": "2026-12-29T18:43+01:00",
@@ -5368,8 +5368,8 @@
           "ai": "fallback",
           "pierwsza_publikacja": "2026-12-30T19:00",
           "wplyw_spozniona": false,
-          "wplyw": 2,
-          "wplyw_pl": "niski",
+          "wplyw": 1,
+          "wplyw_pl": "minimalny",
           "wplyw_powod": "pozostałe (agregator)"
         },
         {
@@ -5681,7 +5681,7 @@
           "title_original": "US Economy in 2026: Energy Shock Lifted Inflation and the Fed Raised Rates Twice",
           "summary_pl": "Wyższa inflacja i zacieśnianie polityki monetarnej przez Fed negatywnie oddziałują na wyceny spółek wzrostowych.",
           "category": "MAKRO",
-          "impact": 2,
+          "impact": 1,
           "direction": "NEUTRALNY",
           "sentiment_pl": "NEUTRALNA",
           "published_at": "2026-12-29T13:02+01:00",
@@ -5692,8 +5692,8 @@
           "translated_by": "gemini",
           "pierwsza_publikacja": "2026-12-30T19:00",
           "wplyw_spozniona": false,
-          "wplyw": 2,
-          "wplyw_pl": "niski",
+          "wplyw": 1,
+          "wplyw_pl": "minimalny",
           "wplyw_powod": "pozostałe (agregator)"
         },
         {
@@ -5723,7 +5723,7 @@
           "title_original": "Financial predictions: What's next for inflation, interest rates, home prices and credit scores",
           "summary_pl": "Informacja makroekonomiczna (Google News Fed / ABC17NEWS), która może wpłynąć na nastroje na Nasdaq 100.",
           "category": "MAKRO",
-          "impact": 2,
+          "impact": 1,
           "direction": "NEUTRALNY",
           "sentiment_pl": "NEUTRALNA",
           "published_at": "2026-12-29T10:48+01:00",
@@ -5733,8 +5733,8 @@
           "ai": "fallback",
           "pierwsza_publikacja": "2026-12-30T19:00",
           "wplyw_spozniona": false,
-          "wplyw": 2,
-          "wplyw_pl": "niski",
+          "wplyw": 1,
+          "wplyw_pl": "minimalny",
           "wplyw_powod": "pozostałe (agregator)"
         },
         {
@@ -5893,7 +5893,7 @@
           "title_original": "Dow Drops 57, Nasdaq Slides 97, S&P 500 Loses 12",
           "summary_pl": "Korekta na technologicznych spółkach sprowadziła Nasdaq na niższe poziomy.",
           "category": "RYNEK",
-          "impact": 2,
+          "impact": 1,
           "direction": "SPADKOWY",
           "sentiment_pl": "NIEKORZYSTNA",
           "published_at": "2026-12-28T22:34+01:00",
@@ -5903,8 +5903,8 @@
           "ai": "gemini",
           "pierwsza_publikacja": "2026-12-30T19:00",
           "wplyw_spozniona": false,
-          "wplyw": 2,
-          "wplyw_pl": "niski",
+          "wplyw": 1,
+          "wplyw_pl": "minimalny",
           "wplyw_powod": "pozostałe (agregator)"
         },
         {
@@ -6255,7 +6255,7 @@
           "title_original": "S&P 500 Futures Drop in Premarket Trading; Public Storage, Liberty Live Holdings A Lead",
           "summary_pl": "Wiadomość rynkowa (Google News Nasdaq / Barron's) dotycząca spółek lub nastrojów na giełdzie USA.",
           "category": "RYNEK",
-          "impact": 2,
+          "impact": 1,
           "direction": "SPADKOWY",
           "sentiment_pl": "NIEKORZYSTNA",
           "published_at": "2026-12-28T13:30+01:00",
@@ -6265,8 +6265,8 @@
           "ai": "fallback",
           "pierwsza_publikacja": "2026-12-30T19:00",
           "wplyw_spozniona": false,
-          "wplyw": 2,
-          "wplyw_pl": "niski",
+          "wplyw": 1,
+          "wplyw_pl": "minimalny",
           "wplyw_powod": "pozostałe (agregator)"
         },
         {
@@ -6335,7 +6335,7 @@
           "title_original": "Trump Calls Fed 'Most Dangerous' and Seeks Rate Cuts",
           "summary_pl": "Informacja makroekonomiczna (Google News Fed / Briefs Finance), która może wpłynąć na nastroje na Nasdaq 100.",
           "category": "MAKRO",
-          "impact": 2,
+          "impact": 1,
           "direction": "WZROSTOWY",
           "sentiment_pl": "KORZYSTNA",
           "published_at": "2026-12-28T12:00+01:00",
@@ -6345,8 +6345,8 @@
           "ai": "fallback",
           "pierwsza_publikacja": "2026-12-30T19:00",
           "wplyw_spozniona": false,
-          "wplyw": 2,
-          "wplyw_pl": "niski",
+          "wplyw": 1,
+          "wplyw_pl": "minimalny",
           "wplyw_powod": "pozostałe (agregator)"
         },
         {
@@ -6455,7 +6455,7 @@
           "title_original": "‘Biggest And Most Dangerous Enemy’: Trump's Fresh Attack On US Federal Reserve",
           "summary_pl": "Istotna wiadomość rynkowa (Google News Fed / News18) – warto obserwować reakcję US100.",
           "category": "RYNEK",
-          "impact": 2,
+          "impact": 1,
           "direction": "NEUTRALNY",
           "sentiment_pl": "NEUTRALNA",
           "published_at": "2026-12-28T03:29+01:00",
@@ -6465,8 +6465,8 @@
           "ai": "fallback",
           "pierwsza_publikacja": "2026-12-30T19:00",
           "wplyw_spozniona": false,
-          "wplyw": 2,
-          "wplyw_pl": "niski",
+          "wplyw": 1,
+          "wplyw_pl": "minimalny",
           "wplyw_powod": "pozostałe (agregator)"
         },
         {
@@ -6544,7 +6544,7 @@
           "title_original": "Trump calls Federal Reserve nation’s ‘most dangerous enemy’; renews demand for lowest interest | Hindustan Times",
           "summary_pl": "Ostre słowa pod adresem banku centralnego zwiększają niepewność polityczną wokół polityki monetarnej.",
           "category": "MAKRO",
-          "impact": 2,
+          "impact": 1,
           "direction": "SPADKOWY",
           "sentiment_pl": "NIEKORZYSTNA",
           "published_at": "2026-12-27T23:41+01:00",
@@ -6554,8 +6554,8 @@
           "ai": "gemini",
           "pierwsza_publikacja": "2026-12-30T19:00",
           "wplyw_spozniona": false,
-          "wplyw": 2,
-          "wplyw_pl": "niski",
+          "wplyw": 1,
+          "wplyw_pl": "minimalny",
           "wplyw_powod": "pozostałe (agregator)"
         },
         {
@@ -6934,7 +6934,7 @@
           "title_original": "U.S. Treasury Yield Spread Narrows to Two-Year Low on Prospect of More Fed Hikes",
           "summary_pl": "Informacja makroekonomiczna (Google News Nasdaq / WSJ), która może wpłynąć na nastroje na Nasdaq 100.",
           "category": "MAKRO",
-          "impact": 2,
+          "impact": 1,
           "direction": "NEUTRALNY",
           "published_at": "2026-12-26T07:07+01:00",
           "datetime_pl": "26.12.2026 07:07",
@@ -6944,8 +6944,8 @@
           "sentiment_pl": "NEUTRALNA",
           "pierwsza_publikacja": "2026-12-30T19:00",
           "wplyw_spozniona": false,
-          "wplyw": 2,
-          "wplyw_pl": "niski",
+          "wplyw": 1,
+          "wplyw_pl": "minimalny",
           "wplyw_powod": "pozostałe (agregator)"
         },
         {
@@ -6974,7 +6974,7 @@
           "title_original": "Fed’s favored inflation measure shows prices climbed 3.8% last month, above central bank’s target",
           "summary_pl": "Podwyższona inflacja oddala perspektywy obniżek stóp procentowych.",
           "category": "MAKRO",
-          "impact": 2,
+          "impact": 1,
           "direction": "SPADKOWY",
           "published_at": "2026-12-26T06:00+01:00",
           "datetime_pl": "26.12.2026 06:00",
@@ -6984,8 +6984,8 @@
           "sentiment_pl": "NIEKORZYSTNA",
           "pierwsza_publikacja": "2026-12-30T19:00",
           "wplyw_spozniona": false,
-          "wplyw": 2,
-          "wplyw_pl": "niski",
+          "wplyw": 1,
+          "wplyw_pl": "minimalny",
           "wplyw_powod": "pozostałe (agregator)"
         },
         {
@@ -7014,7 +7014,7 @@
           "title_original": "US companies keep raising prices, adding to inflation pressures on Fed",
           "summary_pl": "Informacja makroekonomiczna (Google News Fed / BGNES), która może wpłynąć na nastroje na Nasdaq 100.",
           "category": "MAKRO",
-          "impact": 2,
+          "impact": 1,
           "direction": "NEUTRALNY",
           "published_at": "2026-12-26T04:30+01:00",
           "datetime_pl": "26.12.2026 04:30",
@@ -7025,8 +7025,8 @@
           "sentiment_pl": "NEUTRALNA",
           "pierwsza_publikacja": "2026-12-30T19:00",
           "wplyw_spozniona": false,
-          "wplyw": 2,
-          "wplyw_pl": "niski",
+          "wplyw": 1,
+          "wplyw_pl": "minimalny",
           "wplyw_powod": "pozostałe (agregator)"
         },
         {
@@ -7105,7 +7105,7 @@
           "title_original": "Dow Drops 100, Nasdaq Adds 84, S&P 500 Inches Up 5",
           "summary_pl": "Wiadomość rynkowa (Google News Nasdaq / TV News Check) dotycząca spółek lub nastrojów na giełdzie USA.",
           "category": "RYNEK",
-          "impact": 2,
+          "impact": 1,
           "direction": "SPADKOWY",
           "published_at": "2026-12-25T23:33+01:00",
           "datetime_pl": "25.12.2026 23:33",
@@ -7115,8 +7115,8 @@
           "sentiment_pl": "NIEKORZYSTNA",
           "pierwsza_publikacja": "2026-12-30T19:00",
           "wplyw_spozniona": false,
-          "wplyw": 2,
-          "wplyw_pl": "niski",
+          "wplyw": 1,
+          "wplyw_pl": "minimalny",
           "wplyw_powod": "pozostałe (agregator)"
         },
         {
@@ -7125,7 +7125,7 @@
           "title_original": "US Stocks Rally as Tech Shares Rebound and Inflation Rises",
           "summary_pl": "Informacja makroekonomiczna (Google News Fed / cwibc.co.id), która może wpłynąć na nastroje na Nasdaq 100.",
           "category": "MAKRO",
-          "impact": 2,
+          "impact": 1,
           "direction": "WZROSTOWY",
           "published_at": "2026-12-25T23:22+01:00",
           "datetime_pl": "25.12.2026 23:22",
@@ -7136,8 +7136,8 @@
           "sentiment_pl": "KORZYSTNA",
           "pierwsza_publikacja": "2026-12-30T19:00",
           "wplyw_spozniona": false,
-          "wplyw": 2,
-          "wplyw_pl": "niski",
+          "wplyw": 1,
+          "wplyw_pl": "minimalny",
           "wplyw_powod": "pozostałe (agregator)"
         },
         {
@@ -7334,7 +7334,7 @@
           "title_original": "Fed Gets Another Warning As Inflation Reaches A 3-Year High - TalkMarkets",
           "summary_pl": "Informacja makroekonomiczna (Google News Fed / Howl.link), która może wpłynąć na nastroje na Nasdaq 100.",
           "category": "MAKRO",
-          "impact": 2,
+          "impact": 1,
           "direction": "NEUTRALNY",
           "published_at": "2026-12-25T13:53+01:00",
           "datetime_pl": "25.12.2026 13:53",
@@ -7345,8 +7345,8 @@
           "sentiment_pl": "NEUTRALNA",
           "pierwsza_publikacja": "2026-12-30T19:00",
           "wplyw_spozniona": false,
-          "wplyw": 2,
-          "wplyw_pl": "niski",
+          "wplyw": 1,
+          "wplyw_pl": "minimalny",
           "wplyw_powod": "pozostałe (agregator)"
         },
         {

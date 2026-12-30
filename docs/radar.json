@@ -1,21 +1,21 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T19:33:38+01:00",
-  "updated_time_pl": "19:33",
-  "updated_label": "Aktualizacja: 19:33 (czas PL)",
+  "updated_at": "2026-12-30T19:35:50+01:00",
+  "updated_time_pl": "19:35",
+  "updated_label": "Aktualizacja: 19:35 (czas PL)",
   "market": {
     "symbol": "^NDX",
     "label": "US100 (^NDX · na żywo · nie XTB)",
-    "price": 27533.35,
-    "price_pl": "27 533,4",
+    "price": 27527.29,
+    "price_pl": "27 527,3",
     "prev_close": 27755.77,
-    "change_pct": -0.801,
-    "change_pl": "-0,80% · vs zamknięcie ^NDX",
+    "change_pct": -0.823,
+    "change_pl": "-0,82% · vs zamknięcie ^NDX",
     "market_open": true,
     "data_stale": false,
     "status": "NA ŻYWO",
-    "last_trade_pl": "30.12.2026 19:33",
-    "last_trade_ts": 1798655616,
+    "last_trade_pl": "30.12.2026 19:35",
+    "last_trade_ts": 1798655749,
     "day_high": 27887.639,
     "day_low": 27480.215,
     "data_ok": true,
@@ -26,28 +26,28 @@
   },
   "trend": {
     "status": "SPADKOWY",
-    "basis": "Trend na żywo: ^NDX 19:33",
-    "detail": "EMA20 < EMA50 · RSI 32",
-    "ema5": 27536.91,
-    "ema20": 27621.57,
-    "ema50": 27711.71,
-    "rsi14": 32.3,
-    "atr14": 48.79,
-    "ema_gap_atr": -1.848,
-    "ema20_slope_1h": -49.29,
-    "close_15m": 27533.35,
+    "basis": "Trend na żywo: ^NDX 19:35",
+    "detail": "EMA20 < EMA50 · RSI 31",
+    "ema5": 27532.47,
+    "ema20": 27620.05,
+    "ema50": 27711.06,
+    "rsi14": 31.0,
+    "atr14": 48.82,
+    "ema_gap_atr": -1.864,
+    "ema20_slope_1h": -50.8,
+    "close_15m": 27527.29,
     "strength": 0,
     "confirmed": true,
     "edge_strong": true,
     "interval": "15m",
     "source": "^NDX",
-    "source_time_pl": "19:33",
-    "source_change_pct": -0.801,
+    "source_time_pl": "19:35",
+    "source_change_pct": -0.823,
     "move_now": {
       "status": "KONSOLIDACJA",
       "label": "teraz",
       "basis": "1m · ostatnie 25 min",
-      "bar_ts": 1798655617,
+      "bar_ts": 1798655751,
       "range_high": 669.69,
       "range_low": 667.99
     }
@@ -66,12 +66,12 @@
       "impact": 4,
       "direction": "NEUTRALNY",
       "ai": "fallback",
+      "translated_by": "mt",
       "pierwsza_publikacja": "2026-12-30T18:33+00:00",
       "wplyw_spozniona": false,
       "wplyw": 4,
       "wplyw_pl": "wysoki",
       "wplyw_powod": "nagły nagłówek o AI",
-      "translated_by": "mt",
       "sentiment_pl": "NEUTRALNA"
     },
     {
@@ -378,12 +378,12 @@
       "impact": 3,
       "direction": "SPADKOWY",
       "ai": "fallback",
+      "translated_by": "mt",
       "pierwsza_publikacja": "2026-12-30T19:00",
       "wplyw_spozniona": false,
       "wplyw": 3,
       "wplyw_pl": "średni",
       "wplyw_powod": "geopolityka bez eskalacji",
-      "translated_by": "mt",
       "sentiment_pl": "NIEKORZYSTNA"
     },
     {
@@ -511,12 +511,10 @@
       "Google News Nasdaq: 100",
       "Google News Fed: 100",
       "Google News Big Tech: 100",
-      "Google News Geopolitics: 57",
+      "Google News Geopolitics: 62",
       "Federal Reserve: 20"
     ],
-    "push_sent": [
-      "Hakerzy bezskutecznie próbowali złamać zabezpieczenia Anthropic w tym samym czasie, gdy włamano się do Google – źródło $GOOGL $ANT"
-    ],
+    "push_sent": [],
     "generator": "us100-market-radar backend",
     "ai_state": {
       "last_attempt_at": "2026-12-30T18:21:11+00:00",
@@ -655,6 +653,6 @@
       ],
       "analysis_ai_failed": false
     },
-    "push_blocked": 2
+    "push_blocked": 3
   }
 }
