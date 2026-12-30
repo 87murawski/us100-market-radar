@@ -1,66 +1,82 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T14:21:19+01:00",
-  "updated_time_pl": "14:21",
-  "updated_label": "Aktualizacja: 14:21 (czas PL)",
+  "updated_at": "2026-12-30T14:25:57+01:00",
+  "updated_time_pl": "14:25",
+  "updated_label": "Aktualizacja: 14:25 (czas PL)",
   "market": {
     "symbol": "NQ=F",
     "label": "US100 (NQ=F · opóźnienie ok. 10 min · nie XTB)",
-    "price": 28166.75,
-    "price_pl": "28 166,8",
+    "price": 28184.0,
+    "price_pl": "28 184,0",
     "prev_close": 28020.75,
-    "change_pct": 0.521,
-    "change_pl": "+0,52% · vs poprzednie rozliczenie NQ=F",
+    "change_pct": 0.583,
+    "change_pl": "+0,58% · vs poprzednie rozliczenie NQ=F",
     "market_open": true,
     "data_stale": false,
     "status": "OTWARTY",
-    "last_trade_pl": "30.12.2026 14:11",
-    "last_trade_ts": 1798636276,
+    "last_trade_pl": "30.12.2026 14:15",
+    "last_trade_ts": 1798636556,
     "day_high": 28196.0,
     "day_low": 27973.5,
     "data_ok": true,
     "note": "Cena kontraktu futures NQ=F z Yahoo Finance jest opóźniona o ok. 10 min i może różnić się od XTB. Tendencja i strzałka 'teraz' są liczone na żywo z QQQ. Zmiana vs poprzednie rozliczenie NQ=F: 28 020,75.",
     "live_qqq": {
       "symbol": "QQQ",
-      "price": 678.48,
+      "price": 678.0,
       "prev_close": 678.67,
-      "change_pct": -0.028,
-      "time_pl": "14:21",
-      "time_ts": 1798636873,
-      "label": "QQQ na żywo: -0,03% (14:21) · nie XTB",
-      "change_15m_pct": 0.019,
-      "change_15m_label": "15 min: +0,02%"
+      "change_pct": -0.099,
+      "time_pl": "14:25",
+      "time_ts": 1798637154,
+      "label": "QQQ na żywo: -0,10% (14:25) · nie XTB",
+      "change_15m_pct": -0.04,
+      "change_15m_label": "15 min: -0,04%"
     },
     "change_reference": "vs poprzednie rozliczenie NQ=F",
     "delay_minutes": 10
   },
   "trend": {
     "status": "WZROSTOWY",
-    "basis": "Trend na żywo: QQQ 14:21",
-    "detail": "EMA20 > EMA50 · RSI 68 · QQQ -0,03% (przed sesją)",
-    "ema5": 678.45,
-    "ema20": 677.36,
-    "ema50": 676.52,
-    "rsi14": 68.1,
-    "atr14": 0.83,
-    "ema_gap_atr": 1.014,
-    "ema20_slope_1h": 0.6,
-    "close_15m": 678.48,
-    "strength": 93,
+    "basis": "Trend na żywo: QQQ 14:25",
+    "detail": "EMA20 > EMA50 · RSI 62 · QQQ -0,10% (przed sesją)",
+    "ema5": 678.22,
+    "ema20": 677.28,
+    "ema50": 676.49,
+    "rsi14": 61.7,
+    "atr14": 0.86,
+    "ema_gap_atr": 0.926,
+    "ema20_slope_1h": 0.53,
+    "close_15m": 678.0,
+    "strength": 85,
     "interval": "15m",
     "source": "QQQ",
-    "source_time_pl": "14:21",
-    "source_change_pct": -0.028,
+    "source_time_pl": "14:25",
+    "source_change_pct": -0.099,
     "move_now": {
       "status": "KONSOLIDACJA",
       "label": "teraz",
       "basis": "1m · ostatnie 25 min",
-      "bar_ts": 1798636873,
+      "bar_ts": 1798637154,
       "range_high": 678.78,
-      "range_low": 678.24
+      "range_low": 678.0
     }
   },
   "news": [
+    {
+      "id": "d4e57972bb19b0a6",
+      "source": "Google News Geopolitics / The Business Times",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObkw4YWNaQVdYU3QxTUtRWmx1MUF1TDZOSUJVUGRTNW1hMGtjc2NINEpjRTl4N3dneG5zR0FkVGtVRDNObHRxNFFuXzdOS2cxOFMzSkF3TXB5SWU2cXphZFVxQ1FqbzIzRW1hb1dDcHItc3ExNUxMakQxRVRrcTJsdF9vVTh5SmNzdTFVM3V0TC1SdElRN3NnU01YN0trZENzTHFsUDhtX2lMOWxmdW1UbE1rYXFyUm1uQmh2bQ?oc=5",
+      "title_original": "Singapore shares fall; STI down 0.6% as uncertainty follows US strike on Cuba",
+      "published_at": "2026-12-30T11:20+01:00",
+      "time_pl": "11:20",
+      "title_pl": "Spadają akcje Singapuru; STI spadło o 0,6% w związku z niepewnością po ataku USA na Kubę",
+      "summary_pl": "Wiadomość rynkowa (Google News Geopolitics / The Business Times) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "category": "WAŻNE",
+      "impact": 4,
+      "direction": "SPADKOWY",
+      "ai": "fallback",
+      "translated_by": "mt",
+      "sentiment_pl": "NIEKORZYSTNA"
+    },
     {
       "id": "9b6058283ff7a02c",
       "source": "Google News Big Tech / Kotak Neo",
@@ -91,21 +107,6 @@
       "direction": "SPADKOWY",
       "ai": "gemini",
       "sentiment_pl": "NIEKORZYSTNA"
-    },
-    {
-      "id": "9d9f5e8035e5fb05",
-      "source": "Google News Fed / 富途牛牛",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNXZRRjR3LWZaVzRvT2xuS0VYampELXVkWTVGUnRGWFd1RzhzUHlZeFlHOEttaklVck1yV0V6UUhFM0NMMEdDbUtJT3RQYzlqSG9XR3RoT1NFemNZQW1DZnBMbEk5WlZwOEZyR1JxeXBoblRGV2Jyd1RzVVc4cjE0YkpuWFk1UzZjMUgxTGVNb1BINkc3clNZWllR?oc=5",
-      "title_original": "The Federal Reserve's meeting minutes are set to be released tonight, as the yield on the 10-year U.S. Treasury note approaches the 5.1% threshold, with the probability of a rate hike in January nearing 90%.",
-      "published_at": "2026-12-30T14:04+01:00",
-      "time_pl": "14:04",
-      "title_pl": "Protokół Fed i rentowności 10-latek blisko 5,1% przy rosnącym prawdopodobieństwie podwyżki",
-      "summary_pl": "Wysokie prawdopodobieństwo podwyżki stóp i rosnące rentowności tworzą silne barierę dla wzrostów indeksu.",
-      "category": "MAKRO",
-      "impact": 3,
-      "direction": "NEUTRALNY",
-      "ai": "gemini",
-      "sentiment_pl": "NEUTRALNA"
     },
     {
       "id": "7293530e3ddb5861",
@@ -186,21 +187,6 @@
       "sentiment_pl": "NIEKORZYSTNA"
     },
     {
-      "id": "bd71e04023a2a2ae",
-      "source": "Investing.com Economy",
-      "url": "https://www.investing.com/news/economy-news/fed-minutes-to-detail-debate-over-inflation-longerterm-economic-changes-5107207",
-      "title_original": "Fed minutes to detail debate over inflation, longer-term economic changes",
-      "published_at": "2026-12-30T12:07+01:00",
-      "time_pl": "12:07",
-      "title_pl": "Minutki Fed szczegółowo pokażą debatę o inflacji i zmianach gospodarczych",
-      "summary_pl": "Publikacja protokołu z posiedzenia Fed może wywołać silną zmienność w reakcji na wskazówki dotyczące stóp.",
-      "category": "MAKRO",
-      "impact": 3,
-      "direction": "NEUTRALNY",
-      "ai": "gemini",
-      "sentiment_pl": "NEUTRALNA"
-    },
-    {
       "id": "e4ec46abc121e5a1",
       "source": "Google News Big Tech / Benzinga",
       "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQeFFxTmZsZmtpVnJtWnlDVFNrNUo4OHNqOGRia213M2xSZ2F1Qmtod3ZwX1lDMkd0V1QzbGNNUFhLNUhvTW4zMUdCQkNXTHFsaUZvUWQ2SjFoa3d3X0FlMktLbk1JTzIzSnJqSnZHTzBTZW50YklaNndscndFWFdBOHkxaEw1c21iWDUwUkVHZG13eW51SXBOWHZFSFVDQ04xWU1mRVF3bVVMam5ZY2pyOHNBUDNVMlktMjRza3oyRFZEc05va3ZselNLTEZGU3l4aHN6bkJrTDAwSEF6clVJWGZJN3FpclFfUnVWNGZWVFZ0TXZwMWh0c3dIMzEyenVYWENTNHB2QUdXVFRXcy1nYnRtS1dIYUlLc1VMZQ?oc=5",
@@ -276,21 +262,6 @@
       "sentiment_pl": "KORZYSTNA"
     },
     {
-      "id": "61b4ce9ad02f825f",
-      "source": "CNBC Top News",
-      "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
-      "title_original": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
-      "published_at": "2026-12-30T11:15+01:00",
-      "time_pl": "11:15",
-      "title_pl": "Rentowności obligacji skarbowych rosną przed publikacją minutek Fed",
-      "summary_pl": "Wyższe rentowności obligacji ze względu na obawy o podwyżki stóp obciążają wyceny spółek technologicznych.",
-      "category": "MAKRO",
-      "impact": 3,
-      "direction": "NEUTRALNY",
-      "ai": "gemini",
-      "sentiment_pl": "NEUTRALNA"
-    },
-    {
       "id": "7febd355e9db07aa",
       "source": "Google News Fed / Yahoo Finance",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTW1kZHhoZGVuSzBjN2ZDd2JaMnROX3drek1QQ0JGbEk5cWZ2cVM3STMxVVg2eUVCd0JNaTBlLUprZWVDUkpjZFNjQ1dKX1FCTk92X0JoSFk4TjJDV3drRXh1SnlGbGk5eXFyZkhITkliMXZmT01fUTJLc1ZCRlUtcWhwZFZQSVZ3UnZqWHcwQ092aHczUFRZeC16TzdUbTFhaHc?oc=5",
@@ -305,6 +276,21 @@
       "ai": "fallback",
       "translated_by": "mt",
       "sentiment_pl": "KORZYSTNA"
+    },
+    {
+      "id": "9d9f5e8035e5fb05",
+      "source": "Google News Fed / 富途牛牛",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNXZRRjR3LWZaVzRvT2xuS0VYampELXVkWTVGUnRGWFd1RzhzUHlZeFlHOEttaklVck1yV0V6UUhFM0NMMEdDbUtJT3RQYzlqSG9XR3RoT1NFemNZQW1DZnBMbEk5WlZwOEZyR1JxeXBoblRGV2Jyd1RzVVc4cjE0YkpuWFk1UzZjMUgxTGVNb1BINkc3clNZWllR?oc=5",
+      "title_original": "The Federal Reserve's meeting minutes are set to be released tonight, as the yield on the 10-year U.S. Treasury note approaches the 5.1% threshold, with the probability of a rate hike in January nearing 90%.",
+      "published_at": "2026-12-30T14:04+01:00",
+      "time_pl": "14:04",
+      "title_pl": "Protokół Fed i rentowności 10-latek blisko 5,1% przy rosnącym prawdopodobieństwie podwyżki",
+      "summary_pl": "Wysokie prawdopodobieństwo podwyżki stóp i rosnące rentowności tworzą silne barierę dla wzrostów indeksu.",
+      "category": "MAKRO",
+      "impact": 3,
+      "direction": "NEUTRALNY",
+      "ai": "gemini",
+      "sentiment_pl": "NEUTRALNA"
     },
     {
       "id": "d3816c1344dfdec7",
@@ -352,6 +338,21 @@
       "sentiment_pl": "NEUTRALNA"
     },
     {
+      "id": "bd71e04023a2a2ae",
+      "source": "Investing.com Economy",
+      "url": "https://www.investing.com/news/economy-news/fed-minutes-to-detail-debate-over-inflation-longerterm-economic-changes-5107207",
+      "title_original": "Fed minutes to detail debate over inflation, longer-term economic changes",
+      "published_at": "2026-12-30T12:07+01:00",
+      "time_pl": "12:07",
+      "title_pl": "Minutki Fed szczegółowo pokażą debatę o inflacji i zmianach gospodarczych",
+      "summary_pl": "Publikacja protokołu z posiedzenia Fed może wywołać silną zmienność w reakcji na wskazówki dotyczące stóp.",
+      "category": "MAKRO",
+      "impact": 3,
+      "direction": "NEUTRALNY",
+      "ai": "gemini",
+      "sentiment_pl": "NEUTRALNA"
+    },
+    {
       "id": "ac60f3349c23f5e5",
       "source": "Investing.com Economy",
       "url": "https://www.investing.com/news/economy-news/dollar-perched-near-22month-high-ahead-of-fed-minutes-5107008",
@@ -369,14 +370,14 @@
     }
   ],
   "analysis": {
-    "text_pl": "(14:16) NQ=F: 28 169,2 (+0,53% dziś) (opóźnienie ok. 10 min), nie XTB; ostatnio -8 pkt w 30 min, +32 pkt w 60 min; zakres dnia 27 973,5 (01:15) do 28 196,0 (13:45). Najbliższe poziomy: wsparcie 28 135,6 (lokalny szczyt 15m z 17:45), opór 28 178,8 (lokalny szczyt 15m z 13:45 / lokalny szczyt 15m z 16:30). Tendencja 15m jest wzrostowa, przewagę mają kupujący, a strzałka „teraz” pokazuje ruch w bok (RSI 72). Ostatnia ważna wiadomość (14:12): „Ataki Trumpa na Kubie podnoszą stawkę Rubio w 2028 r”; dalej uwaga na Protokół z posiedzenia Fed (FOMC) o 20:00.",
+    "text_pl": "(14:25) NQ=F: 28 184,0 (+0,58% dziś) (opóźnienie ok. 10 min), nie XTB; ostatnio -34 pkt w 30 min, -10 pkt w 60 min; zakres dnia 27 973,5 (01:15) do 28 196,0 (13:45). Najbliższe poziomy: wsparcie 28 154,8 (lokalny szczyt 15m z 10:45 / EMA20), opór 28 196,0 (szczyt dnia z 13:45). Tendencja 15m jest wzrostowa, przewagę mają kupujący, a strzałka „teraz” pokazuje ruch w bok (RSI 62). Ostatnia ważna wiadomość (13:48): „Micron spada o 4,5% w obliczu przeceny spółek pamięci i magazynów danych”; dalej uwaga na Protokół z posiedzenia Fed (FOMC) o 20:00.",
     "source": "fallback",
-    "generated_at_pl": "14:16",
-    "generated_at": "2026-12-30T13:16:17+00:00",
+    "generated_at_pl": "14:25",
+    "generated_at": "2026-12-30T13:25:57+00:00",
     "concrete": true,
     "analysis_version": 3,
     "facts_sig": {
-      "price": 28169.25,
+      "price": 28184.0,
       "trend": "WZROSTOWY",
       "move_now": "KONSOLIDACJA",
       "price_symbol": "NQ=F",
@@ -386,14 +387,14 @@
         "7f6e4a8973c34f84",
         "8ce0e994e56fa8b8",
         "9b6058283ff7a02c",
-        "d1468fda3082120d"
+        "d4e57972bb19b0a6"
       ]
     },
     "refresh_reason": "nowa ważna wiadomość"
   },
   "meta": {
     "ai": "gemini",
-    "ai_note": "gemini-3.5-flash-lite",
+    "ai_note": "bez nowych zapytań do Gemini (oszczędzanie limitu)",
     "news_count": 20,
     "feeds": [
       "FinancialJuice: 100",
@@ -411,7 +412,7 @@
       "Yahoo Finance MSFT: 19",
       "Google News Nasdaq: 100",
       "Google News Fed: 100",
-      "Google News Big Tech: BLAD HTTPError",
+      "Google News Big Tech: 100",
       "Google News Geopolitics: 55",
       "Federal Reserve: 20"
     ],
