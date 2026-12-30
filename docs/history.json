@@ -1,12 +1,27 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T14:51:06+01:00",
-  "updated_label": "Historia zaktualizowana: 30.12.2026 14:51 (czas PL)",
+  "updated_at": "2026-12-30T14:55:50+01:00",
+  "updated_label": "Historia zaktualizowana: 30.12.2026 14:55 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2026-12-30T13:01:39+00:00",
   "last_headline_attempt_at": "2026-12-30T13:01:39+00:00",
   "last_history_translation_at": null,
   "items": [
+    {
+      "id": "7f0271bba23201d7",
+      "title_pl": "Kalendarz ekonomiczny: O godzinie 2 dowiemy się, co zostało powiedziane na posiedzeniu Fed w tym miesiącu",
+      "title_original": "Economic calendar: We’ll learn at 2 what was said at this month’s Fed meeting",
+      "summary_pl": "Informacja makroekonomiczna (MarketWatch Bulletins), która może wpłynąć na nastroje na Nasdaq 100.",
+      "category": "MAKRO",
+      "impact": 3,
+      "direction": "NEUTRALNY",
+      "sentiment_pl": "NEUTRALNA",
+      "published_at": "2026-12-30T14:52+01:00",
+      "datetime_pl": "30.12.2026 14:52",
+      "source": "MarketWatch Bulletins",
+      "url": "https://www.marketwatch.com/bulletins/redirect/go?g=cfe16571-490d-4f7c-aa96-d46d557c1a35&mod=mw_rss_bulletins",
+      "ai": "fallback"
+    },
     {
       "id": "06c6d3cdbf3b5ea2",
       "title_pl": "Trump: Właśnie rozmawiałem z prezydentem Władimirem Putinem na temat wojny między Rosją a Ukrainą. Mam silne przeczucie, że Putin chciałby zakończyć wojnę – Truth Social",
@@ -2454,8 +2469,23 @@
       "date_pl": "środa, 30.12.2026",
       "headline_pl": "Akcje Lam Research spadają po decyzji ws. chipów z Chin; Akcje Micron tracą 4,5% w obliczu przeceny spółek pamięci",
       "headline_source": "fallback",
-      "items_sig": "26e73e2f5d19",
+      "items_sig": "abaa6af92993",
       "items": [
+        {
+          "id": "7f0271bba23201d7",
+          "title_pl": "Kalendarz ekonomiczny: O godzinie 2 dowiemy się, co zostało powiedziane na posiedzeniu Fed w tym miesiącu",
+          "title_original": "Economic calendar: We’ll learn at 2 what was said at this month’s Fed meeting",
+          "summary_pl": "Informacja makroekonomiczna (MarketWatch Bulletins), która może wpłynąć na nastroje na Nasdaq 100.",
+          "category": "MAKRO",
+          "impact": 3,
+          "direction": "NEUTRALNY",
+          "sentiment_pl": "NEUTRALNA",
+          "published_at": "2026-12-30T14:52+01:00",
+          "datetime_pl": "30.12.2026 14:52",
+          "source": "MarketWatch Bulletins",
+          "url": "https://www.marketwatch.com/bulletins/redirect/go?g=cfe16571-490d-4f7c-aa96-d46d557c1a35&mod=mw_rss_bulletins",
+          "ai": "fallback"
+        },
         {
           "id": "06c6d3cdbf3b5ea2",
           "title_pl": "Trump: Właśnie rozmawiałem z prezydentem Władimirem Putinem na temat wojny między Rosją a Ukrainą. Mam silne przeczucie, że Putin chciałby zakończyć wojnę – Truth Social",
