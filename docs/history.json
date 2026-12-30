@@ -1,12 +1,28 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T15:16:05+01:00",
-  "updated_label": "Historia zaktualizowana: 30.12.2026 15:16 (czas PL)",
+  "updated_at": "2026-12-30T15:36:19+01:00",
+  "updated_label": "Historia zaktualizowana: 30.12.2026 15:36 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2026-12-30T14:01:46+00:00",
   "last_headline_attempt_at": "2026-12-30T14:01:46+00:00",
-  "last_history_translation_at": null,
+  "last_history_translation_at": "2026-12-30T14:36:19+00:00",
   "items": [
+    {
+      "id": "dc4a418432be0924",
+      "title_pl": "S&P i Nasdaq otwierają się na plusie dzięki wzrostom akcji spółek produkujących czipy oraz z branży cyberbezpieczeństwa – śledź relację na żywo",
+      "title_original": "S&P and Nasdaq open higher as chip and cybersecurity stocks rally — follow live",
+      "summary_pl": "Wiadomość rynkowa (MarketWatch Bulletins) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "category": "RYNEK",
+      "impact": 3,
+      "direction": "WZROSTOWY",
+      "sentiment_pl": "KORZYSTNA",
+      "published_at": "2026-12-30T15:32+01:00",
+      "datetime_pl": "30.12.2026 15:32",
+      "source": "MarketWatch Bulletins",
+      "url": "https://www.marketwatch.com/bulletins/redirect/go?g=af5e23d5-2dad-43c1-aa9a-d812ae0393fc&mod=mw_rss_bulletins",
+      "ai": "fallback",
+      "translated_by": "gemini"
+    },
     {
       "id": "9015f357d0d4315b",
       "title_pl": "Inflacja w USA pozostaje gorąca: dlaczego Rezerwa Federalna może dłużej utrzymywać stopy procentowe na wyższym poziomie",
@@ -2484,8 +2500,24 @@
       "date_pl": "środa, 30.12.2026",
       "headline_pl": "Akcje Lam Research spadają po decyzji ws. chipów z Chin; Akcje Micron tracą 4,5% w obliczu przeceny spółek pamięci",
       "headline_source": "fallback",
-      "items_sig": "38a4f16c3202",
+      "items_sig": "a8d2e475d090",
       "items": [
+        {
+          "id": "dc4a418432be0924",
+          "title_pl": "S&P i Nasdaq otwierają się na plusie dzięki wzrostom akcji spółek produkujących czipy oraz z branży cyberbezpieczeństwa – śledź relację na żywo",
+          "title_original": "S&P and Nasdaq open higher as chip and cybersecurity stocks rally — follow live",
+          "summary_pl": "Wiadomość rynkowa (MarketWatch Bulletins) dotycząca spółek lub nastrojów na giełdzie USA.",
+          "category": "RYNEK",
+          "impact": 3,
+          "direction": "WZROSTOWY",
+          "sentiment_pl": "KORZYSTNA",
+          "published_at": "2026-12-30T15:32+01:00",
+          "datetime_pl": "30.12.2026 15:32",
+          "source": "MarketWatch Bulletins",
+          "url": "https://www.marketwatch.com/bulletins/redirect/go?g=af5e23d5-2dad-43c1-aa9a-d812ae0393fc&mod=mw_rss_bulletins",
+          "ai": "fallback",
+          "translated_by": "gemini"
+        },
         {
           "id": "9015f357d0d4315b",
           "title_pl": "Inflacja w USA pozostaje gorąca: dlaczego Rezerwa Federalna może dłużej utrzymywać stopy procentowe na wyższym poziomie",
