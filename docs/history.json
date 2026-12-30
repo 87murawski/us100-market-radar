@@ -1,12 +1,27 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T14:35:58+01:00",
-  "updated_label": "Historia zaktualizowana: 30.12.2026 14:35 (czas PL)",
+  "updated_at": "2026-12-30T14:41:05+01:00",
+  "updated_label": "Historia zaktualizowana: 30.12.2026 14:41 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2026-12-30T13:01:39+00:00",
   "last_headline_attempt_at": "2026-12-30T13:01:39+00:00",
   "last_history_translation_at": null,
   "items": [
+    {
+      "id": "420dbe75a85bcf96",
+      "title_pl": "Rosyjski atak tymczasowo wstrzymuje przepływ gazu przez Ukrainę – Operator",
+      "title_original": "Russian strike temporarily halts gas flows via Ukraine - Operator",
+      "summary_pl": "Istotna wiadomość rynkowa (FinancialJuice) – warto obserwować reakcję US100.",
+      "category": "RYNEK",
+      "impact": 3,
+      "direction": "SPADKOWY",
+      "sentiment_pl": "NIEKORZYSTNA",
+      "published_at": "2026-12-30T14:39+01:00",
+      "datetime_pl": "30.12.2026 14:39",
+      "source": "FinancialJuice",
+      "url": "https://www.financialjuice.com/News/9911723/Russian-strike-temporarily-halts-gas-flows-via-Ukraine---Operator.aspx?xy=rss",
+      "ai": "fallback"
+    },
     {
       "id": "ac60f3349c23f5e5",
       "title_pl": "Silny dolar blisko 22-miesięcznego maksimum przed protokołem Fed",
@@ -351,6 +366,21 @@
       "source": "CNBC Top News",
       "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
       "ai": "gemini"
+    },
+    {
+      "id": "3bfd6e1c580eb409",
+      "title_pl": "Apple chce chipów CXMT, a Pentagon właśnie usunął je z amerykańskiej listy chińskich firm powiązanych z wojskiem",
+      "title_original": "Apple Wants CXMT Chips, and The Pentagon Just Took It Off the China Military List",
+      "summary_pl": "Wiadomość rynkowa (Google News Big Tech / The Globe and Mail) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "category": "RYNEK",
+      "impact": 3,
+      "direction": "NEUTRALNY",
+      "sentiment_pl": "NEUTRALNA",
+      "published_at": "2026-12-30T08:11+01:00",
+      "datetime_pl": "30.12.2026 08:11",
+      "source": "Google News Big Tech / The Globe and Mail",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQNURUazFSc1U5eG5EcEhHbGZDbERkLU1XT3ZLUEU5ZndHT204cEhOQlozZnNVVkJUQ2hmNlBCb3hNYW9na0N4Y2hUYTlvdldaM0xkbW9Va2xHWHlOazFhbmhlSmxacGVBNm9PaWZWQXc4alFjUmI2cTBmLWRYT1dIb1VyOW5FRTFoM1N2SDJmcG5kN0dZclM5NlVZeWUzb0hwYzc4MFpHT1p3SnFnRmpjMG5sWWdDVU9BUWNveTJkeXYzZUM0Rm1yY05ERnpqcnBSSGNZOVQyRkNrQVFYeHdBOUlJdTFUMlBMWUdYdWJmM19pMDBpUzBZ?oc=5",
+      "ai": "fallback"
     },
     {
       "id": "4a3dbc4f19ea40fa",
@@ -2409,8 +2439,23 @@
       "date_pl": "środa, 30.12.2026",
       "headline_pl": "Akcje Lam Research spadają po decyzji ws. chipów z Chin; Akcje Micron tracą 4,5% w obliczu przeceny spółek pamięci",
       "headline_source": "fallback",
-      "items_sig": "dabb1a9ffd1f",
+      "items_sig": "1f4c709b6960",
       "items": [
+        {
+          "id": "420dbe75a85bcf96",
+          "title_pl": "Rosyjski atak tymczasowo wstrzymuje przepływ gazu przez Ukrainę – Operator",
+          "title_original": "Russian strike temporarily halts gas flows via Ukraine - Operator",
+          "summary_pl": "Istotna wiadomość rynkowa (FinancialJuice) – warto obserwować reakcję US100.",
+          "category": "RYNEK",
+          "impact": 3,
+          "direction": "SPADKOWY",
+          "sentiment_pl": "NIEKORZYSTNA",
+          "published_at": "2026-12-30T14:39+01:00",
+          "datetime_pl": "30.12.2026 14:39",
+          "source": "FinancialJuice",
+          "url": "https://www.financialjuice.com/News/9911723/Russian-strike-temporarily-halts-gas-flows-via-Ukraine---Operator.aspx?xy=rss",
+          "ai": "fallback"
+        },
         {
           "id": "ac60f3349c23f5e5",
           "title_pl": "Silny dolar blisko 22-miesięcznego maksimum przed protokołem Fed",
@@ -2755,6 +2800,21 @@
           "source": "CNBC Top News",
           "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
           "ai": "gemini"
+        },
+        {
+          "id": "3bfd6e1c580eb409",
+          "title_pl": "Apple chce chipów CXMT, a Pentagon właśnie usunął je z amerykańskiej listy chińskich firm powiązanych z wojskiem",
+          "title_original": "Apple Wants CXMT Chips, and The Pentagon Just Took It Off the China Military List",
+          "summary_pl": "Wiadomość rynkowa (Google News Big Tech / The Globe and Mail) dotycząca spółek lub nastrojów na giełdzie USA.",
+          "category": "RYNEK",
+          "impact": 3,
+          "direction": "NEUTRALNY",
+          "sentiment_pl": "NEUTRALNA",
+          "published_at": "2026-12-30T08:11+01:00",
+          "datetime_pl": "30.12.2026 08:11",
+          "source": "Google News Big Tech / The Globe and Mail",
+          "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQNURUazFSc1U5eG5EcEhHbGZDbERkLU1XT3ZLUEU5ZndHT204cEhOQlozZnNVVkJUQ2hmNlBCb3hNYW9na0N4Y2hUYTlvdldaM0xkbW9Va2xHWHlOazFhbmhlSmxacGVBNm9PaWZWQXc4alFjUmI2cTBmLWRYT1dIb1VyOW5FRTFoM1N2SDJmcG5kN0dZclM5NlVZeWUzb0hwYzc4MFpHT1p3SnFnRmpjMG5sWWdDVU9BUWNveTJkeXYzZUM0Rm1yY05ERnpqcnBSSGNZOVQyRkNrQVFYeHdBOUlJdTFUMlBMWUdYdWJmM19pMDBpUzBZ?oc=5",
+          "ai": "fallback"
         },
         {
           "id": "4a3dbc4f19ea40fa",

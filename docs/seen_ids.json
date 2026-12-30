@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-30T13:35:58+00:00",
+  "updated_at": "2026-12-30T13:41:05+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -382,7 +382,8 @@
     "a130270b2a06b360": "2026-12-30T13:01:39+00:00",
     "9d9f5e8035e5fb05": "2026-12-30T13:05:54+00:00",
     "ac60f3349c23f5e5": "2026-12-30T13:16:17+00:00",
-    "c1ebdd010066ea76": "2026-12-30T13:31:30+00:00"
+    "c1ebdd010066ea76": "2026-12-30T13:31:30+00:00",
+    "420dbe75a85bcf96": "2026-12-30T13:41:05+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -743,7 +744,8 @@
     "Canada futures flat ahead of Fed minutes; tests TSX’s 12% annual rally": "Kanadyjskie kontrakty terminowe bez zmian przed protokołami Fed; testuje roczny wzrost TSX o 12%.",
     "The Federal Reserve's meeting minutes are set to be released tonight, as the yield on the 10-year U.S. Treasury note approaches the 5.1% threshold, with the probability of a rate hike in January nearing 90%.": "Protokoły z posiedzeń Rezerwy Federalnej zostaną opublikowane dziś wieczorem, ponieważ rentowność 10-letnich amerykańskich obligacji skarbowych zbliża się do progu 5,1%, a prawdopodobieństwo podwyżki stóp w styczniu zbliża się do 90%.",
     "Stronger dollar hovers near 22-month high ahead of Fed minutes while yen firms": "Silniejszy dolar utrzymuje się w pobliżu najwyższego poziomu od 22 miesięcy przed protokołami Fed, podczas gdy jen pozostaje mocny",
-    "Iran War Tests Oil Markets as Venezuela Reshapes Global Trade": "Wojna w Iranie testuje rynki ropy, podczas gdy Wenezuela zmienia handel światowy"
+    "Iran War Tests Oil Markets as Venezuela Reshapes Global Trade": "Wojna w Iranie testuje rynki ropy, podczas gdy Wenezuela zmienia handel światowy",
+    "Russian strike temporarily halts gas flows via Ukraine - Operator": "Rosyjski atak tymczasowo wstrzymuje przepływ gazu przez Ukrainę – Operator"
   },
   "notified_events": [
     {
