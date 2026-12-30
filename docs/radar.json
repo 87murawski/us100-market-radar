@@ -1,21 +1,21 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T09:21:04+01:00",
-  "updated_time_pl": "09:21",
-  "updated_label": "Aktualizacja: 09:21 (czas PL)",
+  "updated_at": "2026-12-30T09:26:08+01:00",
+  "updated_time_pl": "09:26",
+  "updated_label": "Aktualizacja: 09:26 (czas PL)",
   "market": {
     "symbol": "NQ=F",
     "label": "US100 (NQ=F · opóźnienie ok. 10 min · nie XTB)",
-    "price": 28047.0,
-    "price_pl": "28 047,0",
+    "price": 28061.25,
+    "price_pl": "28 061,2",
     "prev_close": 28020.75,
-    "change_pct": 0.094,
-    "change_pl": "+0,09% · vs poprzednie rozliczenie NQ=F",
+    "change_pct": 0.145,
+    "change_pl": "+0,14% · vs poprzednie rozliczenie NQ=F",
     "market_open": true,
     "data_stale": false,
     "status": "OTWARTY",
-    "last_trade_pl": "30.12.2026 09:11",
-    "last_trade_ts": 1798618263,
+    "last_trade_pl": "30.12.2026 09:16",
+    "last_trade_ts": 1798618566,
     "day_high": 28169.5,
     "day_low": 27973.5,
     "data_ok": true,
@@ -27,25 +27,25 @@
   "trend": {
     "status": "SPADKOWY",
     "basis": "Trend: NQ=F (opóźnienie ok. 10 min) · 15m",
-    "detail": "Cena < EMA20 · RSI 41 (tło: EMA20 > EMA50)",
-    "ema5": 28083.25,
-    "ema20": 28094.16,
-    "ema50": 28082.87,
-    "rsi14": 40.7,
-    "atr14": 31.55,
-    "ema_gap_atr": 0.358,
-    "ema20_slope_1h": -6.64,
-    "close_15m": 28047.0,
-    "strength": 50,
+    "detail": "Cena < EMA20 · RSI 43 (tło: EMA20 > EMA50)",
+    "ema5": 28079.88,
+    "ema20": 28092.59,
+    "ema50": 28082.74,
+    "rsi14": 43.2,
+    "atr14": 30.24,
+    "ema_gap_atr": 0.326,
+    "ema20_slope_1h": -8.85,
+    "close_15m": 28061.25,
+    "strength": 51,
     "interval": "15m",
     "source": "NQ=F",
     "move_now": {
       "status": "SPADKOWY",
       "label": "teraz",
       "basis": "1m · ostatnie 25 min",
-      "bar_ts": 1798618256,
+      "bar_ts": 1798618566,
       "range_high": 28094.75,
-      "range_low": 28045.5
+      "range_low": 28044.75
     }
   },
   "news": [
@@ -72,13 +72,43 @@
       "title_original": "Trump’s Cuba ‘Precision Strike’ Sends SPY, QQQ, DIA, GLD Lower, While USO Rises – Retail Braces For More Market Volatility",
       "published_at": "2026-12-30T01:05+01:00",
       "time_pl": "01:05",
-      "title_pl": "Precyzyjny atakat USA na Kubę spycha w dół indeksy, rosną obawy o zmienność",
-      "summary_pl": "Geopolitika i wzrost napięć wywołane atakiem na Kubę negatywnie wpływają na nastroje wokół akcji technologicznych.",
+      "title_pl": "Precyzyjny atak Trumpa na Kubę obniża indeksy QQQ i zwiększa niepokój inwestorów",
+      "summary_pl": "Geopolitika i wzrost napięcia wokół Kuby wywołują presję spadkową na technologiczny indeks US100.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "SPADKOWY",
       "ai": "gemini",
       "sentiment_pl": "NIEKORZYSTNA"
+    },
+    {
+      "id": "61b4ce9ad02f825f",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
+      "title_original": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
+      "published_at": "2026-12-30T08:49+01:00",
+      "time_pl": "08:49",
+      "title_pl": "Rentowności obligacji rosną przed protokołem Fed, a traderzy uwzględniają podwyżkę w styczniu",
+      "summary_pl": "Wyższe rentowności długu i obawy przed podwyżkami stóp Fed obniżają atrakcyjność akcji z US100.",
+      "category": "MAKRO",
+      "impact": 3,
+      "direction": "NEUTRALNY",
+      "ai": "gemini",
+      "sentiment_pl": "NEUTRALNA"
+    },
+    {
+      "id": "4a3dbc4f19ea40fa",
+      "source": "Google News Fed / 富途牛牛",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOd2FXbjlseFZETkZBQ1VPZ0RJalhCY3BhQUtIeVhfVHRvTXpnd1ZNcWtieVFsX3lfMUczZmMxQXVZYVFnRC1zcEtaeDVDUFozSERKNDVJRHpTbGljY1Z1cnh6NEN6d2lvVktjWWxCRkd1TUR6eDFPR3NrbkFvUXczcUduRVJNVEJRcHBKVVdNbDZJWERENWpKYmVn?oc=5",
+      "title_original": "At 3 a.m. tonight, the Federal Reserve's final meeting minutes of the year may reveal the pace of interest-rate hikes, with markets pricing in roughly an 85% probability of a rate increase in January.",
+      "published_at": "2026-12-30T07:16+01:00",
+      "time_pl": "07:16",
+      "title_pl": "Protokół z posiedzenia Fed może ujawnić tempo podwyżek stóp przy wycenianej 85% szansie na styczeń",
+      "summary_pl": "Jastrzębie sygnały z Fed i perspektywa wyższych stóp stanowią silne zagrożenie dla wycen US100.",
+      "category": "MAKRO",
+      "impact": 3,
+      "direction": "NEUTRALNY",
+      "ai": "gemini",
+      "sentiment_pl": "NEUTRALNA"
     },
     {
       "id": "526d31986af55226",
@@ -113,21 +143,6 @@
       "sentiment_pl": "KORZYSTNA"
     },
     {
-      "id": "61b4ce9ad02f825f",
-      "source": "CNBC Top News",
-      "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
-      "title_original": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
-      "published_at": "2026-12-30T08:49+01:00",
-      "time_pl": "08:49",
-      "title_pl": "Rentowność obligacji skarbowych rośnie przed publikacją protokołu Fed",
-      "summary_pl": "Wyższe rentowności obligacji ze względu na obawy o stopy procentowe negatywnie wpływają na wyceny technologiczne.",
-      "category": "MAKRO",
-      "impact": 3,
-      "direction": "NEUTRALNY",
-      "ai": "gemini",
-      "sentiment_pl": "NEUTRALNA"
-    },
-    {
       "id": "6b13d19a2d1dfdfb",
       "source": "Google News Nasdaq / Investor's Business Daily",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdnVGWWdoZ3VDRDY0S2tEU1pqeW56QjNUN1hmQl9USjBDdGN2S19zWnZ0Nkk5YWRzUXQxbEwzRTQ0X3Qtb3p2RUhlNlNYUmpkeHBYdTctRERTdEFiS1pZbFFKcUQ5ZE5pdHR3bi1PN0QzZGt5bDl5Sjl1MHE0U3RTeUJLd185SXVIdFk1SFpXZ282QzFhZnZjM3F0STRHYTh0ZmhseGhaVVdoWGZHTEx5UW5n?oc=5",
@@ -160,6 +175,21 @@
       "sentiment_pl": "KORZYSTNA"
     },
     {
+      "id": "7c1b294e949da4d8",
+      "source": "Google News Nasdaq / Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZktPVS10SDFCXzdTY252bWFwUmIzTjRDZkJza0JfODV3aXBkamlXdDZyRW91dGRZVjBmSTk5Nm01UWg3TFVDRE1TN0pON3RfeTJ5WHJiWDJ2dVcxb0NvWmU3NjdPVXd2cEJNQU1oT0lsTU5WZkpCTmdVTWZEUGt3SGV5VUFnRnk2YkNzbURaSkhELUVzd2c?oc=5",
+      "title_original": "U.S. stock futures muted after Wall St ends lower; Fed mins awaited",
+      "published_at": "2026-12-30T01:45+01:00",
+      "time_pl": "01:45",
+      "title_pl": "Kontrakty terminowe na akcje USA stabilne po spadkach na Wall Street w oczekiwaniu na protokół Fed",
+      "summary_pl": "Oczekiwanie na sygnały z Fed utrzymuje ostrożność inwestorów na kontraktach US100.",
+      "category": "MAKRO",
+      "impact": 3,
+      "direction": "SPADKOWY",
+      "ai": "gemini",
+      "sentiment_pl": "NIEKORZYSTNA"
+    },
+    {
       "id": "8b10862547c22686",
       "source": "Google News Fed / SBS 뉴스",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1tTmJCbGJtX1hvMWQ2WjZLYVctbG5YcXhPNFJuYWpfbEhBWmM0dm1rNjJmdE54amdwWWtPN2FUNHBuRFBXWWtSYXdBRnJJMzZicGxXRkRzTjY3eFRNVlkyV2FJaW1NVkN2N0VoaEd30gFmQVVfeXFMT1JjQUtkOGtlVjhBOEtRajZTWU9RVW9YQTgxS1lhbXNXbERUZmkxMXpfb3F5UkhOSE9kR2JKTEFWQUEzVXlWLVRVVGZYVTJqeE40dG9tUHJUYlFEbWRaQWRNbmxnWHVR?oc=5",
@@ -172,22 +202,6 @@
       "impact": 3,
       "direction": "SPADKOWY",
       "ai": "gemini",
-      "sentiment_pl": "NIEKORZYSTNA"
-    },
-    {
-      "id": "7c1b294e949da4d8",
-      "source": "Google News Nasdaq / Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZktPVS10SDFCXzdTY252bWFwUmIzTjRDZkJza0JfODV3aXBkamlXdDZyRW91dGRZVjBmSTk5Nm01UWg3TFVDRE1TN0pON3RfeTJ5WHJiWDJ2dVcxb0NvWmU3NjdPVXd2cEJNQU1oT0lsTU5WZkpCTmdVTWZEUGt3SGV5VUFnRnk2YkNzbURaSkhELUVzd2c?oc=5",
-      "title_original": "U.S. stock futures muted after Wall St ends lower; Fed mins awaited",
-      "published_at": "2026-12-30T01:45+01:00",
-      "time_pl": "01:45",
-      "title_pl": "Kontrakty terminowe na amerykańskie akcje przyćmione po spadkach na Wall St; Minusy Fed oczekiwane",
-      "summary_pl": "Informacja makroekonomiczna (Google News Nasdaq / Yahoo Finance), która może wpłynąć na nastroje na Nasdaq 100.",
-      "category": "MAKRO",
-      "impact": 3,
-      "direction": "SPADKOWY",
-      "ai": "fallback",
-      "translated_by": "mt",
       "sentiment_pl": "NIEKORZYSTNA"
     },
     {
@@ -283,21 +297,6 @@
       "direction": "NEUTRALNY",
       "ai": "fallback",
       "translated_by": "mt",
-      "sentiment_pl": "NEUTRALNA"
-    },
-    {
-      "id": "4a3dbc4f19ea40fa",
-      "source": "Google News Fed / 富途牛牛",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOd2FXbjlseFZETkZBQ1VPZ0RJalhCY3BhQUtIeVhfVHRvTXpnd1ZNcWtieVFsX3lfMUczZmMxQXVZYVFnRC1zcEtaeDVDUFozSERKNDVJRHpTbGljY1Z1cnh6NEN6d2lvVktjWWxCRkd1TUR6eDFPR3NrbkFvUXczcUduRVJNVEJRcHBKVVdNbDZJWERENWpKYmVn?oc=5",
-      "title_original": "At 3 a.m. tonight, the Federal Reserve's final meeting minutes of the year may reveal the pace of interest-rate hikes, with markets pricing in roughly an 85% probability of a rate increase in January.",
-      "published_at": "2026-12-30T07:16+01:00",
-      "time_pl": "07:16",
-      "title_pl": "Protokół z posiedzenia Fed może wskazać tempo podwyżek stóp",
-      "summary_pl": "Wycena 85% szans na podwyżkę stóp w styczniu przez Fed zwiększa presję na technologiczne spółki.",
-      "category": "MAKRO",
-      "impact": 3,
-      "direction": "NEUTRALNY",
-      "ai": "gemini",
       "sentiment_pl": "NEUTRALNA"
     },
     {
@@ -402,18 +401,18 @@
       "Yahoo Finance NVDA: 16",
       "Yahoo Finance AAPL: 19",
       "Yahoo Finance MSFT: 19",
-      "Google News Nasdaq: BLAD HTTPError",
+      "Google News Nasdaq: 100",
       "Google News Fed: 100",
       "Google News Big Tech: 100",
-      "Google News Geopolitics: 60",
+      "Google News Geopolitics: 66",
       "Federal Reserve: 20"
     ],
     "push_sent": [],
     "generator": "us100-market-radar backend",
     "ai_state": {
-      "last_attempt_at": "2026-12-30T08:21:04+00:00",
+      "last_attempt_at": "2026-12-30T08:26:08+00:00",
       "last_ok": true,
-      "last_success_at": "2026-12-30T08:21:04+00:00"
+      "last_success_at": "2026-12-30T08:26:08+00:00"
     }
   }
 }
