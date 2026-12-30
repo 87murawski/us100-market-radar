@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T20:18:38+01:00",
-  "updated_label": "Historia zaktualizowana: 30.12.2026 20:18 (czas PL)",
+  "updated_at": "2026-12-30T20:21:03+01:00",
+  "updated_label": "Historia zaktualizowana: 30.12.2026 20:21 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2026-12-30T19:01:41+00:00",
   "last_headline_attempt_at": "2026-12-30T19:01:41+00:00",
@@ -9,9 +9,9 @@
   "items": [
     {
       "id": "603d67c327295464",
-      "title_pl": "Z protokołu grudniowego posiedzenia Fed wynika, że istnieje silna skłonność do dalszego podnoszenia stóp procentowych i wzrosło zaniepokojenie inflacją.",
+      "title_pl": "Protokoły Fed wskazują na silną skłonność do podwyżek stóp i obawy o inflację",
       "title_original": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern",
-      "summary_pl": "Informacja makroekonomiczna (Investing.com Economy), która może wpłynąć na nastroje na Nasdaq 100.",
+      "summary_pl": "Jastrzębi komunikat banku centralnego wywiera silną presję spadkową na indeks.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "NEUTRALNY",
@@ -25,7 +25,7 @@
       "datetime_pl": "30.12.2026 20:06",
       "source": "Investing.com Economy",
       "url": "https://www.investing.com/news/economy-news/fed-minutes-to-detail-debate-over-inflation-longerterm-economic-changes-5107207",
-      "ai": "fallback"
+      "ai": "gemini"
     },
     {
       "id": "8af5d47b4da1a66c",
@@ -149,9 +149,9 @@
     },
     {
       "id": "24cc84b260aaad8a",
-      "title_pl": "Protokół Fed: uczestnicy zauważyli „znaczną niepewność” co do zakresu, w jakim niższe ceny energii i umiarkowane inwestycje w sztuczną inteligencję mogą pomóc w obniżeniu inflacji",
+      "title_pl": "Protokoły Fed: niepewność co do wpływu cen energii i AI na inflację",
       "title_original": "Fed Minutes: participants noted 'considerable uncertainty' about the extent to which lower energy prices, moderation in AI investment could help reduce inflation",
-      "summary_pl": "Informacja makroekonomiczna (FinancialJuice), która może wpłynąć na nastroje na Nasdaq 100.",
+      "summary_pl": "Sygnały o uporczywej inflacji mogą skłonić Fed do dłuższego utrzymywania wysokich stóp, co uderza w wyceny technologiczne.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -165,7 +165,7 @@
       "datetime_pl": "30.12.2026 20:01",
       "source": "FinancialJuice",
       "url": "https://www.financialjuice.com/News/9912011/Fed-Minutes-participants-noted-considerable-uncertainty-about-the-extent-to-which-lower-energy-prices-moderation-in-AI-investment-could-help-reduce-inflation.aspx?xy=rss",
-      "ai": "fallback"
+      "ai": "gemini"
     },
     {
       "id": "5b56f45714f6944b",
@@ -209,9 +209,9 @@
     },
     {
       "id": "3bd4d0b4ad3df8e7",
-      "title_pl": "Protokół Fed: Kilku uczestników oceniło, że podwyżki stóp procentowych większe niż 25 punktów bazowych mogą okazać się właściwe, jeśli inflacja nie wykazała przekonującego postępu do 2%",
+      "title_pl": "Protokoły Fed: uczestnicy nie wykluczają podwyżek stóp o ponad 25 pb",
       "title_original": "Fed Minutes: A couple of participants judged that rate hikes greater than 25 basis points might become appropriate if inflation failed to show convincing progress to 2%",
-      "summary_pl": "Informacja makroekonomiczna (FinancialJuice), która może wpłynąć na nastroje na Nasdaq 100.",
+      "summary_pl": "Perspektywa ostrzejszej polityki monetarnej negatywnie wpływa na nastroje inwestorów na rynku kontraktów.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -225,7 +225,7 @@
       "datetime_pl": "30.12.2026 20:00",
       "source": "FinancialJuice",
       "url": "https://www.financialjuice.com/News/9912009/Fed-Minutes-A-couple-of-participants-judged-that-rate-hikes-greater-than-25-basis-points-might-become-appropriate-if-inflation-failed-to-show-convincing-progress-to-2.aspx?xy=rss",
-      "ai": "fallback"
+      "ai": "gemini"
     },
     {
       "id": "864be976fc43d956",
@@ -1066,9 +1066,9 @@
     },
     {
       "id": "1b810900bb431e81",
-      "title_pl": "Chiński rywal Nvidii debiutuje z nowym chipem treningowym AI tuż przed wejściem w życie nowych kontroli eksportowych USA",
+      "title_pl": "Chiński rywal Nvidia debiutuje z nowym chipem AI przed kontrolami eksportu USA",
       "title_original": "One of China’s budding Nvidia challengers debuts a new AI training chip just days before new U.S. export controls take effect",
-      "summary_pl": "Zaostrzająca się konkurencja w segmencie sztucznej inteligencji zwiększa niepewność wokół amerykańskich liderów.",
+      "summary_pl": "Zaostrzająca się konkurencja w segmencie chipów AI może wpłynąć na pozycję liderów rynku.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -3918,15 +3918,15 @@
     {
       "date": "2026-12-30",
       "date_pl": "środa, 30.12.2026",
-      "headline_pl": "Z protokołu grudniowego posiedzenia Fed wynika; Wall Street szuka wskazówek co do kolejnej podwyżki stóp",
+      "headline_pl": "Protokoły Fed wskazują na silną skłonność do podwyżek stóp i obawy o inflację; Wall Street szuka wskazówek co do kolejnej podwyżki stóp",
       "headline_source": "fallback",
-      "items_sig": "452051fc8081",
+      "items_sig": "b92bed2d8f56",
       "items": [
         {
           "id": "603d67c327295464",
-          "title_pl": "Z protokołu grudniowego posiedzenia Fed wynika, że istnieje silna skłonność do dalszego podnoszenia stóp procentowych i wzrosło zaniepokojenie inflacją.",
+          "title_pl": "Protokoły Fed wskazują na silną skłonność do podwyżek stóp i obawy o inflację",
           "title_original": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern",
-          "summary_pl": "Informacja makroekonomiczna (Investing.com Economy), która może wpłynąć na nastroje na Nasdaq 100.",
+          "summary_pl": "Jastrzębi komunikat banku centralnego wywiera silną presję spadkową na indeks.",
           "category": "WAŻNE",
           "impact": 4,
           "direction": "NEUTRALNY",
@@ -3940,7 +3940,7 @@
           "datetime_pl": "30.12.2026 20:06",
           "source": "Investing.com Economy",
           "url": "https://www.investing.com/news/economy-news/fed-minutes-to-detail-debate-over-inflation-longerterm-economic-changes-5107207",
-          "ai": "fallback"
+          "ai": "gemini"
         },
         {
           "id": "8af5d47b4da1a66c",
@@ -4064,9 +4064,9 @@
         },
         {
           "id": "24cc84b260aaad8a",
-          "title_pl": "Protokół Fed: uczestnicy zauważyli „znaczną niepewność” co do zakresu, w jakim niższe ceny energii i umiarkowane inwestycje w sztuczną inteligencję mogą pomóc w obniżeniu inflacji",
+          "title_pl": "Protokoły Fed: niepewność co do wpływu cen energii i AI na inflację",
           "title_original": "Fed Minutes: participants noted 'considerable uncertainty' about the extent to which lower energy prices, moderation in AI investment could help reduce inflation",
-          "summary_pl": "Informacja makroekonomiczna (FinancialJuice), która może wpłynąć na nastroje na Nasdaq 100.",
+          "summary_pl": "Sygnały o uporczywej inflacji mogą skłonić Fed do dłuższego utrzymywania wysokich stóp, co uderza w wyceny technologiczne.",
           "category": "MAKRO",
           "impact": 3,
           "direction": "SPADKOWY",
@@ -4080,7 +4080,7 @@
           "datetime_pl": "30.12.2026 20:01",
           "source": "FinancialJuice",
           "url": "https://www.financialjuice.com/News/9912011/Fed-Minutes-participants-noted-considerable-uncertainty-about-the-extent-to-which-lower-energy-prices-moderation-in-AI-investment-could-help-reduce-inflation.aspx?xy=rss",
-          "ai": "fallback"
+          "ai": "gemini"
         },
         {
           "id": "5b56f45714f6944b",
@@ -4124,9 +4124,9 @@
         },
         {
           "id": "3bd4d0b4ad3df8e7",
-          "title_pl": "Protokół Fed: Kilku uczestników oceniło, że podwyżki stóp procentowych większe niż 25 punktów bazowych mogą okazać się właściwe, jeśli inflacja nie wykazała przekonującego postępu do 2%",
+          "title_pl": "Protokoły Fed: uczestnicy nie wykluczają podwyżek stóp o ponad 25 pb",
           "title_original": "Fed Minutes: A couple of participants judged that rate hikes greater than 25 basis points might become appropriate if inflation failed to show convincing progress to 2%",
-          "summary_pl": "Informacja makroekonomiczna (FinancialJuice), która może wpłynąć na nastroje na Nasdaq 100.",
+          "summary_pl": "Perspektywa ostrzejszej polityki monetarnej negatywnie wpływa na nastroje inwestorów na rynku kontraktów.",
           "category": "RYNEK",
           "impact": 3,
           "direction": "NEUTRALNY",
@@ -4140,7 +4140,7 @@
           "datetime_pl": "30.12.2026 20:00",
           "source": "FinancialJuice",
           "url": "https://www.financialjuice.com/News/9912009/Fed-Minutes-A-couple-of-participants-judged-that-rate-hikes-greater-than-25-basis-points-might-become-appropriate-if-inflation-failed-to-show-convincing-progress-to-2.aspx?xy=rss",
-          "ai": "fallback"
+          "ai": "gemini"
         },
         {
           "id": "864be976fc43d956",
@@ -4981,9 +4981,9 @@
         },
         {
           "id": "1b810900bb431e81",
-          "title_pl": "Chiński rywal Nvidii debiutuje z nowym chipem treningowym AI tuż przed wejściem w życie nowych kontroli eksportowych USA",
+          "title_pl": "Chiński rywal Nvidia debiutuje z nowym chipem AI przed kontrolami eksportu USA",
           "title_original": "One of China’s budding Nvidia challengers debuts a new AI training chip just days before new U.S. export controls take effect",
-          "summary_pl": "Zaostrzająca się konkurencja w segmencie sztucznej inteligencji zwiększa niepewność wokół amerykańskich liderów.",
+          "summary_pl": "Zaostrzająca się konkurencja w segmencie chipów AI może wpłynąć na pozycję liderów rynku.",
           "category": "RYNEK",
           "impact": 3,
           "direction": "NEUTRALNY",
