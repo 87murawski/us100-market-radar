@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T12:21:08+01:00",
-  "updated_label": "Historia zaktualizowana: 30.12.2026 12:21 (czas PL)",
+  "updated_at": "2026-12-30T12:25:54+01:00",
+  "updated_label": "Historia zaktualizowana: 30.12.2026 12:25 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2026-12-30T11:10:49+00:00",
   "last_headline_attempt_at": "2026-12-30T11:10:49+00:00",
@@ -24,9 +24,9 @@
     },
     {
       "id": "7293530e3ddb5861",
-      "title_pl": "Tesla Muska ma zamiar zakończyć spadek dostaw, gdy zyski Europy zrównoważą Chiny i spadki w USA",
+      "title_pl": "Tesla ma zakończyć okres spadku dostaw dzięki wzrostom w Europie",
       "title_original": "Musk’s Tesla set to end delivery slump as Europe gains offset China, US declines",
-      "summary_pl": "Wiadomość rynkowa (Investing.com Stocks) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "summary_pl": "Lepsze wyniki sprzedażowe w Europie mogą wspierać akcje Tesli.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -35,7 +35,7 @@
       "datetime_pl": "30.12.2026 12:13",
       "source": "Investing.com Stocks",
       "url": "https://www.investing.com/news/stock-market-news/musks-tesla-set-to-end-delivery-slump-as-europe-gains-offset-china-us-declines-5107188",
-      "ai": "fallback"
+      "ai": "gemini"
     },
     {
       "id": "9354759374f63fa5",
@@ -54,9 +54,9 @@
     },
     {
       "id": "bd71e04023a2a2ae",
-      "title_pl": "Protokół Fed zawierający szczegółowe informacje na temat debaty na temat inflacji i długoterminowych zmian gospodarczych",
+      "title_pl": "Protokoły Fed wyjaśnią debatę o inflacji i zmianach gospodarczych",
       "title_original": "Fed minutes to detail debate over inflation, longer-term economic changes",
-      "summary_pl": "Informacja makroekonomiczna (Google News Fed / Yahoo Finance), która może wpłynąć na nastroje na Nasdaq 100.",
+      "summary_pl": "Publikacja protokołów Rezerwy Federalnej może wywołać wahania rentowności obligacji i presję na indeks.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -65,7 +65,7 @@
       "datetime_pl": "30.12.2026 12:01",
       "source": "Google News Fed / Yahoo Finance",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOb0VORjF0NlN4VGdKZ0NLY1EzQ2RKeEdEQ1dEOGtNaExSYUhvUlhuRmRRUGw0N2llUGdwN0ZmRWJubkFMWFlDbUlrS2lvY0l4ZFFlSTVYakZNRWNBN1NhUG92VjFBMjQyVlpoYUJlelJndG55ZDVpTGRGSTRrZkUxU0NIX1J0QjEwY3BWaWx4OFNsa2JqdWdYMTZqMA?oc=5",
-      "ai": "fallback"
+      "ai": "gemini"
     },
     {
       "id": "741e11d5a11328d6",
@@ -174,9 +174,9 @@
     },
     {
       "id": "61b4ce9ad02f825f",
-      "title_pl": "Rentowności obligacji rosną przed publikacją protokołu Fed",
+      "title_pl": "Rentowności obligacji skarbowych rosną przed publikacją protokołów Fed",
       "title_original": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
-      "summary_pl": "Wyższe rentowności obligacji skarbowych i oczekiwania na ruchy Fed stymulują ostrożność w sektorze tech.",
+      "summary_pl": "Wyższe rentowności długu USA tradycyjnie ograniczają wyceny spółek wzrostowych.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -2244,7 +2244,7 @@
       "date_pl": "środa, 30.12.2026",
       "headline_pl": "Eksport rosyjskiej ropy z portów zachodnich ma spadki; S&P 500 Death Cross znajduje się poniżej 7430 godzin przed protokołem Fed",
       "headline_source": "fallback",
-      "items_sig": "74946851cb99",
+      "items_sig": "3a111119a9a9",
       "items": [
         {
           "id": "c629b1204f60edb4",
@@ -2263,9 +2263,9 @@
         },
         {
           "id": "7293530e3ddb5861",
-          "title_pl": "Tesla Muska ma zamiar zakończyć spadek dostaw, gdy zyski Europy zrównoważą Chiny i spadki w USA",
+          "title_pl": "Tesla ma zakończyć okres spadku dostaw dzięki wzrostom w Europie",
           "title_original": "Musk’s Tesla set to end delivery slump as Europe gains offset China, US declines",
-          "summary_pl": "Wiadomość rynkowa (Investing.com Stocks) dotycząca spółek lub nastrojów na giełdzie USA.",
+          "summary_pl": "Lepsze wyniki sprzedażowe w Europie mogą wspierać akcje Tesli.",
           "category": "RYNEK",
           "impact": 3,
           "direction": "SPADKOWY",
@@ -2274,7 +2274,7 @@
           "datetime_pl": "30.12.2026 12:13",
           "source": "Investing.com Stocks",
           "url": "https://www.investing.com/news/stock-market-news/musks-tesla-set-to-end-delivery-slump-as-europe-gains-offset-china-us-declines-5107188",
-          "ai": "fallback"
+          "ai": "gemini"
         },
         {
           "id": "9354759374f63fa5",
@@ -2293,9 +2293,9 @@
         },
         {
           "id": "bd71e04023a2a2ae",
-          "title_pl": "Protokół Fed zawierający szczegółowe informacje na temat debaty na temat inflacji i długoterminowych zmian gospodarczych",
+          "title_pl": "Protokoły Fed wyjaśnią debatę o inflacji i zmianach gospodarczych",
           "title_original": "Fed minutes to detail debate over inflation, longer-term economic changes",
-          "summary_pl": "Informacja makroekonomiczna (Google News Fed / Yahoo Finance), która może wpłynąć na nastroje na Nasdaq 100.",
+          "summary_pl": "Publikacja protokołów Rezerwy Federalnej może wywołać wahania rentowności obligacji i presję na indeks.",
           "category": "MAKRO",
           "impact": 3,
           "direction": "NEUTRALNY",
@@ -2304,7 +2304,7 @@
           "datetime_pl": "30.12.2026 12:01",
           "source": "Google News Fed / Yahoo Finance",
           "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOb0VORjF0NlN4VGdKZ0NLY1EzQ2RKeEdEQ1dEOGtNaExSYUhvUlhuRmRRUGw0N2llUGdwN0ZmRWJubkFMWFlDbUlrS2lvY0l4ZFFlSTVYakZNRWNBN1NhUG92VjFBMjQyVlpoYUJlelJndG55ZDVpTGRGSTRrZkUxU0NIX1J0QjEwY3BWaWx4OFNsa2JqdWdYMTZqMA?oc=5",
-          "ai": "fallback"
+          "ai": "gemini"
         },
         {
           "id": "741e11d5a11328d6",
@@ -2413,9 +2413,9 @@
         },
         {
           "id": "61b4ce9ad02f825f",
-          "title_pl": "Rentowności obligacji rosną przed publikacją protokołu Fed",
+          "title_pl": "Rentowności obligacji skarbowych rosną przed publikacją protokołów Fed",
           "title_original": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
-          "summary_pl": "Wyższe rentowności obligacji skarbowych i oczekiwania na ruchy Fed stymulują ostrożność w sektorze tech.",
+          "summary_pl": "Wyższe rentowności długu USA tradycyjnie ograniczają wyceny spółek wzrostowych.",
           "category": "MAKRO",
           "impact": 3,
           "direction": "NEUTRALNY",
