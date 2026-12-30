@@ -1859,16 +1859,17 @@ def apply_news_quality(items: list, now: datetime, state: dict | None = None, ev
                 other = _news_title_for_match(w)
                 if not other:
                     continue
-                k1, k2 = news_filter.story_key(title), news_filter.story_key(other)
-                if norm_title(title) == norm_title(other) or (k1 and k1 == k2) or same_event(title, other):
+                # Wymagaj zgodności samych nagłówków; szeroka kategoria tematu nie jest potwierdzeniem.
+                ka, kb = event_keywords(title), event_keywords(other)
+                union = ka | kb
+                similarity = len(ka & kb) / len(union) if union else 0.0
+                if norm_title(title) == norm_title(other) or (same_event(title, other) and similarity >= 0.5):
                     d1 = news_filter.classify(title).get("direction")
                     d2 = news_filter.classify(other).get("direction")
                     if d1 != d2:
                         continue
                     corroboration = news_filter.source_publisher(w)
                     break
-            if not corroboration and historical and n.get("corroborated_by"):
-                corroboration = n.get("corroborated_by")
             if corroboration:
                 n["corroborated_by"] = corroboration
             else:

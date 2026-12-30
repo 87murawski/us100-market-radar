@@ -552,16 +552,15 @@
       "title_pl": "Chiński konkurent Nvidii prezentuje nowy chip",
       "title_original": "One of China’s budding Nvidia challengers debuts a new AI training chip just days before new U.S. export controls take effect",
       "summary_pl": "Rosnąca konkurencja w segmętach chipów AI może wywierać presję na amerykańskich liderów.",
-      "category": "WAŻNE",
-      "impact": 4,
+      "category": "RYNEK",
+      "impact": 3,
       "direction": "NEUTRALNY",
       "sentiment_pl": "NEUTRALNA",
       "published_at": "2026-12-30T10:43+01:00",
       "datetime_pl": "30.12.2026 10:43",
       "source": "Google News Big Tech / Fortune",
       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQVzBuRVdDVV8xUm1zaW5JQzNuWUJaMUFwalJ2ZXdYZ01idUtxa2JFcFhRcDAtYlJyYVJFRnRDMWw3ekdOOUY3SEp3LXpiajVaUDdpRFBuZVowU0VnbTA4ZGdGTjY3akpYdDl2V1NwcnRGSElaUzJFR3dxZUxTbDc3cWRNbmxxTnRoUEE5ZG5mdXYtZDMxS0JlZ05IQ1BRNWctdXF1X1BXTjQxbU5KRTBsckw2MERjSHdkOFRkNWxVanlIbWNpX2J0czFQSGJfZ2ZkeHRuak1BQ0EzN2M0cTgxUE5tajJOQQ?oc=5",
-      "ai": "gemini",
-      "corroborated_by": "FinancialJuice"
+      "ai": "gemini"
     },
     {
       "id": "86cf7b0ad07b0985",
@@ -880,8 +879,7 @@
       "datetime_pl": "29.12.2026 23:16",
       "source": "Google News Geopolitics / The Independent",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVWRDRExVTzBtSWRIWFBXaDF4eEEyVW44YnFSbWVmakFEMjdycTFtMHR3ekY4MXVnNnFQU1F6WWpzbnptTU9iNDJPX1E3Q285ODRnMVRwQllLUGZPcGhUNjBXZmpJNGlyNjl3bEJCUUgzeFZ5M1NyRUppa2ZRRzdxSmFhUXZHbWNCQnBoTndXTXVlZUV6MVl1Z1AxZEhReW9Idkd5NWdzem1ndw?oc=5",
-      "ai": "gemini",
-      "corroborated_by": "FinancialJuice"
+      "ai": "gemini"
     },
     {
       "id": "4db61de1a56284e7",
@@ -3247,16 +3245,15 @@
           "title_pl": "Chiński konkurent Nvidii prezentuje nowy chip",
           "title_original": "One of China’s budding Nvidia challengers debuts a new AI training chip just days before new U.S. export controls take effect",
           "summary_pl": "Rosnąca konkurencja w segmętach chipów AI może wywierać presję na amerykańskich liderów.",
-          "category": "WAŻNE",
-          "impact": 4,
+          "category": "RYNEK",
+          "impact": 3,
           "direction": "NEUTRALNY",
           "sentiment_pl": "NEUTRALNA",
           "published_at": "2026-12-30T10:43+01:00",
           "datetime_pl": "30.12.2026 10:43",
           "source": "Google News Big Tech / Fortune",
           "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQVzBuRVdDVV8xUm1zaW5JQzNuWUJaMUFwalJ2ZXdYZ01idUtxa2JFcFhRcDAtYlJyYVJFRnRDMWw3ekdOOUY3SEp3LXpiajVaUDdpRFBuZVowU0VnbTA4ZGdGTjY3akpYdDl2V1NwcnRGSElaUzJFR3dxZUxTbDc3cWRNbmxxTnRoUEE5ZG5mdXYtZDMxS0JlZ05IQ1BRNWctdXF1X1BXTjQxbU5KRTBsckw2MERjSHdkOFRkNWxVanlIbWNpX2J0czFQSGJfZ2ZkeHRuak1BQ0EzN2M0cTgxUE5tajJOQQ?oc=5",
-          "ai": "gemini",
-          "corroborated_by": "FinancialJuice"
+          "ai": "gemini"
         },
         {
           "id": "86cf7b0ad07b0985",
@@ -3584,8 +3581,7 @@
           "datetime_pl": "29.12.2026 23:16",
           "source": "Google News Geopolitics / The Independent",
           "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVWRDRExVTzBtSWRIWFBXaDF4eEEyVW44YnFSbWVmakFEMjdycTFtMHR3ekY4MXVnNnFQU1F6WWpzbnptTU9iNDJPX1E3Q285ODRnMVRwQllLUGZPcGhUNjBXZmpJNGlyNjl3bEJCUUgzeFZ5M1NyRUppa2ZRRzdxSmFhUXZHbWNCQnBoTndXTXVlZUV6MVl1Z1AxZEhReW9Idkd5NWdzem1ndw?oc=5",
-          "ai": "gemini",
-          "corroborated_by": "FinancialJuice"
+          "ai": "gemini"
         },
         {
           "id": "4db61de1a56284e7",

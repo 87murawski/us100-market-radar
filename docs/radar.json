@@ -157,11 +157,10 @@
       "time_pl": "10:43",
       "title_pl": "Chiński konkurent Nvidii prezentuje nowy chip",
       "summary_pl": "Rosnąca konkurencja w segmętach chipów AI może wywierać presję na amerykańskich liderów.",
-      "category": "WAŻNE",
-      "impact": 4,
+      "category": "RYNEK",
+      "impact": 3,
       "direction": "NEUTRALNY",
       "ai": "gemini",
-      "corroborated_by": "FinancialJuice",
       "sentiment_pl": "NEUTRALNA"
     },
     {

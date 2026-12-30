@@ -143,6 +143,15 @@ class PushQualityTests(unittest.TestCase):
         self.assertEqual(4, confirmed["impact"])
         self.assertEqual("Reuters", confirmed["corroborated_by"])
 
+    def test_unrelated_wire_in_same_category_does_not_corroborate(self):
+        n = item("One of China’s budding Nvidia challengers debuts a new AI training chip just days before new U.S. export controls take effect",
+                 source="Google News Big Tech / Fortune")
+        n["corroborated_by"] = "FinancialJuice"
+        wire = item("Oracle's loan comes from Broadcom, OpenAI's partner in developing AI chip Jalapeno - The Information")
+        ur.apply_news_quality([n], NOW, {"day_pct": 0, "move30_pct": 0}, [wire])
+        self.assertEqual(3, n["impact"])
+        self.assertNotIn("corroborated_by", n)
+
     def test_generic_rally_capped_and_consistent_with_market(self):
         title = "AI Stocks Rally as Investors Weigh Technology Outlook"
         for state in ({"day_pct": -0.76, "move30_pct": 0.1},
