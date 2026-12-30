@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T10:25:54+01:00",
-  "updated_label": "Historia zaktualizowana: 30.12.2026 10:25 (czas PL)",
+  "updated_at": "2026-12-30T10:31:28+01:00",
+  "updated_label": "Historia zaktualizowana: 30.12.2026 10:31 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-30T09:25:54+00:00",
+  "last_headline_ai_at": "2026-12-30T09:31:28+00:00",
   "items": [
     {
       "id": "d5c14ae55dda5178",
@@ -36,10 +36,25 @@
       "ai": "fallback"
     },
     {
+      "id": "d61bd87dbb552b30",
+      "title_pl": "Jensen Huang przekazuje akcje Nvidii na cele dobroczynne",
+      "title_original": "Jensen Huang gifts 933,000 Nvidia shares to his foundation and a donor fund",
+      "summary_pl": "Darowizna znacznego pakietu akcji przez dyrektora generalnego może wpłynąć na krótkoterminową płynność waloru.",
+      "category": "RYNEK",
+      "impact": 3,
+      "direction": "NEUTRALNY",
+      "sentiment_pl": "NEUTRALNA",
+      "published_at": "2026-12-30T09:40+01:00",
+      "datetime_pl": "30.12.2026 09:40",
+      "source": "Google News Big Tech / MLQ.ai",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNWlLTEZoeWJLWHJsUGUzY3lBaXZqVzBIV2NXWkY5R25CejQxemF0THpnWXZtNWFHbGp5eXlfRzRhWFZyNzRuWlNNN3BvWUNVYlBlNEU0WU5sSG5TTHpCYnBCeXc4THk0emFWeXNpcExaQnlpVW9rdW1FWnIwSlFuWk5IeHdIek9IWWVLVzNCUUxjVm5aY0w1TWtVbw?oc=5",
+      "ai": "gemini"
+    },
+    {
       "id": "61b4ce9ad02f825f",
-      "title_pl": "Rentowności obligacji rosną przed protokołem Fed, inwestorzy wyceniają podwyżkę",
+      "title_pl": "Rentowności obligacji rosną przed publikacją protokołu Fed",
       "title_original": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
-      "summary_pl": "Wyższe rentowności obligacji skarbowych USA wywierają presję spadkową na wyceny spółek technologicznych.",
+      "summary_pl": "Wyższe rentowności obligacji skarbowych i obawy o stopy procentowe negatywnie wpływają na wyceny spółek technologicznych.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -142,9 +157,9 @@
     },
     {
       "id": "526d31986af55226",
-      "title_pl": "Wzrost kontraktów futures; Pięć akcji w pobliżu punktów zakupu",
+      "title_pl": "Kontrakty terminowe rosną, a wybrane akcje zbliżają się do poziomów kupna",
       "title_original": "Futures Rise; Five Stocks Near Buy Points",
-      "summary_pl": "Wiadomość rynkowa (Google News Nasdaq / Investor's Business Daily) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "summary_pl": "Techniczne odbicie kontraktów poprawia nastroje inwestorów przed otwarciem sesji giełdowej.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "WZROSTOWY",
@@ -153,7 +168,7 @@
       "datetime_pl": "30.12.2026 05:02",
       "source": "Google News Nasdaq / Investor's Business Daily",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdnVGWWdoZ3VDRDY0S2tEU1pqeW56QjNUN1hmQl9USjBDdGN2S19zWnZ0Nkk5YWRzUXQxbEwzRTQ0X3Qtb3p2RUhlNlNYUmpkeHBYdTctRERTdEFiS1pZbFFKcUQ5ZE5pdHR3bi1PN0QzZGt5bDl5Sjl1MHE0U3RTeUJLd185SXVIdFk1SFpXZ282QzFhZnZjM3F0STRHYTh0ZmhseGhaVVdoWGZHTEx5UW5n?oc=5",
-      "ai": "fallback"
+      "ai": "gemini"
     },
     {
       "id": "6b13d19a2d1dfdfb",
@@ -2105,9 +2120,9 @@
     {
       "date": "2026-12-30",
       "date_pl": "środa, 30.12.2026",
-      "headline_pl": "Spadek akcji technologicznych i chipów AI przed protokołem Fed oraz wzrost rentowności obligacji",
+      "headline_pl": "Spadek akcji technologicznych i chipów AI pod presją obligacji oraz obaw o Fed i ograniczenia eksportu",
       "headline_source": "gemini",
-      "items_sig": "48bc459f7576",
+      "items_sig": "d64643bd72fa",
       "items": [
         {
           "id": "d5c14ae55dda5178",
@@ -2140,10 +2155,25 @@
           "ai": "fallback"
         },
         {
+          "id": "d61bd87dbb552b30",
+          "title_pl": "Jensen Huang przekazuje akcje Nvidii na cele dobroczynne",
+          "title_original": "Jensen Huang gifts 933,000 Nvidia shares to his foundation and a donor fund",
+          "summary_pl": "Darowizna znacznego pakietu akcji przez dyrektora generalnego może wpłynąć na krótkoterminową płynność waloru.",
+          "category": "RYNEK",
+          "impact": 3,
+          "direction": "NEUTRALNY",
+          "sentiment_pl": "NEUTRALNA",
+          "published_at": "2026-12-30T09:40+01:00",
+          "datetime_pl": "30.12.2026 09:40",
+          "source": "Google News Big Tech / MLQ.ai",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNWlLTEZoeWJLWHJsUGUzY3lBaXZqVzBIV2NXWkY5R25CejQxemF0THpnWXZtNWFHbGp5eXlfRzRhWFZyNzRuWlNNN3BvWUNVYlBlNEU0WU5sSG5TTHpCYnBCeXc4THk0emFWeXNpcExaQnlpVW9rdW1FWnIwSlFuWk5IeHdIek9IWWVLVzNCUUxjVm5aY0w1TWtVbw?oc=5",
+          "ai": "gemini"
+        },
+        {
           "id": "61b4ce9ad02f825f",
-          "title_pl": "Rentowności obligacji rosną przed protokołem Fed, inwestorzy wyceniają podwyżkę",
+          "title_pl": "Rentowności obligacji rosną przed publikacją protokołu Fed",
           "title_original": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
-          "summary_pl": "Wyższe rentowności obligacji skarbowych USA wywierają presję spadkową na wyceny spółek technologicznych.",
+          "summary_pl": "Wyższe rentowności obligacji skarbowych i obawy o stopy procentowe negatywnie wpływają na wyceny spółek technologicznych.",
           "category": "MAKRO",
           "impact": 3,
           "direction": "NEUTRALNY",
@@ -2246,9 +2276,9 @@
         },
         {
           "id": "526d31986af55226",
-          "title_pl": "Wzrost kontraktów futures; Pięć akcji w pobliżu punktów zakupu",
+          "title_pl": "Kontrakty terminowe rosną, a wybrane akcje zbliżają się do poziomów kupna",
           "title_original": "Futures Rise; Five Stocks Near Buy Points",
-          "summary_pl": "Wiadomość rynkowa (Google News Nasdaq / Investor's Business Daily) dotycząca spółek lub nastrojów na giełdzie USA.",
+          "summary_pl": "Techniczne odbicie kontraktów poprawia nastroje inwestorów przed otwarciem sesji giełdowej.",
           "category": "RYNEK",
           "impact": 3,
           "direction": "WZROSTOWY",
@@ -2257,7 +2287,7 @@
           "datetime_pl": "30.12.2026 05:02",
           "source": "Google News Nasdaq / Investor's Business Daily",
           "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdnVGWWdoZ3VDRDY0S2tEU1pqeW56QjNUN1hmQl9USjBDdGN2S19zWnZ0Nkk5YWRzUXQxbEwzRTQ0X3Qtb3p2RUhlNlNYUmpkeHBYdTctRERTdEFiS1pZbFFKcUQ5ZE5pdHR3bi1PN0QzZGt5bDl5Sjl1MHE0U3RTeUJLd185SXVIdFk1SFpXZ282QzFhZnZjM3F0STRHYTh0ZmhseGhaVVdoWGZHTEx5UW5n?oc=5",
-          "ai": "fallback"
+          "ai": "gemini"
         },
         {
           "id": "6b13d19a2d1dfdfb",
