@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-30T19:28:49+00:00",
+  "updated_at": "2026-12-30T19:31:20+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -1931,14 +1931,6 @@
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZjFYTGFWU1FvOU9nbGY5bHcwRzNFQjhubWt4LWhib1RjZGRjRHVQS0RtWkl6UkZlR3BKNl9MMjlZNUs2UEdwTjFSOGNSMFJ1TWxVVjJRSTVkREh5RkFJV05CNmdSMjRUNzRLSGp2R0lRRV9xdmoyRVFWMWVMU2JRaXJtSjFXZFJyT2thRWdlblUtQV9JMnJ1Vk1qWkpfdWowNkdQa0U3Zw?oc=5",
       "published_at": "2026-12-28T20:33+01:00",
       "impact": 2
-    },
-    {
-      "id": "f712332791f24c69",
-      "title_original": "NYMEX WTI crude futures settle at $79.89 a barrel, down $1.04, 1.29%",
-      "title_pl": "Kontrakty terminowe na ropę NYMEX WTI ustalają się na poziomie 79,89 dolarów za baryłkę, co oznacza spadek o 1,04 dolarów, 1,29%",
-      "url": "https://www.financialjuice.com/News/9909632/NYMEX-WTI-crude-futures-settle-at-7989-a-barrel-down-104-129.aspx?xy=rss",
-      "published_at": "2026-12-28T20:31+01:00",
-      "impact": 1
     },
     {
       "id": "27ab1ab84ce0a951",
