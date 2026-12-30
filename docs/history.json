@@ -1,12 +1,27 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T13:05:53+01:00",
-  "updated_label": "Historia zaktualizowana: 30.12.2026 13:05 (czas PL)",
+  "updated_at": "2026-12-30T13:11:06+01:00",
+  "updated_label": "Historia zaktualizowana: 30.12.2026 13:11 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2026-12-30T12:05:53+00:00",
   "last_headline_attempt_at": "2026-12-30T12:05:53+00:00",
   "last_history_translation_at": null,
   "items": [
+    {
+      "id": "db1fb2512cfe1568",
+      "title_pl": "Kontrakty terminowe Nasdaq zyskują na wartości, gdy inwestorzy przygotowują się na minuty Fed po dwudniowym spadku Przez Investing.com",
+      "title_original": "Nasdaq futures edge up as investors brace for Fed minutes after two-day slide By Investing.com",
+      "summary_pl": "Informacja makroekonomiczna (Google News Nasdaq / Investing.com), która może wpłynąć na nastroje na Nasdaq 100.",
+      "category": "RYNEK",
+      "impact": 3,
+      "direction": "SPADKOWY",
+      "sentiment_pl": "NIEKORZYSTNA",
+      "published_at": "2026-12-30T12:46+01:00",
+      "datetime_pl": "30.12.2026 12:46",
+      "source": "Google News Nasdaq / Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVmZObGh3R0p4SE1hczFrMkxSV01LUlp2NDl1STVxakFHVGppQ25VNk1Ec19EVjNkTU15Z1puMnlSVzlmM3I1ZzV4WGx1VDNfUlBwS1FiU3R3UTh4OG5DNDc1cjF4VldrN1Bqd1ZsYzFQTXh2U255dnlWWTZBd29GY0hERThhRUJDcXJ0SUJUSjRlRk9RU0l3WWFMTWZQa2M0X01aWjZxNUVjajNSZXFNenlDdWpMZEREc3NhME93?oc=5",
+      "ai": "fallback"
+    },
     {
       "id": "d3816c1344dfdec7",
       "title_pl": "Wall Street szuka wskazówek co do kolejnej podwyżki stóp procentowych",
@@ -20,21 +35,6 @@
       "datetime_pl": "30.12.2026 12:43",
       "source": "Google News Nasdaq / CNBC",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSDRVTlNhNHBoS190X0M2cGVKa3hkZWNQUks0anVmeERubG5Ca1VqdEtlTm1FTEdRUnl2RlhFR01sZzRfMWcycC1wVXJBSzB6TFJhbGxuUVdxN2otYjJBbG1IZEplRE55Y3RMRDdhMEdVRXFRQ09IVGUyM3g0VndZT3pR0gGHAUFVX3lxTE9DNTZJTHZtUHczcXB4NnN1VWRoTUtWSEtSQng0aEZxVkRZX252eE9xX3Rnd1V5OWFUQmRjVGcwRUdlZFFCWGhkSC1aNFpOMkU5alF0RmVrckZybnBjT29CdTlncmVyS0xrVXJqSEpJSXBkbFR0dmIybzFNUW40MmZVbFdQcGZzRQ?oc=5",
-      "ai": "fallback"
-    },
-    {
-      "id": "bdfb830035f1b15a",
-      "title_pl": "Kontrakty terminowe na Nasdaq rosną, gdy inwestorzy przygotowują się na minuty Fed po dwudniowym spadku",
-      "title_original": "Nasdaq futures edge up as investors brace for Fed minutes after two-day slide",
-      "summary_pl": "Informacja makroekonomiczna (Investing.com Stocks), która może wpłynąć na nastroje na Nasdaq 100.",
-      "category": "RYNEK",
-      "impact": 3,
-      "direction": "SPADKOWY",
-      "sentiment_pl": "NIEKORZYSTNA",
-      "published_at": "2026-12-30T12:38+01:00",
-      "datetime_pl": "30.12.2026 12:38",
-      "source": "Investing.com Stocks",
-      "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-muted-after-wall-st-ends-lower-fed-mins-awaited-5106941",
       "ai": "fallback"
     },
     {
@@ -2272,10 +2272,25 @@
     {
       "date": "2026-12-30",
       "date_pl": "środa, 30.12.2026",
-      "headline_pl": "Kontrakty na Nasdaq rosną przed publikacją protokołu Fed pomimo spadków akcji technologicznych",
-      "headline_source": "gemini",
-      "items_sig": "ffc155cce9aa",
+      "headline_pl": "Eksport rosyjskiej ropy z portów zachodnich ma spadki; S&P 500 Death Cross znajduje się poniżej 7430 godzin przed protokołem Fed",
+      "headline_source": "fallback",
+      "items_sig": "c59ddbac11eb",
       "items": [
+        {
+          "id": "db1fb2512cfe1568",
+          "title_pl": "Kontrakty terminowe Nasdaq zyskują na wartości, gdy inwestorzy przygotowują się na minuty Fed po dwudniowym spadku Przez Investing.com",
+          "title_original": "Nasdaq futures edge up as investors brace for Fed minutes after two-day slide By Investing.com",
+          "summary_pl": "Informacja makroekonomiczna (Google News Nasdaq / Investing.com), która może wpłynąć na nastroje na Nasdaq 100.",
+          "category": "RYNEK",
+          "impact": 3,
+          "direction": "SPADKOWY",
+          "sentiment_pl": "NIEKORZYSTNA",
+          "published_at": "2026-12-30T12:46+01:00",
+          "datetime_pl": "30.12.2026 12:46",
+          "source": "Google News Nasdaq / Investing.com",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVmZObGh3R0p4SE1hczFrMkxSV01LUlp2NDl1STVxakFHVGppQ25VNk1Ec19EVjNkTU15Z1puMnlSVzlmM3I1ZzV4WGx1VDNfUlBwS1FiU3R3UTh4OG5DNDc1cjF4VldrN1Bqd1ZsYzFQTXh2U255dnlWWTZBd29GY0hERThhRUJDcXJ0SUJUSjRlRk9RU0l3WWFMTWZQa2M0X01aWjZxNUVjajNSZXFNenlDdWpMZEREc3NhME93?oc=5",
+          "ai": "fallback"
+        },
         {
           "id": "d3816c1344dfdec7",
           "title_pl": "Wall Street szuka wskazówek co do kolejnej podwyżki stóp procentowych",
@@ -2289,21 +2304,6 @@
           "datetime_pl": "30.12.2026 12:43",
           "source": "Google News Nasdaq / CNBC",
           "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSDRVTlNhNHBoS190X0M2cGVKa3hkZWNQUks0anVmeERubG5Ca1VqdEtlTm1FTEdRUnl2RlhFR01sZzRfMWcycC1wVXJBSzB6TFJhbGxuUVdxN2otYjJBbG1IZEplRE55Y3RMRDdhMEdVRXFRQ09IVGUyM3g0VndZT3pR0gGHAUFVX3lxTE9DNTZJTHZtUHczcXB4NnN1VWRoTUtWSEtSQng0aEZxVkRZX252eE9xX3Rnd1V5OWFUQmRjVGcwRUdlZFFCWGhkSC1aNFpOMkU5alF0RmVrckZybnBjT29CdTlncmVyS0xrVXJqSEpJSXBkbFR0dmIybzFNUW40MmZVbFdQcGZzRQ?oc=5",
-          "ai": "fallback"
-        },
-        {
-          "id": "bdfb830035f1b15a",
-          "title_pl": "Kontrakty terminowe na Nasdaq rosną, gdy inwestorzy przygotowują się na minuty Fed po dwudniowym spadku",
-          "title_original": "Nasdaq futures edge up as investors brace for Fed minutes after two-day slide",
-          "summary_pl": "Informacja makroekonomiczna (Investing.com Stocks), która może wpłynąć na nastroje na Nasdaq 100.",
-          "category": "RYNEK",
-          "impact": 3,
-          "direction": "SPADKOWY",
-          "sentiment_pl": "NIEKORZYSTNA",
-          "published_at": "2026-12-30T12:38+01:00",
-          "datetime_pl": "30.12.2026 12:38",
-          "source": "Investing.com Stocks",
-          "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-muted-after-wall-st-ends-lower-fed-mins-awaited-5106941",
           "ai": "fallback"
         },
         {
