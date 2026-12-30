@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T20:41:09+01:00",
-  "updated_label": "Historia zaktualizowana: 30.12.2026 20:41 (czas PL)",
+  "updated_at": "2026-12-30T20:46:13+01:00",
+  "updated_label": "Historia zaktualizowana: 30.12.2026 20:46 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2026-12-30T19:01:41+00:00",
   "last_headline_attempt_at": "2026-12-30T19:01:41+00:00",
@@ -989,7 +989,7 @@
       "title_original": "Fed minutes to detail debate over inflation, longer-term economic changes",
       "summary_pl": "Publikacja protokołów Fed może wywołać zmienność w wycenach akcji technologicznych.",
       "category": "MAKRO",
-      "impact": 2,
+      "impact": 3,
       "direction": "NEUTRALNY",
       "sentiment_pl": "NEUTRALNA",
       "published_at": "2026-12-30T12:01+01:00",
@@ -999,9 +999,10 @@
       "ai": "gemini",
       "pierwsza_publikacja": "2026-12-30T19:00",
       "wplyw_spozniona": false,
-      "wplyw": 2,
-      "wplyw_pl": "niski",
-      "wplyw_powod": "protokół Fed (agregator)"
+      "wplyw": 3,
+      "wplyw_pl": "średni",
+      "wplyw_powod": "protokół Fed",
+      "corroborated_by": "Reuters"
     },
     {
       "id": "723aef637781aea1",
@@ -4923,7 +4924,7 @@
           "title_original": "Fed minutes to detail debate over inflation, longer-term economic changes",
           "summary_pl": "Publikacja protokołów Fed może wywołać zmienność w wycenach akcji technologicznych.",
           "category": "MAKRO",
-          "impact": 2,
+          "impact": 3,
           "direction": "NEUTRALNY",
           "sentiment_pl": "NEUTRALNA",
           "published_at": "2026-12-30T12:01+01:00",
@@ -4933,9 +4934,10 @@
           "ai": "gemini",
           "pierwsza_publikacja": "2026-12-30T19:00",
           "wplyw_spozniona": false,
-          "wplyw": 2,
-          "wplyw_pl": "niski",
-          "wplyw_powod": "protokół Fed (agregator)"
+          "wplyw": 3,
+          "wplyw_pl": "średni",
+          "wplyw_powod": "protokół Fed",
+          "corroborated_by": "Reuters"
         },
         {
           "id": "723aef637781aea1",
