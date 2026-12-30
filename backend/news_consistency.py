@@ -61,6 +61,10 @@ def summary_direction(summary: str) -> str:
 
 def headline_direction(title: str) -> str:
     t = (title or "").replace("’", "'")
+    import shared_news_score
+    shared = shared_news_score.macro_direction(t)
+    if shared:
+        return shared_news_score.direction(t)
     if FALLING_YIELDS.search(t):
         # Niewielki spadek rentowności sam w sobie nie daje kierunku dla US100.
         return "NEUTRALNY"

@@ -395,7 +395,7 @@ object NewsRelevance {
      * i ze starszego radar.json), ustawia ocenę wpływu i kierunek według reguł.
      * Pozycje z telefonu mają oryginalny angielski tytuł; pozycje serwera też, a gdy go brak, oceniamy tytuł polski tylko pod kątem porad.
      */
-    fun filterForDisplay(items: List<NewsItem>): List<NewsItem> {
+    fun filterForDisplay(items: List<NewsItem>, collapse: Boolean = true): List<NewsItem> {
         val out = ArrayList<NewsItem>()
         // wersja 1.11: po zamknięciu sesji USA pomijamy poranne nagłówki o handlu przedsesyjnym (także z pamięci telefonu)
         val phase = LiveMarketClient.usSessionPhase(System.currentTimeMillis())
@@ -436,6 +436,11 @@ object NewsRelevance {
                 continue
             }
             val title = NewsTextTools.fixMarketTranslation(orig, NewsTextTools.fixPolishStrike(orig, n.titlePl))
+            if (NewsTextTools.isPhoneItem(n)) {
+                val scored = SharedNewsScore.scorePhone(n.copy(titlePl = title))
+                out.add(scored.copy(category = categoryFor(c.copy(impact = scored.impact))))
+                continue
+            }
             // wersja 1.11: etykieta serwera zostaje, chyba że reguły telefonu są pewne (wyraźny ruch indeksów w tytule)
             val serverLabel = n.sentimentPl?.takeIf { it == "KORZYSTNA" || it == "NIEKORZYSTNA" || it == "NEUTRALNA" }
             val fromPhone = NewsTextTools.isPhoneItem(n)
@@ -451,7 +456,7 @@ object NewsRelevance {
                 )
             )
         }
-        return collapseStories(out)
+        return if (collapse) collapseStories(out) else out
     }
 
     private val PL_ADVICE = rx(

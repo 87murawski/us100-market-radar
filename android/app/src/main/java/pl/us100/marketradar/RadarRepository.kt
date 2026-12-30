@@ -203,12 +203,18 @@ object RadarRepository {
                     val cutoffMs = System.currentTimeMillis() - 20L * 3600_000L
                     val ids = res.items.map { it.id }.toHashSet()
                     val titles = res.items.map { DirectNewsClient.normTitle(it.titleOriginal ?: it.titlePl) }.toHashSet()
-                    val kept = cachedDirectNews(context).filter {
+                    val previousPhone = cachedDirectNews(context)
+                    val previousById = previousPhone.associateBy { it.id }
+                    val refreshed = res.items.map { item ->
+                        val firstLate = previousById[item.id]?.arrivedLate
+                        if (firstLate != null) SharedNewsScore.scorePhone(item.copy(arrivedLate = firstLate)) else item
+                    }
+                    val kept = previousPhone.filter {
                         (it.publishedAtMs ?: 0L) >= cutoffMs && it.id !in ids &&
                             DirectNewsClient.normTitle(it.titleOriginal ?: it.titlePl) !in titles
                     }
                     val combined = NewsRelevance.filterForDisplay(
-                        NewsTextTools.dedupeNews((res.items + kept).sortedByDescending { it.publishedAtMs ?: 0L })
+                        NewsTopics.uniquePhone(NewsRelevance.filterForDisplay((refreshed + kept).sortedByDescending { it.publishedAtMs ?: 0L }, collapse = false))
                     ).take(30)
                     prefs(context).edit()
                         .putString(KEY_DIRECT_NEWS_JSON, DirectNewsClient.toJson(combined))

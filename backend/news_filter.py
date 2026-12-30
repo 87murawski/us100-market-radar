@@ -1275,3 +1275,29 @@ def classify(title: str, desc: str = "") -> dict:
         return {"keep": False, "impact": 1, "direction": "NEUTRALNY", "topic": "",
                 "reason": "reklama produktu inwestycyjnego"}
     return _classify_before_promotional(title, desc)
+
+
+# v1.17: wspólne reguły kierunku z aplikacją Androida.
+_classify_before_shared = classify
+
+
+def classify(title: str, desc: str = "") -> dict:
+    res = _classify_before_shared(title, desc)
+    if res.get("direction") and not res.get("macro_actual"):
+        from news_consistency import is_promotional
+        if not is_promotional(title or ""):
+            import shared_news_score
+            if shared_news_score.macro_direction(title or ""):
+                res = dict(res)
+                res["direction"] = shared_news_score.direction(title or "")
+    return res
+
+
+_correct_before_shared = correct_market_direction
+
+
+def correct_market_direction(title: str, direction: str) -> str:
+    import shared_news_score
+    if shared_news_score.macro_direction(title or ""):
+        return shared_news_score.direction(title or "")
+    return _correct_before_shared(title, direction)

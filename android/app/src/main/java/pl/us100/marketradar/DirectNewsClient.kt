@@ -171,10 +171,18 @@ object DirectNewsClient {
 
         // wersja 1.6.1: podobne nagłówki o tym samym wydarzeniu z różnych redakcji -> jeden reprezentant (najwyższy wpływ)
         // wersja 1.8: tylko wiadomości, które realnie mogą poruszyć US100
-        val exact = dedupe(raw.sortedByDescending { it.publishedAt }).filter { NewsRelevance.isRelevant(it.title) }
-        val deduped = NewsTextTools.cluster(
-            exact.map { NewsTextTools.Candidate(it, it.title, it.publishedAt.toEpochMilli(), score(it.title).impact) }
-        ).take(maxItems)
+        val exact = dedupe(raw.sortedBy { it.publishedAt }).filter { NewsRelevance.isRelevant(it.title) }
+        val rawItems = exact.map { e ->
+            NewsItem(
+                id = shortHash(normTitle(e.title)), titlePl = e.title, summaryPl = "", category = "RYNEK",
+                impact = 3, direction = "NEUTRALNY", sentimentPl = "NEUTRALNA", timePl = "",
+                source = "Telefon · " + e.source, url = e.url, publishedAtMs = e.publishedAt.toEpochMilli(),
+                titleOriginal = e.title,
+            )
+        }
+        val representatives = NewsTopics.uniquePhone(rawItems).toSet()
+        val deduped = exact.filterIndexed { i, _ -> rawItems[i] in representatives }
+            .sortedByDescending { it.publishedAt }.take(maxItems)
         val cache = loadTranslationCache(context)
         var translatedNow = 0
         val out = ArrayList<NewsItem>()
@@ -200,7 +208,8 @@ object DirectNewsClient {
 
     fun toNewsItem(e: RawEntry, titlePl: String, now: Instant): NewsItem {
         val s = score(e.title)
-        return NewsItem(
+        val late = Duration.between(e.publishedAt, now) > Duration.ofMinutes(15)
+        return SharedNewsScore.scorePhone(NewsItem(
             id = "live_" + shortHash(normTitle(e.title).ifEmpty { normalizeUrl(e.url) }),
             titlePl = titlePl,
             summaryPl = "Pobrane bezpośrednio na telefon · ocena wg słów kluczowych.",
@@ -213,46 +222,19 @@ object DirectNewsClient {
             url = e.url,
             publishedAtMs = e.publishedAt.toEpochMilli(),
             titleOriginal = e.title,
-        )
+            arrivedLate = late,
+        ))
     }
 
     data class Score(val impact: Int, val direction: String, val category: String)
 
-    /** Ocena wpływu i kierunku na podstawie słów kluczowych w oryginalnym (angielskim) tytule. */
+    /** Ocena wpływu i kierunku według tych samych reguł co backend. */
     fun score(title: String): Score {
         val rel = NewsRelevance.classify(title)
-        if (rel.keep || !rel.keep) {
-            return Score(rel.impact, rel.direction, NewsRelevance.categoryFor(rel))
-        }
-        val t = title.lowercase(Locale.US)
-        val evergreen = EVERGREEN.containsMatchIn(title.trim())
-        val geo = GEO_PAT.containsMatchIn(t)
-        val policy = POLICY_PAT.containsMatchIn(t)
-        val macro = MACRO_KW.containsMatchIn(t)
-        val market = MARKET_MOVE.containsMatchIn(t)
-        val mega = MEGACAP.containsMatchIn(t)
-        var impact = 2
-        if (market || mega || macro) impact = 3
-        if ((geo || policy) && (market || mega)) impact = 4
-        if ((geo || policy) && market && Regex("(futures|nasdaq|s&p|\\bdow\\b|wall street)").containsMatchIn(t) &&
-            BEARISH_KW.containsMatchIn(t)
-        ) impact = 5
-        if (macro && Regex("(surprise|hotter|cooler|unexpected|emergency|shock)").containsMatchIn(t)) impact = 4
-        if (evergreen) impact = minOf(impact, 2)
-        val bear = BEARISH_KW.findAll(t).count()
-        val bull = BULLISH_KW.findAll(t).count()
-        val dir = when {
-            evergreen -> "NEUTRALNY"
-            bear > bull -> "SPADKOWY"
-            bull > bear -> "WZROSTOWY"
-            else -> "NEUTRALNY"
-        }
-        val cat = when {
-            impact >= 4 -> "WAŻNE"
-            macro || policy -> "MAKRO"
-            else -> "RYNEK"
-        }
-        return Score(impact, dir, cat)
+        val impact = SharedNewsScore.baseImpact(title, if (rel.keep) rel.impact else 1)
+        val finalImpact = if (rel.keep) impact else minOf(impact, 2)
+        val direction = SharedNewsScore.direction(title)
+        return Score(finalImpact, direction, NewsRelevance.categoryFor(rel.copy(impact = finalImpact)))
     }
 
     fun parseRss(source: String, xml: String, cutoff: Instant, now: Instant): List<RawEntry> {
@@ -425,6 +407,7 @@ object DirectNewsClient {
                 put("url", it.url)
                 put("published_at_ms", it.publishedAtMs ?: 0L)
                 put("title_original", it.titleOriginal ?: "")
+                it.arrivedLate?.let { late -> put("arrived_late", late) }
             })
         }
         return arr.toString()
@@ -449,6 +432,10 @@ object DirectNewsClient {
                     url = n.optString("url"),
                     publishedAtMs = n.optLong("published_at_ms", 0L).takeIf { it > 0L },
                     titleOriginal = n.optString("title_original").ifBlank { null },
+                    arrivedLate = if (n.has("arrived_late")) n.optBoolean("arrived_late") else {
+                        val published = n.optLong("published_at_ms", 0L)
+                        published > 0L && System.currentTimeMillis() - published > 15L * 60_000L
+                    },
                 )
             )
         }

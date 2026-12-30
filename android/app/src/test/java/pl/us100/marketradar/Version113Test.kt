@@ -66,7 +66,7 @@ class Version113Test {
         val expectedMove = now.epochSecond - if (trend == "QQQ") 30 else 600
         assertEquals(expectedMove, snap.moveNowBarSec)
         if (trend == "QQQ") {
-            assertEquals("-0,29% · vs zamknięcie ^NDX", data.changePl)
+            assertEquals("-0,29% · zmiana QQQ vs zamknięcie QQQ", data.changePl)
         } else {
             assertEquals("-0,08% · vs poprzednie rozliczenie NQ=F", data.changePl)
         }

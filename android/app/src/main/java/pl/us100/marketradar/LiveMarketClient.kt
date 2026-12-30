@@ -71,6 +71,9 @@ data class LiveMarketSnapshot(
 
     fun changePl(marketOpen: Boolean): String {
         val pct = formatPlPct(changePct)
+        if (trendSource == "QQQ" && changeReference == MarketSchedule.NDX_CHANGE_REF) {
+            return pct + " · " + MarketSchedule.QQQ_CHANGE_REF
+        }
         if (changeReference.isNotBlank()) return pct + " · " + changeReference
         return if (marketOpen) pct else pct + " · ostatnia sesja"
     }
@@ -357,7 +360,7 @@ object LiveMarketClient {
                 val phasePl = when (phase) { "pre" -> " (przed sesją)"; "post" -> " (po sesji)"; else -> "" }
                 snap = nq.copy(
                     changePct = qchg,
-                    changeReference = MarketSchedule.NDX_CHANGE_REF,
+                    changeReference = MarketSchedule.QQQ_CHANGE_REF,
                     trendStatus = qTrend.trendStatus,
                     trendDetail = qTrend.trendDetail + " · QQQ " + formatPlPct(qchg) + phasePl,
                     trendBasis = "Trend na żywo: QQQ " + hhmm(qqqLast.lastBarSec),

@@ -33,6 +33,7 @@ data class NewsItem(
     val publishedAtMs: Long? = null,
     val titleOriginal: String? = null,
     val serverVerified: Boolean = false,
+    val arrivedLate: Boolean? = null,
 )
 
 data class RadarData(
@@ -147,7 +148,7 @@ data class RadarData(
         val newsInstant = MarketSchedule.parseIsoInstant(updatedAtIso)
         val (newsFresh, isNewsStale) = MarketSchedule.formatNewsFreshnessPl(now, newsInstant, mStatus.open)
 
-        val mergedNews = mergeNews(news, directNews)
+        val mergedNews = mergeNews(news, directNews, serverFresh(updatedAtIso, now))
 
         val effectivePricePl = if (useLive) live!!.pricePl() else pricePl
         val effectiveChangePct = if (useLive) live!!.changePct else changePct
@@ -233,23 +234,28 @@ data class RadarData(
             return if (CurrentMove.isValid(st)) st else ""
         }
 
-        /** Scala wiadomości z serwera i pobrane przez telefon, usuwa duplikaty i sortuje od najnowszych. */
-        fun mergeNews(server: List<NewsItem>, direct: List<NewsItem>): List<NewsItem> {
-            if (direct.isEmpty()) return NewsRelevance.filterForDisplay(NewsTextTools.dedupeNews(sortNewest(server))).take(30)
-            val urls = server.map { DirectNewsClient.normalizeUrl(it.url) }.filter { it.isNotEmpty() }.toHashSet()
-            val titles = HashSet<String>()
-            for (n in server) {
-                titles.add(DirectNewsClient.normTitle(n.titlePl))
-                n.titleOriginal?.let { titles.add(DirectNewsClient.normTitle(it)) }
+        fun serverFresh(updatedAtIso: String, now: Instant): Boolean {
+            val updated = MarketSchedule.parseIsoInstant(updatedAtIso) ?: return false
+            val age = now.toEpochMilli() - updated.toEpochMilli()
+            return age >= -5L * 60_000L && age < 15L * 60_000L
+        }
+
+        /** Scala wiadomości z serwera i telefonu według wydarzenia, zachowując pierwsze źródło. */
+        fun mergeNews(server: List<NewsItem>, direct: List<NewsItem>): List<NewsItem> =
+            mergeNews(server, direct, false)
+
+        fun mergeNews(server: List<NewsItem>, direct: List<NewsItem>, serverIsFresh: Boolean): List<NewsItem> {
+            val all = server + direct
+            val base = server.filter { !NewsTextTools.isPhoneItem(it) }
+            var phone = all.filter { NewsTextTools.isPhoneItem(it) }
+            if (serverIsFresh) {
+                phone = phone.filterNot { SharedNewsScore.isAggregator(it.source, it.url) }
             }
-            val extras = direct.filter {
-                val u = DirectNewsClient.normalizeUrl(it.url)
-                val tPl = DirectNewsClient.normTitle(it.titlePl)
-                val tOrig = it.titleOriginal?.let { o -> DirectNewsClient.normTitle(o) }
-                (u.isEmpty() || u !in urls) && tPl !in titles && (tOrig == null || tOrig !in titles)
-            }
-            // wersja 1.6.1: podobne nagłówki o tym samym wydarzeniu -> jeden reprezentant (preferuj serwer/Gemini, potem wpływ)
-            return NewsRelevance.filterForDisplay(NewsTextTools.dedupeNews(sortNewest(extras + server))).take(30)
+            // Zachowaj dotychczasowe porządkowanie wiadomości pochodzących wyłącznie z serwera.
+            val shownServer = NewsRelevance.filterForDisplay(NewsTextTools.dedupeNews(sortNewest(base)))
+            if (phone.isEmpty()) return shownServer.take(30)
+            val shownPhone = NewsRelevance.filterForDisplay(phone, collapse = false)
+            return NewsTopics.merge(shownServer, shownPhone, base).take(30)
         }
 
         private fun sortNewest(list: List<NewsItem>): List<NewsItem> {
@@ -273,7 +279,7 @@ data class RadarData(
                 trendBasis = live.trendBasis,
                 trendDetail = live.trendDetail,
                 moveNowStatus = live.moveNowStatus ?: "",
-                news = NewsRelevance.filterForDisplay(NewsTextTools.dedupeNews(directNews)),
+                news = mergeNews(emptyList(), directNews),
                 analysisPl = "",
                 aiSource = "",
             )
