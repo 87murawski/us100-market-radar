@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T04:05:55+01:00",
-  "updated_label": "Historia zaktualizowana: 30.12.2026 04:05 (czas PL)",
+  "updated_at": "2026-12-30T04:11:07+01:00",
+  "updated_label": "Historia zaktualizowana: 30.12.2026 04:11 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-30T03:05:55+00:00",
+  "last_headline_ai_at": "2026-12-30T03:11:07+00:00",
   "items": [
     {
       "id": "94bc1ee388169a06",
@@ -82,9 +82,9 @@
     },
     {
       "id": "788c27a28f53d87f",
-      "title_pl": "S&P 500 i Nasdaq spadają przez obawy o AI i rentowności obligacji",
+      "title_pl": "Spadek S&P 500 i Nasdaq przez obawy o AI i obligacje",
       "title_original": "S&P 500 and Nasdaq fall on AI worries and rising Treasury yields",
-      "summary_pl": "Wzrost rentowności obligacji oraz obawy o sztuczną inteligencję wywierają presję spadkową na wyceny spółek technologicznych.",
+      "summary_pl": "Rosnące rentowności obligacji oraz obawy o zwrot z inwestycji w AI ciągną indeksy w dół.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -2024,15 +2024,15 @@
     {
       "date": "2026-12-29",
       "date_pl": "wtorek, 29.12.2026",
-      "headline_pl": "Nasdaq i S&P 500 tracą przez obawy o sztuczną inteligencję oraz ograniczenia dotyczące chipów dla Chin",
+      "headline_pl": "Nasdaq i S&P 500 spadają pod presją obaw o sztuczną inteligencję oraz restrykcji dotyczących chipów w Chinach",
       "headline_source": "gemini",
-      "items_sig": "65bba039331c",
+      "items_sig": "f166caa7111d",
       "items": [
         {
           "id": "788c27a28f53d87f",
-          "title_pl": "S&P 500 i Nasdaq spadają przez obawy o AI i rentowności obligacji",
+          "title_pl": "Spadek S&P 500 i Nasdaq przez obawy o AI i obligacje",
           "title_original": "S&P 500 and Nasdaq fall on AI worries and rising Treasury yields",
-          "summary_pl": "Wzrost rentowności obligacji oraz obawy o sztuczną inteligencję wywierają presję spadkową na wyceny spółek technologicznych.",
+          "summary_pl": "Rosnące rentowności obligacji oraz obawy o zwrot z inwestycji w AI ciągną indeksy w dół.",
           "category": "RYNEK",
           "impact": 3,
           "direction": "SPADKOWY",
