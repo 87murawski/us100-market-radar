@@ -1,15 +1,15 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T08:55:52+01:00",
-  "updated_label": "Historia zaktualizowana: 30.12.2026 08:55 (czas PL)",
+  "updated_at": "2026-12-30T09:01:40+01:00",
+  "updated_label": "Historia zaktualizowana: 30.12.2026 09:01 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-30T07:25:59+00:00",
+  "last_headline_ai_at": "2026-12-30T08:01:40+00:00",
   "items": [
     {
       "id": "61b4ce9ad02f825f",
-      "title_pl": "Rentowności obligacji skarbowych rosną przed publikacją protokołu z posiedzenia Fed, gdyż inwestorzy rozważają podwyżkę stóp procentowych w styczniu.",
+      "title_pl": "Rentowności obligacji rosną przed publikacją protokołu Fed, inwestorzy wyceniają podwyżkę",
       "title_original": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
-      "summary_pl": "Informacja makroekonomiczna (CNBC Top News), która może wpłynąć na nastroje na Nasdaq 100.",
+      "summary_pl": "Wyższe rentowności obligacji oraz oczekiwania podwyżki stóp przez Fed zwiększają presję na wyceny spółek tech.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -18,7 +18,7 @@
       "datetime_pl": "30.12.2026 08:49",
       "source": "CNBC Top News",
       "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
-      "ai": "fallback"
+      "ai": "gemini"
     },
     {
       "id": "bf124c38a672d75e",
@@ -37,9 +37,9 @@
     },
     {
       "id": "4a3dbc4f19ea40fa",
-      "title_pl": "Dziś o 3 nad ranem protokół z ostatniego w tym roku posiedzenia Rezerwy Federalnej może ujawnić tempo podwyżek stóp procentowych, przy czym rynki wyceniają prawdopodobieństwo podwyżki stóp w styczniu",
+      "title_pl": "Protokół z posiedzenia Fed ujawni tempo stóp, rynki wyceniają 85% szans na podwyżkę w styczniu",
       "title_original": "At 3 a.m. tonight, the Federal Reserve's final meeting minutes of the year may reveal the pace of interest-rate hikes, with markets pricing in roughly an 85% probability of a rate increase in January.",
-      "summary_pl": "Informacja makroekonomiczna (Google News Fed / 富途牛牛), która może wpłynąć na nastroje na Nasdaq 100.",
+      "summary_pl": "Wysokie prawdopodobieństwo podwyżki stóp procentowych przez Fed stwarza ryzyko dalszych spadków indeksu.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -48,7 +48,7 @@
       "datetime_pl": "30.12.2026 07:16",
       "source": "Google News Fed / 富途牛牛",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOd2FXbjlseFZETkZBQ1VPZ0RJalhCY3BhQUtIeVhfVHRvTXpnd1ZNcWtieVFsX3lfMUczZmMxQXVZYVFnRC1zcEtaeDVDUFozSERKNDVJRHpTbGljY1Z1cnh6NEN6d2lvVktjWWxCRkd1TUR6eDFPR3NrbkFvUXczcUduRVJNVEJRcHBKVVdNbDZJWERENWpKYmVn?oc=5",
-      "ai": "fallback"
+      "ai": "gemini"
     },
     {
       "id": "7febd355e9db07aa",
@@ -2075,15 +2075,15 @@
     {
       "date": "2026-12-30",
       "date_pl": "środa, 30.12.2026",
-      "headline_pl": "Spadek wartości akcji firm produkujących chipy AI w związku z cyberatakiem na Google",
-      "headline_source": "fallback",
-      "items_sig": "a75dbd201c3a",
+      "headline_pl": "Nasdaq liderem spadków na Wall Street z powodu obaw o inflację, restrykcji eksportowych i rentowności obligacji",
+      "headline_source": "gemini",
+      "items_sig": "a28697c5c5fd",
       "items": [
         {
           "id": "61b4ce9ad02f825f",
-          "title_pl": "Rentowności obligacji skarbowych rosną przed publikacją protokołu z posiedzenia Fed, gdyż inwestorzy rozważają podwyżkę stóp procentowych w styczniu.",
+          "title_pl": "Rentowności obligacji rosną przed publikacją protokołu Fed, inwestorzy wyceniają podwyżkę",
           "title_original": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
-          "summary_pl": "Informacja makroekonomiczna (CNBC Top News), która może wpłynąć na nastroje na Nasdaq 100.",
+          "summary_pl": "Wyższe rentowności obligacji oraz oczekiwania podwyżki stóp przez Fed zwiększają presję na wyceny spółek tech.",
           "category": "MAKRO",
           "impact": 3,
           "direction": "NEUTRALNY",
@@ -2092,7 +2092,7 @@
           "datetime_pl": "30.12.2026 08:49",
           "source": "CNBC Top News",
           "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
-          "ai": "fallback"
+          "ai": "gemini"
         },
         {
           "id": "bf124c38a672d75e",
@@ -2111,9 +2111,9 @@
         },
         {
           "id": "4a3dbc4f19ea40fa",
-          "title_pl": "Dziś o 3 nad ranem protokół z ostatniego w tym roku posiedzenia Rezerwy Federalnej może ujawnić tempo podwyżek stóp procentowych, przy czym rynki wyceniają prawdopodobieństwo podwyżki stóp w styczniu",
+          "title_pl": "Protokół z posiedzenia Fed ujawni tempo stóp, rynki wyceniają 85% szans na podwyżkę w styczniu",
           "title_original": "At 3 a.m. tonight, the Federal Reserve's final meeting minutes of the year may reveal the pace of interest-rate hikes, with markets pricing in roughly an 85% probability of a rate increase in January.",
-          "summary_pl": "Informacja makroekonomiczna (Google News Fed / 富途牛牛), która może wpłynąć na nastroje na Nasdaq 100.",
+          "summary_pl": "Wysokie prawdopodobieństwo podwyżki stóp procentowych przez Fed stwarza ryzyko dalszych spadków indeksu.",
           "category": "MAKRO",
           "impact": 3,
           "direction": "NEUTRALNY",
@@ -2122,7 +2122,7 @@
           "datetime_pl": "30.12.2026 07:16",
           "source": "Google News Fed / 富途牛牛",
           "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOd2FXbjlseFZETkZBQ1VPZ0RJalhCY3BhQUtIeVhfVHRvTXpnd1ZNcWtieVFsX3lfMUczZmMxQXVZYVFnRC1zcEtaeDVDUFozSERKNDVJRHpTbGljY1Z1cnh6NEN6d2lvVktjWWxCRkd1TUR6eDFPR3NrbkFvUXczcUduRVJNVEJRcHBKVVdNbDZJWERENWpKYmVn?oc=5",
-          "ai": "fallback"
+          "ai": "gemini"
         },
         {
           "id": "7febd355e9db07aa",
