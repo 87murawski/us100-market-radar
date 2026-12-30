@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T16:05:54+01:00",
-  "updated_label": "Historia zaktualizowana: 30.12.2026 16:05 (czas PL)",
+  "updated_at": "2026-12-30T16:21:05+01:00",
+  "updated_label": "Historia zaktualizowana: 30.12.2026 16:21 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2026-12-30T15:01:41+00:00",
   "last_headline_attempt_at": "2026-12-30T15:01:41+00:00",
@@ -21,6 +21,21 @@
       "source": "Google News Nasdaq / FXEmpire",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMWlaeVlHb3JDMlNGMktOWlhCUG1lSnVHZW8wZkNUMTNkNEs0c29hQTg5a3lvdlU1aDhxYTdiZ25ibWw3VHlwT0V6dVdCNFFzR0FqSnlNU2dTQlZhMDJIMXp5SnczYVBxYzNWTnk3SzNlOXNXRTJqZ2FJdW5IVDl4R2NtT19Jc2o4Z2FZTVFiUUMzeEhGd2tobnBtLVc4RUt3SFpIVkJGSmpERmRIdXpxSHRSUzZMSzdBc2ZPX0JIX29DMlU?oc=5",
       "ai": "fallback"
+    },
+    {
+      "id": "7f1383a302158a6d",
+      "title_pl": "Wskaźnik PMI dla przemysłu w Chicago wyniósł 53,9 pkt",
+      "title_original": "US Chicago PMI Actual 53.9 (Forecast 56, Previous 57.4)",
+      "summary_pl": "Odczyt PMI w Chicago okazał się niższy od prognoz analityków.",
+      "category": "MAKRO",
+      "impact": 3,
+      "direction": "NEUTRALNY",
+      "sentiment_pl": "NEUTRALNA",
+      "published_at": "2026-12-30T15:45+01:00",
+      "datetime_pl": "30.12.2026 15:45",
+      "source": "FinancialJuice",
+      "url": "https://www.financialjuice.com/News/9911775/US-Chicago-PMI-Actual-539-Forecast-56-Previous-574.aspx?xy=rss",
+      "ai": "gemini"
     },
     {
       "id": "a2324a51631fd3c8",
@@ -130,9 +145,9 @@
     },
     {
       "id": "ff287eedfa09b69e",
-      "title_pl": "Dzisiejsza giełda: Kontrakty terminowe S&P 500 i Nasdaq rosną po dwóch dniach strat w oczekiwaniu na protokół z posiedzenia Fed",
+      "title_pl": "Kontrakty terminowe rosną przed publikacją protokołu z posiedzenia Fed",
       "title_original": "Stock Market Today: S&P 500, Nasdaq Futures Rise After Two Days of Losses as Traders Await Fed Meeting Minutes",
-      "summary_pl": "Informacja makroekonomiczna (Google News Nasdaq / Yahoo Finance), która może wpłynąć na nastroje na Nasdaq 100.",
+      "summary_pl": "Oczekiwanie na protokół z posiedzenia Fed budzi zmienność na rynkach akcji.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -141,7 +156,7 @@
       "datetime_pl": "30.12.2026 14:48",
       "source": "Google News Nasdaq / Yahoo Finance",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZFlNaWRzdGpxNG9SZXFjOWlkcmE5THdFZUhLX3FJN1cyZUY0ZmotOVhLNENOTVNLOVkzV3dKamgzLW45YXJjREEydE1kcnBaeXVsbVNKbHd4djJwLXJwLU93bnMtVHBUSEZ4XzdTdl9YbVcyS0pCaGRfdkk0SGpoZEZxdEtvbERXRVRhVDhyc21WdXc?oc=5",
-      "ai": "fallback"
+      "ai": "gemini"
     },
     {
       "id": "420dbe75a85bcf96",
@@ -430,9 +445,9 @@
     },
     {
       "id": "61b4ce9ad02f825f",
-      "title_pl": "Rentowności obligacji rosną przed protokołem Fed",
+      "title_pl": "Rentowności obligacji rosną w obliczu oczekiwań na protokół Fed",
       "title_original": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
-      "summary_pl": "Wyższe rentowności długu stanowią obciążenie dla wycen spółek technologicznych z indeksu US100.",
+      "summary_pl": "Wyższe rentowności długu mogą ograniczać apetyt na ryzykowne aktywa technologiczne.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -445,9 +460,9 @@
     },
     {
       "id": "3bfd6e1c580eb409",
-      "title_pl": "Pentagon usuwa CXMT z listy chińskiej armii, Apple chce chipy",
+      "title_pl": "Pentagon usuwa spółkę CXMT z amerykańskiej listy chińskich firm powiązanych z wojskiem",
       "title_original": "Apple Wants CXMT Chips, and The Pentagon Just Took It Off the China Military List",
-      "summary_pl": "Decyzja Pentagonu ułatwia współpracę technologzną i wspiera nastroje w sektorze sprzętowym.",
+      "summary_pl": "Decyzja Pentagonu otwiera drogę dla dostaw chipów, co może wpłynąć na łańcuch dostaw Apple.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -2515,7 +2530,7 @@
       "date_pl": "środa, 30.12.2026",
       "headline_pl": "Akcje Lam Research spadają po decyzji ws. chipów z Chin; Akcje Micron tracą 4,5% w obliczu przeceny spółek pamięci",
       "headline_source": "fallback",
-      "items_sig": "645dfe70da6e",
+      "items_sig": "4f1cfe77d403",
       "items": [
         {
           "id": "3fba13e6c764ff27",
@@ -2531,6 +2546,21 @@
           "source": "Google News Nasdaq / FXEmpire",
           "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMWlaeVlHb3JDMlNGMktOWlhCUG1lSnVHZW8wZkNUMTNkNEs0c29hQTg5a3lvdlU1aDhxYTdiZ25ibWw3VHlwT0V6dVdCNFFzR0FqSnlNU2dTQlZhMDJIMXp5SnczYVBxYzNWTnk3SzNlOXNXRTJqZ2FJdW5IVDl4R2NtT19Jc2o4Z2FZTVFiUUMzeEhGd2tobnBtLVc4RUt3SFpIVkJGSmpERmRIdXpxSHRSUzZMSzdBc2ZPX0JIX29DMlU?oc=5",
           "ai": "fallback"
+        },
+        {
+          "id": "7f1383a302158a6d",
+          "title_pl": "Wskaźnik PMI dla przemysłu w Chicago wyniósł 53,9 pkt",
+          "title_original": "US Chicago PMI Actual 53.9 (Forecast 56, Previous 57.4)",
+          "summary_pl": "Odczyt PMI w Chicago okazał się niższy od prognoz analityków.",
+          "category": "MAKRO",
+          "impact": 3,
+          "direction": "NEUTRALNY",
+          "sentiment_pl": "NEUTRALNA",
+          "published_at": "2026-12-30T15:45+01:00",
+          "datetime_pl": "30.12.2026 15:45",
+          "source": "FinancialJuice",
+          "url": "https://www.financialjuice.com/News/9911775/US-Chicago-PMI-Actual-539-Forecast-56-Previous-574.aspx?xy=rss",
+          "ai": "gemini"
         },
         {
           "id": "a2324a51631fd3c8",
@@ -2640,9 +2670,9 @@
         },
         {
           "id": "ff287eedfa09b69e",
-          "title_pl": "Dzisiejsza giełda: Kontrakty terminowe S&P 500 i Nasdaq rosną po dwóch dniach strat w oczekiwaniu na protokół z posiedzenia Fed",
+          "title_pl": "Kontrakty terminowe rosną przed publikacją protokołu z posiedzenia Fed",
           "title_original": "Stock Market Today: S&P 500, Nasdaq Futures Rise After Two Days of Losses as Traders Await Fed Meeting Minutes",
-          "summary_pl": "Informacja makroekonomiczna (Google News Nasdaq / Yahoo Finance), która może wpłynąć na nastroje na Nasdaq 100.",
+          "summary_pl": "Oczekiwanie na protokół z posiedzenia Fed budzi zmienność na rynkach akcji.",
           "category": "RYNEK",
           "impact": 3,
           "direction": "NEUTRALNY",
@@ -2651,7 +2681,7 @@
           "datetime_pl": "30.12.2026 14:48",
           "source": "Google News Nasdaq / Yahoo Finance",
           "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZFlNaWRzdGpxNG9SZXFjOWlkcmE5THdFZUhLX3FJN1cyZUY0ZmotOVhLNENOTVNLOVkzV3dKamgzLW45YXJjREEydE1kcnBaeXVsbVNKbHd4djJwLXJwLU93bnMtVHBUSEZ4XzdTdl9YbVcyS0pCaGRfdkk0SGpoZEZxdEtvbERXRVRhVDhyc21WdXc?oc=5",
-          "ai": "fallback"
+          "ai": "gemini"
         },
         {
           "id": "420dbe75a85bcf96",
@@ -2940,9 +2970,9 @@
         },
         {
           "id": "61b4ce9ad02f825f",
-          "title_pl": "Rentowności obligacji rosną przed protokołem Fed",
+          "title_pl": "Rentowności obligacji rosną w obliczu oczekiwań na protokół Fed",
           "title_original": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
-          "summary_pl": "Wyższe rentowności długu stanowią obciążenie dla wycen spółek technologicznych z indeksu US100.",
+          "summary_pl": "Wyższe rentowności długu mogą ograniczać apetyt na ryzykowne aktywa technologiczne.",
           "category": "MAKRO",
           "impact": 3,
           "direction": "NEUTRALNY",
@@ -2955,9 +2985,9 @@
         },
         {
           "id": "3bfd6e1c580eb409",
-          "title_pl": "Pentagon usuwa CXMT z listy chińskiej armii, Apple chce chipy",
+          "title_pl": "Pentagon usuwa spółkę CXMT z amerykańskiej listy chińskich firm powiązanych z wojskiem",
           "title_original": "Apple Wants CXMT Chips, and The Pentagon Just Took It Off the China Military List",
-          "summary_pl": "Decyzja Pentagonu ułatwia współpracę technologzną i wspiera nastroje w sektorze sprzętowym.",
+          "summary_pl": "Decyzja Pentagonu otwiera drogę dla dostaw chipów, co może wpłynąć na łańcuch dostaw Apple.",
           "category": "RYNEK",
           "impact": 3,
           "direction": "NEUTRALNY",
