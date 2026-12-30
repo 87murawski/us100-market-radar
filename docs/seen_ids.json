@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-30T17:46:05+00:00",
+  "updated_at": "2026-12-30T17:50:19+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -404,7 +404,8 @@
     "ad3daf0b5d55ff72": "2026-12-30T17:21:01+00:00",
     "e99b5305fc401364": "2026-12-30T17:35:58+00:00",
     "be838b7366795153": "2026-12-30T17:35:58+00:00",
-    "f09f32654bf2b6d5": "2026-12-30T17:35:58+00:00"
+    "f09f32654bf2b6d5": "2026-12-30T17:35:58+00:00",
+    "92523ab9abe548bf": "2026-12-30T17:50:19+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -566,7 +567,8 @@
     "e99b5305fc401364": "2026-12-30T17:35:58+00:00",
     "be838b7366795153": "2026-12-30T17:35:58+00:00",
     "f09f32654bf2b6d5": "2026-12-30T17:35:58+00:00",
-    "7f1383a302158a6d": "2026-12-30T17:35:58+00:00"
+    "7f1383a302158a6d": "2026-12-30T17:35:58+00:00",
+    "92523ab9abe548bf": "2026-12-30T17:50:19+00:00"
   },
   "translations": {
     "Stock Market Today, Dec. 28: Markets Weigh Cuba Strike and Trump’s Chip Bill Reversal as Final Trading Week Begins": "Giełda dzisiaj, 28 grudnia: Rynki grożą strajkiem Kuby i cofnięciem ustawy o chipach Trumpa wraz z rozpoczęciem ostatniego tygodnia handlowego",
@@ -789,7 +791,8 @@
     "EIA Crude Cushing Inventories Actual -0.039M (Forecast -, Previous 1.218M)": "Ropa naftowa EIA – zapasy w Cushingu, faktyczne -0,039 mln (prognoza -, poprzednio 1,218 mln)",
     "Yardeni Warns Nvidia's Free AI Models Could Hobble Anthropic After 67% Monthly Surge": "Yardeni ostrzega, że darmowe modele sztucznej inteligencji Nvidii mogą osłabić pozycję Anthropic po 67-procentowym miesięcznym wzroście",
     "One of China’s budding Nvidia challengers debuts a new AI training chip just days before new U.S. export controls take effect": "Jeden z początkujących konkurentów Nvidii w Chinach debiutuje z nowym chipem szkoleniowym AI na kilka dni przed wejściem w życie nowych amerykańskich przepisów dotyczących kontroli eksportu",
-    "Kremlin: Russia's aim is not a short-term ceasefire, but a comprehensive settlement.": "Kreml: Celem Rosji nie jest krótkoterminowe zawieszenie broni, ale kompleksowe rozwiązanie konfliktu."
+    "Kremlin: Russia's aim is not a short-term ceasefire, but a comprehensive settlement.": "Kreml: Celem Rosji nie jest krótkoterminowe zawieszenie broni, ale kompleksowe rozwiązanie konfliktu.",
+    "AI Stocks Rally at US Market Open; Cybersecurity Names Lead Gains as CrowdStrike Jumps 3.67%": "Rally akcji związanych ze sztuczną inteligencją na otwarciu rynku amerykańskiego; spółki z branży cyberbezpieczeństwa na czele wzrostów, a akcje CrowdStrike drożeją o 3,67%"
   },
   "notified_events": [
     {
@@ -1011,6 +1014,11 @@
       "id": "7f1383a302158a6d",
       "title": "US Chicago PMI Actual 53.9 (Forecast 56, Previous 57.4)",
       "at": "2026-12-30T17:35:58+00:00"
+    },
+    {
+      "id": "92523ab9abe548bf",
+      "title": "AI Stocks Rally at US Market Open; Cybersecurity Names Lead Gains as CrowdStrike Jumps 3.67%",
+      "at": "2026-12-30T17:50:19+00:00"
     }
   ],
   "sudden_move_alerts": []
