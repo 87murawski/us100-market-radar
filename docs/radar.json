@@ -1,21 +1,21 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T03:51:14+01:00",
-  "updated_time_pl": "03:51",
-  "updated_label": "Aktualizacja: 03:51 (czas PL)",
+  "updated_at": "2026-12-30T03:56:11+01:00",
+  "updated_time_pl": "03:56",
+  "updated_label": "Aktualizacja: 03:56 (czas PL)",
   "market": {
     "symbol": "NQ=F",
     "label": "US100 (NQ=F · opóźnienie ok. 10 min · nie XTB)",
-    "price": 28076.75,
-    "price_pl": "28 076,8",
+    "price": 28062.75,
+    "price_pl": "28 062,8",
     "prev_close": 28020.75,
-    "change_pct": 0.2,
-    "change_pl": "+0,20% · vs poprzednie rozliczenie NQ=F",
+    "change_pct": 0.15,
+    "change_pl": "+0,15% · vs poprzednie rozliczenie NQ=F",
     "market_open": true,
     "data_stale": false,
     "status": "OTWARTY",
-    "last_trade_pl": "30.12.2026 03:41",
-    "last_trade_ts": 1798598473,
+    "last_trade_pl": "30.12.2026 03:46",
+    "last_trade_ts": 1798598769,
     "day_high": 28120.75,
     "day_low": 27973.5,
     "data_ok": true,
@@ -25,27 +25,27 @@
     "delay_minutes": 10
   },
   "trend": {
-    "status": "WZROSTOWY",
+    "status": "KONSOLIDACJA",
     "basis": "Trend: NQ=F (opóźnienie ok. 10 min) · 15m",
-    "detail": "Cena > EMA20 · RSI 57 (tło: EMA20 < EMA50)",
-    "ema5": 28075.54,
-    "ema20": 28045.81,
-    "ema50": 28060.9,
-    "rsi14": 56.6,
-    "atr14": 37.17,
-    "ema_gap_atr": -0.406,
-    "ema20_slope_1h": 17.62,
-    "close_15m": 28076.75,
-    "strength": 46,
+    "detail": "EMA20 < EMA50 · RSI 53",
+    "ema5": 28071.11,
+    "ema20": 28047.36,
+    "ema50": 28060.94,
+    "rsi14": 53.4,
+    "atr14": 35.97,
+    "ema_gap_atr": -0.378,
+    "ema20_slope_1h": 14.44,
+    "close_15m": 28062.75,
+    "strength": 44,
     "interval": "15m",
     "source": "NQ=F",
     "move_now": {
-      "status": "KONSOLIDACJA",
+      "status": "SPADKOWY",
       "label": "teraz",
       "basis": "1m · ostatnie 25 min",
-      "bar_ts": 1798598473,
+      "bar_ts": 1798598769,
       "range_high": 28102.25,
-      "range_low": 28069.5
+      "range_low": 28058.75
     }
   },
   "news": [
@@ -362,16 +362,16 @@
     }
   ],
   "analysis": {
-    "text_pl": "(03:31) W ciągu ostatnich 60 minut od 02:15 cena 28 077,2 (NQ=F (opóźnienie ok. 10 min), nie XTB) wzrosła o +43 pkt (+0,15%), a w 30 minut od 02:45 zmieniła się o -0 pkt (0,00%). Szczyt dnia zanotowano o 02:45 na 28 120,8, a dołek o 01:15 na 27 973,5. Przy tendencji 15m wzrostowej przewagę mają kupujący, jednak strzałka „teraz” pokazuje konsolidację, a najbliższe wsparcie to 28 064,5, a opór 28 085,5. Ostatnia ważna wiadomość z 01:33 dotyczyła ryzyka militarnego na Kubie; dalej należy uważać na utrzymanie wsparcia 28 064,5 lub wybicie oporu 28 085,5.",
+    "text_pl": "(03:56) W ciągu ostatnich 60 minut od 02:45 cena 28 062,8 (NQ=F (opóźnienie ok. 10 min), nie XTB) spadła o -14 pkt (-0,05%), a w 30 minut od 03:15 zmieniła się o -30 pkt (-0,11%). Szczyt dnia zanotowano o 02:45 na 28 120,8, a dołek o 01:15 na 27 973,5. Przy konsolidacji na wykresie 15m brak wyraźnej przewagi, ale strzałka „teraz” wskazuje kierunek spadkowy, najbliższe wsparcie to 28 057,0, a opór 28 085,5. Najnowsza wiadomość z 01:33 dotyczyła ryzyka militarnego na Kubie; dalej należy uważać na utrzymanie wsparcia 28 057,0 lub wybicie oporu 28 085,5.",
     "source": "gemini",
-    "generated_at_pl": "03:31",
-    "generated_at": "2026-12-30T02:31:26+00:00",
+    "generated_at_pl": "03:56",
+    "generated_at": "2026-12-30T02:56:11+00:00",
     "concrete": true,
     "analysis_version": 3,
     "facts_sig": {
-      "price": 28077.25,
-      "trend": "WZROSTOWY",
-      "move_now": "KONSOLIDACJA",
+      "price": 28062.75,
+      "trend": "KONSOLIDACJA",
+      "move_now": "SPADKOWY",
       "price_symbol": "NQ=F",
       "headline_ids": [
         "10d01aee912c579a",
@@ -382,11 +382,11 @@
         "f8ea91e1410b7fd7"
       ]
     },
-    "refresh_reason": "zmiana strzałki teraz"
+    "refresh_reason": "zmiana tendencji"
   },
   "meta": {
-    "ai": "fallback",
-    "ai_note": "gemini-flash-latest: HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do",
+    "ai": "gemini",
+    "ai_note": "bez zmian (analiza AI odświeżana najwyżej co ok. 15 min)",
     "news_count": 20,
     "feeds": [
       "FinancialJuice: 100",
@@ -402,10 +402,10 @@
       "Yahoo Finance NVDA: 19",
       "Yahoo Finance AAPL: 19",
       "Yahoo Finance MSFT: 19",
-      "Google News Nasdaq: 100",
+      "Google News Nasdaq: BLAD HTTPError",
       "Google News Fed: 100",
       "Google News Big Tech: 100",
-      "Google News Geopolitics: 78",
+      "Google News Geopolitics: 79",
       "Federal Reserve: 20"
     ],
     "push_sent": [],
