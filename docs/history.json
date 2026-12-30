@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T03:25:54+01:00",
-  "updated_label": "Historia zaktualizowana: 30.12.2026 03:25 (czas PL)",
+  "updated_at": "2026-12-30T03:31:26+01:00",
+  "updated_label": "Historia zaktualizowana: 30.12.2026 03:31 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-30T02:21:00+00:00",
+  "last_headline_ai_at": "2026-12-30T02:31:26+00:00",
   "items": [
     {
       "id": "6ebd35966246d3de",
@@ -82,9 +82,9 @@
     },
     {
       "id": "788c27a28f53d87f",
-      "title_pl": "S&P 500 i Nasdaq spadają z powodu obaw o AI i rentowności obligacji",
+      "title_pl": "S&P 500 i Nasdaq spadają z powodu obaw o sztuczną inteligencję i rosnących rentowności obligacji",
       "title_original": "S&P 500 and Nasdaq fall on AI worries and rising Treasury yields",
-      "summary_pl": "Rosnące rentowności obligacji oraz obawy o sztuczną inteligencję negatywnie wpływają na US100.",
+      "summary_pl": "Wyższe rentowności obligacji skarbowych i obawy o rynek AI negatywnie wpływają na wyceny spółek z Nasdaq.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -1940,8 +1940,8 @@
     {
       "date": "2026-12-30",
       "date_pl": "środa, 30.12.2026",
-      "headline_pl": "Kontrakty na akcje w USA bez wyraźnego kierunku po spadkach na Wall Street",
-      "headline_source": "fallback",
+      "headline_pl": "Nasdaq liderem spadków na Wall Street w obliczu wyprzedaży technologicznej i napięć wokół polityki Fed",
+      "headline_source": "gemini",
       "items_sig": "30c24a5a2cab",
       "items": [
         {
@@ -2024,15 +2024,15 @@
     {
       "date": "2026-12-29",
       "date_pl": "wtorek, 29.12.2026",
-      "headline_pl": "Bank Of Montreal (BMO): Obligacje oferują do 62% zwrotu, jeśli S&P 500 wzrośnie do 2032 r",
-      "headline_source": "fallback",
-      "items_sig": "f7c9391a9658",
+      "headline_pl": "Nasdaq i S&P 500 spadają z powodu obaw o sztuczną inteligencję, ograniczeń chipów dla Chin i wzrostu rentowności",
+      "headline_source": "gemini",
+      "items_sig": "53fb2ce52def",
       "items": [
         {
           "id": "788c27a28f53d87f",
-          "title_pl": "S&P 500 i Nasdaq spadają z powodu obaw o AI i rentowności obligacji",
+          "title_pl": "S&P 500 i Nasdaq spadają z powodu obaw o sztuczną inteligencję i rosnących rentowności obligacji",
           "title_original": "S&P 500 and Nasdaq fall on AI worries and rising Treasury yields",
-          "summary_pl": "Rosnące rentowności obligacji oraz obawy o sztuczną inteligencję negatywnie wpływają na US100.",
+          "summary_pl": "Wyższe rentowności obligacji skarbowych i obawy o rynek AI negatywnie wpływają na wyceny spółek z Nasdaq.",
           "category": "RYNEK",
           "impact": 3,
           "direction": "SPADKOWY",
