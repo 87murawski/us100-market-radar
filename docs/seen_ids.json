@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-30T23:25:55+00:00",
+  "updated_at": "2026-12-30T23:31:22+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -436,7 +436,8 @@
     "22314c6777f3cb28": "2026-12-30T22:16:11+00:00",
     "fd03d91648810734": "2026-12-30T22:35:53+00:00",
     "57d9c1163f6f51c1": "2026-12-30T22:55:55+00:00",
-    "e894565624cccc62": "2026-12-30T23:08:38+00:00"
+    "e894565624cccc62": "2026-12-30T23:08:38+00:00",
+    "5f2b3c96c57d905d": "2026-12-30T23:31:22+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -852,7 +853,8 @@
     "Canadian yields drop as hawkish Fed minutes, equity losses spur move to bonds": "Rentowności w Kanadzie spadają po jastrzębich protokołach Fed, straty na akcjach zachęcają do przejścia na obligacje",
     "Trump Signs Law Banning War and Death Bets on Regulated Markets": "Trump podpisuje ustawę zakazującą zakładów wojennych i śmierci na rynkach regulowanych",
     "Yemen's Houthis demand evacuation of commercial tower in Riyadh: military spokesperson says it is a military target": "Hutsi z Jemenu żądają ewakuacji wieżowca komercyjnego w Rijadzie: rzecznik wojskowy twierdzi, że jest to cel wojskowy",
-    "Cybersecurity Stocks Climb After Google AI Code Theft Highlights Attack Risks": "Akcje cyberbezpieczeństwa rosną po kradzieży kodu Google AI, która podkreśla ryzyko ataku"
+    "Cybersecurity Stocks Climb After Google AI Code Theft Highlights Attack Risks": "Akcje cyberbezpieczeństwa rosną po kradzieży kodu Google AI, która podkreśla ryzyko ataku",
+    "Wednesday’s Charts – The S&P 500 Slides Further Below Its Key Averages as the 30-Year Yield and Dollar Climb": "Środowe wykresy – S&P 500 spada dalej poniżej swoich kluczowych średnich w miarę 30-letniej rentowności i wzrostu dolara"
   },
   "notified_events": [
     {
@@ -2158,6 +2160,14 @@
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdEFFRXM0TGt6NDNLaFJCNWhfdk10WFJoVFRkM1B1QXBtQzlXalF6QlhsOEEzS1lZSVZISS1tRExMYjZEZURDaFVWTmpaWk96NnhRUXM1MG94V3I2V05lWlUwWmRXR3BXUzBWdFNMYjc4NHNhcjBJd2VYVXprTHQyZkVxNzdMb1dZS29HQ1p0anVFU2dIb0tkQ0liWmQ2bHRrdmNsSFBLTTd2UGhENUtJ?oc=5",
       "published_at": "2026-12-31T00:05+01:00",
       "impact": 2
+    },
+    {
+      "id": "5f2b3c96c57d905d",
+      "title_original": "Wednesday’s Charts – The S&P 500 Slides Further Below Its Key Averages as the 30-Year Yield and Dollar Climb",
+      "title_pl": "Środowe wykresy – S&P 500 spada dalej poniżej swoich kluczowych średnich w miarę 30-letniej rentowności i wzrostu dolara",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNZTFlMEFLUy1INHNYNjVkTmRqMzVwbkpMMHRRQmxLYXZKT1EwbHljSWFZRTRod25OOExiQi01Snl2SnRTQXl5Szc0UzFOODl2YU9iU201MlpIMndZRWdUdkgzOHBYZndHTjNCT05ia21EWWU1Z2FsMkFkSW9OTlVRN0l4enpvZkt3ZUREcjVMUFlOaVUyQndzV0lKZy1NNEJiUldHeEFtenNRTHhWN0NUNDRBUDAwQzZjVUhJaE9Bb0Y3M2dfUTZGbGxxY3J4akIwTHZpODhWajZObUxDNEpwNVhn?oc=5",
+      "published_at": "2026-12-31T00:15+01:00",
+      "impact": 1
     }
   ],
   "push_retry": {}
