@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T20:51:06+01:00",
-  "updated_label": "Kalendarz zaktualizowany: 30.12.2026 20:51 (czas PL)",
+  "updated_at": "2026-12-30T20:53:51+01:00",
+  "updated_label": "Kalendarz zaktualizowany: 30.12.2026 20:53 (czas PL)",
   "timezone": "Europe/Warsaw",
   "note": "Godziny w czasie polskim. Przypomnienie ok. 15 minut przed wydarzeniami o wysokiej ważności.",
   "sources": [
@@ -125,6 +125,20 @@
       "source": "BLS (harmonogram 2027)"
     },
     {
+      "id": "d0a9bdb360bc",
+      "title_pl": "ISM przemysł",
+      "time_utc": "2027-01-05T15:00+00:00",
+      "time_pl": "2027-01-05T16:00+01:00",
+      "date": "2027-01-05",
+      "hour_pl": "16:00",
+      "date_pl": "wtorek, 05.01.2027",
+      "importance": "wysoka",
+      "reminder": true,
+      "forecast": "",
+      "previous": "",
+      "source": "ISM (harmonogram 2027)"
+    },
+    {
       "id": "20721cb17a27",
       "title_pl": "Zapasy ropy w USA (EIA)",
       "time_utc": "2027-01-06T15:30+00:00",
@@ -165,6 +179,20 @@
       "forecast": "",
       "previous": "",
       "source": "Departament Pracy USA (publikacja co czwartek)"
+    },
+    {
+      "id": "4956d9c1aadb",
+      "title_pl": "ISM usługi",
+      "time_utc": "2027-01-07T15:00+00:00",
+      "time_pl": "2027-01-07T16:00+01:00",
+      "date": "2027-01-07",
+      "hour_pl": "16:00",
+      "date_pl": "czwartek, 07.01.2027",
+      "importance": "wysoka",
+      "reminder": true,
+      "forecast": "",
+      "previous": "",
+      "source": "ISM (harmonogram 2027)"
     },
     {
       "id": "0e9997b69dcb",
@@ -249,6 +277,20 @@
       "forecast": "",
       "previous": "",
       "source": "Census Bureau"
+    },
+    {
+      "id": "3c1981f1ce1d",
+      "title_pl": "Święto w USA: giełdy NYSE i Nasdaq zamknięte",
+      "time_utc": "2027-01-18T13:00+00:00",
+      "time_pl": "2027-01-18T14:00+01:00",
+      "date": "2027-01-18",
+      "hour_pl": "14:00",
+      "date_pl": "poniedziałek, 18.01.2027",
+      "importance": "święto",
+      "reminder": false,
+      "forecast": "",
+      "previous": "",
+      "source": "NYSE/Nasdaq (kalendarz świąt)"
     },
     {
       "id": "68c1bfe1dfd2",
@@ -361,6 +403,34 @@
       "forecast": "",
       "previous": "",
       "source": "Departament Pracy USA (publikacja co czwartek)"
+    },
+    {
+      "id": "af766932f516",
+      "title_pl": "ISM przemysł",
+      "time_utc": "2027-02-01T15:00+00:00",
+      "time_pl": "2027-02-01T16:00+01:00",
+      "date": "2027-02-01",
+      "hour_pl": "16:00",
+      "date_pl": "poniedziałek, 01.02.2027",
+      "importance": "wysoka",
+      "reminder": true,
+      "forecast": "",
+      "previous": "",
+      "source": "ISM (harmonogram 2027)"
+    },
+    {
+      "id": "489c810d5a04",
+      "title_pl": "ISM usługi",
+      "time_utc": "2027-02-03T15:00+00:00",
+      "time_pl": "2027-02-03T16:00+01:00",
+      "date": "2027-02-03",
+      "hour_pl": "16:00",
+      "date_pl": "środa, 03.02.2027",
+      "importance": "wysoka",
+      "reminder": true,
+      "forecast": "",
+      "previous": "",
+      "source": "ISM (harmonogram 2027)"
     },
     {
       "id": "f5184546a682",

@@ -1,21 +1,21 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T20:51:06+01:00",
-  "updated_time_pl": "20:51",
-  "updated_label": "Aktualizacja: 20:51 (czas PL)",
+  "updated_at": "2026-12-30T20:53:51+01:00",
+  "updated_time_pl": "20:53",
+  "updated_label": "Aktualizacja: 20:53 (czas PL)",
   "market": {
     "symbol": "^NDX",
     "label": "US100 (^NDX · na żywo · nie XTB)",
-    "price": 27441.08,
-    "price_pl": "27 441,1",
+    "price": 27457.25,
+    "price_pl": "27 457,2",
     "prev_close": 27755.77,
-    "change_pct": -1.134,
-    "change_pl": "-1,13% · vs zamknięcie ^NDX",
+    "change_pct": -1.076,
+    "change_pl": "-1,08% · vs zamknięcie ^NDX",
     "market_open": true,
     "data_stale": false,
     "status": "NA ŻYWO",
-    "last_trade_pl": "30.12.2026 20:51",
-    "last_trade_ts": 1798660266,
+    "last_trade_pl": "30.12.2026 20:53",
+    "last_trade_ts": 1798660426,
     "day_high": 27887.639,
     "day_low": 27374.352,
     "data_ok": true,
@@ -26,54 +26,34 @@
   },
   "trend": {
     "status": "SPADKOWY",
-    "basis": "Trend na żywo: ^NDX 20:51",
-    "detail": "EMA20 < EMA50 · RSI 30",
-    "ema5": 27445.83,
-    "ema20": 27543.61,
-    "ema50": 27659.01,
-    "rsi14": 29.6,
-    "atr14": 47.92,
-    "ema_gap_atr": -2.408,
-    "ema20_slope_1h": -56.3,
-    "close_15m": 27441.08,
+    "basis": "Trend na żywo: ^NDX 20:53",
+    "detail": "EMA20 < EMA50 · RSI 32",
+    "ema5": 27455.35,
+    "ema20": 27546.75,
+    "ema50": 27660.34,
+    "rsi14": 32.3,
+    "atr14": 48.36,
+    "ema_gap_atr": -2.349,
+    "ema20_slope_1h": -53.16,
+    "close_15m": 27457.25,
     "strength": 0,
     "confirmed": true,
     "edge_strong": true,
     "interval": "15m",
     "source": "^NDX",
-    "source_time_pl": "20:51",
-    "source_change_pct": -1.134,
+    "source_time_pl": "20:53",
+    "source_change_pct": -1.076,
     "move_now": {
       "status": "WZROSTOWY",
       "label": "teraz",
-      "basis": "1m · ostatnie 25 min",
-      "bar_ts": 1798660266,
-      "range_high": 667.29,
-      "range_low": 665.42
+      "basis": "1m · ostatnie 25 min · QQQ",
+      "bar_ts": 1798660432,
+      "range_high": 667.61,
+      "range_low": 665.42,
+      "source": "QQQ"
     }
   },
   "news": [
-    {
-      "id": "8af5d47b4da1a66c",
-      "source": "CNBC Top News",
-      "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
-      "title_original": "Treasury yields inch lower as investors assess Fed minutes",
-      "published_at": "2026-12-30T20:23+01:00",
-      "time_pl": "20:23",
-      "title_pl": "Rentowności obligacji skarbowych nieco niższe w miarę jak inwestorzy oceniają protokoły Fed",
-      "summary_pl": "Informacja makroekonomiczna (CNBC Top News), która może wpłynąć na nastroje na Nasdaq 100.",
-      "category": "MAKRO",
-      "impact": 3,
-      "direction": "SPADKOWY",
-      "ai": "fallback",
-      "translated_by": "mt",
-      "pierwsza_publikacja": "2026-12-30T19:05+00:00",
-      "wplyw_spozniona": false,
-      "wplyw": 3,
-      "wplyw_pl": "średni",
-      "wplyw_powod": "protokół Fed",
-      "sentiment_pl": "NIEKORZYSTNA"
-    },
     {
       "id": "603d67c327295464",
       "source": "Investing.com Economy",
@@ -83,16 +63,39 @@
       "time_pl": "20:06",
       "title_pl": "Protokoły Fed wskazują na silną skłonność do podwyżek stóp i obawy o inflację",
       "summary_pl": "Jastrzębi komunikat banku centralnego wywiera silną presję spadkową na indeks.",
-      "category": "WAŻNE",
-      "impact": 4,
-      "direction": "NEUTRALNY",
+      "category": "MAKRO",
+      "impact": 3,
+      "direction": "SPADKOWY",
       "ai": "gemini",
       "pierwsza_publikacja": "2026-12-30T19:18+00:00",
       "wplyw_spozniona": false,
-      "wplyw": 4,
-      "wplyw_pl": "wysoki",
-      "wplyw_powod": "decyzja Fed",
-      "sentiment_pl": "NEUTRALNA"
+      "wplyw": 3,
+      "wplyw_pl": "średni",
+      "wplyw_powod": "protokół Fed",
+      "sentiment_pl": "NIEKORZYSTNA",
+      "server_verified": true
+    },
+    {
+      "id": "8af5d47b4da1a66c",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
+      "title_original": "Treasury yields inch lower as investors assess Fed minutes",
+      "published_at": "2026-12-30T20:04+01:00",
+      "time_pl": "20:04",
+      "title_pl": "Rentowności obligacji skarbowych nieco niższe, w miarę jak inwestorzy oceniają protokoły Fed",
+      "summary_pl": "Informacja makroekonomiczna (CNBC Top News), która może wpłynąć na nastroje na Nasdaq 100.",
+      "category": "MAKRO",
+      "impact": 3,
+      "direction": "NEUTRALNY",
+      "ai": "fallback",
+      "translated_by": "mt",
+      "pierwsza_publikacja": "2026-12-30T19:05+00:00",
+      "wplyw_spozniona": false,
+      "wplyw": 3,
+      "wplyw_pl": "średni",
+      "wplyw_powod": "protokół Fed",
+      "sentiment_pl": "NEUTRALNA",
+      "server_verified": true
     },
     {
       "id": "6dfe2e60419f6453",
@@ -101,11 +104,11 @@
       "title_original": "Fed Officials See More Rate Hikes As Inflation Progress Stalls",
       "published_at": "2026-12-30T20:04+01:00",
       "time_pl": "20:04",
-      "title_pl": "Urzędnicy Fed widzą więcej podwyżek stóp procentowych w miarę zatrzymywania się inflacji",
+      "title_pl": "Urzędnicy Fed widzą więcej podwyżek stóp procentowych , ponieważ postępy w walce z inflacją wyhamowały",
       "summary_pl": "Informacja makroekonomiczna (Google News Fed / Forbes Middle East), która może wpłynąć na nastroje na Nasdaq 100.",
       "category": "MAKRO",
       "impact": 3,
-      "direction": "NEUTRALNY",
+      "direction": "SPADKOWY",
       "ai": "fallback",
       "pierwsza_publikacja": "2026-12-30T19:16+00:00",
       "wplyw_spozniona": false,
@@ -113,7 +116,8 @@
       "wplyw_pl": "średni",
       "wplyw_powod": "decyzja Fed (agregator)",
       "translated_by": "mt",
-      "sentiment_pl": "NEUTRALNA"
+      "sentiment_pl": "NIEKORZYSTNA",
+      "server_verified": true
     },
     {
       "id": "2a55d59910379f5f",
@@ -134,7 +138,8 @@
       "wplyw": 3,
       "wplyw_pl": "średni",
       "wplyw_powod": "protokół Fed",
-      "sentiment_pl": "NEUTRALNA"
+      "sentiment_pl": "NEUTRALNA",
+      "server_verified": true
     },
     {
       "id": "24cc84b260aaad8a",
@@ -154,7 +159,8 @@
       "wplyw": 3,
       "wplyw_pl": "średni",
       "wplyw_powod": "protokół Fed",
-      "sentiment_pl": "NIEKORZYSTNA"
+      "sentiment_pl": "NIEKORZYSTNA",
+      "server_verified": true
     },
     {
       "id": "5b56f45714f6944b",
@@ -175,7 +181,8 @@
       "wplyw": 3,
       "wplyw_pl": "średni",
       "wplyw_powod": "protokół Fed",
-      "sentiment_pl": "NEUTRALNA"
+      "sentiment_pl": "NEUTRALNA",
+      "server_verified": true
     },
     {
       "id": "9fd4230f1942a7f4",
@@ -184,7 +191,7 @@
       "title_original": "Fed Minutes: Most participants assessed progress toward the 2% inflation goal had stalled",
       "published_at": "2026-12-30T20:01+01:00",
       "time_pl": "20:01",
-      "title_pl": "Protokół Fed: Większość uczestników oceniła, że ​​postęp w kierunku celu inflacyjnego na poziomie 2% utknął w martwym punkcie",
+      "title_pl": "Protokół Fed: Większość uczestników oceniła, że postęp w kierunku celu inflacyjnego na poziomie 2% utknął w martwym punkcie",
       "summary_pl": "Informacja makroekonomiczna (FinancialJuice), która może wpłynąć na nastroje na Nasdaq 100.",
       "category": "MAKRO",
       "impact": 3,
@@ -196,7 +203,8 @@
       "wplyw": 3,
       "wplyw_pl": "średni",
       "wplyw_powod": "protokół Fed",
-      "sentiment_pl": "NEUTRALNA"
+      "sentiment_pl": "NEUTRALNA",
+      "server_verified": true
     },
     {
       "id": "b92ae5c695795a98",
@@ -217,7 +225,8 @@
       "wplyw": 3,
       "wplyw_pl": "średni",
       "wplyw_powod": "protokół Fed",
-      "sentiment_pl": "NEUTRALNA"
+      "sentiment_pl": "NEUTRALNA",
+      "server_verified": true
     },
     {
       "id": "7d8ee7c64e79b84c",
@@ -238,7 +247,8 @@
       "wplyw": 3,
       "wplyw_pl": "średni",
       "wplyw_powod": "protokół Fed",
-      "sentiment_pl": "NEUTRALNA"
+      "sentiment_pl": "NEUTRALNA",
+      "server_verified": true
     },
     {
       "id": "a322db9b6064a159",
@@ -259,7 +269,8 @@
       "wplyw": 3,
       "wplyw_pl": "średni",
       "wplyw_powod": "protokół Fed",
-      "sentiment_pl": "NEUTRALNA"
+      "sentiment_pl": "NEUTRALNA",
+      "server_verified": true
     },
     {
       "id": "fb505fae394f431c",
@@ -272,16 +283,17 @@
       "summary_pl": "Pierwsza depesza po publikacji: Protokół z posiedzenia Fed (FOMC).",
       "category": "MAKRO",
       "impact": 2,
-      "direction": "NEUTRALNY",
+      "direction": "SPADKOWY",
       "ai": "fallback",
       "release_published_at": "2026-12-30T20:00:24+01:00",
       "translated_by": "mt",
-      "sentiment_pl": "NEUTRALNA",
+      "sentiment_pl": "NIEKORZYSTNA",
       "pierwsza_publikacja": "2026-12-30T19:18+00:00",
       "wplyw_spozniona": true,
       "wplyw": 2,
       "wplyw_pl": "niski",
-      "wplyw_powod": "protokół Fed (spóźniona)"
+      "wplyw_powod": "protokół Fed (spóźniona)",
+      "server_verified": true
     },
     {
       "id": "3bd4d0b4ad3df8e7",
@@ -294,14 +306,15 @@
       "summary_pl": "Jastrzębie nastawienie części członków Fed negatywnie wpływa na nastroje na giełdzie.",
       "category": "RYNEK",
       "impact": 3,
-      "direction": "NEUTRALNY",
+      "direction": "SPADKOWY",
       "ai": "gemini",
       "pierwsza_publikacja": "2026-12-30T19:01+00:00",
       "wplyw_spozniona": false,
       "wplyw": 3,
       "wplyw_pl": "średni",
       "wplyw_powod": "protokół Fed",
-      "sentiment_pl": "NEUTRALNA"
+      "sentiment_pl": "NIEKORZYSTNA",
+      "server_verified": true
     },
     {
       "id": "864be976fc43d956",
@@ -311,7 +324,7 @@
       "published_at": "2026-12-30T19:32+01:00",
       "time_pl": "19:32",
       "title_pl": "Hakerzy bezskutecznie próbowali skompromitować Anthropic w czasie naruszenia bezpieczeństwa Google",
-      "summary_pl": "Incyle bezpieczeństwa u wiodących graczy AI zwiększają ryzyko regulacyjne i operacyjne.",
+      "summary_pl": "Incydenty bezpieczeństwa u wiodących graczy AI zwiększają ryzyko regulacyjne i operacyjne.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "NEUTRALNY",
@@ -321,7 +334,8 @@
       "wplyw": 4,
       "wplyw_pl": "wysoki",
       "wplyw_powod": "nagły nagłówek o AI",
-      "sentiment_pl": "NEUTRALNA"
+      "sentiment_pl": "NEUTRALNA",
+      "server_verified": true
     },
     {
       "id": "c1e319a9bcabd092",
@@ -334,14 +348,15 @@
       "summary_pl": "Pogorszenie nastrojów i presja na wyceny akcji zwiększają ryzyko głębszej korekty indeksu.",
       "category": "RYNEK",
       "impact": 2,
-      "direction": "NEUTRALNY",
+      "direction": "SPADKOWY",
       "ai": "gemini",
       "pierwsza_publikacja": "2026-12-30T19:00",
       "wplyw_spozniona": false,
-      "sentiment_pl": "NEUTRALNA",
+      "sentiment_pl": "NIEKORZYSTNA",
       "wplyw": 2,
       "wplyw_pl": "niski",
-      "wplyw_powod": "zapowiedź protokołu Fed"
+      "wplyw_powod": "zapowiedź protokołu Fed",
+      "server_verified": true
     },
     {
       "id": "848b791706fccaa9",
@@ -361,7 +376,8 @@
       "sentiment_pl": "NIEKORZYSTNA",
       "wplyw": 2,
       "wplyw_pl": "niski",
-      "wplyw_powod": "megaspółka / AI (agregator)"
+      "wplyw_powod": "megaspółka / AI (agregator)",
+      "server_verified": true
     },
     {
       "id": "e99b5305fc401364",
@@ -382,7 +398,8 @@
       "wplyw_spozniona": false,
       "wplyw": 4,
       "wplyw_pl": "wysoki",
-      "wplyw_powod": "nagły nagłówek o AI"
+      "wplyw_powod": "nagły nagłówek o AI",
+      "server_verified": true
     },
     {
       "id": "be838b7366795153",
@@ -403,7 +420,8 @@
       "wplyw_spozniona": false,
       "wplyw": 4,
       "wplyw_pl": "wysoki",
-      "wplyw_powod": "nagły nagłówek o AI"
+      "wplyw_powod": "nagły nagłówek o AI",
+      "server_verified": true
     },
     {
       "id": "bb90eef6ca80781a",
@@ -424,7 +442,8 @@
       "wplyw_spozniona": false,
       "wplyw": 2,
       "wplyw_pl": "niski",
-      "wplyw_powod": "opis rynku"
+      "wplyw_powod": "opis rynku",
+      "server_verified": true
     },
     {
       "id": "9c368ced8dc51468",
@@ -444,7 +463,8 @@
       "wplyw": 2,
       "wplyw_pl": "niski",
       "wplyw_powod": "geopolityka bez eskalacji (agregator)",
-      "sentiment_pl": "NEUTRALNA"
+      "sentiment_pl": "NEUTRALNA",
+      "server_verified": true
     },
     {
       "id": "1b810900bb431e81",
@@ -464,37 +484,48 @@
       "wplyw": 3,
       "wplyw_pl": "średni",
       "wplyw_powod": "ograniczenia eksportu chipów (agregator)",
-      "sentiment_pl": "NEUTRALNA"
+      "sentiment_pl": "NEUTRALNA",
+      "server_verified": true
     }
   ],
   "analysis": {
-    "text_pl": "(20:51) W ostatnich 60 minutach od 19:51 cena spadła o -53 pkt (-0,19%), a w ostatnich 30 minutach od 20:21 wzrosła o +3 pkt (+0,01%) przy cenie 27 441,1 (^NDX na żywo, nie XTB) i szczycie dnia 27 885,5 o 15:48 oraz dołku 27 374,6 o 20:42. Najbliższy opór to 27 543,6 (EMA20), a wsparcie to 27 374,6 (dołek dnia z 20:42 / lokalny dołek 15m z 20:30), przy czym tendencja 15m jest spadkowa i przewagę mają sprzedający. O godzinie 20:06 podano wiadomość: „Protokoły Fed wskazują na silną skłonność do podwyżek stóp i obawy o inflację”, a dalej należy uważać na obronę wsparcia 27 374,6 lub test oporu 27 543,6 (EMA20). Protokół z posiedzenia Fed (FOMC) (20:00), według FinancialJuice: „Protokół Fed: Większość uczestników oceniła, że postęp w kierunku celu inflacyjnego na poziomie 2% utknął w martwym punkcie”.",
-    "source": "gemini",
-    "generated_at_pl": "20:51",
-    "generated_at": "2026-12-30T19:51:06+00:00",
+    "text_pl": "(20:53) ^NDX na żywo: 27 457,2 (-1,08% dziś), nie XTB; ostatnio +38 pkt w 30 min, -27 pkt w 60 min; zakres dnia 27 374,3 (20:42) do 27 887,6 (15:48). Najbliższe poziomy: wsparcie 27 374,6 (lokalny dołek 15m z 20:30 / dołek dnia z 20:42), opór 27 546,8 (EMA20). Tendencja 15m jest spadkowa, przewagę mają sprzedający (RSI 32). Ostatnia ważna wiadomość (19:32): „Hakerzy bezskutecznie próbowali skompromitować Anthropic w czasie naruszenia bezpieczeństwa Google”; dalej liczy się utrzymanie 27 374,6 lub wybicie 27 546,8. Protokół z posiedzenia Fed (FOMC) (20:00), według FinancialJuice: „Protokół Fed: Większość uczestników oceniła, że postęp w kierunku celu inflacyjnego na poziomie 2% utknął w martwym punkcie”.",
+    "source": "fallback",
+    "generated_at_pl": "20:53",
+    "generated_at": "2026-12-30T19:53:51+00:00",
     "concrete": true,
     "analysis_version": 8,
     "facts_sig": {
-      "price": 27441.08,
+      "price": 27457.25,
       "trend": "SPADKOWY",
       "move_now": "WZROSTOWY",
       "price_symbol": "^NDX",
       "headline_ids": [
-        "603d67c327295464",
         "864be976fc43d956"
       ],
       "selected_news": [
-        "603d67c327295464",
+        "864be976fc43d956",
         ""
       ]
     },
-    "refresh_reason": "zmiana strzałki teraz",
+    "refresh_reason": "zmiana wybranej wiadomości",
     "macro_release_pl": "Protokół z posiedzenia Fed (FOMC) (20:00), według FinancialJuice: „Protokół Fed: Większość uczestników oceniła, że postęp w kierunku celu inflacyjnego na poziomie 2% utknął w martwym punkcie”.",
-    "macro_release_event": "e2072f8c7582"
+    "macro_release_event": "e2072f8c7582",
+    "verified_levels": [
+      27457.25,
+      27755.77,
+      27887.64,
+      27374.35,
+      27546.8,
+      27660.3,
+      27546.8,
+      27583.6,
+      27374.6
+    ]
   },
   "meta": {
     "ai": "gemini",
-    "ai_note": "gemini-3.5-flash-lite",
+    "ai_note": "bez nowych zapytań do Gemini (oszczędzanie limitu)",
     "news_count": 20,
     "feeds": [
       "FinancialJuice: 100",
@@ -513,7 +544,7 @@
       "Google News Nasdaq: 100",
       "Google News Fed: 100",
       "Google News Big Tech: 100",
-      "Google News Geopolitics: 57",
+      "Google News Geopolitics: 53",
       "Federal Reserve: 20"
     ],
     "push_sent": [],
@@ -676,6 +707,60 @@
       ],
       "analysis_ai_failed": false
     },
-    "push_blocked": 4
+    "push_blocked": 3,
+    "push_retry": {}
+  },
+  "health": {
+    "status": "ok",
+    "checked_at": "2026-12-30T20:53:54+01:00",
+    "message_pl": "Automatyczna kontrola danych: wszystko w porządku.",
+    "issues": [],
+    "auto_fixes": [],
+    "price_checks": [
+      {
+        "source": "QQQ",
+        "type": "zmiana dzienna",
+        "difference_pp": 0.022,
+        "ok": true
+      },
+      {
+        "source": "CNBC",
+        "type": "ta sama cena",
+        "price": 27457.138,
+        "difference_pct": 0.0,
+        "ok": true
+      }
+    ],
+    "periodic": {
+      "checked_at": "2026-12-30T19:53:54+00:00",
+      "cnbc": {
+        "source": "CNBC",
+        "symbol": "^NDX",
+        "price": 27457.138,
+        "time": "2026-12-30T14:53:45-05:00",
+        "previous_close": 27755.769
+      },
+      "pages_updated_at": "2026-12-30T20:51:06+01:00",
+      "official_calendar": {
+        "checked_at": "2026-12-30T19:53:54+00:00",
+        "events": [
+          {
+            "title_pl": "Bilans handlowy USA",
+            "time_utc": "2027-01-07T13:30+00:00"
+          },
+          {
+            "title_pl": "Sprzedaż detaliczna",
+            "time_utc": "2027-01-15T13:30+00:00"
+          }
+        ],
+        "sources": [
+          "Fed: ok",
+          "BEA: ok",
+          "Census: ok"
+        ]
+      },
+      "cnbc_mismatch": false
+    },
+    "alerts": {}
   }
 }

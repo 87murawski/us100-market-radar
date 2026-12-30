@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-30T19:51:06+00:00",
+  "updated_at": "2026-12-30T19:53:51+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -1911,14 +1911,6 @@
       "impact": 1
     },
     {
-      "id": "e720d0b9bece37af",
-      "title_original": "Brent crude futures settle at $90.15/bbl, down 65 cents, 0.72%",
-      "title_pl": "Kontrakty terminowe na ropę Brent ustalają się na poziomie 90,15 USD/bbl, co oznacza spadek o 65 centów, 0,72%",
-      "url": "https://www.financialjuice.com/News/9909647/Brent-crude-futures-settle-at-9015bbl-down-65-cents-072.aspx?xy=rss",
-      "published_at": "2026-12-28T20:53+01:00",
-      "impact": 1
-    },
-    {
       "id": "27ab1ab84ce0a951",
       "title_original": "EIA: US distillate stocks hit 10-mth high, PADD3 nears pre-war levels",
       "title_pl": "EIA: Zapasy olejów opałowych w USA osiągnęły najwyższy poziom od 10 miesięcy, PADD3 zbliża się do poziomów sprzed wojny",
@@ -2025,7 +2017,7 @@
     {
       "id": "8af5d47b4da1a66c",
       "title_original": "Treasury yields inch lower as investors assess Fed minutes",
-      "title_pl": "Rentowności obligacji skarbowych nieco niższe w miarę jak inwestorzy oceniają protokoły Fed",
+      "title_pl": "Rentowności obligacji skarbowych nieco niższe, w miarę jak inwestorzy oceniają protokoły Fed",
       "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
       "published_at": "2026-12-30T20:04+01:00",
       "impact": 3
@@ -2049,7 +2041,7 @@
     {
       "id": "9fd4230f1942a7f4",
       "title_original": "Fed Minutes: Most participants assessed progress toward the 2% inflation goal had stalled",
-      "title_pl": "Protokół Fed: Większość uczestników oceniła, że ​​postęp w kierunku celu inflacyjnego na poziomie 2% utknął w martwym punkcie",
+      "title_pl": "Protokół Fed: Większość uczestników oceniła, że postęp w kierunku celu inflacyjnego na poziomie 2% utknął w martwym punkcie",
       "url": "https://www.financialjuice.com/News/9912015/Fed-Minutes-Most-participants-assessed-progress-toward-the-2-inflation-goal-had-stalled.aspx?xy=rss",
       "published_at": "2026-12-30T20:01+01:00",
       "impact": 3
@@ -2057,7 +2049,7 @@
     {
       "id": "6dfe2e60419f6453",
       "title_original": "Fed Officials See More Rate Hikes As Inflation Progress Stalls",
-      "title_pl": "Urzędnicy Fed widzą więcej podwyżek stóp procentowych w miarę zatrzymywania się inflacji",
+      "title_pl": "Urzędnicy Fed widzą więcej podwyżek stóp procentowych , ponieważ postępy w walce z inflacją wyhamowały",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNX1YyOUpXMGVpeFY4MUMxMmdPMHZYa1lzUXI5UmlDM3ZMWEpaZU5HY2FkOUZYckY5cThIRlhicUQ4bGE5ZlhoaElCVFhLRGJJdmVPcS12VWNSUjZYR2M3dG1MVmV2UnN4d0hFQ0l5Z0d5QU9vVi1LNnVjSHIzc3pQb0EtZVpQU1FrdGwzRmJNYVM4ZkFMaktwOGlfYkR4TkZqcExUcUxqYlQwWHFxTVU2N1R3aDR6cFIzRnc?oc=5",
       "published_at": "2026-12-30T20:04+01:00",
       "impact": 3
@@ -2068,7 +2060,7 @@
       "title_pl": "Protokoły Fed wskazują na silną skłonność do podwyżek stóp i obawy o inflację",
       "url": "https://www.investing.com/news/economy-news/fed-minutes-to-detail-debate-over-inflation-longerterm-economic-changes-5107207",
       "published_at": "2026-12-30T20:06+01:00",
-      "impact": 4
+      "impact": 3
     },
     {
       "id": "fb505fae394f431c",
@@ -2086,5 +2078,6 @@
       "published_at": "2026-12-30T20:10+01:00",
       "impact": 3
     }
-  ]
+  ],
+  "push_retry": {}
 }
