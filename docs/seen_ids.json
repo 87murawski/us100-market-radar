@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-30T21:55:54+00:00",
+  "updated_at": "2026-12-30T22:01:32+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -431,7 +431,8 @@
     "81cf24dd1405f8b3": "2026-12-30T20:21:05+00:00",
     "6b759f6bf83b77f7": "2026-12-30T21:11:06+00:00",
     "bb4bc9e7a65bc1ea": "2026-12-30T21:36:08+00:00",
-    "c37eae3ce513e80f": "2026-12-30T21:41:05+00:00"
+    "c37eae3ce513e80f": "2026-12-30T21:41:05+00:00",
+    "3fab9b17c9e4af90": "2026-12-30T22:01:32+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -842,7 +843,8 @@
     "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern": "Z protokołu grudniowego posiedzenia Fed wynika, że istnieje silna skłonność do dalszego podnoszenia stóp procentowych i wzrosło zaniepokojenie inflacją.",
     "Fed officials backed December rate hike, signaled support for future increases after inflation ‘stalled,’ minutes show": "Z protokołu wynika, że urzędnicy Fed poparli grudniową podwyżkę stóp procentowych i zasygnalizowali poparcie dla przyszłych podwyżek po „zatrzymaniu się” inflacji.",
     "Short-term Treasury yields inch lower as investors assess Fed minutes": "Rentowności krótkoterminowych obligacji skarbowych spadają, gdy inwestorzy analizują protokół z posiedzenia Fed",
-    "Wall Street ends lower after FOMC minutes land (DJI)": "Wall Street kończy się spadkiem po wygłoszeniu protokołu FOMC (DJI)"
+    "Wall Street ends lower after FOMC minutes land (DJI)": "Wall Street kończy się spadkiem po wygłoszeniu protokołu FOMC (DJI)",
+    "Gold and silver extend losses as hawkish Fed minutes sink Wall Street, crude oil tumbles – Kitco PM Report": "Złoto i srebro pogłębiają straty po jastrzębich minutach Fed pogrążają Wall Street i spadają ceny ropy – raport premiera Kitco"
   },
   "notified_events": [
     {
@@ -1225,7 +1227,7 @@
       "id": "4ccb6c26f24105d3",
       "title_original": "Trump: I just spoke to Putin concerning the war between Russia and Ukraine. I get a strong feeling Putin would like to end the war - Truth Social",
       "title_pl": "Trump rozmawiał z Putinem o wojnie w Ukrainie i uważa, że Putin chce jej zakończenia",
-      "url": "https://www.financialjuice.com/News/9911728/Trump-I-just-spoke-to-Putin-concerning-the-war-between-Russia-and-Ukraine-I-get-a-strong-feeling-Putin-would-like-to-end-the-war---Truth-Social.aspx?xy=rss",
+      "url": "https://www.financialjuice.com/News/9911728/Trump-I-just-spoke-to-Putin-concerning-the-war-between-Russia-and-Ukraine-I-get-a-strong-feeling-Putin-would-like-to-end-the-war---Truth-Social.aspx",
       "published_at": "2026-12-30T14:50+01:00",
       "impact": 3
     },
@@ -1491,7 +1493,7 @@
       "title_pl": "Sędzia uznaje posty Trumpa na Truth Social za niezgodne z konstytucją",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNclUwX0JkOF9pSFNIS1ZORmdrQ2VOMnR0cEMzU2ZlTHlOS2FiLVNtSmpvMHRmNzVNdEZURWV1N29vMVVBNWc0Q05IMUNESE5CWkdTR3VWT1ZidVdZSGF0cHp6Njcwa3Y1d0FHdHZaUHk0OUZkdFhFZWRScXRaUFRwYklqdUpwbDIxNXl2MzUyUkJkNmJKY2xTSVRqM0FqRUFQTTFEUUw4V2tMZjh3Y2c5TnpzMDNxYVQtRUF4N1RR?oc=5",
       "published_at": "2026-12-30T03:17+01:00",
-      "impact": 2
+      "impact": 1
     },
     {
       "id": "a17937c201cbb228",
@@ -1563,7 +1565,7 @@
       "title_pl": "Sędzia uznaje, że Trump prawdopodobnie narusza konstytucję wpisami na Truth Social przekazywanymi Wall Street",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZWk4cWZiTnR1YjhuUzBmMTFOaUFxS3puRFJtY1VYUjM2OU5ZQ091ZmtzUEtsTWhkTm5YcXRwV05OUUswakZEb3JDYTlPWmhlOHE5STVuUGtQN1NFUDVjR0RJU192SWl6WnVtVGFlcFkyWUNOclRLRWdIbG83d1BjVmdkZXc2MTI1aUk1eg?oc=5",
       "published_at": "2026-12-29T22:59+01:00",
-      "impact": 2
+      "impact": 1
     },
     {
       "id": "231334298e903c70",
@@ -2107,6 +2109,14 @@
       "title_pl": "Wall Street kończy sesję niżej przez SpaceX i jastrzębie protokoły Fed",
       "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-muted-after-wall-st-ends-lower-fed-mins-awaited-5106941",
       "published_at": "2026-12-30T22:09+01:00",
+      "impact": 1
+    },
+    {
+      "id": "3fab9b17c9e4af90",
+      "title_original": "Gold and silver extend losses as hawkish Fed minutes sink Wall Street, crude oil tumbles – Kitco PM Report",
+      "title_pl": "Złoto i srebro pogłębiają straty po jastrzębich minutach Fed pogrążają Wall Street i spadają ceny ropy – raport premiera Kitco",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSC1XNFFvZ29FZE15a3FsUWpQeTI0VTBGTDZuaXRjUWpEOEx4NTV2S0QteXpNMGt3UzlGUmE2T1Blcms5ZWhGSjVrdzJWS25FbU5mY0dxMWR0REZlRF9TWmlrQ3BIaEJrN080U0Q5c2VVZTJ4UkpGQkFYZFlsRmRucmlZd1N5T3BYYVNrNkJYeG1wMEp0OEhLcmNudmZ3YThhc09OYmN5WUhCUUE2VTREbmJTZjFod24xTFE?oc=5",
+      "published_at": "2026-12-30T22:43+01:00",
       "impact": 1
     }
   ],

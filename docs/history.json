@@ -1,12 +1,32 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T22:55:54+01:00",
-  "updated_label": "Historia zaktualizowana: 30.12.2026 22:55 (czas PL)",
+  "updated_at": "2026-12-30T23:01:32+01:00",
+  "updated_label": "Historia zaktualizowana: 30.12.2026 23:01 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2026-12-30T21:51:08+00:00",
   "last_headline_attempt_at": "2026-12-30T21:51:08+00:00",
   "last_history_translation_at": "2026-12-30T18:05:55+00:00",
   "items": [
+    {
+      "id": "3fab9b17c9e4af90",
+      "title_pl": "Złoto i srebro pogłębiają straty po jastrzębich minutach Fed pogrążają Wall Street i spadają ceny ropy – raport premiera Kitco",
+      "title_original": "Gold and silver extend losses as hawkish Fed minutes sink Wall Street, crude oil tumbles – Kitco PM Report",
+      "summary_pl": "Informacja makroekonomiczna (Google News Nasdaq / Kitco), która może wpłynąć na nastroje na Nasdaq 100.",
+      "category": "RYNEK",
+      "impact": 1,
+      "direction": "SPADKOWY",
+      "wplyw": 1,
+      "wplyw_pl": "minimalny",
+      "wplyw_powod": "zapowiedź protokołu Fed (spóźniona, agregator)",
+      "wplyw_spozniona": true,
+      "pierwsza_publikacja": "2026-12-30T22:01+00:00",
+      "sentiment_pl": "NIEKORZYSTNA",
+      "published_at": "2026-12-30T22:43+01:00",
+      "datetime_pl": "30.12.2026 22:43",
+      "source": "Google News Nasdaq / Kitco",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSC1XNFFvZ29FZE15a3FsUWpQeTI0VTBGTDZuaXRjUWpEOEx4NTV2S0QteXpNMGt3UzlGUmE2T1Blcms5ZWhGSjVrdzJWS25FbU5mY0dxMWR0REZlRF9TWmlrQ3BIaEJrN080U0Q5c2VVZTJ4UkpGQkFYZFlsRmRucmlZd1N5T3BYYVNrNkJYeG1wMEp0OEhLcmNudmZ3YThhc09OYmN5WUhCUUE2VTREbmJTZjFod24xTFE?oc=5",
+      "ai": "fallback"
+    },
     {
       "id": "bb4bc9e7a65bc1ea",
       "title_pl": "Wall Street kończy się spadkiem po wygłoszeniu protokołu FOMC (DJI)",
@@ -1413,7 +1433,7 @@
       "title_original": "Judge says Trump likely violates Constitution with Truth Social posts fed first to Wall Street",
       "summary_pl": "Kwestie prawne dotyczące komunikacji prezydenta elekta mogą wpłynąć na sentyment rynkowy.",
       "category": "MAKRO",
-      "impact": 1,
+      "impact": 2,
       "direction": "NEUTRALNY",
       "sentiment_pl": "NEUTRALNA",
       "published_at": "2026-12-30T03:17+01:00",
@@ -1423,9 +1443,10 @@
       "ai": "gemini",
       "pierwsza_publikacja": "2026-12-30T19:00",
       "wplyw_spozniona": false,
-      "wplyw": 1,
-      "wplyw_pl": "minimalny",
-      "wplyw_powod": "opis rynku (agregator)"
+      "wplyw": 2,
+      "wplyw_pl": "niski",
+      "wplyw_powod": "opis rynku",
+      "corroborated_by": "AP News"
     },
     {
       "id": "a17937c201cbb228",
@@ -1573,7 +1594,7 @@
       "title_original": "Trump likely violating constitution with Truth Social posts fed to Wall Street, judge finds",
       "summary_pl": "Kwestie prawne dotyczące komunikacji prezydenckiej dodają czynnika niepewności regulacyjnej dla rynków.",
       "category": "MAKRO",
-      "impact": 1,
+      "impact": 2,
       "direction": "NEUTRALNY",
       "sentiment_pl": "NEUTRALNA",
       "published_at": "2026-12-29T22:59+01:00",
@@ -1583,9 +1604,10 @@
       "ai": "gemini",
       "pierwsza_publikacja": "2026-12-30T19:00",
       "wplyw_spozniona": false,
-      "wplyw": 1,
-      "wplyw_pl": "minimalny",
-      "wplyw_powod": "opis rynku (agregator)"
+      "wplyw": 2,
+      "wplyw_pl": "niski",
+      "wplyw_powod": "opis rynku",
+      "corroborated_by": "AP News"
     },
     {
       "id": "231334298e903c70",
@@ -3957,10 +3979,30 @@
     {
       "date": "2026-12-30",
       "date_pl": "środa, 30.12.2026",
-      "headline_pl": "Protokoły Fed wskazują na możliwe podwyżki stóp wobec wyhamowania inflacji, a Wall Street notuje spadki",
-      "headline_source": "gemini",
-      "items_sig": "87357f0c0516",
+      "headline_pl": "Protokoły Fed: restrykcyjna polityka może osłabić rynek pracy; Protokoły Fed: postępy w walce z inflacją utknęły w martwym punkcie",
+      "headline_source": "fallback",
+      "items_sig": "d12bf0730b65",
       "items": [
+        {
+          "id": "3fab9b17c9e4af90",
+          "title_pl": "Złoto i srebro pogłębiają straty po jastrzębich minutach Fed pogrążają Wall Street i spadają ceny ropy – raport premiera Kitco",
+          "title_original": "Gold and silver extend losses as hawkish Fed minutes sink Wall Street, crude oil tumbles – Kitco PM Report",
+          "summary_pl": "Informacja makroekonomiczna (Google News Nasdaq / Kitco), która może wpłynąć na nastroje na Nasdaq 100.",
+          "category": "RYNEK",
+          "impact": 1,
+          "direction": "SPADKOWY",
+          "wplyw": 1,
+          "wplyw_pl": "minimalny",
+          "wplyw_powod": "zapowiedź protokołu Fed (spóźniona, agregator)",
+          "wplyw_spozniona": true,
+          "pierwsza_publikacja": "2026-12-30T22:01+00:00",
+          "sentiment_pl": "NIEKORZYSTNA",
+          "published_at": "2026-12-30T22:43+01:00",
+          "datetime_pl": "30.12.2026 22:43",
+          "source": "Google News Nasdaq / Kitco",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSC1XNFFvZ29FZE15a3FsUWpQeTI0VTBGTDZuaXRjUWpEOEx4NTV2S0QteXpNMGt3UzlGUmE2T1Blcms5ZWhGSjVrdzJWS25FbU5mY0dxMWR0REZlRF9TWmlrQ3BIaEJrN080U0Q5c2VVZTJ4UkpGQkFYZFlsRmRucmlZd1N5T3BYYVNrNkJYeG1wMEp0OEhLcmNudmZ3YThhc09OYmN5WUhCUUE2VTREbmJTZjFod24xTFE?oc=5",
+          "ai": "fallback"
+        },
         {
           "id": "bb4bc9e7a65bc1ea",
           "title_pl": "Wall Street kończy się spadkiem po wygłoszeniu protokołu FOMC (DJI)",
@@ -5367,7 +5409,7 @@
           "title_original": "Judge says Trump likely violates Constitution with Truth Social posts fed first to Wall Street",
           "summary_pl": "Kwestie prawne dotyczące komunikacji prezydenta elekta mogą wpłynąć na sentyment rynkowy.",
           "category": "MAKRO",
-          "impact": 1,
+          "impact": 2,
           "direction": "NEUTRALNY",
           "sentiment_pl": "NEUTRALNA",
           "published_at": "2026-12-30T03:17+01:00",
@@ -5377,9 +5419,10 @@
           "ai": "gemini",
           "pierwsza_publikacja": "2026-12-30T19:00",
           "wplyw_spozniona": false,
-          "wplyw": 1,
-          "wplyw_pl": "minimalny",
-          "wplyw_powod": "opis rynku (agregator)"
+          "wplyw": 2,
+          "wplyw_pl": "niski",
+          "wplyw_powod": "opis rynku",
+          "corroborated_by": "AP News"
         },
         {
           "id": "a17937c201cbb228",
@@ -5536,7 +5579,7 @@
           "title_original": "Trump likely violating constitution with Truth Social posts fed to Wall Street, judge finds",
           "summary_pl": "Kwestie prawne dotyczące komunikacji prezydenckiej dodają czynnika niepewności regulacyjnej dla rynków.",
           "category": "MAKRO",
-          "impact": 1,
+          "impact": 2,
           "direction": "NEUTRALNY",
           "sentiment_pl": "NEUTRALNA",
           "published_at": "2026-12-29T22:59+01:00",
@@ -5546,9 +5589,10 @@
           "ai": "gemini",
           "pierwsza_publikacja": "2026-12-30T19:00",
           "wplyw_spozniona": false,
-          "wplyw": 1,
-          "wplyw_pl": "minimalny",
-          "wplyw_powod": "opis rynku (agregator)"
+          "wplyw": 2,
+          "wplyw_pl": "niski",
+          "wplyw_powod": "opis rynku",
+          "corroborated_by": "AP News"
         },
         {
           "id": "231334298e903c70",
