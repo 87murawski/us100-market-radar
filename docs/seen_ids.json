@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-30T05:16:09+00:00",
+  "updated_at": "2026-12-30T05:19:37+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -344,7 +344,9 @@
     "526d31986af55226": "2026-12-30T04:11:07+00:00",
     "ecad7aa3290ab882": "2026-12-30T04:41:05+00:00",
     "0d6b903c228d0801": "2026-12-30T04:51:05+00:00",
-    "5419898f5ad03712": "2026-12-30T05:01:39+00:00"
+    "5419898f5ad03712": "2026-12-30T05:01:39+00:00",
+    "bc681657f4d19588": "2026-12-30T05:19:37+00:00",
+    "884796cf1443dc20": "2026-12-30T05:19:37+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -489,7 +491,8 @@
     "903f2499c8c193ff": "2026-12-29T23:25:56+00:00",
     "10d01aee912c579a": "2026-12-29T23:31:27+00:00",
     "df1b8e49e765a34d": "2026-12-30T00:16:02+00:00",
-    "ed0d3c51a6c2047f": "2026-12-30T02:25:54+00:00"
+    "ed0d3c51a6c2047f": "2026-12-30T02:25:54+00:00",
+    "bc681657f4d19588": "2026-12-30T05:19:37+00:00"
   },
   "translations": {
     "Stock Market Today, Dec. 28: Markets Weigh Cuba Strike and Trump’s Chip Bill Reversal as Final Trading Week Begins": "Giełda dzisiaj, 28 grudnia: Rynki grożą strajkiem Kuby i cofnięciem ustawy o chipach Trumpa wraz z rozpoczęciem ostatniego tygodnia handlowego",
@@ -660,7 +663,9 @@
     "Futures Rise; Five Stocks Near Buy Points": "Wzrost kontraktów futures; Pięć akcji w pobliżu punktów zakupu",
     "Trump likely violates Constitution with posts fed to Wall Street – judge": "Trump prawdopodobnie łamie konstytucję, wysyłając posty na Wall Street – sędzia",
     "American AI chips found inside Iranian attack drones despite an export ban": "Amerykańskie chipy AI znalezione w irańskich dronach bojowych pomimo zakazu eksportu",
-    "China blames Taiwan for betraying its own interests over US chip bill": "Chiny obwiniają Tajwan za zdradę własnych interesów w związku z amerykańską ustawą o chipach"
+    "China blames Taiwan for betraying its own interests over US chip bill": "Chiny obwiniają Tajwan za zdradę własnych interesów w związku z amerykańską ustawą o chipach",
+    "Trump Touts Potential 15% Stock Market Rally After US Strikes on Cuba": "Trump zachwala potencjalny 15% wzrost na giełdzie po atakach USA na Kubę",
+    "US stocks retreat as bond yields rise ahead of Fed minutes": "Giełdy w USA spadają wraz ze wzrostem rentowności obligacji przed protokołami Fed"
   },
   "notified_events": [
     {

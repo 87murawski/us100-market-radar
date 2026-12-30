@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T06:16:09+01:00",
-  "updated_label": "Historia zaktualizowana: 30.12.2026 06:16 (czas PL)",
+  "updated_at": "2026-12-30T06:19:37+01:00",
+  "updated_label": "Historia zaktualizowana: 30.12.2026 06:19 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2026-12-30T05:16:09+00:00",
   "items": [
@@ -66,19 +66,19 @@
       "ai": "gemini"
     },
     {
-      "id": "ed0d3c51a6c2047f",
-      "title_pl": "Trump rozważa użycie siły militarnej na Kubie, podczas gdy doradcy ostrzegają przed ryzykiem",
-      "title_original": "Trump Weighs Military Force in Cuba as Top Advisers Warn of Risks",
-      "summary_pl": "Ryzyko eskalacji konfliktu zbrojnego podnosi premię za ryzyko na rynkach akcji.",
+      "id": "bc681657f4d19588",
+      "title_pl": "Trump zachwala potencjalny 15% wzrost na giełdzie po atakach USA na Kubę",
+      "title_original": "Trump Touts Potential 15% Stock Market Rally After US Strikes on Cuba",
+      "summary_pl": "Wiadomość rynkowa (Google News Geopolitics / GV Wire) dotycząca spółek lub nastrojów na giełdzie USA.",
       "category": "WAŻNE",
       "impact": 4,
-      "direction": "SPADKOWY",
-      "sentiment_pl": "NIEKORZYSTNA",
-      "published_at": "2026-12-30T01:33+01:00",
-      "datetime_pl": "30.12.2026 01:33",
-      "source": "Google News Nasdaq / WSJ",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVV9JczN1c194U3VwNDh4WkJySUNlYUVTNlF1UmpGMUp4b29XX3Z1akd3MGRMSGMyQzFXb1JuODBWVWZhaDI3NVlQaHRUTUhRRFlFQ0dfam14UXdYeGRvcW9ka3cxOVZRQ0w5MXB6clZVTDBvejQwS1l5ZlJKR21DVjVFeEI5eXQtZW5Lbk0xdDFQRmthcDE3MGJzek01UE5sdVE?oc=5",
-      "ai": "gemini"
+      "direction": "NEUTRALNY",
+      "sentiment_pl": "NEUTRALNA",
+      "published_at": "2026-12-30T03:13+01:00",
+      "datetime_pl": "30.12.2026 03:13",
+      "source": "Google News Geopolitics / GV Wire",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPb1BiVVdmNW03cHVFRWRBYkk0aHZzeGFrZEl2dHAxcGd3VFFWYUl4ZUNyWVFFUWdCYTZydlM5dnVWOGZFY2w3T3F0QUZQeVI1UTV3STcyY251cVhWVElpTEFYMkNfZWNuZEZWZHpRQXYyWWk2NXhJUWRHQXoydmI5ZHEwOTVVMGxnakQ0bWgxRDJmXzktOVZ3anVyd2xQNDZj?oc=5",
+      "ai": "fallback"
     },
     {
       "id": "a17937c201cbb228",
@@ -228,6 +228,21 @@
       "datetime_pl": "29.12.2026 22:50",
       "source": "Google News Fed / www.foreignpolicyjournal.com",
       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxObVNUcTdRVC02WklCWGRIdmhZZVJDNUx2ZUUzY2VFOE9uYmNDZ0Y3YlNvSUl0d081STRwb0RvNHByS1d3VDJwU1RYZ2xPaG9YUUlSS3ExeVNITlU0Uk9reHJ2cnk2ZmNQbG9RRTZRYm5IRXBJWjl1YjFVcGp0WTBlMFlDNWo2MzBKNXl5YXN2eHo0SFRsalo4QmIzNnZVWURwVTE4M2xFaXRpMDZ5LUJDN2F4enI3RXhWblYxNlI3bTJ6TXBUOVhiSElKLW1GbjlyQUludm9uQ2sybmNLMXpma2V3?oc=5",
+      "ai": "fallback"
+    },
+    {
+      "id": "884796cf1443dc20",
+      "title_pl": "Giełdy w USA spadają wraz ze wzrostem rentowności obligacji przed protokołami Fed",
+      "title_original": "US stocks retreat as bond yields rise ahead of Fed minutes",
+      "summary_pl": "Informacja makroekonomiczna (Google News Geopolitics / Yahoo Finance UK), która może wpłynąć na nastroje na Nasdaq 100.",
+      "category": "RYNEK",
+      "impact": 3,
+      "direction": "WZROSTOWY",
+      "sentiment_pl": "KORZYSTNA",
+      "published_at": "2026-12-29T22:43+01:00",
+      "datetime_pl": "29.12.2026 22:43",
+      "source": "Google News Geopolitics / Yahoo Finance UK",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRlFLYWdUQk5JdUY4dHpQNFhkMlhPQ0dkcUhsTnpKaW1MbXlHUm1JcVQxVFc3TlpHVTNVX0VSLURMdk9nTFRjQkZDUVpDdXhpZWtkUkU3NmotZnpxMG5aekxDSFNPclZOUVI1N1o3LVFWdzM3WEl3T2h6bGd5aEhscU1DeXk1c2pqSEE?oc=5",
       "ai": "fallback"
     },
     {
@@ -1985,9 +2000,9 @@
     {
       "date": "2026-12-30",
       "date_pl": "środa, 30.12.2026",
-      "headline_pl": "Nasdaq liderem spadków na Wall Street w obliczu przeceny akcji technologicznych przed publikacją minut Fed",
-      "headline_source": "gemini",
-      "items_sig": "3b9c296c76d6",
+      "headline_pl": "Trump zachwala potencjalny 15% wzrost na giełdzie po atakach USA na Kubę; Sędzia uznaje, że posty Trumpa na Truth Social naruszają Konstytucję",
+      "headline_source": "fallback",
+      "items_sig": "7516f6da23f3",
       "items": [
         {
           "id": "5419898f5ad03712",
@@ -2050,19 +2065,19 @@
           "ai": "gemini"
         },
         {
-          "id": "ed0d3c51a6c2047f",
-          "title_pl": "Trump rozważa użycie siły militarnej na Kubie, podczas gdy doradcy ostrzegają przed ryzykiem",
-          "title_original": "Trump Weighs Military Force in Cuba as Top Advisers Warn of Risks",
-          "summary_pl": "Ryzyko eskalacji konfliktu zbrojnego podnosi premię za ryzyko na rynkach akcji.",
+          "id": "bc681657f4d19588",
+          "title_pl": "Trump zachwala potencjalny 15% wzrost na giełdzie po atakach USA na Kubę",
+          "title_original": "Trump Touts Potential 15% Stock Market Rally After US Strikes on Cuba",
+          "summary_pl": "Wiadomość rynkowa (Google News Geopolitics / GV Wire) dotycząca spółek lub nastrojów na giełdzie USA.",
           "category": "WAŻNE",
           "impact": 4,
-          "direction": "SPADKOWY",
-          "sentiment_pl": "NIEKORZYSTNA",
-          "published_at": "2026-12-30T01:33+01:00",
-          "datetime_pl": "30.12.2026 01:33",
-          "source": "Google News Nasdaq / WSJ",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVV9JczN1c194U3VwNDh4WkJySUNlYUVTNlF1UmpGMUp4b29XX3Z1akd3MGRMSGMyQzFXb1JuODBWVWZhaDI3NVlQaHRUTUhRRFlFQ0dfam14UXdYeGRvcW9ka3cxOVZRQ0w5MXB6clZVTDBvejQwS1l5ZlJKR21DVjVFeEI5eXQtZW5Lbk0xdDFQRmthcDE3MGJzek01UE5sdVE?oc=5",
-          "ai": "gemini"
+          "direction": "NEUTRALNY",
+          "sentiment_pl": "NEUTRALNA",
+          "published_at": "2026-12-30T03:13+01:00",
+          "datetime_pl": "30.12.2026 03:13",
+          "source": "Google News Geopolitics / GV Wire",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPb1BiVVdmNW03cHVFRWRBYkk0aHZzeGFrZEl2dHAxcGd3VFFWYUl4ZUNyWVFFUWdCYTZydlM5dnVWOGZFY2w3T3F0QUZQeVI1UTV3STcyY251cVhWVElpTEFYMkNfZWNuZEZWZHpRQXYyWWk2NXhJUWRHQXoydmI5ZHEwOTVVMGxnakQ0bWgxRDJmXzktOVZ3anVyd2xQNDZj?oc=5",
+          "ai": "fallback"
         },
         {
           "id": "a17937c201cbb228",
@@ -2114,9 +2129,9 @@
     {
       "date": "2026-12-29",
       "date_pl": "wtorek, 29.12.2026",
-      "headline_pl": "Nasdaq i S&P 500 tracą na wartości z powodu obaw o sztuczną inteligencję oraz rosnących rentowności obligacji",
-      "headline_source": "gemini",
-      "items_sig": "fa91579515b5",
+      "headline_pl": "Bank Of Montreal (BMO): Obligacje oferują do 62% zwrotu, jeśli S&P 500 wzrośnie do 2032 r",
+      "headline_source": "fallback",
+      "items_sig": "7066de3c43b6",
       "items": [
         {
           "id": "788c27a28f53d87f",
@@ -2221,6 +2236,21 @@
           "datetime_pl": "29.12.2026 22:50",
           "source": "Google News Fed / www.foreignpolicyjournal.com",
           "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxObVNUcTdRVC02WklCWGRIdmhZZVJDNUx2ZUUzY2VFOE9uYmNDZ0Y3YlNvSUl0d081STRwb0RvNHByS1d3VDJwU1RYZ2xPaG9YUUlSS3ExeVNITlU0Uk9reHJ2cnk2ZmNQbG9RRTZRYm5IRXBJWjl1YjFVcGp0WTBlMFlDNWo2MzBKNXl5YXN2eHo0SFRsalo4QmIzNnZVWURwVTE4M2xFaXRpMDZ5LUJDN2F4enI3RXhWblYxNlI3bTJ6TXBUOVhiSElKLW1GbjlyQUludm9uQ2sybmNLMXpma2V3?oc=5",
+          "ai": "fallback"
+        },
+        {
+          "id": "884796cf1443dc20",
+          "title_pl": "Giełdy w USA spadają wraz ze wzrostem rentowności obligacji przed protokołami Fed",
+          "title_original": "US stocks retreat as bond yields rise ahead of Fed minutes",
+          "summary_pl": "Informacja makroekonomiczna (Google News Geopolitics / Yahoo Finance UK), która może wpłynąć na nastroje na Nasdaq 100.",
+          "category": "RYNEK",
+          "impact": 3,
+          "direction": "WZROSTOWY",
+          "sentiment_pl": "KORZYSTNA",
+          "published_at": "2026-12-29T22:43+01:00",
+          "datetime_pl": "29.12.2026 22:43",
+          "source": "Google News Geopolitics / Yahoo Finance UK",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRlFLYWdUQk5JdUY4dHpQNFhkMlhPQ0dkcUhsTnpKaW1MbXlHUm1JcVQxVFc3TlpHVTNVX0VSLURMdk9nTFRjQkZDUVpDdXhpZWtkUkU3NmotZnpxMG5aekxDSFNPclZOUVI1N1o3LVFWdzM3WEl3T2h6bGd5aEhscU1DeXk1c2pqSEE?oc=5",
           "ai": "fallback"
         },
         {
