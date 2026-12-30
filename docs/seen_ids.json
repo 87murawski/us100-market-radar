@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-30T21:05:56+00:00",
+  "updated_at": "2026-12-30T21:11:06+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -428,7 +428,8 @@
     "fb505fae394f431c": "2026-12-30T19:18:38+00:00",
     "05a9c4c6d6112491": "2026-12-30T19:41:09+00:00",
     "7af4700e620fc6ef": "2026-12-30T20:16:07+00:00",
-    "81cf24dd1405f8b3": "2026-12-30T20:21:05+00:00"
+    "81cf24dd1405f8b3": "2026-12-30T20:21:05+00:00",
+    "6b759f6bf83b77f7": "2026-12-30T21:11:06+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -1164,7 +1165,7 @@
     {
       "id": "1b810900bb431e81",
       "title_original": "One of China’s budding Nvidia challengers debuts a new AI training chip just days before new U.S. export controls take effect",
-      "title_pl": "Chiński rywal Nvidia debiutuje z nowym chipem przed nowymi kontrolami USA",
+      "title_pl": "Chiński rywal Nvidia debiutuje z nowym chipem przed nowymi kontrolami eksportu USA",
       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQVzBuRVdDVV8xUm1zaW5JQzNuWUJaMUFwalJ2ZXdYZ01idUtxa2JFcFhRcDAtYlJyYVJFRnRDMWw3ekdOOUY3SEp3LXpiajVaUDdpRFBuZVowU0VnbTA4ZGdGTjY3akpYdDl2V1NwcnRGSElaUzJFR3dxZUxTbDc3cWRNbmxxTnRoUEE5ZG5mdXYtZDMxS0JlZ05IQ1BRNWctdXF1X1BXTjQxbU5KRTBsckw2MERjSHdkOFRkNWxVanlIbWNpX2J0czFQSGJfZ2ZkeHRuak1BQ0EzN2M0cTgxUE5tajJOQQ?oc=5",
       "published_at": "2026-12-30T10:43+01:00",
       "impact": 3
@@ -1964,7 +1965,7 @@
     {
       "id": "864be976fc43d956",
       "title_original": "Hackers unsuccessfully tried to compromise Anthropic at the same time as Google's breach - Source $GOOGL $ANT",
-      "title_pl": "Hakerzy bezskutecznie próbowali przejąć Anthropic w tym samym czasie co Google",
+      "title_pl": "Hakerzy bezskutecznie próbowali skompromitować Anthropic w tym samym czasie co Google",
       "url": "https://www.financialjuice.com/News/9911990/Hackers-unsuccessfully-tried-to-compromise-Anthropic-at-the-same-time-as-Googles-breach---Source-GOOGL-ANT.aspx?xy=rss",
       "published_at": "2026-12-30T19:32+01:00",
       "impact": 4
@@ -2004,7 +2005,7 @@
     {
       "id": "24cc84b260aaad8a",
       "title_original": "Fed Minutes: participants noted 'considerable uncertainty' about the extent to which lower energy prices, moderation in AI investment could help reduce inflation",
-      "title_pl": "Protokoły Fed: niepewność co do cen energii i AI w walce z inflacją",
+      "title_pl": "Protokoły Fed: niepewność co do wpływu cen energii i AI na inflację",
       "url": "https://www.financialjuice.com/News/9912011/Fed-Minutes-participants-noted-considerable-uncertainty-about-the-extent-to-which-lower-energy-prices-moderation-in-AI-investment-could-help-reduce-inflation.aspx?xy=rss",
       "published_at": "2026-12-30T20:01+01:00",
       "impact": 3
@@ -2012,7 +2013,7 @@
     {
       "id": "3bd4d0b4ad3df8e7",
       "title_original": "Fed Minutes: A couple of participants judged that rate hikes greater than 25 basis points might become appropriate if inflation failed to show convincing progress to 2%",
-      "title_pl": "Protokoły Fed: Możliwe podwyżki stóp o ponad 25 pb przy braku spadku inflacji",
+      "title_pl": "Protokoły Fed: Możliwe podwyżki stóp o ponad 25 pb przy braku postępów z inflacją",
       "url": "https://www.financialjuice.com/News/9912009/Fed-Minutes-A-couple-of-participants-judged-that-rate-hikes-greater-than-25-basis-points-might-become-appropriate-if-inflation-failed-to-show-convincing-progress-to-2.aspx?xy=rss",
       "published_at": "2026-12-30T20:00+01:00",
       "impact": 3
@@ -2095,6 +2096,14 @@
       "title_pl": "Wall Street pogłębia spadki po protokołach Fed, rajd św. Mikołaja zagrożony",
       "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-muted-after-wall-st-ends-lower-fed-mins-awaited-5106941",
       "published_at": "2026-12-30T20:11+01:00",
+      "impact": 1
+    },
+    {
+      "id": "6b759f6bf83b77f7",
+      "title_original": "Wall Street Sinks 1%, Santa Rally Vanishes as Fed Minutes Strike Hawkish Tone",
+      "title_pl": "Wall Street traci 1%, rajd Świętego Mikołaja znika po jastrzębich minutach Fed",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNQWRETUV0WVRTUG03TVFKRm1HbWJTcnVGLXUwSjAxdjRieDR5Q29GeU5kUXVKLXh5QmN6ckVCajNhUG4xNkNXaW1ZVmdYNVFoWnYwUlk2aEVIekJOb0VNWHJfd29NN3dsRjg2Y0tBU3c4ZVpHazFJRlpPaDR4TzdsTGJVeXJVTVNTOEt5eDIwOUN6UUpJZVNnTDhGdlpKRldIV0lqM0ZRRTZaWVRzSVpzYlozUGdsMFlpUlF0T2xkS3BCSUxTbHkyZGsxdm1aLTg?oc=5",
+      "published_at": "2026-12-30T20:42+01:00",
       "impact": 1
     }
   ],
