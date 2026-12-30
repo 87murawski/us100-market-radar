@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T10:51:14+01:00",
-  "updated_label": "Historia zaktualizowana: 30.12.2026 10:51 (czas PL)",
+  "updated_at": "2026-12-30T10:55:58+01:00",
+  "updated_label": "Historia zaktualizowana: 30.12.2026 10:55 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2026-12-30T09:51:14+00:00",
   "items": [
@@ -24,7 +24,7 @@
       "id": "39e51988b7a76885",
       "title_pl": "Kontrakty terminowe na akcje stabilne, inwestorzy patrzą na protokoły Fed",
       "title_original": "Stock Futures Steady as Investors Look to Fed Minutes",
-      "summary_pl": "Informacja makroekonomiczna (Google News Nasdaq / marketscreener.com), która może wpłynąć na nastroje na Nasdaq 100.",
+      "summary_pl": "Informacja makroekonomiczna (Google News Nasdaq / WSJ), która może wpłynąć na nastroje na Nasdaq 100.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -2173,7 +2173,7 @@
           "id": "39e51988b7a76885",
           "title_pl": "Kontrakty terminowe na akcje stabilne, inwestorzy patrzą na protokoły Fed",
           "title_original": "Stock Futures Steady as Investors Look to Fed Minutes",
-          "summary_pl": "Informacja makroekonomiczna (Google News Nasdaq / marketscreener.com), która może wpłynąć na nastroje na Nasdaq 100.",
+          "summary_pl": "Informacja makroekonomiczna (Google News Nasdaq / WSJ), która może wpłynąć na nastroje na Nasdaq 100.",
           "category": "MAKRO",
           "impact": 3,
           "direction": "NEUTRALNY",
