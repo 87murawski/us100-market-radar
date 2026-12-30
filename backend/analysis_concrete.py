@@ -16,7 +16,7 @@ from datetime import datetime, timedelta, timezone
 
 import news_filter
 
-ANALYSIS_VERSION = 6
+ANALYSIS_VERSION = 7
 WARSAW = None
 pl_number = None
 pl_pct = None
@@ -534,7 +534,6 @@ def facts_for_prompt(f: dict) -> dict:
         "szczyt_dnia": n(f.get("day_high")), "godzina_szczytu": f.get("day_high_time"),
         "dolek_dnia": n(f.get("day_low")), "godzina_dolka": f.get("day_low_time"),
         "tendencja_15m": f.get("trend"), "zrodlo_tendencji": f.get("trend_source"),
-        "strzalka_teraz": f.get("move_now"),
         "rsi14": ("%.0f" % float(f["rsi14"]) if f.get("rsi14") is not None else None),
         "ema20": n(f.get("ema20_level")), "ema50": n(f.get("ema50_level")),
         "opory_powyzej": [n(r["level"]) + " (" + r["what"] + ")" for r in f.get("resistance") or []],
@@ -579,7 +578,7 @@ def build_analysis_prompt(f: dict, prev_text: str | None) -> str:
         "i często wchodzi w transakcje ok. 15:25 czasu polskiego.\n"
         "Napisz \"analysis_pl\": 2-3 KRÓTKIE zdania po polsku (razem maks. ok. 450 znaków), konkretne, z liczbami z danych poniżej:\n"
         "1) co zrobiła cena w ostatnich 30-60 minutach (ruch w punktach lub %, od której godziny),\n"
-        "2) najbliższe wsparcie i opór (konkretne poziomy z list) i która strona ma przewagę, zgodnie z etykietą tendencja_15m i strzałką strzalka_teraz,\n"
+        "2) najbliższe wsparcie i opór (konkretne poziomy z list) i która strona ma przewagę, zgodnie z etykietą tendencja_15m,\n"
         "3) najnowsza ważna wiadomość z godziną oraz na co uważać dalej (np. najbliższe wydarzenie makro, wybicie poziomu).\n"
         "Zasady:\n"
         "- Używaj wyłącznie liczb z danych. Liczby po polsku: spacja jako separator tysięcy, przecinek dziesiętny (np. 27 746,2; -0,64%).\n"
@@ -597,7 +596,7 @@ def build_analysis_prompt(f: dict, prev_text: str | None) -> str:
         "- Nie powtarzaj poprzedniej analizy; jeśli coś się zmieniło (cena, poziomy, nowa wiadomość), napisz co.\n"
         "- Nie używaj długich myślników.\n"
         "- Źródło ceny podawaj w nawiasie, np. „27 745,7 (^NDX na żywo, nie XTB)”, a nie jako podmiot zdania.\n"
-        "- Podaj też szczyt i dołek dnia z godzinami, jeśli są w danych. Jeśli strzalka_teraz różni się od tendencja_15m, napisz, co pokazuje strzałka „teraz”.\n"
+        "- Podaj też szczyt i dołek dnia z godzinami, jeśli są w danych. NIE opisuj strzałki „teraz” ani krótkoterminowego ruchu „teraz” (nie pisz o strzałce, o ruchu w bok/w górę/w dół „teraz”): strzałka zmienia się co kilka minut, a analiza jest zapisywana na dłużej. Opisz tylko tendencję 15m.\n"
         "- Trzecie zdanie musi zawierać godzinę najnowszej ważnej wiadomości oraz co obserwować dalej (poziom albo wydarzenie makro).\n\n"
         "POPRZEDNIA ANALIZA:\n" + prev + "\n\n"
         "DANE (czas polski):\n" + data + "\n\n"
@@ -676,7 +675,50 @@ def validate_analysis(text: str, f: dict) -> tuple[bool, str]:
             return False, "brak godziny najnowszej ważnej wiadomości"
     if f.get("trend_source") in ("^NDX", "QQQ") and "NQ=F" in t and f.get("price_symbol") != "NQ=F":
         return False, "złe źródło"
+    if mentions_arrow(t):
+        return False, "opisuje strzałkę „teraz”, która zmienia się częściej niż analiza"
+    mv = f.get("move_now")
+    if mv in ("WZROSTOWY", "SPADKOWY"):
+        # krótkoterminowy ruch opisany słowami nie może przeczyć aktualnej strzałce
+        if mv == "SPADKOWY" and re.search(r"krótko\w*terminow\w*.{0,30}(rośnie|wzrost|w górę)|teraz.{0,20}(rośnie|w górę)", low):
+            return False, "przeczy strzałce SPADKOWY"
+        if mv == "WZROSTOWY" and re.search(r"krótko\w*terminow\w*.{0,30}(spada|spadek|w dół)|teraz.{0,20}(spada|w dół)", low):
+            return False, "przeczy strzałce WZROSTOWY"
     return True, "ok"
+
+
+_ARROW_RE = re.compile(r"strzałk|\bteraz\b.{0,25}(pokazuje|wskazuje|sygnalizuje)|ruch w bok", re.I)
+
+
+def mentions_arrow(text: str) -> bool:
+    return bool(_ARROW_RE.search(text or ""))
+
+
+def strip_arrow_mentions(text: str) -> str:
+    """Usuwa z analizy człony opisujące strzałkę „teraz” (np. „, a strzałka „teraz” pokazuje konsolidację”)."""
+    if not text or not mentions_arrow(text):
+        return text
+    prefix = ""
+    m = re.match(r"^(\(\d{2}:\d{2}\)\s*)", text)
+    if m:
+        prefix, text = m.group(1), text[m.end():]
+    out = []
+    for sent in re.split(r"(?<=[.!?])\s+", text):
+        if not mentions_arrow(sent):
+            out.append(sent)
+            continue
+        # człon od przecinka/średnika/„choć” zawierający wzmiankę o strzałce do końca zdania
+        new = re.sub(r"\s*[,;]\s*(?:a\s+|choć\s+|ale\s+|przy czym\s+)?[^,;.]*?(?:strzałk|ruch w bok)[^.]*\.", ".", sent, flags=re.I)
+        if mentions_arrow(new):
+            new = re.sub(r"[^.]*?(?:strzałk|ruch w bok)[^.]*\.?", "", new, flags=re.I).strip()
+        new = re.sub(r"\s+\.", ".", new).strip()
+        if new and new not in (".",):
+            if not new.endswith((".", "!", "?")):
+                new += "."
+            out.append(new)
+    res = " ".join(x for x in out if x).strip()
+    res = re.sub(r"\s{2,}", " ", res)
+    return prefix + res
 
 
 def normalize_pl_numbers(text: str) -> str:
@@ -720,9 +762,6 @@ def _edge_sentence(f: dict) -> str:
         edge = "Tendencja 15m jest umiarkowanie wzrostowa, ale bez wyraźnej przewagi kupujących"
     else:
         edge = "Tendencja 15m: brak wyraźnej przewagi żadnej ze stron"
-    if mv and mv != st:
-        mvs = {"WZROSTOWY": "w górę", "SPADKOWY": "w dół", "KONSOLIDACJA": "w bok"}.get(mv, str(mv).lower())
-        edge += ", a strzałka „teraz” pokazuje ruch " + mvs
     if f.get("rsi14") is not None:
         edge += " (RSI %.0f)" % float(f["rsi14"])
     return lv + edge + "."

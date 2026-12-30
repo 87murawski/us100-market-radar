@@ -1850,6 +1850,68 @@ def fallback_analysis(trend: dict, market: dict, news: list) -> str:
 analysis_concrete.init(WARSAW, pl_number, pl_pct)
 
 
+STALE_ANALYSIS_MIN = 10
+
+
+def _analysis_direction_conflict(text: str, trend_status: str, strong: bool) -> bool:
+    low = analysis_concrete.strip_time_prefix(text or "").lower()
+    up = re.search(r"(tendencj\w*|trend\w*)\s+(jest\s+)?wzrostow|kupując\w*\s+mają\s+przewagę|przewagę\s+mają\s+kupując", low)
+    down = re.search(r"(tendencj\w*|trend\w*)\s+(jest\s+)?spadkow|sprzedając\w*\s+mają\s+przewagę|przewagę\s+mają\s+sprzedając", low)
+    edge = re.search(r"(kupując|sprzedając)\w*\s+mają\s+przewagę|przewagę\s+mają\s+(kupując|sprzedając)", low)
+    if trend_status == "SPADKOWY" and up:
+        return True
+    if trend_status == "WZROSTOWY" and down:
+        return True
+    if trend_status in ("KONSOLIDACJA", "BRAK PRZEWAGI") and (up or down):
+        return True
+    if not strong and edge:
+        return True
+    return False
+
+
+def reconcile_analysis_with_live(analysis: dict, facts: dict | None, trend: dict, market: dict, now: datetime) -> dict:
+    if not isinstance(analysis, dict) or not isinstance(analysis.get("text_pl"), str):
+        return analysis
+    analysis = dict(analysis)
+    text = analysis["text_pl"]
+    if analysis_concrete.mentions_arrow(text):
+        cleaned = analysis_concrete.strip_arrow_mentions(text)
+        if cleaned != text:
+            log("Analiza: usunięto opis strzałki „teraz”")
+        analysis["text_pl"] = cleaned
+        text = cleaned
+    if not facts or not facts.get("price"):
+        return analysis
+    sig = analysis.get("facts_sig") or {}
+    age = _minutes_since(analysis.get("generated_at"), now)
+    arrow_now = (trend.get("move_now") or {}).get("status")
+    arrow_changed = bool(sig) and sig.get("move_now") != facts.get("move_now")
+    price_moved = False
+    try:
+        if sig.get("price"):
+            price_moved = abs(float(facts["price"]) / float(sig["price"]) - 1.0) * 100.0 >= 0.3
+    except Exception:
+        price_moved = False
+    conflict = _analysis_direction_conflict(text, str(trend.get("status") or ""), bool(trend.get("edge_strong")))
+    stale_material = age > STALE_ANALYSIS_MIN and (arrow_changed or price_moved)
+    if not (conflict or stale_material):
+        return analysis
+    body = analysis_concrete.strip_arrow_mentions(analysis_concrete.fallback_concrete(facts))
+    gen_pl = pl_time(now)
+    why = "sprzeczność z tendencją" if conflict else ("zmiana strzałki teraz" if arrow_changed else "ruch ceny >= 0,3%")
+    log(f"Analiza: nieaktualna ({age:.0f} min) lub sprzeczna, przeliczono bez Gemini ({why}); strzałka {arrow_now}")
+    return {
+        "text_pl": f"({gen_pl}) {analysis_concrete.strip_time_prefix(body)}",
+        "source": "fallback",
+        "generated_at_pl": gen_pl,
+        "generated_at": now.isoformat(timespec="seconds"),
+        "concrete": True,
+        "analysis_version": analysis_concrete.ANALYSIS_VERSION,
+        "facts_sig": analysis_concrete.facts_sig(facts),
+        "refresh_reason": "uzgodnienie z aktualnym stanem: " + why,
+    }
+
+
 def align_analysis_source(analysis: dict, trend: dict, market: dict, news: list) -> dict:
     text = analysis.get("text_pl") if isinstance(analysis, dict) else None
     if not isinstance(text, str) or not text.strip():
@@ -3474,6 +3536,14 @@ def main() -> int:
             analysis["text_pl"] = analysis["text_pl"].replace("kontraktów NQ=F", repl).replace("kontraktu NQ=F", repl).replace("kontrakt NQ=F", repl).replace("NQ=F", repl)
         # Jeśli analiza (także zapisana wcześniej) wskazuje inne źródło trendu, zastąp techniczne zdanie.
         analysis = align_analysis_source(analysis, trend, market, news_out)
+
+    # Analiza nie może opisywać strzałki „teraz” (zmienia się co kilka minut, analiza bywa z pamięci)
+    # ani przeczyć aktualnej tendencji. Nieaktualna analiza (>10 min) przy zmianie strzałki lub ruchu >=0,3%
+    # jest przeliczana deterministycznie, bez zapytania do Gemini.
+    try:
+        analysis = reconcile_analysis_with_live(analysis, facts, trend, market, now)
+    except Exception as e:  # noqa
+        log("Analiza: błąd uzgadniania ze strzałką, pomijam:", repr(e))
 
     # --- wersja 1.14: przypomnienia makro (15 min przed) i alert nagłego ruchu ---
     sudden_alerts_state = list(seen_doc.get("sudden_move_alerts") or [])
