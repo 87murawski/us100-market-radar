@@ -1,12 +1,27 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T12:56:08+01:00",
-  "updated_label": "Historia zaktualizowana: 30.12.2026 12:56 (czas PL)",
+  "updated_at": "2026-12-30T13:01:39+01:00",
+  "updated_label": "Historia zaktualizowana: 30.12.2026 13:01 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2026-12-30T11:10:49+00:00",
   "last_headline_attempt_at": "2026-12-30T11:10:49+00:00",
   "last_history_translation_at": null,
   "items": [
+    {
+      "id": "bdfb830035f1b15a",
+      "title_pl": "Kontrakty terminowe na Nasdaq rosną, gdy inwestorzy przygotowują się na minuty Fed po dwudniowym spadku",
+      "title_original": "Nasdaq futures edge up as investors brace for Fed minutes after two-day slide",
+      "summary_pl": "Informacja makroekonomiczna (Investing.com Stocks), która może wpłynąć na nastroje na Nasdaq 100.",
+      "category": "RYNEK",
+      "impact": 3,
+      "direction": "SPADKOWY",
+      "sentiment_pl": "NIEKORZYSTNA",
+      "published_at": "2026-12-30T12:38+01:00",
+      "datetime_pl": "30.12.2026 12:38",
+      "source": "Investing.com Stocks",
+      "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-muted-after-wall-st-ends-lower-fed-mins-awaited-5106941",
+      "ai": "fallback"
+    },
     {
       "id": "c629b1204f60edb4",
       "title_pl": "Kontrakty terminowe na amerykańskie akcje stabilne przed protokołami Fed",
@@ -51,21 +66,6 @@
       "source": "Investing.com Stocks",
       "url": "https://www.investing.com/news/stock-market-news/musks-tesla-set-to-end-delivery-slump-as-europe-gains-offset-china-us-declines-5107188",
       "ai": "gemini"
-    },
-    {
-      "id": "9354759374f63fa5",
-      "title_pl": "Kontrakty terminowe na S&P 500 zyskują na wartości, gdyż inwestorzy czekają na minuty Fed po dwóch dniach strat",
-      "title_original": "S&P 500 futures edge higher as traders await Fed minutes after two days of losses",
-      "summary_pl": "Informacja makroekonomiczna (Google News Nasdaq / PrimeXBT), która może wpłynąć na nastroje na Nasdaq 100.",
-      "category": "RYNEK",
-      "impact": 3,
-      "direction": "WZROSTOWY",
-      "sentiment_pl": "KORZYSTNA",
-      "published_at": "2026-12-30T12:02+01:00",
-      "datetime_pl": "30.12.2026 12:02",
-      "source": "Google News Nasdaq / PrimeXBT",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdnVZLVF3YTNyejFzUEh2aWgzeGs0RXBUN0lfdTBlZWl1Z0VIc2lBVkUxRjlDVk1fRXVvcXQ5aUtfeG53SVFpdFJfNkhUeVJxT2hwRmg2azFqX0dWa0p0MXctZ3pEZGlGdzR0Y0RQak9BekZPREIybGtZelBWUTZHWDU0MzhobV9vQnJNbjdZejlXZ1ZORm1udFVDdXlUYlpCcGtnSGx6emdWbTg?oc=5",
-      "ai": "fallback"
     },
     {
       "id": "bd71e04023a2a2ae",
@@ -2259,8 +2259,23 @@
       "date_pl": "środa, 30.12.2026",
       "headline_pl": "Eksport rosyjskiej ropy z portów zachodnich ma spadki; S&P 500 Death Cross znajduje się poniżej 7430 godzin przed protokołem Fed",
       "headline_source": "fallback",
-      "items_sig": "4f8a409b54ac",
+      "items_sig": "ad9299c2d2cd",
       "items": [
+        {
+          "id": "bdfb830035f1b15a",
+          "title_pl": "Kontrakty terminowe na Nasdaq rosną, gdy inwestorzy przygotowują się na minuty Fed po dwudniowym spadku",
+          "title_original": "Nasdaq futures edge up as investors brace for Fed minutes after two-day slide",
+          "summary_pl": "Informacja makroekonomiczna (Investing.com Stocks), która może wpłynąć na nastroje na Nasdaq 100.",
+          "category": "RYNEK",
+          "impact": 3,
+          "direction": "SPADKOWY",
+          "sentiment_pl": "NIEKORZYSTNA",
+          "published_at": "2026-12-30T12:38+01:00",
+          "datetime_pl": "30.12.2026 12:38",
+          "source": "Investing.com Stocks",
+          "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-muted-after-wall-st-ends-lower-fed-mins-awaited-5106941",
+          "ai": "fallback"
+        },
         {
           "id": "c629b1204f60edb4",
           "title_pl": "Kontrakty terminowe na amerykańskie akcje stabilne przed protokołami Fed",
@@ -2305,21 +2320,6 @@
           "source": "Investing.com Stocks",
           "url": "https://www.investing.com/news/stock-market-news/musks-tesla-set-to-end-delivery-slump-as-europe-gains-offset-china-us-declines-5107188",
           "ai": "gemini"
-        },
-        {
-          "id": "9354759374f63fa5",
-          "title_pl": "Kontrakty terminowe na S&P 500 zyskują na wartości, gdyż inwestorzy czekają na minuty Fed po dwóch dniach strat",
-          "title_original": "S&P 500 futures edge higher as traders await Fed minutes after two days of losses",
-          "summary_pl": "Informacja makroekonomiczna (Google News Nasdaq / PrimeXBT), która może wpłynąć na nastroje na Nasdaq 100.",
-          "category": "RYNEK",
-          "impact": 3,
-          "direction": "WZROSTOWY",
-          "sentiment_pl": "KORZYSTNA",
-          "published_at": "2026-12-30T12:02+01:00",
-          "datetime_pl": "30.12.2026 12:02",
-          "source": "Google News Nasdaq / PrimeXBT",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdnVZLVF3YTNyejFzUEh2aWgzeGs0RXBUN0lfdTBlZWl1Z0VIc2lBVkUxRjlDVk1fRXVvcXQ5aUtfeG53SVFpdFJfNkhUeVJxT2hwRmg2azFqX0dWa0p0MXctZ3pEZGlGdzR0Y0RQak9BekZPREIybGtZelBWUTZHWDU0MzhobV9vQnJNbjdZejlXZ1ZORm1udFVDdXlUYlpCcGtnSGx6emdWbTg?oc=5",
-          "ai": "fallback"
         },
         {
           "id": "bd71e04023a2a2ae",
