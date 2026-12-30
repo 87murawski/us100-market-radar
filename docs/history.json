@@ -1,10 +1,25 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T04:16:43+01:00",
-  "updated_label": "Historia zaktualizowana: 30.12.2026 04:16 (czas PL)",
+  "updated_at": "2026-12-30T04:21:06+01:00",
+  "updated_label": "Historia zaktualizowana: 30.12.2026 04:21 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-30T03:16:43+00:00",
+  "last_headline_ai_at": "2026-12-30T03:21:06+00:00",
   "items": [
+    {
+      "id": "6b13d19a2d1dfdfb",
+      "title_pl": "Kontrakty terminowe Dow Jones rosną po wsparciu testów S&P 500; SpaceX, Amazon, Meta w pobliżu punktów zakupu",
+      "title_original": "Dow Jones Futures Rise After S&P 500 Tests Support; SpaceX, Amazon, Meta Near Buy Points",
+      "summary_pl": "Wiadomość rynkowa (Google News Nasdaq / Investor's Business Daily) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "category": "RYNEK",
+      "impact": 3,
+      "direction": "WZROSTOWY",
+      "sentiment_pl": "KORZYSTNA",
+      "published_at": "2026-12-30T04:15+01:00",
+      "datetime_pl": "30.12.2026 04:15",
+      "source": "Google News Nasdaq / Investor's Business Daily",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdnVGWWdoZ3VDRDY0S2tEU1pqeW56QjNUN1hmQl9USjBDdGN2S19zWnZ0Nkk5YWRzUXQxbEwzRTQ0X3Qtb3p2RUhlNlNYUmpkeHBYdTctRERTdEFiS1pZbFFKcUQ5ZE5pdHR3bi1PN0QzZGt5bDl5Sjl1MHE0U3RTeUJLd185SXVIdFk1SFpXZ282QzFhZnZjM3F0STRHYTh0ZmhseGhaVVdoWGZHTEx5UW5n?oc=5",
+      "ai": "fallback"
+    },
     {
       "id": "94bc1ee388169a06",
       "title_pl": "Sędzia uznaje, że posty Trumpa na Truth Social naruszają Konstytucję",
@@ -1940,10 +1955,25 @@
     {
       "date": "2026-12-30",
       "date_pl": "środa, 30.12.2026",
-      "headline_pl": "Nasdaq liderem spadków na Wall Street w obliczu przeceny spółek technologicznych i napięć wokół polityki Rezerwy Federalnej",
+      "headline_pl": "Nasdaq liderem spadków na Wall Street w obliczu przeceny sektora technologicznego",
       "headline_source": "gemini",
-      "items_sig": "bf464a776da7",
+      "items_sig": "e8305db2af1f",
       "items": [
+        {
+          "id": "6b13d19a2d1dfdfb",
+          "title_pl": "Kontrakty terminowe Dow Jones rosną po wsparciu testów S&P 500; SpaceX, Amazon, Meta w pobliżu punktów zakupu",
+          "title_original": "Dow Jones Futures Rise After S&P 500 Tests Support; SpaceX, Amazon, Meta Near Buy Points",
+          "summary_pl": "Wiadomość rynkowa (Google News Nasdaq / Investor's Business Daily) dotycząca spółek lub nastrojów na giełdzie USA.",
+          "category": "RYNEK",
+          "impact": 3,
+          "direction": "WZROSTOWY",
+          "sentiment_pl": "KORZYSTNA",
+          "published_at": "2026-12-30T04:15+01:00",
+          "datetime_pl": "30.12.2026 04:15",
+          "source": "Google News Nasdaq / Investor's Business Daily",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdnVGWWdoZ3VDRDY0S2tEU1pqeW56QjNUN1hmQl9USjBDdGN2S19zWnZ0Nkk5YWRzUXQxbEwzRTQ0X3Qtb3p2RUhlNlNYUmpkeHBYdTctRERTdEFiS1pZbFFKcUQ5ZE5pdHR3bi1PN0QzZGt5bDl5Sjl1MHE0U3RTeUJLd185SXVIdFk1SFpXZ282QzFhZnZjM3F0STRHYTh0ZmhseGhaVVdoWGZHTEx5UW5n?oc=5",
+          "ai": "fallback"
+        },
         {
           "id": "94bc1ee388169a06",
           "title_pl": "Sędzia uznaje, że posty Trumpa na Truth Social naruszają Konstytucję",
