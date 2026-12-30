@@ -1,12 +1,27 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T12:16:07+01:00",
-  "updated_label": "Historia zaktualizowana: 30.12.2026 12:16 (czas PL)",
+  "updated_at": "2026-12-30T12:21:08+01:00",
+  "updated_label": "Historia zaktualizowana: 30.12.2026 12:21 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2026-12-30T11:10:49+00:00",
   "last_headline_attempt_at": "2026-12-30T11:10:49+00:00",
   "last_history_translation_at": null,
   "items": [
+    {
+      "id": "c629b1204f60edb4",
+      "title_pl": "Kontrakty terminowe na amerykańskie akcje stabilne przed protokołami Fed",
+      "title_original": "US Stock Futures Steady Ahead Of Fed Minutes",
+      "summary_pl": "Informacja makroekonomiczna (Google News Nasdaq / Finimize), która może wpłynąć na nastroje na Nasdaq 100.",
+      "category": "MAKRO",
+      "impact": 3,
+      "direction": "NEUTRALNY",
+      "sentiment_pl": "NEUTRALNA",
+      "published_at": "2026-12-30T12:18+01:00",
+      "datetime_pl": "30.12.2026 12:18",
+      "source": "Google News Nasdaq / Finimize",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBLRjI1dTd0VjQ2cDRnRUhpcTM2aFFQV09Day1YWmFaSDZNZjk3Z1ZJZ3lOLVhLcExqYVJRT1RGVlRGbzBQQ2lRQTQyVzRUQmt4aTJBeGR3NE4ydDF1M1hPeFRnTzZzOTdGRVlSNC1OeE5MWndCb2l1ZW00RGk2UQ?oc=5",
+      "ai": "fallback"
+    },
     {
       "id": "7293530e3ddb5861",
       "title_pl": "Tesla Muska ma zamiar zakończyć spadek dostaw, gdy zyski Europy zrównoważą Chiny i spadki w USA",
@@ -20,6 +35,21 @@
       "datetime_pl": "30.12.2026 12:13",
       "source": "Investing.com Stocks",
       "url": "https://www.investing.com/news/stock-market-news/musks-tesla-set-to-end-delivery-slump-as-europe-gains-offset-china-us-declines-5107188",
+      "ai": "fallback"
+    },
+    {
+      "id": "9354759374f63fa5",
+      "title_pl": "Kontrakty terminowe na S&P 500 zyskują na wartości, gdyż inwestorzy czekają na minuty Fed po dwóch dniach strat",
+      "title_original": "S&P 500 futures edge higher as traders await Fed minutes after two days of losses",
+      "summary_pl": "Informacja makroekonomiczna (Google News Nasdaq / PrimeXBT), która może wpłynąć na nastroje na Nasdaq 100.",
+      "category": "RYNEK",
+      "impact": 3,
+      "direction": "WZROSTOWY",
+      "sentiment_pl": "KORZYSTNA",
+      "published_at": "2026-12-30T12:02+01:00",
+      "datetime_pl": "30.12.2026 12:02",
+      "source": "Google News Nasdaq / PrimeXBT",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdnVZLVF3YTNyejFzUEh2aWgzeGs0RXBUN0lfdTBlZWl1Z0VIc2lBVkUxRjlDVk1fRXVvcXQ5aUtfeG53SVFpdFJfNkhUeVJxT2hwRmg2azFqX0dWa0p0MXctZ3pEZGlGdzR0Y0RQak9BekZPREIybGtZelBWUTZHWDU0MzhobV9vQnJNbjdZejlXZ1ZORm1udFVDdXlUYlpCcGtnSGx6emdWbTg?oc=5",
       "ai": "fallback"
     },
     {
@@ -81,21 +111,6 @@
       "source": "FinancialJuice",
       "url": "https://www.financialjuice.com/News/9911525/Russias-January-oil-exports-from-western-ports-expected-to-decline-by-10-from-December---two-Traders.aspx?xy=rss",
       "ai": "gemini"
-    },
-    {
-      "id": "39e51988b7a76885",
-      "title_pl": "Kontrakty terminowe na akcje stabilne, inwestorzy patrzą na protokoły Fed",
-      "title_original": "Stock Futures Steady as Investors Look to Fed Minutes",
-      "summary_pl": "Informacja makroekonomiczna (Google News Nasdaq / WSJ), która może wpłynąć na nastroje na Nasdaq 100.",
-      "category": "MAKRO",
-      "impact": 3,
-      "direction": "NEUTRALNY",
-      "sentiment_pl": "NEUTRALNA",
-      "published_at": "2026-12-30T10:39+01:00",
-      "datetime_pl": "30.12.2026 10:39",
-      "source": "Google News Nasdaq / marketscreener.com",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQd1NyTktTcmpZMW1OT21kMEFSTlF3RnhKS3pQQkhtNWpKWkxTZlF1VnlKb3I3eFlMU1pTX0xfaEZ3OElaUmxxa0NDaEJFOWFIRGhKZ0NIQnRMeERWSGIwb3p0X25tY0VDZ2tqWGxKUTRXYnY1UW9NUHFwU2I1TFp3WDQ3SVdKVUJSNXVoX2FsV3ZULXI4azJ3blh0WFp2eE5ndW5CeHBYemF0QQ?oc=5",
-      "ai": "fallback"
     },
     {
       "id": "8ce0e994e56fa8b8",
@@ -2229,8 +2244,23 @@
       "date_pl": "środa, 30.12.2026",
       "headline_pl": "Eksport rosyjskiej ropy z portów zachodnich ma spadki; S&P 500 Death Cross znajduje się poniżej 7430 godzin przed protokołem Fed",
       "headline_source": "fallback",
-      "items_sig": "dd5bcfbe853d",
+      "items_sig": "74946851cb99",
       "items": [
+        {
+          "id": "c629b1204f60edb4",
+          "title_pl": "Kontrakty terminowe na amerykańskie akcje stabilne przed protokołami Fed",
+          "title_original": "US Stock Futures Steady Ahead Of Fed Minutes",
+          "summary_pl": "Informacja makroekonomiczna (Google News Nasdaq / Finimize), która może wpłynąć na nastroje na Nasdaq 100.",
+          "category": "MAKRO",
+          "impact": 3,
+          "direction": "NEUTRALNY",
+          "sentiment_pl": "NEUTRALNA",
+          "published_at": "2026-12-30T12:18+01:00",
+          "datetime_pl": "30.12.2026 12:18",
+          "source": "Google News Nasdaq / Finimize",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBLRjI1dTd0VjQ2cDRnRUhpcTM2aFFQV09Day1YWmFaSDZNZjk3Z1ZJZ3lOLVhLcExqYVJRT1RGVlRGbzBQQ2lRQTQyVzRUQmt4aTJBeGR3NE4ydDF1M1hPeFRnTzZzOTdGRVlSNC1OeE5MWndCb2l1ZW00RGk2UQ?oc=5",
+          "ai": "fallback"
+        },
         {
           "id": "7293530e3ddb5861",
           "title_pl": "Tesla Muska ma zamiar zakończyć spadek dostaw, gdy zyski Europy zrównoważą Chiny i spadki w USA",
@@ -2244,6 +2274,21 @@
           "datetime_pl": "30.12.2026 12:13",
           "source": "Investing.com Stocks",
           "url": "https://www.investing.com/news/stock-market-news/musks-tesla-set-to-end-delivery-slump-as-europe-gains-offset-china-us-declines-5107188",
+          "ai": "fallback"
+        },
+        {
+          "id": "9354759374f63fa5",
+          "title_pl": "Kontrakty terminowe na S&P 500 zyskują na wartości, gdyż inwestorzy czekają na minuty Fed po dwóch dniach strat",
+          "title_original": "S&P 500 futures edge higher as traders await Fed minutes after two days of losses",
+          "summary_pl": "Informacja makroekonomiczna (Google News Nasdaq / PrimeXBT), która może wpłynąć na nastroje na Nasdaq 100.",
+          "category": "RYNEK",
+          "impact": 3,
+          "direction": "WZROSTOWY",
+          "sentiment_pl": "KORZYSTNA",
+          "published_at": "2026-12-30T12:02+01:00",
+          "datetime_pl": "30.12.2026 12:02",
+          "source": "Google News Nasdaq / PrimeXBT",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdnVZLVF3YTNyejFzUEh2aWgzeGs0RXBUN0lfdTBlZWl1Z0VIc2lBVkUxRjlDVk1fRXVvcXQ5aUtfeG53SVFpdFJfNkhUeVJxT2hwRmg2azFqX0dWa0p0MXctZ3pEZGlGdzR0Y0RQak9BekZPREIybGtZelBWUTZHWDU0MzhobV9vQnJNbjdZejlXZ1ZORm1udFVDdXlUYlpCcGtnSGx6emdWbTg?oc=5",
           "ai": "fallback"
         },
         {
@@ -2305,21 +2350,6 @@
           "source": "FinancialJuice",
           "url": "https://www.financialjuice.com/News/9911525/Russias-January-oil-exports-from-western-ports-expected-to-decline-by-10-from-December---two-Traders.aspx?xy=rss",
           "ai": "gemini"
-        },
-        {
-          "id": "39e51988b7a76885",
-          "title_pl": "Kontrakty terminowe na akcje stabilne, inwestorzy patrzą na protokoły Fed",
-          "title_original": "Stock Futures Steady as Investors Look to Fed Minutes",
-          "summary_pl": "Informacja makroekonomiczna (Google News Nasdaq / WSJ), która może wpłynąć na nastroje na Nasdaq 100.",
-          "category": "MAKRO",
-          "impact": 3,
-          "direction": "NEUTRALNY",
-          "sentiment_pl": "NEUTRALNA",
-          "published_at": "2026-12-30T10:39+01:00",
-          "datetime_pl": "30.12.2026 10:39",
-          "source": "Google News Nasdaq / marketscreener.com",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQd1NyTktTcmpZMW1OT21kMEFSTlF3RnhKS3pQQkhtNWpKWkxTZlF1VnlKb3I3eFlMU1pTX0xfaEZ3OElaUmxxa0NDaEJFOWFIRGhKZ0NIQnRMeERWSGIwb3p0X25tY0VDZ2tqWGxKUTRXYnY1UW9NUHFwU2I1TFp3WDQ3SVdKVUJSNXVoX2FsV3ZULXI4azJ3blh0WFp2eE5ndW5CeHBYemF0QQ?oc=5",
-          "ai": "fallback"
         },
         {
           "id": "8ce0e994e56fa8b8",
