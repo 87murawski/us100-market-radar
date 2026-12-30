@@ -1,12 +1,33 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T23:55:55+01:00",
-  "updated_label": "Historia zaktualizowana: 30.12.2026 23:55 (czas PL)",
+  "updated_at": "2026-12-31T00:08:38+01:00",
+  "updated_label": "Historia zaktualizowana: 31.12.2026 00:08 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2026-12-30T21:51:08+00:00",
   "last_headline_attempt_at": "2026-12-30T21:51:08+00:00",
   "last_history_translation_at": "2026-12-30T18:05:55+00:00",
   "items": [
+    {
+      "market_contradiction": true,
+      "id": "e894565624cccc62",
+      "title_pl": "Akcje cyberbezpieczeństwa rosną po kradzieży kodu Google AI, która podkreśla ryzyko ataku",
+      "title_original": "Cybersecurity Stocks Climb After Google AI Code Theft Highlights Attack Risks",
+      "summary_pl": "Ogólny opis ruchu rynku z chwili publikacji; nie odpowiada obecnemu ruchowi indeksu.",
+      "category": "RYNEK",
+      "impact": 2,
+      "direction": "NEUTRALNY",
+      "wplyw": 2,
+      "wplyw_pl": "niski",
+      "wplyw_powod": "megaspółka / AI (agregator)",
+      "wplyw_spozniona": false,
+      "pierwsza_publikacja": "2026-12-30T23:08+00:00",
+      "sentiment_pl": "NEUTRALNA",
+      "published_at": "2026-12-31T00:05+01:00",
+      "datetime_pl": "31.12.2026 00:05",
+      "source": "Google News Geopolitics / NAI500",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdEFFRXM0TGt6NDNLaFJCNWhfdk10WFJoVFRkM1B1QXBtQzlXalF6QlhsOEEzS1lZSVZISS1tRExMYjZEZURDaFVWTmpaWk96NnhRUXM1MG94V3I2V05lWlUwWmRXR3BXUzBWdFNMYjc4NHNhcjBJd2VYVXprTHQyZkVxNzdMb1dZS29HQ1p0anVFU2dIb0tkQ0liWmQ2bHRrdmNsSFBLTTd2UGhENUtJ?oc=5",
+      "ai": "fallback"
+    },
     {
       "id": "57d9c1163f6f51c1",
       "title_pl": "Hutsi z Jemenu żądają ewakuacji wieżowca komercyjnego w Rijadzie: rzecznik wojskowy twierdzi, że jest to cel wojskowy",
@@ -4034,6 +4055,36 @@
     }
   ],
   "days": [
+    {
+      "date": "2026-12-31",
+      "date_pl": "czwartek, 31.12.2026",
+      "headline_pl": "Akcje cyberbezpieczeństwa rosną po kradzieży kodu Google AI, która podkreśla ryzyko ataku",
+      "headline_source": "fallback",
+      "items_sig": "3a048da68cb4",
+      "items": [
+        {
+          "market_contradiction": true,
+          "id": "e894565624cccc62",
+          "title_pl": "Akcje cyberbezpieczeństwa rosną po kradzieży kodu Google AI, która podkreśla ryzyko ataku",
+          "title_original": "Cybersecurity Stocks Climb After Google AI Code Theft Highlights Attack Risks",
+          "summary_pl": "Ogólny opis ruchu rynku z chwili publikacji; nie odpowiada obecnemu ruchowi indeksu.",
+          "category": "RYNEK",
+          "impact": 2,
+          "direction": "NEUTRALNY",
+          "wplyw": 2,
+          "wplyw_pl": "niski",
+          "wplyw_powod": "megaspółka / AI (agregator)",
+          "wplyw_spozniona": false,
+          "pierwsza_publikacja": "2026-12-30T23:08+00:00",
+          "sentiment_pl": "NEUTRALNA",
+          "published_at": "2026-12-31T00:05+01:00",
+          "datetime_pl": "31.12.2026 00:05",
+          "source": "Google News Geopolitics / NAI500",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdEFFRXM0TGt6NDNLaFJCNWhfdk10WFJoVFRkM1B1QXBtQzlXalF6QlhsOEEzS1lZSVZISS1tRExMYjZEZURDaFVWTmpaWk96NnhRUXM1MG94V3I2V05lWlUwWmRXR3BXUzBWdFNMYjc4NHNhcjBJd2VYVXprTHQyZkVxNzdMb1dZS29HQ1p0anVFU2dIb0tkQ0liWmQ2bHRrdmNsSFBLTTd2UGhENUtJ?oc=5",
+          "ai": "fallback"
+        }
+      ]
+    },
     {
       "date": "2026-12-30",
       "date_pl": "środa, 30.12.2026",
