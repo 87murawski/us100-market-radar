@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T11:51:05+01:00",
-  "updated_label": "Historia zaktualizowana: 30.12.2026 11:51 (czas PL)",
+  "updated_at": "2026-12-30T11:56:05+01:00",
+  "updated_label": "Historia zaktualizowana: 30.12.2026 11:56 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-30T10:51:05+00:00",
+  "last_headline_ai_at": "2026-12-30T10:56:05+00:00",
   "items": [
     {
       "id": "741e11d5a11328d6",
@@ -52,9 +52,9 @@
     },
     {
       "id": "8ce0e994e56fa8b8",
-      "title_pl": "Irańskie drony atakujące wojska USA miały działać na procesorach Nvidii",
+      "title_pl": "Iranyjskie drony atakujące wojska USA napędzane procesorami Nvidia",
       "title_original": "Iranian drones that attacked U.S. troops were running on Nvidia processors",
-      "summary_pl": "Ryzyko zaostrzenia kontroli eksportowych i dochodzeń regulacyjnych wokół Nvidii może negatywnie wpłynąć na spółkę.",
+      "summary_pl": "Doniesienia te mogą sprowadzić na Nvidię dodatkową presję polityczną.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "NEUTRALNY",
@@ -112,9 +112,9 @@
     },
     {
       "id": "61b4ce9ad02f825f",
-      "title_pl": "Rosnące rentowności obligacji w oczekiwaniu na protokół z posiedzenia Fed",
+      "title_pl": "Rentowności obligacji rosną przed publikacją protokołu Fed",
       "title_original": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
-      "summary_pl": "Wyższe stopy dyskontowe i rentowności obligacji negatywnie wpływają na wyceny technologicznych gigantów.",
+      "summary_pl": "Wyższe rentowności i wyceniana podwyżka stóp obniżają wyceny spółek technologicznych.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -2180,9 +2180,9 @@
     {
       "date": "2026-12-30",
       "date_pl": "środa, 30.12.2026",
-      "headline_pl": "Spadek akcji technologicznych i spółek AI przed publikacją protokołu z posiedzenia Fed oraz przy rosnących rentownościach obligacji",
+      "headline_pl": "Spadek akcji technologicznych i chipów AI przed publikacją protokołu Fed oraz przy rosnących rentownościach obligacji",
       "headline_source": "gemini",
-      "items_sig": "98173bd4596e",
+      "items_sig": "d75f008caee1",
       "items": [
         {
           "id": "741e11d5a11328d6",
@@ -2231,9 +2231,9 @@
         },
         {
           "id": "8ce0e994e56fa8b8",
-          "title_pl": "Irańskie drony atakujące wojska USA miały działać na procesorach Nvidii",
+          "title_pl": "Iranyjskie drony atakujące wojska USA napędzane procesorami Nvidia",
           "title_original": "Iranian drones that attacked U.S. troops were running on Nvidia processors",
-          "summary_pl": "Ryzyko zaostrzenia kontroli eksportowych i dochodzeń regulacyjnych wokół Nvidii może negatywnie wpłynąć na spółkę.",
+          "summary_pl": "Doniesienia te mogą sprowadzić na Nvidię dodatkową presję polityczną.",
           "category": "WAŻNE",
           "impact": 4,
           "direction": "NEUTRALNY",
@@ -2291,9 +2291,9 @@
         },
         {
           "id": "61b4ce9ad02f825f",
-          "title_pl": "Rosnące rentowności obligacji w oczekiwaniu na protokół z posiedzenia Fed",
+          "title_pl": "Rentowności obligacji rosną przed publikacją protokołu Fed",
           "title_original": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
-          "summary_pl": "Wyższe stopy dyskontowe i rentowności obligacji negatywnie wpływają na wyceny technologicznych gigantów.",
+          "summary_pl": "Wyższe rentowności i wyceniana podwyżka stóp obniżają wyceny spółek technologicznych.",
           "category": "MAKRO",
           "impact": 3,
           "direction": "NEUTRALNY",
