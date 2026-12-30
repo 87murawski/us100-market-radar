@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T15:55:53+01:00",
-  "updated_label": "Historia zaktualizowana: 30.12.2026 15:55 (czas PL)",
+  "updated_at": "2026-12-30T16:01:41+01:00",
+  "updated_label": "Historia zaktualizowana: 30.12.2026 16:01 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-30T14:01:46+00:00",
-  "last_headline_attempt_at": "2026-12-30T14:01:46+00:00",
+  "last_headline_ai_at": "2026-12-30T15:01:41+00:00",
+  "last_headline_attempt_at": "2026-12-30T15:01:41+00:00",
   "last_history_translation_at": "2026-12-30T14:36:19+00:00",
   "items": [
     {
@@ -20,6 +20,36 @@
       "datetime_pl": "30.12.2026 15:47",
       "source": "Google News Nasdaq / FXEmpire",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMWlaeVlHb3JDMlNGMktOWlhCUG1lSnVHZW8wZkNUMTNkNEs0c29hQTg5a3lvdlU1aDhxYTdiZ25ibWw3VHlwT0V6dVdCNFFzR0FqSnlNU2dTQlZhMDJIMXp5SnczYVBxYzNWTnk3SzNlOXNXRTJqZ2FJdW5IVDl4R2NtT19Jc2o4Z2FZTVFiUUMzeEhGd2tobnBtLVc4RUt3SFpIVkJGSmpERmRIdXpxSHRSUzZMSzdBc2ZPX0JIX29DMlU?oc=5",
+      "ai": "fallback"
+    },
+    {
+      "id": "a2324a51631fd3c8",
+      "title_pl": "Giełdy w Kanadzie lekko w górę przed protokołami Fed; ustawiony na 12% roczny wzrost",
+      "title_original": "Canada stocks inch up ahead of Fed minutes; set for 12% annual rally",
+      "summary_pl": "Informacja makroekonomiczna (Investing.com Stocks), która może wpłynąć na nastroje na Nasdaq 100.",
+      "category": "MAKRO",
+      "impact": 3,
+      "direction": "WZROSTOWY",
+      "sentiment_pl": "KORZYSTNA",
+      "published_at": "2026-12-30T15:44+01:00",
+      "datetime_pl": "30.12.2026 15:44",
+      "source": "Investing.com Stocks",
+      "url": "https://www.investing.com/news/stock-market-news/canada-futures-flat-ahead-of-fed-minutes-tests-tsxs-12-annual-rally-5107307",
+      "ai": "fallback"
+    },
+    {
+      "id": "c01c5378ae09e56a",
+      "title_pl": "Otwarcie Wall Street niewiele się zmieniło po dwudniowym spadku, ze szczególnym uwzględnieniem minut Fed",
+      "title_original": "Wall Street opens little changed after two-day slide, with focus on Fed minutes",
+      "summary_pl": "Informacja makroekonomiczna (Investing.com Stocks), która może wpłynąć na nastroje na Nasdaq 100.",
+      "category": "RYNEK",
+      "impact": 3,
+      "direction": "SPADKOWY",
+      "sentiment_pl": "NIEKORZYSTNA",
+      "published_at": "2026-12-30T15:35+01:00",
+      "datetime_pl": "30.12.2026 15:35",
+      "source": "Investing.com Stocks",
+      "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-muted-after-wall-st-ends-lower-fed-mins-awaited-5106941",
       "ai": "fallback"
     },
     {
@@ -142,21 +172,6 @@
       "source": "Google News Fed / 富途牛牛",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNXZRRjR3LWZaVzRvT2xuS0VYampELXVkWTVGUnRGWFd1RzhzUHlZeFlHOEttaklVck1yV0V6UUhFM0NMMEdDbUtJT3RQYzlqSG9XR3RoT1NFemNZQW1DZnBMbEk5WlZwOEZyR1JxeXBoblRGV2Jyd1RzVVc4cjE0YkpuWFk1UzZjMUgxTGVNb1BINkc3clNZWllR?oc=5",
       "ai": "gemini"
-    },
-    {
-      "id": "a130270b2a06b360",
-      "title_pl": "Kanadyjskie kontrakty terminowe bez zmian przed protokołami Fed; testuje roczny wzrost TSX o 12%.",
-      "title_original": "Canada futures flat ahead of Fed minutes; tests TSX’s 12% annual rally",
-      "summary_pl": "Informacja makroekonomiczna (Investing.com Stocks), która może wpłynąć na nastroje na Nasdaq 100.",
-      "category": "RYNEK",
-      "impact": 3,
-      "direction": "WZROSTOWY",
-      "sentiment_pl": "KORZYSTNA",
-      "published_at": "2026-12-30T13:54+01:00",
-      "datetime_pl": "30.12.2026 13:54",
-      "source": "Investing.com Stocks",
-      "url": "https://www.investing.com/news/stock-market-news/canada-futures-flat-ahead-of-fed-minutes-tests-tsxs-12-annual-rally-5107307",
-      "ai": "fallback"
     },
     {
       "id": "7f6e4a8973c34f84",
@@ -2498,9 +2513,9 @@
     {
       "date": "2026-12-30",
       "date_pl": "środa, 30.12.2026",
-      "headline_pl": "Akcje Lam Research spadają po decyzji ws. chipów z Chin; Akcje Micron tracą 4,5% w obliczu przeceny spółek pamięci",
-      "headline_source": "fallback",
-      "items_sig": "cde0924229ec",
+      "headline_pl": "Spadki spółek technologicznych i chipów AI przed publikacją protokołu z posiedzenia Fed",
+      "headline_source": "gemini",
+      "items_sig": "3828d1c23f9a",
       "items": [
         {
           "id": "3fba13e6c764ff27",
@@ -2515,6 +2530,36 @@
           "datetime_pl": "30.12.2026 15:47",
           "source": "Google News Nasdaq / FXEmpire",
           "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMWlaeVlHb3JDMlNGMktOWlhCUG1lSnVHZW8wZkNUMTNkNEs0c29hQTg5a3lvdlU1aDhxYTdiZ25ibWw3VHlwT0V6dVdCNFFzR0FqSnlNU2dTQlZhMDJIMXp5SnczYVBxYzNWTnk3SzNlOXNXRTJqZ2FJdW5IVDl4R2NtT19Jc2o4Z2FZTVFiUUMzeEhGd2tobnBtLVc4RUt3SFpIVkJGSmpERmRIdXpxSHRSUzZMSzdBc2ZPX0JIX29DMlU?oc=5",
+          "ai": "fallback"
+        },
+        {
+          "id": "a2324a51631fd3c8",
+          "title_pl": "Giełdy w Kanadzie lekko w górę przed protokołami Fed; ustawiony na 12% roczny wzrost",
+          "title_original": "Canada stocks inch up ahead of Fed minutes; set for 12% annual rally",
+          "summary_pl": "Informacja makroekonomiczna (Investing.com Stocks), która może wpłynąć na nastroje na Nasdaq 100.",
+          "category": "MAKRO",
+          "impact": 3,
+          "direction": "WZROSTOWY",
+          "sentiment_pl": "KORZYSTNA",
+          "published_at": "2026-12-30T15:44+01:00",
+          "datetime_pl": "30.12.2026 15:44",
+          "source": "Investing.com Stocks",
+          "url": "https://www.investing.com/news/stock-market-news/canada-futures-flat-ahead-of-fed-minutes-tests-tsxs-12-annual-rally-5107307",
+          "ai": "fallback"
+        },
+        {
+          "id": "c01c5378ae09e56a",
+          "title_pl": "Otwarcie Wall Street niewiele się zmieniło po dwudniowym spadku, ze szczególnym uwzględnieniem minut Fed",
+          "title_original": "Wall Street opens little changed after two-day slide, with focus on Fed minutes",
+          "summary_pl": "Informacja makroekonomiczna (Investing.com Stocks), która może wpłynąć na nastroje na Nasdaq 100.",
+          "category": "RYNEK",
+          "impact": 3,
+          "direction": "SPADKOWY",
+          "sentiment_pl": "NIEKORZYSTNA",
+          "published_at": "2026-12-30T15:35+01:00",
+          "datetime_pl": "30.12.2026 15:35",
+          "source": "Investing.com Stocks",
+          "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-muted-after-wall-st-ends-lower-fed-mins-awaited-5106941",
           "ai": "fallback"
         },
         {
@@ -2637,21 +2682,6 @@
           "source": "Google News Fed / 富途牛牛",
           "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNXZRRjR3LWZaVzRvT2xuS0VYampELXVkWTVGUnRGWFd1RzhzUHlZeFlHOEttaklVck1yV0V6UUhFM0NMMEdDbUtJT3RQYzlqSG9XR3RoT1NFemNZQW1DZnBMbEk5WlZwOEZyR1JxeXBoblRGV2Jyd1RzVVc4cjE0YkpuWFk1UzZjMUgxTGVNb1BINkc3clNZWllR?oc=5",
           "ai": "gemini"
-        },
-        {
-          "id": "a130270b2a06b360",
-          "title_pl": "Kanadyjskie kontrakty terminowe bez zmian przed protokołami Fed; testuje roczny wzrost TSX o 12%.",
-          "title_original": "Canada futures flat ahead of Fed minutes; tests TSX’s 12% annual rally",
-          "summary_pl": "Informacja makroekonomiczna (Investing.com Stocks), która może wpłynąć na nastroje na Nasdaq 100.",
-          "category": "RYNEK",
-          "impact": 3,
-          "direction": "WZROSTOWY",
-          "sentiment_pl": "KORZYSTNA",
-          "published_at": "2026-12-30T13:54+01:00",
-          "datetime_pl": "30.12.2026 13:54",
-          "source": "Investing.com Stocks",
-          "url": "https://www.investing.com/news/stock-market-news/canada-futures-flat-ahead-of-fed-minutes-tests-tsxs-12-annual-rally-5107307",
-          "ai": "fallback"
         },
         {
           "id": "7f6e4a8973c34f84",

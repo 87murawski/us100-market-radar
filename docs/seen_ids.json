@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-30T14:55:53+00:00",
+  "updated_at": "2026-12-30T15:01:41+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -390,7 +390,9 @@
     "9c368ced8dc51468": "2026-12-30T14:01:46+00:00",
     "9015f357d0d4315b": "2026-12-30T14:16:05+00:00",
     "dc4a418432be0924": "2026-12-30T14:36:19+00:00",
-    "3fba13e6c764ff27": "2026-12-30T14:55:53+00:00"
+    "3fba13e6c764ff27": "2026-12-30T14:55:53+00:00",
+    "a2324a51631fd3c8": "2026-12-30T15:01:41+00:00",
+    "c01c5378ae09e56a": "2026-12-30T15:01:41+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -762,7 +764,9 @@
     "Trump Shares Misleading ‘Cuba Rally’ Markets Chart Following Havana Strikes": "Trump udostępnia wprowadzający w błąd wykres rynkowy „rajdu Kuby” po atakach w Hawanie",
     "US Inflation Stays Hot: Why the Federal Reserve May Keep Interest Rates Higher for Longer": "Inflacja w USA pozostaje gorąca: dlaczego Rezerwa Federalna może dłużej utrzymywać stopy procentowe na wyższym poziomie",
     "S&P and Nasdaq open higher as chip and cybersecurity stocks rally — follow live": "S&P i Nasdaq otwierają się wyżej w związku ze wzrostem cen akcji spółek z branży chipów i cyberbezpieczeństwa — śledź na żywo",
-    "S&P 500 and Nasdaq-100: Futures Rise on Opening as Traders Await Fed Minutes": "S&P 500 i Nasdaq-100: Kontrakty terminowe rosną po otwarciu, gdy inwestorzy czekają na protokoły Fed"
+    "S&P 500 and Nasdaq-100: Futures Rise on Opening as Traders Await Fed Minutes": "S&P 500 i Nasdaq-100: Kontrakty terminowe rosną po otwarciu, gdy inwestorzy czekają na protokoły Fed",
+    "Canada stocks inch up ahead of Fed minutes; set for 12% annual rally": "Giełdy w Kanadzie lekko w górę przed protokołami Fed; ustawiony na 12% roczny wzrost",
+    "Wall Street opens little changed after two-day slide, with focus on Fed minutes": "Otwarcie Wall Street niewiele się zmieniło po dwudniowym spadku, ze szczególnym uwzględnieniem minut Fed"
   },
   "notified_events": [
     {
