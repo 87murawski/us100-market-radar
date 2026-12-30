@@ -1,12 +1,27 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T14:05:54+01:00",
-  "updated_label": "Historia zaktualizowana: 30.12.2026 14:05 (czas PL)",
+  "updated_at": "2026-12-30T14:16:17+01:00",
+  "updated_label": "Historia zaktualizowana: 30.12.2026 14:16 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2026-12-30T13:01:39+00:00",
   "last_headline_attempt_at": "2026-12-30T13:01:39+00:00",
   "last_history_translation_at": null,
   "items": [
+    {
+      "id": "ac60f3349c23f5e5",
+      "title_pl": "Silniejszy dolar utrzymuje się w pobliżu najwyższego poziomu od 22 miesięcy przed protokołami Fed, podczas gdy jen pozostaje mocny",
+      "title_original": "Stronger dollar hovers near 22-month high ahead of Fed minutes while yen firms",
+      "summary_pl": "Informacja makroekonomiczna (Investing.com Economy), która może wpłynąć na nastroje na Nasdaq 100.",
+      "category": "MAKRO",
+      "impact": 3,
+      "direction": "NEUTRALNY",
+      "sentiment_pl": "NEUTRALNA",
+      "published_at": "2026-12-30T14:06+01:00",
+      "datetime_pl": "30.12.2026 14:06",
+      "source": "Investing.com Economy",
+      "url": "https://www.investing.com/news/economy-news/dollar-perched-near-22month-high-ahead-of-fed-minutes-5107008",
+      "ai": "fallback"
+    },
     {
       "id": "9d9f5e8035e5fb05",
       "title_pl": "Protokoły z posiedzeń Rezerwy Federalnej zostaną opublikowane dziś wieczorem, ponieważ rentowność 10-letnich amerykańskich obligacji skarbowych zbliża się do progu 5,1%, a prawdopodobieństwo podwyżki",
@@ -2379,8 +2394,23 @@
       "date_pl": "środa, 30.12.2026",
       "headline_pl": "Akcje Lam Research spadają po decyzji ws. chipów z Chin; Micron traci 4,5% w obliczu spadków spółek pamięci",
       "headline_source": "fallback",
-      "items_sig": "05a179c51970",
+      "items_sig": "8744c7fb3410",
       "items": [
+        {
+          "id": "ac60f3349c23f5e5",
+          "title_pl": "Silniejszy dolar utrzymuje się w pobliżu najwyższego poziomu od 22 miesięcy przed protokołami Fed, podczas gdy jen pozostaje mocny",
+          "title_original": "Stronger dollar hovers near 22-month high ahead of Fed minutes while yen firms",
+          "summary_pl": "Informacja makroekonomiczna (Investing.com Economy), która może wpłynąć na nastroje na Nasdaq 100.",
+          "category": "MAKRO",
+          "impact": 3,
+          "direction": "NEUTRALNY",
+          "sentiment_pl": "NEUTRALNA",
+          "published_at": "2026-12-30T14:06+01:00",
+          "datetime_pl": "30.12.2026 14:06",
+          "source": "Investing.com Economy",
+          "url": "https://www.investing.com/news/economy-news/dollar-perched-near-22month-high-ahead-of-fed-minutes-5107008",
+          "ai": "fallback"
+        },
         {
           "id": "9d9f5e8035e5fb05",
           "title_pl": "Protokoły z posiedzeń Rezerwy Federalnej zostaną opublikowane dziś wieczorem, ponieważ rentowność 10-letnich amerykańskich obligacji skarbowych zbliża się do progu 5,1%, a prawdopodobieństwo podwyżki",
