@@ -1,21 +1,21 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T21:51:08+01:00",
-  "updated_time_pl": "21:51",
-  "updated_label": "Aktualizacja: 21:51 (czas PL)",
+  "updated_at": "2026-12-30T21:55:58+01:00",
+  "updated_time_pl": "21:55",
+  "updated_label": "Aktualizacja: 21:56 (czas PL)",
   "market": {
     "symbol": "^NDX",
     "label": "US100 (^NDX · na żywo · nie XTB)",
-    "price": 27538.76,
-    "price_pl": "27 538,8",
+    "price": 27563.85,
+    "price_pl": "27 563,8",
     "prev_close": 27755.77,
-    "change_pct": -0.782,
-    "change_pl": "-0,78% · vs zamknięcie ^NDX",
+    "change_pct": -0.691,
+    "change_pl": "-0,69% · vs zamknięcie ^NDX",
     "market_open": true,
     "data_stale": false,
     "status": "NA ŻYWO",
-    "last_trade_pl": "30.12.2026 21:51",
-    "last_trade_ts": 1798663866,
+    "last_trade_pl": "30.12.2026 21:55",
+    "last_trade_ts": 1798664158,
     "day_high": 27887.639,
     "day_low": 27374.352,
     "data_ok": true,
@@ -25,30 +25,30 @@
     "delay_minutes": 0
   },
   "trend": {
-    "status": "SPADKOWY",
-    "basis": "Trend na żywo: ^NDX 21:51",
-    "detail": "EMA20 < EMA50 · RSI 46",
-    "ema5": 27517.68,
-    "ema20": 27540.85,
-    "ema50": 27640.76,
-    "rsi14": 45.9,
-    "atr14": 50.63,
-    "ema_gap_atr": -1.974,
-    "ema20_slope_1h": -5.18,
-    "close_15m": 27538.76,
-    "strength": 0,
-    "confirmed": true,
+    "status": "BRAK PRZEWAGI",
+    "basis": "Trend na żywo: ^NDX 21:55",
+    "detail": "EMA20 < EMA50 · RSI 49",
+    "ema5": 27532.89,
+    "ema20": 27545.9,
+    "ema50": 27642.91,
+    "rsi14": 48.9,
+    "atr14": 52.3,
+    "ema_gap_atr": -1.855,
+    "ema20_slope_1h": -0.13,
+    "close_15m": 27563.85,
+    "strength": 50,
+    "confirmed": false,
     "edge_strong": false,
     "interval": "15m",
     "source": "^NDX",
-    "source_time_pl": "21:51",
-    "source_change_pct": -0.782,
+    "source_time_pl": "21:55",
+    "source_change_pct": -0.691,
     "move_now": {
       "status": "WZROSTOWY",
       "label": "teraz",
       "basis": "1m · ostatnie 25 min · QQQ",
-      "bar_ts": 1798663859,
-      "range_high": 670.49,
+      "bar_ts": 1798664158,
+      "range_high": 670.5,
       "range_low": 668.48,
       "source": "QQQ"
     }
@@ -487,15 +487,15 @@
     }
   ],
   "analysis": {
-    "text_pl": "(21:51) W ostatnich 60 minutach od 20:51 cena wzrosła o 86 pkt (+0,31%), osiągając 27 538,8 (^NDX na żywo, nie XTB). Szczyt dnia zanotowano o 15:48 na poziomie 27 887,6, a dołek dnia o 20:42 na poziomie 27 374,3. Najbliższe wsparcie to 27 374,3, a opór to 27 583,6; tendencja 15m jest spadkowa, brak wyraźnej przewagi. O godzinie 19:32 podano wiadomość: „Hakerzy bezskutecznie próbowali przejąć Anthropic w tym samym czasie co Google”; dalej obserwuj poziom 27 583,6.",
+    "text_pl": "(21:55) W ostatnich 60 minutach od 20:55 cena wzrosła o 110 pkt (+0,40%), osiągając 27 563,8 (^NDX na żywo, nie XTB). Szczyt dnia zanotowano o 15:48 na poziomie 27 887,6, a dołek dnia o 20:42 na poziomie 27 374,3. Najbliższe wsparcie to 27 545,9, a opór to 27 583,6; tendencja 15m to brak przewagi. O godzinie 19:32 podano wiadomość: „Hakerzy bezskutecznie próbowali przejąć Anthropic w tym samym czasie co Google”; dalej obserwuj poziom 27 583,6.",
     "source": "gemini",
-    "generated_at_pl": "21:51",
-    "generated_at": "2026-12-30T20:51:08+00:00",
+    "generated_at_pl": "21:55",
+    "generated_at": "2026-12-30T20:55:58+00:00",
     "concrete": true,
     "analysis_version": 8,
     "facts_sig": {
-      "price": 27538.76,
-      "trend": "SPADKOWY",
+      "price": 27563.85,
+      "trend": "BRAK PRZEWAGI",
       "move_now": "WZROSTOWY",
       "price_symbol": "^NDX",
       "headline_ids": [
@@ -506,22 +506,23 @@
         ""
       ]
     },
-    "refresh_reason": "cykliczna analiza AI w sesji USA",
+    "refresh_reason": "zmiana tendencji",
     "verified_levels": [
-      27538.76,
+      27563.85,
       27755.77,
       27887.64,
       27374.35,
-      27540.8,
-      27640.8,
+      27545.9,
+      27642.9,
       27583.6,
       27640.3,
+      27545.9,
       27374.3
     ]
   },
   "meta": {
     "ai": "gemini",
-    "ai_note": "gemini-3.5-flash-lite",
+    "ai_note": "bez nowych zapytań do Gemini (oszczędzanie limitu)",
     "news_count": 20,
     "feeds": [
       "FinancialJuice: 100",
@@ -538,9 +539,9 @@
       "Yahoo Finance AAPL: 20",
       "Yahoo Finance MSFT: 20",
       "Google News Nasdaq: 100",
-      "Google News Fed: 100",
+      "Google News Fed: BLAD HTTPError",
       "Google News Big Tech: 100",
-      "Google News Geopolitics: 52",
+      "Google News Geopolitics: 50",
       "Federal Reserve: 20"
     ],
     "push_sent": [],
@@ -549,7 +550,7 @@
       "last_attempt_at": "2026-12-30T20:51:08+00:00",
       "last_ok": true,
       "last_success_at": "2026-12-30T20:51:08+00:00",
-      "analysis_ai_attempt_at": "2026-12-30T20:51:08+00:00",
+      "analysis_ai_attempt_at": "2026-12-30T20:55:58+00:00",
       "limited_models": {},
       "rate_limited": false,
       "submitted_news": [
@@ -709,23 +710,22 @@
     "push_retry": {}
   },
   "health": {
-    "status": "ok",
-    "checked_at": "2026-12-30T21:51:23+01:00",
-    "message_pl": "Automatyczna kontrola danych: wszystko w porządku.",
-    "issues": [],
+    "status": "warning",
+    "checked_at": "2026-12-30T21:56:02+01:00",
+    "message_pl": "Radar działa z ograniczeniami: Niedostępne źródła wiadomości: 1 z 18.",
+    "issues": [
+      {
+        "code": "feeds_partial",
+        "severity": "warning",
+        "message": "Niedostępne źródła wiadomości: 1 z 18."
+      }
+    ],
     "auto_fixes": [],
     "price_checks": [
       {
         "source": "QQQ",
         "type": "zmiana dzienna",
-        "difference_pp": 0.002,
-        "ok": true
-      },
-      {
-        "source": "CNBC",
-        "type": "ta sama cena",
-        "price": 27545.822,
-        "difference_pct": 0.026,
+        "difference_pp": 0.014,
         "ok": true
       }
     ],

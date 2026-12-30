@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T21:51:08+01:00",
-  "updated_label": "Historia zaktualizowana: 30.12.2026 21:51 (czas PL)",
+  "updated_at": "2026-12-30T21:55:58+01:00",
+  "updated_label": "Historia zaktualizowana: 30.12.2026 21:55 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-30T19:58:39+00:00",
-  "last_headline_attempt_at": "2026-12-30T19:58:39+00:00",
+  "last_headline_ai_at": "2026-12-30T20:55:58+00:00",
+  "last_headline_attempt_at": "2026-12-30T20:55:58+00:00",
   "last_history_translation_at": "2026-12-30T18:05:55+00:00",
   "items": [
     {
@@ -3917,8 +3917,8 @@
     {
       "date": "2026-12-30",
       "date_pl": "środa, 30.12.2026",
-      "headline_pl": "Protokoły Fed: restrykcyjna polityka może osłabić rynek pracy; Wall Street szuka wskazówek co do kolejnej podwyżki stóp",
-      "headline_source": "fallback",
+      "headline_pl": "Protokoły Fed wskazują na obawy o inflację i możliwość kolejnych podwyżek stóp, a Wall Street notuje spadki",
+      "headline_source": "gemini",
       "items_sig": "c43750d92d72",
       "items": [
         {
