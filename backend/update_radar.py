@@ -1403,31 +1403,143 @@ _TRANSLATE_CACHE: dict = {}
 _TRANSLATE_STATE = {"google_fails": 0, "mm_fails": 0}
 
 
+def title_needs_translation(n: dict) -> bool:
+    """True, jeśli wyświetlany tytuł nie jest polskim tłumaczeniem."""
+    cur = str(n.get("title_pl") or "").strip()
+    orig = str(n.get("title_original") or "").strip()
+    if not cur:
+        return True
+    words = set(re.findall(r"[a-z]+(?:'[a-z]+)?", cur.lower().replace("’", "'")))
+    strong_en = {
+        "the", "and", "after", "before", "with", "without", "from", "says", "said", "stocks",
+        "shares", "will", "have", "are", "is", "its", "that", "this", "into", "about",
+        "could", "would", "their", "were", "was", "not", "but", "investors", "losses",
+        "led", "falls", "rises", "drops", "surges", "amid", "of", "for", "by", "as",
+        "why", "how", "what", "new", "announces", "launches", "reaches", "hits",
+        "market", "markets", "higher", "lower", "over", "ahead", "following",
+    }
+    en = len(words & strong_en)
+    pl_words = set(re.findall(r"[a-ząćęłńóśźż]+", cur.lower())) & _PL_WORDS
+    if en >= 2 and en > len(pl_words):
+        return True
+    if is_polish_text(cur):
+        return False
+    if orig and norm_title(cur) == norm_title(orig):
+        return True
+    if en:
+        return True
+    # Poprawne polskie zdanie może nie zawierać znaków diakrytycznych.
+    if n.get("ai") in ("gemini", "macro") or n.get("translated_by") in ("mt", "gemini", "manual"):
+        return False
+    return True
+
+
+def _valid_translation(source: str, out: str | None) -> bool:
+    if not out or not out.strip():
+        return False
+    if norm_title(out) == norm_title(source):
+        return is_polish_text(source) and not title_needs_translation({"title_pl": source})
+    return not title_needs_translation({
+        "title_pl": out.strip(), "title_original": source, "translated_by": "mt"})
+
+
 def translate_to_polish(text: str) -> str:
-    """Tłumaczy nagłówek na polski darmowym endpointem bez klucza. Przy błędzie zwraca oryginał."""
+    """Google Translate, następnie MyMemory. Przy błędzie zwraca oryginał; taki tytuł nie jest publikowany."""
     text = (text or "").strip()
-    if not text or _looks_polish(text):
+    if not text:
         return text
-    if text in _TRANSLATE_CACHE:
-        return fix_military_strike_pl(text, _TRANSLATE_CACHE[text])
+    if is_polish_text(text) and not title_needs_translation({"title_pl": text}):
+        return text
+    cached = _TRANSLATE_CACHE.get(text)
+    if cached and _valid_translation(text, cached):
+        return fix_military_strike_pl(text, cached)
+    _TRANSLATE_CACHE.pop(text, None)
+
+    def fetch(fn):
+        try:
+            out = fn(text)
+        except Exception:
+            return None
+        return out if _valid_translation(text, out) else None
+
     out = None
     # Google bywa chwilowo niedostępny dla pojedynczych zapytań, więc wyłączamy go dopiero po 3 porażkach z rzędu.
     if _TRANSLATE_STATE["google_fails"] < 3:
-        out = _translate_google(text)
+        out = fetch(_translate_google)
         _TRANSLATE_STATE["google_fails"] = 0 if out else _TRANSLATE_STATE["google_fails"] + 1
     if out is None and _TRANSLATE_STATE["mm_fails"] < 3:
-        out = _translate_mymemory(text)
+        out = fetch(_translate_mymemory)
         if out:
             _TRANSLATE_STATE["mm_fails"] = 0
         else:
             time.sleep(1.0)
-            out = _translate_mymemory(text)
+            out = fetch(_translate_mymemory)
             _TRANSLATE_STATE["mm_fails"] = 0 if out else _TRANSLATE_STATE["mm_fails"] + 1
     if out:
         out = fix_military_strike_pl(text, out.replace(" ,", ",").strip())
         _TRANSLATE_CACHE[text] = out
         return out
     return text
+
+
+def ensure_published_polish(items: list, stored: list | None = None) -> list:
+    """Zwraca tylko wiadomości z polskim tytułem; nieprzetłumaczone wpisy pomija."""
+    saved = {}
+    for old in stored or []:
+        if isinstance(old, dict) and old.get("title_original") and not title_needs_translation(old):
+            saved[old["title_original"]] = old
+    out = []
+    retry_reset = False
+    for n in items or []:
+        if not title_needs_translation(n):
+            out.append(n)
+            continue
+        src = str(n.get("title_original") or n.get("title_pl") or "").strip()
+        old = saved.get(src)
+        if old is not None:
+            n["title_pl"] = old["title_pl"]
+            n["translated_by"] = old.get("translated_by") or ("gemini" if old.get("ai") == "gemini" else "mt")
+            out.append(n)
+            continue
+        pl = translate_to_polish(src) if src else ""
+        if src and not _valid_translation(src, pl) and not retry_reset:
+            retry_reset = True
+            if _TRANSLATE_STATE["google_fails"] >= 3 or _TRANSLATE_STATE["mm_fails"] >= 3:
+                _TRANSLATE_STATE["google_fails"] = 0
+                _TRANSLATE_STATE["mm_fails"] = 0
+                pl = translate_to_polish(src)
+        if src and _valid_translation(src, pl):
+            n["title_pl"] = news_filter.fix_market_translation(src, fix_translation_artifacts(pl))[:200]
+            n["translated_by"] = "mt"
+        if title_needs_translation(n):
+            log("Pominięto wiadomość bez polskiego tłumaczenia:", src)
+            continue
+        out.append(n)
+    return out
+
+
+def sort_news_newest(items: list) -> list:
+    """Kolejność wyświetlania według czasu publikacji; wpisy bez daty na końcu."""
+    def key(n):
+        t = _push_dt(n.get("published_at")) or _push_dt(n.get("_published"))
+        return t.timestamp() if t is not None else float("-inf")
+    return sorted(items or [], key=key, reverse=True)
+
+
+def apply_political_direction(items: list) -> None:
+    for n in items or []:
+        if not isinstance(n, dict) or n.get("synthetic"):
+            continue
+        title = n.get("title_original") or n.get("title_pl") or ""
+        old = n.get("direction") or "NEUTRALNY"
+        new = news_filter.political_direction(title, old)
+        if new != old:
+            n["direction"] = new
+            n["sentiment_pl"] = sentiment_label(new)
+            n["summary_pl"] = "Niejednoznaczna wiadomość polityczna; nie wskazuje wyraźnego kierunku dla US100."
+        elif old == "NEUTRALNY" and n.get("id") in ("9c368ced8dc51468", "f09f32654bf2b6d5"):
+            n["sentiment_pl"] = "NEUTRALNA"
+            n["summary_pl"] = "Niejednoznaczna wiadomość polityczna; nie wskazuje wyraźnego kierunku dla US100."
 
 
 def rule_translate(title: str) -> str:
@@ -2635,7 +2747,7 @@ def cached_news_translation(it: dict, prev_news: dict, history_by_title: dict) -
         title = p.get("title_pl")
         if not isinstance(title, str) or not title.strip():
             continue
-        if p.get("ai") == "gemini" or p.get("translated_by") == "mt":
+        if p.get("ai") == "gemini" or p.get("translated_by") in ("mt", "gemini", "manual"):
             valid.append(p)
     if not valid:
         return None
@@ -2948,7 +3060,7 @@ def main() -> int:
     stored_history = load_json(HISTORY_PATH, {})
     if isinstance(stored_history, dict) and isinstance(stored_history.get("items"), list):
         for rec in stored_history["items"]:
-            if isinstance(rec, dict) and rec.get("ai") == "gemini" and rec.get("title_original") and rec.get("title_pl"):
+            if isinstance(rec, dict) and rec.get("title_original") and rec.get("title_pl") and not title_needs_translation(rec):
                 translation_history[rec["title_original"]] = rec
 
     # Ceny i wiadomości nadal odświeżają się co 5 minut; Gemini tylko dla nowych nagłówków.
@@ -3179,6 +3291,8 @@ def main() -> int:
             translated += 1
     if translated:
         log(f"Tłumaczenie zapasowe: {translated} nagłówków po polsku")
+    news_out = ensure_published_polish(news_out, list(translation_history.values()))
+    apply_political_direction(news_out)
     fixed_strike = fix_news_strike_translations(news_out)
     for n in news_out:
         orig = n.get("title_original") or ""
@@ -3372,6 +3486,8 @@ def main() -> int:
     except Exception as e:  # noqa
         log("Alert nagłego ruchu błąd:", repr(e))
     news_out = limit_news(news_out, now)
+    news_out = ensure_published_polish(news_out, list(translation_history.values()))
+    news_out = sort_news_newest(news_out)
 
     # --- push ntfy ---
     topic = (os.environ.get("NTFY_TOPIC") or "").strip()
@@ -3407,6 +3523,7 @@ def main() -> int:
                 return True
         return False
 
+    apply_political_direction(news_out)
     for n in news_out:
         n["direction"] = clean_dir(n.get("direction"))
         n["direction"] = news_filter.correct_market_direction(n.get("title_original") or n.get("title_pl") or "", n["direction"])
@@ -3541,12 +3658,15 @@ def main() -> int:
             "ai_state": ai_state,
         },
     }
+    apply_political_direction(news_out)
     for n in news_out:
         n["direction"] = clean_dir(n.get("direction"))
         n["direction"] = news_filter.correct_market_direction(n.get("title_original") or n.get("title_pl") or "", n["direction"])
         n["sentiment_pl"] = sentiment_label(n["direction"])
     apply_news_quality(news_out, now, quality_market, quality_evidence)
     radar["meta"]["push_blocked"] = blocked_pushes
+    news_out = sort_news_newest([n for n in news_out if not title_needs_translation(n)])
+    radar["meta"]["news_count"] = len(news_out)
     radar["news"] = [{k: v for k, v in n.items() if not k.startswith("_")} for n in news_out]
     save_json(RADAR_PATH, radar)
     try:
@@ -4073,6 +4193,7 @@ def update_history(radar: dict, prev_radar: dict, now: datetime) -> dict:
     for rec in items:
         rec["title_pl"] = fix_translation_artifacts(rec.get("title_pl") or "")
         rec["title_pl"] = news_filter.fix_market_translation(rec.get("title_original") or "", rec["title_pl"])
+        apply_political_direction([rec])
         rec["direction"] = news_filter.correct_market_direction(rec.get("title_original") or rec.get("title_pl") or "", clean_dir(rec.get("direction")))
         rec["sentiment_pl"] = sentiment_label(rec.get("direction"))
 
@@ -4087,6 +4208,7 @@ def update_history(radar: dict, prev_radar: dict, now: datetime) -> dict:
             older_items.append(rec)
     apply_news_quality(today_items, now, hist_state, ctx.get("evidence"), historical=True)
     apply_news_quality(older_items, now, None, ctx.get("evidence"), historical=True)
+    items = [rec for rec in items if not title_needs_translation(rec)]
 
     by_day: dict = {}
     for rec in items:

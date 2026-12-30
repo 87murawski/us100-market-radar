@@ -54,7 +54,7 @@ class NewsRulesTest(unittest.TestCase):
                   "Cuba's Diaz-Canel: Cuba willing to establish constructive dialogue with US",
                   "Trump: There could be more US strikes against Cuba - NBC News."]:
             self.assertTrue(nf.classify(t)["keep"], t)
-        self.assertEqual("WZROSTOWY", nf.classify("Cuba's Diaz-Canel: Cuba willing to establish constructive dialogue with US")["direction"])
+        self.assertEqual("NEUTRALNY", nf.classify("Cuba's Diaz-Canel: Cuba willing to establish constructive dialogue with US")["direction"])
         self.assertNotEqual(nf.story_key("Cuba severs diplomatic ties with US"), nf.story_key("US strikes Cuba"))
 
     def test_noise_dropped(self):

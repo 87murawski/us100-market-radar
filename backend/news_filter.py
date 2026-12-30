@@ -1168,3 +1168,90 @@ def market_colour(title: str) -> str:
     if down and re.fullmatch(r"mixed|little changed|flat", down.group(0)):
         return "NEUTRALNY"
     return "WZROSTOWY" if up else "SPADKOWY"
+
+
+# --- 30.12: niejednoznaczne wiadomości polityczne są neutralne ---
+_POL_ACTOR = re.compile(
+    r"\b(trump|putin|kremlin|white house|biden|vance|rubio|xi jinping|zelensky\w*|netanyahu|"
+    r"congress|senate|democrats?|republicans?|cuba\w*|iran\w*|russia\w*|ukraine\w*|israel\w*|"
+    r"foreign minist\w*|president|government|geopolitic\w*|diplomats?)\b|"
+    r"\b(trum\w* udostępnia|kreml\w*|puty\w*|rosj\w*|kub\w*)\b", re.I)
+_POL_CLEAR_MARKET = re.compile(
+    r"\b(?:stocks|shares|futures|nasdaq(?:[- ]100)?|s&p(?: 500)?|dow(?: jones)?|wall street|"
+    r"equities|markets|stock market|akcje|kontrakty|indeks\w*)\b"
+    r"(?:\s+[\w$.,%'-]+){0,4}?\s+"
+    r"(?:fall\w*|fell|drop\w*|slid\w*|slip\w*|plunge\w*|tumbl\w*|declin\w*|sink\w*|sank|"
+    r"rise[sn]?|rose|rising|jump\w*|gain\w*|rall(?:y|ies|ied)|surge\w*|soar\w*|rebound\w*|"
+    r"higher|lower|climb\w*|sell-?off|under pressure|crash\w*)\b", re.I)
+_POL_COMMENT = re.compile(
+    r"\b(?:charts?|graphs?|photos?|pictures?|videos?|memes?|misleading|"
+    r"(?:posts?|posted|tweets?|tweeted|reposts?|shares|shared)\b.{0,45}\b(?:chart|post|photo|video|image|message)|"
+    r"elections?|electoral|polls?|campaign|critic\w*|accus\w*|blam\w*|claims?|suggests?|"
+    r"brushes off|downplay\w*|dismiss\w*|mocks?|jokes?|"
+    r"dialogue|talks?|spoke|spoken|speak\w*|discuss\w*|conversation|"
+    r"wants? peace|would like|hopes?|willing|ready to|"
+    r"comprehensive settlement|way forward|"
+    r"raises? stakes|urges?|calls? on|condemns?|denounc\w*|"
+    r"udostępni\w*|wykres\w*|rozmawi\w*|dialog\w*|wybor\w*)\b", re.I)
+_POL_CONCRETE = re.compile(
+    r"(?:\b(?:launch\w*|conduct\w*|carri\w* out|begins?|started?|starts?|order\w*|struck|hits?|bombed|"
+    r"invad\w*| invaded|declared|declares?)\b.{0,35}\b(?:strikes?|attacks?|airstrikes?|war|invasion|military)\b|"
+    r"\b(?:invades?|invaded|invasion)\b|"
+    r"\bsever\w* (?:diplomatic )?ties\b|\bcuts? diplomatic ties\b|"
+    r"\b(?:sign\w*|agreed?|reached|finaliz\w*)\b.{0,35}\b(?:cease-?fire|truce|peace|deal|agreement|treaty)\b|"
+    r"\b(?:cease-?fire|truce|peace deal|trade deal)\b.{0,20}\b(?:signed|agreed|reached|takes effect)\b|"
+    r"\b(?:impos\w*|announc\w*|introduc\w*|lift\w*|remov\w*|paus\w*|suspend\w*|delay\w*)\b.{0,35}"
+    r"\b(?:tariffs?|sanctions?|export (?:curbs?|controls?|restrictions?)|blockade)\b|"
+    r"\b(?:closes?|closed|blocks?|blocked|reopens?)\b.{0,25}\b(?:strait|hormuz)\b)", re.I)
+_POL_NEGATED = re.compile(
+    r"\b(?:not|no|never|without|rejects?|rejected|denies|denied|refuses?|refused)\b"
+    r".{0,35}\b(?:cease-?fire|truce|peace|deal|agreement)\b|"
+    r"\b(?:cease-?fire|peace talks?|truce)\b.{0,25}\b(?:collaps\w*|fail\w*|stall\w*)\b", re.I)
+
+
+def political_direction(title: str, direction: str, topic: str = "") -> str:
+    t = (title or "").lower().replace("’", "'").replace("‘", "'")
+    if not t or direction not in ("WZROSTOWY", "SPADKOWY"):
+        return direction
+    political = bool(_POL_ACTOR.search(t)) or topic in ("geopolityka", "deeskalacja", "zapowiedź/konferencja")
+    if not political:
+        return direction
+    # "Trump shares a chart" - czasownik, a nie akcje.
+    cleaned = re.sub(r"\b(trump|putin|kremlin|white house|biden|vance|rubio|xi)\s+(shares|shared)\b", r"\1 posts", t)
+    # Usuń nazwę wykresu lub cytowany slogan, jeśli nagłówek opisuje samą publikację.
+    if re.search(r"\b(chart|graph|photo|picture|video|meme)s?\b", cleaned):
+        cleaned = re.sub(r"(?:'[^']{1,60}'|\"[^\"]{1,60}\"|“[^”]{1,60}”)", " ", cleaned)
+    market = bool(_POL_CLEAR_MARKET.search(cleaned)) or bool(re.search(
+        r"\b(?:jumps?|jumped|surges?|surged|soars?|soared|rises?|rose|gains?|gained|falls?|fell|"
+        r"drops?|dropped|plunges?|plunged|slides?|slid|rallies|rallied)\s+(?:by\s+)?(?:more than\s+|nearly\s+)?"
+        r"[+-]?\d+(?:[.,]\d+)?\s*%", cleaned))
+    if market:
+        return direction
+    if _POL_NEGATED.search(cleaned):
+        # Odrzucenie porozumienia nie jest sygnałem wzrostowym.
+        if direction == "WZROSTOWY":
+            return "NEUTRALNY"
+    if _POL_CONCRETE.search(cleaned):
+        return direction
+    if _POL_COMMENT.search(cleaned):
+        return "NEUTRALNY"
+    return direction
+
+
+_classify_before_political = classify
+
+
+def classify(title: str, desc: str = "") -> dict:
+    res = _classify_before_political(title, desc)
+    if res.get("direction") and not res.get("macro_actual"):
+        res = dict(res)
+        res["direction"] = political_direction(title, res["direction"], res.get("topic") or "")
+    return res
+
+
+_correct_before_political = correct_market_direction
+
+
+def correct_market_direction(title: str, direction: str) -> str:
+    corrected = _correct_before_political(title, direction)
+    return political_direction(title, corrected)

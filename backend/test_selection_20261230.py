@@ -223,7 +223,7 @@ class PipelineTests(unittest.TestCase):
             st.enter_context(mock.patch.object(ur, "fetch_news", side_effect=lambda: (copy.deepcopy(raw), ["FinancialJuice: 27"])))
             st.enter_context(mock.patch.object(ur, "fetch_market", side_effect=RuntimeError("offline test")))
             st.enter_context(mock.patch.object(ur, "http_get", side_effect=RuntimeError("offline test")))
-            st.enter_context(mock.patch.object(ur, "translate_to_polish", side_effect=lambda x: x))
+            st.enter_context(mock.patch.object(ur, "translate_to_polish", side_effect=lambda x: "Wiadomość rynkowa nr " + __import__("hashlib").sha1(x.encode()).hexdigest()[:12] + " dla inwestorów"))
             st.enter_context(mock.patch.object(ur, "send_ntfy", side_effect=AssertionError("push")))
             st.enter_context(mock.patch.object(cf, "build_calendar", return_value={"events": []}))
             import timed_alerts

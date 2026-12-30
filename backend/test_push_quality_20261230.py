@@ -198,7 +198,7 @@ class PushQualityTests(unittest.TestCase):
             st.enter_context(mock.patch.object(ur, "fetch_news", side_effect=lambda: (copy.deepcopy(raw), ["FinancialJuice: 1"])))
             st.enter_context(mock.patch.object(ur, "fetch_market", side_effect=RuntimeError("offline test")))
             st.enter_context(mock.patch.object(ur, "http_get", side_effect=RuntimeError("offline test")))
-            st.enter_context(mock.patch.object(ur, "translate_to_polish", side_effect=lambda x: x))
+            st.enter_context(mock.patch.object(ur, "translate_to_polish", side_effect=lambda x: (self.real_translate(x) if getattr(self, "real_translation", False) else ( "Wiadomość rynkowa nr " + __import__("hashlib").sha1(x.encode()).hexdigest()[:12] + " dla inwestorów"))))
             st.enter_context(mock.patch.object(cf, "build_calendar", return_value={"events": []}))
             st.enter_context(mock.patch.object(timed_alerts, "process", return_value=None))
             st.enter_context(mock.patch.object(ur, "_git_seed_news", return_value=[]))
