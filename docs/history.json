@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T17:26:13+01:00",
-  "updated_label": "Historia zaktualizowana: 30.12.2026 17:26 (czas PL)",
+  "updated_at": "2026-12-30T17:31:30+01:00",
+  "updated_label": "Historia zaktualizowana: 30.12.2026 17:31 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2026-12-30T16:02:15+00:00",
   "last_headline_attempt_at": "2026-12-30T16:02:15+00:00",
@@ -54,7 +54,7 @@
     },
     {
       "id": "bce49af3d4126a2e",
-      "title_pl": "Yardeni ostrzega, że darmowe modele sztucznej inteligencji od Nvidia mogą osłabić Anthropic po miesięcznym wzroście o 67%",
+      "title_pl": "Yardeni ostrzega, że darmowe modele sztucznej inteligencji Nvidii mogą osłabić pozycję Anthropic po 67-procentowym miesięcznym wzroście",
       "title_original": "Yardeni Warns Nvidia's Free AI Models Could Hobble Anthropic After 67% Monthly Surge",
       "summary_pl": "Istotna wiadomość rynkowa (Google News Big Tech / BigGo Finance) – warto obserwować reakcję US100.",
       "category": "RYNEK",
@@ -2606,7 +2606,7 @@
       "date_pl": "środa, 30.12.2026",
       "headline_pl": "Akcje Lam Research spadają po decyzji ws. chipów z Chin; Akcje Micron tracą 4,5% w obliczu przeceny spółek pamięci",
       "headline_source": "fallback",
-      "items_sig": "8b537068e104",
+      "items_sig": "3b036ded0512",
       "items": [
         {
           "id": "30be73650dd18f3b",
@@ -2655,7 +2655,7 @@
         },
         {
           "id": "bce49af3d4126a2e",
-          "title_pl": "Yardeni ostrzega, że darmowe modele sztucznej inteligencji od Nvidia mogą osłabić Anthropic po miesięcznym wzroście o 67%",
+          "title_pl": "Yardeni ostrzega, że darmowe modele sztucznej inteligencji Nvidii mogą osłabić pozycję Anthropic po 67-procentowym miesięcznym wzroście",
           "title_original": "Yardeni Warns Nvidia's Free AI Models Could Hobble Anthropic After 67% Monthly Surge",
           "summary_pl": "Istotna wiadomość rynkowa (Google News Big Tech / BigGo Finance) – warto obserwować reakcję US100.",
           "category": "RYNEK",

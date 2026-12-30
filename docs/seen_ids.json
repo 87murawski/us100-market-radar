@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-30T16:26:13+00:00",
+  "updated_at": "2026-12-30T16:31:30+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -777,7 +777,8 @@
     "Stock Market Today: S&P 500, Nasdaq Futures Rise After Two Days of Losses as Traders Await Fed Meeting Minutes": "Dzisiejsza giełda: Kontrakty terminowe S&P 500 i Nasdaq rosną po dwóch dniach strat w oczekiwaniu na protokół z posiedzenia Fed",
     "Cybersecurity Stocks Rise After Alphabet Discloses Google Gemini Breach": "Akcje cyberbezpieczeństwa rosną po tym, jak Alphabet ujawnił naruszenie Google Gemini",
     "Wall Street turns lower amid small moves as investors look ahead to Fed minutes": "Wall Street traci w wyniku niewielkich ruchów, gdy inwestorzy wyczekują protokołów Fed",
-    "EIA Crude Cushing Inventories Actual -0.039M (Forecast -, Previous 1.218M)": "Ropa naftowa EIA – zapasy w Cushingu, faktyczne -0,039 mln (prognoza -, poprzednio 1,218 mln)"
+    "EIA Crude Cushing Inventories Actual -0.039M (Forecast -, Previous 1.218M)": "Ropa naftowa EIA – zapasy w Cushingu, faktyczne -0,039 mln (prognoza -, poprzednio 1,218 mln)",
+    "Yardeni Warns Nvidia's Free AI Models Could Hobble Anthropic After 67% Monthly Surge": "Yardeni ostrzega, że darmowe modele sztucznej inteligencji Nvidii mogą osłabić pozycję Anthropic po 67-procentowym miesięcznym wzroście"
   },
   "notified_events": [
     {
