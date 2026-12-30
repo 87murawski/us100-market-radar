@@ -1,15 +1,15 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T01:11:26+01:00",
-  "updated_label": "Historia zaktualizowana: 30.12.2026 01:11 (czas PL)",
+  "updated_at": "2026-12-30T01:16:02+01:00",
+  "updated_label": "Historia zaktualizowana: 30.12.2026 01:16 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-30T00:11:26+00:00",
+  "last_headline_ai_at": "2026-12-30T00:16:02+00:00",
   "items": [
     {
       "id": "7c1b294e949da4d8",
-      "title_pl": "Kontrakty terminowe w USA stabilne po spadkach na Wall Street; w oczekiwaniu na protokół Fed",
+      "title_pl": "Kontrakty terminowe w USA bez wyraźnego kierunku przed publikacją protokołu Fed",
       "title_original": "U.S. stock futures muted after Wall St ends lower; Fed mins awaited",
-      "summary_pl": "Oczekiwanie na protokół z posiedzenia Fed utrzymuje inwestorów US100 w stanie czuwania.",
+      "summary_pl": "Inwestorzy wstrzymują się z dużymi pozycjami w oczekiwaniu na wskazówki dotyczące przyszłej polityki stóp.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -18,6 +18,21 @@
       "datetime_pl": "30.12.2026 01:05",
       "source": "Google News Nasdaq / Investing.com",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVmZObGh3R0p4SE1hczFrMkxSV01LUlp2NDl1STVxakFHVGppQ25VNk1Ec19EVjNkTU15Z1puMnlSVzlmM3I1ZzV4WGx1VDNfUlBwS1FiU3R3UTh4OG5DNDc1cjF4VldrN1Bqd1ZsYzFQTXh2U255dnlWWTZBd29GY0hERThhRUJDcXJ0SUJUSjRlRk9RU0l3WWFMTWZQa2M0X01aWjZxNUVjajNSZXFNenlDdWpMZEREc3NhME93?oc=5",
+      "ai": "gemini"
+    },
+    {
+      "id": "ff8c34eba2e882a3",
+      "title_pl": "Trump ostro krytykuje Rezerwę Federalną, nazywając ją największym wrogiem USA",
+      "title_original": "Furious Trump blasts Federal Reserve as 'most dangerous enemy' of the US",
+      "summary_pl": "Ataki na niezależność banku centralnego wywołują niepewność co do stabilności polityki monetarnej.",
+      "category": "MAKRO",
+      "impact": 3,
+      "direction": "NEUTRALNY",
+      "sentiment_pl": "NEUTRALNA",
+      "published_at": "2026-12-30T00:14+01:00",
+      "datetime_pl": "30.12.2026 00:14",
+      "source": "Google News Fed / NewsBreak: Local News & Alerts",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPRVNLRTRpaGZFXzRtdzQyS2swc3o2b0c5WmFrNDVCUlpTOTdFODRONVhkTE5pay1FbW5oRE53emlYcEFXdEFfRnFZcGFJYUJqVzJWQTJJcmRhNEhEdWJMbF9jMHRqWU5QMmw3LXFrWlIzRXFzN0doSGpmdFVpQl8xUHZmM2tsSEpaSE1mSkRIbDRKYWdnX2MxSEdBRzNnVUhqRnBmdmwzbzkxWl9RR2hhcXh5Ukc0S1ZqaEJpTHFNUlhwLTJJNFlmOU9kTjg?oc=5",
       "ai": "gemini"
     },
     {
@@ -127,9 +142,9 @@
     },
     {
       "id": "03cd988b619346a1",
-      "title_pl": "S&P 500 i Nasdaq kończą sesję niżej przez obawy o sztuczną inteligencję i rosnące rentowności",
+      "title_pl": "Nasdaq i S&P 500 kończą sesję spadkami z powodu obaw o AI i rosnących rentowności",
       "title_original": "S&P 500, Nasdaq end lower as AI worries, rising yields stir caution",
-      "summary_pl": "Obawy wokół sektora AI oraz wzrost rentowności obligacji obniżają wyceny indeksu technologicznego.",
+      "summary_pl": "Wzrost rentowności obligacji i niepewność wokół sztucznej inteligencji wywierają presję na wyceny spółek z indeksu.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -217,9 +232,9 @@
     },
     {
       "id": "5f7bee0a0b6a2211",
-      "title_pl": "Google i AMD zyskują przewagę nad Nvidią w obliczu nacisków Waszyngtonu",
+      "title_pl": "Google i AMD zyskują kosztem Nvidias w obliczu presji politycznej na Jensena Huanga",
       "title_original": "Google, AMD Reportedly Gain Ground On Nvidia As Huang Faces Washington Fallout",
-      "summary_pl": "Polityczna presja na Nvidię skłania gigantów technologicznych do poszukiwania alternatywnych dostawców procesorów AI.",
+      "summary_pl": "Wzrost konkurencji w sektorze AI i kłopoty polityczne lidera rynku mogą przetasować udziały w branży.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -503,9 +518,9 @@
     },
     {
       "id": "2ea286c4aae1ce81",
-      "title_pl": "Kontrakty terminowe spadają, gdy inwestorzy oceniają odnowione napięcia geopolityczne",
+      "title_pl": "Kontrakty na akcje spadają, gdyż inwestorów niepokoją odnowione napięcia geopolityczne",
       "title_original": "Stock Futures Fall as Investors Assess Renewed Geopolitical Tensions",
-      "summary_pl": "Niepewność geopolityczna skłania inwestorów do redukcji ryzyka przed otwarciem sesji.",
+      "summary_pl": "Ryzyko eskalacji konfliktów na świecie zmusza rynki do redukcji ryzyka w portfelach akcyjnych.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -1865,15 +1880,15 @@
     {
       "date": "2026-12-30",
       "date_pl": "środa, 30.12.2026",
-      "headline_pl": "Kontrakty w USA stabilne przed publikacją protokołu Fed po wcześniejszych spadkach",
+      "headline_pl": "Kontrakty w USA bez wyraźnego kierunku przed publikacją protokołu Fed",
       "headline_source": "gemini",
-      "items_sig": "b7fb1c169cf3",
+      "items_sig": "08635399242c",
       "items": [
         {
           "id": "7c1b294e949da4d8",
-          "title_pl": "Kontrakty terminowe w USA stabilne po spadkach na Wall Street; w oczekiwaniu na protokół Fed",
+          "title_pl": "Kontrakty terminowe w USA bez wyraźnego kierunku przed publikacją protokołu Fed",
           "title_original": "U.S. stock futures muted after Wall St ends lower; Fed mins awaited",
-          "summary_pl": "Oczekiwanie na protokół z posiedzenia Fed utrzymuje inwestorów US100 w stanie czuwania.",
+          "summary_pl": "Inwestorzy wstrzymują się z dużymi pozycjami w oczekiwaniu na wskazówki dotyczące przyszłej polityki stóp.",
           "category": "MAKRO",
           "impact": 3,
           "direction": "SPADKOWY",
@@ -1883,15 +1898,30 @@
           "source": "Google News Nasdaq / Investing.com",
           "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVmZObGh3R0p4SE1hczFrMkxSV01LUlp2NDl1STVxakFHVGppQ25VNk1Ec19EVjNkTU15Z1puMnlSVzlmM3I1ZzV4WGx1VDNfUlBwS1FiU3R3UTh4OG5DNDc1cjF4VldrN1Bqd1ZsYzFQTXh2U255dnlWWTZBd29GY0hERThhRUJDcXJ0SUJUSjRlRk9RU0l3WWFMTWZQa2M0X01aWjZxNUVjajNSZXFNenlDdWpMZEREc3NhME93?oc=5",
           "ai": "gemini"
+        },
+        {
+          "id": "ff8c34eba2e882a3",
+          "title_pl": "Trump ostro krytykuje Rezerwę Federalną, nazywając ją największym wrogiem USA",
+          "title_original": "Furious Trump blasts Federal Reserve as 'most dangerous enemy' of the US",
+          "summary_pl": "Ataki na niezależność banku centralnego wywołują niepewność co do stabilności polityki monetarnej.",
+          "category": "MAKRO",
+          "impact": 3,
+          "direction": "NEUTRALNY",
+          "sentiment_pl": "NEUTRALNA",
+          "published_at": "2026-12-30T00:14+01:00",
+          "datetime_pl": "30.12.2026 00:14",
+          "source": "Google News Fed / NewsBreak: Local News & Alerts",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPRVNLRTRpaGZFXzRtdzQyS2swc3o2b0c5WmFrNDVCUlpTOTdFODRONVhkTE5pay1FbW5oRE53emlYcEFXdEFfRnFZcGFJYUJqVzJWQTJJcmRhNEhEdWJMbF9jMHRqWU5QMmw3LXFrWlIzRXFzN0doSGpmdFVpQl8xUHZmM2tsSEpaSE1mSkRIbDRKYWdnX2MxSEdBRzNnVUhqRnBmdmwzbzkxWl9RR2hhcXh5Ukc0S1ZqaEJpTHFNUlhwLTJJNFlmOU9kTjg?oc=5",
+          "ai": "gemini"
         }
       ]
     },
     {
       "date": "2026-12-29",
       "date_pl": "wtorek, 29.12.2026",
-      "headline_pl": "Spadki na Wall Street przez obawy o sztuczną inteligencję i rosnące rentowności obligacji",
+      "headline_pl": "Nasdaq i S&P 500 spadają z powodu obaw o sztuczną inteligencję i restrykcji wobec chipów",
       "headline_source": "gemini",
-      "items_sig": "c4682eaf2cec",
+      "items_sig": "d789aca07172",
       "items": [
         {
           "id": "788c27a28f53d87f",
@@ -2000,9 +2030,9 @@
         },
         {
           "id": "03cd988b619346a1",
-          "title_pl": "S&P 500 i Nasdaq kończą sesję niżej przez obawy o sztuczną inteligencję i rosnące rentowności",
+          "title_pl": "Nasdaq i S&P 500 kończą sesję spadkami z powodu obaw o AI i rosnących rentowności",
           "title_original": "S&P 500, Nasdaq end lower as AI worries, rising yields stir caution",
-          "summary_pl": "Obawy wokół sektora AI oraz wzrost rentowności obligacji obniżają wyceny indeksu technologicznego.",
+          "summary_pl": "Wzrost rentowności obligacji i niepewność wokół sztucznej inteligencji wywierają presję na wyceny spółek z indeksu.",
           "category": "RYNEK",
           "impact": 3,
           "direction": "SPADKOWY",
@@ -2090,9 +2120,9 @@
         },
         {
           "id": "5f7bee0a0b6a2211",
-          "title_pl": "Google i AMD zyskują przewagę nad Nvidią w obliczu nacisków Waszyngtonu",
+          "title_pl": "Google i AMD zyskują kosztem Nvidias w obliczu presji politycznej na Jensena Huanga",
           "title_original": "Google, AMD Reportedly Gain Ground On Nvidia As Huang Faces Washington Fallout",
-          "summary_pl": "Polityczna presja na Nvidię skłania gigantów technologicznych do poszukiwania alternatywnych dostawców procesorów AI.",
+          "summary_pl": "Wzrost konkurencji w sektorze AI i kłopoty polityczne lidera rynku mogą przetasować udziały w branży.",
           "category": "RYNEK",
           "impact": 3,
           "direction": "NEUTRALNY",
@@ -2376,9 +2406,9 @@
         },
         {
           "id": "2ea286c4aae1ce81",
-          "title_pl": "Kontrakty terminowe spadają, gdy inwestorzy oceniają odnowione napięcia geopolityczne",
+          "title_pl": "Kontrakty na akcje spadają, gdyż inwestorów niepokoją odnowione napięcia geopolityczne",
           "title_original": "Stock Futures Fall as Investors Assess Renewed Geopolitical Tensions",
-          "summary_pl": "Niepewność geopolityczna skłania inwestorów do redukcji ryzyka przed otwarciem sesji.",
+          "summary_pl": "Ryzyko eskalacji konfliktów na świecie zmusza rynki do redukcji ryzyka w portfelach akcyjnych.",
           "category": "RYNEK",
           "impact": 3,
           "direction": "SPADKOWY",
