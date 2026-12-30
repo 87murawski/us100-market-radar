@@ -1,12 +1,27 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T15:01:46+01:00",
-  "updated_label": "Historia zaktualizowana: 30.12.2026 15:01 (czas PL)",
+  "updated_at": "2026-12-30T15:16:05+01:00",
+  "updated_label": "Historia zaktualizowana: 30.12.2026 15:16 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2026-12-30T14:01:46+00:00",
   "last_headline_attempt_at": "2026-12-30T14:01:46+00:00",
   "last_history_translation_at": null,
   "items": [
+    {
+      "id": "9015f357d0d4315b",
+      "title_pl": "Inflacja w USA pozostaje gorąca: dlaczego Rezerwa Federalna może dłużej utrzymywać stopy procentowe na wyższym poziomie",
+      "title_original": "US Inflation Stays Hot: Why the Federal Reserve May Keep Interest Rates Higher for Longer",
+      "summary_pl": "Informacja makroekonomiczna (Google News Fed / kalkine.ca), która może wpłynąć na nastroje na Nasdaq 100.",
+      "category": "MAKRO",
+      "impact": 3,
+      "direction": "WZROSTOWY",
+      "sentiment_pl": "KORZYSTNA",
+      "published_at": "2026-12-30T14:58+01:00",
+      "datetime_pl": "30.12.2026 14:58",
+      "source": "Google News Fed / kalkine.ca",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOYUVxTnc5VlFFeWk3NzBUTEV4V0tyY2F0cEl3SnFReTV2bUhvNGZOVk5yUTN3cjFoWEtacE9mSDFvZ1FEb3p2R2VrN29DTGU5Ukctck00cldRQUJTcllaVnF0RUFlMklLamhWNlRUZ1NjUnpyWm1ITWdSYkhraVJOekliQ3E1T3FfQ0diVEhlY1h5bkF1T2FvYUxDSHJJTTBiaU9nQzJtVi1ibFM5SEJxZl9wNlJSOFctRjgzMGl1c21oR1Y5?oc=5",
+      "ai": "fallback"
+    },
     {
       "id": "7f0271bba23201d7",
       "title_pl": "Kalendarz ekonomiczny: O godzinie 2 dowiemy się, co zostało powiedziane na posiedzeniu Fed w tym miesiącu",
@@ -2467,10 +2482,25 @@
     {
       "date": "2026-12-30",
       "date_pl": "środa, 30.12.2026",
-      "headline_pl": "Spadek akcji spółek technologicznych i chipów AI przed publikacją protokołu z posiedzenia Fed",
-      "headline_source": "gemini",
-      "items_sig": "4af63f6383dc",
+      "headline_pl": "Akcje Lam Research spadają po decyzji ws. chipów z Chin; Akcje Micron tracą 4,5% w obliczu przeceny spółek pamięci",
+      "headline_source": "fallback",
+      "items_sig": "38a4f16c3202",
       "items": [
+        {
+          "id": "9015f357d0d4315b",
+          "title_pl": "Inflacja w USA pozostaje gorąca: dlaczego Rezerwa Federalna może dłużej utrzymywać stopy procentowe na wyższym poziomie",
+          "title_original": "US Inflation Stays Hot: Why the Federal Reserve May Keep Interest Rates Higher for Longer",
+          "summary_pl": "Informacja makroekonomiczna (Google News Fed / kalkine.ca), która może wpłynąć na nastroje na Nasdaq 100.",
+          "category": "MAKRO",
+          "impact": 3,
+          "direction": "WZROSTOWY",
+          "sentiment_pl": "KORZYSTNA",
+          "published_at": "2026-12-30T14:58+01:00",
+          "datetime_pl": "30.12.2026 14:58",
+          "source": "Google News Fed / kalkine.ca",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOYUVxTnc5VlFFeWk3NzBUTEV4V0tyY2F0cEl3SnFReTV2bUhvNGZOVk5yUTN3cjFoWEtacE9mSDFvZ1FEb3p2R2VrN29DTGU5Ukctck00cldRQUJTcllaVnF0RUFlMklLamhWNlRUZ1NjUnpyWm1ITWdSYkhraVJOekliQ3E1T3FfQ0diVEhlY1h5bkF1T2FvYUxDSHJJTTBiaU9nQzJtVi1ibFM5SEJxZl9wNlJSOFctRjgzMGl1c21oR1Y5?oc=5",
+          "ai": "fallback"
+        },
         {
           "id": "7f0271bba23201d7",
           "title_pl": "Kalendarz ekonomiczny: O godzinie 2 dowiemy się, co zostało powiedziane na posiedzeniu Fed w tym miesiącu",
