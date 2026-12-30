@@ -1,22 +1,22 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T02:41:05+01:00",
-  "updated_time_pl": "02:41",
-  "updated_label": "Aktualizacja: 02:41 (czas PL)",
+  "updated_at": "2026-12-30T02:46:05+01:00",
+  "updated_time_pl": "02:46",
+  "updated_label": "Aktualizacja: 02:46 (czas PL)",
   "market": {
     "symbol": "NQ=F",
     "label": "US100 (NQ=F · opóźnienie ok. 10 min · nie XTB)",
-    "price": 28042.0,
-    "price_pl": "28 042,0",
+    "price": 28075.75,
+    "price_pl": "28 075,8",
     "prev_close": 28020.75,
-    "change_pct": 0.076,
-    "change_pl": "+0,08% · vs poprzednie rozliczenie NQ=F",
+    "change_pct": 0.196,
+    "change_pl": "+0,20% · vs poprzednie rozliczenie NQ=F",
     "market_open": true,
     "data_stale": false,
     "status": "OTWARTY",
-    "last_trade_pl": "30.12.2026 02:31",
-    "last_trade_ts": 1798594264,
-    "day_high": 28057.0,
+    "last_trade_pl": "30.12.2026 02:36",
+    "last_trade_ts": 1798594565,
+    "day_high": 28078.75,
     "day_low": 27973.5,
     "data_ok": true,
     "note": "Cena kontraktu futures NQ=F z Yahoo Finance jest opóźniona o ok. 10 min i może różnić się od XTB. Tendencja i strzałka 'teraz' są liczone z NQ=F. Zmiana vs poprzednie rozliczenie NQ=F: 28 020,75.",
@@ -25,26 +25,26 @@
     "delay_minutes": 10
   },
   "trend": {
-    "status": "KONSOLIDACJA",
+    "status": "WZROSTOWY",
     "basis": "Trend: NQ=F (opóźnienie ok. 10 min) · 15m",
-    "detail": "EMA20 < EMA50 · RSI 53",
-    "ema5": 28033.4,
-    "ema20": 28023.29,
-    "ema50": 28055.28,
-    "rsi14": 52.9,
-    "atr14": 34.6,
-    "ema_gap_atr": -0.925,
-    "ema20_slope_1h": 9.03,
-    "close_15m": 28042.0,
-    "strength": 30,
+    "detail": "Cena > EMA20 · RSI 59 (tło: EMA20 < EMA50)",
+    "ema5": 28044.65,
+    "ema20": 28026.51,
+    "ema50": 28056.61,
+    "rsi14": 59.0,
+    "atr14": 36.53,
+    "ema_gap_atr": -0.824,
+    "ema20_slope_1h": 12.25,
+    "close_15m": 28075.75,
+    "strength": 38,
     "interval": "15m",
     "source": "NQ=F",
     "move_now": {
-      "status": "KONSOLIDACJA",
+      "status": "WZROSTOWY",
       "label": "teraz",
       "basis": "1m · ostatnie 25 min",
-      "bar_ts": 1798594264,
-      "range_high": 28056.25,
+      "bar_ts": 1798594565,
+      "range_high": 28083.25,
       "range_low": 28014.0
     }
   },
@@ -71,13 +71,29 @@
       "title_original": "Watch Stocks Waver, Treasuries Rise as Investors Weigh US Attack on Cuba",
       "published_at": "2026-12-29T18:09+01:00",
       "time_pl": "29.12 18:09",
-      "title_pl": "Inwestorzy ważą skutki ataku USA na Kubę, akcje wahają się",
-      "summary_pl": "Brak zdecydowanego kierunku w obliczu ryzyka geopolitycznego.",
+      "title_pl": "Akcje wahają się, a obligacje rosną, gdy inwestorzy oceniają atak USA na Kubę",
+      "summary_pl": "Niepewność geopolityczna skłania inwestorów do poszukiwania bezpiecznych przystani.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "WZROSTOWY",
       "ai": "gemini",
       "sentiment_pl": "KORZYSTNA"
+    },
+    {
+      "id": "4da795d290eebdf4",
+      "source": "Yahoo Finance NVDA",
+      "url": "https://www.thestreet.com/investing/stocks/ionic-digital-ai-stock-with-nvidia-ties-pares-11-plunge?.tsrc=rss",
+      "title_original": "$2.6 billion AI stock with Nvidia ties rebounds from 11% plunge",
+      "published_at": "2026-12-30T00:07+01:00",
+      "time_pl": "00:07",
+      "title_pl": "Akcje AI o wartości 2,6 miliarda dolarów powiązane z Nvidią odbiły po spadku o 11%.",
+      "summary_pl": "Istotna wiadomość rynkowa (Yahoo Finance NVDA) – warto obserwować reakcję US100.",
+      "category": "RYNEK",
+      "impact": 3,
+      "direction": "NEUTRALNY",
+      "ai": "fallback",
+      "translated_by": "mt",
+      "sentiment_pl": "NEUTRALNA"
     },
     {
       "id": "10d01aee912c579a",
@@ -94,6 +110,22 @@
       "ai": "fallback",
       "translated_by": "mt",
       "sentiment_pl": "KORZYSTNA"
+    },
+    {
+      "id": "231334298e903c70",
+      "source": "Google News Fed / Foreign Policy Journal",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxObVNUcTdRVC02WklCWGRIdmhZZVJDNUx2ZUUzY2VFOE9uYmNDZ0Y3YlNvSUl0d081STRwb0RvNHByS1d3VDJwU1RYZ2xPaG9YUUlSS3ExeVNITlU0Uk9reHJ2cnk2ZmNQbG9RRTZRYm5IRXBJWjl1YjFVcGp0WTBlMFlDNWo2MzBKNXl5YXN2eHo0SFRsalo4QmIzNnZVWURwVTE4M2xFaXRpMDZ5LUJDN2F4enI3RXhWblYxNlI3bTJ6TXBUOVhiSElKLW1GbjlyQUludm9uQ2sybmNLMXpma2V3?oc=5",
+      "title_original": "Wall Street Stands Firmly Behind SoundHound AI (NASDAQ: SOUN) Despite AI Analyst Warning And 73% Plunge",
+      "published_at": "2026-12-29T22:50+01:00",
+      "time_pl": "29.12 22:50",
+      "title_pl": "Wall Street zdecydowanie stoi za sztuczną inteligencją SoundHound (NASDAQ: SOUN) pomimo ostrzeżenia analityka AI i spadku o 73%",
+      "summary_pl": "Istotna wiadomość rynkowa (Google News Fed / Foreign Policy Journal) – warto obserwować reakcję US100.",
+      "category": "RYNEK",
+      "impact": 3,
+      "direction": "SPADKOWY",
+      "ai": "fallback",
+      "translated_by": "mt",
+      "sentiment_pl": "NIEKORZYSTNA"
     },
     {
       "id": "a17937c201cbb228",
@@ -117,8 +149,8 @@
       "title_original": "U.S. stock futures muted after Wall St ends lower; Fed mins awaited",
       "published_at": "2026-12-30T01:05+01:00",
       "time_pl": "01:05",
-      "title_pl": "Kontrakty na akcje w USA bez wyraźnego kierunku po spadkach na Wall Street",
-      "summary_pl": "Inwestorzy wstrzymują się z decyzjami przed publikacją protokołów Fed.",
+      "title_pl": "Kontrakty terminowe w USA bez wyraźnego kierunku po spadkach, w oczekiwaniu na protokół Fed",
+      "summary_pl": "Inwestorzy wstrzymują się z decyzjami przed publikacją protokołu z posiedzenia Rezerwy Federalnej.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -202,22 +234,6 @@
       "sentiment_pl": "NIEKORZYSTNA"
     },
     {
-      "id": "4da795d290eebdf4",
-      "source": "Yahoo Finance NVDA",
-      "url": "https://www.thestreet.com/investing/stocks/ionic-digital-ai-stock-with-nvidia-ties-pares-11-plunge?.tsrc=rss",
-      "title_original": "$2.6 billion AI stock with Nvidia ties rebounds from 11% plunge",
-      "published_at": "2026-12-30T00:07+01:00",
-      "time_pl": "00:07",
-      "title_pl": "Akcje AI o wartości 2,6 miliarda dolarów powiązane z Nvidią odbiły po spadku o 11%.",
-      "summary_pl": "Istotna wiadomość rynkowa (Yahoo Finance NVDA) – warto obserwować reakcję US100.",
-      "category": "RYNEK",
-      "impact": 3,
-      "direction": "NEUTRALNY",
-      "ai": "fallback",
-      "translated_by": "mt",
-      "sentiment_pl": "NEUTRALNA"
-    },
-    {
       "id": "e8710d753502a103",
       "source": "Google News Nasdaq / Quantisnow",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbzRvRDE0LXZ0RnZFVkRMMDIyd2x5R21IejhRN0RqS2RHek9nam01dnlITV8zekVVU0hNazhGcGFqVUVjTHAtNEpWOVNPaU1CSjBzUGpMMnYxMUJ6TDlWOVRPVDNpSVBmNEoxaWIzT0lieGRaQTFnMHdXWW5vcjJwdDc5clpuSWF1UWk2bTd1SUhveVdvNzlJcEp3YlpzRDAxeHhFdGI2QVA?oc=5",
@@ -232,22 +248,6 @@
       "ai": "fallback",
       "translated_by": "mt",
       "sentiment_pl": "KORZYSTNA"
-    },
-    {
-      "id": "231334298e903c70",
-      "source": "Google News Fed / Foreign Policy Journal",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxObVNUcTdRVC02WklCWGRIdmhZZVJDNUx2ZUUzY2VFOE9uYmNDZ0Y3YlNvSUl0d081STRwb0RvNHByS1d3VDJwU1RYZ2xPaG9YUUlSS3ExeVNITlU0Uk9reHJ2cnk2ZmNQbG9RRTZRYm5IRXBJWjl1YjFVcGp0WTBlMFlDNWo2MzBKNXl5YXN2eHo0SFRsalo4QmIzNnZVWURwVTE4M2xFaXRpMDZ5LUJDN2F4enI3RXhWblYxNlI3bTJ6TXBUOVhiSElKLW1GbjlyQUludm9uQ2sybmNLMXpma2V3?oc=5",
-      "title_original": "Wall Street Stands Firmly Behind SoundHound AI (NASDAQ: SOUN) Despite AI Analyst Warning And 73% Plunge",
-      "published_at": "2026-12-29T22:50+01:00",
-      "time_pl": "29.12 22:50",
-      "title_pl": "Wall Street zdecydowanie stoi za sztuczną inteligencją SoundHound (NASDAQ: SOUN) pomimo ostrzeżenia analityka AI i spadku o 73%",
-      "summary_pl": "Istotna wiadomość rynkowa (Google News Fed / Foreign Policy Journal) – warto obserwować reakcję US100.",
-      "category": "RYNEK",
-      "impact": 3,
-      "direction": "SPADKOWY",
-      "ai": "fallback",
-      "translated_by": "mt",
-      "sentiment_pl": "NIEKORZYSTNA"
     },
     {
       "id": "5f7bee0a0b6a2211",
@@ -332,8 +332,8 @@
       "title_original": "S&P 500 falls on Google breach as bond yields rise",
       "published_at": "2026-12-29T16:39+01:00",
       "time_pl": "29.12 16:39",
-      "title_pl": "S&P 500 spada po incydencie z Google, a rentowności obligacji rosną",
-      "summary_pl": "Rosnące rentowności obligacji skarbowych negatywnie wpływają na wyceny technologicznych spółek wzrostowych.",
+      "title_pl": "S&P 500 spada po naruszeniu bezpieczeństwa Google i wzroście rentowności obligacji",
+      "summary_pl": "Rosnące rentowności obligacji oraz problemy technologiczne obciążają wyceny akcji.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -357,16 +357,16 @@
     }
   ],
   "analysis": {
-    "text_pl": "(02:36) Cena spadła o -32 pkt (-0,11%) od 01:45 do 28 020,5 (NQ=F (opóźnienie ok. 10 min), nie XTB), przy szczycie dnia 28 057,0 o 01:45 i dołku 27 973,5 o 01:15. Tendencja 15m to konsolidacja ze wsparciem na 27 987,5 oraz oporem na 28 038,8, a strzałka teraz również wskazuje brak wyraźnej przewagi stron. O godzinie 23:24 przekazano komunikat o obligacjach Bank Of Montreal, a dalej warto obserwować wybicie wspomnianych poziomów.",
+    "text_pl": "(02:46) Cena wzrosła o +54 pkt (+0,19%) od 01:30 do 28 075,8 (NQ=F (opóźnienie ok. 10 min), nie XTB), przy szczycie dnia 28 083,2 o 02:30 i dołku 27 973,5 o 01:15. Tendencja 15m to WZROSTOWY ze wsparciem na 28 064,5 oraz oporem na 28 083,2, dając przewagę kupującym, co potwierdza strzałka teraz. O godzinie 23:24 pojawił się komunikat o obligacjach Bank Of Montreal, a dalej warto obserwować wybicie oporu na 28 083,2.",
     "source": "gemini",
-    "generated_at_pl": "02:36",
-    "generated_at": "2026-12-30T01:36:08+00:00",
+    "generated_at_pl": "02:46",
+    "generated_at": "2026-12-30T01:46:05+00:00",
     "concrete": true,
     "analysis_version": 3,
     "facts_sig": {
-      "price": 28020.5,
-      "trend": "KONSOLIDACJA",
-      "move_now": "KONSOLIDACJA",
+      "price": 28075.75,
+      "trend": "WZROSTOWY",
+      "move_now": "WZROSTOWY",
       "price_symbol": "NQ=F",
       "headline_ids": [
         "10d01aee912c579a",
@@ -377,7 +377,7 @@
         "f8ea91e1410b7fd7"
       ]
     },
-    "refresh_reason": "nowa ważna wiadomość"
+    "refresh_reason": "zmiana tendencji"
   },
   "meta": {
     "ai": "gemini",
@@ -400,15 +400,15 @@
       "Google News Nasdaq: 100",
       "Google News Fed: 100",
       "Google News Big Tech: 100",
-      "Google News Geopolitics: 87",
+      "Google News Geopolitics: 90",
       "Federal Reserve: 20"
     ],
     "push_sent": [],
     "generator": "us100-market-radar backend",
     "ai_state": {
-      "last_attempt_at": "2026-12-30T01:41:05+00:00",
+      "last_attempt_at": "2026-12-30T01:46:05+00:00",
       "last_ok": true,
-      "last_success_at": "2026-12-30T01:41:05+00:00"
+      "last_success_at": "2026-12-30T01:46:05+00:00"
     }
   }
 }
