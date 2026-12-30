@@ -1,12 +1,27 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T13:25:56+01:00",
-  "updated_label": "Historia zaktualizowana: 30.12.2026 13:25 (czas PL)",
+  "updated_at": "2026-12-30T13:41:08+01:00",
+  "updated_label": "Historia zaktualizowana: 30.12.2026 13:41 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2026-12-30T12:05:53+00:00",
   "last_headline_attempt_at": "2026-12-30T12:05:53+00:00",
   "last_history_translation_at": null,
   "items": [
+    {
+      "id": "8d092fc63e286bad",
+      "title_pl": "Kontrakty terminowe na akcje rosną przed protokołami posiedzeń Fed",
+      "title_original": "Stock Futures Rise Ahead of Fed Meeting Minutes",
+      "summary_pl": "Informacja makroekonomiczna (Yahoo Finance NDX), która może wpłynąć na nastroje na Nasdaq 100.",
+      "category": "RYNEK",
+      "impact": 3,
+      "direction": "WZROSTOWY",
+      "sentiment_pl": "KORZYSTNA",
+      "published_at": "2026-12-30T13:34+01:00",
+      "datetime_pl": "30.12.2026 13:34",
+      "source": "Yahoo Finance NDX",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/stock-futures-rise-ahead-fed-123447240.html?.tsrc=rss",
+      "ai": "fallback"
+    },
     {
       "id": "db1fb2512cfe1568",
       "title_pl": "Kontrakty terminowe Nasdaq zyskują na wartości, gdy inwestorzy przygotowują się na minuty Fed po dwudniowym spadku Przez Investing.com",
@@ -2289,8 +2304,23 @@
       "date_pl": "środa, 30.12.2026",
       "headline_pl": "Eksport rosyjskiej ropy z portów zachodnich ma spadki; S&P 500 Death Cross znajduje się poniżej 7430 godzin przed protokołem Fed",
       "headline_source": "fallback",
-      "items_sig": "9aa69df0fd68",
+      "items_sig": "fcfe7a05731d",
       "items": [
+        {
+          "id": "8d092fc63e286bad",
+          "title_pl": "Kontrakty terminowe na akcje rosną przed protokołami posiedzeń Fed",
+          "title_original": "Stock Futures Rise Ahead of Fed Meeting Minutes",
+          "summary_pl": "Informacja makroekonomiczna (Yahoo Finance NDX), która może wpłynąć na nastroje na Nasdaq 100.",
+          "category": "RYNEK",
+          "impact": 3,
+          "direction": "WZROSTOWY",
+          "sentiment_pl": "KORZYSTNA",
+          "published_at": "2026-12-30T13:34+01:00",
+          "datetime_pl": "30.12.2026 13:34",
+          "source": "Yahoo Finance NDX",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/stock-futures-rise-ahead-fed-123447240.html?.tsrc=rss",
+          "ai": "fallback"
+        },
         {
           "id": "db1fb2512cfe1568",
           "title_pl": "Kontrakty terminowe Nasdaq zyskują na wartości, gdy inwestorzy przygotowują się na minuty Fed po dwudniowym spadku Przez Investing.com",
