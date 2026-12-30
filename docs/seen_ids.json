@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-30T06:16:01+00:00",
+  "updated_at": "2026-12-30T06:21:07+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -349,7 +349,8 @@
     "884796cf1443dc20": "2026-12-30T05:19:37+00:00",
     "b5446ae384108ea3": "2026-12-30T05:41:23+00:00",
     "8b689f649508503c": "2026-12-30T06:01:39+00:00",
-    "ba521e0d35febdb9": "2026-12-30T06:01:39+00:00"
+    "ba521e0d35febdb9": "2026-12-30T06:01:39+00:00",
+    "7febd355e9db07aa": "2026-12-30T06:21:07+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -671,7 +672,8 @@
     "US stocks retreat as bond yields rise ahead of Fed minutes": "Giełdy w USA spadają wraz ze wzrostem rentowności obligacji przed protokołami Fed",
     "China says U.S. chip curbs threaten Taiwan’s semiconductor supply chain": "Chiny twierdzą, że amerykańskie ograniczenia dotyczące chipów zagrażają tajwańskiemu łańcuchowi dostaw półprzewodników",
     "Finnish November GDP rises 0.4% year on year: Statistics Finland": "PKB Finlandii w listopadzie wzrasta o 0,4% rok do roku: Statistics Finland",
-    "U.S. stock futures tick higher ahead of Fed minutes": "Kontrakty terminowe na amerykańskie akcje notują wzrosty przed protokołami Fed"
+    "U.S. stock futures tick higher ahead of Fed minutes": "Kontrakty terminowe na amerykańskie akcje notują wzrosty przed protokołami Fed",
+    "BlackBerry Eyes Canada’s Stock Market Crown After 2026 Wall Street Rally — Retail Bets On Nvidia-Powered AI At CES": "BlackBerry ma na oku koronę kanadyjskiej giełdy po rajdzie Wall Street w 2026 r. – inwestorzy detaliczni stawiają na sztuczną inteligencję opartą na technologii Nvidii na targach CES"
   },
   "notified_events": [
     {

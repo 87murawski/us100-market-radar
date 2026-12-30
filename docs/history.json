@@ -1,10 +1,25 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T07:01:39+01:00",
-  "updated_label": "Historia zaktualizowana: 30.12.2026 07:01 (czas PL)",
+  "updated_at": "2026-12-30T07:21:07+01:00",
+  "updated_label": "Historia zaktualizowana: 30.12.2026 07:21 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2026-12-30T05:31:19+00:00",
   "items": [
+    {
+      "id": "7febd355e9db07aa",
+      "title_pl": "BlackBerry ma na oku koronę kanadyjskiej giełdy po rajdzie Wall Street w 2026 r. – inwestorzy detaliczni stawiają na sztuczną inteligencję opartą na technologii Nvidii na targach CES",
+      "title_original": "BlackBerry Eyes Canada’s Stock Market Crown After 2026 Wall Street Rally — Retail Bets On Nvidia-Powered AI At CES",
+      "summary_pl": "Wiadomość rynkowa (Yahoo Finance NVDA) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "category": "RYNEK",
+      "impact": 3,
+      "direction": "WZROSTOWY",
+      "sentiment_pl": "KORZYSTNA",
+      "published_at": "2026-12-30T07:06+01:00",
+      "datetime_pl": "30.12.2026 07:06",
+      "source": "Yahoo Finance NVDA",
+      "url": "https://stocktwits.com/news-articles/markets/equity/black-berry-eyes-canada--stock-market-crown-wall-street-rally-nvidia-ai-ces/cNdypEORafD?.tsrc=rss",
+      "ai": "fallback"
+    },
     {
       "id": "8b689f649508503c",
       "title_pl": "PKB Finlandii w listopadzie wzrasta o 0,4% rok do roku: Statistics Finland",
@@ -2032,8 +2047,23 @@
       "date_pl": "środa, 30.12.2026",
       "headline_pl": "Trump zachwala potencjalny 15% wzrost na giełdzie po atakach USA na Kubę; PKB Finlandii w listopadzie wzrasta o 0,4% rok do roku: Statistics Finland",
       "headline_source": "fallback",
-      "items_sig": "4f3f7b877bf7",
+      "items_sig": "5b5c630f00aa",
       "items": [
+        {
+          "id": "7febd355e9db07aa",
+          "title_pl": "BlackBerry ma na oku koronę kanadyjskiej giełdy po rajdzie Wall Street w 2026 r. – inwestorzy detaliczni stawiają na sztuczną inteligencję opartą na technologii Nvidii na targach CES",
+          "title_original": "BlackBerry Eyes Canada’s Stock Market Crown After 2026 Wall Street Rally — Retail Bets On Nvidia-Powered AI At CES",
+          "summary_pl": "Wiadomość rynkowa (Yahoo Finance NVDA) dotycząca spółek lub nastrojów na giełdzie USA.",
+          "category": "RYNEK",
+          "impact": 3,
+          "direction": "WZROSTOWY",
+          "sentiment_pl": "KORZYSTNA",
+          "published_at": "2026-12-30T07:06+01:00",
+          "datetime_pl": "30.12.2026 07:06",
+          "source": "Yahoo Finance NVDA",
+          "url": "https://stocktwits.com/news-articles/markets/equity/black-berry-eyes-canada--stock-market-crown-wall-street-rally-nvidia-ai-ces/cNdypEORafD?.tsrc=rss",
+          "ai": "fallback"
+        },
         {
           "id": "8b689f649508503c",
           "title_pl": "PKB Finlandii w listopadzie wzrasta o 0,4% rok do roku: Statistics Finland",
