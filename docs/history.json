@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T06:01:39+01:00",
-  "updated_label": "Historia zaktualizowana: 30.12.2026 06:01 (czas PL)",
+  "updated_at": "2026-12-30T06:16:09+01:00",
+  "updated_label": "Historia zaktualizowana: 30.12.2026 06:16 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-30T04:11:07+00:00",
+  "last_headline_ai_at": "2026-12-30T05:16:09+00:00",
   "items": [
     {
       "id": "5419898f5ad03712",
@@ -1985,8 +1985,8 @@
     {
       "date": "2026-12-30",
       "date_pl": "środa, 30.12.2026",
-      "headline_pl": "Sędzia uznaje, że posty Trumpa na Truth Social naruszają Konstytucję",
-      "headline_source": "fallback",
+      "headline_pl": "Nasdaq liderem spadków na Wall Street w obliczu przeceny akcji technologicznych przed publikacją minut Fed",
+      "headline_source": "gemini",
       "items_sig": "3b9c296c76d6",
       "items": [
         {
@@ -2114,8 +2114,8 @@
     {
       "date": "2026-12-29",
       "date_pl": "wtorek, 29.12.2026",
-      "headline_pl": "Bank Of Montreal (BMO): Obligacje oferują do 62% zwrotu, jeśli S&P 500 wzrośnie do 2032 r",
-      "headline_source": "fallback",
+      "headline_pl": "Nasdaq i S&P 500 tracą na wartości z powodu obaw o sztuczną inteligencję oraz rosnących rentowności obligacji",
+      "headline_source": "gemini",
       "items_sig": "fa91579515b5",
       "items": [
         {

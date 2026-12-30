@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T06:11:15+01:00",
-  "updated_time_pl": "06:11",
-  "updated_label": "Aktualizacja: 06:11 (czas PL)",
+  "updated_at": "2026-12-30T06:16:09+01:00",
+  "updated_time_pl": "06:16",
+  "updated_label": "Aktualizacja: 06:16 (czas PL)",
   "market": {
     "symbol": "NQ=F",
     "label": "US100 (NQ=F · opóźnienie ok. 10 min · nie XTB)",
@@ -145,13 +145,13 @@
     },
     {
       "id": "a17937c201cbb228",
-      "source": "Google News Fed / BusinessToday Malaysia",
+      "source": "Google News Nasdaq / BusinessToday Malaysia",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUkEtQWUtV1phTU9Lcy1UZEYwdXMtSHJ6NGFESmNDT2FRNE5NVkNqbU1kRTNKRU5YbTdNMzM4VmR5VzZ4Q3pnWEVBRWZBQVpqRERhTVhacmxwenE5ODNzNWZLbF9jWnZtUXp1MWtnbzVfeURVeEdUMHFabnV1dk5YazdkdGV6OFZLLVJjamZnUkVzRmpiaHRydE9jMUFUQQ?oc=5",
       "title_original": "Nasdaq Leads Wall Street Losses As Tech Shares Slide",
       "published_at": "2026-12-30T01:15+01:00",
       "time_pl": "01:15",
       "title_pl": "Nasdaq prowadzi do strat na Wall Street w miarę spadku cen akcji spółek technologicznych",
-      "summary_pl": "Wiadomość rynkowa (Google News Fed / BusinessToday Malaysia) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "summary_pl": "Wiadomość rynkowa (Google News Nasdaq / BusinessToday Malaysia) dotycząca spółek lub nastrojów na giełdzie USA.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -349,14 +349,14 @@
       "sentiment_pl": "NEUTRALNA"
     },
     {
-      "id": "3bfd6e1c580eb409",
-      "source": "Yahoo Finance AAPL",
-      "url": "https://247wallst.com/investing/2026/12/29/apple-wants-cxmt-chips-and-the-pentagon-just-took-it-off-the-china-military-list/?.tsrc=rss",
-      "title_original": "Apple Wants CXMT Chips, and The Pentagon Just Took It Off the China Military List",
-      "published_at": "2026-12-29T18:13+01:00",
-      "time_pl": "29.12 18:13",
-      "title_pl": "Apple chce chipów CXMT, a Pentagon właśnie usunął je z amerykańskiej listy chińskich firm powiązanych z wojskiem",
-      "summary_pl": "Wiadomość rynkowa (Yahoo Finance AAPL) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "id": "4db61de1a56284e7",
+      "source": "FinancialJuice",
+      "url": "https://www.financialjuice.com/News/9910950/Yemens-Houthi-run-humanitarian-operations-coordination-centre-these-ports-will-become-a-military-operations-zone-by-Houthis.aspx?xy=rss",
+      "title_original": "Yemen's Houthi-run humanitarian operations coordination centre: these ports will become a 'military operations zone' by Houthis",
+      "published_at": "2026-12-29T23:04+01:00",
+      "time_pl": "29.12 23:04",
+      "title_pl": "Centrum koordynacji operacji humanitarnych w Jemenie kierowane przez Houthi: porty te staną się przez Houthi „strefą działań wojskowych”",
+      "summary_pl": "Wiadomość rynkowa (FinancialJuice) dotycząca spółek lub nastrojów na giełdzie USA.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -388,7 +388,7 @@
   },
   "meta": {
     "ai": "fallback",
-    "ai_note": "gemini-flash-latest: HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do | ponowienie Gemini najwcześniej po 10 min | ponowienie Gemini najwcześniej po 10 min",
+    "ai_note": "gemini-flash-latest: HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do",
     "news_count": 20,
     "feeds": [
       "FinancialJuice: 100",
@@ -407,13 +407,13 @@
       "Google News Nasdaq: 100",
       "Google News Fed: 100",
       "Google News Big Tech: 100",
-      "Google News Geopolitics: 75",
+      "Google News Geopolitics: 69",
       "Federal Reserve: 20"
     ],
     "push_sent": [],
     "generator": "us100-market-radar backend",
     "ai_state": {
-      "last_attempt_at": "2026-12-30T05:01:39+00:00",
+      "last_attempt_at": "2026-12-30T05:16:09+00:00",
       "last_ok": false,
       "last_success_at": "2026-12-30T04:46:20+00:00"
     }
