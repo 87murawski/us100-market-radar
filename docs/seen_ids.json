@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-30T19:46:13+00:00",
+  "updated_at": "2026-12-30T19:51:06+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -1356,7 +1356,7 @@
       "title_pl": "Protokoły Fed szczegółowo opisujące debatu o inflacji",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOb0VORjF0NlN4VGdKZ0NLY1EzQ2RKeEdEQ1dEOGtNaExSYUhvUlhuRmRRUGw0N2llUGdwN0ZmRWJubkFMWFlDbUlrS2lvY0l4ZFFlSTVYakZNRWNBN1NhUG92VjFBMjQyVlpoYUJlelJndG55ZDVpTGRGSTRrZkUxU0NIX1J0QjEwY3BWaWx4OFNsa2JqdWdYMTZqMA?oc=5",
       "published_at": "2026-12-30T12:01+01:00",
-      "impact": 2
+      "impact": 3
     },
     {
       "id": "02787ed812d21608",
@@ -1969,7 +1969,7 @@
     {
       "id": "864be976fc43d956",
       "title_original": "Hackers unsuccessfully tried to compromise Anthropic at the same time as Google's breach - Source $GOOGL $ANT",
-      "title_pl": "Hakerzy bezskutecznie próbowali skompromitować Anthropic w tym samym czasie co naruszenie bezpieczeństwa Google",
+      "title_pl": "Hakerzy bezskutecznie próbowali skompromitować Anthropic w czasie naruszenia bezpieczeństwa Google",
       "url": "https://www.financialjuice.com/News/9911990/Hackers-unsuccessfully-tried-to-compromise-Anthropic-at-the-same-time-as-Googles-breach---Source-GOOGL-ANT.aspx?xy=rss",
       "published_at": "2026-12-30T19:32+01:00",
       "impact": 4
@@ -2009,7 +2009,7 @@
     {
       "id": "24cc84b260aaad8a",
       "title_original": "Fed Minutes: participants noted 'considerable uncertainty' about the extent to which lower energy prices, moderation in AI investment could help reduce inflation",
-      "title_pl": "Protokoły Fed: niepewność co do wpływu cen energii i AI na inflację",
+      "title_pl": "Protokoły Fed: Uczestnicy dostrzegli znaczącą niepewność co do wpływu cen energii i AI na inflację",
       "url": "https://www.financialjuice.com/News/9912011/Fed-Minutes-participants-noted-considerable-uncertainty-about-the-extent-to-which-lower-energy-prices-moderation-in-AI-investment-could-help-reduce-inflation.aspx?xy=rss",
       "published_at": "2026-12-30T20:01+01:00",
       "impact": 3
@@ -2017,7 +2017,7 @@
     {
       "id": "3bd4d0b4ad3df8e7",
       "title_original": "Fed Minutes: A couple of participants judged that rate hikes greater than 25 basis points might become appropriate if inflation failed to show convincing progress to 2%",
-      "title_pl": "Protokoły Fed: uczestnicy nie wykluczają podwyżek stóp o ponad 25 pb",
+      "title_pl": "Protokoły Fed: Kilkoro uczestników uznało, że konieczne mogą być podwyżki stóp o ponad 25 pb",
       "url": "https://www.financialjuice.com/News/9912009/Fed-Minutes-A-couple-of-participants-judged-that-rate-hikes-greater-than-25-basis-points-might-become-appropriate-if-inflation-failed-to-show-convincing-progress-to-2.aspx?xy=rss",
       "published_at": "2026-12-30T20:00+01:00",
       "impact": 3
