@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-30T06:25:50+00:00",
+  "updated_at": "2026-12-30T06:31:22+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -351,7 +351,8 @@
     "8b689f649508503c": "2026-12-30T06:01:39+00:00",
     "ba521e0d35febdb9": "2026-12-30T06:01:39+00:00",
     "7febd355e9db07aa": "2026-12-30T06:21:07+00:00",
-    "9b6058283ff7a02c": "2026-12-30T06:25:50+00:00"
+    "9b6058283ff7a02c": "2026-12-30T06:25:50+00:00",
+    "4a3dbc4f19ea40fa": "2026-12-30T06:31:22+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -676,7 +677,8 @@
     "Finnish November GDP rises 0.4% year on year: Statistics Finland": "PKB Finlandii w listopadzie wzrasta o 0,4% rok do roku: Statistics Finland",
     "U.S. stock futures tick higher ahead of Fed minutes": "Kontrakty terminowe na amerykańskie akcje notują wzrosty przed protokołami Fed",
     "BlackBerry Eyes Canada’s Stock Market Crown After 2026 Wall Street Rally — Retail Bets On Nvidia-Powered AI At CES": "BlackBerry ma na oku koronę kanadyjskiej giełdy po rajdzie Wall Street w 2026 r. – inwestorzy detaliczni stawiają na sztuczną inteligencję opartą na technologii Nvidii na targach CES",
-    "AI Chip Stocks Fall as Google Cyberattack, US-China Export Curbs and Rising Treasury Yields Weigh on Semiconductor Shares": "Spadek wartości akcji firm produkujących chipy AI w związku z cyberatakiem na Google, ograniczeniami eksportowymi między USA a Chinami oraz rosnącymi rentownościami obligacji skarbowych, które wywierają presję na akcje producentów półprzewodników"
+    "AI Chip Stocks Fall as Google Cyberattack, US-China Export Curbs and Rising Treasury Yields Weigh on Semiconductor Shares": "Spadek wartości akcji firm produkujących chipy AI w związku z cyberatakiem na Google, ograniczeniami eksportowymi między USA a Chinami oraz rosnącymi rentownościami obligacji skarbowych, które wywierają presję na akcje producentów półprzewodników",
+    "At 3 a.m. tonight, the Federal Reserve's final meeting minutes of the year may reveal the pace of interest-rate hikes, with markets pricing in roughly an 85% probability of a rate increase in January.": "Dziś o 3 nad ranem protokół z ostatniego w tym roku posiedzenia Rezerwy Federalnej może ujawnić tempo podwyżek stóp procentowych, przy czym rynki wyceniają prawdopodobieństwo podwyżki stóp w styczniu na około 85%."
   },
   "notified_events": [
     {
