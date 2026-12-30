@@ -9,7 +9,8 @@ permissions:
   contents: write
 
 concurrency:
-  group: us100-radar-publish
+  # Osobna grupa, aby nadzór nie anulował oczekującej aktualizacji radaru.
+  group: us100-radar-watchdog
   cancel-in-progress: false
 
 jobs:

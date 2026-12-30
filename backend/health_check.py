@@ -514,7 +514,12 @@ def run(u, radar: dict, prev: dict, now: datetime, *, facts=None, calendar=None,
             else:
                 market["label"] = f"US100 ({symbol} · nie XTB)"
             fixes.append("poprawiono oznaczenie źródła ceny")
-        if market.get("price_pl") != u.pl_number(price, 1):
+        # Zaokrąglenie zapisanej liczby może zmienić zapis najwyżej o 0,1 pkt.
+        try:
+            displayed = float(re.sub(r"[ \u00a0\u202f]", "", str(market.get("price_pl") or "")).replace(",", "."))
+        except ValueError:
+            displayed = None
+        if displayed is None or abs(displayed - price) > 0.055:
             market["price_pl"] = u.pl_number(price, 1)
             fixes.append("poprawiono zapis ceny")
         if prev_close and prev_close > 0:
