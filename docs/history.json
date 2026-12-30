@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T11:35:52+01:00",
-  "updated_label": "Historia zaktualizowana: 30.12.2026 11:35 (czas PL)",
+  "updated_at": "2026-12-30T11:41:05+01:00",
+  "updated_label": "Historia zaktualizowana: 30.12.2026 11:41 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-30T10:35:52+00:00",
+  "last_headline_ai_at": "2026-12-30T10:41:05+00:00",
   "items": [
     {
       "id": "86cf7b0ad07b0985",
@@ -36,6 +36,21 @@
       "ai": "fallback"
     },
     {
+      "id": "8ce0e994e56fa8b8",
+      "title_pl": "Irańskie drony atakujące wojska USA miały działać na procesorach Nvidii",
+      "title_original": "Iranian drones that attacked U.S. troops were running on Nvidia processors",
+      "summary_pl": "Ryzyko zaostrzenia kontroli eksportowych i dochodzeń regulacyjnych wokół Nvidii może negatywnie wpłynąć na spółkę.",
+      "category": "WAŻNE",
+      "impact": 4,
+      "direction": "NEUTRALNY",
+      "sentiment_pl": "NEUTRALNA",
+      "published_at": "2026-12-30T10:34+01:00",
+      "datetime_pl": "30.12.2026 10:34",
+      "source": "Google News Big Tech / The New Voice of Ukraine",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQa29hUTN0aTNUQjREOHV3MUJFNENteFFlSVZ5ZlhuZ1Y0Sk9GZmpjOE51S3JUQ0ZTWGc5RmhySV9OWVl6c1d0VzFGS1UyNHpJUlRMOThVd05XR2JYU0F6clBjUnJKVkZPLXk2dmIxeUlJZC1Hamd1eTFQVWh3WUhOcDY5M09oYVltRk5BTUtGUTBzQUnSAY8BQVVfeXFMTVRhSFQ4V0JidGhxaXo0RTV1cHgwekxlYnV0MmhGZmhYV1dxbG5XLXppT3M1Ui1ZQTFNczkyb2tqanJaZ2hpRi1Xam5ma2psOWxycTdtelZHX3B4N3B0bkJvS1lWbUllWmYxeDJsYnBMN2hVcTlRTTBHOHhxWGZuUkJrekRkaXlsSnNRRFdjRTA?oc=5",
+      "ai": "gemini"
+    },
+    {
       "id": "d5c14ae55dda5178",
       "title_pl": "Kontrakty terminowe na akcje mieszane w miarę oczekiwania inwestorów na protokół Fed (SPX)",
       "title_original": "Stock futures mixed as investors await Fed minutes (SPX)",
@@ -52,9 +67,9 @@
     },
     {
       "id": "99f8a5bf896d29c7",
-      "title_pl": "Dzisiejsza giełda: Nasdaq spodziewa się zysków w miarę wzrostu cen akcji spółek technologicznych, ale indeksy Dow i S&P 500 pozostają bez zmian, ponieważ rentowności obligacji skarbowych utrzymują się",
+      "title_pl": "Nasdaq liczy na zyski dzięki technologii, rynki czekają na protokół Fed",
       "title_original": "Stock Market Today: Nasdaq eyes gains as tech stocks rise, but Dow and S&P 500 called flat as Treasury yields hold recent highs with Fed minutes on tap: live updates",
-      "summary_pl": "Informacja makroekonomiczna (Google News Nasdaq / MarketWatch), która może wpłynąć na nastroje na Nasdaq 100.",
+      "summary_pl": "Ostrożny optymizm na spółkach technologicznych równoważony jest przez utrzymujące się wysokie rentowności obligacji.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "WZROSTOWY",
@@ -63,7 +78,7 @@
       "datetime_pl": "30.12.2026 10:07",
       "source": "Google News Nasdaq / MarketWatch",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQaURIQ3lGMGowVk0wa1JaZzkyYUV4Y2puTVJvLXc3Y3VXbUpyalBWVmdoQ095TXRqOC1KamZNSTdCSEZCVGpYQ1BSaW8xbzZIWExSZVRHakxCOTBlZl9yYnFUMHBPOHVhUjlOemFiYzZZaU5XZm1OdnI0aWRzcmtrVHZQcDFyZzRZRmh2NHFtalVTTURkRDd1dnBlQVYwc1RLaGNqNzZvRFNFMG5tUVJCQldrN29YdU5UTDJPVG43Vm5fcVd4djZJ?oc=5",
-      "ai": "fallback"
+      "ai": "gemini"
     },
     {
       "id": "d61bd87dbb552b30",
@@ -82,9 +97,9 @@
     },
     {
       "id": "61b4ce9ad02f825f",
-      "title_pl": "Rentowność obligacji rośnie przed protokołem Fed",
+      "title_pl": "Rentowności obligacji USA rosną przed protokołem Fed, inwestorzy wyceniają podwyżkę w styczniu",
       "title_original": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
-      "summary_pl": "Wyższe rentowności obligacji skarbowych USA negatywnie wpływają na wyceny spółek technologicznych.",
+      "summary_pl": "Wzrost rentowności i obawy o podwyżkę stóp przez Fed wywierają silną presję spadkową na wyceny spółek technologicznych.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -261,18 +276,18 @@
       "ai": "gemini"
     },
     {
-      "id": "ff8c34eba2e882a3",
-      "title_pl": "Trump ostro krytykuje Rezerwę Federalną, nazywając ją największym wrogiem USA",
-      "title_original": "Furious Trump blasts Federal Reserve as 'most dangerous enemy' of the US",
-      "summary_pl": "Ataki na niezależność banku centralnego wywołują niepewność co do stabilności polityki monetarnej.",
+      "id": "f5ed6ab653fa27a1",
+      "title_pl": "Trump nazywa Rezerwę Federalną „największym i najbardziej niebezpiecznym wrogiem” USA",
+      "title_original": "Trump says Federal Reserve is the 'biggest and most dangerous enemy' of the US",
+      "summary_pl": "Ataki polityczne na niezależność Fed wprowadzają niepewność instytucjonalną na rynkach finansowych.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "NEUTRALNY",
       "sentiment_pl": "NEUTRALNA",
-      "published_at": "2026-12-30T00:14+01:00",
-      "datetime_pl": "30.12.2026 00:14",
-      "source": "Google News Fed / NewsBreak: Local News & Alerts",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPRVNLRTRpaGZFXzRtdzQyS2swc3o2b0c5WmFrNDVCUlpTOTdFODRONVhkTE5pay1FbW5oRE53emlYcEFXdEFfRnFZcGFJYUJqVzJWQTJJcmRhNEhEdWJMbF9jMHRqWU5QMmw3LXFrWlIzRXFzN0doSGpmdFVpQl8xUHZmM2tsSEpaSE1mSkRIbDRKYWdnX2MxSEdBRzNnVUhqRnBmdmwzbzkxWl9RR2hhcXh5Ukc0S1ZqaEJpTHFNUlhwLTJJNFlmOU9kTjg?oc=5",
+      "published_at": "2026-12-30T00:32+01:00",
+      "datetime_pl": "30.12.2026 00:32",
+      "source": "Google News Fed / ABC7 Chicago",
+      "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxOcGtnMXJvSTROTXg1N0w2TU9PUUlqNkJxWXdvSG96LXlQZnBjaVdBalRhUngxbnBaOE56Q2R6ajdLRW55bGUwUTJmakpNVHBfaEcwWFN4Nll1ODF3cmZFN19YRmVBNmJnb0N6YWJlUl9yY1dsSm8wbGhlbmpEU0RsdVRxOGptWEJReFVDOGJDbWxfejhpRDJrb0d0MmNVQ0NpRm9VNWYxQXZsY09TRFliOFVGeE1aOG1yTXJQSHlLWkxzamFUQ1ZKZ2dyNlFnb3EyNnR6SjhfcTdCQU1NRWVTQmMwTUpMRmp5Rk10UFJpS3V6NVpDMUZfYjM3RHNkd05hNXNtV0Y1eTZ2Zmg0RjA4d0FZSmVrNS1pWU5SMHh4TTIzZk5qNUVtWUhMbGs4R3Nfdnc1LWhPYXdwaWxaSUNZQzhBcHBoUi1aVEdLUTRibTlfR0U?oc=5",
       "ai": "gemini"
     },
     {
@@ -2150,9 +2165,9 @@
     {
       "date": "2026-12-30",
       "date_pl": "środa, 30.12.2026",
-      "headline_pl": "Spadek akcji technologicznych i chipów AI przed publikacją protokołu Fed oraz przy rosnących rentownościach obligacji",
+      "headline_pl": "Spadek akcji technologicznych i chipów AI w obliczu wzrostu rentowności obligacji oraz oczekiwań na protokół Fed",
       "headline_source": "gemini",
-      "items_sig": "1eb56e4bff22",
+      "items_sig": "4aee8c37356c",
       "items": [
         {
           "id": "86cf7b0ad07b0985",
@@ -2185,6 +2200,21 @@
           "ai": "fallback"
         },
         {
+          "id": "8ce0e994e56fa8b8",
+          "title_pl": "Irańskie drony atakujące wojska USA miały działać na procesorach Nvidii",
+          "title_original": "Iranian drones that attacked U.S. troops were running on Nvidia processors",
+          "summary_pl": "Ryzyko zaostrzenia kontroli eksportowych i dochodzeń regulacyjnych wokół Nvidii może negatywnie wpłynąć na spółkę.",
+          "category": "WAŻNE",
+          "impact": 4,
+          "direction": "NEUTRALNY",
+          "sentiment_pl": "NEUTRALNA",
+          "published_at": "2026-12-30T10:34+01:00",
+          "datetime_pl": "30.12.2026 10:34",
+          "source": "Google News Big Tech / The New Voice of Ukraine",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQa29hUTN0aTNUQjREOHV3MUJFNENteFFlSVZ5ZlhuZ1Y0Sk9GZmpjOE51S3JUQ0ZTWGc5RmhySV9OWVl6c1d0VzFGS1UyNHpJUlRMOThVd05XR2JYU0F6clBjUnJKVkZPLXk2dmIxeUlJZC1Hamd1eTFQVWh3WUhOcDY5M09oYVltRk5BTUtGUTBzQUnSAY8BQVVfeXFMTVRhSFQ4V0JidGhxaXo0RTV1cHgwekxlYnV0MmhGZmhYV1dxbG5XLXppT3M1Ui1ZQTFNczkyb2tqanJaZ2hpRi1Xam5ma2psOWxycTdtelZHX3B4N3B0bkJvS1lWbUllWmYxeDJsYnBMN2hVcTlRTTBHOHhxWGZuUkJrekRkaXlsSnNRRFdjRTA?oc=5",
+          "ai": "gemini"
+        },
+        {
           "id": "d5c14ae55dda5178",
           "title_pl": "Kontrakty terminowe na akcje mieszane w miarę oczekiwania inwestorów na protokół Fed (SPX)",
           "title_original": "Stock futures mixed as investors await Fed minutes (SPX)",
@@ -2201,9 +2231,9 @@
         },
         {
           "id": "99f8a5bf896d29c7",
-          "title_pl": "Dzisiejsza giełda: Nasdaq spodziewa się zysków w miarę wzrostu cen akcji spółek technologicznych, ale indeksy Dow i S&P 500 pozostają bez zmian, ponieważ rentowności obligacji skarbowych utrzymują się",
+          "title_pl": "Nasdaq liczy na zyski dzięki technologii, rynki czekają na protokół Fed",
           "title_original": "Stock Market Today: Nasdaq eyes gains as tech stocks rise, but Dow and S&P 500 called flat as Treasury yields hold recent highs with Fed minutes on tap: live updates",
-          "summary_pl": "Informacja makroekonomiczna (Google News Nasdaq / MarketWatch), która może wpłynąć na nastroje na Nasdaq 100.",
+          "summary_pl": "Ostrożny optymizm na spółkach technologicznych równoważony jest przez utrzymujące się wysokie rentowności obligacji.",
           "category": "RYNEK",
           "impact": 3,
           "direction": "WZROSTOWY",
@@ -2212,7 +2242,7 @@
           "datetime_pl": "30.12.2026 10:07",
           "source": "Google News Nasdaq / MarketWatch",
           "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQaURIQ3lGMGowVk0wa1JaZzkyYUV4Y2puTVJvLXc3Y3VXbUpyalBWVmdoQ095TXRqOC1KamZNSTdCSEZCVGpYQ1BSaW8xbzZIWExSZVRHakxCOTBlZl9yYnFUMHBPOHVhUjlOemFiYzZZaU5XZm1OdnI0aWRzcmtrVHZQcDFyZzRZRmh2NHFtalVTTURkRDd1dnBlQVYwc1RLaGNqNzZvRFNFMG5tUVJCQldrN29YdU5UTDJPVG43Vm5fcVd4djZJ?oc=5",
-          "ai": "fallback"
+          "ai": "gemini"
         },
         {
           "id": "d61bd87dbb552b30",
@@ -2231,9 +2261,9 @@
         },
         {
           "id": "61b4ce9ad02f825f",
-          "title_pl": "Rentowność obligacji rośnie przed protokołem Fed",
+          "title_pl": "Rentowności obligacji USA rosną przed protokołem Fed, inwestorzy wyceniają podwyżkę w styczniu",
           "title_original": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
-          "summary_pl": "Wyższe rentowności obligacji skarbowych USA negatywnie wpływają na wyceny spółek technologicznych.",
+          "summary_pl": "Wzrost rentowności i obawy o podwyżkę stóp przez Fed wywierają silną presję spadkową na wyceny spółek technologicznych.",
           "category": "MAKRO",
           "impact": 3,
           "direction": "NEUTRALNY",
@@ -2410,18 +2440,18 @@
           "ai": "gemini"
         },
         {
-          "id": "ff8c34eba2e882a3",
-          "title_pl": "Trump ostro krytykuje Rezerwę Federalną, nazywając ją największym wrogiem USA",
-          "title_original": "Furious Trump blasts Federal Reserve as 'most dangerous enemy' of the US",
-          "summary_pl": "Ataki na niezależność banku centralnego wywołują niepewność co do stabilności polityki monetarnej.",
+          "id": "f5ed6ab653fa27a1",
+          "title_pl": "Trump nazywa Rezerwę Federalną „największym i najbardziej niebezpiecznym wrogiem” USA",
+          "title_original": "Trump says Federal Reserve is the 'biggest and most dangerous enemy' of the US",
+          "summary_pl": "Ataki polityczne na niezależność Fed wprowadzają niepewność instytucjonalną na rynkach finansowych.",
           "category": "MAKRO",
           "impact": 3,
           "direction": "NEUTRALNY",
           "sentiment_pl": "NEUTRALNA",
-          "published_at": "2026-12-30T00:14+01:00",
-          "datetime_pl": "30.12.2026 00:14",
-          "source": "Google News Fed / NewsBreak: Local News & Alerts",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPRVNLRTRpaGZFXzRtdzQyS2swc3o2b0c5WmFrNDVCUlpTOTdFODRONVhkTE5pay1FbW5oRE53emlYcEFXdEFfRnFZcGFJYUJqVzJWQTJJcmRhNEhEdWJMbF9jMHRqWU5QMmw3LXFrWlIzRXFzN0doSGpmdFVpQl8xUHZmM2tsSEpaSE1mSkRIbDRKYWdnX2MxSEdBRzNnVUhqRnBmdmwzbzkxWl9RR2hhcXh5Ukc0S1ZqaEJpTHFNUlhwLTJJNFlmOU9kTjg?oc=5",
+          "published_at": "2026-12-30T00:32+01:00",
+          "datetime_pl": "30.12.2026 00:32",
+          "source": "Google News Fed / ABC7 Chicago",
+          "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxOcGtnMXJvSTROTXg1N0w2TU9PUUlqNkJxWXdvSG96LXlQZnBjaVdBalRhUngxbnBaOE56Q2R6ajdLRW55bGUwUTJmakpNVHBfaEcwWFN4Nll1ODF3cmZFN19YRmVBNmJnb0N6YWJlUl9yY1dsSm8wbGhlbmpEU0RsdVRxOGptWEJReFVDOGJDbWxfejhpRDJrb0d0MmNVQ0NpRm9VNWYxQXZsY09TRFliOFVGeE1aOG1yTXJQSHlLWkxzamFUQ1ZKZ2dyNlFnb3EyNnR6SjhfcTdCQU1NRWVTQmMwTUpMRmp5Rk10UFJpS3V6NVpDMUZfYjM3RHNkd05hNXNtV0Y1eTZ2Zmg0RjA4d0FZSmVrNS1pWU5SMHh4TTIzZk5qNUVtWUhMbGs4R3Nfdnc1LWhPYXdwaWxaSUNZQzhBcHBoUi1aVEdLUTRibTlfR0U?oc=5",
           "ai": "gemini"
         }
       ]

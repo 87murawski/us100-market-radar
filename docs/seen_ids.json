@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-30T10:35:52+00:00",
+  "updated_at": "2026-12-30T10:41:05+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -359,7 +359,9 @@
     "d5c14ae55dda5178": "2026-12-30T09:16:08+00:00",
     "d61bd87dbb552b30": "2026-12-30T09:31:28+00:00",
     "86cf7b0ad07b0985": "2026-12-30T09:40:58+00:00",
-    "39e51988b7a76885": "2026-12-30T09:46:10+00:00"
+    "39e51988b7a76885": "2026-12-30T09:46:10+00:00",
+    "8ce0e994e56fa8b8": "2026-12-30T10:41:05+00:00",
+    "f5ed6ab653fa27a1": "2026-12-30T10:41:05+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -508,7 +510,8 @@
     "bc681657f4d19588": "2026-12-30T05:19:37+00:00",
     "9b6058283ff7a02c": "2026-12-30T06:25:50+00:00",
     "bf124c38a672d75e": "2026-12-30T06:55:52+00:00",
-    "86cf7b0ad07b0985": "2026-12-30T09:40:58+00:00"
+    "86cf7b0ad07b0985": "2026-12-30T09:40:58+00:00",
+    "8ce0e994e56fa8b8": "2026-12-30T10:41:05+00:00"
   },
   "translations": {
     "Stock Market Today, Dec. 28: Markets Weigh Cuba Strike and Trump’s Chip Bill Reversal as Final Trading Week Begins": "Giełda dzisiaj, 28 grudnia: Rynki grożą strajkiem Kuby i cofnięciem ustawy o chipach Trumpa wraz z rozpoczęciem ostatniego tygodnia handlowego",
@@ -882,6 +885,11 @@
       "id": "86cf7b0ad07b0985",
       "title": "Russia's January oil exports from western ports expected to decline by 10% from December - two Traders.",
       "at": "2026-12-30T09:40:58+00:00"
+    },
+    {
+      "id": "8ce0e994e56fa8b8",
+      "title": "Iranian drones that attacked U.S. troops were running on Nvidia processors",
+      "at": "2026-12-30T10:41:05+00:00"
     }
   ]
 }
