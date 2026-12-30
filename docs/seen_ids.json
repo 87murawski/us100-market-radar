@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-30T03:11:07+00:00",
+  "updated_at": "2026-12-30T03:15:50+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -338,7 +338,8 @@
     "b5a823c97969c904": "2026-12-30T02:16:11+00:00",
     "82dc2ccbb162ff74": "2026-12-30T02:21:00+00:00",
     "ed0d3c51a6c2047f": "2026-12-30T02:25:54+00:00",
-    "94bc1ee388169a06": "2026-12-30T02:46:31+00:00"
+    "94bc1ee388169a06": "2026-12-30T02:46:31+00:00",
+    "7d81cad1b3156203": "2026-12-30T03:15:50+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -646,7 +647,10 @@
     "Bank Of Montreal (BMO): Notes offer up to 62% return if S&P 500 rises through 2032": "Bank Of Montreal (BMO): Obligacje oferują do 62% zwrotu, jeśli S&P 500 wzrośnie do 2032 r.",
     "Nasdaq Leads Wall Street Losses As Tech Shares Slide": "Nasdaq prowadzi do strat na Wall Street w miarę spadku cen akcji spółek technologicznych",
     "U.S. stock futures muted after Wall St ends lower; Fed mins awaited": "Kontrakty terminowe na amerykańskie akcje przyćmione po spadkach na Wall St; Minusy Fed oczekiwane",
-    "S&P 500 and Nasdaq fall on AI worries and rising Treasury yields": "S&P 500 i Nasdaq spadają z powodu obaw związanych ze sztuczną inteligencją i rosnącymi rentownościami obligacji skarbowych"
+    "S&P 500 and Nasdaq fall on AI worries and rising Treasury yields": "S&P 500 i Nasdaq spadają z powodu obaw związanych ze sztuczną inteligencją i rosnącymi rentownościami obligacji skarbowych",
+    "Trump Weighs Military Force in Cuba as Top Advisers Warn of Risks": "Trump waży siły wojskowe na Kubie, a najważniejsi doradcy ostrzegają przed ryzykiem",
+    "Google, AMD Reportedly Gain Ground On Nvidia As Huang Faces Washington Fallout": "Google i AMD podobno zyskują na popularności na Nvidii, gdy Huang staje w obliczu Fallouta w Waszyngtonie",
+    "Trump Let the Chip Export Bill Move Forward—Why I’m Still Buying Nvidia Around $140": "Trump pozwolił, aby ustawa o eksporcie chipów posunęła się do przodu — dlaczego nadal kupuję Nvidię za około 140 dolarów"
   },
   "notified_events": [
     {
