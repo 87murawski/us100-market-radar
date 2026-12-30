@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T07:55:52+01:00",
-  "updated_label": "Historia zaktualizowana: 30.12.2026 07:55 (czas PL)",
+  "updated_at": "2026-12-30T08:25:59+01:00",
+  "updated_label": "Historia zaktualizowana: 30.12.2026 08:25 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-30T05:31:19+00:00",
+  "last_headline_ai_at": "2026-12-30T07:25:59+00:00",
   "items": [
     {
       "id": "bf124c38a672d75e",
@@ -2060,8 +2060,8 @@
     {
       "date": "2026-12-30",
       "date_pl": "środa, 30.12.2026",
-      "headline_pl": "Spadek wartości akcji firm produkujących chipy AI w związku z cyberatakiem na Google",
-      "headline_source": "fallback",
+      "headline_pl": "Nasdaq liderem spadków przez przecenę spółek technologicznych, chipów AI i obawy o finanse publiczne",
+      "headline_source": "gemini",
       "items_sig": "be95cf3c5ef1",
       "items": [
         {
