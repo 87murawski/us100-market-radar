@@ -2684,7 +2684,7 @@ def main() -> int:
         analysis = align_analysis_source(analysis, trend, market, news_out)
 
     # --- wersja 1.14: przypomnienia makro (15 min przed) i alert nagłego ruchu ---
-    sudden_alerts_state = list(seen_data.get("sudden_move_alerts") or [])
+    sudden_alerts_state = list(seen_doc.get("sudden_move_alerts") or [])
     try:
         rem_items = macro_reminder_items(load_json(DOCS / "calendar.json", {}), now)
         if rem_items:
