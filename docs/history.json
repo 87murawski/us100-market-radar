@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T11:25:57+01:00",
-  "updated_label": "Historia zaktualizowana: 30.12.2026 11:25 (czas PL)",
+  "updated_at": "2026-12-30T11:31:21+01:00",
+  "updated_label": "Historia zaktualizowana: 30.12.2026 11:31 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-30T10:25:57+00:00",
+  "last_headline_ai_at": "2026-12-30T10:31:21+00:00",
   "items": [
     {
       "id": "86cf7b0ad07b0985",
@@ -82,9 +82,9 @@
     },
     {
       "id": "61b4ce9ad02f825f",
-      "title_pl": "Rentowności obligacji rosną przed publikacją protokołu Fed",
+      "title_pl": "Rentowności obligacji skarbowych rosną przed publikacją protokołu Fed",
       "title_original": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
-      "summary_pl": "Wyższe rentowności i wyceniana podwyżka stóp przez Rezerwę Federalną szkodzą wycenom spółek growth.",
+      "summary_pl": "Wyższe rentowności obligacji obniżają wyceny spółek wzrostowych z sektora technologicznego i obciążają US100.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -157,9 +157,9 @@
     },
     {
       "id": "ba521e0d35febdb9",
-      "title_pl": "Kontrakty terminowe na amerykańskie akcje notują wzrosty przed protokołami Fed",
+      "title_pl": "Amerykańskie kontrakty terminowe rosną przed publikacją protokołu Fed",
       "title_original": "U.S. stock futures tick higher ahead of Fed minutes",
-      "summary_pl": "Informacja makroekonomiczna (Investing.com Stocks), która może wpłynąć na nastroje na Nasdaq 100.",
+      "summary_pl": "Lekkie odbicie kontraktów futures odzwierciedla oczekiwanie inwestorów na nowe wskazówki o stopach.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "WZROSTOWY",
@@ -168,7 +168,7 @@
       "datetime_pl": "30.12.2026 06:40",
       "source": "Investing.com Stocks",
       "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-muted-after-wall-st-ends-lower-fed-mins-awaited-5106941",
-      "ai": "fallback"
+      "ai": "gemini"
     },
     {
       "id": "9b6058283ff7a02c",
@@ -2150,9 +2150,9 @@
     {
       "date": "2026-12-30",
       "date_pl": "środa, 30.12.2026",
-      "headline_pl": "Spadek akcji spółek technologicznych i chipów AI przed protokołem Fed oraz wzrost rentowności obligacji",
+      "headline_pl": "Nasdaq liderem spadków na Wall Street w obliczu przeceny akcji technologicznych i oczekiwań na protokół Fed",
       "headline_source": "gemini",
-      "items_sig": "96cb7997128e",
+      "items_sig": "2d51bb77ba2c",
       "items": [
         {
           "id": "86cf7b0ad07b0985",
@@ -2231,9 +2231,9 @@
         },
         {
           "id": "61b4ce9ad02f825f",
-          "title_pl": "Rentowności obligacji rosną przed publikacją protokołu Fed",
+          "title_pl": "Rentowności obligacji skarbowych rosną przed publikacją protokołu Fed",
           "title_original": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
-          "summary_pl": "Wyższe rentowności i wyceniana podwyżka stóp przez Rezerwę Federalną szkodzą wycenom spółek growth.",
+          "summary_pl": "Wyższe rentowności obligacji obniżają wyceny spółek wzrostowych z sektora technologicznego i obciążają US100.",
           "category": "MAKRO",
           "impact": 3,
           "direction": "NEUTRALNY",
@@ -2306,9 +2306,9 @@
         },
         {
           "id": "ba521e0d35febdb9",
-          "title_pl": "Kontrakty terminowe na amerykańskie akcje notują wzrosty przed protokołami Fed",
+          "title_pl": "Amerykańskie kontrakty terminowe rosną przed publikacją protokołu Fed",
           "title_original": "U.S. stock futures tick higher ahead of Fed minutes",
-          "summary_pl": "Informacja makroekonomiczna (Investing.com Stocks), która może wpłynąć na nastroje na Nasdaq 100.",
+          "summary_pl": "Lekkie odbicie kontraktów futures odzwierciedla oczekiwanie inwestorów na nowe wskazówki o stopach.",
           "category": "MAKRO",
           "impact": 3,
           "direction": "WZROSTOWY",
@@ -2317,7 +2317,7 @@
           "datetime_pl": "30.12.2026 06:40",
           "source": "Investing.com Stocks",
           "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-muted-after-wall-st-ends-lower-fed-mins-awaited-5106941",
-          "ai": "fallback"
+          "ai": "gemini"
         },
         {
           "id": "9b6058283ff7a02c",
