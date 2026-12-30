@@ -1,12 +1,27 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T13:46:01+01:00",
-  "updated_label": "Historia zaktualizowana: 30.12.2026 13:46 (czas PL)",
+  "updated_at": "2026-12-30T13:51:07+01:00",
+  "updated_label": "Historia zaktualizowana: 30.12.2026 13:51 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2026-12-30T12:05:53+00:00",
   "last_headline_attempt_at": "2026-12-30T12:05:53+00:00",
   "last_history_translation_at": null,
   "items": [
+    {
+      "id": "7f6e4a8973c34f84",
+      "title_pl": "Micron traci 4,5% w obliczu spadków spółek pamięci",
+      "title_original": "Micron falls 4.5% as memory and storage stocks decline",
+      "summary_pl": "Przecena w sektorze półprzewodników negatywnie wpływa na cały indeks.",
+      "category": "WAŻNE",
+      "impact": 4,
+      "direction": "SPADKOWY",
+      "sentiment_pl": "NIEKORZYSTNA",
+      "published_at": "2026-12-30T13:48+01:00",
+      "datetime_pl": "30.12.2026 13:48",
+      "source": "Google News Nasdaq / Opening Bell Daily",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9QTGI2bnJDZDJrNmhmN204UGRNZ05ZVTlIdUM2alhmR2lxSDFNYzMyY0lFY3NES0FFSDJVaUtDN0c4a3p3Zy0xYVAyWHhZeE1lczV4Q1lPTVo0Wk9IX2xoSG8yWWlzWHZOQVJOdllQVHJsMzFBckx0aGlIUQ?oc=5",
+      "ai": "gemini"
+    },
     {
       "id": "8d092fc63e286bad",
       "title_pl": "Kontrakty terminowe na akcje rosną przed protokołami posiedzeń Fed",
@@ -68,21 +83,6 @@
       "ai": "fallback"
     },
     {
-      "id": "db1fb2512cfe1568",
-      "title_pl": "Kontrakty terminowe Nasdaq zyskują na wartości, gdy inwestorzy przygotowują się na minuty Fed po dwudniowym spadku Przez Investing.com",
-      "title_original": "Nasdaq futures edge up as investors brace for Fed minutes after two-day slide By Investing.com",
-      "summary_pl": "Informacja makroekonomiczna (Google News Nasdaq / Investing.com), która może wpłynąć na nastroje na Nasdaq 100.",
-      "category": "RYNEK",
-      "impact": 3,
-      "direction": "SPADKOWY",
-      "sentiment_pl": "NIEKORZYSTNA",
-      "published_at": "2026-12-30T12:46+01:00",
-      "datetime_pl": "30.12.2026 12:46",
-      "source": "Google News Nasdaq / Investing.com",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVmZObGh3R0p4SE1hczFrMkxSV01LUlp2NDl1STVxakFHVGppQ25VNk1Ec19EVjNkTU15Z1puMnlSVzlmM3I1ZzV4WGx1VDNfUlBwS1FiU3R3UTh4OG5DNDc1cjF4VldrN1Bqd1ZsYzFQTXh2U255dnlWWTZBd29GY0hERThhRUJDcXJ0SUJUSjRlRk9RU0l3WWFMTWZQa2M0X01aWjZxNUVjajNSZXFNenlDdWpMZEREc3NhME93?oc=5",
-      "ai": "fallback"
-    },
-    {
       "id": "d3816c1344dfdec7",
       "title_pl": "Wall Street szuka wskazówek co do kolejnej podwyżki stóp",
       "title_original": "Wall Street looks for clues on next rate hike",
@@ -98,10 +98,25 @@
       "ai": "gemini"
     },
     {
+      "id": "bdfb830035f1b15a",
+      "title_pl": "Kontrakty na Nasdaq rosną przed protokołem Fed",
+      "title_original": "Nasdaq futures edge up as investors brace for Fed minutes after two-day slide",
+      "summary_pl": "Protokół Fed może wpłynąć na wyceny technologiczne i sentyment na giełdzie.",
+      "category": "RYNEK",
+      "impact": 3,
+      "direction": "SPADKOWY",
+      "sentiment_pl": "NIEKORZYSTNA",
+      "published_at": "2026-12-30T12:38+01:00",
+      "datetime_pl": "30.12.2026 12:38",
+      "source": "Investing.com Stocks",
+      "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-muted-after-wall-st-ends-lower-fed-mins-awaited-5106941",
+      "ai": "gemini"
+    },
+    {
       "id": "0f8ca4d812ed4b9a",
-      "title_pl": "Kontrakty terminowe na Wall St przyćmione w związku z utrzymującymi się wahaniami związanymi ze sztuczną inteligencją; Fed minut z beczki",
+      "title_pl": "Kontrakty na Wall Street osłabione przez obawy o AI",
       "title_original": "Wall St futures subdued as AI jitters persist; Fed minutes on tap",
-      "summary_pl": "Informacja makroekonomiczna (Investing.com Economy), która może wpłynąć na nastroje na Nasdaq 100.",
+      "summary_pl": "Utrzymujące się obawy wokół branży sztucznej inteligencji hamują wzrosty.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -110,7 +125,7 @@
       "datetime_pl": "30.12.2026 12:18",
       "source": "Investing.com Economy",
       "url": "https://www.investing.com/news/economy-news/wall-st-futures-subdued-as-ai-jitters-persist-fed-minutes-on-tap-5107219",
-      "ai": "fallback"
+      "ai": "gemini"
     },
     {
       "id": "7293530e3ddb5861",
@@ -129,9 +144,9 @@
     },
     {
       "id": "bd71e04023a2a2ae",
-      "title_pl": "Protokoły Fed pokażą debatę o inflacji",
+      "title_pl": "Protokół Fed ujawni debatę o inflacji",
       "title_original": "Fed minutes to detail debate over inflation, longer-term economic changes",
-      "summary_pl": "Oczekiwanie na publikację protokołów Fed podnosi rentowność obligacji i ogranicza apetyt na ryzyko.",
+      "summary_pl": "Szczegóły dyskusji Fed o stopach procentowych rzutują na kontrakty na Nasdaq.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -140,6 +155,21 @@
       "datetime_pl": "30.12.2026 12:01",
       "source": "Google News Fed / Yahoo Finance",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOb0VORjF0NlN4VGdKZ0NLY1EzQ2RKeEdEQ1dEOGtNaExSYUhvUlhuRmRRUGw0N2llUGdwN0ZmRWJubkFMWFlDbUlrS2lvY0l4ZFFlSTVYakZNRWNBN1NhUG92VjFBMjQyVlpoYUJlelJndG55ZDVpTGRGSTRrZkUxU0NIX1J0QjEwY3BWaWx4OFNsa2JqdWdYMTZqMA?oc=5",
+      "ai": "gemini"
+    },
+    {
+      "id": "723aef637781aea1",
+      "title_pl": "Akcje Lam Research spadają po decyzji ws. chipów z Chin",
+      "title_original": "Lam Stock Is Down $16 Since The China Chip Vote. New Tariffs Could Hurt It More",
+      "summary_pl": "Ograniczenia eksportowe i cła uderzają w amerykański sektor producentów sprzętu.",
+      "category": "WAŻNE",
+      "impact": 4,
+      "direction": "SPADKOWY",
+      "sentiment_pl": "NIEKORZYSTNA",
+      "published_at": "2026-12-30T11:55+01:00",
+      "datetime_pl": "30.12.2026 11:55",
+      "source": "Google News Geopolitics / Trefis",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOamhLdEhVYmgzTUJsbXR5eVpGOGxFbDc3aWxmZWxXYXoyMHhvaUZ3d2h1Z1R5Q1RNWDBUTVNMMW5BejZkaDJjWVM0RjMta3dtZXBLS0Y2TjFRaW0zLU9xYWZMZkVYNlVpRUR4dE1rQ0EtbHl1ajJrU1ludkVOamx6U3NJTzFzd29FRDE1NFBJVDBsR0ZCNmV5eGFuSjVJOHRvaVBxRGt4b3lhdTB5dWRoOEwtclFJTU00c1QwQTFVZm5VUFE?oc=5",
       "ai": "gemini"
     },
     {
@@ -264,9 +294,9 @@
     },
     {
       "id": "61b4ce9ad02f825f",
-      "title_pl": "Rentowności obligacji rosną przed protokołami Fed przy obawach o stopy",
+      "title_pl": "Rentowności obligacji rosną przed protokołem Fed",
       "title_original": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
-      "summary_pl": "Wyższe rentowności amerykańskich obligacji wywierają presję spadkową na technologiczny segment US100.",
+      "summary_pl": "Wyższe rentowności obligacji USA wywierają presję spadkową na spółki wzrostowe.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -2317,10 +2347,25 @@
     {
       "date": "2026-12-30",
       "date_pl": "środa, 30.12.2026",
-      "headline_pl": "Eksport rosyjskiej ropy z portów zachodnich ma spadki; S&P 500 Death Cross znajduje się poniżej 7430 godzin przed protokołem Fed",
+      "headline_pl": "Akcje Lam Research spadają po decyzji ws. chipów z Chin; Micron traci 4,5% w obliczu spadków spółek pamięci",
       "headline_source": "fallback",
-      "items_sig": "65c58d179c62",
+      "items_sig": "f83590bcedf8",
       "items": [
+        {
+          "id": "7f6e4a8973c34f84",
+          "title_pl": "Micron traci 4,5% w obliczu spadków spółek pamięci",
+          "title_original": "Micron falls 4.5% as memory and storage stocks decline",
+          "summary_pl": "Przecena w sektorze półprzewodników negatywnie wpływa na cały indeks.",
+          "category": "WAŻNE",
+          "impact": 4,
+          "direction": "SPADKOWY",
+          "sentiment_pl": "NIEKORZYSTNA",
+          "published_at": "2026-12-30T13:48+01:00",
+          "datetime_pl": "30.12.2026 13:48",
+          "source": "Google News Nasdaq / Opening Bell Daily",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9QTGI2bnJDZDJrNmhmN204UGRNZ05ZVTlIdUM2alhmR2lxSDFNYzMyY0lFY3NES0FFSDJVaUtDN0c4a3p3Zy0xYVAyWHhZeE1lczV4Q1lPTVo0Wk9IX2xoSG8yWWlzWHZOQVJOdllQVHJsMzFBckx0aGlIUQ?oc=5",
+          "ai": "gemini"
+        },
         {
           "id": "8d092fc63e286bad",
           "title_pl": "Kontrakty terminowe na akcje rosną przed protokołami posiedzeń Fed",
@@ -2382,21 +2427,6 @@
           "ai": "fallback"
         },
         {
-          "id": "db1fb2512cfe1568",
-          "title_pl": "Kontrakty terminowe Nasdaq zyskują na wartości, gdy inwestorzy przygotowują się na minuty Fed po dwudniowym spadku Przez Investing.com",
-          "title_original": "Nasdaq futures edge up as investors brace for Fed minutes after two-day slide By Investing.com",
-          "summary_pl": "Informacja makroekonomiczna (Google News Nasdaq / Investing.com), która może wpłynąć na nastroje na Nasdaq 100.",
-          "category": "RYNEK",
-          "impact": 3,
-          "direction": "SPADKOWY",
-          "sentiment_pl": "NIEKORZYSTNA",
-          "published_at": "2026-12-30T12:46+01:00",
-          "datetime_pl": "30.12.2026 12:46",
-          "source": "Google News Nasdaq / Investing.com",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVmZObGh3R0p4SE1hczFrMkxSV01LUlp2NDl1STVxakFHVGppQ25VNk1Ec19EVjNkTU15Z1puMnlSVzlmM3I1ZzV4WGx1VDNfUlBwS1FiU3R3UTh4OG5DNDc1cjF4VldrN1Bqd1ZsYzFQTXh2U255dnlWWTZBd29GY0hERThhRUJDcXJ0SUJUSjRlRk9RU0l3WWFMTWZQa2M0X01aWjZxNUVjajNSZXFNenlDdWpMZEREc3NhME93?oc=5",
-          "ai": "fallback"
-        },
-        {
           "id": "d3816c1344dfdec7",
           "title_pl": "Wall Street szuka wskazówek co do kolejnej podwyżki stóp",
           "title_original": "Wall Street looks for clues on next rate hike",
@@ -2412,10 +2442,25 @@
           "ai": "gemini"
         },
         {
+          "id": "bdfb830035f1b15a",
+          "title_pl": "Kontrakty na Nasdaq rosną przed protokołem Fed",
+          "title_original": "Nasdaq futures edge up as investors brace for Fed minutes after two-day slide",
+          "summary_pl": "Protokół Fed może wpłynąć na wyceny technologiczne i sentyment na giełdzie.",
+          "category": "RYNEK",
+          "impact": 3,
+          "direction": "SPADKOWY",
+          "sentiment_pl": "NIEKORZYSTNA",
+          "published_at": "2026-12-30T12:38+01:00",
+          "datetime_pl": "30.12.2026 12:38",
+          "source": "Investing.com Stocks",
+          "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-muted-after-wall-st-ends-lower-fed-mins-awaited-5106941",
+          "ai": "gemini"
+        },
+        {
           "id": "0f8ca4d812ed4b9a",
-          "title_pl": "Kontrakty terminowe na Wall St przyćmione w związku z utrzymującymi się wahaniami związanymi ze sztuczną inteligencją; Fed minut z beczki",
+          "title_pl": "Kontrakty na Wall Street osłabione przez obawy o AI",
           "title_original": "Wall St futures subdued as AI jitters persist; Fed minutes on tap",
-          "summary_pl": "Informacja makroekonomiczna (Investing.com Economy), która może wpłynąć na nastroje na Nasdaq 100.",
+          "summary_pl": "Utrzymujące się obawy wokół branży sztucznej inteligencji hamują wzrosty.",
           "category": "MAKRO",
           "impact": 3,
           "direction": "SPADKOWY",
@@ -2424,7 +2469,7 @@
           "datetime_pl": "30.12.2026 12:18",
           "source": "Investing.com Economy",
           "url": "https://www.investing.com/news/economy-news/wall-st-futures-subdued-as-ai-jitters-persist-fed-minutes-on-tap-5107219",
-          "ai": "fallback"
+          "ai": "gemini"
         },
         {
           "id": "7293530e3ddb5861",
@@ -2443,9 +2488,9 @@
         },
         {
           "id": "bd71e04023a2a2ae",
-          "title_pl": "Protokoły Fed pokażą debatę o inflacji",
+          "title_pl": "Protokół Fed ujawni debatę o inflacji",
           "title_original": "Fed minutes to detail debate over inflation, longer-term economic changes",
-          "summary_pl": "Oczekiwanie na publikację protokołów Fed podnosi rentowność obligacji i ogranicza apetyt na ryzyko.",
+          "summary_pl": "Szczegóły dyskusji Fed o stopach procentowych rzutują na kontrakty na Nasdaq.",
           "category": "MAKRO",
           "impact": 3,
           "direction": "NEUTRALNY",
@@ -2454,6 +2499,21 @@
           "datetime_pl": "30.12.2026 12:01",
           "source": "Google News Fed / Yahoo Finance",
           "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOb0VORjF0NlN4VGdKZ0NLY1EzQ2RKeEdEQ1dEOGtNaExSYUhvUlhuRmRRUGw0N2llUGdwN0ZmRWJubkFMWFlDbUlrS2lvY0l4ZFFlSTVYakZNRWNBN1NhUG92VjFBMjQyVlpoYUJlelJndG55ZDVpTGRGSTRrZkUxU0NIX1J0QjEwY3BWaWx4OFNsa2JqdWdYMTZqMA?oc=5",
+          "ai": "gemini"
+        },
+        {
+          "id": "723aef637781aea1",
+          "title_pl": "Akcje Lam Research spadają po decyzji ws. chipów z Chin",
+          "title_original": "Lam Stock Is Down $16 Since The China Chip Vote. New Tariffs Could Hurt It More",
+          "summary_pl": "Ograniczenia eksportowe i cła uderzają w amerykański sektor producentów sprzętu.",
+          "category": "WAŻNE",
+          "impact": 4,
+          "direction": "SPADKOWY",
+          "sentiment_pl": "NIEKORZYSTNA",
+          "published_at": "2026-12-30T11:55+01:00",
+          "datetime_pl": "30.12.2026 11:55",
+          "source": "Google News Geopolitics / Trefis",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOamhLdEhVYmgzTUJsbXR5eVpGOGxFbDc3aWxmZWxXYXoyMHhvaUZ3d2h1Z1R5Q1RNWDBUTVNMMW5BejZkaDJjWVM0RjMta3dtZXBLS0Y2TjFRaW0zLU9xYWZMZkVYNlVpRUR4dE1rQ0EtbHl1ajJrU1ludkVOamx6U3NJTzFzd29FRDE1NFBJVDBsR0ZCNmV5eGFuSjVJOHRvaVBxRGt4b3lhdTB5dWRoOEwtclFJTU00c1QwQTFVZm5VUFE?oc=5",
           "ai": "gemini"
         },
         {
@@ -2578,9 +2638,9 @@
         },
         {
           "id": "61b4ce9ad02f825f",
-          "title_pl": "Rentowności obligacji rosną przed protokołami Fed przy obawach o stopy",
+          "title_pl": "Rentowności obligacji rosną przed protokołem Fed",
           "title_original": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
-          "summary_pl": "Wyższe rentowności amerykańskich obligacji wywierają presję spadkową na technologiczny segment US100.",
+          "summary_pl": "Wyższe rentowności obligacji USA wywierają presję spadkową na spółki wzrostowe.",
           "category": "MAKRO",
           "impact": 3,
           "direction": "NEUTRALNY",
