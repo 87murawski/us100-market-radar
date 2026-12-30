@@ -270,6 +270,71 @@ def futures_reference(meta: dict, last_price: float, daily_prev: float | None, f
     return float(fallback), "vs wcześniejsze notowanie NQ=F"
 
 
+def recover_stale_nq_meta(meta: dict, m15, now: datetime) -> dict:
+    """Yahoo czasem zwraca HTTP 200 ze starym notowaniem NQ=F i poprzednim rozliczeniem.
+    Sprawdź inne odpowiedzi tego samego Yahoo tylko wtedy, gdy główne notowanie jest stare."""
+    if not schedule_open(now):
+        return meta
+
+    def quote(m):
+        if not isinstance(m, dict):
+            return None
+        price = _positive(m.get("regularMarketPrice"))
+        ts = _positive(m.get("regularMarketTime"))
+        if not price or not ts:
+            return None
+        try:
+            dt = datetime.fromtimestamp(int(ts), tz=timezone.utc)
+        except (OverflowError, OSError, ValueError):
+            return None
+        if dt > now + timedelta(minutes=5):
+            return None
+        return dt
+
+    current = quote(meta)
+    behind_bars = False
+    try:
+        if current is not None and m15 is not None and len(m15):
+            bar_time = m15.index[-1].to_pydatetime().astimezone(timezone.utc)
+            if bar_time <= now and bar_time > current:
+                behind_bars = True
+    except Exception:
+        pass
+
+    if current is not None and not futures_price_stale(now, current) and not behind_bars:
+        return meta
+
+    candidates = [
+        ("query2", "15m", "1d"),
+        ("query1", "1m", "1d"),
+        ("query2", "1m", "1d"),
+        ("query1", "15m", "1d"),
+    ]
+    best = meta if current is not None else {}
+    best_time = current
+    for host, interval, range_ in candidates:
+        url = (f"https://{host}.finance.yahoo.com/v8/finance/chart/NQ=F"
+               f"?interval={interval}&range={range_}&_t={int(time.time())}")
+        try:
+            alt = json.loads(http_get(url, timeout=8))["chart"]["result"][0]["meta"]
+            dt = quote(alt)
+        except Exception as e:  # noqa
+            log("chart meta zapas błąd:", host, interval, e)
+            continue
+        if dt is None or futures_price_stale(now, dt):
+            continue
+        if best_time is not None and dt <= best_time:
+            continue
+        # Całe notowanie pochodzi z jednej odpowiedzi, razem z odniesieniem zmiany dziennej.
+        if not _positive(alt.get("previousClose")):
+            continue
+        best, best_time = alt, dt
+        log("Cena NQ=F: pobrano nowsze notowanie z zapasowej odpowiedzi Yahoo:", host, interval,
+            pl_time(dt))
+        return best
+    return best if best else (meta if isinstance(meta, dict) else {})
+
+
 def fetch_market() -> dict:
     import yfinance as yf
 
@@ -299,6 +364,8 @@ def fetch_market() -> dict:
         meta = json.loads(raw)["chart"]["result"][0]["meta"]
     except Exception as e:  # noqa
         log("chart meta błąd:", e)
+
+    meta = recover_stale_nq_meta(meta, m15, now_utc())
 
     last_price = float(meta.get("regularMarketPrice") or m15["Close"].iloc[-1])
     if meta.get("regularMarketTime"):
