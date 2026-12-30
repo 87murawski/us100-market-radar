@@ -1,15 +1,30 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T01:25:54+01:00",
-  "updated_label": "Historia zaktualizowana: 30.12.2026 01:25 (czas PL)",
+  "updated_at": "2026-12-30T01:31:37+01:00",
+  "updated_label": "Historia zaktualizowana: 30.12.2026 01:31 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-30T00:25:54+00:00",
+  "last_headline_ai_at": "2026-12-30T00:31:37+00:00",
   "items": [
     {
+      "id": "a17937c201cbb228",
+      "title_pl": "Nasdaq liderem spadków na Wall Street w obliczu zniżek akcji technologicznych",
+      "title_original": "Nasdaq Leads Wall Street Losses As Tech Shares Slide",
+      "summary_pl": "Silna wyprzedaż technologicznego sektora ciągnie w dół cały indeks.",
+      "category": "RYNEK",
+      "impact": 3,
+      "direction": "SPADKOWY",
+      "sentiment_pl": "NIEKORZYSTNA",
+      "published_at": "2026-12-30T01:15+01:00",
+      "datetime_pl": "30.12.2026 01:15",
+      "source": "Google News Fed / BusinessToday Malaysia",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUkEtQWUtV1phTU9Lcy1UZEYwdXMtSHJ6NGFESmNDT2FRNE5NVkNqbU1kRTNKRU5YbTdNMzM4VmR5VzZ4Q3pnWEVBRWZBQVpqRERhTVhacmxwenE5ODNzNWZLbF9jWnZtUXp1MWtnbzVfeURVeEdUMHFabnV1dk5YazdkdGV6OFZLLVJjamZnUkVzRmpiaHRydE9jMUFUQQ?oc=5",
+      "ai": "gemini"
+    },
+    {
       "id": "7c1b294e949da4d8",
-      "title_pl": "Kontrakty terminowe w USA bez wyraźnego kierunku przed publikacją protokołu Fed",
+      "title_pl": "Kontrakty na akcje w USA stabilne po niższym zamknięciu Wall Street; oczekiwanie na protokół z Fed",
       "title_original": "U.S. stock futures muted after Wall St ends lower; Fed mins awaited",
-      "summary_pl": "Inwestorzy wstrzymują się z dużymi pozycjami w oczekiwaniu na wskazówki dotyczące przyszłej polityki stóp.",
+      "summary_pl": "Rynek czeka na wskazówki z protokołu Fed przy braku silnych impulsów.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -37,9 +52,9 @@
     },
     {
       "id": "788c27a28f53d87f",
-      "title_pl": "S&P 500 i Nasdaq spadają z powodu obaw o sztuczną inteligencję i rentowności obligacji",
+      "title_pl": "S&P 500 i Nasdaq spadają z powodu obaw o sztuczną inteligencję i rosnących rentowności obligacji skarbowych",
       "title_original": "S&P 500 and Nasdaq fall on AI worries and rising Treasury yields",
-      "summary_pl": "Rosnące rentowności amerykańskich obligacji skarbowych i obawy o rynek AI negatywnie odbijają się na wycenach spółek technologicznych.",
+      "summary_pl": "Obawy o AI oraz droższe obligacje wywierają presję na technologiczny indeks.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -82,9 +97,9 @@
     },
     {
       "id": "903f2499c8c193ff",
-      "title_pl": "Trump sugeruje motywy giełdowe stojące za jego atakami militarnymi: „Rajd Kuby?”",
+      "title_pl": "Trump sugeruje motyw giełdowy za swoimi uderzeniami wojskowymi: 'raj na Kubie?'",
       "title_original": "Trump suggests stock market motive behind his military strikes: ‘Cuba rally?’",
-      "summary_pl": "Wiadomość rynkowa (Google News Geopolitics / The Independent) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "summary_pl": "Polityczne komentarze dotyczące rynków zwiększają krótkoterminową zmi.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "NEUTRALNY",
@@ -93,7 +108,7 @@
       "datetime_pl": "29.12.2026 23:16",
       "source": "Google News Geopolitics / The Independent",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVWRDRExVTzBtSWRIWFBXaDF4eEEyVW44YnFSbWVmakFEMjdycTFtMHR3ekY4MXVnNnFQU1F6WWpzbnptTU9iNDJPX1E3Q285ODRnMVRwQllLUGZPcGhUNjBXZmpJNGlyNjl3bEJCUUgzeFZ5M1NyRUppa2ZRRzdxSmFhUXZHbWNCQnBoTndXTXVlZUV6MVl1Z1AxZEhReW9Idkd5NWdzem1ndw?oc=5",
-      "ai": "fallback"
+      "ai": "gemini"
     },
     {
       "id": "4db61de1a56284e7",
@@ -438,6 +453,21 @@
       "datetime_pl": "29.12.2026 16:51",
       "source": "Yahoo Finance NVDA",
       "url": "https://247wallst.com/investing/2026/12/29/nvidia-already-took-a-4-5-billion-hit-from-china-restrictions-anyone-investing-in-the-stock-needs-to-watch-jan-1/?.tsrc=rss",
+      "ai": "gemini"
+    },
+    {
+      "id": "8a07b153fd16039e",
+      "title_pl": "S&P 500 spada po naruszeniu bezpieczeństwa Google w obliczu rosnących rentowności obligacji",
+      "title_original": "S&P 500 falls on Google breach as bond yields rise",
+      "summary_pl": "Problemy bezpieczeństwa giganta technologicznego zbiegają się ze wzrostem rentowności.",
+      "category": "RYNEK",
+      "impact": 3,
+      "direction": "SPADKOWY",
+      "sentiment_pl": "NIEKORZYSTNA",
+      "published_at": "2026-12-29T16:39+01:00",
+      "datetime_pl": "29.12.2026 16:39",
+      "source": "Google News Nasdaq / Yahoo Finance Singapore",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9JMS1TV0FqeEc3MURmbHNOeXVsSlRRTUJJSGpsNXlZWlBVdjA2cGhTN0QwenE2ekc2VWJEQk1lSXN2VDdrNERmVDY5SEhrWE9PU3JHOVFHXzNVRVRKYVhVS25YZERKU1ZrZTJwSkczd2hNZGR3SG5PdUxtT1FNLWc?oc=5",
       "ai": "gemini"
     },
     {
@@ -1880,15 +1910,30 @@
     {
       "date": "2026-12-30",
       "date_pl": "środa, 30.12.2026",
-      "headline_pl": "Kontrakty w USA bez wyraźnego kierunku przed publikacją protokołu Fed",
+      "headline_pl": "Nasdaq liderem spadków na Wall Street w obliczu zniżek akcji technologicznych i oczekiwania na protokół z Fed",
       "headline_source": "gemini",
-      "items_sig": "08635399242c",
+      "items_sig": "76fdeb723e39",
       "items": [
         {
+          "id": "a17937c201cbb228",
+          "title_pl": "Nasdaq liderem spadków na Wall Street w obliczu zniżek akcji technologicznych",
+          "title_original": "Nasdaq Leads Wall Street Losses As Tech Shares Slide",
+          "summary_pl": "Silna wyprzedaż technologicznego sektora ciągnie w dół cały indeks.",
+          "category": "RYNEK",
+          "impact": 3,
+          "direction": "SPADKOWY",
+          "sentiment_pl": "NIEKORZYSTNA",
+          "published_at": "2026-12-30T01:15+01:00",
+          "datetime_pl": "30.12.2026 01:15",
+          "source": "Google News Fed / BusinessToday Malaysia",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUkEtQWUtV1phTU9Lcy1UZEYwdXMtSHJ6NGFESmNDT2FRNE5NVkNqbU1kRTNKRU5YbTdNMzM4VmR5VzZ4Q3pnWEVBRWZBQVpqRERhTVhacmxwenE5ODNzNWZLbF9jWnZtUXp1MWtnbzVfeURVeEdUMHFabnV1dk5YazdkdGV6OFZLLVJjamZnUkVzRmpiaHRydE9jMUFUQQ?oc=5",
+          "ai": "gemini"
+        },
+        {
           "id": "7c1b294e949da4d8",
-          "title_pl": "Kontrakty terminowe w USA bez wyraźnego kierunku przed publikacją protokołu Fed",
+          "title_pl": "Kontrakty na akcje w USA stabilne po niższym zamknięciu Wall Street; oczekiwanie na protokół z Fed",
           "title_original": "U.S. stock futures muted after Wall St ends lower; Fed mins awaited",
-          "summary_pl": "Inwestorzy wstrzymują się z dużymi pozycjami w oczekiwaniu na wskazówki dotyczące przyszłej polityki stóp.",
+          "summary_pl": "Rynek czeka na wskazówki z protokołu Fed przy braku silnych impulsów.",
           "category": "MAKRO",
           "impact": 3,
           "direction": "SPADKOWY",
@@ -1919,15 +1964,15 @@
     {
       "date": "2026-12-29",
       "date_pl": "wtorek, 29.12.2026",
-      "headline_pl": "Nasdaq i S&P 500 spadają z powodu obaw o sztuczną inteligencję, rentowności obligacji oraz ograniczeń chipów dla Chin",
+      "headline_pl": "Spadki na Nasdaq i S&P 500 pod presją obaw o sztuczną inteligencję, ograniczeń chipów dla Chin i wzrostu rentowności",
       "headline_source": "gemini",
-      "items_sig": "e5e2efeb5964",
+      "items_sig": "46906ee81d73",
       "items": [
         {
           "id": "788c27a28f53d87f",
-          "title_pl": "S&P 500 i Nasdaq spadają z powodu obaw o sztuczną inteligencję i rentowności obligacji",
+          "title_pl": "S&P 500 i Nasdaq spadają z powodu obaw o sztuczną inteligencję i rosnących rentowności obligacji skarbowych",
           "title_original": "S&P 500 and Nasdaq fall on AI worries and rising Treasury yields",
-          "summary_pl": "Rosnące rentowności amerykańskich obligacji skarbowych i obawy o rynek AI negatywnie odbijają się na wycenach spółek technologicznych.",
+          "summary_pl": "Obawy o AI oraz droższe obligacje wywierają presję na technologiczny indeks.",
           "category": "RYNEK",
           "impact": 3,
           "direction": "SPADKOWY",
@@ -1970,9 +2015,9 @@
         },
         {
           "id": "903f2499c8c193ff",
-          "title_pl": "Trump sugeruje motywy giełdowe stojące za jego atakami militarnymi: „Rajd Kuby?”",
+          "title_pl": "Trump sugeruje motyw giełdowy za swoimi uderzeniami wojskowymi: 'raj na Kubie?'",
           "title_original": "Trump suggests stock market motive behind his military strikes: ‘Cuba rally?’",
-          "summary_pl": "Wiadomość rynkowa (Google News Geopolitics / The Independent) dotycząca spółek lub nastrojów na giełdzie USA.",
+          "summary_pl": "Polityczne komentarze dotyczące rynków zwiększają krótkoterminową zmi.",
           "category": "WAŻNE",
           "impact": 4,
           "direction": "NEUTRALNY",
@@ -1981,7 +2026,7 @@
           "datetime_pl": "29.12.2026 23:16",
           "source": "Google News Geopolitics / The Independent",
           "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVWRDRExVTzBtSWRIWFBXaDF4eEEyVW44YnFSbWVmakFEMjdycTFtMHR3ekY4MXVnNnFQU1F6WWpzbnptTU9iNDJPX1E3Q285ODRnMVRwQllLUGZPcGhUNjBXZmpJNGlyNjl3bEJCUUgzeFZ5M1NyRUppa2ZRRzdxSmFhUXZHbWNCQnBoTndXTXVlZUV6MVl1Z1AxZEhReW9Idkd5NWdzem1ndw?oc=5",
-          "ai": "fallback"
+          "ai": "gemini"
         },
         {
           "id": "4db61de1a56284e7",
@@ -2326,6 +2371,21 @@
           "datetime_pl": "29.12.2026 16:51",
           "source": "Yahoo Finance NVDA",
           "url": "https://247wallst.com/investing/2026/12/29/nvidia-already-took-a-4-5-billion-hit-from-china-restrictions-anyone-investing-in-the-stock-needs-to-watch-jan-1/?.tsrc=rss",
+          "ai": "gemini"
+        },
+        {
+          "id": "8a07b153fd16039e",
+          "title_pl": "S&P 500 spada po naruszeniu bezpieczeństwa Google w obliczu rosnących rentowności obligacji",
+          "title_original": "S&P 500 falls on Google breach as bond yields rise",
+          "summary_pl": "Problemy bezpieczeństwa giganta technologicznego zbiegają się ze wzrostem rentowności.",
+          "category": "RYNEK",
+          "impact": 3,
+          "direction": "SPADKOWY",
+          "sentiment_pl": "NIEKORZYSTNA",
+          "published_at": "2026-12-29T16:39+01:00",
+          "datetime_pl": "29.12.2026 16:39",
+          "source": "Google News Nasdaq / Yahoo Finance Singapore",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9JMS1TV0FqeEc3MURmbHNOeXVsSlRRTUJJSGpsNXlZWlBVdjA2cGhTN0QwenE2ekc2VWJEQk1lSXN2VDdrNERmVDY5SEhrWE9PU3JHOVFHXzNVRVRKYVhVS25YZERKU1ZrZTJwSkczd2hNZGR3SG5PdUxtT1FNLWc?oc=5",
           "ai": "gemini"
         },
         {
