@@ -14,7 +14,7 @@ import json
 import re
 from datetime import datetime, timedelta, timezone
 
-ANALYSIS_VERSION = 3
+ANALYSIS_VERSION = 4
 WARSAW = None
 pl_number = None
 pl_pct = None
@@ -269,16 +269,87 @@ def build_facts(market: dict, trend: dict, news: list, now: datetime, *, price_b
     f["headlines"] = heads
     f["headline_ids_all"] = sorted({n.get("id") for _, imp, n in items if imp >= 4 and n.get("id")})
 
+    st_val = f.get("trend") or "BRAK PRZEWAGI"
+    trend_confirmed = st_val in ("WZROSTOWY", "SPADKOWY") and bool(trend.get("confirmed", True))
+    if "edge_strong" in trend:
+        trend_strong = bool(trend["edge_strong"]) and trend_confirmed
+    else:
+        gap_atr = trend.get("ema_gap_atr")
+        rsi_v = f.get("rsi14")
+        strength_v = trend.get("strength")
+        chg_v = trend.get("source_change_pct") if trend.get("source_change_pct") is not None else f.get("change_pct")
+        ema_aligned = (
+            (st_val == "WZROSTOWY" and trend.get("ema20") is not None and trend.get("ema50") is not None and float(trend["ema20"]) > float(trend["ema50"]))
+            or (st_val == "SPADKOWY" and trend.get("ema20") is not None and trend.get("ema50") is not None and float(trend["ema20"]) < float(trend["ema50"]))
+        )
+        strong_by_metrics = (
+            rsi_v is not None and chg_v is not None
+            and abs(float(rsi_v) - 50.0) >= 8.0 and abs(float(chg_v)) >= 0.25
+            and ((gap_atr is not None and abs(float(gap_atr)) >= 0.45) or (gap_atr is None and ema_aligned))
+        )
+        strong_by_strength = (
+            strength_v is not None
+            and ((st_val == "WZROSTOWY" and float(strength_v) >= 65.0)
+                 or (st_val == "SPADKOWY" and float(strength_v) <= 35.0))
+        )
+        trend_strong = bool(trend_confirmed and (strong_by_metrics or strong_by_strength))
+    f["trend_confirmed"] = trend_confirmed
+    f["trend_strong"] = trend_strong
+
+    # Ostatni odczyt makro z wartością rzeczywistą i zaskoczeniem względem prognozy (do 6h wstecz)
+    latest_macro = None
+    for n in news or []:
+        ma = n.get("macro_actual")
+        if not isinstance(ma, dict):
+            continue
+        t = n.get("_published")
+        if t is None:
+            try:
+                t = datetime.fromisoformat(n.get("published_at"))
+            except Exception:
+                continue
+        if t.tzinfo is None:
+            t = t.replace(tzinfo=timezone.utc)
+        age_h = (now - t).total_seconds() / 3600.0
+        if not (-0.25 <= age_h <= 6.0):
+            continue
+        if latest_macro is None or t > latest_macro[0]:
+            latest_macro = (t, {
+                "time_pl": t.astimezone(WARSAW).strftime("%H:%M"),
+                "label_pl": ma.get("label_pl") or n.get("title_pl"),
+                "actual": ma.get("actual"),
+                "forecast": ma.get("forecast"),
+                "previous": ma.get("previous"),
+                "surprise_pl": ma.get("surprise_pl") or "",
+                "title_pl": n.get("title_pl") or ma.get("title_pl") or "",
+            })
+    if latest_macro:
+        f["latest_macro_actual"] = latest_macro[1]
+
     ev = None
+    macro_60 = []
     for e in ((calendar or {}).get("events") or []):
         try:
             t = datetime.fromisoformat(e.get("time_utc") or e.get("time_pl"))
         except Exception:
             continue
-        dt_h = (t - now).total_seconds() / 3600.0
-        if -0.25 <= dt_h <= 6 and e.get("importance") in ("wysoka", "średnia"):
-            if ev is None or t < ev[0]:
-                ev = (t, e)
+        dt_min = (t - now).total_seconds() / 60.0
+        dt_h = dt_min / 60.0
+        if e.get("importance") in ("wysoka", "średnia"):
+            if 0 <= dt_min <= 60:
+                macro_60.append((t, {
+                    "title_pl": e.get("title_pl"),
+                    "time_pl": t.astimezone(WARSAW).strftime("%H:%M"),
+                    "importance": e.get("importance"),
+                    "minutes": int(round(dt_min)),
+                    "forecast": e.get("forecast") or "",
+                }))
+            if -0.25 <= dt_h <= 6:
+                if ev is None or t < ev[0]:
+                    ev = (t, e)
+    if macro_60:
+        macro_60.sort(key=lambda x: x[0])
+        f["macro_next_60m"] = [x[1] for x in macro_60[:3]]
     if ev:
         t, e = ev
         f["next_event"] = {"title_pl": e.get("title_pl"), "time_pl": t.astimezone(WARSAW).strftime("%H:%M"),
@@ -318,6 +389,16 @@ def facts_for_prompt(f: dict) -> dict:
         out["uwaga_poziomy"] = "EMA i lokalne szczyty/dołki przeliczone z QQQ na skalę wyświetlanej ceny"
     if f.get("qqq_live_pct") is not None:
         out["qqq_na_zywo"] = pl_pct(float(f["qqq_live_pct"])) + " (" + str(f.get("qqq_live_time")) + ")"
+    out["przewaga_potwierdzona"] = bool(f.get("trend_strong"))
+    if f.get("macro_next_60m"):
+        out["makro_za_60_min"] = [
+            e["time_pl"] + " " + str(e["title_pl"]) + " (za " + str(e["minutes"]) + " min"
+            + (", prognoza " + e["forecast"] if e.get("forecast") else "") + ")"
+            for e in f["macro_next_60m"]
+        ]
+    if f.get("latest_macro_actual"):
+        m = f["latest_macro_actual"]
+        out["ostatni_odczyt_makro"] = m["time_pl"] + " " + m["title_pl"]
     if f.get("next_event"):
         e = f["next_event"]
         out["najblizsze_wydarzenie_makro"] = e["time_pl"] + " " + str(e["title_pl"]) + " (ważność " + str(e["importance"]) + ", za " + str(e["minutes"]) + " min)"
@@ -339,8 +420,11 @@ def build_analysis_prompt(f: dict, prev_text: str | None) -> str:
         "Zasady:\n"
         "- Używaj wyłącznie liczb z danych. Liczby po polsku: spacja jako separator tysięcy, przecinek dziesiętny (np. 27 746,2; -0,64%).\n"
         "- Nazwij źródło ceny dokładnie jak w polu zrodlo_ceny. Nigdy nie pisz, że cena jest z XTB.\n"
-        "- Nie przecz etykietom: przy tendencja_15m = SPADKOWY nie pisz, że tendencja jest wzrostowa ani że kupujący mają przewagę; przy WZROSTOWY odwrotnie; "
-        "przy KONSOLIDACJA napisz, że nie ma wyraźnej przewagi.\n"
+        "- Nie przecz etykietom i nie obiecuj przewagi bez potwierdzenia: NIGDY nie pisz, że kupujący albo sprzedający mają przewagę, "
+        "jeśli tendencja_15m to BRAK PRZEWAGI/KONSOLIDACJA albo przewaga_potwierdzona = false; wtedy napisz wprost: „brak wyraźnej przewagi”. "
+        "Przy tendencja_15m = SPADKOWY nie pisz o tendencji wzrostowej; przy WZROSTOWY odwrotnie.\n"
+        "- Jeśli w danych jest pole makro_za_60_min, ZAWSZE wymień zaplanowane publikacje z godziną. "
+        "Jeśli jest pole ostatni_odczyt_makro, podaj wynik i zaskoczenie względem prognozy.\n"
         "- Bez ogólników typu „kierunek warto potwierdzić na wykresie”, „inwestorzy oceniają sytuację”. Bez rekomendacji kupna/sprzedaży.\n"
         "- Nie powtarzaj poprzedniej analizy; jeśli coś się zmieniło (cena, poziomy, nowa wiadomość), napisz co.\n"
         "- Nie używaj długich myślników.\n"
@@ -394,15 +478,22 @@ def validate_analysis(text: str, f: dict) -> tuple[bool, str]:
     st = f.get("trend")
     up_claim = re.search(r"(tendencj\w*|trend\w*)\s+(jest\s+)?wzrostow|kupując\w*\s+mają\s+przewagę|przewagę\s+mają\s+kupując", low)
     down_claim = re.search(r"(tendencj\w*|trend\w*)\s+(jest\s+)?spadkow|sprzedając\w*\s+mają\s+przewagę|przewagę\s+mają\s+sprzedając", low)
+    edge_up = re.search(r"kupując\w*\s+mają\s+przewagę|przewagę\s+mają\s+kupując", low)
+    edge_down = re.search(r"sprzedając\w*\s+mają\s+przewagę|przewagę\s+mają\s+sprzedając", low)
     if st == "SPADKOWY" and up_claim:
         return False, "przeczy tendencji SPADKOWY"
     if st == "WZROSTOWY" and down_claim:
         return False, "przeczy tendencji WZROSTOWY"
-    if st == "KONSOLIDACJA" and (up_claim or down_claim):
+    if st in ("KONSOLIDACJA", "BRAK PRZEWAGI") and (up_claim or down_claim):
         m = up_claim or down_claim
         frag = low[max(0, m.start() - 60):m.end() + 20]
         if "teraz" not in frag:
-            return False, "przeczy tendencji KONSOLIDACJA"
+            return False, "przeczy tendencji " + str(st)
+    if not f.get("trend_strong") and (edge_up or edge_down):
+        return False, "twierdzi o przewadze mimo braku silnego potwierdzenia"
+    if f.get("macro_next_60m"):
+        if not any(e.get("time_pl") and e["time_pl"] in t for e in f["macro_next_60m"]):
+            return False, "brak godziny nadchodzącego odczytu makro (za <= 60 min)"
     if re.search(r"\bXTB\b", t) and not re.search(r"nie\s+XTB", t):
         return False, "wspomina XTB"
     if "\u2014" in t:
@@ -447,12 +538,16 @@ def _edge_sentence(f: dict) -> str:
     if res:
         parts.append("opór " + pl_number(res[0]["level"], 1) + " (" + res[0]["what"] + ")")
     lv = ("Najbliższe poziomy: " + ", ".join(parts) + ". ") if parts else ""
-    if st == "SPADKOWY":
+    if st == "SPADKOWY" and f.get("trend_strong"):
         edge = "Tendencja 15m jest spadkowa, przewagę mają sprzedający"
-    elif st == "WZROSTOWY":
+    elif st == "WZROSTOWY" and f.get("trend_strong"):
         edge = "Tendencja 15m jest wzrostowa, przewagę mają kupujący"
+    elif st == "SPADKOWY":
+        edge = "Tendencja 15m jest umiarkowanie spadkowa, ale bez wyraźnej przewagi sprzedających"
+    elif st == "WZROSTOWY":
+        edge = "Tendencja 15m jest umiarkowanie wzrostowa, ale bez wyraźnej przewagi kupujących"
     else:
-        edge = "Tendencja 15m to konsolidacja, bez wyraźnej przewagi żadnej ze stron"
+        edge = "Tendencja 15m: brak wyraźnej przewagi żadnej ze stron"
     if mv and mv != st:
         mvs = {"WZROSTOWY": "w górę", "SPADKOWY": "w dół", "KONSOLIDACJA": "w bok"}.get(mv, str(mv).lower())
         edge += ", a strzałka „teraz” pokazuje ruch " + mvs
@@ -480,12 +575,21 @@ def fallback_concrete(f: dict) -> str:
     s1 += "."
     s2 = _edge_sentence(f)
     hs = f.get("headlines") or []
-    if hs:
+    lm = f.get("latest_macro_actual")
+    if lm:
+        s3 = "Ostatni odczyt makro (" + lm["time_pl"] + "): " + lm["title_pl"]
+        if hs and hs[0]["title_pl"] != lm["title_pl"]:
+            s3 += "; wiadomość (" + hs[0]["time_pl"] + "): „" + hs[0]["title_pl"] + "”"
+    elif hs:
         h = hs[0]
         s3 = "Ostatnia ważna wiadomość (" + h["time_pl"] + "): „" + h["title_pl"] + "”"
     else:
         s3 = "Brak nowych ważnych wiadomości"
-    if f.get("next_event"):
+    m60 = f.get("macro_next_60m") or []
+    if m60:
+        ev_txt = ", ".join(str(e["title_pl"]) + " o " + e["time_pl"] for e in m60)
+        s3 += "; w ciągu 60 min makro: " + ev_txt
+    elif f.get("next_event"):
         e = f["next_event"]
         s3 += "; dalej uwaga na " + str(e["title_pl"]) + " o " + e["time_pl"]
     else:

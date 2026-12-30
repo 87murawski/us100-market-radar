@@ -65,7 +65,11 @@ class Version113Test {
         assertEquals(trend, snap.trendSource)
         val expectedMove = now.epochSecond - if (trend == "QQQ") 30 else 600
         assertEquals(expectedMove, snap.moveNowBarSec)
-        assertEquals("-0,08% · vs poprzednie rozliczenie NQ=F", data.changePl)
+        if (trend == "QQQ") {
+            assertEquals("-0,29% · vs zamknięcie ^NDX", data.changePl)
+        } else {
+            assertEquals("-0,08% · vs poprzednie rozliczenie NQ=F", data.changePl)
+        }
         if (qqqFresh) {
             assertTrue(data.liveQqqLabel.startsWith("QQQ na żywo:"))
             assertTrue(data.liveQqq15mLabel.startsWith("15 min:"))

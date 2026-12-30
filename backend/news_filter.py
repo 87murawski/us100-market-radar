@@ -85,6 +85,10 @@ OIL_SHOCK = _rx(r"(jump|jumps|surge|surges|spike|spikes|soar|soars|plunge|plunge
 MEGA = _rx(
     r"(\bnvidia\b|\bnvda\b|\bapple\b|\baapl\b|\bmicrosoft\b|\bmsft\b|\balphabet\b|\bgoogle\b|\bamazon\b|\bmeta\b|facebook|"
     r"\btesla\b|\btsla\b|\bbroadcom\b|\bavgo\b|\bamd\b|\bmicron\b|\bnetflix\b|\bcostco\b|\bpalantir\b|magnificent (seven|7)|megacaps?|mega-caps?|big tech)")
+AI_LEADERS = _rx(
+    r"\b(nvidia|nvda|apple|aapl|microsoft|msft|alphabet|google|amazon|amzn|meta|tesla|tsla|spacex|openai|anthropic)\b")
+MAJOR_OUTLET = _rx(
+    r"\b(nyt|new york times|wsj|wall street journal|bloomberg|reuters|financial times|ft|the information)\b")
 SEMIS = _rx(r"(semiconductors?|chip ?(makers?|stocks|shares)|chips?\b|\basml\b|\btsmc\b|\bintel\b|chip sector|ai stocks|ai chip)")
 MOVE = _rx(
     r"(\bfall|\bfell|\bdrop|slump|\bsink|sank|plunge|tumble|\bslide|slid|sliding|selloff|sell-off|sell off|lower|losses|rout\b|crash|"
@@ -92,7 +96,7 @@ MOVE = _rx(
 MEGA_EVENT = _rx(
     r"(earnings|results|guidance|outlook cut|revenue|profit|forecast cuts?|warns|warning|recall|antitrust|lawsuit|probe|investigation|"
     r"charges?|charged|export|ban|banned|restrict\w*|tariffs?|deal|acquires?|acquisition|merger|layoffs?|cuts \d|ceo|resigns?|steps down|"
-    r"beats?|miss(es)?|shares|stock)")
+    r"beats?|miss(es)?|shares|stock|cut(s|ting)? off|cuts? access|block(s|ed)?|breach|hack\w*|leak\w*|covert\w*|secret\w*|subpoena)")
 PCT = _rx(r"(\d+(?:\.\d+)?)\s?%")
 
 BEAR = _rx(
@@ -114,7 +118,9 @@ FOREIGN_ECON = _rx(
     r"\bboe\b|\becb\b|\bboj\b|pboc|new zealand|sweden|norway|korea|india|brazil|mexico|turkey|russia|russian)")
 MAJOR_US_PRINT = _rx(
     r"(\bcpi\b|consumer price|\bpce\b|payrolls?|nonfarm|non-farm|\bnfp\b|unemployment rate|jobless claims|initial claims|"
-    r"\bgdp\b|retail sales|\bism\b|\bpmi\b|consumer confidence|consumer sentiment|jolts|durable goods|ppi\b|producer price|"
+    r"\bgdp\b|retail sales|\bism\b|\bpmi\b|chicago pmi|crude oil inventories|eia crude|oil inventories|gasoline inventories|"
+    r"pending home sales|existing home sales|new home sales|case-shiller|empire state|philly fed|"
+    r"consumer confidence|consumer sentiment|jolts|durable goods|ppi\b|producer price|"
     r"fomc|fed (rate )?decision|rate decision)")
 FJ_PRODUCT = _rx(
     r"(interest rate probabil|implied volatil|correlation matrix|currency strength|fjelite|economic outlook -|"
@@ -214,9 +220,172 @@ def is_geo_keep(title: str) -> bool:
     return bool(GEO_KEEP_111.search(t)) and bool(re.search(r"cuba|cuban|havana|iran|israel|taiwan|china|russia|ukraine|trump|u\.?s\.?", t))
 
 
+
+_NUM_UNIT_RE = re.compile(r"([-+]?\d+(?:[.,]\d+)?)\s*(%|k|m|b)?", re.I)
+_ACTUAL_RE = re.compile(r"\bactual\s*[:=]?\s*([-+]?\d+(?:[.,]\d+)?\s*(?:%|k|m|b)?)", re.I)
+_FORECAST_RE = re.compile(r"\b(?:forecast|est\.?|consensus)\s*[:=]?\s*([-+]?\d+(?:[.,]\d+)?\s*(?:%|k|m|b)?)", re.I)
+_PREVIOUS_RE = re.compile(r"\b(?:previous|prior)\s*[:=]?\s*([-+]?\d+(?:[.,]\d+)?\s*(?:%|k|m|b)?)", re.I)
+
+_MACRO_PL_NAMES = [
+    (r"chicago pmi", "Chicago PMI"),
+    (r"crude oil inventories|eia crude", "Zapasy ropy w USA (EIA)"),
+    (r"gasoline inventories", "Zapasy benzyny w USA (EIA)"),
+    (r"initial jobless claims|jobless claims|unemployment claims", "Wnioski o zasiłek dla bezrobotnych (USA)"),
+    (r"nonfarm payrolls|non-farm payrolls|\bnfp\b", "Raport z rynku pracy USA (NFP)"),
+    (r"unemployment rate", "Stopa bezrobocia w USA"),
+    (r"core cpi", "Inflacja bazowa CPI w USA"),
+    (r"\bcpi\b|consumer price", "Inflacja CPI w USA"),
+    (r"core pce", "Inflacja bazowa PCE w USA"),
+    (r"\bpce\b", "Inflacja PCE w USA"),
+    (r"core ppi", "Inflacja bazowa PPI w USA"),
+    (r"\bppi\b|producer price", "Inflacja PPI w USA"),
+    (r"ism manufacturing", "ISM przemysł USA"),
+    (r"ism services|ism non-manufacturing", "ISM usługi USA"),
+    (r"retail sales", "Sprzedaż detaliczna w USA"),
+    (r"\bgdp\b", "PKB USA"),
+    (r"pending home sales", "Sprzedaż domów w toku (USA)"),
+    (r"existing home sales", "Sprzedaż domów na rynku wtórnym (USA)"),
+    (r"new home sales", "Sprzedaż nowych domów (USA)"),
+    (r"consumer confidence", "Zaufanie konsumentów w USA"),
+    (r"consumer sentiment|michigan", "Nastroje konsumentów w USA (UoM)"),
+    (r"jolts", "Wolne miejsca pracy JOLTS (USA)"),
+    (r"durable goods", "Zamówienia na dobra trwałe (USA)"),
+    (r"philly fed", "Indeks Philly Fed (USA)"),
+    (r"empire state", "Indeks NY Empire State (USA)"),
+    (r"\bpmi\b", "PMI USA"),
+]
+
+
+def _parse_val_unit(s: str) -> tuple[float | None, str]:
+    m = _NUM_UNIT_RE.search(s or "")
+    if not m:
+        return None, ""
+    try:
+        v = float(m.group(1).replace(",", "."))
+    except ValueError:
+        return None, ""
+    return v, (m.group(2) or "").upper()
+
+
+def _pl_val(s: str) -> str:
+    return re.sub(r"\s+", "", (s or "").strip()).replace(".", ",")
+
+
+def parse_macro_actual(title: str) -> dict | None:
+    """Parsuje odczyty makro z depesz FinancialJuice: 'Actual X (Forecast Y, Previous Z)'.
+    Zwraca słownik z oceną zaskoczenia, wpływem (3 lub 4), kierunkiem i czystym tytułem PL, albo None."""
+    raw = strip_wire_prefix(title)
+    if not raw:
+        return None
+    t = raw.lower()
+    ma = _ACTUAL_RE.search(raw)
+    if not ma:
+        return None
+    us_like = bool(US_MARK.search(t)) or bool(re.search(r"chicago pmi|eia crude|philly fed|empire state|ism |jolts|nonfarm|non-farm", t))
+    if not us_like:
+        return None
+    if FOREIGN_ECON.search(t) and not US_MARK.search(t):
+        return None
+    if not (MAJOR_US_PRINT.search(t) or MACRO.search(t)):
+        return None
+
+    actual_str = ma.group(1).strip()
+    mf = _FORECAST_RE.search(raw)
+    mp = _PREVIOUS_RE.search(raw)
+    forecast_str = mf.group(1).strip() if mf else ""
+    prev_str = mp.group(1).strip() if mp else ""
+
+    a_val, a_unit = _parse_val_unit(actual_str)
+    f_val, f_unit = _parse_val_unit(forecast_str) if forecast_str else (None, "")
+
+    is_inflation_or_claims = bool(re.search(r"\bcpi\b|\bpce\b|\bppi\b|inflation|unemployment|jobless|initial claims", t))
+    is_oil = bool(re.search(r"crude oil inventories|eia crude|oil inventories|gasoline inventories", t))
+    is_pmi = bool(re.search(r"\bpmi\b|\bism\b|confidence|sentiment|philly fed|empire state", t))
+    is_jobs = bool(re.search(r"nonfarm|non-farm|\bnfp\b|\badp\b", t))
+
+    diff = None
+    big_surprise = False
+    surprise_pl = ""
+    direction = "NEUTRALNY"
+
+    if a_val is not None and f_val is not None:
+        diff = a_val - f_val
+        if abs(diff) < 1e-6:
+            surprise_pl = "zgodnie z prognozą"
+        elif diff > 0:
+            surprise_pl = "powyżej prognozy"
+        else:
+            surprise_pl = "poniżej prognozy"
+
+        if is_oil:
+            big_surprise = abs(diff) >= 2.0
+            if abs(diff) >= 1.5:
+                direction = "SPADKOWY" if diff > 0 else "WZROSTOWY"
+        elif is_pmi:
+            big_surprise = abs(diff) >= 1.5
+            if abs(diff) >= 0.5:
+                direction = "WZROSTOWY" if diff > 0 else "SPADKOWY"
+        elif is_jobs:
+            big_surprise = abs(diff) >= 35.0
+            if abs(diff) >= 10.0:
+                direction = "WZROSTOWY" if diff > 0 else "SPADKOWY"
+        elif is_inflation_or_claims:
+            if a_unit == "K":
+                big_surprise = abs(diff) >= 15.0
+                if abs(diff) >= 5.0:
+                    direction = "SPADKOWY" if diff > 0 else "WZROSTOWY"
+            else:
+                big_surprise = abs(diff) >= 0.2
+                if abs(diff) >= 0.05:
+                    direction = "SPADKOWY" if diff > 0 else "WZROSTOWY"
+        elif a_unit == "%":
+            big_surprise = abs(diff) >= 0.2
+            if abs(diff) >= 0.05:
+                direction = "WZROSTOWY" if diff > 0 else "SPADKOWY"
+        else:
+            rel = abs(diff) / max(abs(f_val), 1.0)
+            big_surprise = rel >= 0.15 and abs(diff) >= 0.5
+            if rel >= 0.05:
+                direction = "WZROSTOWY" if diff > 0 else "SPADKOWY"
+
+    label_pl = None
+    for pat, pl in _MACRO_PL_NAMES:
+        if re.search(pat, t):
+            label_pl = pl
+            break
+    if not label_pl:
+        prefix = raw[:ma.start()].strip(" :-–")
+        label_pl = prefix or "Odczyt makro USA"
+
+    details = []
+    if forecast_str:
+        details.append(f"prognoza {_pl_val(forecast_str)}")
+    if prev_str:
+        details.append(f"poprzednio {_pl_val(prev_str)}")
+    paren = f" ({', '.join(details)})" if details else ""
+    tail = f" – {surprise_pl}" if surprise_pl else ""
+    title_pl = f"{label_pl}: {_pl_val(actual_str)}{paren}{tail}"
+
+    return {
+        "label_pl": label_pl,
+        "actual": actual_str,
+        "forecast": forecast_str,
+        "previous": prev_str,
+        "diff": diff,
+        "big_surprise": big_surprise,
+        "surprise_pl": surprise_pl,
+        "impact": 4 if big_surprise else 3,
+        "direction": direction,
+        "title_pl": title_pl,
+    }
+
+
 def classify(title: str, desc: str = "") -> dict:
     """Zwraca {keep, impact, direction, topic, reason}. impact 1-5; keep tylko gdy impact >= 3."""
-    raw = _strip_source(strip_wire_prefix(title))
+    raw_with_outlet = strip_wire_prefix(title)
+    outlet_text = (raw_with_outlet + " " + (desc or "")).lower().replace("wall street journal", "wsj")
+    has_major_outlet = bool(MAJOR_OUTLET.search(outlet_text))
+    raw = _strip_source(raw_with_outlet)
     raw = re.sub(r"\s+", " ", raw).strip()
     t = raw.lower().replace("’", "'").replace("‘", "'")
     t = t.replace("wall street journal", "wsj")
@@ -237,6 +406,18 @@ def classify(title: str, desc: str = "") -> dict:
         else:
             direction = "NEUTRALNY"
         res.update({"keep": True, "impact": 4, "direction": direction, "topic": "geopolityka", "reason": "ważna depesza geopolityczna"})
+        return res
+    # wersja 1.14: natychmiastowe parsowanie odczytów makro USA z FinancialJuice ("Actual X (Forecast Y, Previous Z)")
+    macro_act = parse_macro_actual(title)
+    if macro_act is not None:
+        res.update({
+            "keep": True,
+            "impact": macro_act["impact"],
+            "direction": macro_act["direction"],
+            "topic": "makro USA",
+            "reason": "odczyt makro USA z zaskoczeniem" if macro_act["big_surprise"] else "odczyt makro USA",
+            "macro_actual": macro_act,
+        })
         return res
     if NOISE_111.search(t):
         return drop("szum bez wpływu na US100 (operacje Fed, sprzedaż akcji przez zarząd, opinia, stara data)")
@@ -344,6 +525,11 @@ def classify(title: str, desc: str = "") -> dict:
                 mi = 4
             if mi > impact:
                 impact, topic = mi, "megaspółka"
+    # wersja 1.14: depesze z dużych redakcji (NYT, WSJ, Bloomberg, Reuters, FT, The Information)
+    # o megaspółkach i liderach AI zawsze zostają z wpływem co najmniej 3
+    if has_major_outlet and AI_LEADERS.search(t) and impact < 3:
+        ai_imp = 4 if re.search(r"cut(s|ting)? off|cuts? access|ban(s|ned)?|breach|hack|probe|lawsuit|antitrust|covert|secret", t) else 3
+        impact, topic = ai_imp, "megaspółka"
     if semis and move and impact < 3 and not foreign:
         impact, topic = 3, "półprzewodniki"
     if semis and move and (big_pct >= 3.0 or re.search(r"crash|plunge|selloff|sell-off|rout", t)) and impact < 4:
@@ -363,6 +549,10 @@ def classify(title: str, desc: str = "") -> dict:
     if fed_speech and impact < 3:
         impact, topic = 3, "Fed/stopy"
 
+    if has_major_outlet and AI_LEADERS.search(t) and impact < 4 and re.search(r"cut(s|ting)? off|cuts? access|ban(s|ned)?|breach|hack|probe|lawsuit|antitrust|covert|secret", t):
+        impact = 4
+        if not topic:
+            topic = "megaspółka"
     if impact < MIN_SHOW_IMPACT:
         res["reason"] = "brak realnego wpływu na US100"
         res["impact"] = max(impact, 1)

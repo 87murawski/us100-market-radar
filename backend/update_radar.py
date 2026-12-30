@@ -165,6 +165,7 @@ CME_EARLY_CLOSE_1300 = {
 NQ_DELAYED_LABEL = "US100 (NQ=F · opóźnienie ok. 10 min · nie XTB)"
 NQ_CLOSED_LABEL = "US100 (NQ=F · ostatnie notowanie · nie XTB)"
 NQ_CHANGE_REF = "vs poprzednie rozliczenie NQ=F"
+NDX_CHANGE_REF = "vs zamknięcie ^NDX"
 NQ_STALE_MIN = 25.0  # Yahoo opóźnia NQ=F o ok. 10 min
 
 
@@ -430,26 +431,33 @@ def atr(df, period=14):
 
 
 
-def guard_trend_status(status: str, ema20: float, ema50: float, close: float, rsi14: float, session_change_pct: float) -> str:
-    """Wersja 1.10: nie pokazuj WZROSTOWY w wyraźnie spadkowy dzień tylko dlatego, że cena wyszła nad EMA20.
+TREND_NEUTRAL = "BRAK PRZEWAGI"
 
-    - EMA20 < EMA50 i zmiana sesji <= -0,3%: WZROSTOWY najwyżej KONSOLIDACJA (odbicie w spadkowym dniu),
+
+def guard_trend_status(status: str, ema20: float, ema50: float, close: float, rsi14: float, session_change_pct: float) -> str:
+    """Wersja 1.10/1.14: nie pokazuj WZROSTOWY w wyraźnie spadkowy dzień tylko dlatego, że cena wyszła nad EMA20.
+
+    - EMA20 < EMA50 i zmiana sesji <= -0,3%: WZROSTOWY najwyżej BRAK PRZEWAGI (odbicie w spadkowym dniu),
       a SPADKOWY, gdy cena wróciła pod EMA20 albo RSI <= 46.
-    - EMA20 > EMA50 i zmiana sesji >= +0,3%: SPADKOWY najwyżej KONSOLIDACJA.
+    - EMA20 > EMA50 i zmiana sesji >= +0,3%: SPADKOWY najwyżej BRAK PRZEWAGI.
     - Ostry spadek: zmiana sesji <= -0,5% i cena pod EMA20 -> od razu SPADKOWY.
     """
+    if status == "KONSOLIDACJA":
+        status = TREND_NEUTRAL
     if ema20 < ema50 and session_change_pct <= -0.3 and status == "WZROSTOWY":
-        status = "SPADKOWY" if (close < ema20 or rsi14 <= 46.0) else "KONSOLIDACJA"
+        status = "SPADKOWY" if (close < ema20 or rsi14 <= 46.0) else TREND_NEUTRAL
     if ema20 > ema50 and session_change_pct >= 0.3 and status == "SPADKOWY":
-        status = "KONSOLIDACJA"
+        status = TREND_NEUTRAL
     if session_change_pct <= -0.5 and close < ema20:
         status = "SPADKOWY"
     if session_change_pct >= 0.5 and close > ema20 and status == "SPADKOWY" and ema20 > ema50:
-        status = "KONSOLIDACJA"
+        status = TREND_NEUTRAL
     return status
 
 
 def compute_trend(m15, session_change_pct: float = 0.0, live_price: float | None = None) -> dict:
+    """Wersja 1.14: stabilna tendencja 15m z histerezą i potwierdzeniem (min. 2 kolejne świece 15m).
+    Przy małym rozstępie EMA, RSI ok. 45-55 lub śladowej zmianie dziennej zwraca uczciwie BRAK PRZEWAGI."""
     m15 = m15.copy()
     for col in ("High", "Low", "Close"):
         m15[col] = m15[col].astype(float)
@@ -464,53 +472,103 @@ def compute_trend(m15, session_change_pct: float = 0.0, live_price: float | None
     r = rsi(close, 14)
     a = atr(m15, 14)
 
+    n = len(m15)
+    start = max(0, n - 30)
+    state = TREND_NEUTRAL
+    pending = None
+    pending_count = 0
+
+    for i in range(start, n):
+        ci = float(close.iloc[i])
+        v20i = float(e20.iloc[i])
+        v50i = float(e50.iloc[i])
+        vrsii = float(r.iloc[i])
+        vatri = float(a.iloc[i])
+        if math.isnan(vatri) or vatri <= 0:
+            vatri = float((m15["High"] - m15["Low"]).iloc[max(0, i - 13): i + 1].mean())
+        vatri = max(vatri, 0.25)
+        slope20i = float(e20.iloc[i] - e20.iloc[max(0, i - 4)])
+        gap_atri = (v20i - v50i) / vatri
+        slope_atri = slope20i / vatri
+        c_vs_ema20_atri = (ci - v20i) / vatri
+        is_last = (i == n - 1)
+        chg = float(session_change_pct) if is_last else 0.0
+
+        cand_up = gap_atri >= 0.30 and ci >= v20i and vrsii >= 55.0 and slope_atri >= 0.0
+        cand_down = gap_atri <= -0.30 and ci <= v20i and vrsii <= 45.0 and slope_atri <= 0.0
+        if is_last:
+            if abs(chg) < 0.15:
+                cand_up = False
+                cand_down = False
+            if chg <= -0.15:
+                cand_up = False
+            if chg >= 0.15:
+                cand_down = False
+
+        sharp_down = (
+            (c_vs_ema20_atri <= -0.70 and vrsii <= 42.0 and gap_atri <= 0.0 and (not is_last or chg <= -0.20))
+            or (is_last and c_vs_ema20_atri <= -1.20 and vrsii <= 40.0 and chg <= -0.40)
+            or (is_last and chg <= -0.50 and ci < v20i and vrsii <= 44.0)
+        )
+        sharp_up = (
+            (c_vs_ema20_atri >= 0.70 and vrsii >= 58.0 and gap_atri >= 0.0 and (not is_last or chg >= 0.20))
+            or (is_last and c_vs_ema20_atri >= 1.20 and vrsii >= 60.0 and chg >= 0.40 and gap_atri >= 0.0)
+            or (is_last and chg >= 0.50 and ci > v20i and vrsii >= 56.0 and gap_atri >= 0.0)
+        )
+
+        if state == "WZROSTOWY":
+            hold_up = gap_atri >= 0.15 and ci >= v20i - 0.15 * vatri and vrsii >= 48.0 and (not is_last or chg >= 0.10)
+            if sharp_down:
+                state, pending, pending_count = "SPADKOWY", None, 0
+            elif not hold_up:
+                state, pending, pending_count = TREND_NEUTRAL, None, 0
+        elif state == "SPADKOWY":
+            hold_down = gap_atri <= -0.15 and ci <= v20i + 0.15 * vatri and vrsii <= 52.0 and (not is_last or chg <= -0.10)
+            if sharp_up:
+                state, pending, pending_count = "WZROSTOWY", None, 0
+            elif not hold_down:
+                state, pending, pending_count = TREND_NEUTRAL, None, 0
+        else:
+            if sharp_down:
+                state, pending, pending_count = "SPADKOWY", None, 0
+            elif sharp_up:
+                state, pending, pending_count = "WZROSTOWY", None, 0
+            else:
+                cand = "WZROSTOWY" if cand_up else ("SPADKOWY" if cand_down else None)
+                if cand is None:
+                    pending, pending_count = None, 0
+                elif cand == pending:
+                    pending_count += 1
+                    if pending_count >= 2:
+                        state, pending, pending_count = cand, None, 0
+                else:
+                    pending, pending_count = cand, 1
+
     c = float(close.iloc[-1])
     v5 = float(e5.iloc[-1])
     v20 = float(e20.iloc[-1])
     v50 = float(e50.iloc[-1])
     vrsi = float(r.iloc[-1])
     vatr = float(a.iloc[-1])
-    if math.isnan(vatr):
+    if math.isnan(vatr) or vatr <= 0:
         vatr = float((m15["High"] - m15["Low"]).tail(14).mean())
     vatr = max(vatr, 0.25)
-    slope20 = float(e20.iloc[-1] - e20.iloc[-5])  # zmiana EMA20 w ciągu ostatniej godziny
+    slope20 = float(e20.iloc[-1] - e20.iloc[max(0, n - 5)])
     gap = v20 - v50
     gap_atr = gap / vatr
-    slope_atr = slope20 / vatr
-    c_vs_ema20_atr = (c - v20) / vatr
-    e5_vs_ema20_atr = (v5 - v20) / vatr
 
-    near = 0.15 * vatr
-    up = gap_atr >= 0.20 and c >= v20 - near and vrsi >= 51 and slope_atr >= -0.05 and session_change_pct > -0.25
-    down = gap_atr <= -0.20 and c <= v20 + near and vrsi <= 49 and slope_atr <= 0.05 and session_change_pct < 0.25
-    if not up and c > max(v20, v50) and vrsi >= 60 and slope_atr > 0.15 and gap_atr > 0:
-        up = True
-    if not down and c < min(v20, v50) and vrsi <= 40 and slope_atr < -0.15 and gap_atr < 0:
-        down = True
-
-    fast_down = c_vs_ema20_atr <= -0.35 and vrsi <= 46 and (session_change_pct <= -0.20 or slope_atr <= -0.25 or e5_vs_ema20_atr <= -0.25)
-    fast_up = c_vs_ema20_atr >= 0.35 and vrsi >= 54 and (session_change_pct >= 0.20 or slope_atr >= 0.25 or e5_vs_ema20_atr >= 0.25)
-
-    if fast_down:
-        status = "SPADKOWY"
-    elif fast_up:
-        status = "WZROSTOWY"
-    elif up:
-        status = "WZROSTOWY"
-    elif down:
-        status = "SPADKOWY"
-    else:
-        status = "KONSOLIDACJA"
-    status = guard_trend_status(status, v20, v50, c, vrsi, session_change_pct)
+    status = guard_trend_status(state, v20, v50, c, vrsi, session_change_pct)
+    confirmed = status in ("WZROSTOWY", "SPADKOWY")
+    edge_strong = bool(
+        confirmed
+        and abs(gap_atr) >= 0.45
+        and abs(vrsi - 50.0) >= 8.0
+        and abs(float(session_change_pct)) >= 0.25
+    )
 
     rel = ">" if gap > 0 else ("<" if gap < 0 else "=")
-    if fast_down and gap > 0:
-        detail = f"Cena < EMA20 · RSI {vrsi:.0f} (tło: EMA20 > EMA50)"
-    elif fast_up and gap < 0:
-        detail = f"Cena > EMA20 · RSI {vrsi:.0f} (tło: EMA20 < EMA50)"
-    else:
-        detail = f"EMA20 {rel} EMA50 · RSI {vrsi:.0f}"
-    strength = max(0.0, min(100.0, 50.0 + gap_atr * 25.0 + (vrsi - 50.0)))
+    detail = f"EMA20 {rel} EMA50 · RSI {vrsi:.0f}"
+    strength = 50.0 if not confirmed else max(0.0, min(100.0, 50.0 + gap_atr * 25.0 + (vrsi - 50.0)))
 
     return {
         "status": status,
@@ -525,6 +583,8 @@ def compute_trend(m15, session_change_pct: float = 0.0, live_price: float | None
         "ema20_slope_1h": round(slope20, 2),
         "close_15m": round(c, 2),
         "strength": round(strength),
+        "confirmed": confirmed,
+        "edge_strong": edge_strong,
         "interval": "15m",
     }
 
@@ -541,8 +601,8 @@ MOVE_WINDOW = 25          # świece 1m, ok. 25 min
 MOVE_MIN_BARS = 8
 MOVE_BAR_SEC = 60
 MOVE_SESSION_GAP_SEC = 2 * 3600
-MOVE_CONFIRM_BARS = 2
-MOVE_MIN_HOLD_BARS = 6   # ok. 6 min, żeby nie mrugała przy drobnych ruchach
+MOVE_CONFIRM_BARS = 3
+MOVE_MIN_HOLD_BARS = 8   # ok. 8 min, żeby nie mrugała przy 1-2 świecach
 MOVE_SHARP_PCT = 0.25    # ruch >= 0,25% w ostatnich 10 min zmienia strzałkę od razu
 MOVE_SHARP_LOOKBACK_MIN = 10
 MOVE_MIN_DIRECTION_RATIO = 0.40
@@ -934,7 +994,7 @@ def item_id(it: dict) -> str:
 
 RELEVANCE = [
     (5, r"\bnasdaq\b|\bndx\b|\bqqq\b"),
-    (4, r"\bnvidia\b|\bnvda\b|\bapple\b|\baapl\b|\bmicrosoft\b|\bmsft\b|\balphabet\b|\bgoogle\b|\bamazon\b|\bmeta\b|\btesla\b|\bbroadcom\b|\bamd\b|\bmicron\b"),
+    (4, r"\bnvidia\b|\bnvda\b|\bapple\b|\baapl\b|\bmicrosoft\b|\bmsft\b|\balphabet\b|\bgoogle\b|\bamazon\b|\bmeta\b|\btesla\b|\bspacex\b|\bopenai\b|\banthropic\b|\bbroadcom\b|\bamd\b|\bmicron\b"),
     (4, r"\bfed\b|federal reserve|\bpowell\b|\bfomc\b|interest rates?|rate (cut|hike)s?"),
     (4, r"\bcpi\b|inflation|\bpce\b|payrolls?|jobs report|unemployment|\bgdp\b|\bpmi\b|retail sales|jobless claims"),
     (3, r"\bstocks?\b|wall street|s&p 500|futures|\btech\b|technology|semiconductor|chips?\b|\bai\b|artificial intelligence"),
@@ -1783,6 +1843,186 @@ def qqq_extended_quote(qqq: dict) -> tuple[float | None, int, float | None]:
     return (float(px) if px else None), ts, chg
 
 
+def nq_cash_close_ref(m15, now: datetime) -> float | None:
+    """Cena NQ=F z ostatniego zakończonego zamknięcia sesji kasowej USA (16:00 ET / 13:00 ET w skrócony dzień).
+    Pozwala liczyć zmianę % NQ=F względem zamknięcia ^NDX bez przekłamania przez bazę futures."""
+    if m15 is None or len(m15) == 0:
+        return None
+    try:
+        best_ts = None
+        best_val = None
+        now_utc_ts = now.astimezone(timezone.utc).timestamp()
+        for idx, row in m15.iterrows():
+            ts = idx.timestamp()
+            if ts > now_utc_ts:
+                continue
+            dt_ny = datetime.fromtimestamp(ts, tz=timezone.utc).astimezone(NEW_YORK)
+            close_h = 13 if dt_ny.date().isoformat() in US_CASH_EARLY_CLOSE else 16
+            # Ostatnia świeca przed lub na zamknięciu sesji kasowej (15:45-16:00 ET)
+            mins = dt_ny.hour * 60 + dt_ny.minute
+            target = close_h * 60
+            if target - 20 <= mins <= target + 5:
+                # Nie bierz dzisiejszego zamknięcia, jeśli sesja kasowa jeszcze trwa
+                if dt_ny.date() == now.astimezone(NEW_YORK).date() and now.astimezone(NEW_YORK).hour * 60 + now.astimezone(NEW_YORK).minute < target:
+                    continue
+                if best_ts is None or ts > best_ts:
+                    c = float(row["Close"])
+                    if c > 0 and not math.isnan(c):
+                        best_ts = ts
+                        best_val = c
+        return best_val
+    except Exception:
+        return None
+
+
+def macro_reminder_items(calendar: dict | None, now: datetime) -> list:
+    """Wersja 1.14: przypomnienia w liście wiadomości na 15 min przed publikacją makro (wysoka/średnia ważność)."""
+    out = []
+    if not isinstance(calendar, dict):
+        return out
+    for e in calendar.get("events") or []:
+        if e.get("importance") not in ("wysoka", "średnia"):
+            continue
+        try:
+            t = datetime.fromisoformat(e.get("time_utc") or e.get("time_pl"))
+        except Exception:
+            continue
+        mins = (t - now).total_seconds() / 60.0
+        if 0 <= mins <= 15.5:
+            m_int = max(1, int(round(mins)))
+            fc = f" (prognoza {e['forecast']})" if e.get("forecast") else ""
+            out.append({
+                "id": f"cal_rem_{e.get('id') or e.get('hour_pl')}",
+                "source": "Kalendarz makro",
+                "url": "",
+                "title_original": f"Macro reminder {e.get('title_pl')} at {e.get('hour_pl')}",
+                "published_at": now.astimezone(WARSAW).isoformat(timespec="minutes"),
+                "time_pl": now.astimezone(WARSAW).strftime("%H:%M"),
+                "title_pl": f"Za {m_int} min ({e.get('hour_pl')}): {e.get('title_pl')}{fc}",
+                "summary_pl": "Zbliża się publikacja danych makroekonomicznych z USA – możliwa podwyższona zmienność na US100.",
+                "category": "MAKRO",
+                "impact": 4 if e.get("importance") == "wysoka" else 3,
+                "direction": "NEUTRALNY",
+                "sentiment_pl": "NEUTRALNA",
+                "ai": "calendar",
+                "synthetic": True,
+                "_published": now,
+            })
+    return out
+
+
+def detect_sudden_move(
+    bars_1m: list | None,
+    symbol: str,
+    now: datetime,
+    news: list,
+    prev_alerts: list | None = None,
+    cooldown_min: int = 30,
+) -> dict | None:
+    """Wersja 1.14: wykrywa nagły ruch żywego ^NDX lub QQQ (>=0,4% w 10 min lub >=0,6% w 30 min).
+    Szanuje limit maks. 1 powiadomienia na 30 min na kierunek i dopisuje najbardziej prawdopodobną przyczynę."""
+    if not bars_1m or len(bars_1m) < 3:
+        return None
+    ordered = sorted((b for b in bars_1m if b.get("t") and b.get("c")), key=lambda b: int(b["t"]))
+    if len(ordered) < 3:
+        return None
+    last = ordered[-1]
+    last_ts = int(last["t"])
+    if abs(now.timestamp() - last_ts) > 6 * 60:
+        return None
+    last_px = float(last["c"])
+    if last_px <= 0:
+        return None
+
+    def _chg(minutes: int, max_tol_min: int) -> float | None:
+        target = last_ts - minutes * 60
+        ref = None
+        for b in ordered:
+            if int(b["t"]) <= target:
+                ref = b
+            else:
+                break
+        if ref is None or (target - int(ref["t"])) > max_tol_min * 60:
+            return None
+        rc = float(ref["c"])
+        return (last_px - rc) / rc * 100.0 if rc > 0 else None
+
+    chg10 = _chg(10, 5)
+    chg30 = _chg(30, 10)
+    win_min = None
+    chg = None
+    if chg10 is not None and abs(chg10) >= 0.40:
+        win_min, chg = 10, chg10
+    elif chg30 is not None and abs(chg30) >= 0.60:
+        win_min, chg = 30, chg30
+    if chg is None:
+        return None
+
+    direction = "SPADKOWY" if chg < 0 else "WZROSTOWY"
+    # Cooldown: maks. 1 alert na kierunek w ciągu cooldown_min minut
+    for a in prev_alerts or []:
+        if a.get("direction") != direction:
+            continue
+        try:
+            at = datetime.fromisoformat(str(a.get("at")))
+            if at.tzinfo is None:
+                at = at.replace(tzinfo=timezone.utc)
+            if (now - at).total_seconds() < cooldown_min * 60:
+                return None
+        except Exception:
+            continue
+
+    # Najbardziej prawdopodobna przyczyna: najnowsza ważna wiadomość lub odczyt makro z ostatnich 10 min
+    cause_item = None
+    for n in news or []:
+        if n.get("synthetic"):
+            continue
+        if int(n.get("impact") or 0) < 3:
+            continue
+        t = n.get("_published")
+        if t is None:
+            try:
+                t = datetime.fromisoformat(n.get("published_at") or "")
+            except Exception:
+                continue
+        if t.tzinfo is None:
+            t = t.replace(tzinfo=timezone.utc)
+        age_min = (now - t).total_seconds() / 60.0
+        if -1.0 <= age_min <= 10.5:
+            score = (1 if n.get("macro_actual") else 0, int(n.get("impact") or 0), t.timestamp())
+            if cause_item is None or score > cause_item[0]:
+                cause_item = (score, t, n)
+
+    if cause_item is not None:
+        _, ct, cn = cause_item
+        hhmm = ct.astimezone(WARSAW).strftime("%H:%M")
+        cause_pl = f"Możliwa przyczyna ({hhmm}): {cn.get('title_pl') or cn.get('title_original')}"
+    else:
+        cause_pl = "bez jednoznacznej przyczyny"
+
+    verb = "spadł" if chg < 0 else "wzrósł"
+    wnow = now.astimezone(WARSAW)
+    bucket = f"{wnow.strftime('%Y%m%d_%H')}_{wnow.minute // 30}"
+    return {
+        "id": f"sudden_{direction.lower()}_{bucket}",
+        "source": f"Alert ruchu ({symbol} · nie XTB)",
+        "url": "",
+        "title_original": f"Sudden move {symbol} {chg:+.2f}% in {win_min}m",
+        "published_at": wnow.isoformat(timespec="minutes"),
+        "time_pl": wnow.strftime("%H:%M"),
+        "title_pl": f"NAGŁY RUCH: US100 ({symbol}) {verb} o {pl_pct(chg)} w {win_min} min",
+        "summary_pl": cause_pl,
+        "category": "NAGŁY RUCH",
+        "impact": 5 if abs(chg) >= 0.80 else 4,
+        "direction": direction,
+        "sentiment_pl": sentiment_label(direction),
+        "ai": "alert",
+        "synthetic": True,
+        "_published": now,
+        "_sudden_move": True,
+    }
+
+
 def apply_realtime_sources(market: dict, now: datetime) -> dict:
     """Wersja 1.13: ^NDX w sesji USA; poza nią cena NQ=F, a trend i strzałka z QQQ lub NQ=F."""
     out = {"trend_obj": None, "move_bars": None, "source": "NQ=F"}
@@ -1864,14 +2104,26 @@ def apply_realtime_sources(market: dict, now: datetime) -> dict:
         market["day_high"] = ndx.get("day_high")
         market["day_low"] = ndx.get("day_low")
         market["data_stale"] = False
-        market["change_reference"] = "vs poprzednie zamknięcie ^NDX"
+        market["change_reference"] = NDX_CHANGE_REF
     else:
         age_min = max(0.0, (now - market["last_trade_time"]).total_seconds() / 60.0)
         market["symbol"] = "NQ=F"
         market.pop("session_closed", None)
         market["market_open"] = schedule_open(now)
         market["data_stale"] = futures_price_stale(now, market["last_trade_time"])
-        market.setdefault("change_reference", NQ_CHANGE_REF)
+        # wersja 1.14: dzienna zmiana % zawsze względem poprzedniego zamknięcia kasowego ^NDX
+        qqq_live = qqq_live_change(qqq, now)
+        if qqq_live is not None and qqq_live.get("change_pct") is not None:
+            market["change_pct"] = float(qqq_live["change_pct"])
+            market["change_reference"] = NDX_CHANGE_REF
+        else:
+            cash_ref = nq_cash_close_ref(market.get("m15"), now)
+            if cash_ref and cash_ref > 0:
+                market["prev_close"] = float(cash_ref)
+                market["change_pct"] = (float(market["price"]) - float(cash_ref)) / float(cash_ref) * 100.0
+                market["change_reference"] = NDX_CHANGE_REF
+            else:
+                market["change_reference"] = NDX_CHANGE_REF
         if market["market_open"]:
             market["label"] = NQ_DELAYED_LABEL
             note = "Cena kontraktu futures NQ=F z Yahoo Finance jest opóźniona o ok. 10 min i może różnić się od XTB."
@@ -2217,7 +2469,8 @@ def main() -> int:
         age_h = (now - n["_published"]).total_seconds() / 3600.0
         evergreen_penalty = 6.0 if n.get("_evergreen") else 0.0
         driver_bonus = 1.5 * n.get("_driver", 0) if age_h <= 12 else 0.0
-        return n.get("impact", 2) * 1.2 + max(0.0, 6.0 - age_h / 4.0) + (0.5 if n.get("ai") == "gemini" else 0) - evergreen_penalty + driver_bonus
+        macro_actual_bonus = 6.0 if (age_h <= 2.0 and news_filter.parse_macro_actual(n.get("title_original") or "")) else 0.0
+        return n.get("impact", 2) * 1.2 + max(0.0, 6.0 - age_h / 4.0) + (0.5 if n.get("ai") == "gemini" else 0) - evergreen_penalty + driver_bonus + macro_actual_bonus
 
     news_out.sort(key=final_rank, reverse=True)
     # wersja 1.6.1: podobne nagłówki o tym samym wydarzeniu z różnych redakcji -> jeden reprezentant
@@ -2238,6 +2491,12 @@ def main() -> int:
         n["impact"] = c["impact"]
         n["direction"] = c["direction"]
         n["category"] = news_filter.category_for(c)
+        if c.get("macro_actual"):
+            ma = c["macro_actual"]
+            n["macro_actual"] = ma
+            n["title_pl"] = ma["title_pl"]
+            n["summary_pl"] = f"Odczyt makro USA ({n.get('source', 'FinancialJuice')}): {ma['title_pl']}."
+            n["ai"] = "macro"
         n.pop("_evergreen", None)
         kept.append(n)
     news_out = kept
@@ -2340,6 +2599,15 @@ def main() -> int:
             cal = load_json(DOCS / "calendar.json", {}) or {}
         except Exception:
             cal = {}
+        try:
+            import calendar_feed as _cf
+            fresh_cal = _cf.build_calendar(now)
+            if fresh_cal.get("events"):
+                save_json(DOCS / "calendar.json", fresh_cal)
+                cal = fresh_cal
+                log(f"Kalendarz: {len(fresh_cal['events'])} wydarzeń; źródła: {', '.join(fresh_cal.get('sources') or [])}")
+        except Exception as e:  # noqa
+            log("Kalendarz: błąd odświeżenia, używam zapisanego:", repr(e))
         m_for_facts = dict(market)
         m_for_facts["live_qqq"] = live_qqq
         facts = analysis_concrete.build_facts(
@@ -2415,6 +2683,34 @@ def main() -> int:
         # Jeśli analiza (także zapisana wcześniej) wskazuje inne źródło trendu, zastąp techniczne zdanie.
         analysis = align_analysis_source(analysis, trend, market, news_out)
 
+    # --- wersja 1.14: przypomnienia makro (15 min przed) i alert nagłego ruchu ---
+    sudden_alerts_state = list(seen_data.get("sudden_move_alerts") or [])
+    try:
+        rem_items = macro_reminder_items(load_json(DOCS / "calendar.json", {}), now)
+        if rem_items:
+            news_out = rem_items + news_out
+    except Exception as e:  # noqa
+        log("Przypomnienia makro błąd:", repr(e))
+
+    sudden_item = None
+    try:
+        li = live_info if isinstance(live_info, dict) else {}
+        phase_now = li.get("phase")
+        s_bars = None
+        s_sym = None
+        if phase_now == "regular" and isinstance(li.get("ndx"), dict) and li["ndx"].get("bars"):
+            s_bars, s_sym = li["ndx"]["bars"], "^NDX"
+        elif isinstance(li.get("qqq"), dict) and li["qqq"].get("bars"):
+            s_bars, s_sym = li["qqq"]["bars"], "QQQ"
+        if s_bars and s_sym:
+            sudden_item = detect_sudden_move(s_bars, s_sym, now, news_out, sudden_alerts_state, cooldown_min=30)
+            if sudden_item is not None:
+                news_out = [sudden_item] + news_out
+                log("Wykryto NAGŁY RUCH:", sudden_item["title_pl"], "|", sudden_item["summary_pl"])
+    except Exception as e:  # noqa
+        log("Alert nagłego ruchu błąd:", repr(e))
+    news_out = news_out[:MAX_NEWS]
+
     # --- push ntfy ---
     topic = (os.environ.get("NTFY_TOPIC") or "").strip()
     pushed = []
@@ -2452,6 +2748,8 @@ def main() -> int:
     eligible = []
     skipped_same_event = 0
     for n in news_out:
+        if n.get("synthetic"):
+            continue
         age_h = (now - n["_published"]).total_seconds() / 3600.0
         if (n.get("impact") or 0) >= NOTIFY_MIN_IMPACT and n["id"] not in notified and not first_run and age_h <= NOTIFY_MAX_AGE_H and not n.get("_evergreen"):
             if already_notified_event(n):
@@ -2489,6 +2787,14 @@ def main() -> int:
                 notified[nid] = stamp
                 notified_events.append({"id": nid, "title": _news_title_for_match(n), "at": stamp})
                 pushed.append("(bez wysyłki) " + n["title_pl"])
+    if sudden_item is not None and not first_run:
+        if topic and not dry:
+            if send_ntfy(topic, sudden_item):
+                sudden_alerts_state.append({"id": sudden_item["id"], "direction": sudden_item["direction"], "at": stamp})
+                pushed.append(sudden_item["title_pl"])
+        else:
+            sudden_alerts_state.append({"id": sudden_item["id"], "direction": sudden_item["direction"], "at": stamp})
+            pushed.append("(bez wysyłki) " + sudden_item["title_pl"])
     if first_run:
         for n in news_out:
             notified.setdefault(n["id"], stamp)
@@ -2579,18 +2885,18 @@ def main() -> int:
                     ev_keep.append(e)
             except Exception:
                 pass
+        sm_keep = []
+        for a in sudden_alerts_state:
+            try:
+                if datetime.fromisoformat(str(a.get("at"))) >= now - timedelta(days=2):
+                    sm_keep.append(a)
+            except Exception:
+                pass
         save_json(SEEN_PATH, {"initialized": True, "updated_at": stamp, "seen": seen, "notified": notified, "translations": tr,
-                              "notified_events": ev_keep[-300:]})
+                              "notified_events": ev_keep[-300:], "sudden_move_alerts": sm_keep[-50:]})
     write_index(radar)
 
-    try:
-        import calendar_feed
-        cal = calendar_feed.build_calendar(now)
-        if cal.get("events"):
-            save_json(DOCS / "calendar.json", cal)
-            log(f"Kalendarz: {len(cal['events'])} wydarzeń; źródła: {', '.join(cal.get('sources') or [])}")
-    except Exception as e:  # noqa
-        log("Kalendarz: błąd, pomijam:", repr(e))
+    # Kalendarz odświeżony wcześniej (przed analizą i przypomnieniami)
     try:
         import timed_alerts
         timed_alerts.process(now, dry)
@@ -2624,6 +2930,8 @@ def _hist_dt(item: dict):
 
 
 def _history_record(n: dict) -> dict | None:
+    if isinstance(n, dict) and n.get("ai") == "calendar":
+        return None
     dt = _hist_dt(n)
     if dt is None or not n.get("id"):
         return None
@@ -3194,7 +3502,7 @@ INDEX_TEMPLATE = r"""<!DOCTYPE html>
   .chg { font-size: 13px; margin-top: 6px; font-weight: 600; }
   .up { color: var(--green); } .down { color: var(--red); } .flat { color: var(--muted); }
   .trend { font-size: clamp(15px, 5.2vw, 24px); font-weight: 800; margin-top: 10px; white-space: nowrap; letter-spacing: .2px; }
-  .t-WZROSTOWY { color: var(--green); } .t-SPADKOWY { color: var(--red); } .t-KONSOLIDACJA { color: var(--amber); }
+  .t-WZROSTOWY { color: var(--green); } .t-SPADKOWY { color: var(--red); } .t-KONSOLIDACJA, .t-BRAK { color: var(--amber); }
   .basis { color: var(--muted); font-size: 12px; margin-top: 8px; }
   h2 { font-size: 15px; letter-spacing: .8px; margin: 22px 0 10px; font-weight: 800; }
   .news { display:flex; gap: 10px; padding: 10px 0; border-bottom: 1px solid rgba(35,42,54,.6); text-decoration: none; color: inherit; }

@@ -342,7 +342,7 @@ object LiveMarketClient {
                     trendBasis = "Trend na żywo: ^NDX " + hhmm(ndxLast?.lastBarSec ?: ndxMeta.timeSec),
                     priceLabel = "US100 (^NDX · na żywo · nie XTB)",
                     trendSource = "^NDX",
-                    changeReference = "vs poprzednie zamknięcie ^NDX",
+                    changeReference = MarketSchedule.NDX_CHANGE_REF,
                 )
             } else if ((phase == "pre" || phase == "post" || phase == "regular") && qqqLive && qqq1 != null && qqqLast != null) {
                 val qqq15 = getAny(chartUrl("QQQ", "15m", "5d"), nowMillis)
@@ -354,6 +354,8 @@ object LiveMarketClient {
                 val qTrend = recomputeWithLivePrice(qqq15, qqqLast.lastBarClose, qchg, nowMillis) ?: trendSnap
                 val phasePl = when (phase) { "pre" -> " (przed sesją)"; "post" -> " (po sesji)"; else -> "" }
                 snap = nq.copy(
+                    changePct = qchg,
+                    changeReference = MarketSchedule.NDX_CHANGE_REF,
                     trendStatus = qTrend.trendStatus,
                     trendDetail = qTrend.trendDetail + " · QQQ " + formatPlPct(qchg) + phasePl,
                     trendBasis = "Trend na żywo: QQQ " + hhmm(qqqLast.lastBarSec),
@@ -546,7 +548,7 @@ object LiveMarketClient {
      */
     fun computeTrend(bars: List<Bar15m>, sessionChangePct: Double = 0.0): TrendResult {
         if (bars.size < 20) {
-            return TrendResult("KONSOLIDACJA", "15m · EMA5/20/50 + RSI", "Za mało świec", 0.0, 0.0, 0.0, 50.0, 1.0)
+            return TrendResult("BRAK PRZEWAGI", "15m · EMA5/20/50 + RSI", "Za mało świec", 0.0, 0.0, 0.0, 50.0, 1.0)
         }
         val closes = bars.map { it.close }
         val e5 = ema(closes, 5)
@@ -555,7 +557,95 @@ object LiveMarketClient {
         val r14 = rsi(closes, 14)
         val a14 = atr(bars, 14)
 
-        val last = bars.size - 1
+        val n = bars.size
+        val start = max(0, n - 30)
+        var state = "BRAK PRZEWAGI"
+        var pending: String? = null
+        var pendingCount = 0
+
+        for (i in start until n) {
+            val ci = closes[i]
+            val v20i = e20[i]
+            val v50i = e50[i]
+            val vrsii = r14[i]
+            var vatri = a14[i]
+            if (vatri.isNaN() || vatri <= 0.0) {
+                val lo = max(0, i - 13)
+                vatri = bars.subList(lo, i + 1).map { it.high - it.low }.average()
+            }
+            vatri = max(vatri, 0.25)
+            val prevIdx = max(0, i - 4)
+            val slope20i = v20i - e20[prevIdx]
+            val gapAtri = (v20i - v50i) / vatri
+            val slopeAtri = slope20i / vatri
+            val cVsEma20Atri = (ci - v20i) / vatri
+            val isLast = (i == n - 1)
+            val chg = if (isLast) sessionChangePct else 0.0
+
+            var candUp = gapAtri >= 0.30 && ci >= v20i && vrsii >= 55.0 && slopeAtri >= 0.0
+            var candDown = gapAtri <= -0.30 && ci <= v20i && vrsii <= 45.0 && slopeAtri <= 0.0
+            if (isLast) {
+                if (kotlin.math.abs(chg) < 0.15) {
+                    candUp = false
+                    candDown = false
+                }
+                if (chg <= -0.15) candUp = false
+                if (chg >= 0.15) candDown = false
+            }
+
+            val sharpDown =
+                (cVsEma20Atri <= -0.70 && vrsii <= 42.0 && gapAtri <= 0.0 && (!isLast || chg <= -0.20)) ||
+                (isLast && cVsEma20Atri <= -1.20 && vrsii <= 40.0 && chg <= -0.40) ||
+                (isLast && chg <= -0.50 && ci < v20i && vrsii <= 44.0)
+            val sharpUp =
+                (cVsEma20Atri >= 0.70 && vrsii >= 58.0 && gapAtri >= 0.0 && (!isLast || chg >= 0.20)) ||
+                (isLast && cVsEma20Atri >= 1.20 && vrsii >= 60.0 && chg >= 0.40 && gapAtri >= 0.0) ||
+                (isLast && chg >= 0.50 && ci > v20i && vrsii >= 56.0 && gapAtri >= 0.0)
+
+            when (state) {
+                "WZROSTOWY" -> {
+                    val holdUp = gapAtri >= 0.15 && ci >= v20i - 0.15 * vatri && vrsii >= 48.0 && (!isLast || chg >= 0.10)
+                    if (sharpDown) {
+                        state = "SPADKOWY"; pending = null; pendingCount = 0
+                    } else if (!holdUp) {
+                        state = "BRAK PRZEWAGI"; pending = null; pendingCount = 0
+                    }
+                }
+                "SPADKOWY" -> {
+                    val holdDown = gapAtri <= -0.15 && ci <= v20i + 0.15 * vatri && vrsii <= 52.0 && (!isLast || chg <= -0.10)
+                    if (sharpUp) {
+                        state = "WZROSTOWY"; pending = null; pendingCount = 0
+                    } else if (!holdDown) {
+                        state = "BRAK PRZEWAGI"; pending = null; pendingCount = 0
+                    }
+                }
+                else -> {
+                    if (sharpDown) {
+                        state = "SPADKOWY"; pending = null; pendingCount = 0
+                    } else if (sharpUp) {
+                        state = "WZROSTOWY"; pending = null; pendingCount = 0
+                    } else {
+                        val cand = when {
+                            candUp -> "WZROSTOWY"
+                            candDown -> "SPADKOWY"
+                            else -> null
+                        }
+                        if (cand == null) {
+                            pending = null; pendingCount = 0
+                        } else if (cand == pending) {
+                            pendingCount += 1
+                            if (pendingCount >= 2) {
+                                state = cand; pending = null; pendingCount = 0
+                            }
+                        } else {
+                            pending = cand; pendingCount = 1
+                        }
+                    }
+                }
+            }
+        }
+
+        val last = n - 1
         val c = closes[last]
         val v5 = e5[last]
         val v20 = e20[last]
@@ -563,59 +653,27 @@ object LiveMarketClient {
         val vrsi = r14[last]
         var vatr = a14[last]
         if (vatr.isNaN() || vatr <= 0.0) {
-            vatr = bars.takeLast(min(14, bars.size)).map { it.high - it.low }.average()
+            vatr = bars.takeLast(min(14, n)).map { it.high - it.low }.average()
         }
         vatr = max(vatr, 0.25)
 
-        val prevIdx = max(0, last - 4) // zmiana EMA20 w ciągu ostatniej godziny (4 świece 15m)
-        val slope20 = v20 - e20[prevIdx]
+        val status = guardTrendStatus(state, v20, v50, c, vrsi, sessionChangePct)
         val gap = v20 - v50
-        val gapAtr = gap / vatr
-        val slopeAtr = slope20 / vatr
-        val cVsEma20Atr = (c - v20) / vatr
-        val e5VsEma20Atr = (v5 - v20) / vatr
-
-        val near = 0.15 * vatr
-        // Szerszy trend 15m (EMA20/EMA50 + RSI)
-        var up = gapAtr >= 0.20 && c >= v20 - near && vrsi >= 51.0 && slopeAtr >= -0.05 && sessionChangePct > -0.25
-        var down = gapAtr <= -0.20 && c <= v20 + near && vrsi <= 49.0 && slopeAtr <= 0.05 && sessionChangePct < 0.25
-        if (!up && c > max(v20, v50) && vrsi >= 60.0 && slopeAtr > 0.15 && gapAtr > 0.0) {
-            up = true
-        }
-        if (!down && c < min(v20, v50) && vrsi <= 40.0 && slopeAtr < -0.15 && gapAtr < 0.0) {
-            down = true
-        }
-
-        // Szybka reakcja na wyraźny ruch krótkoterminowy / od otwarcia sesji (np. spadek zaraz po 00:00)
-        val fastDown = cVsEma20Atr <= -0.35 && vrsi <= 46.0 && (sessionChangePct <= -0.20 || slopeAtr <= -0.25 || e5VsEma20Atr <= -0.25)
-        val fastUp = cVsEma20Atr >= 0.35 && vrsi >= 54.0 && (sessionChangePct >= 0.20 || slopeAtr >= 0.25 || e5VsEma20Atr >= 0.25)
-
-        val status = guardTrendStatus(
-            when {
-                fastDown -> "SPADKOWY"
-                fastUp -> "WZROSTOWY"
-                up -> "WZROSTOWY"
-                down -> "SPADKOWY"
-                else -> "KONSOLIDACJA"
-            },
-            v20, v50, c, vrsi, sessionChangePct,
-        )
         val rel = when {
             gap > 0.0 -> ">"
             gap < 0.0 -> "<"
             else -> "="
         }
         val detail = when {
-            fastDown && gap > 0.0 -> "Cena < EMA20 · RSI " + vrsi.roundToInt() + " (tło: EMA20 > EMA50)"
-            fastUp && gap < 0.0 -> "Cena > EMA20 · RSI " + vrsi.roundToInt() + " (tło: EMA20 < EMA50)"
+            status == "SPADKOWY" && gap > 0.0 && c < v20 -> "Cena < EMA20 · RSI " + vrsi.roundToInt() + " (tło: EMA20 > EMA50)"
+            status == "WZROSTOWY" && gap < 0.0 && c > v20 -> "Cena > EMA20 · RSI " + vrsi.roundToInt() + " (tło: EMA20 < EMA50)"
             else -> "EMA20 " + rel + " EMA50 · RSI " + vrsi.roundToInt()
         }
         return TrendResult(status, "15m · EMA5/20/50 + RSI", detail, v5, v20, v50, vrsi, vatr)
     }
 
-
     /**
-     * Wersja 1.10: nie pokazuj WZROSTOWY w wyraźnie spadkowy dzień tylko dlatego, że cena wyszła nad EMA20.
+     * Wersja 1.10/1.14: nie pokazuj WZROSTOWY w wyraźnie spadkowy dzień tylko dlatego, że cena wyszła nad EMA20.
      */
     fun guardTrendStatus(
         status: String,
@@ -625,18 +683,18 @@ object LiveMarketClient {
         rsi14: Double,
         sessionChangePct: Double,
     ): String {
-        var st = status
+        var st = if (status == "KONSOLIDACJA") "BRAK PRZEWAGI" else status
         if (ema20 < ema50 && sessionChangePct <= -0.3 && st == "WZROSTOWY") {
-            st = if (close < ema20 || rsi14 <= 46.0) "SPADKOWY" else "KONSOLIDACJA"
+            st = if (close < ema20 || rsi14 <= 46.0) "SPADKOWY" else "BRAK PRZEWAGI"
         }
         if (ema20 > ema50 && sessionChangePct >= 0.3 && st == "SPADKOWY") {
-            st = "KONSOLIDACJA"
+            st = "BRAK PRZEWAGI"
         }
         if (sessionChangePct <= -0.5 && close < ema20) {
             st = "SPADKOWY"
         }
         if (sessionChangePct >= 0.5 && close > ema20 && st == "SPADKOWY" && ema20 > ema50) {
-            st = "KONSOLIDACJA"
+            st = "BRAK PRZEWAGI"
         }
         return st
     }

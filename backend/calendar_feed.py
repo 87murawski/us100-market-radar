@@ -73,6 +73,21 @@ FF_RULES = [
     (r"Consumer Sentiment|Consumer Confidence", "Nastroje konsumentów", "średnia"),
     (r"Flash Manufacturing PMI|Flash Services PMI", "PMI (wstępny)", "średnia"),
     (r"Average Hourly Earnings m/m", "Średnie zarobki godzinowe", "średnia"),
+    (r"Chicago PMI", "Chicago PMI", "średnia"),
+    (r"Crude Oil Inventories", "Zapasy ropy w USA (EIA)", "średnia"),
+    (r"Pending Home Sales", "Sprzedaż domów w toku", "średnia"),
+    (r"Existing Home Sales", "Sprzedaż domów na rynku wtórnym", "średnia"),
+    (r"New Home Sales", "Sprzedaż nowych domów", "średnia"),
+    (r"Durable Goods Orders|Core Durable Goods", "Zamówienia na dobra trwałe", "średnia"),
+    (r"Empire State Manufacturing", "Indeks NY Empire State", "średnia"),
+    (r"Philly Fed Manufacturing", "Indeks Philly Fed", "średnia"),
+    (r"Richmond Manufacturing", "Indeks Richmond Fed", "średnia"),
+    (r"CB Consumer Confidence", "Zaufanie konsumentów (CB)", "średnia"),
+    (r"Prelim UoM Consumer Sentiment|Revised UoM Consumer Sentiment", "Nastroje konsumentów (UoM)", "średnia"),
+    (r"S&P/CS Composite-20 HPI", "Ceny domów S&P/Case-Shiller", "średnia"),
+    (r"ISM Manufacturing Prices|ISM Services Prices", "Ceny płacone ISM", "średnia"),
+    (r"Natural Gas Storage", "Zapasy gazu w USA (EIA)", "średnia"),
+    (r"30-y Bond Auction|10-y Bond Auction", "Aukcja obligacji skarbowych USA", "średnia"),
 ]
 
 
@@ -136,7 +151,7 @@ def from_forexfactory(status: list) -> list:
                 continue
             title = str(e.get("title") or "")
             impact = str(e.get("impact") or "")
-            if impact not in ("High", "Medium"):
+            if impact not in ("High", "Medium", "Low"):
                 if not (impact == "Holiday" and re.search(r"holiday", title, re.I)):
                     continue
             try:
@@ -149,7 +164,7 @@ def from_forexfactory(status: list) -> list:
             for pat, pl, imp in FF_RULES:
                 if re.search(pat, title, re.I):
                     # średni wpływ tylko dla wybranych; reguły już zawężają listę
-                    if impact == "Medium" and imp == "wysoka" and not re.search(r"FOMC Meeting Minutes", title):
+                    if impact in ("Medium", "Low") and imp == "wysoka" and not re.search(r"FOMC Meeting Minutes", title):
                         imp = "średnia"
                     label = pl
                     m = re.search(r"\((.*?)\)|\b(q/q|m/m|y/y)\b", title)
@@ -261,6 +276,26 @@ def weekly_claims(now: datetime, days_ahead: int = 45) -> list:
     return out
 
 
+def weekly_eia_crude(now: datetime, days_ahead: int = 45) -> list:
+    """Cotygodniowe zapasy ropy w USA (EIA): środa 10:30 czasu Nowy Jork (16:30 PL).
+    Gdy w poniedziałek, wtorek lub środę przypada święto w USA, publikacja przesuwa się na czwartek 11:00 ET."""
+    out = []
+    d = now.astimezone(NEW_YORK).date() - timedelta(days=3)
+    end = d + timedelta(days=days_ahead + 4)
+    while d <= end:
+        if d.weekday() == 2:  # środa
+            mon = d - timedelta(days=2)
+            tue = d - timedelta(days=1)
+            shifted = any(x.isoformat() in US_MARKET_HOLIDAYS for x in (mon, tue, d))
+            rel = d + timedelta(days=1) if shifted else d
+            hh, mm = (11, 0) if shifted else (10, 30)
+            if rel.isoformat() not in US_MARKET_HOLIDAYS:
+                out.append(_event("Zapasy ropy w USA (EIA)", _ny(rel, hh, mm), "średnia",
+                                  "EIA (publikacja co środę)", key="Zapasy ropy w USA (EIA)"))
+        d += timedelta(days=1)
+    return out
+
+
 def from_bls_schedule() -> list:
     out = []
     names = {
@@ -286,6 +321,7 @@ def build_calendar(now: datetime, days_ahead: int = 45, keep_past_days: int = 2)
     events += from_fed(status)
     events += from_bls_schedule()
     events += weekly_claims(now, days_ahead)
+    events += weekly_eia_crude(now, days_ahead)
 
     lo = now - timedelta(days=keep_past_days)
     hi = now + timedelta(days=days_ahead)

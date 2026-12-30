@@ -34,6 +34,7 @@ object MarketSchedule {
     const val NQ_DELAYED_LABEL = "US100 (NQ=F · opóźnienie ok. 10 min · nie XTB)"
     const val NQ_CLOSED_LABEL = "US100 (NQ=F · ostatnie notowanie · nie XTB)"
     const val NQ_CHANGE_REF = "vs poprzednie rozliczenie NQ=F"
+    const val NDX_CHANGE_REF = "vs zamknięcie ^NDX"
 
     /** Próg uznania wiadomości z serwera za opóźnione przy otwartym rynku. */
     const val NEWS_STALE_MINUTES = 35L

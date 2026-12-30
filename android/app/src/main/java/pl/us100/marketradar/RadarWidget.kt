@@ -86,7 +86,7 @@ private fun sentimentColorW(label: String): Color = when (label) {
 }
 
 private fun categoryColor(cat: String): Color = when (cat) {
-    "WAŻNE" -> Red
+    "WAŻNE", "NAGŁY RUCH" -> Red
     "MAKRO" -> Blue
     else -> Orange
 }

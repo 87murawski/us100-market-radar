@@ -28,8 +28,8 @@ object CurrentMove {
     const val MIN_BARS = 8
     const val BAR_SEC = 60L
     const val SESSION_GAP_SEC = 2 * 3600L
-    const val CONFIRM_BARS = 2
-    const val MIN_HOLD_BARS = 6
+    const val CONFIRM_BARS = 3
+    const val MIN_HOLD_BARS = 8
     const val SHARP_PCT = 0.25
     const val SHARP_LOOKBACK_MIN = 10
     const val MIN_DIRECTION_RATIO = 0.40

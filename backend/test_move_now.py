@@ -100,7 +100,7 @@ class TrendGuardTest(unittest.TestCase):
         st, chg = trend_at(frame, bars, meta["previousClose"], 15, 25)
         self.assertLess(chg, -0.3)
         self.assertNotEqual("WZROSTOWY", st)
-        self.assertEqual("KONSOLIDACJA", st)
+        self.assertEqual("BRAK PRZEWAGI", st)
 
     def test_after_open_drop_is_down(self):
         frame, meta = load_chart("testdata_qqq_15m_20261228.json")
@@ -110,9 +110,9 @@ class TrendGuardTest(unittest.TestCase):
             self.assertEqual("SPADKOWY", st, (hm, chg))
 
     def test_guard_rules(self):
-        self.assertEqual("KONSOLIDACJA", ur.guard_trend_status("WZROSTOWY", 99.0, 100.0, 99.5, 55.0, -0.7))
+        self.assertEqual("BRAK PRZEWAGI", ur.guard_trend_status("WZROSTOWY", 99.0, 100.0, 99.5, 55.0, -0.7))
         self.assertEqual("SPADKOWY", ur.guard_trend_status("WZROSTOWY", 99.0, 100.0, 98.5, 44.0, -0.7))
-        self.assertEqual("KONSOLIDACJA", ur.guard_trend_status("SPADKOWY", 101.0, 100.0, 100.5, 45.0, 0.6))
+        self.assertEqual("BRAK PRZEWAGI", ur.guard_trend_status("SPADKOWY", 101.0, 100.0, 100.5, 45.0, 0.6))
         self.assertEqual("SPADKOWY", ur.guard_trend_status("KONSOLIDACJA", 99.0, 100.0, 98.0, 47.0, -0.9))
         self.assertEqual("WZROSTOWY", ur.guard_trend_status("WZROSTOWY", 101.0, 100.0, 102.0, 60.0, 0.8))
 

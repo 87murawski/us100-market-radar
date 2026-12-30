@@ -612,7 +612,7 @@ private fun DayHeader(day: HistoryDay) {
 @Composable
 private fun HistoryRow(item: HistoryItem, hidden: Boolean, onRestore: () -> Unit, onClick: () -> Unit) {
     val color = when (item.category) {
-        "WAŻNE" -> Red
+        "WAŻNE", "NAGŁY RUCH" -> Red
         "MAKRO" -> Blue
         else -> Orange
     }
