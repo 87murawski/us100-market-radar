@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T17:31:30+01:00",
-  "updated_label": "Historia zaktualizowana: 30.12.2026 17:31 (czas PL)",
+  "updated_at": "2026-12-30T17:51:09+01:00",
+  "updated_label": "Historia zaktualizowana: 30.12.2026 17:51 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2026-12-30T16:02:15+00:00",
   "last_headline_attempt_at": "2026-12-30T16:02:15+00:00",
@@ -386,9 +386,9 @@
     },
     {
       "id": "bd71e04023a2a2ae",
-      "title_pl": "Protokół Fed szczegółowo przedstawi debatę o inflacji i zmianach gospodarczych",
+      "title_pl": "Protokoły Fed szczegółowo opisujące debatu o inflacji",
       "title_original": "Fed minutes to detail debate over inflation, longer-term economic changes",
-      "summary_pl": "Zapowiedź dyskusji Fed o inflacji może wywołać zmienność i wpłynąć na wycenę indeksu.",
+      "summary_pl": "Publikacja protokołów Fed może wywołać zmienność w wycenach akcji technologicznych.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -521,9 +521,9 @@
     },
     {
       "id": "61b4ce9ad02f825f",
-      "title_pl": "Rentowności obligacji skarbowych rosną przed protokołem Fed, a traderzy analizują styczeń",
+      "title_pl": "Rentowności obligacji rosną przed protokołami Fed",
       "title_original": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
-      "summary_pl": "Wyższe rentowności obligacji wywierają presję na wyceny technologicznych spółek wzrostowych.",
+      "summary_pl": "Wyższe rentowności obligacji negatywnie wpływają na wyceny spółek wzrostowych w indeksie.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -2606,7 +2606,7 @@
       "date_pl": "środa, 30.12.2026",
       "headline_pl": "Akcje Lam Research spadają po decyzji ws. chipów z Chin; Akcje Micron tracą 4,5% w obliczu przeceny spółek pamięci",
       "headline_source": "fallback",
-      "items_sig": "3b036ded0512",
+      "items_sig": "541dfe58d58b",
       "items": [
         {
           "id": "30be73650dd18f3b",
@@ -2987,9 +2987,9 @@
         },
         {
           "id": "bd71e04023a2a2ae",
-          "title_pl": "Protokół Fed szczegółowo przedstawi debatę o inflacji i zmianach gospodarczych",
+          "title_pl": "Protokoły Fed szczegółowo opisujące debatu o inflacji",
           "title_original": "Fed minutes to detail debate over inflation, longer-term economic changes",
-          "summary_pl": "Zapowiedź dyskusji Fed o inflacji może wywołać zmienność i wpłynąć na wycenę indeksu.",
+          "summary_pl": "Publikacja protokołów Fed może wywołać zmienność w wycenach akcji technologicznych.",
           "category": "MAKRO",
           "impact": 3,
           "direction": "NEUTRALNY",
@@ -3122,9 +3122,9 @@
         },
         {
           "id": "61b4ce9ad02f825f",
-          "title_pl": "Rentowności obligacji skarbowych rosną przed protokołem Fed, a traderzy analizują styczeń",
+          "title_pl": "Rentowności obligacji rosną przed protokołami Fed",
           "title_original": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
-          "summary_pl": "Wyższe rentowności obligacji wywierają presję na wyceny technologicznych spółek wzrostowych.",
+          "summary_pl": "Wyższe rentowności obligacji negatywnie wpływają na wyceny spółek wzrostowych w indeksie.",
           "category": "MAKRO",
           "impact": 3,
           "direction": "NEUTRALNY",
