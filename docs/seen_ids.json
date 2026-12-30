@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-30T15:21:05+00:00",
+  "updated_at": "2026-12-30T15:25:50+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -394,7 +394,8 @@
     "a2324a51631fd3c8": "2026-12-30T15:01:41+00:00",
     "c01c5378ae09e56a": "2026-12-30T15:01:41+00:00",
     "ff287eedfa09b69e": "2026-12-30T15:05:54+00:00",
-    "7f1383a302158a6d": "2026-12-30T15:21:05+00:00"
+    "7f1383a302158a6d": "2026-12-30T15:21:05+00:00",
+    "bb90eef6ca80781a": "2026-12-30T15:25:50+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -769,7 +770,8 @@
     "S&P 500 and Nasdaq-100: Futures Rise on Opening as Traders Await Fed Minutes": "S&P 500 i Nasdaq-100: Kontrakty terminowe rosną po otwarciu, gdy inwestorzy czekają na protokoły Fed",
     "Canada stocks inch up ahead of Fed minutes; set for 12% annual rally": "Giełdy w Kanadzie lekko w górę przed protokołami Fed; ustawiony na 12% roczny wzrost",
     "Wall Street opens little changed after two-day slide, with focus on Fed minutes": "Otwarcie Wall Street niewiele się zmieniło po dwudniowym spadku, ze szczególnym uwzględnieniem minut Fed",
-    "Stock Market Today: S&P 500, Nasdaq Futures Rise After Two Days of Losses as Traders Await Fed Meeting Minutes": "Dzisiejsza giełda: Kontrakty terminowe S&P 500 i Nasdaq rosną po dwóch dniach strat w oczekiwaniu na protokół z posiedzenia Fed"
+    "Stock Market Today: S&P 500, Nasdaq Futures Rise After Two Days of Losses as Traders Await Fed Meeting Minutes": "Dzisiejsza giełda: Kontrakty terminowe S&P 500 i Nasdaq rosną po dwóch dniach strat w oczekiwaniu na protokół z posiedzenia Fed",
+    "Cybersecurity Stocks Rise After Alphabet Discloses Google Gemini Breach": "Akcje cyberbezpieczeństwa rosną po tym, jak Alphabet ujawnił naruszenie Google Gemini"
   },
   "notified_events": [
     {

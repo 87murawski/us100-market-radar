@@ -1,12 +1,27 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T16:21:05+01:00",
-  "updated_label": "Historia zaktualizowana: 30.12.2026 16:21 (czas PL)",
+  "updated_at": "2026-12-30T16:25:50+01:00",
+  "updated_label": "Historia zaktualizowana: 30.12.2026 16:25 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2026-12-30T15:01:41+00:00",
   "last_headline_attempt_at": "2026-12-30T15:01:41+00:00",
   "last_history_translation_at": "2026-12-30T14:36:19+00:00",
   "items": [
+    {
+      "id": "bb90eef6ca80781a",
+      "title_pl": "Akcje cyberbezpieczeństwa rosną po tym, jak Alphabet ujawnił naruszenie Google Gemini",
+      "title_original": "Cybersecurity Stocks Rise After Alphabet Discloses Google Gemini Breach",
+      "summary_pl": "Wiadomość rynkowa (Yahoo Finance MSFT) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "category": "RYNEK",
+      "impact": 3,
+      "direction": "WZROSTOWY",
+      "sentiment_pl": "KORZYSTNA",
+      "published_at": "2026-12-30T16:07+01:00",
+      "datetime_pl": "30.12.2026 16:07",
+      "source": "Yahoo Finance MSFT",
+      "url": "https://finance.yahoo.com/technology/ai/articles/cybersecurity-stocks-rise-alphabet-discloses-150744207.html?.tsrc=rss",
+      "ai": "fallback"
+    },
     {
       "id": "3fba13e6c764ff27",
       "title_pl": "S&P 500 i Nasdaq-100: Kontrakty terminowe rosną po otwarciu, gdy inwestorzy czekają na protokoły Fed",
@@ -2530,8 +2545,23 @@
       "date_pl": "środa, 30.12.2026",
       "headline_pl": "Akcje Lam Research spadają po decyzji ws. chipów z Chin; Akcje Micron tracą 4,5% w obliczu przeceny spółek pamięci",
       "headline_source": "fallback",
-      "items_sig": "4f1cfe77d403",
+      "items_sig": "76de2af7c6a9",
       "items": [
+        {
+          "id": "bb90eef6ca80781a",
+          "title_pl": "Akcje cyberbezpieczeństwa rosną po tym, jak Alphabet ujawnił naruszenie Google Gemini",
+          "title_original": "Cybersecurity Stocks Rise After Alphabet Discloses Google Gemini Breach",
+          "summary_pl": "Wiadomość rynkowa (Yahoo Finance MSFT) dotycząca spółek lub nastrojów na giełdzie USA.",
+          "category": "RYNEK",
+          "impact": 3,
+          "direction": "WZROSTOWY",
+          "sentiment_pl": "KORZYSTNA",
+          "published_at": "2026-12-30T16:07+01:00",
+          "datetime_pl": "30.12.2026 16:07",
+          "source": "Yahoo Finance MSFT",
+          "url": "https://finance.yahoo.com/technology/ai/articles/cybersecurity-stocks-rise-alphabet-discloses-150744207.html?.tsrc=rss",
+          "ai": "fallback"
+        },
         {
           "id": "3fba13e6c764ff27",
           "title_pl": "S&P 500 i Nasdaq-100: Kontrakty terminowe rosną po otwarciu, gdy inwestorzy czekają na protokoły Fed",
