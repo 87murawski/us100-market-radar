@@ -1,15 +1,15 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T10:55:58+01:00",
-  "updated_label": "Historia zaktualizowana: 30.12.2026 10:55 (czas PL)",
+  "updated_at": "2026-12-30T11:25:57+01:00",
+  "updated_label": "Historia zaktualizowana: 30.12.2026 11:25 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-30T09:51:14+00:00",
+  "last_headline_ai_at": "2026-12-30T10:25:57+00:00",
   "items": [
     {
       "id": "86cf7b0ad07b0985",
-      "title_pl": "Oczekuje się, że styczniowy eksport rosyjskiej ropy z zachodnich portów spadnie o 10% w porównaniu z grudniem – dwóch Traderów.",
+      "title_pl": "Eksport rosyjskiej ropy z portów zachodnich ma spadki",
       "title_original": "Russia's January oil exports from western ports expected to decline by 10% from December - two Traders.",
-      "summary_pl": "Informacja makroekonomiczna (FinancialJuice), która może wpłynąć na nastroje na Nasdaq 100.",
+      "summary_pl": "Mniejsza podaż surowca może podbijać ceny energii i napędzać obawy o inflację.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "SPADKOWY",
@@ -18,7 +18,7 @@
       "datetime_pl": "30.12.2026 10:40",
       "source": "FinancialJuice",
       "url": "https://www.financialjuice.com/News/9911525/Russias-January-oil-exports-from-western-ports-expected-to-decline-by-10-from-December---two-Traders.aspx?xy=rss",
-      "ai": "fallback"
+      "ai": "gemini"
     },
     {
       "id": "39e51988b7a76885",
@@ -69,7 +69,7 @@
       "id": "d61bd87dbb552b30",
       "title_pl": "Jensen Huang przekazuje akcje Nvidii na cele dobroczynne",
       "title_original": "Jensen Huang gifts 933,000 Nvidia shares to his foundation and a donor fund",
-      "summary_pl": "Darowizna znacznego pakietu akcji przez dyrektora generalnego może wpłynąć na krótkoterminową płynność waloru.",
+      "summary_pl": "Darczyńca przekazuje blisko milion akcji spółki na fundację i fundusz.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -82,9 +82,9 @@
     },
     {
       "id": "61b4ce9ad02f825f",
-      "title_pl": "Rentowności obligacji rosną przed protokołem Fed, a traderzy rozważają podwyżkę w styczniu",
+      "title_pl": "Rentowności obligacji rosną przed publikacją protokołu Fed",
       "title_original": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
-      "summary_pl": "Wyższe rentowności obligacji i obawy o stopy procentowe obciążają wyceny technologiczne.",
+      "summary_pl": "Wyższe rentowności i wyceniana podwyżka stóp przez Rezerwę Federalną szkodzą wycenom spółek growth.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -217,9 +217,9 @@
     },
     {
       "id": "94bc1ee388169a06",
-      "title_pl": "Sędzia uznaje, że posty Trumpa na Truth Social naruszają konstytucję",
+      "title_pl": "Sędzia uznaje posty Trumpa na Truth Social za niezgodne z konstytucją",
       "title_original": "Judge says Trump likely violates Constitution with Truth Social posts fed first to Wall Street",
-      "summary_pl": "Kwestie prawne wokół komunikacji prezydenta dodają szumu informacyjnego na Wall Street.",
+      "summary_pl": "Kwestie prawne dotyczące komunikacji prezydenta elekta mogą wpłynąć na sentyment rynkowy.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -2150,15 +2150,15 @@
     {
       "date": "2026-12-30",
       "date_pl": "środa, 30.12.2026",
-      "headline_pl": "Spadek akcji technologicznych i chipów AI przed protokołem Fed oraz wzrost rentowności obligacji",
+      "headline_pl": "Spadek akcji spółek technologicznych i chipów AI przed protokołem Fed oraz wzrost rentowności obligacji",
       "headline_source": "gemini",
-      "items_sig": "6192272d50db",
+      "items_sig": "96cb7997128e",
       "items": [
         {
           "id": "86cf7b0ad07b0985",
-          "title_pl": "Oczekuje się, że styczniowy eksport rosyjskiej ropy z zachodnich portów spadnie o 10% w porównaniu z grudniem – dwóch Traderów.",
+          "title_pl": "Eksport rosyjskiej ropy z portów zachodnich ma spadki",
           "title_original": "Russia's January oil exports from western ports expected to decline by 10% from December - two Traders.",
-          "summary_pl": "Informacja makroekonomiczna (FinancialJuice), która może wpłynąć na nastroje na Nasdaq 100.",
+          "summary_pl": "Mniejsza podaż surowca może podbijać ceny energii i napędzać obawy o inflację.",
           "category": "WAŻNE",
           "impact": 4,
           "direction": "SPADKOWY",
@@ -2167,7 +2167,7 @@
           "datetime_pl": "30.12.2026 10:40",
           "source": "FinancialJuice",
           "url": "https://www.financialjuice.com/News/9911525/Russias-January-oil-exports-from-western-ports-expected-to-decline-by-10-from-December---two-Traders.aspx?xy=rss",
-          "ai": "fallback"
+          "ai": "gemini"
         },
         {
           "id": "39e51988b7a76885",
@@ -2218,7 +2218,7 @@
           "id": "d61bd87dbb552b30",
           "title_pl": "Jensen Huang przekazuje akcje Nvidii na cele dobroczynne",
           "title_original": "Jensen Huang gifts 933,000 Nvidia shares to his foundation and a donor fund",
-          "summary_pl": "Darowizna znacznego pakietu akcji przez dyrektora generalnego może wpłynąć na krótkoterminową płynność waloru.",
+          "summary_pl": "Darczyńca przekazuje blisko milion akcji spółki na fundację i fundusz.",
           "category": "RYNEK",
           "impact": 3,
           "direction": "NEUTRALNY",
@@ -2231,9 +2231,9 @@
         },
         {
           "id": "61b4ce9ad02f825f",
-          "title_pl": "Rentowności obligacji rosną przed protokołem Fed, a traderzy rozważają podwyżkę w styczniu",
+          "title_pl": "Rentowności obligacji rosną przed publikacją protokołu Fed",
           "title_original": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
-          "summary_pl": "Wyższe rentowności obligacji i obawy o stopy procentowe obciążają wyceny technologiczne.",
+          "summary_pl": "Wyższe rentowności i wyceniana podwyżka stóp przez Rezerwę Federalną szkodzą wycenom spółek growth.",
           "category": "MAKRO",
           "impact": 3,
           "direction": "NEUTRALNY",
@@ -2366,9 +2366,9 @@
         },
         {
           "id": "94bc1ee388169a06",
-          "title_pl": "Sędzia uznaje, że posty Trumpa na Truth Social naruszają konstytucję",
+          "title_pl": "Sędzia uznaje posty Trumpa na Truth Social za niezgodne z konstytucją",
           "title_original": "Judge says Trump likely violates Constitution with Truth Social posts fed first to Wall Street",
-          "summary_pl": "Kwestie prawne wokół komunikacji prezydenta dodają szumu informacyjnego na Wall Street.",
+          "summary_pl": "Kwestie prawne dotyczące komunikacji prezydenta elekta mogą wpłynąć na sentyment rynkowy.",
           "category": "MAKRO",
           "impact": 3,
           "direction": "NEUTRALNY",
