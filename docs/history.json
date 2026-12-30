@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T18:01:58+01:00",
-  "updated_label": "Historia zaktualizowana: 30.12.2026 18:01 (czas PL)",
+  "updated_at": "2026-12-30T18:06:15+01:00",
+  "updated_label": "Historia zaktualizowana: 30.12.2026 18:06 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2026-12-30T16:02:15+00:00",
   "last_headline_attempt_at": "2026-12-30T17:01:58+00:00",
@@ -460,6 +460,21 @@
       "ai": "gemini"
     },
     {
+      "id": "1b810900bb431e81",
+      "title_pl": "Jeden z początkujących konkurentów Nvidii w Chinach debiutuje z nowym chipem szkoleniowym AI na kilka dni przed wejściem w życie nowych amerykańskich przepisów dotyczących kontroli eksportu",
+      "title_original": "One of China’s budding Nvidia challengers debuts a new AI training chip just days before new U.S. export controls take effect",
+      "summary_pl": "Wiadomość rynkowa (Google News Big Tech / Fortune) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "category": "WAŻNE",
+      "impact": 4,
+      "direction": "NEUTRALNY",
+      "sentiment_pl": "NEUTRALNA",
+      "published_at": "2026-12-30T10:43+01:00",
+      "datetime_pl": "30.12.2026 10:43",
+      "source": "Google News Big Tech / Fortune",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQVzBuRVdDVV8xUm1zaW5JQzNuWUJaMUFwalJ2ZXdYZ01idUtxa2JFcFhRcDAtYlJyYVJFRnRDMWw3ekdOOUY3SEp3LXpiajVaUDdpRFBuZVowU0VnbTA4ZGdGTjY3akpYdDl2V1NwcnRGSElaUzJFR3dxZUxTbDc3cWRNbmxxTnRoUEE5ZG5mdXYtZDMxS0JlZ05IQ1BRNWctdXF1X1BXTjQxbU5KRTBsckw2MERjSHdkOFRkNWxVanlIbWNpX2J0czFQSGJfZ2ZkeHRuak1BQ0EzN2M0cTgxUE5tajJOQQ?oc=5",
+      "ai": "fallback"
+    },
+    {
       "id": "86cf7b0ad07b0985",
       "title_pl": "Eksport rosyjskiej ropy z portów zachodnich ma spadki",
       "title_original": "Russia's January oil exports from western ports expected to decline by 10% from December - two Traders.",
@@ -608,21 +623,6 @@
       "source": "Investing.com Stocks",
       "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-muted-after-wall-st-ends-lower-fed-mins-awaited-5106941",
       "ai": "gemini"
-    },
-    {
-      "id": "9b6058283ff7a02c",
-      "title_pl": "Spadek wartości akcji firm produkujących chipy AI w związku z cyberatakiem na Google, ograniczeniami eksportowymi między USA a Chinami oraz rosnącymi rentownościami obligacji skarbowych, które wywiera",
-      "title_original": "AI Chip Stocks Fall as Google Cyberattack, US-China Export Curbs and Rising Treasury Yields Weigh on Semiconductor Shares",
-      "summary_pl": "Informacja makroekonomiczna (Google News Big Tech / Kotak Neo), która może wpłynąć na nastroje na Nasdaq 100.",
-      "category": "WAŻNE",
-      "impact": 4,
-      "direction": "SPADKOWY",
-      "sentiment_pl": "NIEKORZYSTNA",
-      "published_at": "2026-12-30T06:02+01:00",
-      "datetime_pl": "30.12.2026 06:02",
-      "source": "Google News Big Tech / Kotak Neo",
-      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOWVlMVnczMEM0eDViNTZiVHJucnBvM3k3WGk2UnFINlNLa2xCR041ZDMzM0EwWkp2VHE2MWpTZzFzcXdsa1RHV3JpTHVoSVNaZVR3Nm80ZGZpbDd5QlZTamwtN1Q5UUF2Tzc5ZXRIeXFRNFloUVdlX1IyQnd1RWlZTXl0blUyM2dsOS1tRHRrQnZNMlZuNWI2cFl3ejc1cmtsT09qZFZCZlFvQTVUSDNMREVZMVpseGxsVXl0WHdFU3pJQVNuSHRtbXZ1MlY2ekpNV0U4V3lsUTRmR1NHNGw1anB1Q2FqbE5nOVNhSFR1T2FOVHpKanpyMA?oc=5",
-      "ai": "fallback"
     },
     {
       "id": "c1ebdd010066ea76",
@@ -2606,7 +2606,7 @@
       "date_pl": "środa, 30.12.2026",
       "headline_pl": "Akcje Lam Research spadają po decyzji ws. chipów z Chin; Akcje Micron tracą 4,5% w obliczu przeceny spółek pamięci",
       "headline_source": "fallback",
-      "items_sig": "541dfe58d58b",
+      "items_sig": "3bd9ef83f916",
       "items": [
         {
           "id": "30be73650dd18f3b",
@@ -3061,6 +3061,21 @@
           "ai": "gemini"
         },
         {
+          "id": "1b810900bb431e81",
+          "title_pl": "Jeden z początkujących konkurentów Nvidii w Chinach debiutuje z nowym chipem szkoleniowym AI na kilka dni przed wejściem w życie nowych amerykańskich przepisów dotyczących kontroli eksportu",
+          "title_original": "One of China’s budding Nvidia challengers debuts a new AI training chip just days before new U.S. export controls take effect",
+          "summary_pl": "Wiadomość rynkowa (Google News Big Tech / Fortune) dotycząca spółek lub nastrojów na giełdzie USA.",
+          "category": "WAŻNE",
+          "impact": 4,
+          "direction": "NEUTRALNY",
+          "sentiment_pl": "NEUTRALNA",
+          "published_at": "2026-12-30T10:43+01:00",
+          "datetime_pl": "30.12.2026 10:43",
+          "source": "Google News Big Tech / Fortune",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQVzBuRVdDVV8xUm1zaW5JQzNuWUJaMUFwalJ2ZXdYZ01idUtxa2JFcFhRcDAtYlJyYVJFRnRDMWw3ekdOOUY3SEp3LXpiajVaUDdpRFBuZVowU0VnbTA4ZGdGTjY3akpYdDl2V1NwcnRGSElaUzJFR3dxZUxTbDc3cWRNbmxxTnRoUEE5ZG5mdXYtZDMxS0JlZ05IQ1BRNWctdXF1X1BXTjQxbU5KRTBsckw2MERjSHdkOFRkNWxVanlIbWNpX2J0czFQSGJfZ2ZkeHRuak1BQ0EzN2M0cTgxUE5tajJOQQ?oc=5",
+          "ai": "fallback"
+        },
+        {
           "id": "86cf7b0ad07b0985",
           "title_pl": "Eksport rosyjskiej ropy z portów zachodnich ma spadki",
           "title_original": "Russia's January oil exports from western ports expected to decline by 10% from December - two Traders.",
@@ -3209,21 +3224,6 @@
           "source": "Investing.com Stocks",
           "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-muted-after-wall-st-ends-lower-fed-mins-awaited-5106941",
           "ai": "gemini"
-        },
-        {
-          "id": "9b6058283ff7a02c",
-          "title_pl": "Spadek wartości akcji firm produkujących chipy AI w związku z cyberatakiem na Google, ograniczeniami eksportowymi między USA a Chinami oraz rosnącymi rentownościami obligacji skarbowych, które wywiera",
-          "title_original": "AI Chip Stocks Fall as Google Cyberattack, US-China Export Curbs and Rising Treasury Yields Weigh on Semiconductor Shares",
-          "summary_pl": "Informacja makroekonomiczna (Google News Big Tech / Kotak Neo), która może wpłynąć na nastroje na Nasdaq 100.",
-          "category": "WAŻNE",
-          "impact": 4,
-          "direction": "SPADKOWY",
-          "sentiment_pl": "NIEKORZYSTNA",
-          "published_at": "2026-12-30T06:02+01:00",
-          "datetime_pl": "30.12.2026 06:02",
-          "source": "Google News Big Tech / Kotak Neo",
-          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOWVlMVnczMEM0eDViNTZiVHJucnBvM3k3WGk2UnFINlNLa2xCR041ZDMzM0EwWkp2VHE2MWpTZzFzcXdsa1RHV3JpTHVoSVNaZVR3Nm80ZGZpbDd5QlZTamwtN1Q5UUF2Tzc5ZXRIeXFRNFloUVdlX1IyQnd1RWlZTXl0blUyM2dsOS1tRHRrQnZNMlZuNWI2cFl3ejc1cmtsT09qZFZCZlFvQTVUSDNMREVZMVpseGxsVXl0WHdFU3pJQVNuSHRtbXZ1MlY2ekpNV0U4V3lsUTRmR1NHNGw1anB1Q2FqbE5nOVNhSFR1T2FOVHpKanpyMA?oc=5",
-          "ai": "fallback"
         },
         {
           "id": "c1ebdd010066ea76",

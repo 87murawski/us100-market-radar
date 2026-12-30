@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-30T17:01:58+00:00",
+  "updated_at": "2026-12-30T17:06:15+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -399,7 +399,8 @@
     "3cd983910982c45d": "2026-12-30T15:51:05+00:00",
     "30be73650dd18f3b": "2026-12-30T15:56:01+00:00",
     "baaaea05a3be02af": "2026-12-30T16:16:02+00:00",
-    "bce49af3d4126a2e": "2026-12-30T16:26:13+00:00"
+    "bce49af3d4126a2e": "2026-12-30T16:26:13+00:00",
+    "1b810900bb431e81": "2026-12-30T17:06:15+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -778,7 +779,8 @@
     "Cybersecurity Stocks Rise After Alphabet Discloses Google Gemini Breach": "Akcje cyberbezpieczeństwa rosną po tym, jak Alphabet ujawnił naruszenie Google Gemini",
     "Wall Street turns lower amid small moves as investors look ahead to Fed minutes": "Wall Street traci w wyniku niewielkich ruchów, gdy inwestorzy wyczekują protokołów Fed",
     "EIA Crude Cushing Inventories Actual -0.039M (Forecast -, Previous 1.218M)": "Ropa naftowa EIA – zapasy w Cushingu, faktyczne -0,039 mln (prognoza -, poprzednio 1,218 mln)",
-    "Yardeni Warns Nvidia's Free AI Models Could Hobble Anthropic After 67% Monthly Surge": "Yardeni ostrzega, że darmowe modele sztucznej inteligencji Nvidii mogą osłabić pozycję Anthropic po 67-procentowym miesięcznym wzroście"
+    "Yardeni Warns Nvidia's Free AI Models Could Hobble Anthropic After 67% Monthly Surge": "Yardeni ostrzega, że darmowe modele sztucznej inteligencji Nvidii mogą osłabić pozycję Anthropic po 67-procentowym miesięcznym wzroście",
+    "One of China’s budding Nvidia challengers debuts a new AI training chip just days before new U.S. export controls take effect": "Jeden z początkujących konkurentów Nvidii w Chinach debiutuje z nowym chipem szkoleniowym AI na kilka dni przed wejściem w życie nowych amerykańskich przepisów dotyczących kontroli eksportu"
   },
   "notified_events": [
     {
