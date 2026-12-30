@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T06:41:23+01:00",
-  "updated_label": "Historia zaktualizowana: 30.12.2026 06:41 (czas PL)",
+  "updated_at": "2026-12-30T06:46:02+01:00",
+  "updated_label": "Historia zaktualizowana: 30.12.2026 06:46 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2026-12-30T05:31:19+00:00",
   "items": [
@@ -734,7 +734,7 @@
       "id": "879b37ea83c8b92c",
       "title_pl": "Prognozy finansowe: co dalej z inflacją, stopami procentowymi, cenami nieruchomości i scoringiem kredytowym",
       "title_original": "Financial predictions: What's next for inflation, interest rates, home prices and credit scores",
-      "summary_pl": "Informacja makroekonomiczna (Google News Fed / KVIA), która może wpłynąć na nastroje na Nasdaq 100.",
+      "summary_pl": "Informacja makroekonomiczna (Google News Fed / ABC17NEWS), która może wpłynąć na nastroje na Nasdaq 100.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -2742,7 +2742,7 @@
           "id": "879b37ea83c8b92c",
           "title_pl": "Prognozy finansowe: co dalej z inflacją, stopami procentowymi, cenami nieruchomości i scoringiem kredytowym",
           "title_original": "Financial predictions: What's next for inflation, interest rates, home prices and credit scores",
-          "summary_pl": "Informacja makroekonomiczna (Google News Fed / KVIA), która może wpłynąć na nastroje na Nasdaq 100.",
+          "summary_pl": "Informacja makroekonomiczna (Google News Fed / ABC17NEWS), która może wpłynąć na nastroje na Nasdaq 100.",
           "category": "MAKRO",
           "impact": 3,
           "direction": "NEUTRALNY",
