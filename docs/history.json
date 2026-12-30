@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T14:31:30+01:00",
-  "updated_label": "Historia zaktualizowana: 30.12.2026 14:31 (czas PL)",
+  "updated_at": "2026-12-30T14:35:58+01:00",
+  "updated_label": "Historia zaktualizowana: 30.12.2026 14:35 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2026-12-30T13:01:39+00:00",
   "last_headline_attempt_at": "2026-12-30T13:01:39+00:00",
@@ -9,9 +9,9 @@
   "items": [
     {
       "id": "ac60f3349c23f5e5",
-      "title_pl": "Silniejszy dolar utrzymuje się w pobliżu najwyższego poziomu od 22 miesięcy przed protokołami Fed, podczas gdy jen pozostaje mocny",
+      "title_pl": "Silny dolar blisko 22-miesięcznego maksimum przed protokołem Fed",
       "title_original": "Stronger dollar hovers near 22-month high ahead of Fed minutes while yen firms",
-      "summary_pl": "Informacja makroekonomiczna (Investing.com Economy), która może wpłynąć na nastroje na Nasdaq 100.",
+      "summary_pl": "Mocna amerykańska waluta ogranicza potencjał wzrostowy dla spółek o globalnym zasięgu.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -20,13 +20,13 @@
       "datetime_pl": "30.12.2026 14:06",
       "source": "Investing.com Economy",
       "url": "https://www.investing.com/news/economy-news/dollar-perched-near-22month-high-ahead-of-fed-minutes-5107008",
-      "ai": "fallback"
+      "ai": "gemini"
     },
     {
       "id": "9d9f5e8035e5fb05",
-      "title_pl": "Protokół Fed i rentowności 10-latek blisko 5,1% przy rosnącym prawdopodobieństwie podwyżki",
+      "title_pl": "Protokół Fed i rentowności 10-latek blisko 5,1% przy rosnących szansach na podwyżkę",
       "title_original": "The Federal Reserve's meeting minutes are set to be released tonight, as the yield on the 10-year U.S. Treasury note approaches the 5.1% threshold, with the probability of a rate hike in January nearing 90%.",
-      "summary_pl": "Wysokie prawdopodobieństwo podwyżki stóp i rosnące rentowności tworzą silne barierę dla wzrostów indeksu.",
+      "summary_pl": "Wysokie prawdopodobieństwo podwyżki stóp i droższy dług silnie uderzają w wyceny technologiczne.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -54,9 +54,9 @@
     },
     {
       "id": "7f6e4a8973c34f84",
-      "title_pl": "Micron spada o 4,5% w obliczu przeceny spółek pamięci i magazynów danych",
+      "title_pl": "Akcje Micron tracą 4,5% w obliczu przeceny spółek pamięci",
       "title_original": "Micron falls 4.5% as memory and storage stocks decline",
-      "summary_pl": "Słabość producentów półprzewodników negatywnie wpływa na szeroki sentyment w segmencie technologicznym.",
+      "summary_pl": "Spadek wyceny Micron obciąża sektor półprzewodników i wywiera presję na cały indeks.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "SPADKOWY",
@@ -128,6 +128,21 @@
       "ai": "fallback"
     },
     {
+      "id": "db1fb2512cfe1568",
+      "title_pl": "Kontrakty na Nasdaq lekko w górę przed publikacją protokołu Fed",
+      "title_original": "Nasdaq futures edge up as investors brace for Fed minutes after two-day slide By Investing.com",
+      "summary_pl": "Inwestorzy wyczekują protokołu z posiedzenia Fed, co może wywołać wahania na technologicznych kontraktach.",
+      "category": "RYNEK",
+      "impact": 3,
+      "direction": "SPADKOWY",
+      "sentiment_pl": "NIEKORZYSTNA",
+      "published_at": "2026-12-30T12:46+01:00",
+      "datetime_pl": "30.12.2026 12:46",
+      "source": "Google News Nasdaq / Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVmZObGh3R0p4SE1hczFrMkxSV01LUlp2NDl1STVxakFHVGppQ25VNk1Ec19EVjNkTU15Z1puMnlSVzlmM3I1ZzV4WGx1VDNfUlBwS1FiU3R3UTh4OG5DNDc1cjF4VldrN1Bqd1ZsYzFQTXh2U255dnlWWTZBd29GY0hERThhRUJDcXJ0SUJUSjRlRk9RU0l3WWFMTWZQa2M0X01aWjZxNUVjajNSZXFNenlDdWpMZEREc3NhME93?oc=5",
+      "ai": "gemini"
+    },
+    {
       "id": "d3816c1344dfdec7",
       "title_pl": "Wall Street szuka wskazówek co do kolejnej podwyżki stóp",
       "title_original": "Wall Street looks for clues on next rate hike",
@@ -140,21 +155,6 @@
       "datetime_pl": "30.12.2026 12:43",
       "source": "Google News Nasdaq / CNBC",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSDRVTlNhNHBoS190X0M2cGVKa3hkZWNQUks0anVmeERubG5Ca1VqdEtlTm1FTEdRUnl2RlhFR01sZzRfMWcycC1wVXJBSzB6TFJhbGxuUVdxN2otYjJBbG1IZEplRE55Y3RMRDdhMEdVRXFRQ09IVGUyM3g0VndZT3pR0gGHAUFVX3lxTE9DNTZJTHZtUHczcXB4NnN1VWRoTUtWSEtSQng0aEZxVkRZX252eE9xX3Rnd1V5OWFUQmRjVGcwRUdlZFFCWGhkSC1aNFpOMkU5alF0RmVrckZybnBjT29CdTlncmVyS0xrVXJqSEpJSXBkbFR0dmIybzFNUW40MmZVbFdQcGZzRQ?oc=5",
-      "ai": "gemini"
-    },
-    {
-      "id": "bdfb830035f1b15a",
-      "title_pl": "Kontrakty na Nasdaq rosną przed protokołem Fed",
-      "title_original": "Nasdaq futures edge up as investors brace for Fed minutes after two-day slide",
-      "summary_pl": "Protokół Fed może wpłynąć na wyceny technologiczne i sentyment na giełdzie.",
-      "category": "RYNEK",
-      "impact": 3,
-      "direction": "SPADKOWY",
-      "sentiment_pl": "NIEKORZYSTNA",
-      "published_at": "2026-12-30T12:38+01:00",
-      "datetime_pl": "30.12.2026 12:38",
-      "source": "Investing.com Stocks",
-      "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-muted-after-wall-st-ends-lower-fed-mins-awaited-5106941",
       "ai": "gemini"
     },
     {
@@ -249,9 +249,9 @@
     },
     {
       "id": "e4ec46abc121e5a1",
-      "title_pl": "Czas oczekiwania na iPhone'y spada, a popyt zbliża się do równowagi",
+      "title_pl": "Czas oczekiwania na iPhone'y spada, popyt zbliża się do równowagi",
       "title_original": "Apple’s iPhone Duo Lead Times Plunge as Gene Munster Says Supply-Demand Nearing 'Equilibrium,' Predicts 2",
-      "summary_pl": "Normalizacja łańcucha dostaw iPhone'ów wskazuje na stabilizację popytu na kluczowe produkty Apple.",
+      "summary_pl": "Normalizacja łańcucha dostaw iPhone'ów wpływa na ocenę przyszłych wyników finansowych Apple.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -339,9 +339,9 @@
     },
     {
       "id": "61b4ce9ad02f825f",
-      "title_pl": "Rentowności obligacji skarbowych rosną przed publikacją minutek Fed",
+      "title_pl": "Rentowności obligacji rosną przed protokołem Fed, trwają spekulacje o podwyżce",
       "title_original": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
-      "summary_pl": "Wyższe rentowności obligacji ze względu na obawy o podwyżki stóp obciążają wyceny spółek technologicznych.",
+      "summary_pl": "Rosnące rentowności obligacji i obawy przed podwyżką stóp w styczniu obciążają technologiczny Nasdaq.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -2407,15 +2407,15 @@
     {
       "date": "2026-12-30",
       "date_pl": "środa, 30.12.2026",
-      "headline_pl": "Akcje Lam Research spadają po decyzji ws. chipów z Chin; Micron spada o 4,5% w obliczu przeceny spółek pamięci i magazynów danych",
+      "headline_pl": "Akcje Lam Research spadają po decyzji ws. chipów z Chin; Akcje Micron tracą 4,5% w obliczu przeceny spółek pamięci",
       "headline_source": "fallback",
-      "items_sig": "e3d115d4345a",
+      "items_sig": "dabb1a9ffd1f",
       "items": [
         {
           "id": "ac60f3349c23f5e5",
-          "title_pl": "Silniejszy dolar utrzymuje się w pobliżu najwyższego poziomu od 22 miesięcy przed protokołami Fed, podczas gdy jen pozostaje mocny",
+          "title_pl": "Silny dolar blisko 22-miesięcznego maksimum przed protokołem Fed",
           "title_original": "Stronger dollar hovers near 22-month high ahead of Fed minutes while yen firms",
-          "summary_pl": "Informacja makroekonomiczna (Investing.com Economy), która może wpłynąć na nastroje na Nasdaq 100.",
+          "summary_pl": "Mocna amerykańska waluta ogranicza potencjał wzrostowy dla spółek o globalnym zasięgu.",
           "category": "MAKRO",
           "impact": 3,
           "direction": "NEUTRALNY",
@@ -2424,13 +2424,13 @@
           "datetime_pl": "30.12.2026 14:06",
           "source": "Investing.com Economy",
           "url": "https://www.investing.com/news/economy-news/dollar-perched-near-22month-high-ahead-of-fed-minutes-5107008",
-          "ai": "fallback"
+          "ai": "gemini"
         },
         {
           "id": "9d9f5e8035e5fb05",
-          "title_pl": "Protokół Fed i rentowności 10-latek blisko 5,1% przy rosnącym prawdopodobieństwie podwyżki",
+          "title_pl": "Protokół Fed i rentowności 10-latek blisko 5,1% przy rosnących szansach na podwyżkę",
           "title_original": "The Federal Reserve's meeting minutes are set to be released tonight, as the yield on the 10-year U.S. Treasury note approaches the 5.1% threshold, with the probability of a rate hike in January nearing 90%.",
-          "summary_pl": "Wysokie prawdopodobieństwo podwyżki stóp i rosnące rentowności tworzą silne barierę dla wzrostów indeksu.",
+          "summary_pl": "Wysokie prawdopodobieństwo podwyżki stóp i droższy dług silnie uderzają w wyceny technologiczne.",
           "category": "MAKRO",
           "impact": 3,
           "direction": "NEUTRALNY",
@@ -2458,9 +2458,9 @@
         },
         {
           "id": "7f6e4a8973c34f84",
-          "title_pl": "Micron spada o 4,5% w obliczu przeceny spółek pamięci i magazynów danych",
+          "title_pl": "Akcje Micron tracą 4,5% w obliczu przeceny spółek pamięci",
           "title_original": "Micron falls 4.5% as memory and storage stocks decline",
-          "summary_pl": "Słabość producentów półprzewodników negatywnie wpływa na szeroki sentyment w segmencie technologicznym.",
+          "summary_pl": "Spadek wyceny Micron obciąża sektor półprzewodników i wywiera presję na cały indeks.",
           "category": "WAŻNE",
           "impact": 4,
           "direction": "SPADKOWY",
@@ -2532,6 +2532,21 @@
           "ai": "fallback"
         },
         {
+          "id": "db1fb2512cfe1568",
+          "title_pl": "Kontrakty na Nasdaq lekko w górę przed publikacją protokołu Fed",
+          "title_original": "Nasdaq futures edge up as investors brace for Fed minutes after two-day slide By Investing.com",
+          "summary_pl": "Inwestorzy wyczekują protokołu z posiedzenia Fed, co może wywołać wahania na technologicznych kontraktach.",
+          "category": "RYNEK",
+          "impact": 3,
+          "direction": "SPADKOWY",
+          "sentiment_pl": "NIEKORZYSTNA",
+          "published_at": "2026-12-30T12:46+01:00",
+          "datetime_pl": "30.12.2026 12:46",
+          "source": "Google News Nasdaq / Investing.com",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVmZObGh3R0p4SE1hczFrMkxSV01LUlp2NDl1STVxakFHVGppQ25VNk1Ec19EVjNkTU15Z1puMnlSVzlmM3I1ZzV4WGx1VDNfUlBwS1FiU3R3UTh4OG5DNDc1cjF4VldrN1Bqd1ZsYzFQTXh2U255dnlWWTZBd29GY0hERThhRUJDcXJ0SUJUSjRlRk9RU0l3WWFMTWZQa2M0X01aWjZxNUVjajNSZXFNenlDdWpMZEREc3NhME93?oc=5",
+          "ai": "gemini"
+        },
+        {
           "id": "d3816c1344dfdec7",
           "title_pl": "Wall Street szuka wskazówek co do kolejnej podwyżki stóp",
           "title_original": "Wall Street looks for clues on next rate hike",
@@ -2544,21 +2559,6 @@
           "datetime_pl": "30.12.2026 12:43",
           "source": "Google News Nasdaq / CNBC",
           "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSDRVTlNhNHBoS190X0M2cGVKa3hkZWNQUks0anVmeERubG5Ca1VqdEtlTm1FTEdRUnl2RlhFR01sZzRfMWcycC1wVXJBSzB6TFJhbGxuUVdxN2otYjJBbG1IZEplRE55Y3RMRDdhMEdVRXFRQ09IVGUyM3g0VndZT3pR0gGHAUFVX3lxTE9DNTZJTHZtUHczcXB4NnN1VWRoTUtWSEtSQng0aEZxVkRZX252eE9xX3Rnd1V5OWFUQmRjVGcwRUdlZFFCWGhkSC1aNFpOMkU5alF0RmVrckZybnBjT29CdTlncmVyS0xrVXJqSEpJSXBkbFR0dmIybzFNUW40MmZVbFdQcGZzRQ?oc=5",
-          "ai": "gemini"
-        },
-        {
-          "id": "bdfb830035f1b15a",
-          "title_pl": "Kontrakty na Nasdaq rosną przed protokołem Fed",
-          "title_original": "Nasdaq futures edge up as investors brace for Fed minutes after two-day slide",
-          "summary_pl": "Protokół Fed może wpłynąć na wyceny technologiczne i sentyment na giełdzie.",
-          "category": "RYNEK",
-          "impact": 3,
-          "direction": "SPADKOWY",
-          "sentiment_pl": "NIEKORZYSTNA",
-          "published_at": "2026-12-30T12:38+01:00",
-          "datetime_pl": "30.12.2026 12:38",
-          "source": "Investing.com Stocks",
-          "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-muted-after-wall-st-ends-lower-fed-mins-awaited-5106941",
           "ai": "gemini"
         },
         {
@@ -2653,9 +2653,9 @@
         },
         {
           "id": "e4ec46abc121e5a1",
-          "title_pl": "Czas oczekiwania na iPhone'y spada, a popyt zbliża się do równowagi",
+          "title_pl": "Czas oczekiwania na iPhone'y spada, popyt zbliża się do równowagi",
           "title_original": "Apple’s iPhone Duo Lead Times Plunge as Gene Munster Says Supply-Demand Nearing 'Equilibrium,' Predicts 2",
-          "summary_pl": "Normalizacja łańcucha dostaw iPhone'ów wskazuje na stabilizację popytu na kluczowe produkty Apple.",
+          "summary_pl": "Normalizacja łańcucha dostaw iPhone'ów wpływa na ocenę przyszłych wyników finansowych Apple.",
           "category": "RYNEK",
           "impact": 3,
           "direction": "SPADKOWY",
@@ -2743,9 +2743,9 @@
         },
         {
           "id": "61b4ce9ad02f825f",
-          "title_pl": "Rentowności obligacji skarbowych rosną przed publikacją minutek Fed",
+          "title_pl": "Rentowności obligacji rosną przed protokołem Fed, trwają spekulacje o podwyżce",
           "title_original": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
-          "summary_pl": "Wyższe rentowności obligacji ze względu na obawy o podwyżki stóp obciążają wyceny spółek technologicznych.",
+          "summary_pl": "Rosnące rentowności obligacji i obawy przed podwyżką stóp w styczniu obciążają technologiczny Nasdaq.",
           "category": "MAKRO",
           "impact": 3,
           "direction": "NEUTRALNY",
