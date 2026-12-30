@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T03:21:00+01:00",
-  "updated_label": "Historia zaktualizowana: 30.12.2026 03:21 (czas PL)",
+  "updated_at": "2026-12-30T03:25:54+01:00",
+  "updated_label": "Historia zaktualizowana: 30.12.2026 03:25 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2026-12-30T02:21:00+00:00",
   "items": [
@@ -18,6 +18,21 @@
       "datetime_pl": "30.12.2026 01:45",
       "source": "Google News Fed / The Hindu",
       "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNVURnUGZ4aEZ4TXp2ci1ISmcxX3g4NEtRSWgwclpBcWJIbjN3MTZ0SnBsT0xFd1d5bElIOGV3cDN5VkZHRVZlcjFwQ1owTjctZ1ZldE1OUm92RjdGOHd2Tkc2N2FqbjJ5UTB3d290S3ZXZ2p0SzlxLU1BeHpXTVJQcUwxLXR6LU5kOE1uUjB0VjdKdGg2QzRadWlnQmNJaG51TkpyTmMxWTMzNFRMb1lkUkpLSXlSYVN5bW5CYzRtTk9PRzBZMVFHZF9GLVFNcE5TYm8wVUZyTW9ZMmZDOGNoNnA5ZjBCSTRwTXBrZURXa9IB9gFBVV95cUxPSmZWNXZQV2tvVnNnb01XWlhVcnhYVXQyazBtSW1LOEZGaTd3bGthWHd1MVpsdzJCYmJ2YmRiQjNZNFo2R09mZmxIbXpSREV2bUV3UktaVmlFNFJROHVodnlTZXBjQzNSZWZwWUNLSkg4eDBvbERHNXdxZ3ZNaTUyTmRWTzRwb3pjclVWYXlnNXhLVmxrNmhkOEppR0Z5bHZrczJtRDFvbEl6QWtOemVOWnFqN3lEOGh4ZzRBYTFUekkyUDdOeG1GRG9JWjNYRjlxTDBjdXp5NnQ1aVRhUFlQZW9KbmRJLWVZRG5pSFFNTFZWNTdnM2c?oc=5",
+      "ai": "gemini"
+    },
+    {
+      "id": "ed0d3c51a6c2047f",
+      "title_pl": "Trump rozważa użycie siły militarnej na Kubie, podczas gdy doradcy ostrzegają przed ryzykiem",
+      "title_original": "Trump Weighs Military Force in Cuba as Top Advisers Warn of Risks",
+      "summary_pl": "Ryzyko eskalacji konfliktu zbrojnego podnosi premię za ryzyko na rynkach akcji.",
+      "category": "WAŻNE",
+      "impact": 4,
+      "direction": "SPADKOWY",
+      "sentiment_pl": "NIEKORZYSTNA",
+      "published_at": "2026-12-30T01:33+01:00",
+      "datetime_pl": "30.12.2026 01:33",
+      "source": "Google News Nasdaq / WSJ",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVV9JczN1c194U3VwNDh4WkJySUNlYUVTNlF1UmpGMUp4b29XX3Z1akd3MGRMSGMyQzFXb1JuODBWVWZhaDI3NVlQaHRUTUhRRFlFQ0dfam14UXdYeGRvcW9ka3cxOVZRQ0w5MXB6clZVTDBvejQwS1l5ZlJKR21DVjVFeEI5eXQtZW5Lbk0xdDFQRmthcDE3MGJzek01UE5sdVE?oc=5",
       "ai": "gemini"
     },
     {
@@ -262,9 +277,9 @@
     },
     {
       "id": "5f7bee0a0b6a2211",
-      "title_pl": "Google i AMD zyskują udziały kosztem Nvidias w obliczu problemów politycznych",
+      "title_pl": "Google i AMD zyskują kosztem Nvidii, podczas gdy Huang mierzy się z presją z Waszyngtonu",
       "title_original": "Google, AMD Reportedly Gain Ground On Nvidia As Huang Faces Washington Fallout",
-      "summary_pl": "Zwiększona konkurencja i presja polityczna na szefa Nvidias mogą zmienić układ sił w sektorze Big Tech.",
+      "summary_pl": "Problemy regulacyjne lidera chipów AI wspierają jego rynkowych konkurentów wewnątrz sektora.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -1925,9 +1940,9 @@
     {
       "date": "2026-12-30",
       "date_pl": "środa, 30.12.2026",
-      "headline_pl": "Nasdaq liderem spadków na Wall Street w obliczu wyprzedaży akcji technologicznych",
-      "headline_source": "gemini",
-      "items_sig": "c70d3d5c1c9e",
+      "headline_pl": "Kontrakty na akcje w USA bez wyraźnego kierunku po spadkach na Wall Street",
+      "headline_source": "fallback",
+      "items_sig": "30c24a5a2cab",
       "items": [
         {
           "id": "6ebd35966246d3de",
@@ -1942,6 +1957,21 @@
           "datetime_pl": "30.12.2026 01:45",
           "source": "Google News Fed / The Hindu",
           "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNVURnUGZ4aEZ4TXp2ci1ISmcxX3g4NEtRSWgwclpBcWJIbjN3MTZ0SnBsT0xFd1d5bElIOGV3cDN5VkZHRVZlcjFwQ1owTjctZ1ZldE1OUm92RjdGOHd2Tkc2N2FqbjJ5UTB3d290S3ZXZ2p0SzlxLU1BeHpXTVJQcUwxLXR6LU5kOE1uUjB0VjdKdGg2QzRadWlnQmNJaG51TkpyTmMxWTMzNFRMb1lkUkpLSXlSYVN5bW5CYzRtTk9PRzBZMVFHZF9GLVFNcE5TYm8wVUZyTW9ZMmZDOGNoNnA5ZjBCSTRwTXBrZURXa9IB9gFBVV95cUxPSmZWNXZQV2tvVnNnb01XWlhVcnhYVXQyazBtSW1LOEZGaTd3bGthWHd1MVpsdzJCYmJ2YmRiQjNZNFo2R09mZmxIbXpSREV2bUV3UktaVmlFNFJROHVodnlTZXBjQzNSZWZwWUNLSkg4eDBvbERHNXdxZ3ZNaTUyTmRWTzRwb3pjclVWYXlnNXhLVmxrNmhkOEppR0Z5bHZrczJtRDFvbEl6QWtOemVOWnFqN3lEOGh4ZzRBYTFUekkyUDdOeG1GRG9JWjNYRjlxTDBjdXp5NnQ1aVRhUFlQZW9KbmRJLWVZRG5pSFFNTFZWNTdnM2c?oc=5",
+          "ai": "gemini"
+        },
+        {
+          "id": "ed0d3c51a6c2047f",
+          "title_pl": "Trump rozważa użycie siły militarnej na Kubie, podczas gdy doradcy ostrzegają przed ryzykiem",
+          "title_original": "Trump Weighs Military Force in Cuba as Top Advisers Warn of Risks",
+          "summary_pl": "Ryzyko eskalacji konfliktu zbrojnego podnosi premię za ryzyko na rynkach akcji.",
+          "category": "WAŻNE",
+          "impact": 4,
+          "direction": "SPADKOWY",
+          "sentiment_pl": "NIEKORZYSTNA",
+          "published_at": "2026-12-30T01:33+01:00",
+          "datetime_pl": "30.12.2026 01:33",
+          "source": "Google News Nasdaq / WSJ",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVV9JczN1c194U3VwNDh4WkJySUNlYUVTNlF1UmpGMUp4b29XX3Z1akd3MGRMSGMyQzFXb1JuODBWVWZhaDI3NVlQaHRUTUhRRFlFQ0dfam14UXdYeGRvcW9ka3cxOVZRQ0w5MXB6clZVTDBvejQwS1l5ZlJKR21DVjVFeEI5eXQtZW5Lbk0xdDFQRmthcDE3MGJzek01UE5sdVE?oc=5",
           "ai": "gemini"
         },
         {
@@ -1994,9 +2024,9 @@
     {
       "date": "2026-12-29",
       "date_pl": "wtorek, 29.12.2026",
-      "headline_pl": "Nasdaq i S&P 500 tracą pod wpływem obaw o sztuczną inteligencję oraz ograniczeń dotyczących chipów dla Chin",
-      "headline_source": "gemini",
-      "items_sig": "8395cbacaa9a",
+      "headline_pl": "Bank Of Montreal (BMO): Obligacje oferują do 62% zwrotu, jeśli S&P 500 wzrośnie do 2032 r",
+      "headline_source": "fallback",
+      "items_sig": "f7c9391a9658",
       "items": [
         {
           "id": "788c27a28f53d87f",
@@ -2195,9 +2225,9 @@
         },
         {
           "id": "5f7bee0a0b6a2211",
-          "title_pl": "Google i AMD zyskują udziały kosztem Nvidias w obliczu problemów politycznych",
+          "title_pl": "Google i AMD zyskują kosztem Nvidii, podczas gdy Huang mierzy się z presją z Waszyngtonu",
           "title_original": "Google, AMD Reportedly Gain Ground On Nvidia As Huang Faces Washington Fallout",
-          "summary_pl": "Zwiększona konkurencja i presja polityczna na szefa Nvidias mogą zmienić układ sił w sektorze Big Tech.",
+          "summary_pl": "Problemy regulacyjne lidera chipów AI wspierają jego rynkowych konkurentów wewnątrz sektora.",
           "category": "RYNEK",
           "impact": 3,
           "direction": "NEUTRALNY",
