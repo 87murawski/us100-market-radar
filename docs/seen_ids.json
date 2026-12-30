@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-30T23:35:52+00:00",
+  "updated_at": "2026-12-30T23:41:09+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -1956,7 +1956,7 @@
     {
       "id": "864be976fc43d956",
       "title_original": "Hackers unsuccessfully tried to compromise Anthropic at the same time as Google's breach - Source $GOOGL $ANT",
-      "title_pl": "Hakerzy bezskutecznie próbowali skompromitować Anthropic",
+      "title_pl": "Hakerzy bezskutecznie próbowali skompromitować Anthropic równocześnie z wyciekiem Google",
       "url": "https://www.financialjuice.com/News/9911990/Hackers-unsuccessfully-tried-to-compromise-Anthropic-at-the-same-time-as-Googles-breach---Source-GOOGL-ANT.aspx?xy=rss",
       "published_at": "2026-12-30T19:32+01:00",
       "impact": 4
@@ -1988,7 +1988,7 @@
     {
       "id": "a322db9b6064a159",
       "title_original": "Fed minutes: Participants also noted downside risks from a reassessment of tech-sector prospects, financial market volatility, and geopolitical developments",
-      "title_pl": "Protokoły Fed: Uczestnicy zauważyli również ryzyko pogorszenia sytuacji wynikające z ponownej oceny perspektyw sektora technologicznego, zmienności rynków finansowych i rozwoju sytuacji geopolitycznej",
+      "title_pl": "Protokoły Fed: ryzyko spadkowe związane z przeszacowaniem perspektyw sektora technologicznego",
       "url": "https://www.financialjuice.com/News/9912012/Fed-minutes-Participants-also-noted-downside-risks-from-a-reassessment-of-tech-sector-prospects-financial-market-volatility-and-geopolitical-developments.aspx?xy=rss",
       "published_at": "2026-12-30T20:01+01:00",
       "impact": 3
@@ -2004,7 +2004,7 @@
     {
       "id": "3bd4d0b4ad3df8e7",
       "title_original": "Fed Minutes: A couple of participants judged that rate hikes greater than 25 basis points might become appropriate if inflation failed to show convincing progress to 2%",
-      "title_pl": "Protokoły Fed: możliwa skala podwyżek stóp większa niż 25 pb przy braku postępów z inflacją",
+      "title_pl": "Protokoły Fed: możliwe większe podwyżki stóp, jeśli inflacja nie spadnie",
       "url": "https://www.financialjuice.com/News/9912009/Fed-Minutes-A-couple-of-participants-judged-that-rate-hikes-greater-than-25-basis-points-might-become-appropriate-if-inflation-failed-to-show-convincing-progress-to-2.aspx?xy=rss",
       "published_at": "2026-12-30T20:00+01:00",
       "impact": 3
@@ -2036,7 +2036,7 @@
     {
       "id": "9fd4230f1942a7f4",
       "title_original": "Fed Minutes: Most participants assessed progress toward the 2% inflation goal had stalled",
-      "title_pl": "Protokoły Fed: postępy w walce z inflacją utknęły w martwym punkcie",
+      "title_pl": "Protokoły Fed: większość uczestników oceniła, że postęp w walce z inflacją utknął",
       "url": "https://www.financialjuice.com/News/9912015/Fed-Minutes-Most-participants-assessed-progress-toward-the-2-inflation-goal-had-stalled.aspx?xy=rss",
       "published_at": "2026-12-30T20:01+01:00",
       "impact": 3
@@ -2140,7 +2140,7 @@
     {
       "id": "57d9c1163f6f51c1",
       "title_original": "Yemen's Houthis demand evacuation of commercial tower in Riyadh: military spokesperson says it is a military target",
-      "title_pl": "Hutsi z Jemenu żądają ewakuacji wieżowca komercyjnego w Rijadzie: rzecznik wojskowy twierdzi, że jest to cel wojskowy",
+      "title_pl": "Jemeńscy Houthi żądają ewakuacji wieżowca handlowego w Rijadzie jako celu wojskowego",
       "url": "https://www.financialjuice.com/News/9912222/Yemens-Houthis-demand-evacuation-of-commercial-tower-in-Riyadh-military-spokesperson-says-it-is-a-military-target.aspx?xy=rss",
       "published_at": "2026-12-30T23:53+01:00",
       "impact": 3

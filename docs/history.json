@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-31T00:31:22+01:00",
-  "updated_label": "Historia zaktualizowana: 31.12.2026 00:31 (czas PL)",
+  "updated_at": "2026-12-31T00:41:09+01:00",
+  "updated_label": "Historia zaktualizowana: 31.12.2026 00:41 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2026-12-30T21:51:08+00:00",
   "last_headline_attempt_at": "2026-12-30T21:51:08+00:00",
@@ -50,9 +50,9 @@
     },
     {
       "id": "57d9c1163f6f51c1",
-      "title_pl": "Hutsi z Jemenu żądają ewakuacji wieżowca komercyjnego w Rijadzie: rzecznik wojskowy twierdzi, że jest to cel wojskowy",
+      "title_pl": "Jemeńscy Houthi żądają ewakuacji wieżowca handlowego w Rijadzie jako celu wojskowego",
       "title_original": "Yemen's Houthis demand evacuation of commercial tower in Riyadh: military spokesperson says it is a military target",
-      "summary_pl": "Wiadomość rynkowa (FinancialJuice) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "summary_pl": "Eskalacja napięć na Bliskim Wschodzie grozi wzrostem awersji do ryzyka na rynkach.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -66,7 +66,7 @@
       "datetime_pl": "30.12.2026 23:53",
       "source": "FinancialJuice",
       "url": "https://www.financialjuice.com/News/9912222/Yemens-Houthis-demand-evacuation-of-commercial-tower-in-Riyadh-military-spokesperson-says-it-is-a-military-target.aspx?xy=rss",
-      "ai": "fallback"
+      "ai": "gemini"
     },
     {
       "id": "fd03d91648810734",
@@ -292,16 +292,16 @@
       "id": "7d8ee7c64e79b84c",
       "title_pl": "Protokoły Fed: restrykcyjna polityka może osłabić rynek pracy",
       "title_original": "Fed Minutes: A few participants noted that a policy stance sufficiently restrictive to achieve the 2% inflation goal may be associated with softening labor market conditions",
-      "summary_pl": "Obawy o hamowanie gospodarki przez wysokie stopy procentowe negatywnie wpływają na nastroje.",
+      "summary_pl": "Sygnały ochłodzenia gospodarczego mogą uderzyć w wyniki spółek z indeksu.",
       "category": "MAKRO",
       "impact": 3,
-      "direction": "SPADKOWY",
+      "direction": "NEUTRALNY",
       "wplyw": 3,
       "wplyw_pl": "średni",
       "wplyw_powod": "protokół Fed",
       "wplyw_spozniona": false,
       "pierwsza_publikacja": "2026-12-30T19:01+00:00",
-      "sentiment_pl": "NIEKORZYSTNA",
+      "sentiment_pl": "NEUTRALNA",
       "published_at": "2026-12-30T20:01+01:00",
       "datetime_pl": "30.12.2026 20:01",
       "source": "FinancialJuice",
@@ -310,9 +310,9 @@
     },
     {
       "id": "a322db9b6064a159",
-      "title_pl": "Protokoły Fed: Uczestnicy zauważyli również ryzyko pogorszenia sytuacji wynikające z ponownej oceny perspektyw sektora technologicznego, zmienności rynków finansowych i rozwoju sytuacji geopolitycznej",
+      "title_pl": "Protokoły Fed: ryzyko spadkowe związane z przeszacowaniem perspektyw sektora technologicznego",
       "title_original": "Fed minutes: Participants also noted downside risks from a reassessment of tech-sector prospects, financial market volatility, and geopolitical developments",
-      "summary_pl": "Informacja makroekonomiczna (FinancialJuice), która może wpłynąć na nastroje na Nasdaq 100.",
+      "summary_pl": "Obawy Fed o wyceny sektora tech zwiększają zmienność na giełdzie.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -326,7 +326,7 @@
       "datetime_pl": "30.12.2026 20:01",
       "source": "FinancialJuice",
       "url": "https://www.financialjuice.com/News/9912012/Fed-minutes-Participants-also-noted-downside-risks-from-a-reassessment-of-tech-sector-prospects-financial-market-volatility-and-geopolitical-developments.aspx?xy=rss",
-      "ai": "fallback"
+      "ai": "gemini"
     },
     {
       "id": "24cc84b260aaad8a",
@@ -370,9 +370,9 @@
     },
     {
       "id": "9fd4230f1942a7f4",
-      "title_pl": "Protokoły Fed: postępy w walce z inflacją utknęły w martwym punkcie",
+      "title_pl": "Protokoły Fed: większość uczestników oceniła, że postęp w walce z inflacją utknął",
       "title_original": "Fed Minutes: Most participants assessed progress toward the 2% inflation goal had stalled",
-      "summary_pl": "Jastrzębi ton Fed ogranicza apetyt na ryzykowne aktywa i obciąża wyceny spółek z indeksu.",
+      "summary_pl": "Utrzymująca się presja cenowa ogranicza przestrzeń do luzowania polityki Fed.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -390,9 +390,9 @@
     },
     {
       "id": "3bd4d0b4ad3df8e7",
-      "title_pl": "Protokoły Fed: możliwa skala podwyżek stóp większa niż 25 pb przy braku postępów z inflacją",
+      "title_pl": "Protokoły Fed: możliwe większe podwyżki stóp, jeśli inflacja nie spadnie",
       "title_original": "Fed Minutes: A couple of participants judged that rate hikes greater than 25 basis points might become appropriate if inflation failed to show convincing progress to 2%",
-      "summary_pl": "Wyższe stopy procentowe negatywnie wpływają na napływ kapitału do sektora technologicznego.",
+      "summary_pl": "Perspektywa ostrzejszej polityki monetarnej negatywnie wpływa na wyceny spółek wzrostowych.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -410,9 +410,9 @@
     },
     {
       "id": "864be976fc43d956",
-      "title_pl": "Hakerzy bezskutecznie próbowali skompromitować Anthropic",
+      "title_pl": "Hakerzy bezskutecznie próbowali skompromitować Anthropic równocześnie z wyciekiem Google",
       "title_original": "Hackers unsuccessfully tried to compromise Anthropic at the same time as Google's breach - Source $GOOGL $ANT",
-      "summary_pl": "Incydenty bezpieczeństwa w sektorze sztucznej inteligencji zwiększają ryzyko regulacyjne dla branży.",
+      "summary_pl": "Doniesienia o atakach na liderów AI zwiększają ryzyko regulacyjne i operacyjne w sektorze.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "NEUTRALNY",
@@ -4128,15 +4128,15 @@
     {
       "date": "2026-12-30",
       "date_pl": "środa, 30.12.2026",
-      "headline_pl": "Protokoły Fed: restrykcyjna polityka może osłabić rynek pracy; Protokoły Fed: postępy w walce z inflacją utknęły w martwym punkcie",
+      "headline_pl": "Protokoły Fed: restrykcyjna polityka może osłabić rynek pracy; Protokoły Fed: większość uczestników oceniła, że postęp w walce z inflacją utknął",
       "headline_source": "fallback",
-      "items_sig": "c2f872f01ded",
+      "items_sig": "c401b77f3423",
       "items": [
         {
           "id": "57d9c1163f6f51c1",
-          "title_pl": "Hutsi z Jemenu żądają ewakuacji wieżowca komercyjnego w Rijadzie: rzecznik wojskowy twierdzi, że jest to cel wojskowy",
+          "title_pl": "Jemeńscy Houthi żądają ewakuacji wieżowca handlowego w Rijadzie jako celu wojskowego",
           "title_original": "Yemen's Houthis demand evacuation of commercial tower in Riyadh: military spokesperson says it is a military target",
-          "summary_pl": "Wiadomość rynkowa (FinancialJuice) dotycząca spółek lub nastrojów na giełdzie USA.",
+          "summary_pl": "Eskalacja napięć na Bliskim Wschodzie grozi wzrostem awersji do ryzyka na rynkach.",
           "category": "RYNEK",
           "impact": 3,
           "direction": "NEUTRALNY",
@@ -4150,7 +4150,7 @@
           "datetime_pl": "30.12.2026 23:53",
           "source": "FinancialJuice",
           "url": "https://www.financialjuice.com/News/9912222/Yemens-Houthis-demand-evacuation-of-commercial-tower-in-Riyadh-military-spokesperson-says-it-is-a-military-target.aspx?xy=rss",
-          "ai": "fallback"
+          "ai": "gemini"
         },
         {
           "id": "fd03d91648810734",
@@ -4376,16 +4376,16 @@
           "id": "7d8ee7c64e79b84c",
           "title_pl": "Protokoły Fed: restrykcyjna polityka może osłabić rynek pracy",
           "title_original": "Fed Minutes: A few participants noted that a policy stance sufficiently restrictive to achieve the 2% inflation goal may be associated with softening labor market conditions",
-          "summary_pl": "Obawy o hamowanie gospodarki przez wysokie stopy procentowe negatywnie wpływają na nastroje.",
+          "summary_pl": "Sygnały ochłodzenia gospodarczego mogą uderzyć w wyniki spółek z indeksu.",
           "category": "MAKRO",
           "impact": 3,
-          "direction": "SPADKOWY",
+          "direction": "NEUTRALNY",
           "wplyw": 3,
           "wplyw_pl": "średni",
           "wplyw_powod": "protokół Fed",
           "wplyw_spozniona": false,
           "pierwsza_publikacja": "2026-12-30T19:01+00:00",
-          "sentiment_pl": "NIEKORZYSTNA",
+          "sentiment_pl": "NEUTRALNA",
           "published_at": "2026-12-30T20:01+01:00",
           "datetime_pl": "30.12.2026 20:01",
           "source": "FinancialJuice",
@@ -4394,9 +4394,9 @@
         },
         {
           "id": "a322db9b6064a159",
-          "title_pl": "Protokoły Fed: Uczestnicy zauważyli również ryzyko pogorszenia sytuacji wynikające z ponownej oceny perspektyw sektora technologicznego, zmienności rynków finansowych i rozwoju sytuacji geopolitycznej",
+          "title_pl": "Protokoły Fed: ryzyko spadkowe związane z przeszacowaniem perspektyw sektora technologicznego",
           "title_original": "Fed minutes: Participants also noted downside risks from a reassessment of tech-sector prospects, financial market volatility, and geopolitical developments",
-          "summary_pl": "Informacja makroekonomiczna (FinancialJuice), która może wpłynąć na nastroje na Nasdaq 100.",
+          "summary_pl": "Obawy Fed o wyceny sektora tech zwiększają zmienność na giełdzie.",
           "category": "MAKRO",
           "impact": 3,
           "direction": "NEUTRALNY",
@@ -4410,7 +4410,7 @@
           "datetime_pl": "30.12.2026 20:01",
           "source": "FinancialJuice",
           "url": "https://www.financialjuice.com/News/9912012/Fed-minutes-Participants-also-noted-downside-risks-from-a-reassessment-of-tech-sector-prospects-financial-market-volatility-and-geopolitical-developments.aspx?xy=rss",
-          "ai": "fallback"
+          "ai": "gemini"
         },
         {
           "id": "24cc84b260aaad8a",
@@ -4454,9 +4454,9 @@
         },
         {
           "id": "9fd4230f1942a7f4",
-          "title_pl": "Protokoły Fed: postępy w walce z inflacją utknęły w martwym punkcie",
+          "title_pl": "Protokoły Fed: większość uczestników oceniła, że postęp w walce z inflacją utknął",
           "title_original": "Fed Minutes: Most participants assessed progress toward the 2% inflation goal had stalled",
-          "summary_pl": "Jastrzębi ton Fed ogranicza apetyt na ryzykowne aktywa i obciąża wyceny spółek z indeksu.",
+          "summary_pl": "Utrzymująca się presja cenowa ogranicza przestrzeń do luzowania polityki Fed.",
           "category": "MAKRO",
           "impact": 3,
           "direction": "NEUTRALNY",
@@ -4474,9 +4474,9 @@
         },
         {
           "id": "3bd4d0b4ad3df8e7",
-          "title_pl": "Protokoły Fed: możliwa skala podwyżek stóp większa niż 25 pb przy braku postępów z inflacją",
+          "title_pl": "Protokoły Fed: możliwe większe podwyżki stóp, jeśli inflacja nie spadnie",
           "title_original": "Fed Minutes: A couple of participants judged that rate hikes greater than 25 basis points might become appropriate if inflation failed to show convincing progress to 2%",
-          "summary_pl": "Wyższe stopy procentowe negatywnie wpływają na napływ kapitału do sektora technologicznego.",
+          "summary_pl": "Perspektywa ostrzejszej polityki monetarnej negatywnie wpływa na wyceny spółek wzrostowych.",
           "category": "RYNEK",
           "impact": 3,
           "direction": "SPADKOWY",
@@ -4494,9 +4494,9 @@
         },
         {
           "id": "864be976fc43d956",
-          "title_pl": "Hakerzy bezskutecznie próbowali skompromitować Anthropic",
+          "title_pl": "Hakerzy bezskutecznie próbowali skompromitować Anthropic równocześnie z wyciekiem Google",
           "title_original": "Hackers unsuccessfully tried to compromise Anthropic at the same time as Google's breach - Source $GOOGL $ANT",
-          "summary_pl": "Incydenty bezpieczeństwa w sektorze sztucznej inteligencji zwiększają ryzyko regulacyjne dla branży.",
+          "summary_pl": "Doniesienia o atakach na liderów AI zwiększają ryzyko regulacyjne i operacyjne w sektorze.",
           "category": "WAŻNE",
           "impact": 4,
           "direction": "NEUTRALNY",
