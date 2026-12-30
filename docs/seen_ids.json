@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-30T19:01:41+00:00",
+  "updated_at": "2026-12-30T19:05:43+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -418,7 +418,11 @@
     "7d8ee7c64e79b84c": "2026-12-30T19:01:41+00:00",
     "a322db9b6064a159": "2026-12-30T19:01:41+00:00",
     "24cc84b260aaad8a": "2026-12-30T19:01:41+00:00",
-    "3bd4d0b4ad3df8e7": "2026-12-30T19:01:41+00:00"
+    "3bd4d0b4ad3df8e7": "2026-12-30T19:01:41+00:00",
+    "8af5d47b4da1a66c": "2026-12-30T19:05:43+00:00",
+    "2a55d59910379f5f": "2026-12-30T19:05:43+00:00",
+    "5b56f45714f6944b": "2026-12-30T19:05:43+00:00",
+    "9fd4230f1942a7f4": "2026-12-30T19:05:43+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -818,7 +822,11 @@
     "Fed Minutes: A few participants noted that a policy stance sufficiently restrictive to achieve the 2% inflation goal may be associated with softening labor market conditions": "Protokoły Fed: Kilku uczestników zauważyło, że stanowisko polityczne wystarczająco restrykcyjne, aby osiągnąć cel inflacyjny na poziomie 2%, może wiązać się z łagodzeniem warunków na rynku pracy",
     "Fed minutes: Participants also noted downside risks from a reassessment of tech-sector prospects, financial market volatility, and geopolitical developments": "Protokoły Fed: Uczestnicy zauważyli również ryzyko pogorszenia sytuacji wynikające z ponownej oceny perspektyw sektora technologicznego, zmienności rynków finansowych i rozwoju sytuacji geopolitycznej",
     "Fed Minutes: participants noted 'considerable uncertainty' about the extent to which lower energy prices, moderation in AI investment could help reduce inflation": "Protokół Fed: uczestnicy zauważyli „znaczną niepewność” co do zakresu, w jakim niższe ceny energii i umiarkowane inwestycje w sztuczną inteligencję mogą pomóc w obniżeniu inflacji",
-    "Fed Minutes: A couple of participants judged that rate hikes greater than 25 basis points might become appropriate if inflation failed to show convincing progress to 2%": "Protokół Fed: Kilku uczestników oceniło, że podwyżki stóp procentowych większe niż 25 punktów bazowych mogą okazać się właściwe, jeśli inflacja nie wykazała przekonującego postępu do 2%"
+    "Fed Minutes: A couple of participants judged that rate hikes greater than 25 basis points might become appropriate if inflation failed to show convincing progress to 2%": "Protokół Fed: Kilku uczestników oceniło, że podwyżki stóp procentowych większe niż 25 punktów bazowych mogą okazać się właściwe, jeśli inflacja nie wykazała przekonującego postępu do 2%",
+    "Treasury yields inch lower as investors assess Fed minutes": "Rentowności obligacji skarbowych nieco niższe w miarę jak inwestorzy oceniają protokoły Fed",
+    "Fed Minutes: Many participants observed financial conditions had tightened somewhat, but on balance were not restraining aggregate demand": "Protokół Fed: Wielu uczestników zaobserwowało, że warunki finansowe nieco się zaostrzyły, ale w sumie nie ograniczały one zagregowanego popytu",
+    "Fed Minutes: Several participants noted that recent price pressures had become more widespread across sectors": "Protokoły Fed: Kilku uczestników zauważyło, że niedawna presja cenowa stała się bardziej powszechna we wszystkich sektorach",
+    "Fed Minutes: Most participants assessed progress toward the 2% inflation goal had stalled": "Protokół Fed: Większość uczestników oceniła, że ​​postęp w kierunku celu inflacyjnego na poziomie 2% utknął w martwym punkcie"
   },
   "notified_events": [
     {
@@ -1191,7 +1199,7 @@
       "id": "4ccb6c26f24105d3",
       "title_original": "Trump: I just spoke to Putin concerning the war between Russia and Ukraine. I get a strong feeling Putin would like to end the war - Truth Social",
       "title_pl": "Trump rozmawiał z Putinem o wojnie w Ukrainie i uważa, że Putin chce jej zakończenia",
-      "url": "https://www.financialjuice.com/News/9911728/Trump-I-just-spoke-to-Putin-concerning-the-war-between-Russia-and-Ukraine-I-get-a-strong-feeling-Putin-would-like-to-end-the-war---Truth-Social.aspx?xy=rss",
+      "url": "https://www.financialjuice.com/News/9911728/Trump-I-just-spoke-to-Putin-concerning-the-war-between-Russia-and-Ukraine-I-get-a-strong-feeling-Putin-would-like-to-end-the-war---Truth-Social.aspx",
       "published_at": "2026-12-30T14:50+01:00",
       "impact": 3
     },
@@ -1329,7 +1337,7 @@
       "title_pl": "Protokoły Fed szczegółowo opisujące debatu o inflacji",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOb0VORjF0NlN4VGdKZ0NLY1EzQ2RKeEdEQ1dEOGtNaExSYUhvUlhuRmRRUGw0N2llUGdwN0ZmRWJubkFMWFlDbUlrS2lvY0l4ZFFlSTVYakZNRWNBN1NhUG92VjFBMjQyVlpoYUJlelJndG55ZDVpTGRGSTRrZkUxU0NIX1J0QjEwY3BWaWx4OFNsa2JqdWdYMTZqMA?oc=5",
       "published_at": "2026-12-30T12:01+01:00",
-      "impact": 3
+      "impact": 2
     },
     {
       "id": "02787ed812d21608",
@@ -2017,6 +2025,38 @@
       "title_pl": "Protokół Fed: Kilku uczestników oceniło, że podwyżki stóp procentowych większe niż 25 punktów bazowych mogą okazać się właściwe, jeśli inflacja nie wykazała przekonującego postępu do 2%",
       "url": "https://www.financialjuice.com/News/9912009/Fed-Minutes-A-couple-of-participants-judged-that-rate-hikes-greater-than-25-basis-points-might-become-appropriate-if-inflation-failed-to-show-convincing-progress-to-2.aspx?xy=rss",
       "published_at": "2026-12-30T20:00+01:00",
+      "impact": 3
+    },
+    {
+      "id": "8af5d47b4da1a66c",
+      "title_original": "Treasury yields inch lower as investors assess Fed minutes",
+      "title_pl": "Rentowności obligacji skarbowych nieco niższe w miarę jak inwestorzy oceniają protokoły Fed",
+      "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
+      "published_at": "2026-12-30T20:04+01:00",
+      "impact": 3
+    },
+    {
+      "id": "2a55d59910379f5f",
+      "title_original": "Fed Minutes: Many participants observed financial conditions had tightened somewhat, but on balance were not restraining aggregate demand",
+      "title_pl": "Protokół Fed: Wielu uczestników zaobserwowało, że warunki finansowe nieco się zaostrzyły, ale w sumie nie ograniczały one zagregowanego popytu",
+      "url": "https://www.financialjuice.com/News/9912017/Fed-Minutes-Many-participants-observed-financial-conditions-had-tightened-somewhat-but-on-balance-were-not-restraining-aggregate-demand.aspx?xy=rss",
+      "published_at": "2026-12-30T20:02+01:00",
+      "impact": 3
+    },
+    {
+      "id": "5b56f45714f6944b",
+      "title_original": "Fed Minutes: Several participants noted that recent price pressures had become more widespread across sectors",
+      "title_pl": "Protokoły Fed: Kilku uczestników zauważyło, że niedawna presja cenowa stała się bardziej powszechna we wszystkich sektorach",
+      "url": "https://www.financialjuice.com/News/9912016/Fed-Minutes-Several-participants-noted-that-recent-price-pressures-had-become-more-widespread-across-sectors.aspx?xy=rss",
+      "published_at": "2026-12-30T20:01+01:00",
+      "impact": 3
+    },
+    {
+      "id": "9fd4230f1942a7f4",
+      "title_original": "Fed Minutes: Most participants assessed progress toward the 2% inflation goal had stalled",
+      "title_pl": "Protokół Fed: Większość uczestników oceniła, że ​​postęp w kierunku celu inflacyjnego na poziomie 2% utknął w martwym punkcie",
+      "url": "https://www.financialjuice.com/News/9912015/Fed-Minutes-Most-participants-assessed-progress-toward-the-2-inflation-goal-had-stalled.aspx?xy=rss",
+      "published_at": "2026-12-30T20:01+01:00",
       "impact": 3
     }
   ]
