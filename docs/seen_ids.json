@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-30T20:46:07+00:00",
+  "updated_at": "2026-12-30T20:51:08+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -1164,7 +1164,7 @@
     {
       "id": "1b810900bb431e81",
       "title_original": "One of China’s budding Nvidia challengers debuts a new AI training chip just days before new U.S. export controls take effect",
-      "title_pl": "Chiński rywal Nvidii prezentuje nowy chip przed nowymi kontrolami USA",
+      "title_pl": "Chiński rywal Nvidia debiutuje z nowym chipem przed nowymi kontrolami USA",
       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQVzBuRVdDVV8xUm1zaW5JQzNuWUJaMUFwalJ2ZXdYZ01idUtxa2JFcFhRcDAtYlJyYVJFRnRDMWw3ekdOOUY3SEp3LXpiajVaUDdpRFBuZVowU0VnbTA4ZGdGTjY3akpYdDl2V1NwcnRGSElaUzJFR3dxZUxTbDc3cWRNbmxxTnRoUEE5ZG5mdXYtZDMxS0JlZ05IQ1BRNWctdXF1X1BXTjQxbU5KRTBsckw2MERjSHdkOFRkNWxVanlIbWNpX2J0czFQSGJfZ2ZkeHRuak1BQ0EzN2M0cTgxUE5tajJOQQ?oc=5",
       "published_at": "2026-12-30T10:43+01:00",
       "impact": 3
@@ -1964,7 +1964,7 @@
     {
       "id": "864be976fc43d956",
       "title_original": "Hackers unsuccessfully tried to compromise Anthropic at the same time as Google's breach - Source $GOOGL $ANT",
-      "title_pl": "Hakerzy próbowali skompromitować Anthropic w tym samym czasie co Google",
+      "title_pl": "Hakerzy bezskutecznie próbowali przejąć Anthropic w tym samym czasie co Google",
       "url": "https://www.financialjuice.com/News/9911990/Hackers-unsuccessfully-tried-to-compromise-Anthropic-at-the-same-time-as-Googles-breach---Source-GOOGL-ANT.aspx?xy=rss",
       "published_at": "2026-12-30T19:32+01:00",
       "impact": 4
@@ -2004,7 +2004,7 @@
     {
       "id": "24cc84b260aaad8a",
       "title_original": "Fed Minutes: participants noted 'considerable uncertainty' about the extent to which lower energy prices, moderation in AI investment could help reduce inflation",
-      "title_pl": "Protokoły Fed: niepewność co do wpływu cen energii i AI na inflację",
+      "title_pl": "Protokoły Fed: niepewność co do cen energii i AI w walce z inflacją",
       "url": "https://www.financialjuice.com/News/9912011/Fed-Minutes-participants-noted-considerable-uncertainty-about-the-extent-to-which-lower-energy-prices-moderation-in-AI-investment-could-help-reduce-inflation.aspx?xy=rss",
       "published_at": "2026-12-30T20:01+01:00",
       "impact": 3
@@ -2012,7 +2012,7 @@
     {
       "id": "3bd4d0b4ad3df8e7",
       "title_original": "Fed Minutes: A couple of participants judged that rate hikes greater than 25 basis points might become appropriate if inflation failed to show convincing progress to 2%",
-      "title_pl": "Protokoły Fed: możliwość większych podwyżek stóp przy braku spadku inflacji",
+      "title_pl": "Protokoły Fed: Możliwe podwyżki stóp o ponad 25 pb przy braku spadku inflacji",
       "url": "https://www.financialjuice.com/News/9912009/Fed-Minutes-A-couple-of-participants-judged-that-rate-hikes-greater-than-25-basis-points-might-become-appropriate-if-inflation-failed-to-show-convincing-progress-to-2.aspx?xy=rss",
       "published_at": "2026-12-30T20:00+01:00",
       "impact": 3
@@ -2044,7 +2044,7 @@
     {
       "id": "9fd4230f1942a7f4",
       "title_original": "Fed Minutes: Most participants assessed progress toward the 2% inflation goal had stalled",
-      "title_pl": "Protokoły Fed: postępy w zwalczaniu inflacji ustały",
+      "title_pl": "Protokoły Fed: Większość uczestników uważa, że postęp w walce z inflacją utknął w martwym punkcie",
       "url": "https://www.financialjuice.com/News/9912015/Fed-Minutes-Most-participants-assessed-progress-toward-the-2-inflation-goal-had-stalled.aspx?xy=rss",
       "published_at": "2026-12-30T20:01+01:00",
       "impact": 3
