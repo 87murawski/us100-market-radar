@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-30T11:12:10+00:00",
+  "updated_at": "2026-12-30T11:16:07+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -363,7 +363,9 @@
     "8ce0e994e56fa8b8": "2026-12-30T10:41:05+00:00",
     "f5ed6ab653fa27a1": "2026-12-30T10:41:05+00:00",
     "741e11d5a11328d6": "2026-12-30T10:51:05+00:00",
-    "bd71e04023a2a2ae": "2026-12-30T11:12:10+00:00"
+    "bd71e04023a2a2ae": "2026-12-30T11:12:10+00:00",
+    "e4ec46abc121e5a1": "2026-12-30T11:16:07+00:00",
+    "7293530e3ddb5861": "2026-12-30T11:16:07+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -703,7 +705,8 @@
     "Stock Futures Steady as Investors Look to Fed Minutes": "Kontrakty terminowe na akcje stabilne, inwestorzy patrzą na protokoły Fed",
     "S&P 500 Death Cross Lands Under 7,430 Hours Before the Fed Minutes": "S&P 500 Death Cross znajduje się poniżej 7430 godzin przed protokołem Fed",
     "Trump’s Cuba ‘Precision Strike’ Sends SPY, QQQ, DIA, GLD Lower, While USO Rises – Retail Braces For More Market Volatility": "„Precyzyjny atak” Trumpa na Kubie powoduje spadek SPY, QQQ, DIA i GLD, podczas gdy rośnie obowiązek świadczenia usługi powszechnej – handel detaliczny przygotowuje się na większą zmienność na rynku",
-    "Fed minutes to detail debate over inflation, longer-term economic changes": "Protokół Fed zawierający szczegółowe informacje na temat debaty na temat inflacji i długoterminowych zmian gospodarczych"
+    "Fed minutes to detail debate over inflation, longer-term economic changes": "Protokół Fed zawierający szczegółowe informacje na temat debaty na temat inflacji i długoterminowych zmian gospodarczych",
+    "Musk’s Tesla set to end delivery slump as Europe gains offset China, US declines": "Tesla Muska ma zamiar zakończyć spadek dostaw, gdy zyski Europy zrównoważą Chiny i spadki w USA"
   },
   "notified_events": [
     {
