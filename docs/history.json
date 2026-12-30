@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T07:21:07+01:00",
-  "updated_label": "Historia zaktualizowana: 30.12.2026 07:21 (czas PL)",
+  "updated_at": "2026-12-30T07:25:50+01:00",
+  "updated_label": "Historia zaktualizowana: 30.12.2026 07:25 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2026-12-30T05:31:19+00:00",
   "items": [
@@ -51,18 +51,18 @@
       "ai": "fallback"
     },
     {
-      "id": "b5446ae384108ea3",
-      "title_pl": "Chiny twierdzą, że amerykańskie ograniczenia dotyczące chipów zagrażają tajwańskiemu łańcuchowi dostaw półprzewodników",
-      "title_original": "China says U.S. chip curbs threaten Taiwan’s semiconductor supply chain",
-      "summary_pl": "Wiadomość rynkowa (Investing.com Economy) dotycząca spółek lub nastrojów na giełdzie USA.",
-      "category": "MAKRO",
-      "impact": 3,
+      "id": "9b6058283ff7a02c",
+      "title_pl": "Spadek wartości akcji firm produkujących chipy AI w związku z cyberatakiem na Google, ograniczeniami eksportowymi między USA a Chinami oraz rosnącymi rentownościami obligacji skarbowych, które wywiera",
+      "title_original": "AI Chip Stocks Fall as Google Cyberattack, US-China Export Curbs and Rising Treasury Yields Weigh on Semiconductor Shares",
+      "summary_pl": "Informacja makroekonomiczna (Google News Big Tech / Kotak Neo), która może wpłynąć na nastroje na Nasdaq 100.",
+      "category": "WAŻNE",
+      "impact": 4,
       "direction": "SPADKOWY",
       "sentiment_pl": "NIEKORZYSTNA",
-      "published_at": "2026-12-30T06:28+01:00",
-      "datetime_pl": "30.12.2026 06:28",
-      "source": "Investing.com Economy",
-      "url": "https://www.investing.com/news/economy-news/china-says-us-chip-curbs-threaten-taiwans-semiconductor-supply-chain-5107089",
+      "published_at": "2026-12-30T06:02+01:00",
+      "datetime_pl": "30.12.2026 06:02",
+      "source": "Google News Big Tech / Kotak Neo",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOWVlMVnczMEM0eDViNTZiVHJucnBvM3k3WGk2UnFINlNLa2xCR041ZDMzM0EwWkp2VHE2MWpTZzFzcXdsa1RHV3JpTHVoSVNaZVR3Nm80ZGZpbDd5QlZTamwtN1Q5UUF2Tzc5ZXRIeXFRNFloUVdlX1IyQnd1RWlZTXl0blUyM2dsOS1tRHRrQnZNMlZuNWI2cFl3ejc1cmtsT09qZFZCZlFvQTVUSDNMREVZMVpseGxsVXl0WHdFU3pJQVNuSHRtbXZ1MlY2ekpNV0U4V3lsUTRmR1NHNGw1anB1Q2FqbE5nOVNhSFR1T2FOVHpKanpyMA?oc=5",
       "ai": "fallback"
     },
     {
@@ -2045,9 +2045,9 @@
     {
       "date": "2026-12-30",
       "date_pl": "środa, 30.12.2026",
-      "headline_pl": "Trump zachwala potencjalny 15% wzrost na giełdzie po atakach USA na Kubę; PKB Finlandii w listopadzie wzrasta o 0,4% rok do roku: Statistics Finland",
+      "headline_pl": "Trump zachwala potencjalny 15% wzrost na giełdzie po atakach USA na Kubę",
       "headline_source": "fallback",
-      "items_sig": "5b5c630f00aa",
+      "items_sig": "c4861dffed73",
       "items": [
         {
           "id": "7febd355e9db07aa",
@@ -2095,18 +2095,18 @@
           "ai": "fallback"
         },
         {
-          "id": "b5446ae384108ea3",
-          "title_pl": "Chiny twierdzą, że amerykańskie ograniczenia dotyczące chipów zagrażają tajwańskiemu łańcuchowi dostaw półprzewodników",
-          "title_original": "China says U.S. chip curbs threaten Taiwan’s semiconductor supply chain",
-          "summary_pl": "Wiadomość rynkowa (Investing.com Economy) dotycząca spółek lub nastrojów na giełdzie USA.",
-          "category": "MAKRO",
-          "impact": 3,
+          "id": "9b6058283ff7a02c",
+          "title_pl": "Spadek wartości akcji firm produkujących chipy AI w związku z cyberatakiem na Google, ograniczeniami eksportowymi między USA a Chinami oraz rosnącymi rentownościami obligacji skarbowych, które wywiera",
+          "title_original": "AI Chip Stocks Fall as Google Cyberattack, US-China Export Curbs and Rising Treasury Yields Weigh on Semiconductor Shares",
+          "summary_pl": "Informacja makroekonomiczna (Google News Big Tech / Kotak Neo), która może wpłynąć na nastroje na Nasdaq 100.",
+          "category": "WAŻNE",
+          "impact": 4,
           "direction": "SPADKOWY",
           "sentiment_pl": "NIEKORZYSTNA",
-          "published_at": "2026-12-30T06:28+01:00",
-          "datetime_pl": "30.12.2026 06:28",
-          "source": "Investing.com Economy",
-          "url": "https://www.investing.com/news/economy-news/china-says-us-chip-curbs-threaten-taiwans-semiconductor-supply-chain-5107089",
+          "published_at": "2026-12-30T06:02+01:00",
+          "datetime_pl": "30.12.2026 06:02",
+          "source": "Google News Big Tech / Kotak Neo",
+          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOWVlMVnczMEM0eDViNTZiVHJucnBvM3k3WGk2UnFINlNLa2xCR041ZDMzM0EwWkp2VHE2MWpTZzFzcXdsa1RHV3JpTHVoSVNaZVR3Nm80ZGZpbDd5QlZTamwtN1Q5UUF2Tzc5ZXRIeXFRNFloUVdlX1IyQnd1RWlZTXl0blUyM2dsOS1tRHRrQnZNMlZuNWI2cFl3ejc1cmtsT09qZFZCZlFvQTVUSDNMREVZMVpseGxsVXl0WHdFU3pJQVNuSHRtbXZ1MlY2ekpNV0U4V3lsUTRmR1NHNGw1anB1Q2FqbE5nOVNhSFR1T2FOVHpKanpyMA?oc=5",
           "ai": "fallback"
         },
         {
