@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T10:40:58+01:00",
-  "updated_label": "Historia zaktualizowana: 30.12.2026 10:40 (czas PL)",
+  "updated_at": "2026-12-30T10:46:10+01:00",
+  "updated_label": "Historia zaktualizowana: 30.12.2026 10:46 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2026-12-30T09:40:58+00:00",
   "items": [
@@ -18,6 +18,21 @@
       "datetime_pl": "30.12.2026 10:40",
       "source": "FinancialJuice",
       "url": "https://www.financialjuice.com/News/9911525/Russias-January-oil-exports-from-western-ports-expected-to-decline-by-10-from-December---two-Traders.aspx?xy=rss",
+      "ai": "fallback"
+    },
+    {
+      "id": "39e51988b7a76885",
+      "title_pl": "Kontrakty terminowe na akcje stabilne, inwestorzy patrzą na protokoły Fed",
+      "title_original": "Stock Futures Steady as Investors Look to Fed Minutes",
+      "summary_pl": "Informacja makroekonomiczna (Google News Nasdaq / marketscreener.com), która może wpłynąć na nastroje na Nasdaq 100.",
+      "category": "MAKRO",
+      "impact": 3,
+      "direction": "NEUTRALNY",
+      "sentiment_pl": "NEUTRALNA",
+      "published_at": "2026-12-30T10:39+01:00",
+      "datetime_pl": "30.12.2026 10:39",
+      "source": "Google News Nasdaq / marketscreener.com",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQd1NyTktTcmpZMW1OT21kMEFSTlF3RnhKS3pQQkhtNWpKWkxTZlF1VnlKb3I3eFlMU1pTX0xfaEZ3OElaUmxxa0NDaEJFOWFIRGhKZ0NIQnRMeERWSGIwb3p0X25tY0VDZ2tqWGxKUTRXYnY1UW9NUHFwU2I1TFp3WDQ3SVdKVUJSNXVoX2FsV3ZULXI4azJ3blh0WFp2eE5ndW5CeHBYemF0QQ?oc=5",
       "ai": "fallback"
     },
     {
@@ -67,9 +82,9 @@
     },
     {
       "id": "61b4ce9ad02f825f",
-      "title_pl": "Rentowności obligacji rosną przed publikacją protokołu Fed",
+      "title_pl": "Rentowności obligacji rosną przed protokołem Fed, a traderzy rozważają podwyżkę w styczniu",
       "title_original": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
-      "summary_pl": "Wyższe rentowności obligacji skarbowych i obawy o stopy procentowe negatywnie wpływają na wyceny spółek technologicznych.",
+      "summary_pl": "Wyższe rentowności obligacji i obawy o stopy procentowe obciążają wyceny technologiczne.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -2135,9 +2150,9 @@
     {
       "date": "2026-12-30",
       "date_pl": "środa, 30.12.2026",
-      "headline_pl": "Spadek akcji technologicznych i chipów AI przed publikacją protokołu Fed",
-      "headline_source": "gemini",
-      "items_sig": "d78b2bf74373",
+      "headline_pl": "Spadek wartości akcji firm produkujących chipy AI w związku z cyberatakiem na Google; Rynki wyceniają 85% szans na podwyżkę stóp przez Fed w styczniu",
+      "headline_source": "fallback",
+      "items_sig": "6192272d50db",
       "items": [
         {
           "id": "86cf7b0ad07b0985",
@@ -2152,6 +2167,21 @@
           "datetime_pl": "30.12.2026 10:40",
           "source": "FinancialJuice",
           "url": "https://www.financialjuice.com/News/9911525/Russias-January-oil-exports-from-western-ports-expected-to-decline-by-10-from-December---two-Traders.aspx?xy=rss",
+          "ai": "fallback"
+        },
+        {
+          "id": "39e51988b7a76885",
+          "title_pl": "Kontrakty terminowe na akcje stabilne, inwestorzy patrzą na protokoły Fed",
+          "title_original": "Stock Futures Steady as Investors Look to Fed Minutes",
+          "summary_pl": "Informacja makroekonomiczna (Google News Nasdaq / marketscreener.com), która może wpłynąć na nastroje na Nasdaq 100.",
+          "category": "MAKRO",
+          "impact": 3,
+          "direction": "NEUTRALNY",
+          "sentiment_pl": "NEUTRALNA",
+          "published_at": "2026-12-30T10:39+01:00",
+          "datetime_pl": "30.12.2026 10:39",
+          "source": "Google News Nasdaq / marketscreener.com",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQd1NyTktTcmpZMW1OT21kMEFSTlF3RnhKS3pQQkhtNWpKWkxTZlF1VnlKb3I3eFlMU1pTX0xfaEZ3OElaUmxxa0NDaEJFOWFIRGhKZ0NIQnRMeERWSGIwb3p0X25tY0VDZ2tqWGxKUTRXYnY1UW9NUHFwU2I1TFp3WDQ3SVdKVUJSNXVoX2FsV3ZULXI4azJ3blh0WFp2eE5ndW5CeHBYemF0QQ?oc=5",
           "ai": "fallback"
         },
         {
@@ -2201,9 +2231,9 @@
         },
         {
           "id": "61b4ce9ad02f825f",
-          "title_pl": "Rentowności obligacji rosną przed publikacją protokołu Fed",
+          "title_pl": "Rentowności obligacji rosną przed protokołem Fed, a traderzy rozważają podwyżkę w styczniu",
           "title_original": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
-          "summary_pl": "Wyższe rentowności obligacji skarbowych i obawy o stopy procentowe negatywnie wpływają na wyceny spółek technologicznych.",
+          "summary_pl": "Wyższe rentowności obligacji i obawy o stopy procentowe obciążają wyceny technologiczne.",
           "category": "MAKRO",
           "impact": 3,
           "direction": "NEUTRALNY",
