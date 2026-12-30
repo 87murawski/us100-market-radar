@@ -16,7 +16,7 @@ from datetime import datetime, timedelta, timezone
 
 import news_filter
 
-ANALYSIS_VERSION = 7
+ANALYSIS_VERSION = 8
 WARSAW = None
 pl_number = None
 pl_pct = None
@@ -267,6 +267,7 @@ def build_facts(market: dict, trend: dict, news: list, now: datetime, *, price_b
         price_src = "NQ=F (opóźnienie ok. 10 min)"
     f = {
         "now_pl": now.astimezone(WARSAW).strftime("%H:%M"),
+        "_now_iso": now.isoformat(),
         "price": round(price, 2),
         "price_source": price_src,
         "price_symbol": psym,
@@ -629,9 +630,33 @@ def level_values(f: dict) -> list:
     return vals
 
 
+def false_fed_mention(text: str, now: datetime) -> bool:
+    """30.12.2026 Fed opublikował tylko protokół; nie było decyzji ani konferencji prasowej."""
+    try:
+        from zoneinfo import ZoneInfo
+        day = now.astimezone(ZoneInfo("Europe/Warsaw")).date().isoformat()
+    except Exception:
+        return False
+    if day != "2026-12-30":
+        return False
+    # Pomijaj cytowane nagłówki wiadomości.
+    t = re.sub(r"„[^”]*”", " ", text or "")
+    return bool(re.search(
+        r"konferencj\w*\s+(prasow\w*\s+)?(fed\b|rezerwy|fomc|szefa fed|przewodnicz\w+)|"
+        r"decyzj\w*\s+(fed\b|fomc|rezerwy federalnej)|"
+        r"(fed|fomc)\s+.{0,25}(ogłosi|podejmie|poda)\s+.{0,15}decyzj",
+        t, re.I))
+
+
 def validate_analysis(text: str, f: dict) -> tuple[bool, str]:
     if not isinstance(text, str):
         return False, "brak tekstu"
+    if f.get("_now_iso"):
+        try:
+            if false_fed_mention(text, datetime.fromisoformat(f["_now_iso"])):
+                return False, "30.12.2026 Fed publikuje tylko protokół, nie ma decyzji ani konferencji prasowej"
+        except ValueError:
+            pass
     t = text.strip()
     if len(t) < 60:
         return False, "za krótka"

@@ -246,6 +246,7 @@ def refresh_radar_snapshot() -> dict:
 
 def build_summary(radar: dict, cal: dict, now: datetime, day: str | None = None) -> tuple[str, str]:
     trend = radar.get("_fresh_trend") or radar.get("trend") or {}
+    cal, _ = cf.remove_false_fed_events(cal)
     market = radar.get("_fresh_market") or radar.get("market") or {}
     st = trend.get("status") or "KONSOLIDACJA"
     detail = trend.get("detail") or ""
@@ -382,6 +383,7 @@ class Planner:
     # --- przypomnienia ---
     def handle_reminders(self, cal: dict) -> None:
         st = self.state
+        cal, _ = cf.remove_false_fed_events(cal)
         for e in cal.get("events") or []:
             if not e.get("reminder"):
                 continue
@@ -561,7 +563,10 @@ def refresh_calendar(now: datetime, dry: bool = False) -> dict:
             return cal
     except Exception as e:  # noqa
         log("Kalendarz: błąd", repr(e))
-    return ur.load_json(CAL_PATH, {}) or {}
+    saved, changed = cf.remove_false_fed_events(ur.load_json(CAL_PATH, {}) or {})
+    if changed and not dry:
+        ur.save_json(CAL_PATH, saved)
+    return saved
 
 
 def main() -> int:

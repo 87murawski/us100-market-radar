@@ -226,37 +226,106 @@ def from_census(status: list) -> list:
 _MONTHS = {m: i for i, m in enumerate(["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"], 1)}
 
 
-def from_fed(status: list) -> list:
+def parse_fed_calendar(raw: str) -> list:
+    """Decyzja i konferencja prasowa tylko w drugim dniu posiedzenia FOMC.
+    Daty typu "(Released December 30, 2026)" to wyłącznie publikacje protokołu."""
     out = []
+    text = html.unescape(re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", raw)))
+    months = "|".join(_MONTHS)
+    short = {m[:3].lower(): i for m, i in _MONTHS.items()}
+    month_pat = r"(?:" + months + r"|[A-Z][a-z]{2}/[A-Z][a-z]{2})"
+    meeting_re = re.compile(r"\b(" + month_pat + r")\s+(\d{1,2})\s*[-–—]\s*(\d{1,2})\*?")
+    released_re = re.compile(r"\(\s*Released\s+(" + months + r")\s+(\d{1,2}),\s*(\d{4})\s*\)", re.I)
+    headings = list(re.finditer(r"\b(\d{4}) FOMC Meetings\b", text))
+    sections = []
+    for idx, h in enumerate(headings):
+        year = int(h.group(1))
+        if year not in (2026, 2027, 2028):
+            continue
+        end = headings[idx + 1].start() if idx + 1 < len(headings) else len(text)
+        note = text.find("Note:", h.end(), end)
+        if note >= 0:
+            end = note
+        sections.append((year, text[h.end():end]))
+
+    # Zapowiedź pierwszego posiedzenia kolejnego roku jest tylko w sekcji Note.
+    for year in (2026, 2027, 2028):
+        if any(y == year for y, _ in sections):
+            continue
+        m = re.search(r"Note:\s*A two-day meeting is scheduled for\s+(" + months +
+                      r")\s+(\d{1,2})\s*[-–—]\s*(\d{1,2}),\s*" + str(year), text)
+        if m:
+            sections.append((year, f"{m.group(1)} {m.group(2)}-{m.group(3)}"))
+
+    for year, block in sections:
+        matches = list(meeting_re.finditer(block))
+        for idx, m in enumerate(matches):
+            mon = m.group(1)
+            end_month = mon.split("/")[-1]
+            mo = _MONTHS.get(end_month) or short.get(end_month[:3].lower())
+            if not mo:
+                continue
+            dyear = year + 1 if "/" in mon and mon.split("/")[0].lower().startswith("dec") else year
+            try:
+                d = date(dyear, mo, int(m.group(3)))
+            except ValueError:
+                continue
+            seg_end = matches[idx + 1].start() if idx + 1 < len(matches) else len(block)
+            seg = block[m.end():seg_end]
+            # Np. 26-27.10.2027: posiedzenie strategiczne bez decyzji o stopach.
+            if re.search(r"Monetary Policy Strategy Meeting", seg, re.I) and not re.search(r"\bStatement:", seg):
+                rel = released_re.search(seg)
+                if not rel:
+                    continue
+            else:
+                out.append(_event("Decyzja Fed w sprawie stóp procentowych", _ny(d, 14, 0), "wysoka",
+                                  "Rezerwa Federalna", key="Decyzja Fed w sprawie stóp procentowych"))
+                out.append(_event("Konferencja prasowa Fed", _ny(d, 14, 30), "średnia",
+                                  "Rezerwa Federalna", key="Konferencja prasowa Fed"))
+                rel = released_re.search(seg)
+            md = None
+            source = "Rezerwa Federalna (3 tygodnie po posiedzeniu)"
+            if rel:
+                rmon = next(v for k, v in _MONTHS.items() if k.lower() == rel.group(1).lower())
+                try:
+                    md = date(int(rel.group(3)), rmon, int(rel.group(2)))
+                    source = "Rezerwa Federalna"
+                except ValueError:
+                    md = None
+            if md is None:
+                # Protokół z posiedzenia FOMC ukazuje się 3 tygodnie po decyzji, o 14:00 czasu Nowy Jork.
+                md = d + timedelta(days=21)
+            out.append(_event("Protokół z posiedzenia Fed (FOMC)", _ny(md, 14, 0), "wysoka", source,
+                              key="Protokół z posiedzenia Fed (FOMC)"))
+    return out
+
+
+def from_fed(status: list) -> list:
     try:
         raw = _get("https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm").decode("utf-8", errors="ignore")
         status.append("Fed: ok")
     except Exception as e:  # noqa
         status.append(f"Fed: błąd {type(e).__name__}")
-        return out
-    text = html.unescape(re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", raw)))
-    for year in (2026, 2027, 2028):
-        i = text.find(f"{year} FOMC Meetings")
-        if i < 0:
-            continue
-        ends = [x for x in (text.find("FOMC Meetings", i + 20), text.find("Note:", i + 20)) if x > 0]
-        block = text[i:min(ends) if ends else i + 3000]
-        decisions = []
-        for m in re.finditer(r"(January|February|March|April|May|June|July|August|September|October|November|December)\s+(\d{1,2})(?:-(\d{1,2}))?\*?", block):
-            mo = _MONTHS[m.group(1)]
-            dd = int(m.group(3) or m.group(2))
-            try:
-                d = date(year, mo, dd)
-            except ValueError:
-                continue
-            decisions.append(d)
-            out.append(_event("Decyzja Fed w sprawie stóp procentowych", _ny(d, 14, 0), "wysoka", "Rezerwa Federalna", key="Decyzja Fed w sprawie stóp procentowych"))
-            out.append(_event("Konferencja prasowa Fed", _ny(d, 14, 30), "średnia", "Rezerwa Federalna", key="Konferencja prasowa Fed"))
-        # Protokół z posiedzenia FOMC ukazuje się 3 tygodnie po decyzji, o 14:00 czasu Nowy Jork.
-        for d in decisions:
-            md = d + timedelta(days=21)
-            out.append(_event("Protokół z posiedzenia Fed (FOMC)", _ny(md, 14, 0), "wysoka", "Rezerwa Federalna (3 tygodnie po posiedzeniu)", key="Protokół z posiedzenia Fed (FOMC)"))
-    return out
+        return []
+    return parse_fed_calendar(raw)
+
+
+# Wpisy wytworzone przez stary parser, który brał datę publikacji protokołu z 30.12.2026
+# za dzień decyzji Fed. Usuwane także z zapisanego wcześniej kalendarza.
+FALSE_FED_EVENT_IDS = {"2ea8ed57b5ba", "51fd1ab41ed5", "be6f5bc759f1"}
+
+
+def remove_false_fed_events(cal):
+    if not isinstance(cal, dict) or not isinstance(cal.get("events"), list):
+        return cal, False
+    kept = [e for e in cal["events"]
+            if not (isinstance(e, dict) and str(e.get("source") or "").startswith("Rezerwa Federalna")
+                    and e.get("id") in FALSE_FED_EVENT_IDS)]
+    if len(kept) == len(cal["events"]):
+        return cal, False
+    fixed = dict(cal)
+    fixed["events"] = kept
+    return fixed, True
 
 
 def weekly_claims(now: datetime, days_ahead: int = 45) -> list:

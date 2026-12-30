@@ -2472,6 +2472,8 @@ def macro_reminder_items(calendar: dict | None, now: datetime) -> list:
     out = []
     if not isinstance(calendar, dict):
         return out
+    import calendar_feed as _cf
+    calendar, _ = _cf.remove_false_fed_events(calendar)
     for e in calendar.get("events") or []:
         if e.get("importance") not in ("wysoka", "średnia"):
             continue
@@ -3411,7 +3413,10 @@ def main() -> int:
             level_15m = price_15m
         qqq_1m = (li.get("qqq") or {}).get("bars") if isinstance(li.get("qqq"), dict) else None
         try:
-            cal = load_json(DOCS / "calendar.json", {}) or {}
+            import calendar_feed as _cf0
+            cal, fixed_cal = _cf0.remove_false_fed_events(load_json(DOCS / "calendar.json", {}) or {})
+            if fixed_cal:
+                save_json(DOCS / "calendar.json", cal)
         except Exception:
             cal = {}
         try:
@@ -3467,6 +3472,8 @@ def main() -> int:
             if use_analysis_ai:
                 ai_state["analysis_ai_attempt_at"] = now.isoformat(timespec="seconds")
                 prev_text = prev_analysis.get("text_pl") if isinstance(prev_analysis, dict) else None
+                if analysis_concrete.false_fed_mention(prev_text or "", now):
+                    prev_text = None
                 prompt = analysis_concrete.build_analysis_prompt(facts, prev_text)
                 for attempt in range(2):
                     res_a, info_a = gemini_generate(prompt, api_key)
@@ -3545,7 +3552,28 @@ def main() -> int:
     except Exception as e:  # noqa
         log("Analiza: błąd uzgadniania ze strzałką, pomijam:", repr(e))
 
+    # Nie publikuj analizy z nieistniejącą decyzją lub konferencją Fed z 30.12.2026.
+    import calendar_feed as _cf_fed
+    if isinstance(analysis, dict) and analysis_concrete.false_fed_mention(str(analysis.get("text_pl") or ""), now):
+        if facts and facts.get("price"):
+            gen_pl = pl_time(now)
+            analysis = {
+                "text_pl": f"({gen_pl}) {analysis_concrete.strip_time_prefix(analysis_concrete.strip_arrow_mentions(analysis_concrete.fallback_concrete(facts)))}",
+                "source": "fallback",
+                "generated_at_pl": gen_pl,
+                "generated_at": now.isoformat(timespec="seconds"),
+                "concrete": True,
+                "analysis_version": analysis_concrete.ANALYSIS_VERSION,
+                "facts_sig": analysis_concrete.facts_sig(facts),
+                "refresh_reason": "korekta nieprawdziwego wydarzenia Fed",
+            }
+        else:
+            log("Analiza zawiera nieprawdziwe wydarzenie Fed, brak danych do przeliczenia")
+
     # --- wersja 1.14: przypomnienia makro (15 min przed) i alert nagłego ruchu ---
+    news_out = [n for n in news_out
+                if not (str(n.get("id") or "").startswith("cal_rem_")
+                        and str(n.get("id"))[len("cal_rem_"):] in _cf_fed.FALSE_FED_EVENT_IDS)]
     sudden_alerts_state = list(seen_doc.get("sudden_move_alerts") or [])
     try:
         rem_items = macro_reminder_items(load_json(DOCS / "calendar.json", {}), now)
