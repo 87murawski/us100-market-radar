@@ -151,7 +151,7 @@ class MarketAndAITests(unittest.TestCase):
             with self.assertRaises(RuntimeError):
                 u.fetch_chart("^NDX", "1m", "1d")
         with mock.patch.object(u, "_fetch_market_primary", side_effect=RuntimeError("primary")), \
-             mock.patch.object(u, "_fetch_market_chart_fallback", side_effect=RuntimeError("fallback")):
+             mock.patch.object(u, "_fetch_market_chart_fallback", side_effect=RuntimeError("fallback")),              mock.patch("futures_fallback.initial_fallback", return_value=None):
             with self.assertRaises(RuntimeError):
                 u.fetch_market()
 

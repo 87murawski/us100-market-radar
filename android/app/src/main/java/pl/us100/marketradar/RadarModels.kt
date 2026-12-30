@@ -72,6 +72,7 @@ data class RadarData(
     val healthStatus: String = "",
     val healthMessagePl: String = "",
     val healthCheckedAt: String = "",
+    val indexCloseFallback: Boolean = false,
 ) {
     fun withPhoneLabel(label: String): RadarData = if (label.isBlank()) this else copy(phoneNewsLabel = label)
 
@@ -88,8 +89,11 @@ data class RadarData(
         val liveIsNdx = live?.priceLabel?.contains("^NDX") == true
         // Wersja 1.13: wybór źródła według bieżącej sesji ma pierwszeństwo przed samym czasem notowania.
         // Opóźnione NQ=F zaraz po 16:00 ET ma starszy czas niż zamknięcie ^NDX.
+        val serverCloseFallback = indexCloseFallback && serverIsNdx && !regular
         val useLive = when {
             live == null -> false
+            serverCloseFallback -> futuresOpen && !liveIsNdx && live.priceLabel.contains("NQ=F") &&
+                now.epochSecond - live.lastTradeEpochSec in -300L..1500L
             futuresOpen && !regular && serverIsNdx && !liveIsNdx -> true
             futuresOpen && !regular && !serverIsNdx && liveIsNdx -> false
             futuresOpen && regular && liveIsNdx && !serverIsNdx &&
@@ -103,19 +107,43 @@ data class RadarData(
             ?: MarketSchedule.parseIsoInstant(updatedAtIso)
 
         val chosenLabel = if (useLive && live!!.priceLabel.isNotBlank()) live.priceLabel else priceLabel
+        val closeShown = serverCloseFallback && !useLive
         val effectivePriceLabel = when {
-            chosenLabel.contains("NQ=F") && futuresOpen -> MarketSchedule.NQ_DELAYED_LABEL
+            chosenLabel.contains("NQ=F") && futuresOpen -> {
+                val age = priceInstant?.let { ((now.epochSecond - it.epochSecond) / 60L).coerceAtLeast(0L) }
+                val cnbc = chosenLabel.contains("CNBC") || chosenLabel.contains("Stooq")
+                val provider = if (chosenLabel.contains("CNBC")) "CNBC · " else if (chosenLabel.contains("Stooq")) "Stooq · " else ""
+                when {
+                    age == null -> "US100 (NQ=F · " + provider + "brak czasu notowania · nie XTB)"
+                    age > MarketSchedule.PRICE_STALE_MINUTES -> "US100 (NQ=F · " + provider + "dane sprzed " + age + " min · nie XTB)"
+                    cnbc || age > 15L || age < 5L -> "US100 (NQ=F · " + provider + "dane sprzed " + age + " min · nie XTB)"
+                    else -> MarketSchedule.NQ_DELAYED_LABEL
+                }
+            }
             chosenLabel.contains("NQ=F") && !futuresOpen -> MarketSchedule.NQ_CLOSED_LABEL
             else -> chosenLabel
         }
-        val mStatus = if (chosenLabel.contains("^NDX") && futuresOpen && !regular) {
+        val mStatus = if (closeShown && futuresOpen) {
+            val updated = MarketSchedule.parseIsoInstant(updatedAtIso)
+            val serverAge = updated?.let { (now.epochSecond - it.epochSecond) / 60L }
+            val old = serverAge == null || serverAge > 35L || status == "STARE DANE" || priceStale
+            MarketStatus(
+                open = true, stale = old,
+                badgeApp = if (old) "STARE DANE" else "OTWARTY",
+                badgeWidget = if (old) "STARE DANE" else "OTWARTY",
+                reasonPl = if (old) "Serwer nie odświeżył danych" else "Ostatnie zamknięcie ^NDX; brak świeżych danych kontraktów",
+                priceAgeMinutes = priceInstant?.let { ((now.epochSecond - it.epochSecond) / 60L).coerceAtLeast(0L) },
+            )
+        } else if (chosenLabel.contains("^NDX") && futuresOpen && !regular) {
             // Stary zapis z poprzedniej wersji: zamknięcie indeksu, choć kontrakty już handlują.
             MarketSchedule.evaluateStatus(now, priceInstant).copy(
                 stale = true, badgeApp = "STARE DANE", badgeWidget = "STARE DANE",
                 reasonPl = "Rynek otwarty, brak świeżego notowania NQ=F",
             )
         } else MarketSchedule.evaluateStatus(now, priceInstant)
-        val priceFresh = MarketSchedule.formatPriceFreshnessPl(now, priceInstant, mStatus, useLive)
+        val priceFresh = if (closeShown && mStatus.open && !mStatus.stale && priceInstant != null)
+            "^NDX " + MarketSchedule.formatShortPl(priceInstant, now) + " (zamknięcie)"
+        else MarketSchedule.formatPriceFreshnessPl(now, priceInstant, mStatus, useLive)
         val newsInstant = MarketSchedule.parseIsoInstant(updatedAtIso)
         val (newsFresh, isNewsStale) = MarketSchedule.formatNewsFreshnessPl(now, newsInstant, mStatus.open)
 
@@ -154,7 +182,9 @@ data class RadarData(
             }
         }
 
-        val compactFooter = if (mStatus.open && !mStatus.stale) {
+        val compactFooter = if (closeShown && mStatus.open && !mStatus.stale) {
+            priceFresh + " · " + newsFresh
+        } else if (mStatus.open && !mStatus.stale) {
             "Cena " + effectiveTimePl + " · " + newsFresh
         } else {
             priceFresh + " · " + newsFresh
@@ -312,6 +342,7 @@ data class RadarData(
                 healthStatus = root.optJSONObject("health")?.optString("status", "") ?: "",
                 healthMessagePl = root.optJSONObject("health")?.optString("message_pl", "") ?: "",
                 healthCheckedAt = root.optJSONObject("health")?.optString("checked_at", "") ?: "",
+            indexCloseFallback = m.optBoolean("index_close_fallback", false),
             )
         }
     }

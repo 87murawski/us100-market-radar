@@ -111,7 +111,9 @@ class OvernightPriceTest(unittest.TestCase):
         now = at(3, 0, day=29)
         for age in (10, 15, 20, 25):
             self.assertFalse(ur.futures_price_stale(now, now-timedelta(minutes=age)))
-        m, _, _ = self.run_case(now, qqq_fresh=False, nq_age=26*60)
+        import futures_fallback
+        with patch.object(futures_fallback, "ndx_close", return_value=None):
+            m, _, _ = self.run_case(now, qqq_fresh=False, nq_age=26*60)
         self.assertTrue(m["data_stale"])
         self.assertEqual("STARE DANE", ur.market_status_label(m, now))
         previous = at(22, 59, day=28)
@@ -139,3 +141,21 @@ class OvernightPriceTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+_offline_patches = []
+
+def setUpModule():
+    from unittest import mock
+    import futures_fallback
+    import update_radar
+    _offline_patches.extend([
+        mock.patch.object(futures_fallback, "find_futures", return_value=(None, ["test: brak źródeł"])),
+    ])
+    for p in _offline_patches:
+        p.start()
+
+def tearDownModule():
+    for p in _offline_patches:
+        p.stop()
+    _offline_patches.clear()

@@ -88,6 +88,51 @@ def normalize_text(text: str) -> str:
     return "".join(p if p.startswith("„") and p.endswith("”") else fix(p) for p in parts)
 
 
+def source_age_issues(text, market, facts, now):
+    issues = []
+    text = unquoted(text or "")
+    symbol = market.get("symbol") or "NQ=F"
+    ts = finite(market.get("last_trade_ts"))
+    if not ts and isinstance(market.get("last_trade_time"), datetime):
+        ts = market["last_trade_time"].timestamp()
+    age = max(0.0, (now.timestamp() - ts) / 60.0) if ts else None
+    if age is None and facts and facts.get("price_age_min") is not None:
+        age = float(facts["price_age_min"])
+    B = chr(92)
+    delay_pattern = "opó[zź]ni" + B + "w*(?:[^.;]|[.]){0,25}?" + B + "b10" + B + "s*min|" + B + "b10[- ]minut" + B + "w*" + B + "s+opó[zź]ni"
+    delay = re.search(delay_pattern, text, re.I)
+    if delay and ((age is not None and (age > 15 or age < 5))
+                  or market.get("data_stale") or market.get("index_close_fallback")):
+        issues.append("analiza podaje nieprawdziwe opóźnienie ok. 10 min")
+    if symbol == "NQ=F" and market.get("market_open", True) and age is not None and (market.get("data_stale") or age > 25):
+        m = re.search("sprzed +([0-9]+) +min", text)
+        if m and age - int(m.group(1)) > 10:
+            issues.append("analiza podaje nieaktualny wiek ceny")
+    if market.get("index_close_fallback"):
+        label = str(market.get("index_close_label") or "")
+        close_time = label.split()[-1] if label else ""
+        if "zamknię" not in text.lower() or (close_time and close_time not in text):
+            issues.append("analiza nie podaje czasu zamknięcia ^NDX")
+        lq = market.get("live_qqq")
+        has_qqq = (isinstance(lq, dict) and lq.get("change_pct") is not None) or (
+            facts and facts.get("qqq_live_pct") is not None)
+        if has_qqq and "QQQ" not in text:
+            issues.append("analiza nie podaje bieżącej zmiany QQQ")
+
+    if facts and facts.get("day_range_source"):
+        sentences = re.split("(?<=[.!?]) +", text.replace(chr(10), " "))
+        for sentence in sentences:
+            if not PRICE_RE.search(sentence):
+                continue
+            range_words = re.search(r"zakres\w*\s+dnia|szczyt\w*\s+dnia|doł\w*\s+dnia|maksimum\s+dnia|minimum\s+dnia", sentence, re.I)
+            level_words = re.search(r"wsparc\w*|op[oó]r\w*|opor\w*", sentence, re.I)
+            if range_words or level_words:
+                cleaned = re.sub(r"(?:vs|względem)\s+(?:poprzedniego\s+)?(?:zamknięci\w*\s+)?\^NDX", "", sentence, flags=re.I)
+                if symbol not in cleaned:
+                    issues.append("zakres dnia lub poziomy bez oznaczenia źródła " + symbol)
+    return list(dict.fromkeys(issues))
+
+
 def analysis_issues(analysis: dict | None, facts: dict | None, market: dict, trend: dict,
                     calendar: dict | None, now: datetime) -> list[str]:
     if not isinstance(analysis, dict) or not isinstance(analysis.get("text_pl"), str) or not analysis["text_pl"].strip():
@@ -286,6 +331,7 @@ def analysis_issues(analysis: dict | None, facts: dict | None, market: dict, tre
             if (extra or facts.get("headlines")) and m.group(1) not in known | extra:
                 issues.append(f"godzina wiadomości {m.group(1)} niezgodna z danymi")
 
+    issues.extend(source_age_issues(own, market, facts, now))
     return list(dict.fromkeys(issues))
 
 
@@ -434,7 +480,7 @@ def update_alerts(previous: dict, issues: list, now: datetime, sender=None) -> t
     prev_state = previous if isinstance(previous, dict) else {}
     state = {}
     pending = []
-    current = {i["code"]: i for i in issues if i.get("severity") == "critical"}
+    current = {i["code"]: i for i in issues if i.get("severity") == "critical" and not i.get("auto_fallback")}
     for code, issue in current.items():
         old = prev_state.get(code) or {}
         st = {
@@ -553,7 +599,8 @@ def run(u, radar: dict, prev: dict, now: datetime, *, facts=None, calendar=None,
             elif market.get("market_open") and (age is None or age > limit):
                 grace = symbol == "NQ=F" and not u.futures_price_stale(
                     now, datetime.fromtimestamp(lt, tz=timezone.utc) if lt else None)
-                if not grace:
+                index_close = market.get("index_close_fallback") and symbol == "^NDX" and u.us_session_phase(now) != "regular"
+                if not grace and not index_close:
                     market.update({"data_stale": True, "status": "STARE DANE"})
                     add("market_stale", "critical", "Notowania US100 są nieaktualne, mimo że rynek jest otwarty.")
             elif market.get("data_stale"):
@@ -710,6 +757,32 @@ def run(u, radar: dict, prev: dict, now: datetime, *, facts=None, calendar=None,
             trend["edge_strong"] = False
             facts = dict(facts, trend_strong=False) if facts else facts
             fixes.append("wyłączono przewagę przy nieaktualnych danych")
+
+    # --- primary futures feed ---
+    feed = market.get("futures_feed") if isinstance(market.get("futures_feed"), dict) else {}
+    problem = str(feed.get("problem") or "")
+    if u.schedule_open(now):
+        displayed_ts = finite(market.get("last_trade_ts"))
+        if not problem and market.get("symbol") == "NQ=F" and displayed_ts:
+            displayed_dt = datetime.fromtimestamp(displayed_ts, tz=timezone.utc)
+            if u.futures_price_stale(now, displayed_dt):
+                problem = f"cena NQ=F jest sprzed {int((now - displayed_dt).total_seconds() // 60)} min"
+        if not problem:
+            problem = str(live_info.get("primary_futures_problem") or "")
+        if problem:
+            resolved = str(feed.get("resolved_by") or "")
+            usable = bool(resolved and market.get("data_ok") is not False and not market.get("data_stale"))
+            msg = "Problem z podstawowym kanałem kontraktów: " + problem + "."
+            if usable:
+                msg += " Radar automatycznie używa zapasowych danych: " + resolved + "."
+                fixes.append("automatyczne źródło zapasowe: " + resolved)
+            else:
+                msg += " Brak aktualnego źródła zapasowego."
+            add("futures_feed", "critical", msg)
+            issue = next(i for i in issues if i["code"] == "futures_feed")
+            issue["auto_fallback"] = usable
+            if usable:
+                issue["fallback_source"] = resolved
 
     # --- calendar ---
     cal, cal_issues, cal_fixes = check_calendar(calendar, now)
@@ -939,7 +1012,7 @@ def run(u, radar: dict, prev: dict, now: datetime, *, facts=None, calendar=None,
         sender = lambda message: send_health_alert(topic, message)
     alert_state, delivered = update_alerts(prev_health.get("alerts") or {}, issues, now, sender=sender)
 
-    critical = [i for i in issues if i["severity"] == "critical"]
+    critical = [i for i in issues if i["severity"] == "critical" and not i.get("auto_fallback")]
     status = "error" if critical else ("warning" if issues else "ok")
     if critical:
         message = "Uwaga: " + " ".join(i["message"] for i in critical)

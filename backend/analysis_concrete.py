@@ -254,6 +254,28 @@ def _fmt_pts(x: float) -> str:
     return sign + pl_number(abs(x), 0)
 
 
+def futures_age(market: dict, now: datetime) -> tuple[int | None, str]:
+    last = market.get("last_trade_time")
+    if isinstance(last, (int, float)) and last > 0:
+        last = datetime.fromtimestamp(last, tz=WARSAW)
+    if not isinstance(last, datetime) and market.get("last_trade_ts"):
+        last = datetime.fromtimestamp(float(market["last_trade_ts"]), tz=WARSAW)
+    if not market.get("market_open"):
+        if isinstance(last, datetime):
+            return int(max(0, (now-last).total_seconds())//60), "ostatnie notowanie"
+        return None, "ostatnie notowanie"
+    if not isinstance(last, datetime):
+        if market.get("data_stale"):
+            return None, "nieaktualne dane"
+        return None, "opóźnienie ok. 10 min"
+    age = int(max(0, (now-last).total_seconds())//60)
+    if market.get("data_stale") or age > 25:
+        return age, f"nieaktualne dane z {last.astimezone(WARSAW):%H:%M}, sprzed {age} min"
+    if market.get("price_provider") == "CNBC" or age > 15 or age < 5:
+        return age, f"notowanie z {last.astimezone(WARSAW):%H:%M}, sprzed {age} min"
+    return age, "opóźnienie ok. 10 min"
+
+
 def build_facts(market: dict, trend: dict, news: list, now: datetime, *, price_bars_1m: list | None,
                 price_bars_15m: list | None, level_bars_15m: list | None, level_last_price: float | None,
                 qqq_bars_1m: list | None, calendar: dict | None, prev_analysis: dict | None) -> dict:
@@ -261,12 +283,20 @@ def build_facts(market: dict, trend: dict, news: list, now: datetime, *, price_b
     psym = market.get("symbol") or "NQ=F"
     tsrc = trend.get("source") or "NQ=F"
     label = str(market.get("label") or "")
-    if psym == "^NDX":
+    if psym == "^NDX" and market.get("index_close_fallback"):
+        price_src = "^NDX (" + str(market.get("index_close_label") or "ostatnie zamknięcie") + ")"
+    elif psym == "^NDX":
         price_src = "^NDX na żywo"
+        last_index = market.get("last_trade_time")
+        if market.get("data_stale") and isinstance(last_index, datetime):
+            price_src = f"^NDX (ostatnie dostępne notowanie z {last_index.astimezone(WARSAW):%H:%M})"
     elif not market.get("market_open"):
         price_src = "NQ=F (ostatnie notowanie)"
     else:
-        price_src = "NQ=F (opóźnienie ok. 10 min)"
+        _, desc = futures_age(market, now)
+        if market.get("price_provider") == "CNBC":
+            desc = "CNBC, " + desc
+        price_src = f"NQ=F ({desc})"
     f = {
         "now_pl": now.astimezone(WARSAW).strftime("%H:%M"),
         "_now_iso": now.isoformat(),
@@ -282,6 +312,13 @@ def build_facts(market: dict, trend: dict, news: list, now: datetime, *, price_b
         "move_now": (trend.get("move_now") or {}).get("status"),
         "market_open": bool(market.get("market_open")),
     }
+    f["day_range_source"] = psym
+    age, _ = futures_age(market, now)
+    if psym == "NQ=F":
+        f["price_age_min"] = age
+        f["price_stale"] = bool(market.get("market_open") and
+                                (market.get("data_stale") or (age is not None and age > 25)))
+    f["index_close_fallback"] = bool(market.get("index_close_fallback"))
     lq = market.get("live_qqq")
     if isinstance(lq, dict) and lq.get("change_pct") is not None:
         f["qqq_live_pct"] = lq.get("change_pct")
@@ -323,7 +360,7 @@ def build_facts(market: dict, trend: dict, news: list, now: datetime, *, price_b
 
     mv_bars = price_bars_1m or price_bars_15m or []
     mv_src = psym
-    if psym != "^NDX" and qqq_bars_1m and tsrc == "QQQ":
+    if (psym != "^NDX" or f.get("index_close_fallback")) and qqq_bars_1m and tsrc == "QQQ":
         mv_bars = qqq_bars_1m
         mv_src = "QQQ"
     for mins in (30, 60):
@@ -334,6 +371,15 @@ def build_facts(market: dict, trend: dict, news: list, now: datetime, *, price_b
             f["move_%dm_pts" % mins] = round(price * pct / 100.0, 1)
             f["move_%dm_from" % mins] = _hhmm(ref[1])
     f["move_source"] = mv_src
+    # Nie opisuj starego ruchu jako ruchu z ostatnich minut.
+    if market.get("market_open") and mv_bars and mv_src in ("NQ=F", "^NDX"):
+        try:
+            if (now.timestamp() - int(mv_bars[-1]["t"])) > 40 * 60:
+                for mins in (30, 60):
+                    for suffix in ("pct", "pts", "from"):
+                        f.pop(f"move_{mins}m_{suffix}", None)
+        except (KeyError, TypeError, ValueError):
+            pass
 
     lb = level_bars_15m or []
     scale = 1.0
@@ -560,6 +606,9 @@ def facts_for_prompt(f: dict) -> dict:
         "zrodlo_ceny": f["price_source"] + ", nie XTB",
         "zmiana_dzis": pl_pct(f["change_pct"]) + (" (" + f["change_reference"] + ")" if f.get("change_reference") else ""),
         "poprzednie_zamkniecie": n(f.get("prev_close")),
+        "zrodlo_szczytu_i_dolka": f.get("day_range_source") or f.get("price_symbol"),
+        "skala_poziomow": (str(f.get("price_symbol")) +
+                            (" (przeliczono z " + str(f.get("levels_scaled_from")) + ")" if f.get("levels_scaled_from") else "")),
         "szczyt_dnia": n(f.get("day_high")), "godzina_szczytu": f.get("day_high_time"),
         "dolek_dnia": n(f.get("day_low")), "godzina_dolka": f.get("day_low_time"),
         "tendencja_15m": f.get("trend"), "zrodlo_tendencji": f.get("trend_source"),
@@ -625,7 +674,7 @@ def build_analysis_prompt(f: dict, prev_text: str | None) -> str:
         "- Nie powtarzaj poprzedniej analizy; jeśli coś się zmieniło (cena, poziomy, nowa wiadomość), napisz co.\n"
         "- Nie używaj długich myślników.\n"
         "- Źródło ceny podawaj w nawiasie, np. „27 745,7 (^NDX na żywo, nie XTB)”, a nie jako podmiot zdania.\n"
-        "- Podaj też szczyt i dołek dnia z godzinami, jeśli są w danych. NIE opisuj strzałki „teraz” ani krótkoterminowego ruchu „teraz” (nie pisz o strzałce, o ruchu w bok/w górę/w dół „teraz”): strzałka zmienia się co kilka minut, a analiza jest zapisywana na dłużej. Opisz tylko tendencję 15m.\n"
+        "- Podaj też szczyt i dołek dnia z godzinami, jeśli są w danych, i nazwij ich źródło z pola zrodlo_szczytu_i_dolka w tym samym zdaniu. Przy wsparciu i oporze podaj skalę ceny (NQ=F albo ^NDX). Nigdy nie podawaj szczytu NQ=F jako poziomu ^NDX. Nie przypisuj cenie standardowego opóźnienia ok. 10 min, jeśli zrodlo_ceny podaje inny wiek. Jeśli cena to zamknięcie ^NDX, napisz godzinę zamknięcia i podaj qqq_na_zywo, jeśli istnieje. NIE opisuj strzałki „teraz” ani krótkoterminowego ruchu „teraz” (nie pisz o strzałce, o ruchu w bok/w górę/w dół „teraz”): strzałka zmienia się co kilka minut, a analiza jest zapisywana na dłużej. Opisz tylko tendencję 15m.\n"
         "- Trzecie zdanie musi zawierać godzinę najnowszej ważnej wiadomości oraz co obserwować dalej (poziom albo wydarzenie makro).\n\n"
         "POPRZEDNIA ANALIZA:\n" + prev + "\n\n"
         "DANE (czas polski):\n" + data + "\n\n"
@@ -686,6 +735,19 @@ def validate_analysis(text: str, f: dict) -> tuple[bool, str]:
         except ValueError:
             pass
     t = text.strip()
+    if f.get("day_range_source"):
+        import health_check
+        market = {
+            "symbol": f.get("price_symbol"), "market_open": f.get("market_open"),
+            "data_stale": bool(f.get("price_stale")),
+            "index_close_fallback": bool(f.get("index_close_fallback")),
+        }
+        if f.get("index_close_fallback"):
+            market["index_close_label"] = str(f.get("price_source") or "").split(" (", 1)[-1].rstrip(")")
+        checked_at = datetime.fromisoformat(f["_now_iso"]) if f.get("_now_iso") else datetime.now(timezone.utc)
+        source_issues = health_check.source_age_issues(t, market, f, checked_at)
+        if source_issues:
+            return False, "; ".join(source_issues)
     if len(t) < 60:
         return False, "za krótka"
     if len(t) > 900:
@@ -804,7 +866,7 @@ def _edge_sentence(f: dict) -> str:
         parts.append("wsparcie " + pl_number(sup[0]["level"], 1) + " (" + sup[0]["what"] + ")")
     if res:
         parts.append("opór " + pl_number(res[0]["level"], 1) + " (" + res[0]["what"] + ")")
-    lv = ("Najbliższe poziomy: " + ", ".join(parts) + ". ") if parts else ""
+    lv = ("Najbliższe poziomy" + (" w skali " + str(f["price_symbol"]) if f.get("price_symbol") else "") + ": " + ", ".join(parts) + ". ") if parts else ""
     if st == "SPADKOWY" and f.get("trend_strong"):
         edge = "Tendencja 15m jest spadkowa, przewagę mają sprzedający"
     elif st == "WZROSTOWY" and f.get("trend_strong"):
@@ -833,9 +895,13 @@ def fallback_concrete(f: dict) -> str:
             mv.append(_fmt_pts(f["move_%dm_pts" % m]) + " pkt w " + str(m) + " min")
     if mv:
         s1 += "; ostatnio " + ", ".join(mv)
+    if f.get("index_close_fallback") and f.get("qqq_live_pct") is not None:
+        s1 += "; QQQ na żywo " + pl_pct(float(f["qqq_live_pct"])) + " (" + str(f.get("qqq_live_time")) + ")"
     if f.get("day_high") and f.get("day_low"):
         s1 += "; zakres dnia " + pl_number(f["day_low"], 1) + (" (" + f["day_low_time"] + ")" if f.get("day_low_time") else "") + \
               " do " + pl_number(f["day_high"], 1) + (" (" + f["day_high_time"] + ")" if f.get("day_high_time") else "")
+        if f.get("price_symbol"):
+            s1 += " według " + str(f.get("day_range_source") or f["price_symbol"])
     s1 += "."
     s2 = _edge_sentence(f)
     hs = f.get("headlines") or []

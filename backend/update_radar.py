@@ -199,6 +199,8 @@ def market_status_label(market: dict, now: datetime) -> str:
     if market.get("market_open"):
         if market.get("data_stale"):
             return "STARE DANE"
+        if market.get("index_close_fallback"):
+            return "OTWARTY"
         if market.get("symbol") == "NQ=F":
             return "OTWARTY"
         return "NA ŻYWO"
@@ -347,6 +349,11 @@ def recover_stale_nq_meta(meta: dict, m15, now: datetime) -> dict:
     return best if best else (meta if isinstance(meta, dict) else {})
 
 
+def futures_fallback_age(market: dict, now: datetime) -> tuple[int | None, str]:
+    import analysis_concrete as ac
+    return ac.futures_age(market, now)
+
+
 def fetch_market() -> dict:
     try:
         return _fetch_market_primary()
@@ -356,6 +363,10 @@ def fetch_market() -> dict:
             return _fetch_market_chart_fallback()
         except Exception as fallback_error:  # noqa
             log("Zapasowe API wykresów NQ=F niedostępne:", fallback_error)
+            import futures_fallback
+            market = futures_fallback.initial_fallback(sys.modules[__name__], now_utc())
+            if market is not None:
+                return market
             raise primary_error
 
 
@@ -2769,6 +2780,8 @@ def apply_realtime_sources(market: dict, now: datetime) -> dict:
     except Exception as e:  # noqa
         log("^NDX 1m niedostępne:", e)
     choice = choose_live_sources(qqq, ndx, now)
+    import futures_fallback
+    out["primary_futures_problem"] = futures_fallback.feed_problem(sys.modules[__name__], market, now)
     out["qqq"] = qqq
     out["ndx"] = ndx
     out["source"] = choice["trend"]
@@ -2838,7 +2851,28 @@ def apply_realtime_sources(market: dict, now: datetime) -> dict:
         market["day_low"] = ndx.get("day_low")
         market["data_stale"] = False
         market["change_reference"] = NDX_CHANGE_REF
+        market["price_provider"] = "Yahoo Finance"
+        if out.get("primary_futures_problem"):
+            market["futures_feed"] = {
+                "problem": out["primary_futures_problem"], "attempts": [],
+                "resolved_by": "^NDX na żywo",
+            }
     else:
+        import futures_fallback
+        initial_bars = market.pop("_initial_futures_1m", None)
+        if initial_bars:
+            out["futures_1m"] = initial_bars
+        if not market.pop("_initial_fallback", False):
+            original_market = dict(market)
+            try:
+                futures_fallback.apply(sys.modules[__name__], market, now, out, ndx, qqq)
+            except Exception as e:
+                log("Błąd zapasowych źródeł NQ=F:", repr(e))
+                market.clear()
+                market.update(original_market)
+        if market.get("index_close_fallback"):
+            futures_fallback.finish_index_close(sys.modules[__name__], market, now, out, choice, qqq)
+            return out
         age_min = max(0.0, (now - market["last_trade_time"]).total_seconds() / 60.0)
         market["symbol"] = "NQ=F"
         market.pop("session_closed", None)
@@ -2862,13 +2896,17 @@ def apply_realtime_sources(market: dict, now: datetime) -> dict:
                 market["change_reference"] = NDX_CHANGE_REF
             else:
                 market["change_reference"] = NDX_CHANGE_REF
+        provider = market.get("price_provider") or "Yahoo Finance"
         if market["market_open"]:
-            market["label"] = NQ_DELAYED_LABEL
-            note = "Cena kontraktu futures NQ=F z Yahoo Finance jest opóźniona o ok. 10 min i może różnić się od XTB."
+            _, desc = futures_fallback_age(market, now)
+            market["label"] = f"US100 (NQ=F · {desc} · nie XTB)"
+            if provider != "Yahoo Finance":
+                market["label"] = market["label"].replace("NQ=F · ", f"NQ=F · {provider} · ", 1)
+            note = f"Cena kontraktu futures NQ=F z {provider}: {desc}; może różnić się od XTB."
             market["price_delay_note"] = f"opóźn. ~{age_min:.0f} min"
         else:
             market["label"] = NQ_CLOSED_LABEL
-            note = "Ostatnie notowanie kontraktu futures NQ=F z Yahoo Finance; kontrakty CME są teraz nieczynne. Cena może różnić się od XTB."
+            note = f"Ostatnie notowanie kontraktu futures NQ=F z {provider}; kontrakty CME są teraz nieczynne. Cena może różnić się od XTB."
         if out["trend_obj"] is not None and choice["trend"] == "QQQ":
             note += " Tendencja i strzałka 'teraz' są liczone na żywo z QQQ."
         else:
@@ -3284,8 +3322,16 @@ def main() -> int:
         if live_info.get("trend_obj") is not None:
             trend = live_info["trend_obj"]
         else:
-            trend["source"] = "NQ=F"
-            trend["basis"] = "Trend: NQ=F (opóźnienie ok. 10 min) · 15m" if market.get("market_open") else "Trend: NQ=F (ostatnie notowanie) · 15m"
+            if (market.get("futures_feed") or {}).get("resolved_by"):
+                trend = compute_trend(market["m15"], market["change_pct"], market["price"])
+            if market.get("index_close_fallback"):
+                trend["source"] = "^NDX"
+                trend["basis"] = f"Trend: ^NDX ({market['index_close_label']}) · 15m"
+                live_info["source"] = "^NDX"
+            else:
+                trend["source"] = "NQ=F"
+                _, desc = futures_fallback_age(market, now)
+                trend["basis"] = f"Trend: NQ=F ({desc}) · 15m"
         try:
             mv = None
             mv_symbol = live_info.get("source") or "NQ=F"
@@ -3295,8 +3341,18 @@ def main() -> int:
                     q = live_info.get("qqq") or {}
                     mv_symbol = "QQQ" if q and live_info["move_bars"] is q.get("bars") else "^NDX"
             if mv is None:
-                mv = compute_move_now(fetch_chart("NQ=F", "1m", "1d")["bars"])
-                mv_symbol = "NQ=F"
+                if market.get("index_close_fallback"):
+                    mv_symbol = "^NDX"
+                    mv = compute_move_now((live_info.get("ndx") or {}).get("bars") or [])
+                elif live_info.get("futures_1m"):
+                    mv_symbol = "NQ=F"
+                    mv = compute_move_now(live_info["futures_1m"])
+                elif market.get("price_provider") == "CNBC" or market.get("data_stale"):
+                    mv = None
+                    mv_symbol = "NQ=F"
+                else:
+                    mv = compute_move_now(fetch_chart("NQ=F", "1m", "1d")["bars"])
+                    mv_symbol = "NQ=F"
             if mv:
                 mv = dict(mv)
                 mv["source"] = mv_symbol
@@ -3663,10 +3719,12 @@ def main() -> int:
     try:
         li = live_info if isinstance(live_info, dict) else {}
         psym = market.get("symbol") or "NQ=F"
-        if psym == "^NDX" and isinstance(li.get("ndx"), dict):
+        if psym == "^NDX" and market.get("index_close_fallback"):
+            price_1m = li.get("index_close_bars") or []
+        elif psym == "^NDX" and isinstance(li.get("ndx"), dict):
             price_1m = li["ndx"].get("bars") or []
         else:
-            price_1m = []
+            price_1m = li.get("futures_1m") or []
         price_15m = analysis_concrete.frame_bars(market.get("m15")) if market.get("m15") is not None else []
         tchart = li.get("trend_chart_15")
         if isinstance(tchart, dict) and tchart.get("bars"):
@@ -4054,7 +4112,10 @@ def main() -> int:
             "note": market.get("note") or "Cena kontraktu futures NQ=F z Yahoo Finance – może różnić się od ceny US100 na XTB.",
             "live_qqq": live_qqq,
             "change_reference": market.get("change_reference"),
-            "delay_minutes": 0 if market.get("symbol") == "^NDX" else 10,
+            "delay_minutes": (0 if market.get("symbol") == "^NDX" else
+                              max(0, int((now - market["last_trade_time"]).total_seconds() // 60))),
+            "price_provider": market.get("price_provider") or "Yahoo Finance",
+            "day_range_source": market.get("symbol") or "NQ=F",
         },
         "trend": trend,
         "news": [{k: v for k, v in n.items() if not k.startswith("_")} for n in news_out],
@@ -4098,6 +4159,11 @@ def main() -> int:
     radar["news"] = [{k: v for k, v in n.items() if not k.startswith("_")} for n in news_out]
     if market.get("change_from"):
         radar["market"]["change_from"] = market["change_from"]
+    if market.get("futures_feed"):
+        radar["market"]["futures_feed"] = market["futures_feed"]
+    if market.get("index_close_fallback"):
+        radar["market"]["index_close_fallback"] = True
+        radar["market"]["index_close_label"] = market.get("index_close_label")
     radar["meta"]["push_retry"] = dict(_pending_retry)
     _before_check = copy.deepcopy(radar)
     try:

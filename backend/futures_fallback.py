@@ -1,0 +1,626 @@
+"""Zapasowe źródła kontraktów Nasdaq-100 oraz zamknięcie ^NDX, gdy kontrakty są nieaktualne."""
+from __future__ import annotations
+
+import json
+import math
+from concurrent.futures import ThreadPoolExecutor
+from datetime import datetime, timedelta, timezone
+
+
+def num(v):
+    try:
+        if isinstance(v, str):
+            v = v.replace(",", "").strip()
+        x = float(v)
+        return x if math.isfinite(x) and x > 0 else None
+    except (TypeError, ValueError):
+        return None
+
+
+def frame_from_bars(bars):
+    if not bars:
+        return None
+    import pandas as pd
+    groups = {}
+    for b in bars:
+        k = int(b["t"]) // 900 * 900
+        if k not in groups:
+            groups[k] = [k, b["o"], b["h"], b["l"], b["c"]]
+        else:
+            g = groups[k]
+            g[2] = max(g[2], b["h"])
+            g[3] = min(g[3], b["l"])
+            g[4] = b["c"]
+    rows = []
+    for k in sorted(groups):
+        g = groups[k]
+        rows.append((datetime.fromtimestamp(k, tz=timezone.utc), g[1], g[2], g[3], g[4]))
+    return pd.DataFrame(rows, columns=["t", "Open", "High", "Low", "Close"]).set_index("t")
+
+
+def last_frame_time(frame):
+    if frame is None or len(frame) == 0:
+        return None
+    try:
+        clean = frame.dropna(subset=["Close"])
+        if len(clean) == 0:
+            return None
+        idx = clean.index[-1]
+        d = idx.to_pydatetime()
+        return d if d.tzinfo else d.replace(tzinfo=timezone.utc)
+    except Exception:
+        return None
+
+
+def feed_problem(u, market, now):
+    """Powód, dla którego podstawowy kanał NQ=F nie nadaje się do wyświetlenia."""
+    if not u.schedule_open(now):
+        return ""
+    if not num(market.get("price")):
+        return "brak ceny NQ=F"
+    last = market.get("last_trade_time")
+    if u.futures_price_stale(now, last):
+        age = int(max(0, (now - last).total_seconds()) // 60) if last else None
+        return f"cena NQ=F z Yahoo ma {age} min" if age is not None else "brak czasu ceny NQ=F"
+    if last and (last - now).total_seconds() > 300:
+        return "cena NQ=F ma czas z przyszłości"
+    bar = last_frame_time(market.get("m15"))
+    if bar is None:
+        return "Yahoo nie zwróciło świec NQ=F"
+    # Świeca 15-minutowa ma czas początku; jej koniec może przypaść na przyszłość tylko pozornie.
+    effective = min(now, bar + timedelta(minutes=15))
+    if u.futures_price_stale(now, effective):
+        age = int(max(0, (now - bar).total_seconds()) // 60)
+        return f"świece 15m NQ=F z Yahoo są nieaktualne (ostatnia {age} min temu)"
+    return ""
+
+
+def yahoo_alt(u, host, interval, rng, now):
+    url = (f"https://{host}.finance.yahoo.com/v8/finance/chart/NQ%3DF"
+           f"?interval={interval}&range={rng}&includePrePost=true")
+    res = json.loads(u.http_get(url, timeout=8))["chart"]["result"][0]
+    meta = res.get("meta") or {}
+    if meta.get("symbol") and meta.get("symbol") != "NQ=F":
+        raise ValueError("inny instrument")
+    qs = ((res.get("indicators") or {}).get("quote") or [{}])
+    q = qs[0] if qs else {}
+    bars = []
+    for i, t in enumerate(res.get("timestamp") or []):
+        def val(k):
+            a = q.get(k) or []
+            return num(a[i]) if i < len(a) else None
+        c = val("close")
+        if c is None or not t or int(t) > now.timestamp() + 300:
+            continue
+        bars.append({"t": int(t), "o": val("open") or c, "h": max(val("high") or c, c),
+                     "l": min(val("low") or c, c), "c": c})
+    bars.sort(key=lambda b: b["t"])
+    if not bars:
+        raise ValueError("brak świec")
+    p = num(meta.get("regularMarketPrice"))
+    ts = num(meta.get("regularMarketTime"))
+    if not p or not ts or ts > now.timestamp() + 300 or int(ts) < bars[-1]["t"]:
+        # Cena z końca świecy; czas zachowuje początek tej świecy.
+        p, ts = bars[-1]["c"], bars[-1]["t"]
+    return {
+        "provider": "Yahoo Finance",
+        "detail": f"Yahoo {host} {interval}/{rng}",
+        "price": float(p),
+        "time": datetime.fromtimestamp(int(ts), tz=timezone.utc),
+        "bars": bars,
+        "prev_close": num(meta.get("previousClose")) or (num(meta.get("chartPreviousClose")) if rng == "1d" else None),
+        "day_high": num(meta.get("regularMarketDayHigh")),
+        "day_low": num(meta.get("regularMarketDayLow")),
+    }
+
+
+def cnbc_bars(u, period, now):
+    url = f"https://ts-api.cnbc.com/harmony/app/charts/{period}.json?symbol=%40ND.1"
+    data = json.loads(u.http_get(url, timeout=10))
+    out = {}
+    for b in (data.get("barData") or {}).get("priceBars") or []:
+        try:
+            c = num(b.get("close"))
+            t = int(int(b["tradeTimeinMills"]) / 1000)
+        except (KeyError, TypeError, ValueError):
+            continue
+        if not c or t <= 0 or t > now.timestamp() + 300:
+            continue
+        out[t] = {"t": t, "o": num(b.get("open")) or c,
+                  "h": max(num(b.get("high")) or c, c),
+                  "l": min(num(b.get("low")) or c, c), "c": c}
+    if not out:
+        raise ValueError("CNBC nie zwróciło świec")
+    return [out[k] for k in sorted(out)]
+
+
+def cnbc_quote(u, now):
+    import health_check
+    q = health_check.cnbc_quote("NQ=F")
+    if not q:
+        raise ValueError("brak notowania CNBC")
+    t = health_check.parse(q.get("time"))
+    if not t or t > now + timedelta(minutes=5):
+        raise ValueError("niepoprawny czas CNBC")
+    return {"provider": "CNBC", "detail": "CNBC @ND.1", "price": float(q["price"]),
+            "time": t, "bars": [], "prev_close": q.get("previous_close"),
+            "day_high": None, "day_low": None}
+
+
+def fresh(u, c, now):
+    if not c or not num(c.get("price")):
+        return False
+    t = c.get("time")
+    if not isinstance(t, datetime) or (t - now).total_seconds() > 300:
+        return False
+    if u.schedule_open(now):
+        if u.futures_price_stale(now, t):
+            return False
+        # Po ponownym otwarciu tolerancja istniejącej funkcji pozostaje zachowana.
+        return True
+    return (now - t).total_seconds() < 5 * 86400
+
+
+def find_futures(u, market, now):
+    attempts = []
+    jobs = {
+        "Yahoo 5m/2d": lambda: yahoo_alt(u, "query1", "5m", "2d", now),
+        "Yahoo 15m/1d query2": lambda: yahoo_alt(u, "query2", "15m", "1d", now),
+        "CNBC 1m": lambda: _cnbc_chart(u, "1D", now),
+        "CNBC notowanie": lambda: cnbc_quote(u, now),
+    }
+    results = {}
+    with ThreadPoolExecutor(max_workers=len(jobs)) as ex:
+        futures = {name: ex.submit(fn) for name, fn in jobs.items()}
+        for name, f in futures.items():
+            try:
+                c = f.result()
+                results[name] = c
+                ref = num(market.get("price"))
+                if ref and abs(c["price"] / ref - 1) > 0.05:
+                    attempts.append(f"{name}: cena niezgodna ze skalą")
+                    results.pop(name)
+                elif fresh(u, c, now):
+                    attempts.append(f"{name}: aktualne")
+                else:
+                    attempts.append(f"{name}: nieaktualne ({c['time'].astimezone(u.WARSAW):%d.%m %H:%M})")
+            except Exception as e:
+                attempts.append(f"{name}: błąd {type(e).__name__}")
+
+    usable = [(name, c) for name, c in results.items() if fresh(u, c, now)]
+    original_time = market.get("last_trade_time")
+    if not u.schedule_open(now) and original_time:
+        usable = [(n, c) for n, c in usable if c["time"] >= original_time]
+    if not usable:
+        secondary, extra = secondary_futures(u, market, now)
+        return secondary, attempts + extra
+
+    # Preferuj źródło z aktualnymi świecami, a następnie najnowszą cenę.
+    def score(item):
+        _, c = item
+        bars = c.get("bars") or []
+        has_bars = bool(bars) and (now.timestamp() - bars[-1]["t"] <= 40 * 60 or not u.schedule_open(now))
+        return (has_bars, c["time"].timestamp())
+
+    _, chosen = max(usable, key=score)
+    chosen = dict(chosen)
+    if chosen["provider"] == "CNBC":
+        q = results.get("CNBC notowanie")
+        chart = results.get("CNBC 1m")
+        if chart:
+            chosen["bars"] = chart["bars"]
+        if q:
+            chosen["prev_close"] = chosen.get("prev_close") or q.get("prev_close")
+            if fresh(u, q, now) and q["time"] > chosen["time"]:
+                chosen["price"], chosen["time"] = q["price"], q["time"]
+
+    if len(chosen.get("bars") or []) < 60 or (
+        frame_from_bars(chosen.get("bars") or []) is not None
+        and len(frame_from_bars(chosen["bars"])) < 60
+    ):
+        if chosen["provider"] == "CNBC":
+            try:
+                older = cnbc_bars(u, "5D", now)
+                merged = {b["t"]: b for b in older}
+                # Dane minutowe są dokładniejsze; zastąp nimi pierwszy okres minutowy.
+                if chosen["bars"]:
+                    first = chosen["bars"][0]["t"]
+                    merged = {k: v for k, v in merged.items() if k < first}
+                merged.update({b["t"]: b for b in chosen["bars"]})
+                chosen["bars"] = [merged[k] for k in sorted(merged)]
+            except Exception as e:
+                attempts.append(f"CNBC 5D: błąd {type(e).__name__}")
+    return chosen, attempts
+
+
+def _cnbc_chart(u, period, now):
+    bars = cnbc_bars(u, period, now)
+    last = bars[-1]
+    day = datetime.fromtimestamp(last["t"], tz=u.WARSAW).date()
+    today = [b for b in bars if datetime.fromtimestamp(b["t"], tz=u.WARSAW).date() == day]
+    return {
+        "provider": "CNBC", "detail": f"CNBC @ND.1 {period}",
+        "price": last["c"], "time": datetime.fromtimestamp(last["t"], tz=timezone.utc),
+        "bars": bars, "prev_close": None,
+        "day_high": max(b["h"] for b in today),
+        "day_low": min(b["l"] for b in today),
+    }
+
+
+def ndx_close(u, ndx, now):
+    """Ostatnie zamknięcie sesji kasowej ^NDX; czas to rzeczywista godzina zamknięcia."""
+    candidates = [ndx] if isinstance(ndx, dict) else []
+    for attempt in range(2):
+        if attempt == 1:
+            try:
+                candidates.append(u.fetch_chart("^NDX", "5m", "5d"))
+            except Exception:
+                return None
+        for c in candidates[attempt:attempt + 1]:
+            got = _ndx_close_from(u, c, now)
+            if got:
+                return got
+    return None
+
+
+def _ndx_close_from(u, c, now):
+    if not isinstance(c, dict):
+        return None
+    bars = c.get("bars") or []
+    regular = []
+    for b in bars:
+        try:
+            ny = datetime.fromtimestamp(int(b["t"]), tz=timezone.utc).astimezone(u.NEW_YORK)
+        except (KeyError, TypeError, ValueError, OverflowError):
+            continue
+        day = ny.date().isoformat()
+        if ny.weekday() >= 5 or day in u.US_CASH_HOLIDAYS:
+            continue
+        close_h = 13 if day in u.US_CASH_EARLY_CLOSE else 16
+        end = ny.replace(hour=close_h, minute=0, second=0, microsecond=0)
+        start = ny.replace(hour=9, minute=30, second=0, microsecond=0)
+        if start <= ny <= end and end <= now:
+            regular.append((end, b))
+    if not regular:
+        return None
+    end = regular[-1][0]
+    session = [b for e, b in regular if e == end]
+    last = session[-1]
+    price = float(last["c"])
+    # Oficjalne zamknięcie z metadanych, jeśli dotyczy tej samej sesji.
+    mt = num(c.get("time"))
+    mp = num(c.get("price"))
+    if mt and mp:
+        md = datetime.fromtimestamp(int(mt), tz=timezone.utc).astimezone(u.NEW_YORK)
+        if md.date() == end.date() and abs(mp / price - 1) < 0.005:
+            price = float(mp)
+    if (now - end).total_seconds() < -60:
+        return None
+    # Nie pokazuj bardzo starego zamknięcia jako danych zastępczych.
+    if (now - end) > timedelta(days=5):
+        return None
+    prev = num(c.get("prev_close"))
+    if mt:
+        md = datetime.fromtimestamp(int(mt), tz=timezone.utc).astimezone(u.NEW_YORK)
+        if md.date() != end.date():
+            # Metadane mogą już dotyczyć nowej sesji.
+            prev = None
+    return {
+        "price": price,
+        "time": end.astimezone(timezone.utc),
+        "prev_close": prev,
+        "bars": bars,
+        "day_high": max([float(b["h"]) for b in session] + ([num(c.get("day_high"))] if num(c.get("day_high")) and mt
+                         and datetime.fromtimestamp(int(mt), tz=timezone.utc).astimezone(u.NEW_YORK).date() == end.date() else [])),
+        "day_low": min([float(b["l"]) for b in session] + ([num(c.get("day_low"))] if num(c.get("day_low")) and mt
+                        and datetime.fromtimestamp(int(mt), tz=timezone.utc).astimezone(u.NEW_YORK).date() == end.date() else [])),
+    }
+
+
+def close_label(t, now, warsaw):
+    local = t.astimezone(warsaw)
+    if local.date() == now.astimezone(warsaw).date():
+        return "zamknięcie " + local.strftime("%H:%M")
+    return "zamknięcie " + local.strftime("%d.%m %H:%M")
+
+
+def apply(u, market, now, out, ndx, qqq):
+    problem = feed_problem(u, market, now)
+    last = market.get("last_trade_time")
+    # W przerwie CME również można zastąpić starszą cenę nowszą ceną kontraktu z innego źródła.
+    closed_old = (not u.schedule_open(now) and isinstance(last, datetime)
+                  and (now - last).total_seconds() > 25 * 60)
+    if not problem and not closed_old:
+        market["price_provider"] = "Yahoo Finance"
+        return market
+
+    reason = problem or "podstawowe notowanie NQ=F jest starsze"
+    chosen, attempts = find_futures(u, market, now)
+    diag = {"problem": reason, "attempts": attempts, "resolved_by": None}
+    market["futures_feed"] = diag
+    u.log("Kontrola kanału NQ=F:", reason, "|", "; ".join(attempts))
+
+    if chosen:
+        bars = chosen.get("bars") or []
+        f = frame_from_bars(bars)
+        old = market.get("m15")
+        if f is not None and len(f) >= 60:
+            market["m15"] = f
+        elif f is not None:
+            # Nie łącz świec z różnych dostawców w jeden trend bez potrzeby.
+            if old is not None and len(old) >= 60:
+                market["m15"] = f if last_frame_time(old) is None or (last_frame_time(f) or now) >= last_frame_time(old) else old
+            else:
+                market["m15"] = f
+        elif old is not None:
+            market["m15"] = old
+        price = float(chosen["price"])
+        market.update({
+            "symbol": "NQ=F", "price": price, "last_trade_time": chosen["time"],
+            "day_high": chosen.get("day_high"), "day_low": chosen.get("day_low"),
+            "data_stale": u.futures_price_stale(now, chosen["time"]),
+            "price_provider": chosen["provider"],
+        })
+        if chosen.get("prev_close"):
+            market["prev_close"] = float(chosen["prev_close"])
+            market["change_pct"] = (price / float(chosen["prev_close"]) - 1.0) * 100.0
+            market["change_reference"] = u.NQ_CHANGE_REF
+        elif market.get("change_reference") != u.NDX_CHANGE_REF or not market.get("prev_close"):
+            cash = u.nq_cash_close_ref(market.get("m15"), now)
+            if cash:
+                market["prev_close"] = float(cash)
+        if market.get("prev_close"):
+            market["change_pct"] = (price / float(market["prev_close"]) - 1.0) * 100.0
+        if bars:
+            out["futures_1m"] = bars if "1D" in chosen.get("detail", "") or " 1m" in chosen.get("detail", "") else []
+        diag["resolved_by"] = chosen["detail"]
+        return market
+
+    if problem and u.us_session_phase(now) != "regular":
+        close = ndx_close(u, ndx, now)
+        if close:
+            t = close["time"]
+            label = close_label(t, now, u.WARSAW)
+            prev = close.get("prev_close")
+            change = (close["price"] / prev - 1.0) * 100.0 if prev else None
+            market.update({
+                "symbol": "^NDX",
+                "price": close["price"],
+                "prev_close": float(prev) if prev else 0.0,
+                "change_pct": float(change) if change is not None else 0.0,
+                "change_reference": "zmiana ostatniej sesji ^NDX",
+                "last_trade_time": t,
+                "day_high": close["day_high"],
+                "day_low": close["day_low"],
+                "data_stale": False,
+                "index_close_fallback": True,
+                "index_close_label": label,
+                "price_provider": "Yahoo Finance",
+                "label": f"US100 (^NDX · {label} · nie XTB)",
+            })
+            market.pop("change_from", None)
+            try:
+                n15 = u.fetch_chart("^NDX", "15m", "5d")
+                if n15.get("frame") is not None and len(n15["frame"]) > 0:
+                    market["m15"] = n15["frame"]
+                    out["index_15m"] = n15
+                else:
+                    market["m15"] = frame_from_bars(close["bars"])
+            except Exception:
+                market["m15"] = frame_from_bars(close["bars"])
+            diag["resolved_by"] = "^NDX " + label
+            return market
+    return market
+
+
+def initial_fallback(u, now):
+    """Całkowita awaria Yahoo NQ=F: zbuduj dane od zera z CNBC albo z ^NDX."""
+    empty = {"m15": None, "price": None, "prev_close": 0.0, "change_pct": 0.0,
+             "last_trade_time": None, "market_open": bool(u.schedule_open(now)),
+             "data_stale": True, "day_high": None, "day_low": None, "symbol": "NQ=F"}
+    try:
+        chosen, attempts = find_futures(u, empty, now)
+        diag = {"problem": "Yahoo nie zwróciło danych NQ=F", "attempts": attempts, "resolved_by": None}
+        if chosen:
+            f = frame_from_bars(chosen.get("bars") or [])
+            if f is not None and len(f) >= 2:
+                price = float(chosen["price"])
+                prev = num(chosen.get("prev_close"))
+                ref = u.NQ_CHANGE_REF
+                if not prev:
+                    prev = u.nq_cash_close_ref(f, now)
+                    ref = u.NDX_CHANGE_REF
+                if not prev:
+                    prev = float(f["Close"].iloc[0])
+                    ref = "vs wcześniejsze notowanie NQ=F"
+                diag["resolved_by"] = chosen["detail"]
+                empty.update({
+                    "m15": f, "price": price, "prev_close": float(prev),
+                    "change_pct": (price / float(prev) - 1) * 100,
+                    "change_reference": ref, "last_trade_time": chosen["time"],
+                    "data_stale": u.futures_price_stale(now, chosen["time"]),
+                    "day_high": chosen.get("day_high"), "day_low": chosen.get("day_low"),
+                    "price_provider": chosen["provider"], "futures_feed": diag,
+                    "_initial_fallback": True,
+                    "_initial_futures_1m": chosen.get("bars") or [] if chosen["provider"] == "CNBC" else [],
+                })
+                return empty
+
+        phase = u.us_session_phase(now)
+        ndx = u.fetch_chart("^NDX", "1m", "1d")
+        n15 = u.fetch_chart("^NDX", "15m", "5d")
+        if phase == "regular" and ndx.get("price") and n15.get("frame") is not None and len(n15["frame"]) >= 2:
+            price = float(ndx["price"])
+            prev = num(ndx.get("prev_close")) or price
+            diag["resolved_by"] = "^NDX"
+            empty.update({
+                "m15": n15["frame"], "symbol": "^NDX", "price": price, "prev_close": prev,
+                "change_pct": (price / prev - 1) * 100,
+                "last_trade_time": datetime.fromtimestamp(int(ndx.get("last_bar_time") or ndx["time"]), tz=timezone.utc),
+                "change_reference": u.NDX_CHANGE_REF,
+                "day_high": ndx.get("day_high"), "day_low": ndx.get("day_low"),
+                "futures_feed": diag, "_initial_fallback": True,
+            })
+            return empty
+        close = ndx_close(u, ndx, now)
+        if close and n15.get("frame") is not None and len(n15["frame"]) >= 2:
+            prev = num(close.get("prev_close"))
+            label = close_label(close["time"], now, u.WARSAW)
+            diag["resolved_by"] = "^NDX " + label
+            empty.update({
+                "m15": n15["frame"], "symbol": "^NDX", "price": close["price"],
+                "prev_close": float(prev) if prev else 0.0,
+                "change_pct": (price_change(close["price"], prev)),
+                "change_reference": "zmiana ostatniej sesji ^NDX",
+                "last_trade_time": close["time"], "data_stale": False,
+                "day_high": close["day_high"], "day_low": close["day_low"],
+                "index_close_fallback": True, "index_close_label": label,
+                "price_provider": "Yahoo Finance", "futures_feed": diag,
+                "_initial_fallback": True,
+            })
+            return empty
+    except Exception as e:
+        u.log("Pełny zapas danych rynkowych niedostępny:", repr(e))
+    return None
+
+
+def price_change(price, prev):
+    return (price / prev - 1) * 100 if prev else 0.0
+
+
+def finish_index_close(u, market, now, out, choice, qqq):
+    import analysis_concrete
+    label = market["index_close_label"]
+    market["symbol"] = "^NDX"
+    market["label"] = f"US100 (^NDX · {label} · nie XTB)"
+    market["market_open"] = u.schedule_open(now)
+    market["data_stale"] = False
+    market.pop("change_from", None)
+    q = u.qqq_live_change(qqq, now)
+    note = (f"Brak aktualnych danych kontraktów NQ=F. Wyświetlana jest cena ^NDX: {label}. "
+            "Cena może różnić się od XTB.")
+    if q:
+        phase = {"pre": "przed sesją", "post": "po sesji"}.get(choice.get("phase"), "")
+        note += f" QQQ na żywo{' ' + phase if phase else ''}: {u.pl_pct(float(q['change_pct']))} ({q['time_pl']})."
+    market["note"] = note
+    market["price_delay_note"] = label
+
+    bars = []
+    idx = out.get("index_15m")
+    for c in (idx, out.get("ndx")):
+        if isinstance(c, dict):
+            bars = c.get("bars") or []
+            if bars:
+                break
+    if not bars:
+        bars = analysis_concrete.frame_bars(market.get("m15"))
+    end = market["last_trade_time"]
+    session_day = end.astimezone(u.NEW_YORK).date()
+    selected = []
+    for b in bars:
+        d = datetime.fromtimestamp(int(b["t"]), tz=timezone.utc)
+        ny = d.astimezone(u.NEW_YORK)
+        if ny.date() == session_day and (ny.hour, ny.minute) >= (9, 30) and d <= end:
+            selected.append(b)
+    out["index_close_bars"] = selected
+
+    if out.get("trend_obj") is not None and choice.get("trend") == "QQQ":
+        out["source"] = "QQQ"
+    else:
+        tr = u.compute_trend(market["m15"], market["change_pct"], market["price"])
+        tr.update({"source": "^NDX", "basis": f"Trend: ^NDX ({label}) · 15m",
+                   "source_time_pl": end.astimezone(u.WARSAW).strftime("%H:%M")})
+        out["trend_obj"] = tr
+        out["source"] = "^NDX"
+        out["trend_chart_15"] = {"bars": analysis_concrete.frame_bars(market["m15"]), "frame": market["m15"]}
+        out["move_bars"] = None
+
+def secondary_futures(u, market, now):
+    """Dodatkowe notowania używane tylko wtedy, gdy główne źródła zapasowe zawiodą."""
+    import csv
+    import io
+
+    def v7():
+        data = json.loads(u.http_get("https://query2.finance.yahoo.com/v7/finance/quote?symbols=NQ%3DF", timeout=6))
+        for q in data.get("quoteResponse", {}).get("result") or []:
+            if q.get("symbol") == "NQ=F" and num(q.get("regularMarketPrice")) and num(q.get("regularMarketTime")):
+                return {"provider": "Yahoo Finance", "detail": "Yahoo v7 quote",
+                        "price": float(q["regularMarketPrice"]),
+                        "time": datetime.fromtimestamp(int(q["regularMarketTime"]), tz=timezone.utc),
+                        "bars": [], "prev_close": num(q.get("regularMarketPreviousClose")),
+                        "day_high": num(q.get("regularMarketDayHigh")),
+                        "day_low": num(q.get("regularMarketDayLow"))}
+        raise ValueError("brak Yahoo v7")
+
+    def spark():
+        data = json.loads(u.http_get("https://query1.finance.yahoo.com/v7/finance/spark?symbols=NQ%3DF&range=1d&interval=5m", timeout=6))
+        res = data["spark"]["result"][0]
+        if res.get("symbol") != "NQ=F":
+            raise ValueError("inny instrument")
+        r = res["response"][0]
+        meta = r.get("meta") or {}
+        qs = (r.get("indicators") or {}).get("quote") or [{}]
+        q = qs[0] or {}
+        bars = []
+        for i, t in enumerate(r.get("timestamp") or []):
+            def val(k):
+                arr = q.get(k) or []
+                return num(arr[i]) if i < len(arr) else None
+            c = val("close")
+            if c and t and int(t) <= now.timestamp() + 300:
+                bars.append({"t": int(t), "o": val("open") or c, "h": max(val("high") or c, c),
+                             "l": min(val("low") or c, c), "c": c})
+        bars.sort(key=lambda b: b["t"])
+        p, ts = num(meta.get("regularMarketPrice")), num(meta.get("regularMarketTime"))
+        if not p or not ts:
+            raise ValueError("brak Yahoo spark")
+        candidates = [(int(ts), p)]
+        if bars and u.futures_price_stale(now, datetime.fromtimestamp(int(ts), tz=timezone.utc)):
+            candidates.append((bars[-1]["t"], bars[-1]["c"]))
+        ts, p = max(candidates)
+        return {"provider": "Yahoo Finance", "detail": "Yahoo v7 spark",
+                "price": float(p), "time": datetime.fromtimestamp(int(ts), tz=timezone.utc),
+                "bars": bars, "prev_close": num(meta.get("previousClose")),
+                "day_high": num(meta.get("regularMarketDayHigh")),
+                "day_low": num(meta.get("regularMarketDayLow"))}
+
+    def stooq():
+        raw = u.http_get("https://stooq.pl/q/l/?s=nq.f&f=sd2t2ohlcv&h&e=csv", timeout=6).decode("utf-8-sig")
+        rows = list(csv.reader(io.StringIO(raw)))
+        if len(rows) < 2 or len(rows[1]) < 7:
+            raise ValueError("brak Stooq")
+        row = rows[1]
+        if row[0].upper().replace(".F", "") not in ("NQ", "NQ.F"):
+            raise ValueError("inny instrument Stooq")
+        # Notowania Stooq w polskim serwisie są zapisywane w czasie Europe/Warsaw.
+        t = datetime.strptime(row[1] + " " + row[2], "%Y-%m-%d %H:%M:%S").replace(tzinfo=u.WARSAW)
+        price = num(row[6])
+        if not price:
+            raise ValueError("brak ceny Stooq")
+        return {"provider": "Stooq", "detail": "Stooq nq.f", "price": price,
+                "time": t.astimezone(timezone.utc), "bars": [], "prev_close": None,
+                "day_high": num(row[4]), "day_low": num(row[5])}
+
+    out, attempts = [], []
+    jobs = {"Yahoo v7 quote": v7, "Yahoo v7 spark": spark, "Stooq nq.f": stooq}
+    with ThreadPoolExecutor(max_workers=3) as ex:
+        fs = {name: ex.submit(fn) for name, fn in jobs.items()}
+        for name, f in fs.items():
+            try:
+                c = f.result()
+                ref = num(market.get("price"))
+                if ref and abs(c["price"] / ref - 1) > 0.05:
+                    attempts.append(name + ": cena niezgodna ze skalą")
+                elif not fresh(u, c, now):
+                    attempts.append(name + ": nieaktualne")
+                elif not u.schedule_open(now) and market.get("last_trade_time") and c["time"] < market["last_trade_time"]:
+                    attempts.append(name + ": starsze od zapisanego")
+                else:
+                    attempts.append(name + ": aktualne")
+                    out.append(c)
+            except Exception as e:
+                attempts.append(f"{name}: błąd {type(e).__name__}")
+    if not out:
+        return None, attempts
+    return max(out, key=lambda c: (bool(c.get("bars")), c["time"])), attempts
+

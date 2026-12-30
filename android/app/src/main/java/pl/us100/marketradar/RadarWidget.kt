@@ -584,6 +584,7 @@ private fun Cards(data: RadarData, w: Dp, compact: Boolean) {
         ) {
             Text(
                 text = if (cardWidth >= 150f) data.priceLabel else when {
+                    data.priceLabel.contains("zamknięcie") -> "^NDX · " + data.priceLabel.substringAfter("· ").substringBefore(" · nie XTB")
                     data.priceLabel.contains("NDX") -> "US100 (^NDX)"
                     data.priceLabel.contains("opóźn") -> "US100 (NQ=F · opóźn.)"
                     else -> "US100 (NQ=F)"
