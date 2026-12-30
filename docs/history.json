@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T22:41:05+01:00",
-  "updated_label": "Historia zaktualizowana: 30.12.2026 22:41 (czas PL)",
+  "updated_at": "2026-12-30T22:44:53+01:00",
+  "updated_label": "Historia zaktualizowana: 30.12.2026 22:44 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2026-12-30T20:55:58+00:00",
   "last_headline_attempt_at": "2026-12-30T20:55:58+00:00",
@@ -1413,7 +1413,7 @@
       "title_original": "Judge says Trump likely violates Constitution with Truth Social posts fed first to Wall Street",
       "summary_pl": "Kwestie prawne dotyczące komunikacji prezydenta elekta mogą wpłynąć na sentyment rynkowy.",
       "category": "MAKRO",
-      "impact": 2,
+      "impact": 1,
       "direction": "NEUTRALNY",
       "sentiment_pl": "NEUTRALNA",
       "published_at": "2026-12-30T03:17+01:00",
@@ -1423,10 +1423,9 @@
       "ai": "gemini",
       "pierwsza_publikacja": "2026-12-30T19:00",
       "wplyw_spozniona": false,
-      "wplyw": 2,
-      "wplyw_pl": "niski",
-      "wplyw_powod": "opis rynku",
-      "corroborated_by": "AP News"
+      "wplyw": 1,
+      "wplyw_pl": "minimalny",
+      "wplyw_powod": "opis rynku (agregator)"
     },
     {
       "id": "a17937c201cbb228",
@@ -1574,7 +1573,7 @@
       "title_original": "Trump likely violating constitution with Truth Social posts fed to Wall Street, judge finds",
       "summary_pl": "Kwestie prawne dotyczące komunikacji prezydenckiej dodają czynnika niepewności regulacyjnej dla rynków.",
       "category": "MAKRO",
-      "impact": 2,
+      "impact": 1,
       "direction": "NEUTRALNY",
       "sentiment_pl": "NEUTRALNA",
       "published_at": "2026-12-29T22:59+01:00",
@@ -1584,10 +1583,9 @@
       "ai": "gemini",
       "pierwsza_publikacja": "2026-12-30T19:00",
       "wplyw_spozniona": false,
-      "wplyw": 2,
-      "wplyw_pl": "niski",
-      "wplyw_powod": "opis rynku",
-      "corroborated_by": "AP News"
+      "wplyw": 1,
+      "wplyw_pl": "minimalny",
+      "wplyw_powod": "opis rynku (agregator)"
     },
     {
       "id": "231334298e903c70",
@@ -5369,7 +5367,7 @@
           "title_original": "Judge says Trump likely violates Constitution with Truth Social posts fed first to Wall Street",
           "summary_pl": "Kwestie prawne dotyczące komunikacji prezydenta elekta mogą wpłynąć na sentyment rynkowy.",
           "category": "MAKRO",
-          "impact": 2,
+          "impact": 1,
           "direction": "NEUTRALNY",
           "sentiment_pl": "NEUTRALNA",
           "published_at": "2026-12-30T03:17+01:00",
@@ -5379,10 +5377,9 @@
           "ai": "gemini",
           "pierwsza_publikacja": "2026-12-30T19:00",
           "wplyw_spozniona": false,
-          "wplyw": 2,
-          "wplyw_pl": "niski",
-          "wplyw_powod": "opis rynku",
-          "corroborated_by": "AP News"
+          "wplyw": 1,
+          "wplyw_pl": "minimalny",
+          "wplyw_powod": "opis rynku (agregator)"
         },
         {
           "id": "a17937c201cbb228",
@@ -5539,7 +5536,7 @@
           "title_original": "Trump likely violating constitution with Truth Social posts fed to Wall Street, judge finds",
           "summary_pl": "Kwestie prawne dotyczące komunikacji prezydenckiej dodają czynnika niepewności regulacyjnej dla rynków.",
           "category": "MAKRO",
-          "impact": 2,
+          "impact": 1,
           "direction": "NEUTRALNY",
           "sentiment_pl": "NEUTRALNA",
           "published_at": "2026-12-29T22:59+01:00",
@@ -5549,10 +5546,9 @@
           "ai": "gemini",
           "pierwsza_publikacja": "2026-12-30T19:00",
           "wplyw_spozniona": false,
-          "wplyw": 2,
-          "wplyw_pl": "niski",
-          "wplyw_powod": "opis rynku",
-          "corroborated_by": "AP News"
+          "wplyw": 1,
+          "wplyw_pl": "minimalny",
+          "wplyw_powod": "opis rynku (agregator)"
         },
         {
           "id": "231334298e903c70",
