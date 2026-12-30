@@ -1,21 +1,21 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T04:51:09+01:00",
-  "updated_time_pl": "04:51",
-  "updated_label": "Aktualizacja: 04:51 (czas PL)",
+  "updated_at": "2026-12-30T04:55:54+01:00",
+  "updated_time_pl": "04:55",
+  "updated_label": "Aktualizacja: 04:55 (czas PL)",
   "market": {
     "symbol": "NQ=F",
     "label": "US100 (NQ=F · opóźnienie ok. 10 min · nie XTB)",
-    "price": 28073.0,
-    "price_pl": "28 073,0",
+    "price": 28064.75,
+    "price_pl": "28 064,8",
     "prev_close": 28020.75,
-    "change_pct": 0.186,
-    "change_pl": "+0,19% · vs poprzednie rozliczenie NQ=F",
+    "change_pct": 0.157,
+    "change_pl": "+0,16% · vs poprzednie rozliczenie NQ=F",
     "market_open": true,
     "data_stale": false,
     "status": "OTWARTY",
-    "last_trade_pl": "30.12.2026 04:41",
-    "last_trade_ts": 1798602067,
+    "last_trade_pl": "30.12.2026 04:45",
+    "last_trade_ts": 1798602350,
     "day_high": 28120.75,
     "day_low": 27973.5,
     "data_ok": true,
@@ -25,25 +25,25 @@
     "delay_minutes": 10
   },
   "trend": {
-    "status": "WZROSTOWY",
+    "status": "KONSOLIDACJA",
     "basis": "Trend: NQ=F (opóźnienie ok. 10 min) · 15m",
-    "detail": "Cena > EMA20 · RSI 55 (tło: EMA20 < EMA50)",
-    "ema5": 28073.29,
-    "ema20": 28054.7,
-    "ema50": 28062.65,
-    "rsi14": 54.6,
-    "atr14": 35.31,
-    "ema_gap_atr": -0.225,
-    "ema20_slope_1h": 8.96,
-    "close_15m": 28073.0,
-    "strength": 49,
+    "detail": "EMA20 < EMA50 · RSI 53",
+    "ema5": 28069.39,
+    "ema20": 28055.25,
+    "ema50": 28062.55,
+    "rsi14": 52.8,
+    "atr14": 33.18,
+    "ema_gap_atr": -0.22,
+    "ema20_slope_1h": 7.62,
+    "close_15m": 28064.75,
+    "strength": 47,
     "interval": "15m",
     "source": "NQ=F",
     "move_now": {
       "status": "KONSOLIDACJA",
       "label": "teraz",
       "basis": "1m · ostatnie 25 min",
-      "bar_ts": 1798602067,
+      "bar_ts": 1798602350,
       "range_high": 28086.75,
       "range_low": 28058.75
     }
@@ -366,15 +366,15 @@
     }
   ],
   "analysis": {
-    "text_pl": "(04:31) W 60 minut od 03:15 cena 28 078,2 (NQ=F (opóźnienie ok. 10 min), nie XTB) spadła o -16 pkt (-0,06%), a w 30 minut od 03:45 wzrosła o +13 pkt (+0,05%). Szczyt dnia zanotowano o 02:45 na 28 120,8, a dołek o 01:15 na 27 973,5. Przy tendencji wzrostowej kupujący mają przewagę, choć strzałka teraz pokazuje konsolidację, a najbliższe wsparcie to 28 063,5, a opór 28 085,5. Najnowsza wiadomość z 01:33 dotyczyła ryzyka militarnego na Kubie; dalej należy obserwować utrzymanie wsparcia 28 063,5 lub wybicie oporu 28 085,5.",
+    "text_pl": "(04:55) W 60 minut od 03:45 cena 28 064,8 (NQ=F (opóźnienie ok. 10 min), nie XTB) spadła o -1 pkt (0,00%), a w 30 minut od 04:15 spadła o -2 pkt (-0,01%). Szczyt dnia zanotowano o 02:45 na 28 120,8, a dołek o 01:15 na 27 973,5. Przy konsolidacji brak wyraźnej przewagi, najbliższe wsparcie to 28 057,0, a opór 28 085,5. Ostatnia wiadomość napłynęła o 01:33, a dalej należy obserwować zachowanie ceny przy wsparciu 28 057,0 lub oporze 28 085,5.",
     "source": "gemini",
-    "generated_at_pl": "04:31",
-    "generated_at": "2026-12-30T03:31:30+00:00",
+    "generated_at_pl": "04:55",
+    "generated_at": "2026-12-30T03:55:54+00:00",
     "concrete": true,
     "analysis_version": 3,
     "facts_sig": {
-      "price": 28078.25,
-      "trend": "WZROSTOWY",
+      "price": 28064.75,
+      "trend": "KONSOLIDACJA",
       "move_now": "KONSOLIDACJA",
       "price_symbol": "NQ=F",
       "headline_ids": [
@@ -385,11 +385,11 @@
         "f8ea91e1410b7fd7"
       ]
     },
-    "refresh_reason": "zmiana strzałki teraz"
+    "refresh_reason": "zmiana tendencji"
   },
   "meta": {
-    "ai": "fallback",
-    "ai_note": "gemini-flash-latest: HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do",
+    "ai": "gemini",
+    "ai_note": "bez zmian (analiza AI odświeżana najwyżej co ok. 15 min)",
     "news_count": 20,
     "feeds": [
       "FinancialJuice: 100",
@@ -408,7 +408,7 @@
       "Google News Nasdaq: 100",
       "Google News Fed: 100",
       "Google News Big Tech: 100",
-      "Google News Geopolitics: 68",
+      "Google News Geopolitics: 77",
       "Federal Reserve: 20"
     ],
     "push_sent": [],
