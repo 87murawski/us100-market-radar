@@ -1,21 +1,21 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T05:11:07+01:00",
-  "updated_time_pl": "05:11",
-  "updated_label": "Aktualizacja: 05:11 (czas PL)",
+  "updated_at": "2026-12-30T05:16:10+01:00",
+  "updated_time_pl": "05:16",
+  "updated_label": "Aktualizacja: 05:16 (czas PL)",
   "market": {
     "symbol": "NQ=F",
     "label": "US100 (NQ=F · opóźnienie ok. 10 min · nie XTB)",
-    "price": 28034.25,
-    "price_pl": "28 034,2",
+    "price": 28042.0,
+    "price_pl": "28 042,0",
     "prev_close": 28020.75,
-    "change_pct": 0.048,
-    "change_pl": "+0,05% · vs poprzednie rozliczenie NQ=F",
+    "change_pct": 0.076,
+    "change_pl": "+0,08% · vs poprzednie rozliczenie NQ=F",
     "market_open": true,
     "data_stale": false,
     "status": "OTWARTY",
-    "last_trade_pl": "30.12.2026 05:01",
-    "last_trade_ts": 1798603267,
+    "last_trade_pl": "30.12.2026 05:06",
+    "last_trade_ts": 1798603570,
     "day_high": 28120.75,
     "day_low": 27973.5,
     "data_ok": true,
@@ -27,25 +27,25 @@
   "trend": {
     "status": "SPADKOWY",
     "basis": "Trend: NQ=F (opóźnienie ok. 10 min) · 15m",
-    "detail": "EMA20 < EMA50 · RSI 46",
-    "ema5": 28052.34,
-    "ema20": 28051.18,
-    "ema50": 28060.54,
-    "rsi14": 46.3,
-    "atr14": 33.33,
-    "ema_gap_atr": -0.281,
-    "ema20_slope_1h": -0.12,
-    "close_15m": 28034.25,
-    "strength": 39,
+    "detail": "EMA20 < EMA50 · RSI 48",
+    "ema5": 28054.92,
+    "ema20": 28051.92,
+    "ema50": 28060.84,
+    "rsi14": 47.9,
+    "atr14": 33.99,
+    "ema_gap_atr": -0.262,
+    "ema20_slope_1h": 0.62,
+    "close_15m": 28042.0,
+    "strength": 41,
     "interval": "15m",
     "source": "NQ=F",
     "move_now": {
       "status": "SPADKOWY",
       "label": "teraz",
       "basis": "1m · ostatnie 25 min",
-      "bar_ts": 1798603267,
-      "range_high": 28076.25,
-      "range_low": 28033.25
+      "bar_ts": 1798603570,
+      "range_high": 28072.0,
+      "range_low": 28029.75
     }
   },
   "news": [
@@ -81,22 +81,6 @@
       "sentiment_pl": "KORZYSTNA"
     },
     {
-      "id": "4da795d290eebdf4",
-      "source": "Yahoo Finance NVDA",
-      "url": "https://www.thestreet.com/investing/stocks/ionic-digital-ai-stock-with-nvidia-ties-pares-11-plunge?.tsrc=rss",
-      "title_original": "$2.6 billion AI stock with Nvidia ties rebounds from 11% plunge",
-      "published_at": "2026-12-30T00:07+01:00",
-      "time_pl": "00:07",
-      "title_pl": "Akcje AI o wartości 2,6 miliarda dolarów powiązane z Nvidią odbiły po spadku o 11%.",
-      "summary_pl": "Istotna wiadomość rynkowa (Yahoo Finance NVDA) – warto obserwować reakcję US100.",
-      "category": "RYNEK",
-      "impact": 3,
-      "direction": "NEUTRALNY",
-      "ai": "fallback",
-      "translated_by": "mt",
-      "sentiment_pl": "NEUTRALNA"
-    },
-    {
       "id": "6b13d19a2d1dfdfb",
       "source": "Google News Nasdaq / Investor's Business Daily",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdnVGWWdoZ3VDRDY0S2tEU1pqeW56QjNUN1hmQl9USjBDdGN2S19zWnZ0Nkk5YWRzUXQxbEwzRTQ0X3Qtb3p2RUhlNlNYUmpkeHBYdTctRERTdEFiS1pZbFFKcUQ5ZE5pdHR3bi1PN0QzZGt5bDl5Sjl1MHE0U3RTeUJLd185SXVIdFk1SFpXZ282QzFhZnZjM3F0STRHYTh0ZmhseGhaVVdoWGZHTEx5UW5n?oc=5",
@@ -127,6 +111,36 @@
       "ai": "fallback",
       "translated_by": "mt",
       "sentiment_pl": "KORZYSTNA"
+    },
+    {
+      "id": "a17937c201cbb228",
+      "source": "Google News Nasdaq / BusinessToday Malaysia",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUkEtQWUtV1phTU9Lcy1UZEYwdXMtSHJ6NGFESmNDT2FRNE5NVkNqbU1kRTNKRU5YbTdNMzM4VmR5VzZ4Q3pnWEVBRWZBQVpqRERhTVhacmxwenE5ODNzNWZLbF9jWnZtUXp1MWtnbzVfeURVeEdUMHFabnV1dk5YazdkdGV6OFZLLVJjamZnUkVzRmpiaHRydE9jMUFUQQ?oc=5",
+      "title_original": "Nasdaq Leads Wall Street Losses As Tech Shares Slide",
+      "published_at": "2026-12-30T01:15+01:00",
+      "time_pl": "01:15",
+      "title_pl": "Nasdaq prowadzi spadki na Wall Street w obliczu zniżki akcji technologicznych",
+      "summary_pl": "Słabość sektora technologicznego ciąży w dół całemu indeksowi Nasdaq 100.",
+      "category": "RYNEK",
+      "impact": 3,
+      "direction": "SPADKOWY",
+      "ai": "gemini",
+      "sentiment_pl": "NIEKORZYSTNA"
+    },
+    {
+      "id": "7c1b294e949da4d8",
+      "source": "Investing.com Stocks",
+      "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-muted-after-wall-st-ends-lower-fed-mins-awaited-5106941",
+      "title_original": "U.S. stock futures muted after Wall St ends lower; Fed mins awaited",
+      "published_at": "2026-12-30T01:05+01:00",
+      "time_pl": "01:05",
+      "title_pl": "Kontrakty terminowe na akcje w USA bez wyraźnego kierunku po spadkowym zamknięciu Wall Street; inwestorzy czekają na protokół Fed",
+      "summary_pl": "Oczekiwanie na zapiski z posiedzenia Rezerwy Federalnej ogranicza zmienność przed sesją.",
+      "category": "MAKRO",
+      "impact": 3,
+      "direction": "SPADKOWY",
+      "ai": "gemini",
+      "sentiment_pl": "NIEKORZYSTNA"
     },
     {
       "id": "8b10862547c22686",
@@ -160,38 +174,6 @@
       "sentiment_pl": "NIEKORZYSTNA"
     },
     {
-      "id": "a17937c201cbb228",
-      "source": "Google News Nasdaq / BusinessToday Malaysia",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUkEtQWUtV1phTU9Lcy1UZEYwdXMtSHJ6NGFESmNDT2FRNE5NVkNqbU1kRTNKRU5YbTdNMzM4VmR5VzZ4Q3pnWEVBRWZBQVpqRERhTVhacmxwenE5ODNzNWZLbF9jWnZtUXp1MWtnbzVfeURVeEdUMHFabnV1dk5YazdkdGV6OFZLLVJjamZnUkVzRmpiaHRydE9jMUFUQQ?oc=5",
-      "title_original": "Nasdaq Leads Wall Street Losses As Tech Shares Slide",
-      "published_at": "2026-12-30T01:15+01:00",
-      "time_pl": "01:15",
-      "title_pl": "Nasdaq prowadzi do strat na Wall Street w miarę spadku cen akcji spółek technologicznych",
-      "summary_pl": "Wiadomość rynkowa (Google News Nasdaq / BusinessToday Malaysia) dotycząca spółek lub nastrojów na giełdzie USA.",
-      "category": "RYNEK",
-      "impact": 3,
-      "direction": "SPADKOWY",
-      "ai": "fallback",
-      "translated_by": "mt",
-      "sentiment_pl": "NIEKORZYSTNA"
-    },
-    {
-      "id": "7c1b294e949da4d8",
-      "source": "Investing.com Stocks",
-      "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-muted-after-wall-st-ends-lower-fed-mins-awaited-5106941",
-      "title_original": "U.S. stock futures muted after Wall St ends lower; Fed mins awaited",
-      "published_at": "2026-12-30T01:05+01:00",
-      "time_pl": "01:05",
-      "title_pl": "Kontrakty terminowe na amerykańskie akcje przyćmione po spadkach na Wall St; Minusy Fed oczekiwane",
-      "summary_pl": "Informacja makroekonomiczna (Investing.com Stocks), która może wpłynąć na nastroje na Nasdaq 100.",
-      "category": "MAKRO",
-      "impact": 3,
-      "direction": "SPADKOWY",
-      "ai": "fallback",
-      "translated_by": "mt",
-      "sentiment_pl": "NIEKORZYSTNA"
-    },
-    {
       "id": "03cd988b619346a1",
       "source": "Google News Nasdaq / The Standard (HK)",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWFVoaGR4VTRBa1JWb3FyT0ZScVJEZmtVZF83dUg5SGkzSWVCNnNYQVhGSF80bFFNQ3Y1Nm1yVHZTQjhOZzQxdkN4NGN1WGt6UTQzaWFYVnZhN0ZkRzJXemJrVTQ5Y1VJYmxCTlY2eE1DT1Q1Q19sNWU0VWgzWjhoWTNnMGNwU0gtRFRWUWk3dzNRN3ZnTlJoOW4xTWJuNzM5dGlFZVVtaF9kTjZkMEZZSDl4dG4yUHNjMnc?oc=5",
@@ -205,6 +187,22 @@
       "direction": "SPADKOWY",
       "ai": "gemini",
       "sentiment_pl": "NIEKORZYSTNA"
+    },
+    {
+      "id": "4da795d290eebdf4",
+      "source": "Yahoo Finance NVDA",
+      "url": "https://www.thestreet.com/investing/stocks/ionic-digital-ai-stock-with-nvidia-ties-pares-11-plunge?.tsrc=rss",
+      "title_original": "$2.6 billion AI stock with Nvidia ties rebounds from 11% plunge",
+      "published_at": "2026-12-30T00:07+01:00",
+      "time_pl": "00:07",
+      "title_pl": "Akcje AI o wartości 2,6 miliarda dolarów powiązane z Nvidią odbiły po spadku o 11%.",
+      "summary_pl": "Istotna wiadomość rynkowa (Yahoo Finance NVDA) – warto obserwować reakcję US100.",
+      "category": "RYNEK",
+      "impact": 3,
+      "direction": "NEUTRALNY",
+      "ai": "fallback",
+      "translated_by": "mt",
+      "sentiment_pl": "NEUTRALNA"
     },
     {
       "id": "788c27a28f53d87f",
@@ -255,6 +253,21 @@
       "sentiment_pl": "NIEKORZYSTNA"
     },
     {
+      "id": "5f7bee0a0b6a2211",
+      "source": "Yahoo Finance MSFT",
+      "url": "https://stocktwits.com/news-articles/markets/equity/google-amd-reportedly-gain-ground-on-nvidia-as-huang-faces-washington-fallout/cNdDcoKRafJ?.tsrc=rss",
+      "title_original": "Google, AMD Reportedly Gain Ground On Nvidia As Huang Faces Washington Fallout",
+      "published_at": "2026-12-29T20:38+01:00",
+      "time_pl": "29.12 20:38",
+      "title_pl": "Google i AMD zyskują kosztem Nvidii, podczas gdy Huang mierzy się z problemami w Waszyngtonie",
+      "summary_pl": "Przerzucanie budżetów AI do konkurencji zmienia układ sił wewnątrz indeksu Nasdaq 100.",
+      "category": "RYNEK",
+      "impact": 3,
+      "direction": "NEUTRALNY",
+      "ai": "gemini",
+      "sentiment_pl": "NEUTRALNA"
+    },
+    {
       "id": "49c515e7fb5570aa",
       "source": "Google News Big Tech / Yahoo Finance",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPM2VCNDBGWDV0akt3M1RIMlJxa25NdmRxSVoyNXJFNldZeUdxem1uODhwQjk5MTZ4Y3A3bVo4YUhFOEc5RlBVSG1wLW9RRlV6dXd2dUF4U0N6bGtUeG5FN3JWeV9lSkRMSnR5RHBNd3JkSW8yaWw5aHFQUFdfQ3NXNFUxMm80QW1UQ2V3d2s2ZDJjQktUYnNhYWRLSGVmUQ?oc=5",
@@ -286,19 +299,18 @@
       "sentiment_pl": "NIEKORZYSTNA"
     },
     {
-      "id": "5f7bee0a0b6a2211",
-      "source": "Yahoo Finance MSFT",
-      "url": "https://stocktwits.com/news-articles/markets/equity/google-amd-reportedly-gain-ground-on-nvidia-as-huang-faces-washington-fallout/cNdDcoKRafJ?.tsrc=rss",
-      "title_original": "Google, AMD Reportedly Gain Ground On Nvidia As Huang Faces Washington Fallout",
-      "published_at": "2026-12-29T20:38+01:00",
-      "time_pl": "29.12 20:38",
-      "title_pl": "Google i AMD podobno zyskują na popularności na Nvidii, gdy Huang staje w obliczu Fallouta w Waszyngtonie",
-      "summary_pl": "Wiadomość rynkowa (Yahoo Finance MSFT) dotycząca spółek lub nastrojów na giełdzie USA.",
-      "category": "RYNEK",
+      "id": "7d81cad1b3156203",
+      "source": "Google News Big Tech / 24/7 Wall St.",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOcmFUNkpNd1dGY1RqeEVrc3dROVdrS2FFOHYxaGlQOFhUOWJkcU5pdmtWSU9nLXdGcl9jdHFSbXN0VlJRNUg2a1MwMC1NbGhvRUhaUkFWbXplYzRhaWRDclNBYU94ZEl5dmlwekIwWU14YjdVNURnUzJiWmRIcVlyWkJ1OVBzQzFKN3NkWjhtQzBYRlJUTXZQZ0lyVmtuOHRpMGJjS282RFYwS2diY1VvdGVxTkhiY1ZseVo1Vmo1bFFGbVU?oc=5",
+      "title_original": "Trump Let the Chip Export Bill Move Forward—Why I’m Still Buying Nvidia Around $140",
+      "published_at": "2026-12-29T18:36+01:00",
+      "time_pl": "29.12 18:36",
+      "title_pl": "Trump pozwolił wejść w życie ustawie o eksporcie chipów – dlaczego wciąż kupuję Nvidię po ok. 140 USD",
+      "summary_pl": "Przepisy handlowe dotyczące półprzewodników wpływają na nastroje wokół kluczowego giganta AI.",
+      "category": "MAKRO",
       "impact": 3,
       "direction": "NEUTRALNY",
-      "ai": "fallback",
-      "translated_by": "mt",
+      "ai": "gemini",
       "sentiment_pl": "NEUTRALNA"
     },
     {
@@ -333,35 +345,18 @@
       "sentiment_pl": "NIEKORZYSTNA"
     },
     {
-      "id": "7d81cad1b3156203",
-      "source": "Google News Big Tech / 24/7 Wall St.",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOcmFUNkpNd1dGY1RqeEVrc3dROVdrS2FFOHYxaGlQOFhUOWJkcU5pdmtWSU9nLXdGcl9jdHFSbXN0VlJRNUg2a1MwMC1NbGhvRUhaUkFWbXplYzRhaWRDclNBYU94ZEl5dmlwekIwWU14YjdVNURnUzJiWmRIcVlyWkJ1OVBzQzFKN3NkWjhtQzBYRlJUTXZQZ0lyVmtuOHRpMGJjS282RFYwS2diY1VvdGVxTkhiY1ZseVo1Vmo1bFFGbVU?oc=5",
-      "title_original": "Trump Let the Chip Export Bill Move Forward—Why I’m Still Buying Nvidia Around $140",
-      "published_at": "2026-12-29T18:36+01:00",
-      "time_pl": "29.12 18:36",
-      "title_pl": "Trump pozwolił, aby ustawa o eksporcie chipów posunęła się do przodu — dlaczego nadal kupuję Nvidię za około 140 dolarów",
-      "summary_pl": "Wiadomość rynkowa (Google News Big Tech / 24/7 Wall St.) dotycząca spółek lub nastrojów na giełdzie USA.",
-      "category": "MAKRO",
-      "impact": 3,
-      "direction": "NEUTRALNY",
-      "ai": "fallback",
-      "translated_by": "mt",
-      "sentiment_pl": "NEUTRALNA"
-    },
-    {
       "id": "3bfd6e1c580eb409",
       "source": "Yahoo Finance AAPL",
       "url": "https://247wallst.com/investing/2026/12/29/apple-wants-cxmt-chips-and-the-pentagon-just-took-it-off-the-china-military-list/?.tsrc=rss",
       "title_original": "Apple Wants CXMT Chips, and The Pentagon Just Took It Off the China Military List",
       "published_at": "2026-12-29T18:13+01:00",
       "time_pl": "29.12 18:13",
-      "title_pl": "Apple chce chipów CXMT, a Pentagon właśnie usunął je z amerykańskiej listy chińskich firm powiązanych z wojskiem",
-      "summary_pl": "Wiadomość rynkowa (Yahoo Finance AAPL) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "title_pl": "Apple chce chipy CXMT, a Pentagon usunął spółkę z amerykańskiej listy chińskich firm powiązanych z wojskiem",
+      "summary_pl": "Zmiana restrykcji wobec producenta pamięci otwiera nowe możliwości zakupowe dla Apple.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "NEUTRALNY",
-      "ai": "fallback",
-      "translated_by": "mt",
+      "ai": "gemini",
       "sentiment_pl": "NEUTRALNA"
     }
   ],
@@ -388,8 +383,8 @@
     "refresh_reason": "zmiana tendencji"
   },
   "meta": {
-    "ai": "fallback",
-    "ai_note": "bez zmian (analiza AI odświeżana najwyżej co ok. 15 min) | ponowienie Gemini najwcześniej po 10 min",
+    "ai": "gemini",
+    "ai_note": "gemini-3.5-flash-lite",
     "news_count": 20,
     "feeds": [
       "FinancialJuice: 100",
@@ -408,15 +403,15 @@
       "Google News Nasdaq: 100",
       "Google News Fed: 100",
       "Google News Big Tech: 100",
-      "Google News Geopolitics: BLAD HTTPError",
+      "Google News Geopolitics: 77",
       "Federal Reserve: 20"
     ],
     "push_sent": [],
     "generator": "us100-market-radar backend",
     "ai_state": {
-      "last_attempt_at": "2026-12-30T04:01:40+00:00",
-      "last_ok": false,
-      "last_success_at": "2026-12-30T03:46:02+00:00"
+      "last_attempt_at": "2026-12-30T04:16:10+00:00",
+      "last_ok": true,
+      "last_success_at": "2026-12-30T04:16:10+00:00"
     }
   }
 }
