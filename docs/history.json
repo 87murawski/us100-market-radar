@@ -1,12 +1,27 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-30T14:41:05+01:00",
-  "updated_label": "Historia zaktualizowana: 30.12.2026 14:41 (czas PL)",
+  "updated_at": "2026-12-30T14:51:06+01:00",
+  "updated_label": "Historia zaktualizowana: 30.12.2026 14:51 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2026-12-30T13:01:39+00:00",
   "last_headline_attempt_at": "2026-12-30T13:01:39+00:00",
   "last_history_translation_at": null,
   "items": [
+    {
+      "id": "06c6d3cdbf3b5ea2",
+      "title_pl": "Trump: Właśnie rozmawiałem z prezydentem Władimirem Putinem na temat wojny między Rosją a Ukrainą. Mam silne przeczucie, że Putin chciałby zakończyć wojnę – Truth Social",
+      "title_original": "Trump: I just spoke to President Vladimir Putin concerning the war between Russia and Ukraine. I get a strong feeling Putin would like to end the war - Truth Social",
+      "summary_pl": "Istotna wiadomość rynkowa (FinancialJuice) – warto obserwować reakcję US100.",
+      "category": "WAŻNE",
+      "impact": 4,
+      "direction": "NEUTRALNY",
+      "sentiment_pl": "NEUTRALNA",
+      "published_at": "2026-12-30T14:50+01:00",
+      "datetime_pl": "30.12.2026 14:50",
+      "source": "FinancialJuice",
+      "url": "https://www.financialjuice.com/News/9911728/Trump-I-just-spoke-to-President-Vladimir-Putin-concerning-the-war-between-Russia-and-Ukraine-I-get-a-strong-feeling-Putin-would-like-to-end-the-war---Truth-Social.aspx?xy=rss",
+      "ai": "fallback"
+    },
     {
       "id": "420dbe75a85bcf96",
       "title_pl": "Rosyjski atak tymczasowo wstrzymuje przepływ gazu przez Ukrainę – Operator",
@@ -2439,8 +2454,23 @@
       "date_pl": "środa, 30.12.2026",
       "headline_pl": "Akcje Lam Research spadają po decyzji ws. chipów z Chin; Akcje Micron tracą 4,5% w obliczu przeceny spółek pamięci",
       "headline_source": "fallback",
-      "items_sig": "1f4c709b6960",
+      "items_sig": "26e73e2f5d19",
       "items": [
+        {
+          "id": "06c6d3cdbf3b5ea2",
+          "title_pl": "Trump: Właśnie rozmawiałem z prezydentem Władimirem Putinem na temat wojny między Rosją a Ukrainą. Mam silne przeczucie, że Putin chciałby zakończyć wojnę – Truth Social",
+          "title_original": "Trump: I just spoke to President Vladimir Putin concerning the war between Russia and Ukraine. I get a strong feeling Putin would like to end the war - Truth Social",
+          "summary_pl": "Istotna wiadomość rynkowa (FinancialJuice) – warto obserwować reakcję US100.",
+          "category": "WAŻNE",
+          "impact": 4,
+          "direction": "NEUTRALNY",
+          "sentiment_pl": "NEUTRALNA",
+          "published_at": "2026-12-30T14:50+01:00",
+          "datetime_pl": "30.12.2026 14:50",
+          "source": "FinancialJuice",
+          "url": "https://www.financialjuice.com/News/9911728/Trump-I-just-spoke-to-President-Vladimir-Putin-concerning-the-war-between-Russia-and-Ukraine-I-get-a-strong-feeling-Putin-would-like-to-end-the-war---Truth-Social.aspx?xy=rss",
+          "ai": "fallback"
+        },
         {
           "id": "420dbe75a85bcf96",
           "title_pl": "Rosyjski atak tymczasowo wstrzymuje przepływ gazu przez Ukrainę – Operator",
