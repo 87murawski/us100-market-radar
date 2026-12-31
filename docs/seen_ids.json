@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-31T17:25:50+00:00",
+  "updated_at": "2026-12-31T17:31:21+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -1832,14 +1832,6 @@
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbzRvRDE0LXZ0RnZFVkRMMDIyd2x5R21IejhRN0RqS2RHek9nam01dnlITV8zekVVU0hNazhGcGFqVUVjTHAtNEpWOVNPaU1CSjBzUGpMMnYxMUJ6TDlWOVRPVDNpSVBmNEoxaWIzT0lieGRaQTFnMHdXWW5vcjJwdDc5clpuSWF1UWk2bTd1SUhveVdvNzlJcEp3YlpzRDAxeHhFdGI2QVA?oc=5",
       "published_at": "2026-12-29T18:43+01:00",
       "impact": 1
-    },
-    {
-      "id": "6904a5f11cb7e804",
-      "title_original": "Stocks Churn, Bonds Fall in Run-Up to Fed Minutes: Markets Wrap",
-      "title_pl": "Akcje wahają się, a obligacje spadają przed publikacją protokołu Fed",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxObW5ScWRHSXlYcDlyVkFCTzRERkNQYzlDeHJqa1o2U2dlTENfTWVoc1FINkxDVF81a0cyUktPTWZnTWdOM1pWVS1oUWo3dVd2VE1qaGlFdjRJSE0xdmh2ZzlrQ29VU3dHSXZEWTA5UnF4ZWxfcVBORDRHUjZIX196QzEwcVBUQ0cteUhuQmxheU53ODVH?oc=5",
-      "published_at": "2026-12-29T18:27+01:00",
-      "impact": 2
     },
     {
       "id": "27ab1ab84ce0a951",

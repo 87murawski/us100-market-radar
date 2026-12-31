@@ -1,21 +1,21 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-31T18:25:50+01:00",
-  "updated_time_pl": "18:25",
-  "updated_label": "Aktualizacja: 18:25 (czas PL)",
+  "updated_at": "2026-12-31T18:31:21+01:00",
+  "updated_time_pl": "18:31",
+  "updated_label": "Aktualizacja: 18:31 (czas PL)",
   "market": {
     "symbol": "^NDX",
     "label": "US100 (^NDX · na żywo · nie XTB)",
-    "price": 27132.1,
-    "price_pl": "27 132,1",
+    "price": 27111.29,
+    "price_pl": "27 111,3",
     "prev_close": 27555.18,
-    "change_pct": -1.535,
-    "change_pl": "-1,53% · vs zamknięcie ^NDX",
+    "change_pct": -1.611,
+    "change_pl": "-1,61% · vs zamknięcie ^NDX",
     "market_open": true,
     "data_stale": false,
     "status": "NA ŻYWO",
-    "last_trade_pl": "31.12.2026 18:25",
-    "last_trade_ts": 1798737950,
+    "last_trade_pl": "31.12.2026 18:31",
+    "last_trade_ts": 1798738280,
     "day_high": 27536.717,
     "day_low": 27090.834,
     "data_ok": true,
@@ -26,6 +26,11 @@
     "price_provider": "Yahoo Finance",
     "day_range_source": "^NDX",
     "day_range_provider": "Yahoo Finance",
+    "futures_feed": {
+      "problem": "cena NQ=F z Yahoo ma 26 min",
+      "attempts": [],
+      "resolved_by": "^NDX na żywo"
+    },
     "reference_check": {
       "status": "ok",
       "symbol": "^NDX",
@@ -71,29 +76,29 @@
   },
   "trend": {
     "status": "SPADKOWY",
-    "basis": "Trend na żywo: ^NDX 18:25",
-    "detail": "EMA20 < EMA50 · RSI 31",
-    "ema5": 27140.54,
-    "ema20": 27284.89,
-    "ema50": 27472.99,
-    "rsi14": 30.7,
-    "atr14": 63.21,
-    "ema_gap_atr": -2.976,
-    "ema20_slope_1h": -76.63,
-    "close_15m": 27132.1,
+    "basis": "Trend na żywo: ^NDX 18:31",
+    "detail": "EMA20 < EMA50 · RSI 29",
+    "ema5": 27123.68,
+    "ema20": 27265.29,
+    "ema50": 27457.43,
+    "rsi14": 28.7,
+    "atr14": 59.42,
+    "ema_gap_atr": -3.234,
+    "ema20_slope_1h": -74.9,
+    "close_15m": 27111.29,
     "strength": 0,
     "confirmed": true,
     "edge_strong": true,
     "interval": "15m",
     "source": "^NDX",
-    "source_time_pl": "18:25",
-    "source_change_pct": -1.535,
+    "source_time_pl": "18:31",
+    "source_change_pct": -1.611,
     "move_now": {
       "status": "KONSOLIDACJA",
       "label": "teraz",
       "basis": "1m · ostatnie 25 min · QQQ",
-      "bar_ts": 1798737950,
-      "range_high": 660.27,
+      "bar_ts": 1798738279,
+      "range_high": 660.0,
       "range_low": 658.47,
       "source": "QQQ"
     }
@@ -488,14 +493,14 @@
     }
   ],
   "analysis": {
-    "text_pl": "(18:25) ^NDX na żywo: 27 132,1 (-1,53% dziś), nie XTB; ostatnio +28 pkt w 30 min, -26 pkt w 60 min; zakres dnia 27 090,8 (18:19) do 27 536,7 (15:30) według ^NDX. Najbliższe poziomy w skali ^NDX: wsparcie 27 090,8 (dołek dnia z 18:19), opór 27 158,4 (lokalny szczyt 15m z 18:00). Tendencja 15m jest spadkowa, przewagę mają sprzedający (RSI 31). Ostatnia ważna wiadomość (17:00): „Wall Street notuje najsłabszy rok od 2022 z powodu obaw o AI i stopy”; dalej liczy się utrzymanie 27 090,8 lub wybicie 27 158,4.",
+    "text_pl": "(18:31) ^NDX na żywo: 27 111,3 (-1,61% dziś), nie XTB; ostatnio -18 pkt w 30 min, -33 pkt w 60 min; zakres dnia 27 090,8 (18:19) do 27 536,7 (15:30) według ^NDX. Najbliższe poziomy w skali ^NDX: wsparcie 27 090,8 (lokalny dołek 15m z 18:15 / dołek dnia z 18:19), opór 27 158,4 (lokalny szczyt 15m z 18:00). Tendencja 15m jest spadkowa, przewagę mają sprzedający (RSI 29). Ostatnia ważna wiadomość (17:00): „Wall Street notuje najsłabszy rok od 2022 z powodu obaw o AI i stopy”; dalej liczy się utrzymanie 27 090,8 lub wybicie 27 158,4.",
     "source": "fallback",
-    "generated_at_pl": "18:25",
-    "generated_at": "2026-12-31T17:25:59+00:00",
+    "generated_at_pl": "18:31",
+    "generated_at": "2026-12-31T17:31:26+00:00",
     "concrete": true,
     "analysis_version": 8,
     "facts_sig": {
-      "price": 27132.1,
+      "price": 27111.29,
       "trend": "SPADKOWY",
       "move_now": "KONSOLIDACJA",
       "price_symbol": "^NDX",
@@ -508,19 +513,19 @@
     },
     "refresh_reason": "dane publikowanej aktualizacji",
     "verified_levels": [
-      27132.1,
+      27111.29,
       27555.18,
       27536.72,
       27090.83,
-      27284.9,
-      27473.0,
+      27265.3,
+      27457.4,
       27158.4,
-      27284.9,
+      27265.3,
       27090.8
     ],
     "snapshot": {
-      "updated_at": "2026-12-31T18:25:50+01:00",
-      "quote_pl": "^NDX na żywo: 27 132,1 (-1,53% dziś), nie XTB",
+      "updated_at": "2026-12-31T18:31:21+01:00",
+      "quote_pl": "^NDX na żywo: 27 111,3 (-1,61% dziś), nie XTB",
       "trend_strong": true
     }
   },
@@ -922,18 +927,26 @@
     }
   },
   "health": {
-    "status": "ok",
-    "checked_at": "2026-12-31T18:25:59+01:00",
-    "message_pl": "Automatyczna kontrola danych: wszystko w porządku.",
-    "issues": [],
+    "status": "warning",
+    "checked_at": "2026-12-31T18:31:25+01:00",
+    "message_pl": "Radar działa z ograniczeniami: Problem z podstawowym kanałem kontraktów: cena NQ=F z Yahoo ma 26 min. Radar automatycznie używa zapasowych danych: ^NDX na żywo.",
+    "issues": [
+      {
+        "code": "futures_feed",
+        "severity": "critical",
+        "message": "Problem z podstawowym kanałem kontraktów: cena NQ=F z Yahoo ma 26 min. Radar automatycznie używa zapasowych danych: ^NDX na żywo.",
+        "auto_fallback": true,
+        "fallback_source": "^NDX na żywo"
+      }
+    ],
     "auto_fixes": [
-      "poprawiono zapis zmiany dziennej"
+      "automatyczne źródło zapasowe: ^NDX na żywo"
     ],
     "price_checks": [
       {
         "source": "QQQ",
         "type": "zmiana dzienna",
-        "difference_pp": 0.037,
+        "difference_pp": 0.028,
         "ok": true
       }
     ],
@@ -968,7 +981,7 @@
       "cnbc_mismatch": false
     },
     "alerts": {},
-    "prepublish_at": "2026-12-31T18:25:59+01:00"
+    "prepublish_at": "2026-12-31T18:31:26+01:00"
   },
   "suppressed_phone_news": [
     "White House: tariff terms, applicable percentage thresholds to Haiti under section 213a of CBERA effective through Dec. 31, 2028",
