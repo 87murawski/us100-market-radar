@@ -188,6 +188,21 @@ def require(radar: dict, u=None) -> None:
         raise InconsistentSnapshot("Zablokowano publikację niespójnych danych: " + "; ".join(problems))
 
 
+
+def polish_analysis_text(text):
+    """Usuwa podpisany spadek po czasowniku i powtórzony opis źródła ceny."""
+    import health_check as hc
+    import re
+    if not isinstance(text, str) or not text:
+        return text
+    text = hc.normalize_text(text)
+    parts = re.split(r"(?<=\.)\s+", text, maxsplit=1)
+    if len(parts) == 2:
+        rest = re.sub(r"\s*\((?:NQ=F|\^NDX|QQQ)[^)]*nie XTB\)", "", parts[1])
+        text = parts[0] + " " + rest
+    return text
+
+
 def finalize(u, radar: dict, now: datetime, *, facts=None, inputs=None, calendar=None) -> dict:
     import news_events
 
@@ -406,6 +421,8 @@ def finalize(u, radar: dict, now: datetime, *, facts=None, inputs=None, calendar
         if warning and warning not in analysis["text_pl"]:
             analysis["text_pl"] += " " + warning
             analysis["health_warning_pl"] = warning
+        if isinstance(analysis.get("text_pl"), str):
+            analysis["text_pl"] = polish_analysis_text(analysis["text_pl"])
         radar["analysis"] = analysis
 
         problems = check(radar, u)

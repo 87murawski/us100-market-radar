@@ -243,12 +243,27 @@ def fix_tariff_grammar(text):
         lambda m: m.group(1) + ("import" if m.group(2).lower() == "imporcie" else "eksport"), text)
 
 
+def fix_known_polish(original, polish):
+    """Poprawia znane błędy tłumaczenia, także gdy tytuł przyszedł z Gemini."""
+    if not isinstance(polish, str):
+        return polish
+    text = polish
+    orig = str(original or "")
+    if re.search(r"\btrump\b", orig, re.I) and re.search(r"\bimpos\w*\b", orig, re.I):
+        text = re.sub(r"^USA nakłada\b", "Trump nakłada", text)
+    if re.search(r"\bcoalition\b", orig, re.I):
+        text = re.sub(r"\bKoalica\b", "Koalicja", text)
+        text = re.sub(r"\bkoalica\b", "koalicja", text)
+    return text
+
+
 def correct_wording(n):
     if not isinstance(n, dict) or special(n):
         return n
     for key in ("title_pl", "summary_pl"):
         if isinstance(n.get(key), str):
             n[key] = fix_tariff_grammar(n[key])
+            n[key] = fix_known_polish(title(n), n[key])
     t = title(n)
     if t.startswith("Gold and silver extend losses as hawkish Fed minutes sink Wall Street, crude oil tumbles"):
         n["title_pl"] = "Złoto i srebro dalej tracą, a jastrzębi protokół Fed obniża notowania na Wall Street; ropa spada"
@@ -578,4 +593,46 @@ def cleanup(items, window_h=24.0):
             if i != best:
                 remove.add(i)
                 _remember(result[i])
+    return [n for i, n in enumerate(result) if i not in remove]
+
+
+def anthropic_debut_story(t):
+    """Dwie redakcje opisują ten sam pierwszy dzień Anthropic w Nasdaq-100."""
+    t = str(t or "").replace("’", "'")
+    if not re.search(r"\banthropic\b", t, re.I):
+        return False
+    if not re.search(r"nasdaq-?100", t, re.I):
+        return False
+    has_jump = bool(re.search(r"\b13\s*%", t))
+    has_drop = bool(re.search(r"\b4[.,]2\s*%", t))
+    return has_jump and has_drop
+
+
+_cleanup_before_anthropic = cleanup
+
+
+def cleanup(items, window_h=24.0):
+    result = _cleanup_before_anthropic(items, window_h=window_h)
+    idx = []
+    for i, n in enumerate(result):
+        if not isinstance(n, dict) or special(n):
+            continue
+        if anthropic_debut_story(title(n)) or anthropic_debut_story(n.get("title_pl") or ""):
+            idx.append(i)
+    if len(idx) < 2:
+        return result
+
+    def priority(i):
+        n = result[i]
+        pl = str(n.get("title_pl") or "").lower()
+        clearer = int("wzros" in pl and "następnie" in pl)
+        tm = _time(n)
+        return (clearer, -(tm.timestamp() if tm else 0))
+
+    best = max(idx, key=priority)
+    remove = set()
+    for i in idx:
+        if i != best:
+            remove.add(i)
+            _remember(result[i])
     return [n for i, n in enumerate(result) if i not in remove]

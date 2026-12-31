@@ -63,7 +63,7 @@ def normalize_text(text: str) -> str:
     def fix(s):
         # "spadła o -42 pkt (-0,15%)" -> "spadła o 42 pkt (0,15%)"
         pat = re.compile(
-            r"\b(spad\w*|obniż\w*|straci\w*|zjecha\w*|zmniejsz\w*)\s+o\s+[-−](\d+(?:[.,]\d+)?)\s*"
+            r"\b(spad\w*|obniż\w*|straci\w*|zjecha\w*|zesz\w*|zmniejsz\w*)\s+o\s+[-−](\d+(?:[.,]\d+)?)\s*"
             r"(pkt|punkt\w*|%)(?:\s*\(\s*[-−](\d+(?:[.,]\d+)?)\s*%\s*\))?", re.I)
 
         def rep(m):
