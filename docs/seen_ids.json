@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-31T07:41:03+00:00",
+  "updated_at": "2026-12-31T07:43:24+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -464,7 +464,8 @@
     "4ea6516433e2c6d3": "2026-12-31T06:56:07+00:00",
     "3052b80cffc54201": "2026-12-31T07:16:04+00:00",
     "f9da540d5399863a": "2026-12-31T07:25:55+00:00",
-    "a65fd6475b338eb5": "2026-12-31T07:31:26+00:00"
+    "a65fd6475b338eb5": "2026-12-31T07:31:26+00:00",
+    "82071ae5ad9dd285": "2026-12-31T07:43:24+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -907,7 +908,8 @@
     "Trump’s surprise copper tariffs send mining stocks soaring": "Niespodziewane cła Trumpa na miedź powodują gwałtowny wzrost cen akcji spółek górniczych",
     "Wall Street falls for third day as Fed minutes signal hawkish stance": "Wall Street spada trzeci dzień po protokołach Fed sygnalizujących jastrzębie stanowisko",
     "Anthropic Fell 4.2% on Its First Day in the Nasdaq-100 After a 13% Jump": "Anthropic spadł o 4,2% pierwszego dnia notowania w indeksie Nasdaq-100 po wzroście o 13%",
-    "Cash, Bribes And Restricted Nvidia Chips: Super Micro Lawsuit Lifts Lid On Alleged $2.5 Billion China Smuggling Scheme": "Gotówka, łapówki i objęte ograniczeniami chipy Nvidia: pozew przeciwko Super Micro ujawnia rzekomy proceder przemytu do Chin o wartości 2,5 mld USD"
+    "Cash, Bribes And Restricted Nvidia Chips: Super Micro Lawsuit Lifts Lid On Alleged $2.5 Billion China Smuggling Scheme": "Gotówka, łapówki i objęte ograniczeniami chipy Nvidia: pozew przeciwko Super Micro ujawnia rzekomy proceder przemytu do Chin o wartości 2,5 mld USD",
+    "Iran Army: 7 tankers caught fire after hitting naval mines in the Strait of Hormuz since 23:30 on Wednesday - State media": "Armia irańska: Od środy od godz. 23:30 siedem tankowców stanęło w płomieniach po uderzeniu w miny morskie w Cieśninie Ormuz – media państwowe"
   },
   "notified_events": [
     {
@@ -2390,6 +2392,14 @@
       "title_pl": "Gotówka, łapówki i objęte ograniczeniami chipy Nvidia: pozew przeciwko Super Micro ujawnia rzekomy proceder przemytu do Chin o wartości 2,5 mld USD",
       "url": "https://finance.yahoo.com/markets/stocks/articles/cash-bribes-restricted-nvidia-chips-061321451.html?.tsrc=rss",
       "published_at": "2026-12-31T07:13+01:00",
+      "impact": 3
+    },
+    {
+      "id": "82071ae5ad9dd285",
+      "title_original": "Iran Army: 7 tankers caught fire after hitting naval mines in the Strait of Hormuz since 23:30 on Wednesday - State media",
+      "title_pl": "Armia irańska: Od środy od godz. 23:30 siedem tankowców stanęło w płomieniach po uderzeniu w miny morskie w Cieśninie Ormuz – media państwowe",
+      "url": "https://www.financialjuice.com/News/9912599/Iran-Army-7-tankers-caught-fire-after-hitting-naval-mines-in-the-Strait-of-Hormuz-since-2330-on-Wednesday---State-media.aspx?xy=rss",
+      "published_at": "2026-12-31T07:20+01:00",
       "impact": 3
     }
   ],

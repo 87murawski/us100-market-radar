@@ -1,38 +1,38 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-31T08:41:03+01:00",
-  "updated_time_pl": "08:41",
-  "updated_label": "Aktualizacja: 08:41 (czas PL)",
+  "updated_at": "2026-12-31T08:43:24+01:00",
+  "updated_time_pl": "08:43",
+  "updated_label": "Aktualizacja: 08:43 (czas PL)",
   "market": {
     "symbol": "NQ=F",
-    "label": "US100 (NQ=F · CNBC · notowanie z 08:39, sprzed 2 min · nie XTB)",
-    "price": 27706.0,
-    "price_pl": "27 706,0",
+    "label": "US100 (NQ=F · CNBC · notowanie z 08:42, sprzed 1 min · nie XTB)",
+    "price": 27701.0,
+    "price_pl": "27 701,0",
     "prev_close": 27795.5,
-    "change_pct": -0.322,
-    "change_pl": "-0,32% · vs NQ=F na zamknięciu sesji USA",
+    "change_pct": -0.34,
+    "change_pl": "-0,34% · vs NQ=F na zamknięciu sesji USA",
     "market_open": true,
     "data_stale": false,
     "status": "OTWARTY",
-    "last_trade_pl": "31.12.2026 08:39",
-    "last_trade_ts": 1798702740,
+    "last_trade_pl": "31.12.2026 08:42",
+    "last_trade_ts": 1798702920,
     "day_high": 27884.0,
     "day_low": 27697.0,
     "data_ok": true,
-    "note": "Cena kontraktu futures NQ=F z CNBC: notowanie z 08:39, sprzed 2 min; może różnić się od XTB. Tendencja i strzałka 'teraz' są liczone z NQ=F. Zmiana vs NQ=F na zamknięciu sesji USA: 27 795,50.",
+    "note": "Cena kontraktu futures NQ=F z CNBC: notowanie z 08:42, sprzed 1 min; może różnić się od XTB. Tendencja i strzałka 'teraz' są liczone z NQ=F. Zmiana vs NQ=F na zamknięciu sesji USA: 27 795,50.",
     "live_qqq": null,
     "change_reference": "vs NQ=F na zamknięciu sesji USA",
-    "delay_minutes": 2,
+    "delay_minutes": 1,
     "price_provider": "CNBC",
     "day_range_source": "NQ=F",
     "day_range_provider": "CNBC",
     "change_basis": {
       "symbol": "NQ=F",
-      "price": 27706.0,
+      "price": 27701.0,
       "reference": 27795.5
     },
     "futures_feed": {
-      "problem": "cena NQ=F z Yahoo ma 36 min",
+      "problem": "cena NQ=F z Yahoo ma 38 min",
       "attempts": [
         "Yahoo 5m/2d: błąd ValueError",
         "Yahoo 15m/1d query2: błąd ValueError",
@@ -44,16 +44,16 @@
   },
   "trend": {
     "status": "SPADKOWY",
-    "basis": "Trend: NQ=F (notowanie z 08:39, sprzed 2 min) · 15m",
-    "detail": "EMA20 < EMA50 · RSI 30",
-    "ema5": 27721.67,
-    "ema20": 27765.1,
-    "ema50": 27809.53,
-    "rsi14": 29.8,
-    "atr14": 31.32,
-    "ema_gap_atr": -1.419,
-    "ema20_slope_1h": -24.62,
-    "close_15m": 27706.0,
+    "basis": "Trend: NQ=F (notowanie z 08:42, sprzed 1 min) · 15m",
+    "detail": "EMA20 < EMA50 · RSI 29",
+    "ema5": 27720.0,
+    "ema20": 27764.62,
+    "ema50": 27809.33,
+    "rsi14": 28.6,
+    "atr14": 31.6,
+    "ema_gap_atr": -1.415,
+    "ema20_slope_1h": -25.09,
+    "close_15m": 27701.0,
     "strength": 0,
     "confirmed": true,
     "edge_strong": true,
@@ -63,7 +63,7 @@
       "status": "KONSOLIDACJA",
       "label": "teraz",
       "basis": "1m · ostatnie 25 min · NQ=F",
-      "bar_ts": 1798702740,
+      "bar_ts": 1798702920,
       "range_high": 27728.25,
       "range_low": 27697.0,
       "source": "NQ=F"
@@ -78,10 +78,10 @@
       "published_at": "2026-12-31T08:03+01:00",
       "time_pl": "08:03",
       "title_pl": "Anthropic spadł o 4,2% pierwszego dnia notowania w indeksie Nasdaq-100 po wzroście o 13%",
-      "summary_pl": "Wiadomość rynkowa (Google News Nasdaq / PrimeXBT) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "summary_pl": "Podsumowanie wcześniejszych, przeciwnych ruchów jednej spółki; nie wskazuje obecnego kierunku US100.",
       "category": "RYNEK",
       "impact": 1,
-      "direction": "WZROSTOWY",
+      "direction": "NEUTRALNY",
       "ai": "fallback",
       "translated_by": "mt",
       "pierwsza_publikacja": "2026-12-31T07:25+00:00",
@@ -89,7 +89,7 @@
       "wplyw": 1,
       "wplyw_pl": "minimalny",
       "wplyw_powod": "megaspółka / AI (spóźniona, agregator)",
-      "sentiment_pl": "KORZYSTNA",
+      "sentiment_pl": "NEUTRALNA",
       "server_verified": true
     },
     {
@@ -113,6 +113,28 @@
       "wplyw": 1,
       "wplyw_pl": "minimalny",
       "wplyw_powod": "megaspółka / AI (spóźniona, agregator)",
+      "server_verified": true
+    },
+    {
+      "id": "82071ae5ad9dd285",
+      "source": "FinancialJuice",
+      "url": "https://www.financialjuice.com/News/9912599/Iran-Army-7-tankers-caught-fire-after-hitting-naval-mines-in-the-Strait-of-Hormuz-since-2330-on-Wednesday---State-media.aspx?xy=rss",
+      "title_original": "Iran Army: 7 tankers caught fire after hitting naval mines in the Strait of Hormuz since 23:30 on Wednesday - State media",
+      "published_at": "2026-12-31T07:20+01:00",
+      "time_pl": "07:20",
+      "title_pl": "Armia irańska: Od środy od godz. 23:30 siedem tankowców stanęło w płomieniach po uderzeniu w miny morskie w Cieśninie Ormuz – media państwowe",
+      "summary_pl": "Według doniesień doszło do incydentu zagrażającego żegludze w rejonie Cieśniny Ormuz. Ryzyko zakłóceń dostaw i droższej ropy jest niekorzystne dla US100.",
+      "category": "RYNEK",
+      "impact": 3,
+      "direction": "SPADKOWY",
+      "ai": "fallback",
+      "pierwsza_publikacja": "2026-12-31T07:43+00:00",
+      "wplyw_spozniona": true,
+      "wplyw": 3,
+      "wplyw_pl": "średni",
+      "wplyw_powod": "zagrożenie dla szlaku dostaw energii (spóźniona)",
+      "sentiment_pl": "NIEKORZYSTNA",
+      "translated_by": "mt",
       "server_verified": true
     },
     {
@@ -285,64 +307,43 @@
       "wplyw_powod": "protokół Fed",
       "sentiment_pl": "NEUTRALNA",
       "server_verified": true
-    },
-    {
-      "id": "864be976fc43d956",
-      "source": "FinancialJuice",
-      "url": "https://www.financialjuice.com/News/9911990/Hackers-unsuccessfully-tried-to-compromise-Anthropic-at-the-same-time-as-Googles-breach---Source-GOOGL-ANT.aspx?xy=rss",
-      "title_original": "Hackers unsuccessfully tried to compromise Anthropic at the same time as Google's breach - Source $GOOGL $ANT",
-      "published_at": "2026-12-30T19:32+01:00",
-      "time_pl": "30.12 19:32",
-      "title_pl": "Hakerzy bezskutecznie próbowali skompromitować Anthropic w tym samym czasie co wyciek Google",
-      "summary_pl": "Incydenty bezpieczeństwa w sektorze AI zwiększają obawy regulacyjne i szkodzą nastrojom wokół spółek technologicznych.",
-      "category": "WAŻNE",
-      "impact": 4,
-      "direction": "NEUTRALNY",
-      "ai": "gemini",
-      "pierwsza_publikacja": "2026-12-30T18:33+00:00",
-      "wplyw_spozniona": false,
-      "wplyw": 4,
-      "wplyw_pl": "wysoki",
-      "wplyw_powod": "nagły nagłówek o AI",
-      "sentiment_pl": "NEUTRALNA",
-      "server_verified": true
     }
   ],
   "analysis": {
-    "text_pl": "(08:41) NQ=F: 27 706,0 (-0,32% dziś), CNBC, notowanie z 08:39, sprzed 2 min, nie XTB; ostatnio -32 pkt w 30 min, -39 pkt w 60 min; zakres dnia 27 697,0 (08:15) do 27 884,0 (03:45) według NQ=F. Najbliższe poziomy w skali NQ=F: wsparcie 27 697,0 (dołek dnia z 08:15), opór 27 764,5 (lokalny dołek 15m z 00:15 / EMA20). Tendencja 15m jest spadkowa, przewagę mają sprzedający (RSI 30). Ostatnia ważna wiadomość (07:13): „Gotówka, łapówki i objęte ograniczeniami chipy Nvidia: pozew przeciwko Super Micro ujawnia rzekomy proceder przemytu do Chin o wartości 2,5 mld USD”; dalej uwaga na Wnioski o zasiłek dla bezrobotnych o 14:30.",
-    "source": "fallback",
-    "generated_at_pl": "08:41",
-    "generated_at": "2026-12-31T07:41:08+00:00",
+    "text_pl": "(08:43) NQ=F: 27 701,0 (-0,34% dziś), CNBC, notowanie z 08:42, sprzed 1 min, nie XTB. W ostatnich 60 minutach od 07:42 cena zeszła o -33 pkt (-0,12%), a w 30 minutach od 08:12 spadła o 18 pkt do 27 701,0 (NQ=F, CNBC, notowanie z 08:42, sprzed 1 min, nie XTB). Dołek dnia to 27 697,0 o 08:15, a szczyt 27 884,0 o 03:45 według NQ=F. Najbliższe wsparcie w skali NQ=F wynosi 27 631,0, opór to 27 764,5, a tendencja 15m jest spadkowa z potwierdzoną przewagą sprzedających. Wiadomość z 07:20 podała, że armia irańska poinformowała o siedmiu tankowcach w płomieniach w Cieśninie Ormuz; o 14:30 uwaga na Wnioski o zasiłek dla bezrobotnych.",
+    "source": "gemini",
+    "generated_at_pl": "08:43",
+    "generated_at": "2026-12-31T07:43:24+00:00",
     "concrete": true,
     "analysis_version": 8,
     "facts_sig": {
-      "price": 27706.0,
+      "price": 27701.0,
       "trend": "SPADKOWY",
       "move_now": "KONSOLIDACJA",
       "price_symbol": "NQ=F",
       "headline_ids": [],
       "selected_news": [
-        "a65fd6475b338eb5",
+        "82071ae5ad9dd285",
         ""
       ],
       "price_provider": "CNBC"
     },
-    "refresh_reason": "dane publikowanej aktualizacji",
+    "refresh_reason": "zmiana wybranej wiadomości",
     "verified_levels": [
-      27706.0,
+      27701.0,
       27795.5,
       27884.0,
       27697.0,
-      27765.1,
-      27809.5,
+      27764.6,
+      27809.3,
       27764.5,
       27795.5,
-      27697.0,
       27631.0
     ],
+    "gemini_quote_pl": "NQ=F: 27 701,0 (-0,34% dziś), CNBC, notowanie z 08:42, sprzed 1 min, nie XTB",
     "snapshot": {
-      "updated_at": "2026-12-31T08:41:03+01:00",
-      "quote_pl": "NQ=F: 27 706,0 (-0,32% dziś), CNBC, notowanie z 08:39, sprzed 2 min, nie XTB",
+      "updated_at": "2026-12-31T08:43:24+01:00",
+      "quote_pl": "NQ=F: 27 701,0 (-0,34% dziś), CNBC, notowanie z 08:42, sprzed 1 min, nie XTB",
       "trend_strong": true
     }
   },
@@ -367,7 +368,7 @@
       "Google News Nasdaq: 100",
       "Google News Fed: 100",
       "Google News Big Tech: 100",
-      "Google News Geopolitics: 67",
+      "Google News Geopolitics: 68",
       "Federal Reserve: 20"
     ],
     "push_sent": [],
@@ -376,7 +377,7 @@
       "last_attempt_at": "2026-12-31T07:35:49+00:00",
       "last_ok": true,
       "last_success_at": "2026-12-31T07:35:49+00:00",
-      "analysis_ai_attempt_at": "2026-12-31T07:05:52+00:00",
+      "analysis_ai_attempt_at": "2026-12-31T07:43:24+00:00",
       "limited_models": {},
       "rate_limited": false,
       "submitted_news": [
@@ -573,7 +574,7 @@
       ],
       "analysis_ai_failed": false
     },
-    "push_blocked": 1,
+    "push_blocked": 0,
     "push_retry": {},
     "suppressed_phone_news_state": {
       "White House: tariff terms, applicable percentage thresholds to Haiti under section 213a of CBERA effective through Dec. 31, 2028": "2026-12-31T03:43:38+00:00",
@@ -614,26 +615,27 @@
   },
   "health": {
     "status": "warning",
-    "checked_at": "2026-12-31T08:41:08+01:00",
-    "message_pl": "Radar działa z ograniczeniami: Problem z podstawowym kanałem kontraktów: cena NQ=F z Yahoo ma 36 min. Radar automatycznie używa zapasowych danych: CNBC @ND.1 1D.",
+    "checked_at": "2026-12-31T08:43:33+01:00",
+    "message_pl": "Radar działa z ograniczeniami: Problem z podstawowym kanałem kontraktów: cena NQ=F z Yahoo ma 38 min. Radar automatycznie używa zapasowych danych: CNBC @ND.1 1D.",
     "issues": [
       {
         "code": "futures_feed",
         "severity": "critical",
-        "message": "Problem z podstawowym kanałem kontraktów: cena NQ=F z Yahoo ma 36 min. Radar automatycznie używa zapasowych danych: CNBC @ND.1 1D.",
+        "message": "Problem z podstawowym kanałem kontraktów: cena NQ=F z Yahoo ma 38 min. Radar automatycznie używa zapasowych danych: CNBC @ND.1 1D.",
         "auto_fallback": true,
         "fallback_source": "CNBC @ND.1 1D"
       }
     ],
     "auto_fixes": [
       "automatyczne źródło zapasowe: CNBC @ND.1 1D",
-      "uzgodniono kierunek lub opis wiadomości"
+      "uzgodniono kierunek lub opis wiadomości",
+      "poprawiono język analizy"
     ],
     "price_checks": [
       {
         "source": "^NDX",
         "type": "cena kontraktu względem indeksu",
-        "difference_pct": 0.547,
+        "difference_pct": 0.529,
         "ok": true
       }
     ],
@@ -668,7 +670,7 @@
       "cnbc_mismatch": false
     },
     "alerts": {},
-    "prepublish_at": "2026-12-31T08:41:08+01:00"
+    "prepublish_at": "2026-12-31T08:43:34+01:00"
   },
   "suppressed_phone_news": [
     "White House: tariff terms, applicable percentage thresholds to Haiti under section 213a of CBERA effective through Dec. 31, 2028",
