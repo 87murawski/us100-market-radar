@@ -1,25 +1,25 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-31T02:36:10+01:00",
-  "updated_time_pl": "02:36",
-  "updated_label": "Aktualizacja: 02:36 (czas PL)",
+  "updated_at": "2026-12-31T02:41:02+01:00",
+  "updated_time_pl": "02:41",
+  "updated_label": "Aktualizacja: 02:42 (czas PL)",
   "market": {
     "symbol": "NQ=F",
-    "label": "US100 (NQ=F · CNBC · notowanie z 02:34, sprzed 2 min · nie XTB)",
-    "price": 27787.75,
-    "price_pl": "27 787,8",
+    "label": "US100 (NQ=F · CNBC · notowanie z 02:39, sprzed 2 min · nie XTB)",
+    "price": 27793.0,
+    "price_pl": "27 793,0",
     "prev_close": 27795.5,
-    "change_pct": -0.028,
-    "change_pl": "-0,03% · vs NQ=F na zamknięciu sesji USA",
+    "change_pct": -0.009,
+    "change_pl": "-0,01% · vs NQ=F na zamknięciu sesji USA",
     "market_open": true,
     "data_stale": false,
     "status": "OTWARTY",
-    "last_trade_pl": "31.12.2026 02:34",
-    "last_trade_ts": 1798680840,
+    "last_trade_pl": "31.12.2026 02:39",
+    "last_trade_ts": 1798681140,
     "day_high": 27843.75,
     "day_low": 27764.5,
     "data_ok": true,
-    "note": "Cena kontraktu futures NQ=F z CNBC: notowanie z 02:34, sprzed 2 min; może różnić się od XTB. Tendencja i strzałka 'teraz' są liczone z NQ=F. Zmiana vs NQ=F na zamknięciu sesji USA: 27 795,50.",
+    "note": "Cena kontraktu futures NQ=F z CNBC: notowanie z 02:39, sprzed 2 min; może różnić się od XTB. Tendencja i strzałka 'teraz' są liczone z NQ=F. Zmiana vs NQ=F na zamknięciu sesji USA: 27 795,50.",
     "live_qqq": null,
     "change_reference": "vs NQ=F na zamknięciu sesji USA",
     "delay_minutes": 2,
@@ -28,11 +28,11 @@
     "day_range_provider": "CNBC",
     "change_basis": {
       "symbol": "NQ=F",
-      "price": 27787.75,
+      "price": 27793.0,
       "reference": 27795.5
     },
     "futures_feed": {
-      "problem": "cena NQ=F z Yahoo ma 31 min",
+      "problem": "cena NQ=F z Yahoo ma 36 min",
       "attempts": [
         "Yahoo 5m/2d: błąd ValueError",
         "Yahoo 15m/1d query2: błąd ValueError",
@@ -44,16 +44,16 @@
   },
   "trend": {
     "status": "BRAK PRZEWAGI",
-    "basis": "Trend: NQ=F (notowanie z 02:34, sprzed 2 min) · 15m",
-    "detail": "EMA20 < EMA50 · RSI 45",
-    "ema5": 27788.74,
-    "ema20": 27794.61,
-    "ema50": 27861.39,
-    "rsi14": 44.8,
+    "basis": "Trend: NQ=F (notowanie z 02:39, sprzed 2 min) · 15m",
+    "detail": "EMA20 < EMA50 · RSI 46",
+    "ema5": 27790.49,
+    "ema20": 27795.11,
+    "ema50": 27861.6,
+    "rsi14": 46.1,
     "atr14": 42.39,
-    "ema_gap_atr": -1.575,
-    "ema20_slope_1h": -3.44,
-    "close_15m": 27787.75,
+    "ema_gap_atr": -1.568,
+    "ema20_slope_1h": -2.94,
+    "close_15m": 27793.0,
     "strength": 50,
     "confirmed": false,
     "edge_strong": false,
@@ -63,9 +63,9 @@
       "status": "KONSOLIDACJA",
       "label": "teraz",
       "basis": "1m · ostatnie 25 min · NQ=F",
-      "bar_ts": 1798680840,
+      "bar_ts": 1798681140,
       "range_high": 27815.0,
-      "range_low": 27772.5,
+      "range_low": 27777.75,
       "source": "NQ=F"
     }
   },
@@ -535,8 +535,8 @@
     ]
   },
   "meta": {
-    "ai": "gemini",
-    "ai_note": "bez nowych zapytań do Gemini (oszczędzanie limitu)",
+    "ai": "fallback",
+    "ai_note": "gemini-flash-latest: HTTP 429 {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do",
     "news_count": 20,
     "feeds": [
       "FinancialJuice: 100",
@@ -561,12 +561,14 @@
     "push_sent": [],
     "generator": "us100-market-radar backend",
     "ai_state": {
-      "last_attempt_at": "2026-12-31T00:41:17+00:00",
-      "last_ok": true,
+      "last_attempt_at": "2026-12-31T01:41:02+00:00",
+      "last_ok": false,
       "last_success_at": "2026-12-31T00:41:17+00:00",
       "analysis_ai_attempt_at": "2026-12-31T00:41:17+00:00",
-      "limited_models": {},
-      "rate_limited": false,
+      "limited_models": {
+        "gemini-flash-latest": "2026-12-31T01:42:53+00:00"
+      },
+      "rate_limited": true,
       "submitted_news": [
         "99f8a5bf896d29c7:393aac62",
         "d38f68ef40b93947:80d7d606",
@@ -745,15 +747,20 @@
   },
   "health": {
     "status": "warning",
-    "checked_at": "2026-12-31T02:36:14+01:00",
-    "message_pl": "Radar działa z ograniczeniami: Problem z podstawowym kanałem kontraktów: cena NQ=F z Yahoo ma 31 min. Radar automatycznie używa zapasowych danych: CNBC @ND.1 1D.",
+    "checked_at": "2026-12-31T02:42:54+01:00",
+    "message_pl": "Radar działa z ograniczeniami: Problem z podstawowym kanałem kontraktów: cena NQ=F z Yahoo ma 36 min. Radar automatycznie używa zapasowych danych: CNBC @ND.1 1D. Analiza AI jest chwilowo niedostępna; radar używa analizy wyliczanej automatycznie.",
     "issues": [
       {
         "code": "futures_feed",
         "severity": "critical",
-        "message": "Problem z podstawowym kanałem kontraktów: cena NQ=F z Yahoo ma 31 min. Radar automatycznie używa zapasowych danych: CNBC @ND.1 1D.",
+        "message": "Problem z podstawowym kanałem kontraktów: cena NQ=F z Yahoo ma 36 min. Radar automatycznie używa zapasowych danych: CNBC @ND.1 1D.",
         "auto_fallback": true,
         "fallback_source": "CNBC @ND.1 1D"
+      },
+      {
+        "code": "ai",
+        "severity": "warning",
+        "message": "Analiza AI jest chwilowo niedostępna; radar używa analizy wyliczanej automatycznie."
       }
     ],
     "auto_fixes": [
@@ -763,20 +770,27 @@
       {
         "source": "^NDX",
         "type": "cena kontraktu względem indeksu",
-        "difference_pct": 0.844,
+        "difference_pct": 0.863,
+        "ok": true
+      },
+      {
+        "source": "CNBC",
+        "type": "ta sama cena",
+        "price": 27790.75,
+        "difference_pct": 0.008,
         "ok": true
       }
     ],
     "periodic": {
-      "checked_at": "2026-12-31T00:46:16+00:00",
+      "checked_at": "2026-12-31T01:42:54+00:00",
       "cnbc": {
         "source": "CNBC",
         "symbol": "NQ=F",
-        "price": 27800.25,
-        "time": "2026-12-30T19:36:02-05:00",
+        "price": 27790.75,
+        "time": "2026-12-30T20:32:33-05:00",
         "previous_close": 27819.25
       },
-      "pages_updated_at": "2026-12-31T01:41:17+01:00",
+      "pages_updated_at": "2026-12-31T02:36:10+01:00",
       "official_calendar": {
         "checked_at": "2026-12-30T19:53:54+00:00",
         "events": [
