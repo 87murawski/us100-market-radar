@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-31T16:31:36+00:00",
+  "updated_at": "2026-12-31T16:35:54+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -518,7 +518,8 @@
     "sudden_spadkowy_20261231_16_1": "2026-12-31T15:41:11+00:00",
     "16384e4f25a14bab": "2026-12-31T16:01:32+00:00",
     "274a29c4b9821a25": "2026-12-31T16:01:32+00:00",
-    "67e045a184b13a88": "2026-12-31T16:31:36+00:00"
+    "67e045a184b13a88": "2026-12-31T16:31:36+00:00",
+    "6f278ff04bcf9829": "2026-12-31T16:35:54+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -1007,7 +1008,8 @@
     "Trump Jolts Metal Markets With 15% Tariff on Refined Copper": "Trump wstrząsa rynkami metali, wprowadzając 15% taryfę na miedź rafinowaną",
     "Your 'Safe' NRG Stock Now Falls With Nvidia": "Twoje „bezpieczne” zapasy NRG są teraz dostępne w ofercie Nvidii",
     "Stock Market Today: Dow Jones, S&P 500, Nasdaq 100 Futures Fall After Fed Minutes Hint at Further Rate Hi": "Dzisiejsza giełda: Dow Jones, S&P 500, Nasdaq 100 spadają po minutach Fed wskazujących na dalsze stopy procentowe",
-    "Montaka Exited Taiwan Semiconductor Manufacturing Company Limited (TSM) Following Strong Gain": "Montaka odszedł z firmy Taiwan Semiconductor Manufacturing Company Limited (TSM) w następstwie znacznych zysków"
+    "Montaka Exited Taiwan Semiconductor Manufacturing Company Limited (TSM) Following Strong Gain": "Montaka odszedł z firmy Taiwan Semiconductor Manufacturing Company Limited (TSM) w następstwie znacznych zysków",
+    "Canada Faces Export Challenges as Trade War Reshapes Markets": "Kanada stoi przed wyzwaniami eksportowymi w miarę jak wojna handlowa zmienia rynki"
   },
   "notified_events": [
     {
@@ -2763,6 +2765,14 @@
       "url": "https://finance.yahoo.com/markets/stocks/articles/montaka-exited-taiwan-semiconductor-manufacturing-162231937.html?.tsrc=rss",
       "published_at": "2026-12-31T17:22+01:00",
       "impact": 3
+    },
+    {
+      "id": "6f278ff04bcf9829",
+      "title_original": "Canada Faces Export Challenges as Trade War Reshapes Markets",
+      "title_pl": "Kanada stoi przed wyzwaniami eksportowymi, w miarę jak wojna handlowa zmienia rynki",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9VLTBpUS1xTVlVSVg2aWd3WHdRaTRCN19FN1UxMGZOVUlySzJuSnNBTEliQW9EOE9kbjdoR2dHZno2SFpCRTQ1aDNDUUxzd3pULUFQZXpWWjFZN0QtQjhET3hzQnBKb0RHUlF4VVpCUQ?oc=5",
+      "published_at": "2026-12-31T17:30+01:00",
+      "impact": 1
     }
   ],
   "push_retry": {}
