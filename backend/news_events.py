@@ -1,0 +1,390 @@
+"""31.12.2026: jedna wiadomość na wydarzenie celne i ocena względem US100, nie lokalnych spółek."""
+from __future__ import annotations
+
+import re
+from datetime import datetime
+
+LABELS = {1: "minimalny", 2: "niski", 3: "średni", 4: "wysoki", 5: "bardzo wysoki"}
+SENTIMENT = {"WZROSTOWY": "KORZYSTNA", "SPADKOWY": "NIEKORZYSTNA", "NEUTRALNY": "NEUTRALNA"}
+
+def rx(p):
+    return re.compile(p, re.I)
+
+TARIFF = rx(r"\btariffs?\b|\bimport (duty|duties|lev(?:y|ies))\b|\bc[łl]a\b|\bcłami\b|\bceł\b|\bclami\b")
+BROAD = rx(
+    r"^(?:(?:snapshot|breaking|update|live)\s*[:\-]?\s*)?(?:(?:us|u\.s\.|american|stock|equity|nasdaq|s&p(?: 500)?|dow)\s+)?"
+    r"(?:stock futures|futures|nasdaq(?:[- ]100)?|s&p(?: 500)?|dow(?: jones)?|wall street|stocks|equities|markets|"
+    r"tech stocks|semiconductor stocks|chip stocks)\b.{0,45}\b"
+    r"(?:fall\w*|fell|drop\w*|slid\w*|slip\w*|sink\w*|sank|plung\w*|tumbl\w*|declin\w*|lower|"
+    r"ris\w*|rose|gain\w*|jump\w*|rall\w*|rebound\w*|higher|surg\w*|soar\w*)"
+)
+BROAD_CONTEXT = rx(
+    r"\b(nasdaq|s&p 500|wall street|us stocks|u\.s\. stocks|us stock futures|nvidia|apple|microsoft|"
+    r"amazon|alphabet|openai|anthropic|semiconductors?)\b"
+)
+
+NOISE = rx(
+    r"\bcbera\b|^etf movement alert\b|"
+    r"\b(?:vance|rubio|trump|democrats|republicans)\b.{0,70}\b(?:2028|2032)\s*$|\b(?:vance|rubio|trump|democrats|republicans)\b.{0,70}\b(?:2028|2032)\b\s+(?:tightrope|election|campaign|presidential|race|run|bid|primar\w*)"
+    r"|\b(?:2028|2032)\b.{0,40}\b(?:tightrope|presidential campaign|presidential bid)\b|"
+    r"^(?:monday|tuesday|wednesday|thursday|friday|saturday|sunday)['’]s charts\b"
+)
+ADVICE_SOURCE = rx(r"\b(motley fool|zacks|simply wall st\w*)\b")
+
+FOOD = rx(
+    r"\b(?:sea cucumbers?|geoducks?|shellfish|shrimps?|prawns?|pork|fish|lobsters?|crabs?|seafood|"
+    r"beef|bananas?|wine|dairy|cheese|canola|peas|cherries|tea|rice|wheat|barley)\b"
+)
+FOREIGN_PAIR = [
+    rx(r"\b(china|chinese|beijing)\b"), 
+]
+US = rx(r"\bus\b|\bu\.s\.|\busa\b|\bunited states\b|\btrump\b|\bwhite house\b|\bamerica\w*\b|\bwaszyngton\b|\busa\b")
+
+PRODUCTS = {
+    "copper": rx(r"\bcopper\b|\bred metal\b|\bmied(?:ź|zi|ziu|zią|ziowe|ziowych|ziowy|ziowa|ziowych)\w*\b"),
+    "aluminium": rx(r"\balumini?um\b|\baluminium\b"),
+    "steel": rx(r"\bsteel\b"),
+    "lumber": rx(r"\blumber\b|\btimber\b"),
+    "autos": rx(r"\bauto(?:mobile)?s?\b|\bautomotive\b|\bcars?\b"),
+    "semiconductors": rx(r"\bsemiconductors?\b|\bchips?\b"),
+    "pharma": rx(r"\bpharmaceutical\w*\b|\bpharma\b|\bdrugs\b|\bmedicines?\b"),
+    "aircraft": rx(r"\bairplanes?\b|\baircraft\b|\baeroplanes?\b"),
+    "rare-earths": rx(r"\brare[ -]earths?\b"),
+    "solar": rx(r"\bsolar\b"),
+    "furniture": rx(r"\bfurniture\b"),
+}
+NARROW = {"copper", "aluminium", "steel", "lumber", "aircraft", "solar", "furniture"}
+
+COUNTRIES = {
+    "china": rx(r"\bchina\b|\bchinese\b|\bbeijing\b"),
+    "canada": rx(r"\bcanad\w*"),
+    "mexico": rx(r"\bmexic\w*"),
+    "europe": rx(r"\beu\b|\beurope\w*"),
+    "india": rx(r"\bindia\b|\bindian\b"),
+    "japan": rx(r"\bjapan\w*"),
+    "brazil": rx(r"\bbrazil\w*"),
+    "switzerland": rx(r"\bswitzerland\b|\bswiss\b"),
+    "vietnam": rx(r"\bvietnam\w*"),
+    "korea": rx(r"\bkorea\w*"),
+}
+US_ACTOR = rx(r"^\s*(?:breaking:\s*)?(?:the )?(?:us|u\.s\.|united states|trump|white house|bessent|lutnick)|"
+              r"\b(?:us|u\.s\.|american|trump(?:'s)?)\s+(?:(?:new|copper|steel|aluminum|aluminium|\d+(?:\.\d+)?%)\s+)*(?:tariffs?|duties)|"
+              r"\btrump\s+(?:slaps|sets|imposes|announces|orders|raises|signs|pauses|suspends)")
+
+REQUEST = rx(
+    r"\b(?:urge\w*|ask\w*|call\w* on|calls? for|plead\w*|seek\w*|lobby\w*|petition\w*)\b.{0,80}"
+    r"\b(?:tariffs?|duties)\b|"
+    r"\b(?:tariffs?|duties)\b.{0,40}\b(?:should not|must not)\b"
+)
+RELIEF = rx(
+    r"\b(?:will not|won't|does not|doesn't|did not|not to|no longer)\s+(?:apply|impose|levy)\w*\b.{0,80}\btariffs?\b|"
+    r"\b(?:suspend\w*|waiv\w*|remov\w*|lift\w*|scrap\w*|cancel\w*|delay\w*|paus\w*|reduc\w*|cut\w*|lower\w*|roll\w* back)\b"
+    r".{0,55}\b(?:tariffs?|duties|levies)\b|"
+    r"\btariffs?\s+(?:(?:are|is|will be|to be)\s+)?(?:suspended|waived|removed|lifted|scrapped|cancelled|canceled|delayed|paused|reduced)\b|"
+    r"\btariff\s+(?:pause|truce|relief|exemptions?|waiver)\b"
+)
+RELIEF_NEG = rx(
+    r"\b(?:no|won't|will not|refuse\w* to|rejects?|not)\s+(?:\w+\s+){0,2}"
+    r"(?:suspend\w*|waiv\w*|remov\w*|lift\w*|delay\w*|paus\w*|reduc\w*|tariff relief)\b"
+)
+IMPOSE = rx(
+    r"\b(?:impos\w*|slap\w*|announc\w*|sets?|setting|order\w*|lev(?:y|ies|ied)|rais\w*|hik\w*|introduc\w*|"
+    r"doubl\w*|increas\w*|hits?|signs?|signed|tariff decision|tariffs? on|tariffs? send|"
+    r"\d+(?:\.\d+)?%\s+(?:\w+\s+)?tariffs?)\b"
+)
+END_RELIEF = rx(r"\b(?:end\w*|lift\w*|revok\w*|terminat\w*)\b.{0,35}\b(?:tariff\s+)?(?:pause|truce|suspension|exemptions?|waivers?)\b")
+SPECULATIVE = rx(r"\b(?:could|may|might|consider\w*|weigh\w*|threaten\w*|mull\w*|plans? to)\b")
+
+def title(n):
+    return str(n.get("title_original") or n.get("title") or n.get("title_pl") or "").replace("’", "'")
+
+def special(n):
+    return bool(n.get("synthetic") or str(n.get("id") or "").startswith("cal_rem_"))
+
+def is_noise(n):
+    if not isinstance(n, dict) or special(n):
+        return False
+    t = title(n)
+    if NOISE.search(t):
+        # Zachowaj opis szerokiego rynku, jeśli zawiera wyraźny ruch.
+        if BROAD.search(t):
+            return False
+        return True
+    source = str(n.get("source") or "")
+    if ADVICE_SOURCE.search(source):
+        # Nie ukrywaj rzeczywistego nagłego zdarzenia tylko z powodu serwisu.
+        actual = re.search(
+            r"\b(?:fed|fomc|federal reserve)\b.{0,50}\b(?:cuts|raises|hikes|holds)\b|"
+            r"\b(?:beats|misses|cuts guidance|raises guidance)\b|"
+            r"\b(?:announces|imposes|launches|acquires|acquisition|bankrupt\w*)\b", t, re.I)
+        if not actual:
+            return True
+    if TARIFF.search(t):
+        # Drobne produkty spożywcze w handlu między innymi państwami.
+        china_canada_food = (
+            re.search(r"\b(china|chinese|beijing)\b", t, re.I)
+            and re.search(r"\bcanad\w*", t, re.I)
+            and (FOOD.search(t) or re.search(r"\b(?:select|certain|some)\b.{0,30}\b(?:canadian|imports|goods)\b", t, re.I))
+        )
+        if china_canada_food and not US.search(t) and not BROAD_CONTEXT.search(t):
+            return True
+        # Biały Dom: techniczne warunki taryf dla małego kraju.
+        if re.search(r"\bhaiti\w*\b", t, re.I) and not BROAD_CONTEXT.search(t):
+            return True
+    return False
+
+def tariff_kind(t):
+    if not TARIFF.search(t):
+        return ""
+    if REQUEST.search(t):
+        return "request"
+    if END_RELIEF.search(t):
+        return "impose"
+    if RELIEF_NEG.search(t):
+        return "impose"
+    if RELIEF.search(t):
+        return "relief"
+    if re.search(r"\bretaliat\w*", t, re.I):
+        return "retaliate"
+    if IMPOSE.search(t) or re.search(r"\btariffs?\b", t, re.I):
+        return "impose"
+    return ""
+
+def products(t):
+    return [k for k, p in PRODUCTS.items() if p.search(t)]
+
+def event_key(t):
+    t = (t or "").replace("’", "'")
+    if not TARIFF.search(t):
+        return ""
+    # Zachowaj osobny opis reakcji szerokiego rynku USA.
+    if BROAD.search(t):
+        return ""
+    ps = products(t)
+    kind = tariff_kind(t)
+    if not kind:
+        return ""
+    countries = [k for k, p in COUNTRIES.items() if p.search(t)]
+    stage = "proposal" if SPECULATIVE.search(t) else "actual"
+    if len(ps) > 1:
+        # Wieloproduktowe decyzje łącz tylko z identycznym zestawem.
+        ps = sorted(ps)
+    # Odwrócona polityka (Chiny nakładają cła na USA) to osobne wydarzenie.
+    actor = ""
+    m = re.match(r"\s*(?:breaking:\s*)?(china|chinese|canada|canadian|mexico|eu|european union|india|brazil|japan)\b", t, re.I)
+    if m and re.search(r"\b(?:impos\w*|slaps?|retaliat\w*|suspend\w*|waiv\w*|adjusts?|announc\w*)\b", t, re.I):
+        first = m.group(1).lower()
+        # "Chinese copper stocks surge as U.S. tariff..." opisuje amerykańską decyzję.
+        if not re.search(r"\b(?:stocks?|shares|companies|miners)\b", t, re.I) or not US.search(t):
+            if re.search(r"\bchina(?:'s)?\b.{0,35}\b(?:imposes|slaps|retaliat\w*)\b", t, re.I) or not US.search(t):
+                actor = {"chinese": "china", "canadian": "canada", "european union": "eu"}.get(first, first)
+
+    if ps:
+        # W jednej decyzji o konkretnym surowcu różne redakcje wymieniają różnych odbiorców.
+        target = ""
+        if ps in (["china"],) or len(countries) == 1 and not actor:
+            # Kraj jest istotny tylko wtedy, gdy cło dotyczy konkretnego kraju.
+            if re.search(r"\btariffs?\s+(?:\w+\s+){0,5}(?:on|from)\s+(?:\w+\s+){0,4}"
+                         r"(?:china|chinese|canada|canadian|mexico|mexican|brazil\w*|india\w*|europe\w*|eu)\b|"
+                         r"\b(?:brazilian|canadian|mexican|indian)\s+(?:airplanes?|steel|alumini?um|copper|cars?)\b", t, re.I):
+                target = ",".join(countries)
+        return f"tariff|{actor}|{','.join(sorted(ps))}|{target}|{kind}|{stage}"
+
+    if not countries:
+        return ""
+    if BROAD.search(t):
+        return ""
+    return f"tariff|{actor}|general|{','.join(sorted(countries))}|{kind}|{stage}"
+
+def _time(n):
+    for k in ("_published", "published_at"):
+        v = n.get(k)
+        if isinstance(v, datetime):
+            return v if v.tzinfo else None
+        if isinstance(v, str) and v:
+            try:
+                d = datetime.fromisoformat(v.replace("Z", "+00:00"))
+                if d.tzinfo:
+                    return d
+            except ValueError:
+                pass
+    return None
+
+def correct(n):
+    if not isinstance(n, dict) or special(n):
+        return n
+    t = title(n)
+    if t == "US airlines urge Trump not to impose 10% tariffs on imports of Brazilian airplanes":
+        n["title_pl"] = "Amerykańskie linie lotnicze apelują do Trumpa, by nie nakładał 10% ceł na import brazylijskich samolotów"
+    if n.get("macro_actual"):
+        return n
+    ps = products(t)
+    kind = tariff_kind(t)
+    if kind:
+        broad = bool(BROAD.search(t))
+        desired = ""
+        summary = ""
+        if kind == "request":
+            desired = "NEUTRALNY"
+            summary = "Apel o zmianę ceł nie jest decyzją; kierunek dla US100 pozostaje niepewny."
+        elif kind == "relief":
+            desired = "WZROSTOWY"
+            summary = "Ograniczenie lub zawieszenie ceł zmniejsza presję na koszty i wspiera nastroje na rynku akcji."
+        elif kind in ("impose", "retaliate"):
+            explicit = re.search(
+                r"\b(?:impos\w*|slap\w*|slapped|sets?|announc\w*|tariff order|tariff decision)\b", t, re.I)
+            if explicit or (ps and re.search(r"\btariffs?\b", t, re.I)):
+                desired = "SPADKOWY"
+                if ps and set(ps).issubset({"copper", "aluminium", "steel", "lumber"}):
+                    summary = ("Nowe cła na surowce podnoszą koszty produkcji, co jest niekorzystne dla US100. "
+                               "Wzrost cen surowca lub lokalnych spółek nie oznacza korzyści dla indeksu.")
+                else:
+                    summary = "Nowe lub wyższe cła zwiększają koszty i niepewność, co jest niekorzystne dla US100."
+        if desired and not broad and not SPECULATIVE.search(t):
+            import news_consistency
+            old = str(n.get("summary_pl") or "")
+            sm = news_consistency.summary_direction(old)
+            changed = n.get("direction") != desired
+            n["direction"] = desired
+            n["sentiment_pl"] = SENTIMENT[desired]
+            if changed or (sm and sm != desired) or desired == "NEUTRALNY":
+                n["summary_pl"] = summary
+
+        cap = None
+        why = ""
+        if kind == "request":
+            cap, why = 2, "apel dotyczący ceł, bez decyzji"
+        elif ps and set(ps).issubset(NARROW):
+            cap, why = 3, "cła na pojedynczy surowiec lub sektor"
+        elif SPECULATIVE.search(t):
+            cap, why = 3, "możliwa decyzja celna"
+        if cap is not None:
+            current = int(n.get("wplyw") or n.get("impact") or 3)
+            if current > cap:
+                n["impact"] = n["wplyw"] = cap
+                n["wplyw_pl"] = LABELS[cap]
+                n["wplyw_powod"] = why
+                if cap < 4 and n.get("category") == "WAŻNE":
+                    n["category"] = "MAKRO"
+
+    # Ruch wąskiego sektora po negatywnej informacji o dużej spółce nie oznacza korzyści dla US100.
+    if not BROAD.search(t) and re.search(
+            r"\b(cybersecurity|cyber|defence|defense|oil|energy|insurance)\s+stocks?\s+"
+            r"(?:climb\w*|ris\w*|rose|rall\w*|surg\w*|jump\w*|gain\w*)\b", t, re.I):
+        if re.search(r"\b(theft|hack\w*|breach|attack\w*|war|risks?)\b", t, re.I):
+            bad = re.search(r"\b(google|alphabet|microsoft|nvidia|amazon|apple|meta|openai|anthropic)\b", t, re.I)
+            d = "SPADKOWY" if bad else "NEUTRALNY"
+            n["direction"] = d
+            n["sentiment_pl"] = SENTIMENT[d]
+            n["summary_pl"] = (
+                "Informacja o ryzyku w dużej spółce technologicznej jest niekorzystna dla US100, "
+                "mimo wzrostu wąskiego sektora."
+                if bad else
+                "Wzrost wąskiego sektora reagującego na ryzyko nie wskazuje korzyści dla całego US100."
+            )
+
+    # Mieszany lub historyczny opis ruchu pojedynczej spółki.
+    if (not BROAD.search(t)
+        and re.search(r"\b(?:jumped|rose|gained|surged|rallied)\b.{0,100}\bthen\b.{0,30}\b(?:fell|dropped|declined|lost)\b", t, re.I)):
+        n["direction"] = "NEUTRALNY"
+        n["sentiment_pl"] = "NEUTRALNA"
+        n["summary_pl"] = "Podsumowanie wcześniejszych, przeciwnych ruchów jednej spółki; nie wskazuje obecnego kierunku US100."
+    return n
+
+def _priority(n):
+    import news_filter
+    t = title(n)
+    direct = 0
+    # Preferuj depeszę o samej decyzji zamiast lokalnej reakcji spółek.
+    reaction = re.search(
+        r"\b(?:stocks?|shares|miners)\b.{0,35}\b(?:surg\w*|jump\w*|rall\w*|fall\w*|fell|drop\w*|ris\w*|climb\w*)|"
+        r"\b(?:hindustan copper|voltas|blue star|mcx)\b", t, re.I)
+    if not reaction:
+        direct += 4
+    try:
+        if not news_filter.is_aggregator(n):
+            direct += 2
+    except Exception:
+        pass
+    if re.search(r"\d+(?:\.\d+)?\s*%", t) and not reaction:
+        direct += 1
+    tm = _time(n)
+    return (direct, -(tm.timestamp() if tm else 0))
+
+SUPPRESSED = {}
+
+def _remember(n):
+    if not isinstance(n, dict):
+        return
+    t = title(n)
+    if t:
+        tm = _time(n)
+        SUPPRESSED[t] = tm.isoformat() if tm else ""
+
+def suppressed_for_phone(prev=None, current=None, now=None, limit=200):
+    """Przekaż telefonowi nagłówki odrzucone przez serwer, także z poprzedniego przebiegu."""
+    records = {}
+    now = now or datetime.now().astimezone()
+    previous = (prev or {}).get("meta", {}).get("suppressed_phone_news_state", {})
+    if isinstance(previous, dict):
+        records.update(previous)
+    records.update(SUPPRESSED)
+    visible = {title(n) for n in (current or []) if isinstance(n, dict)}
+    out = {}
+    for t, stamp in records.items():
+        if t in visible:
+            continue
+        try:
+            dt = datetime.fromisoformat(stamp)
+            if dt.tzinfo and (now - dt).total_seconds() > 24 * 3600:
+                continue
+        except (TypeError, ValueError):
+            pass
+        out[t] = stamp
+    out = dict(list(out.items())[-limit:])
+    return out
+
+def cleanup(items, window_h=24.0):
+    kept = []
+    for n in items or []:
+        if not isinstance(n, dict):
+            kept.append(n)
+            continue
+        if special(n):
+            kept.append(n)
+            continue
+        if is_noise(n):
+            _remember(n)
+            continue
+        kept.append(correct(n))
+
+    groups = []
+    for i, n in enumerate(kept):
+        if not isinstance(n, dict) or special(n) or n.get("macro_actual"):
+            continue
+        k = event_key(title(n))
+        if not k:
+            continue
+        tm = _time(n)
+        placed = False
+        for g in groups:
+            if g["key"] != k:
+                continue
+            gt = g["time"]
+            if tm is None or gt is None or abs((tm - gt).total_seconds()) <= window_h * 3600:
+                g["idx"].append(i)
+                placed = True
+                break
+        if not placed:
+            groups.append({"key": k, "time": tm, "idx": [i]})
+
+    remove = set()
+    for g in groups:
+        if len(g["idx"]) < 2:
+            continue
+        best = max(g["idx"], key=lambda i: _priority(kept[i]))
+        removed_group = [i for i in g["idx"] if i != best]
+        remove.update(removed_group)
+        for i in removed_group:
+            _remember(kept[i])
+    return [n for i, n in enumerate(kept) if i not in remove]

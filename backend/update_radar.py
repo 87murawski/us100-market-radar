@@ -3733,6 +3733,8 @@ def main() -> int:
     news_out = ensure_published_polish(news_out, list(translation_history.values()))
     apply_political_direction(news_out)
     fixed_strike = fix_news_strike_translations(news_out)
+    import news_events
+    news_out = news_events.cleanup(news_out)
     for n in news_out:
         orig = n.get("title_original") or ""
         for key in ("title_pl", "summary_pl"):
@@ -4024,6 +4026,9 @@ def main() -> int:
     impact_scale.carry_first_publication(news_out, list(prev_news.values()) + list(_prev_hist_items))
     apply_news_quality(news_out, now, quality_market, quality_evidence)
 
+    import news_events
+    news_out = news_events.cleanup(news_out)
+
     eligible = []
     skipped_same_event = 0
     blocked_pushes = 0
@@ -4198,7 +4203,7 @@ def main() -> int:
                     continue
                 n["title_pl"] = fresh[0]["title_pl"]
         _final_news.append(n)
-    news_out = sort_news_newest([n for n in _final_news if not title_needs_translation(n)])
+    news_out = news_events.cleanup(sort_news_newest([n for n in _final_news if not title_needs_translation(n)]))
     radar["meta"]["news_count"] = len(news_out)
     radar["news"] = [{k: v for k, v in n.items() if not k.startswith("_")} for n in news_out]
     if market.get("change_from"):
@@ -4241,6 +4246,24 @@ def main() -> int:
             "periodic": ((prev.get("health") or {}).get("periodic") or {}),
         }
         radar["updated_label"] = str(radar.get("updated_label") or "") + " · kontrola danych niedostępna"
+    radar["news"] = news_events.cleanup(radar.get("news") or [])
+    radar["meta"]["news_count"] = len(radar["news"])
+    _suppressed = news_events.suppressed_for_phone(prev, radar["news"], _final_now, limit=10**6)
+    # Uwzględnij też odrzucone bieżące nagłówki, które nie przeszły wcześniejszej selekcji.
+    for _raw in raw_news:
+        if not isinstance(_raw, dict):
+            continue
+        _candidate = {
+            "title_original": _raw.get("title_original") or _raw.get("title") or "",
+            "source": _raw.get("source") or "",
+            "_published": _raw.get("_published") or _raw.get("published"),
+        }
+        if news_events.is_noise(_candidate):
+            _tm = news_events._time(_candidate)
+            _suppressed[news_events.title(_candidate)] = _tm.isoformat() if _tm else ""
+    _suppressed = dict(list(_suppressed.items())[-200:])
+    radar["meta"]["suppressed_phone_news_state"] = _suppressed
+    radar["suppressed_phone_news"] = list(_suppressed)
     save_json(RADAR_PATH, radar)
     try:
         update_history(radar, prev, now)
@@ -4783,7 +4806,11 @@ def update_history(radar: dict, prev_radar: dict, now: datetime) -> dict:
     impact_scale.carry_first_publication(items, list((prev_radar.get("news") or [])) + list(stored.get("items") or []) if isinstance(stored, dict) else list(prev_radar.get("news") or []))
     apply_news_quality(today_items, now, hist_state, ctx.get("evidence"), historical=True)
     apply_news_quality(older_items, now, None, ctx.get("evidence"), historical=True)
-    items = [rec for rec in items if not title_needs_translation(rec)]
+    import news_events
+    today_items = news_events.cleanup(today_items)
+    older_items = news_events.cleanup(older_items)
+    cleaned_ids = {id(rec) for rec in today_items + older_items}
+    items = [rec for rec in items if id(rec) in cleaned_ids and not title_needs_translation(rec)]
 
     by_day: dict = {}
     for rec in items:

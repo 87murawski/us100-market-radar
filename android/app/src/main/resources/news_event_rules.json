@@ -1,0 +1,42 @@
+{
+  "patterns": {
+    "TARIFF": "\\btariffs?\\b|\\bimport (duty|duties|lev(?:y|ies))\\b|\\bc[łl]a\\b|\\bcłami\\b|\\bceł\\b|\\bclami\\b",
+    "BROAD": "^(?:(?:snapshot|breaking|update|live)\\s*[:\\-]?\\s*)?(?:(?:us|u\\.s\\.|american|stock|equity|nasdaq|s&p(?: 500)?|dow)\\s+)?(?:stock futures|futures|nasdaq(?:[- ]100)?|s&p(?: 500)?|dow(?: jones)?|wall street|stocks|equities|markets|tech stocks|semiconductor stocks|chip stocks)\\b.{0,45}\\b(?:fall\\w*|fell|drop\\w*|slid\\w*|slip\\w*|sink\\w*|sank|plung\\w*|tumbl\\w*|declin\\w*|lower|ris\\w*|rose|gain\\w*|jump\\w*|rall\\w*|rebound\\w*|higher|surg\\w*|soar\\w*)",
+    "BROAD_CONTEXT": "\\b(nasdaq|s&p 500|wall street|us stocks|u\\.s\\. stocks|us stock futures|nvidia|apple|microsoft|amazon|alphabet|openai|anthropic|semiconductors?)\\b",
+    "NOISE": "\\bcbera\\b|^etf movement alert\\b|\\b(?:vance|rubio|trump|democrats|republicans)\\b.{0,70}\\b(?:2028|2032)\\s*$|\\b(?:vance|rubio|trump|democrats|republicans)\\b.{0,70}\\b(?:2028|2032)\\b\\s+(?:tightrope|election|campaign|presidential|race|run|bid|primar\\w*)|\\b(?:2028|2032)\\b.{0,40}\\b(?:tightrope|presidential campaign|presidential bid)\\b|^(?:monday|tuesday|wednesday|thursday|friday|saturday|sunday)['’]s charts\\b",
+    "ADVICE_SOURCE": "\\b(motley fool|zacks|simply wall st\\w*)\\b",
+    "FOOD": "\\b(?:sea cucumbers?|geoducks?|shellfish|shrimps?|prawns?|pork|fish|lobsters?|crabs?|seafood|beef|bananas?|wine|dairy|cheese|canola|peas|cherries|tea|rice|wheat|barley)\\b",
+    "US": "\\bus\\b|\\bu\\.s\\.|\\busa\\b|\\bunited states\\b|\\btrump\\b|\\bwhite house\\b|\\bamerica\\w*\\b|\\bwaszyngton\\b|\\busa\\b",
+    "REQUEST": "\\b(?:urge\\w*|ask\\w*|call\\w* on|calls? for|plead\\w*|seek\\w*|lobby\\w*|petition\\w*)\\b.{0,80}\\b(?:tariffs?|duties)\\b|\\b(?:tariffs?|duties)\\b.{0,40}\\b(?:should not|must not)\\b",
+    "RELIEF": "\\b(?:will not|won't|does not|doesn't|did not|not to|no longer)\\s+(?:apply|impose|levy)\\w*\\b.{0,80}\\btariffs?\\b|\\b(?:suspend\\w*|waiv\\w*|remov\\w*|lift\\w*|scrap\\w*|cancel\\w*|delay\\w*|paus\\w*|reduc\\w*|cut\\w*|lower\\w*|roll\\w* back)\\b.{0,55}\\b(?:tariffs?|duties|levies)\\b|\\btariffs?\\s+(?:(?:are|is|will be|to be)\\s+)?(?:suspended|waived|removed|lifted|scrapped|cancelled|canceled|delayed|paused|reduced)\\b|\\btariff\\s+(?:pause|truce|relief|exemptions?|waiver)\\b",
+    "RELIEF_NEG": "\\b(?:no|won't|will not|refuse\\w* to|rejects?|not)\\s+(?:\\w+\\s+){0,2}(?:suspend\\w*|waiv\\w*|remov\\w*|lift\\w*|delay\\w*|paus\\w*|reduc\\w*|tariff relief)\\b",
+    "IMPOSE": "\\b(?:impos\\w*|slap\\w*|announc\\w*|sets?|setting|order\\w*|lev(?:y|ies|ied)|rais\\w*|hik\\w*|introduc\\w*|doubl\\w*|increas\\w*|hits?|signs?|signed|tariff decision|tariffs? on|tariffs? send|\\d+(?:\\.\\d+)?%\\s+(?:\\w+\\s+)?tariffs?)\\b",
+    "END_RELIEF": "\\b(?:end\\w*|lift\\w*|revok\\w*|terminat\\w*)\\b.{0,35}\\b(?:tariff\\s+)?(?:pause|truce|suspension|exemptions?|waivers?)\\b",
+    "SPECULATIVE": "\\b(?:could|may|might|consider\\w*|weigh\\w*|threaten\\w*|mull\\w*|plans? to)\\b"
+  },
+  "products": {
+    "copper": "\\bcopper\\b|\\bred metal\\b|\\bmied(?:ź|zi|ziu|zią|ziowe|ziowych|ziowy|ziowa|ziowych)\\w*\\b",
+    "aluminium": "\\balumini?um\\b|\\baluminium\\b",
+    "steel": "\\bsteel\\b",
+    "lumber": "\\blumber\\b|\\btimber\\b",
+    "autos": "\\bauto(?:mobile)?s?\\b|\\bautomotive\\b|\\bcars?\\b",
+    "semiconductors": "\\bsemiconductors?\\b|\\bchips?\\b",
+    "pharma": "\\bpharmaceutical\\w*\\b|\\bpharma\\b|\\bdrugs\\b|\\bmedicines?\\b",
+    "aircraft": "\\bairplanes?\\b|\\baircraft\\b|\\baeroplanes?\\b",
+    "rare-earths": "\\brare[ -]earths?\\b",
+    "solar": "\\bsolar\\b",
+    "furniture": "\\bfurniture\\b"
+  },
+  "countries": {
+    "china": "\\bchina\\b|\\bchinese\\b|\\bbeijing\\b",
+    "canada": "\\bcanad\\w*",
+    "mexico": "\\bmexic\\w*",
+    "europe": "\\beu\\b|\\beurope\\w*",
+    "india": "\\bindia\\b|\\bindian\\b",
+    "japan": "\\bjapan\\w*",
+    "brazil": "\\bbrazil\\w*",
+    "switzerland": "\\bswitzerland\\b|\\bswiss\\b",
+    "vietnam": "\\bvietnam\\w*",
+    "korea": "\\bkorea\\w*"
+  }
+}

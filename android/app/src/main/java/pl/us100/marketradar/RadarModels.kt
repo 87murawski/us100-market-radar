@@ -74,6 +74,7 @@ data class RadarData(
     val healthMessagePl: String = "",
     val healthCheckedAt: String = "",
     val indexCloseFallback: Boolean = false,
+    val suppressedPhoneNews: List<String> = emptyList(),
 ) {
     fun withPhoneLabel(label: String): RadarData = if (label.isBlank()) this else copy(phoneNewsLabel = label)
 
@@ -148,7 +149,11 @@ data class RadarData(
         val newsInstant = MarketSchedule.parseIsoInstant(updatedAtIso)
         val (newsFresh, isNewsStale) = MarketSchedule.formatNewsFreshnessPl(now, newsInstant, mStatus.open)
 
-        val mergedNews = mergeNews(news, directNews, serverFresh(updatedAtIso, now))
+        val phoneCandidates = NewsEvents.phoneCandidates(directNews, updatedAtIso, now, suppressedPhoneNews)
+        val serverAndCached = NewsEvents.phoneCandidates(news, updatedAtIso, now, suppressedPhoneNews)
+        val mergedNews = NewsEvents.cleanup(
+            mergeNews(serverAndCached, phoneCandidates, serverFresh(updatedAtIso, now))
+        )
 
         val effectivePricePl = if (useLive) live!!.pricePl() else pricePl
         val effectiveChangePct = if (useLive) live!!.changePct else changePct
@@ -349,6 +354,9 @@ data class RadarData(
                 healthMessagePl = root.optJSONObject("health")?.optString("message_pl", "") ?: "",
                 healthCheckedAt = root.optJSONObject("health")?.optString("checked_at", "") ?: "",
             indexCloseFallback = m.optBoolean("index_close_fallback", false),
+            suppressedPhoneNews = root.optJSONArray("suppressed_phone_news")?.let { blocked ->
+                (0 until blocked.length()).mapNotNull { i -> blocked.optString(i).takeIf { it.isNotBlank() } }
+            } ?: emptyList(),
             )
         }
     }
