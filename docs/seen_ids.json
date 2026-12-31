@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-31T00:36:13+00:00",
+  "updated_at": "2026-12-31T00:41:17+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -438,7 +438,8 @@
     "57d9c1163f6f51c1": "2026-12-30T22:55:55+00:00",
     "e894565624cccc62": "2026-12-30T23:08:38+00:00",
     "5f2b3c96c57d905d": "2026-12-30T23:31:22+00:00",
-    "1fd9ece26a499feb": "2026-12-31T00:31:26+00:00"
+    "1fd9ece26a499feb": "2026-12-31T00:31:26+00:00",
+    "7ced932ddeb54976": "2026-12-31T00:41:17+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -604,7 +605,8 @@
     "92523ab9abe548bf": "2026-12-30T17:50:19+00:00",
     "1b810900bb431e81": "2026-12-30T18:01:40+00:00",
     "864be976fc43d956": "2026-12-30T18:33:38+00:00",
-    "603d67c327295464": "2026-12-30T19:18:38+00:00"
+    "603d67c327295464": "2026-12-30T19:18:38+00:00",
+    "7ced932ddeb54976": "2026-12-31T00:41:17+00:00"
   },
   "translations": {
     "Stock Market Today, Dec. 28: Markets Weigh Cuba Strike and Trump’s Chip Bill Reversal as Final Trading Week Begins": "Giełda dzisiaj, 28 grudnia: Rynki grożą strajkiem Kuby i cofnięciem ustawy o chipach Trumpa wraz z rozpoczęciem ostatniego tygodnia handlowego",
@@ -1103,6 +1105,16 @@
       "impact": 4,
       "title": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern",
       "at": "2026-12-30T19:18:38+00:00"
+    },
+    {
+      "id": "7ced932ddeb54976",
+      "title_original": "US airlines urge Trump not to impose 10% tariffs on imports of Brazilian airplanes",
+      "title_pl": "Amerykańskie linie lotnicze wzywają Trumpa do rezygnacji z cł na brazylijskie samoloty",
+      "url": "https://www.investing.com/news/stock-market-news/us-airlines-urge-trump-not-to-impose-10-tariffs-on-imports-of-brazilian-airplanes-5108389",
+      "published_at": "2026-12-31T01:30+01:00",
+      "impact": 5,
+      "title": "US airlines urge Trump not to impose 10% tariffs on imports of Brazilian airplanes",
+      "at": "2026-12-31T00:41:17+00:00"
     }
   ],
   "sudden_move_alerts": [],
@@ -1958,7 +1970,7 @@
     {
       "id": "864be976fc43d956",
       "title_original": "Hackers unsuccessfully tried to compromise Anthropic at the same time as Google's breach - Source $GOOGL $ANT",
-      "title_pl": "Hakerzy bezskutecznie próbowali skompromitować Anthropic równocześnie z wyciekiem Google",
+      "title_pl": "Hakerzy próbowali skompromitować Anthropic",
       "url": "https://www.financialjuice.com/News/9911990/Hackers-unsuccessfully-tried-to-compromise-Anthropic-at-the-same-time-as-Googles-breach---Source-GOOGL-ANT.aspx?xy=rss",
       "published_at": "2026-12-30T19:32+01:00",
       "impact": 4
@@ -2006,7 +2018,7 @@
     {
       "id": "3bd4d0b4ad3df8e7",
       "title_original": "Fed Minutes: A couple of participants judged that rate hikes greater than 25 basis points might become appropriate if inflation failed to show convincing progress to 2%",
-      "title_pl": "Protokoły Fed: możliwe większe podwyżki stóp, jeśli inflacja nie spadnie",
+      "title_pl": "Protokoły Fed: możliwa podwyżka stóp o ponad 25 pb w razie braku postępów z inflacją",
       "url": "https://www.financialjuice.com/News/9912009/Fed-Minutes-A-couple-of-participants-judged-that-rate-hikes-greater-than-25-basis-points-might-become-appropriate-if-inflation-failed-to-show-convincing-progress-to-2.aspx?xy=rss",
       "published_at": "2026-12-30T20:00+01:00",
       "impact": 3
@@ -2166,10 +2178,18 @@
     {
       "id": "1fd9ece26a499feb",
       "title_original": "Saudi-led coalition: intercepted ballistic missile launched by Yemen's Houthis toward Riyadh",
-      "title_pl": "Koalicja pod przewodnictwem Arabii Saudyjskiej: przechwycona rakieta balistyczna wystrzelona przez jemeńskich Houthi w stronę Riyadu",
+      "title_pl": "Koalicja pod wodzą Saudyjczyków przechwyciła pocisk balistyczny nad Rijadem",
       "url": "https://www.financialjuice.com/News/9912307/Saudi-led-coalition-intercepted-ballistic-missile-launched-by-Yemens-Houthis-toward-Riyadh.aspx?xy=rss",
       "published_at": "2026-12-31T01:29+01:00",
       "impact": 3
+    },
+    {
+      "id": "7ced932ddeb54976",
+      "title_original": "US airlines urge Trump not to impose 10% tariffs on imports of Brazilian airplanes",
+      "title_pl": "Amerykańskie linie lotnicze wzywają Trumpa do rezygnacji z cł na brazylijskie samoloty",
+      "url": "https://www.investing.com/news/stock-market-news/us-airlines-urge-trump-not-to-impose-10-tariffs-on-imports-of-brazilian-airplanes-5108389",
+      "published_at": "2026-12-31T01:30+01:00",
+      "impact": 5
     }
   ],
   "push_retry": {}
