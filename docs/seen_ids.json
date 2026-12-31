@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-31T12:11:09+00:00",
+  "updated_at": "2026-12-31T12:16:05+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -495,7 +495,8 @@
     "16f9090b7566cb78": "2026-12-31T12:00:05+00:00",
     "9f68b0ad719ab74f": "2026-12-31T12:11:09+00:00",
     "fcaef84bf607f6a2": "2026-12-31T12:11:09+00:00",
-    "793bdd2ae756bd68": "2026-12-31T12:11:09+00:00"
+    "793bdd2ae756bd68": "2026-12-31T12:11:09+00:00",
+    "16b2fe7fab30545a": "2026-12-31T12:16:05+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -965,7 +966,8 @@
     "US Stock Futures Fall as Copper Tariffs Drive Pre-Market Surge in Copper Stocks": "Kontrakty terminowe na amerykańskie akcje spadają, ponieważ cła na miedź powodują gwałtowny wzrost zapasów miedzi przed otwarciem rynku",
     "Wall St set for weakest year since 2022 as AI jitters, rate hikes dent appetite": "Wall St najsłabszy rok od 2022 r. ze względu na drgania sztucznej inteligencji i podwyżki stóp ograniczające apetyt",
     "BMO Capital comments on Trump administration copper tariffs and price surge": "BMO Capital komentuje cła administracji Trumpa na miedź i wzrost cen",
-    "BOK faces rate hike dilemma as inflation stays near 3%, slowdown fears grow": "BOK stoi przed dylematem podwyżki stóp procentowych, inflacja utrzymuje się w pobliżu 3%, rosną obawy przed spowolnieniem"
+    "BOK faces rate hike dilemma as inflation stays near 3%, slowdown fears grow": "BOK stoi przed dylematem podwyżki stóp procentowych, inflacja utrzymuje się w pobliżu 3%, rosną obawy przed spowolnieniem",
+    "Copper miners rise as Trump announces tariffs on refined copper imports": "Górnicy miedzi rosną po ogłoszeniu przez Trumpa ceł na import miedzi rafinowanej"
   },
   "notified_events": [
     {
@@ -2658,6 +2660,14 @@
       "url": "https://www.investing.com/news/economy-news/stocks-dip-dollar-stands-tall-as-ai-worries-loom-over-2027-5108446",
       "published_at": "2026-12-31T12:24+01:00",
       "impact": 3
+    },
+    {
+      "id": "16b2fe7fab30545a",
+      "title_original": "Oil Jumps on Iran Report, Copper Surges on Tariffs: Markets Wrap",
+      "title_pl": "Skoki ropy w związku z raportem Iranu, wzrost cen miedzi: podsumowanie rynków",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTVpucy1uMWxGRkFKOWg5QlRoN1hteWhaakMwTFZlYjN0b2J4YUcwQVppSlp0Z2pSVFBKejdXX1lYc1VfNERyUWZ4cW12YWMxU1dIeDduRnNaTVdOQndsRVlGNk01NzF4a1F6NFk0LWdUT3dLOFpPMUlxY1QzVUMybFNMMUpPU09JSVk2dk11UHV6aWVE?oc=5",
+      "published_at": "2026-12-31T09:57+01:00",
+      "impact": 2
     }
   ],
   "push_retry": {}
