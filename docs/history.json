@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-31T09:41:06+01:00",
-  "updated_label": "Historia zaktualizowana: 31.12.2026 09:41 (czas PL)",
+  "updated_at": "2026-12-31T10:01:39+01:00",
+  "updated_label": "Historia zaktualizowana: 31.12.2026 10:01 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-31T08:01:37+00:00",
-  "last_headline_attempt_at": "2026-12-31T08:01:37+00:00",
+  "last_headline_ai_at": "2026-12-31T09:01:39+00:00",
+  "last_headline_attempt_at": "2026-12-31T09:01:39+00:00",
   "last_history_translation_at": "2026-12-30T18:05:55+00:00",
   "items": [
     {
@@ -4120,8 +4120,8 @@
     {
       "date": "2026-12-31",
       "date_pl": "czwartek, 31.12.2026",
-      "headline_pl": "Amerykańskie linie lotnicze apelują do Trumpa; Gotówka, łapówki i objęte ograniczeniami chipy Nvidia",
-      "headline_source": "fallback",
+      "headline_pl": "Napięcia na Bliskim Wschodzie, nowe cła Trumpa oraz protokół Fed w centrum uwagi rynków",
+      "headline_source": "gemini",
       "items_sig": "c7d4441cab5c",
       "items": [
         {
@@ -4472,8 +4472,8 @@
     {
       "date": "2026-12-30",
       "date_pl": "środa, 30.12.2026",
-      "headline_pl": "Wall Street szuka wskazówek co do kolejnej podwyżki stóp; PKB Finlandii w listopadzie wzrasta o 0,4% rok do roku: Statistics Finland",
-      "headline_source": "fallback",
+      "headline_pl": "Protokoły Fedu wskazują na możliwe podwyżki stóp, a Wall Street reaguje na doniesienia o spółkach AI",
+      "headline_source": "gemini",
       "items_sig": "863bf8df0966",
       "items": [
         {
