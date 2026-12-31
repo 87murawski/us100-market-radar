@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-31T17:55:50+00:00",
+  "updated_at": "2026-12-31T18:01:35+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -1011,13 +1011,15 @@
     "Indian copper stocks surge after Trump announces import tariffs": "Akcje indyjskich spółek miedziowych rosną po ogłoszeniu przez Trumpa ceł importowych",
     "Oil prices surge on Iran worries, stocks struggle at year-end": "Ceny ropy rosną w odpowiedzi na obawy w sprawie Iranu, a akcje mają trudności pod koniec roku",
     "Trump Jolts Metal Markets With 15% Tariff on Refined Copper": "Trump wstrząsa rynkami metali, wprowadzając 15% taryfę na miedź rafinowaną",
-    "Your 'Safe' NRG Stock Now Falls With Nvidia": "Twoje „bezpieczne” zapasy NRG są teraz dostępne w ofercie Nvidii",
+    "Your 'Safe' NRG Stock Now Falls With Nvidia": "Akcje NRG spadają razem z Nvidią",
     "Stock Market Today: Dow Jones, S&P 500, Nasdaq 100 Futures Fall After Fed Minutes Hint at Further Rate Hi": "Dzisiejsza giełda: Dow Jones, S&P 500, Nasdaq 100 spadają po minutach Fed wskazujących na dalsze stopy procentowe",
-    "Montaka Exited Taiwan Semiconductor Manufacturing Company Limited (TSM) Following Strong Gain": "Montaka odszedł z firmy Taiwan Semiconductor Manufacturing Company Limited (TSM) w następstwie znacznych zysków",
-    "Canada Faces Export Challenges as Trade War Reshapes Markets": "Kanada stoi przed wyzwaniami eksportowymi w miarę jak wojna handlowa zmienia rynki",
-    "Copper prices surge as Trump puts 15% tariff on refined product": "Ceny miedzi rosną po tym, jak Trump nałożył 15% cła na produkty rafinowane",
+    "Montaka Exited Taiwan Semiconductor Manufacturing Company Limited (TSM) Following Strong Gain": "Montaka: sprzedaż wszystkich akcji TSMC (TSM) po dużym wzroście ich ceny",
+    "Canada Faces Export Challenges as Trade War Reshapes Markets": "Kanada stoi przed wyzwaniami eksportowymi, ponieważ wojna handlowa zmienia rynki",
+    "Copper prices surge as Trump puts 15% tariff on refined product": "Ceny miedzi rosną po tym, jak Trump nałożył 15% cła na rafinowaną miedź",
     "Ivanhoe Electric Stock Surges As Trump’s Copper Tariffs Spark Sector-Wide Rally": "Giełda akcji Ivanhoe Electric po wprowadzeniu przez Trumpa taryf na miedź wywołuje wzrost w całym sektorze",
-    "Oil and copper jump as Trump imposes tariffs, US stocks pull back": "Ceny ropy naftowej i miedzi rosną w związku z nałożeniem ceł przez Trumpa, a amerykańskie akcje tracą na wartości"
+    "Oil and copper jump as Trump imposes tariffs, US stocks pull back": "Ceny ropy naftowej i miedzi rosną w związku z nałożeniem ceł przez Trumpa, a amerykańskie akcje tracą na wartości",
+    "Wall Street Ends 2026 Lower as Iran Risk Sends Oil Higher": "Wall Street kończy 2026 r. na minusie, ponieważ ryzyko związane z Iranem podnosi cenę ropy naftowej",
+    "R.I.P. Santa Rally, killed by drama from Washington in the form of copper tariffs, war, and hawks at the Fed": "Spoczywaj w pokoju, rajdzie Świętego Mikołaja, zabity przez dramatyczne wydarzenia z Waszyngtonu w postaci ceł na miedź, wojny i jastrzębi w Fedzie."
   },
   "notified_events": [
     {
@@ -2424,7 +2426,7 @@
     {
       "id": "d031d9e985b7e588",
       "title_original": "Cybersecurity stocks extend rally as Google, Anthropic incidents spark alarm",
-      "title_pl": "Spółki z sektora cyberbezpieczeństwa przedłużają rajd po incydentach w Google i Anthropic",
+      "title_pl": "Spółki z sektora cyberbezpieczeństwa kontynuują wzrosty po incydentach w Google i Anthropic",
       "url": "https://www.investing.com/news/stock-market-news/cybersecurity-stocks-extend-rally-as-google-anthropic-incidents-spark-alarm-5108540",
       "published_at": "2026-12-31T10:37+01:00",
       "impact": 3
