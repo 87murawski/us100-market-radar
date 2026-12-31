@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-31T07:58:50+01:00",
-  "updated_label": "Historia zaktualizowana: 31.12.2026 07:58 (czas PL)",
+  "updated_at": "2026-12-31T08:00:47+01:00",
+  "updated_label": "Historia zaktualizowana: 31.12.2026 08:00 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-31T03:51:09+00:00",
-  "last_headline_attempt_at": "2026-12-31T05:50:59+00:00",
+  "last_headline_ai_at": "2026-12-31T07:00:47+00:00",
+  "last_headline_attempt_at": "2026-12-31T07:00:47+00:00",
   "last_history_translation_at": "2026-12-30T18:05:55+00:00",
   "items": [
     {
@@ -3898,8 +3898,8 @@
     {
       "date": "2026-12-31",
       "date_pl": "czwartek, 31.12.2026",
-      "headline_pl": "Amerykańskie linie lotnicze apelują do Trumpa; Trump nakłada 15% cło na import rafinowanej miedzi od 1 stycznia",
-      "headline_source": "fallback",
+      "headline_pl": "Nowe cła Trumpa na miedź i obawy wokół chińskiego rynku chipów oraz konkurencji AI dla Nvidias",
+      "headline_source": "gemini",
       "items_sig": "1b64a8e090fa",
       "items": [
         {
@@ -4048,8 +4048,8 @@
     {
       "date": "2026-12-30",
       "date_pl": "środa, 30.12.2026",
-      "headline_pl": "Wall Street szuka wskazówek co do kolejnej podwyżki stóp; PKB Finlandii w listopadzie wzrasta o 0,4% rok do roku: Statistics Finland",
-      "headline_source": "fallback",
+      "headline_pl": "Protokoły Fed wskazują na możliwość dalszych podwyżek stóp, a Wall Street notuje spadki",
+      "headline_source": "gemini",
       "items_sig": "2e5caa958b57",
       "items": [
         {
@@ -5397,8 +5397,8 @@
     {
       "date": "2026-12-29",
       "date_pl": "wtorek, 29.12.2026",
-      "headline_pl": "Metali krytyczne rosną o 17%, gdy Trump pozwala, by zakaz chipów w Chinach stał się prawem",
-      "headline_source": "fallback",
+      "headline_pl": "Zakaz sprzedaży chipów Nvidia do Chin i obawy o politykę monetarną Fed wywołują spadki na giełdach",
+      "headline_source": "gemini",
       "items_sig": "d465fefb70d6",
       "items": [
         {
