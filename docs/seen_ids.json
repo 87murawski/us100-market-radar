@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-31T06:31:28+00:00",
+  "updated_at": "2026-12-31T06:35:56+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -459,7 +459,8 @@
     "05570c1612f4a957": "2026-12-31T05:45:59+00:00",
     "a818cfb706088778": "2026-12-31T05:50:59+00:00",
     "78873ef793f114ee": "2026-12-31T05:55:56+00:00",
-    "51bcc870daeeea9b": "2026-12-31T05:55:56+00:00"
+    "51bcc870daeeea9b": "2026-12-31T05:55:56+00:00",
+    "988a30a5a103371a": "2026-12-31T06:35:56+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -896,7 +897,8 @@
     "Hindustan Copper shares surge 10%, Hindalco jumps 5% as Trump’s tariffs send copper prices soaring": "Akcje Hindustan Copper drożeją o 10%, Hindalco zyskuje 5%, ponieważ cła nałożone przez Trumpa powodują gwałtowny wzrost cen miedzi",
     "US markets today: Anthropic, Nvidia, AMD shares under pressure? What's dragging AI stocks lower as Nasdaq slides": "Rynki amerykańskie dzisiaj: akcje Anthropic, Nvidia, AMD pod presją? Co ciągnie akcje AI w dół w miarę spadku Nasdaq",
     "Trump's Tariff Jolt: MCX Copper Price Futures Jump 6% As Trump Sets 15% Tariff On Refined Imports": "Wstrząs celny Trumpa: Ceny kontraktów futures na miedź MCX skaczą o 6%, gdy Trump ustala 15% stawkę celną na import rafinowany",
-    "Copper Surges 8.1% After US Announces 15% Import Tariff": "Miedź rośnie o 8,1% po ogłoszeniu przez USA 15% ceł importowych"
+    "Copper Surges 8.1% After US Announces 15% Import Tariff": "Miedź rośnie o 8,1% po ogłoszeniu przez USA 15% ceł importowych",
+    "Anthropic Jumped 13% Before Joining the Nasdaq-100, Then Fell 4.2% on Day One": "Akcje Anthropic wzrosły o 13% przed dołączeniem do indeksu Nasdaq-100, a następnie spadły o 4,2% pierwszego dnia"
   },
   "notified_events": [
     {
@@ -2356,6 +2358,14 @@
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdTRiM3RVMHNmYWotVEdrQVpLdDNpckJtRTc2VThOQkRFZnF2cEo2TVJ3UnRpcVVaR29LWG9iMERIc21MYmtCQXBKaThXM3QzUHRLU2lEMVB2TEtTSVdOMFFrQzJvOFA1T2YySU1NcnAyQXduWWZqSkVEdWxaczZRc3RqTktzcTVNX2dzeVR4OW8wRF9YaEdIUmdDakk3WTAwLXN3YjJyNTVrc3NCNFJpUHNUdFR6Z3F2dll0QnF2a1pvQdIBygFBVV95cUxNS1ZYMDhITzVhbXNBbUpKNGxPd1p4VS1JUlVidmZUNXR2emlHVUtVU1MzNTlRSHNtbU5FSnhfSVZUdFdYSWZBQnl6X3l0Y2taS1BHalJsa1luVWw0VVg5T05MZUpfN1FlckZLQVFtcW1QMVJqQ1JmaGNVOUdMQ3RWMHJ0T3RZMTVGU3NmZzJ1U0wzb1A1VEtGTExEWUFBeXF4X0Zucl9IWi16QllDdjdVeE44NzZxb0oyMXI2dlVucUUwN2MtZVJXNjdB?oc=5",
       "published_at": "2026-12-31T04:43+01:00",
       "impact": 1
+    },
+    {
+      "id": "988a30a5a103371a",
+      "title_original": "Anthropic Jumped 13% Before Joining the Nasdaq-100, Then Fell 4.2% on Day One",
+      "title_pl": "Akcje Anthropic wzrosły o 13% przed dołączeniem do indeksu Nasdaq-100, a następnie spadły o 4,2% pierwszego dnia",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMXpUTnpPQ1dVaE1FdFZ5NU5wbjBrS2tkUUpCSUxRQy16XzNBY0ZjMk1fNVpnMldrZjIzQk9YMW5nYTRJZ0NERFhoa25FUkhXQ0NqVjYzOFpBeWI4TUhoYVNlNmx2ejVMYk12ZEZfaFg1emRuNjU5YmVOMVBxRG9IMjhYSC1IR055ak1YbDJCSFVRdUswYjNoREpiZzVEeGJPZWo2TV9xR3Z1UFB5UVAwZWREejd6VEJN?oc=5",
+      "published_at": "2026-12-31T07:30+01:00",
+      "impact": 2
     }
   ],
   "push_retry": {}
