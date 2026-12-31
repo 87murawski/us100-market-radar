@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-31T11:11:01+01:00",
-  "updated_label": "Historia zaktualizowana: 31.12.2026 11:11 (czas PL)",
+  "updated_at": "2026-12-31T11:35:54+01:00",
+  "updated_label": "Historia zaktualizowana: 31.12.2026 11:35 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2026-12-31T09:01:39+00:00",
   "last_headline_attempt_at": "2026-12-31T10:01:39+00:00",
@@ -126,6 +126,26 @@
       "datetime_pl": "31.12.2026 10:24",
       "source": "Investing.com Stocks",
       "url": "https://www.investing.com/news/stock-market-news/turkey-says-us-must-lift-sanctions-restrictions-after-removal-of-s400-systems-5108538",
+      "ai": "fallback"
+    },
+    {
+      "id": "427d18971f03586b",
+      "title_pl": "$SPDR S&P 500 ETF (SPY.US)$$NVIDIA (NVDA.US)$$Micron Technology (MU.US)$ Proszę. Dlaczego po prostu upadasz, nie odbijając się. Poważnie, bracie.",
+      "title_original": "$SPDR S&P 500 ETF (SPY.US)$$NVIDIA (NVDA.US)$$Micron Technology (MU.US)$ Please. Why do you just drop without ever rebounding. Seriously bro.",
+      "summary_pl": "Wiadomość rynkowa (Google News Nasdaq / Moomoo) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "category": "RYNEK",
+      "impact": 1,
+      "direction": "NEUTRALNY",
+      "wplyw": 1,
+      "wplyw_pl": "minimalny",
+      "wplyw_powod": "megaspółka / AI (spóźniona, agregator)",
+      "wplyw_spozniona": true,
+      "pierwsza_publikacja": "2026-12-31T10:35+00:00",
+      "sentiment_pl": "NEUTRALNA",
+      "published_at": "2026-12-31T10:18+01:00",
+      "datetime_pl": "31.12.2026 10:18",
+      "source": "Google News Nasdaq / Moomoo",
+      "url": "https://news.google.com/rss/articles/CBMilgNBVV95cUxQS2NBVFA0OUZpdnExMlZ1Y0tGSlpUbTlhTk9pTkZydmRmNUh2cHhCeHlUREZYaDhyaWNFdUdjb2U2Y3RLNGxQTVRkZzZubGFlQ0hZVjZ2enB3Q0lTMEVlQ2xJREhGNU9PUjhjWXpSaER2R1JzLVA3SFBMYTdSb0JuUTJsUWgzZmM0Y2FSM2dBUkl0NkczbTJnTmI0eFZwWklaWElWbkUxbU0tRHNGMTVrRll2TFRFbU5VU2JuV3Y5c2hiRjM1VHctNnNJRE5BTUdFWFkxTXZqX0pQMzRyZ1ZXQzgyb01PenhrWmFhckV2eFlsNHBtdTZRYUV3TkF6SV9rWVVOZHd0eDZIS29tdVlkdk9TcDdRZVdNNUJ3RUtTSm5qaWNtRUNkTWtiZWNmQWViSWNOSTVFcmdiQ2VzMkdOOUFUTXZCOUlobEFVU3ZkdHJsM0xNTWt4Y2ZEOU92dzR5RzdpVDhNS2VFMnIwYTUydlhQaGNYRjlDRDViZ1RyYThuX0hWUGc3Q3ZjQlgwelJrRk0tZVpR?oc=5",
       "ai": "fallback"
     },
     {
@@ -4243,7 +4263,7 @@
       "date_pl": "czwartek, 31.12.2026",
       "headline_pl": "Ceny ropy skaczą o ponad 5% po doniesieniach, że Trump rozważa nowe ataki na Iran",
       "headline_source": "fallback",
-      "items_sig": "8e5fee5365a7",
+      "items_sig": "4483922689b4",
       "items": [
         {
           "id": "85586466e308011e",
@@ -4364,6 +4384,26 @@
           "datetime_pl": "31.12.2026 10:24",
           "source": "Investing.com Stocks",
           "url": "https://www.investing.com/news/stock-market-news/turkey-says-us-must-lift-sanctions-restrictions-after-removal-of-s400-systems-5108538",
+          "ai": "fallback"
+        },
+        {
+          "id": "427d18971f03586b",
+          "title_pl": "$SPDR S&P 500 ETF (SPY.US)$$NVIDIA (NVDA.US)$$Micron Technology (MU.US)$ Proszę. Dlaczego po prostu upadasz, nie odbijając się. Poważnie, bracie.",
+          "title_original": "$SPDR S&P 500 ETF (SPY.US)$$NVIDIA (NVDA.US)$$Micron Technology (MU.US)$ Please. Why do you just drop without ever rebounding. Seriously bro.",
+          "summary_pl": "Wiadomość rynkowa (Google News Nasdaq / Moomoo) dotycząca spółek lub nastrojów na giełdzie USA.",
+          "category": "RYNEK",
+          "impact": 1,
+          "direction": "NEUTRALNY",
+          "wplyw": 1,
+          "wplyw_pl": "minimalny",
+          "wplyw_powod": "megaspółka / AI (spóźniona, agregator)",
+          "wplyw_spozniona": true,
+          "pierwsza_publikacja": "2026-12-31T10:35+00:00",
+          "sentiment_pl": "NEUTRALNA",
+          "published_at": "2026-12-31T10:18+01:00",
+          "datetime_pl": "31.12.2026 10:18",
+          "source": "Google News Nasdaq / Moomoo",
+          "url": "https://news.google.com/rss/articles/CBMilgNBVV95cUxQS2NBVFA0OUZpdnExMlZ1Y0tGSlpUbTlhTk9pTkZydmRmNUh2cHhCeHlUREZYaDhyaWNFdUdjb2U2Y3RLNGxQTVRkZzZubGFlQ0hZVjZ2enB3Q0lTMEVlQ2xJREhGNU9PUjhjWXpSaER2R1JzLVA3SFBMYTdSb0JuUTJsUWgzZmM0Y2FSM2dBUkl0NkczbTJnTmI0eFZwWklaWElWbkUxbU0tRHNGMTVrRll2TFRFbU5VU2JuV3Y5c2hiRjM1VHctNnNJRE5BTUdFWFkxTXZqX0pQMzRyZ1ZXQzgyb01PenhrWmFhckV2eFlsNHBtdTZRYUV3TkF6SV9rWVVOZHd0eDZIS29tdVlkdk9TcDdRZVdNNUJ3RUtTSm5qaWNtRUNkTWtiZWNmQWViSWNOSTVFcmdiQ2VzMkdOOUFUTXZCOUlobEFVU3ZkdHJsM0xNTWt4Y2ZEOU92dzR5RzdpVDhNS2VFMnIwYTUydlhQaGNYRjlDRDViZ1RyYThuX0hWUGc3Q3ZjQlgwelJrRk0tZVpR?oc=5",
           "ai": "fallback"
         },
         {
