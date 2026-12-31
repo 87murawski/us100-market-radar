@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-31T15:31:19+01:00",
-  "updated_label": "Historia zaktualizowana: 31.12.2026 15:31 (czas PL)",
+  "updated_at": "2026-12-31T15:35:56+01:00",
+  "updated_label": "Historia zaktualizowana: 31.12.2026 15:35 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2026-12-31T14:01:34+00:00",
   "last_headline_attempt_at": "2026-12-31T14:01:34+00:00",
@@ -246,6 +246,26 @@
       "datetime_pl": "31.12.2026 12:22",
       "source": "Google News Nasdaq / Finimize",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBSdFNvU1BrcUlhNXJMM3FsLWlQMDlOSWpGZThGNDZWcU0wN3hvZUJ0S3F3UHkxWEJuM1lLci1RbjNzd3l0ZVc4RVVxUExuN3lSZVJheTNhclN0cFZfeUo3cjlnYjZsamdVZk56SVZ6bERaNmt3ZEZiY2FhOGY?oc=5",
+      "ai": "fallback"
+    },
+    {
+      "id": "bd1e3eeaa701250e",
+      "title_pl": "Ceny ropy rosną w odpowiedzi na obawy Iranu, a zapasy borykają się z trudnościami pod koniec roku",
+      "title_original": "Oil prices surge on Iran worries, stocks struggle at year-end",
+      "summary_pl": "Istotna wiadomość rynkowa (Google News Geopolitics / Yahoo Finance Singapore) – warto obserwować reakcję US100.",
+      "category": "RYNEK",
+      "impact": 1,
+      "direction": "NEUTRALNY",
+      "wplyw": 1,
+      "wplyw_pl": "minimalny",
+      "wplyw_powod": "pozostałe (spóźniona, agregator)",
+      "wplyw_spozniona": true,
+      "pierwsza_publikacja": "2026-12-31T14:35+00:00",
+      "sentiment_pl": "NEUTRALNA",
+      "published_at": "2026-12-31T12:13+01:00",
+      "datetime_pl": "31.12.2026 12:13",
+      "source": "Google News Geopolitics / Yahoo Finance Singapore",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOX2NsTGtPekgxaEVmMkNQWHZ2MFRNU3AxV19WUFlZVHpDNmNoMGNLWHBxWHNqM2FGQlc4UG0tYUU4OVdtZldLcVhYcVpGS1Zib1dMWjkyTHd6WnVIUGdwbjRfbDhkME42elFWU2c0UDU1YnlFRUQxYTZhaHl5TWd3UA?oc=5",
       "ai": "fallback"
     },
     {
@@ -708,6 +728,27 @@
       "source": "Yahoo Finance NVDA",
       "url": "https://finance.yahoo.com/markets/stocks/articles/cash-bribes-restricted-nvidia-chips-061321451.html?.tsrc=rss",
       "ai": "gemini"
+    },
+    {
+      "corroborated_by": "Reuters",
+      "id": "386ac4615cdd1b44",
+      "title_pl": "Indyjskie zapasy miedzi rosną po ogłoszeniu przez Trumpa ceł importowych",
+      "title_original": "Indian copper stocks surge after Trump announces import tariffs",
+      "summary_pl": "Istotna wiadomość rynkowa (Google News Geopolitics / TradingView) – warto obserwować reakcję US100.",
+      "category": "MAKRO",
+      "impact": 3,
+      "direction": "SPADKOWY",
+      "wplyw": 3,
+      "wplyw_pl": "średni",
+      "wplyw_powod": "cła na pojedynczy surowiec lub sektor",
+      "wplyw_spozniona": true,
+      "pierwsza_publikacja": "2026-12-31T14:35+00:00",
+      "sentiment_pl": "NIEKORZYSTNA",
+      "published_at": "2026-12-31T05:55+01:00",
+      "datetime_pl": "31.12.2026 05:55",
+      "source": "Google News Geopolitics / TradingView",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOY0dwNW90Z0xmRlBqVHNLUmkwZVJUSS1qdVB2SHpJUHhUN2ZTNzdpVDkweFp5dUlqM3dSV1h5RmdabHlrUWNfR3lLY3piM0xyOE9kY3JNam00WGpya0o5b2g5R2hWS0lDc2ZvUWVGRzJTLWdIN2FwNUtZLXY0Y1cybXlIdmczOUwwemRpTHZDV3hwZWFFbk9pZ2piLWhrcERZeVdiZF9nUUJBb1ZWUjhlSWFBS3l1QU1IQl9OX3BaMEg4ZWNyMjhuZkw2eEpaZw?oc=5",
+      "ai": "fallback"
     },
     {
       "id": "976e4773017ecf67",
@@ -4560,7 +4601,7 @@
       "date_pl": "czwartek, 31.12.2026",
       "headline_pl": "Rentowność 10-letnich obligacji USA rośnie powyżej 5; BOK stoi przed dylematem podwyżki stóp procentowych, inflacja utrzymuje się w pobliżu 3%",
       "headline_source": "fallback",
-      "items_sig": "a399c00ad9e5",
+      "items_sig": "3ef3a822b695",
       "items": [
         {
           "id": "09d448b7484b54f9",
@@ -4801,6 +4842,26 @@
           "datetime_pl": "31.12.2026 12:22",
           "source": "Google News Nasdaq / Finimize",
           "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBSdFNvU1BrcUlhNXJMM3FsLWlQMDlOSWpGZThGNDZWcU0wN3hvZUJ0S3F3UHkxWEJuM1lLci1RbjNzd3l0ZVc4RVVxUExuN3lSZVJheTNhclN0cFZfeUo3cjlnYjZsamdVZk56SVZ6bERaNmt3ZEZiY2FhOGY?oc=5",
+          "ai": "fallback"
+        },
+        {
+          "id": "bd1e3eeaa701250e",
+          "title_pl": "Ceny ropy rosną w odpowiedzi na obawy Iranu, a zapasy borykają się z trudnościami pod koniec roku",
+          "title_original": "Oil prices surge on Iran worries, stocks struggle at year-end",
+          "summary_pl": "Istotna wiadomość rynkowa (Google News Geopolitics / Yahoo Finance Singapore) – warto obserwować reakcję US100.",
+          "category": "RYNEK",
+          "impact": 1,
+          "direction": "NEUTRALNY",
+          "wplyw": 1,
+          "wplyw_pl": "minimalny",
+          "wplyw_powod": "pozostałe (spóźniona, agregator)",
+          "wplyw_spozniona": true,
+          "pierwsza_publikacja": "2026-12-31T14:35+00:00",
+          "sentiment_pl": "NEUTRALNA",
+          "published_at": "2026-12-31T12:13+01:00",
+          "datetime_pl": "31.12.2026 12:13",
+          "source": "Google News Geopolitics / Yahoo Finance Singapore",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOX2NsTGtPekgxaEVmMkNQWHZ2MFRNU3AxV19WUFlZVHpDNmNoMGNLWHBxWHNqM2FGQlc4UG0tYUU4OVdtZldLcVhYcVpGS1Zib1dMWjkyTHd6WnVIUGdwbjRfbDhkME42elFWU2c0UDU1YnlFRUQxYTZhaHl5TWd3UA?oc=5",
           "ai": "fallback"
         },
         {
@@ -5263,6 +5324,27 @@
           "source": "Yahoo Finance NVDA",
           "url": "https://finance.yahoo.com/markets/stocks/articles/cash-bribes-restricted-nvidia-chips-061321451.html?.tsrc=rss",
           "ai": "gemini"
+        },
+        {
+          "corroborated_by": "Reuters",
+          "id": "386ac4615cdd1b44",
+          "title_pl": "Indyjskie zapasy miedzi rosną po ogłoszeniu przez Trumpa ceł importowych",
+          "title_original": "Indian copper stocks surge after Trump announces import tariffs",
+          "summary_pl": "Istotna wiadomość rynkowa (Google News Geopolitics / TradingView) – warto obserwować reakcję US100.",
+          "category": "MAKRO",
+          "impact": 3,
+          "direction": "SPADKOWY",
+          "wplyw": 3,
+          "wplyw_pl": "średni",
+          "wplyw_powod": "cła na pojedynczy surowiec lub sektor",
+          "wplyw_spozniona": true,
+          "pierwsza_publikacja": "2026-12-31T14:35+00:00",
+          "sentiment_pl": "NIEKORZYSTNA",
+          "published_at": "2026-12-31T05:55+01:00",
+          "datetime_pl": "31.12.2026 05:55",
+          "source": "Google News Geopolitics / TradingView",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOY0dwNW90Z0xmRlBqVHNLUmkwZVJUSS1qdVB2SHpJUHhUN2ZTNzdpVDkweFp5dUlqM3dSV1h5RmdabHlrUWNfR3lLY3piM0xyOE9kY3JNam00WGpya0o5b2g5R2hWS0lDc2ZvUWVGRzJTLWdIN2FwNUtZLXY0Y1cybXlIdmczOUwwemRpTHZDV3hwZWFFbk9pZ2piLWhrcERZeVdiZF9nUUJBb1ZWUjhlSWFBS3l1QU1IQl9OX3BaMEg4ZWNyMjhuZkw2eEpaZw?oc=5",
+          "ai": "fallback"
         },
         {
           "id": "976e4773017ecf67",
