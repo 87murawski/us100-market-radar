@@ -1,23 +1,23 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-31T17:35:54+01:00",
-  "updated_time_pl": "17:35",
-  "updated_label": "Aktualizacja: 17:36 (czas PL)",
+  "updated_at": "2026-12-31T17:41:02+01:00",
+  "updated_time_pl": "17:41",
+  "updated_label": "Aktualizacja: 17:41 (czas PL)",
   "market": {
     "symbol": "^NDX",
     "label": "US100 (^NDX · na żywo · nie XTB)",
-    "price": 27116.92,
-    "price_pl": "27 116,9",
+    "price": 27125.43,
+    "price_pl": "27 125,4",
     "prev_close": 27555.18,
-    "change_pct": -1.59,
-    "change_pl": "-1,59% · vs zamknięcie ^NDX",
+    "change_pct": -1.56,
+    "change_pl": "-1,56% · vs zamknięcie ^NDX",
     "market_open": true,
     "data_stale": false,
     "status": "NA ŻYWO",
-    "last_trade_pl": "31.12.2026 17:35",
-    "last_trade_ts": 1798734954,
+    "last_trade_pl": "31.12.2026 17:41",
+    "last_trade_ts": 1798735261,
     "day_high": 27536.717,
-    "day_low": 27112.996,
+    "day_low": 27111.0,
     "data_ok": true,
     "note": "Cena indeksu Nasdaq 100 (^NDX) z Yahoo Finance na żywo – może różnić się od ceny US100 na XTB.",
     "live_qqq": null,
@@ -27,7 +27,7 @@
     "day_range_source": "^NDX",
     "day_range_provider": "Yahoo Finance",
     "futures_feed": {
-      "problem": "cena NQ=F z Yahoo ma 30 min",
+      "problem": "cena NQ=F z Yahoo ma 36 min",
       "attempts": [],
       "resolved_by": "^NDX na żywo"
     },
@@ -76,30 +76,30 @@
   },
   "trend": {
     "status": "SPADKOWY",
-    "basis": "Trend na żywo: ^NDX 17:35",
-    "detail": "EMA20 < EMA50 · RSI 28",
-    "ema5": 27164.05,
-    "ema20": 27339.59,
-    "ema50": 27516.97,
-    "rsi14": 27.6,
-    "atr14": 67.59,
-    "ema_gap_atr": -2.624,
-    "ema20_slope_1h": -101.71,
-    "close_15m": 27116.92,
+    "basis": "Trend na żywo: ^NDX 17:41",
+    "detail": "EMA20 < EMA50 · RSI 27",
+    "ema5": 27164.08,
+    "ema20": 27339.32,
+    "ema50": 27516.82,
+    "rsi14": 27.2,
+    "atr14": 66.19,
+    "ema_gap_atr": -2.682,
+    "ema20_slope_1h": -101.99,
+    "close_15m": 27125.43,
     "strength": 0,
     "confirmed": true,
     "edge_strong": true,
     "interval": "15m",
     "source": "^NDX",
-    "source_time_pl": "17:35",
-    "source_change_pct": -1.59,
+    "source_time_pl": "17:41",
+    "source_change_pct": -1.56,
     "move_now": {
-      "status": "SPADKOWY",
+      "status": "KONSOLIDACJA",
       "label": "teraz",
       "basis": "1m · ostatnie 25 min · QQQ",
-      "bar_ts": 1798734953,
-      "range_high": 660.75,
-      "range_low": 659.05,
+      "bar_ts": 1798735262,
+      "range_high": 660.68,
+      "range_low": 659.04,
       "source": "QQQ"
     }
   },
@@ -117,13 +117,13 @@
       "impact": 1,
       "direction": "NEUTRALNY",
       "ai": "fallback",
+      "translated_by": "mt",
       "pierwsza_publikacja": "2026-12-31T16:35+00:00",
       "wplyw_spozniona": false,
       "wplyw": 1,
       "wplyw_pl": "minimalny",
       "wplyw_powod": "pozostałe (agregator)",
       "sentiment_pl": "NEUTRALNA",
-      "translated_by": "mt",
       "server_verified": true
     },
     {
@@ -322,8 +322,8 @@
     },
     {
       "id": "16f9090b7566cb78",
-      "source": "Google News Nasdaq / NewsBreak: Local News & Alerts",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQVnhUUUp1a1dTQ2pBV2hLWmhXQmRZekg3ZHpGRmMwRzFwa1FPaUc0Nk9OelQ3U19zRzBXdWhQQU5vbVZMMXZwRFBRMDZwMUo0Q1ppWW1DNWNvenFmN0RZVUlCbWRJLTJ0b2dRTUdsdmV3S1piWlBlOU1TNURZSlRGWDhKVHhSU280aXZKN0ExSGpnOWstZFpORV9SOXFUM2hURjJjZTVVZjZPd0ZWM0lHNW5QZGxDSXVpNnVIN0p5QVRSeXY4cG40WDlIU1N6VC11REZUdlpzdw?oc=5",
+      "source": "Google News Geopolitics / HK MoneyClub",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVVFIZVhiZVlEN3d1X09hQVdjc3lGSG5kdjdNcGNuVW9WeUNkSmdoQmU2c3dlQXBpR0VTYTg5T2N6emxCd1I1dk8waTNEejEwSjRQR3RQT0VBUUt3SDVPQmFrZk53VFlqR21qTThMTzhYSXI5dXEwbWdnNUU5TVJ0WWNjQXlPWHFIWnJIeDhQcC1yUmc2SlZxcjdnc2NVR3pvUlp6T0o1NFVHbVlTZkY1YW1aREh0TGloZGNBclVWSQ?oc=5",
       "title_original": "US Stock Futures Fall as Copper Tariffs Drive Pre-Market Surge in Copper Stocks",
       "published_at": "2026-12-31T12:52+01:00",
       "time_pl": "12:52",
@@ -514,16 +514,16 @@
     }
   ],
   "analysis": {
-    "text_pl": "(17:36) ^NDX na żywo: 27 116,9 (-1,59% dziś), nie XTB; ostatnio -67 pkt w 30 min, -128 pkt w 60 min; zakres dnia 27 113,0 (17:30) do 27 536,7 (15:30) według ^NDX. Najbliższe poziomy w skali ^NDX: opór 27 339,6 (EMA20). Tendencja 15m jest spadkowa, przewagę mają sprzedający (RSI 28). Ostatnia ważna wiadomość (15:48): „Wall Street zmierza ku najsłabszemu rokowi od 2022 roku z powodu obaw o AI i stopy”; dalej liczy się wybicie 27 339,6.",
+    "text_pl": "(17:41) ^NDX na żywo: 27 125,4 (-1,56% dziś), nie XTB; ostatnio -49 pkt w 30 min, -111 pkt w 60 min; zakres dnia 27 111,0 (17:36) do 27 536,7 (15:30) według ^NDX. Najbliższe poziomy w skali ^NDX: wsparcie 27 111,0 (dołek dnia z 17:36), opór 27 339,3 (EMA20). Tendencja 15m jest spadkowa, przewagę mają sprzedający (RSI 27). Ostatnia ważna wiadomość (15:48): „Wall Street zmierza ku najsłabszemu rokowi od 2022 roku z powodu obaw o AI i stopy”; dalej liczy się utrzymanie 27 111,0 lub wybicie 27 339,3.",
     "source": "fallback",
-    "generated_at_pl": "17:36",
-    "generated_at": "2026-12-31T16:36:12+00:00",
+    "generated_at_pl": "17:41",
+    "generated_at": "2026-12-31T16:41:08+00:00",
     "concrete": true,
     "analysis_version": 8,
     "facts_sig": {
-      "price": 27116.92,
+      "price": 27125.43,
       "trend": "SPADKOWY",
-      "move_now": "SPADKOWY",
+      "move_now": "KONSOLIDACJA",
       "price_symbol": "^NDX",
       "headline_ids": [],
       "selected_news": [
@@ -534,18 +534,19 @@
     },
     "refresh_reason": "dane publikowanej aktualizacji",
     "verified_levels": [
-      27116.92,
+      27125.43,
       27555.18,
       27536.72,
-      27113.0,
-      27339.6,
-      27517.0,
-      27339.6,
-      27374.6
+      27111.0,
+      27339.3,
+      27516.8,
+      27339.3,
+      27374.6,
+      27111.0
     ],
     "snapshot": {
-      "updated_at": "2026-12-31T17:35:54+01:00",
-      "quote_pl": "^NDX na żywo: 27 116,9 (-1,59% dziś), nie XTB",
+      "updated_at": "2026-12-31T17:41:02+01:00",
+      "quote_pl": "^NDX na żywo: 27 125,4 (-1,56% dziś), nie XTB",
       "trend_strong": true
     }
   },
@@ -567,10 +568,10 @@
       "Yahoo Finance NVDA: 20",
       "Yahoo Finance AAPL: 20",
       "Yahoo Finance MSFT: 20",
-      "Google News Nasdaq: 100",
+      "Google News Nasdaq: BLAD HTTPError",
       "Google News Fed: 100",
       "Google News Big Tech: 100",
-      "Google News Geopolitics: 90",
+      "Google News Geopolitics: 89",
       "Federal Reserve: 20"
     ],
     "push_sent": [],
@@ -940,15 +941,20 @@
   },
   "health": {
     "status": "warning",
-    "checked_at": "2026-12-31T17:36:12+01:00",
-    "message_pl": "Radar działa z ograniczeniami: Problem z podstawowym kanałem kontraktów: cena NQ=F z Yahoo ma 30 min. Radar automatycznie używa zapasowych danych: ^NDX na żywo.",
+    "checked_at": "2026-12-31T17:41:08+01:00",
+    "message_pl": "Radar działa z ograniczeniami: Problem z podstawowym kanałem kontraktów: cena NQ=F z Yahoo ma 36 min. Radar automatycznie używa zapasowych danych: ^NDX na żywo. Niedostępne źródła wiadomości: 1 z 18.",
     "issues": [
       {
         "code": "futures_feed",
         "severity": "critical",
-        "message": "Problem z podstawowym kanałem kontraktów: cena NQ=F z Yahoo ma 30 min. Radar automatycznie używa zapasowych danych: ^NDX na żywo.",
+        "message": "Problem z podstawowym kanałem kontraktów: cena NQ=F z Yahoo ma 36 min. Radar automatycznie używa zapasowych danych: ^NDX na żywo.",
         "auto_fallback": true,
         "fallback_source": "^NDX na żywo"
+      },
+      {
+        "code": "feeds_partial",
+        "severity": "warning",
+        "message": "Niedostępne źródła wiadomości: 1 z 18."
       }
     ],
     "auto_fixes": [
@@ -994,7 +1000,7 @@
       "cnbc_mismatch": false
     },
     "alerts": {},
-    "prepublish_at": "2026-12-31T17:36:12+01:00"
+    "prepublish_at": "2026-12-31T17:41:08+01:00"
   },
   "suppressed_phone_news": [
     "White House: tariff terms, applicable percentage thresholds to Haiti under section 213a of CBERA effective through Dec. 31, 2028",
