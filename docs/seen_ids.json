@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-31T19:21:04+00:00",
+  "updated_at": "2026-12-31T19:25:49+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -1037,7 +1037,9 @@
     "Trump: Cuban drones aren't dangerous if known to us - NBC": "Trump: Kubańskie drony nie są niebezpieczne, jeśli są nam znane – NBC",
     "S&P 500 posts weakest year since 2022 with just 5.8% gain as Nvidia drops to $3.2 trillion and Fed hikes rates twice": "S&P 500 notuje najsłabszy rok od 2022 r., osiągając zaledwie 5,8% wzrostu, gdy Nvidia spada do 3,2 biliona dolarów, a Fed dwukrotnie podnosi stopy procentowe",
     "Fed officials signal support for future interest rate hikes to curb inflation": "Przedstawiciele Fed sygnalizują wsparcie dla przyszłych podwyżek stóp procentowych w celu ograniczenia inflacji",
-    "JetBlue and Frontier plunge over 11% as oil’s surge hits airline and cruise stocks": "JetBlue i Frontier spadły o ponad 11% w wyniku gwałtownego wzrostu cen ropy uderzającego w akcje linii lotniczych i statków wycieczkowych"
+    "JetBlue and Frontier plunge over 11% as oil’s surge hits airline and cruise stocks": "JetBlue i Frontier spadły o ponad 11% w wyniku gwałtownego wzrostu cen ropy uderzającego w akcje linii lotniczych i statków wycieczkowych",
+    "Copper prices jump the most since July 2025 after Trump’s 15% tariff": "Ceny miedzi skaczą najbardziej od lipca 2025 r. po nałożeniu przez Trumpa 15% cła",
+    "S&P 500 Slides 1% on Final Day of 2026 as Copper Soars, Oil Jumps: Stock Market Today": "S&P 500 spada o 1% w ostatnim dniu 2026 r. w miarę wzrostu miedzi i skoków ropy: dzisiejsza giełda"
   },
   "notified_events": [
     {
@@ -1807,14 +1809,6 @@
       "title_pl": "Kontrakty na ropę WTI zamykają się na poziomie 78,93 USD za baryłkę",
       "url": "https://www.financialjuice.com/News/9910823/NYMEX-WTI-crude-futures-settle-at-7893-a-barrel-down-96-cents-120.aspx?xy=rss",
       "published_at": "2026-12-29T20:30+01:00",
-      "impact": 1
-    },
-    {
-      "id": "6e850498fa3bfcc0",
-      "title_original": "S&P 500 Lost Its 200-Day 229 Times. 22 Led to a 10% Fall for SP:SPX by AlgoNexta",
-      "title_pl": "S&P 500 stracił 200-dniowy okres 229 razy. 22 Doprowadziło do 10% spadku SP:SPX przez AlgoNexta",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQUotbGl0Q3NIeWp4c3FEaFRRUHNQTVJpVTBTOGNYWGFBYWowRk5CVkdtOHVtQ29qdzY3S241b0lqejY1SW1TaEU3SHdBa0wyWVJoWGRubzBMRzBnQ25mV1l2NHgxcWplMDY0XzVDc0ExU0tuekNKdzJZUEJQV3lEcFJZZ0h2ME9UYXFwd3ZxblVKSTVYTU0weXk3TVBWTFJ2WElIZA?oc=5",
-      "published_at": "2026-12-29T20:23+01:00",
       "impact": 1
     },
     {
