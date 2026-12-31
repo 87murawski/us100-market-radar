@@ -1,25 +1,25 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-31T08:16:04+01:00",
-  "updated_time_pl": "08:16",
-  "updated_label": "Aktualizacja: 08:16 (czas PL)",
+  "updated_at": "2026-12-31T08:21:23+01:00",
+  "updated_time_pl": "08:21",
+  "updated_label": "Aktualizacja: 08:21 (czas PL)",
   "market": {
     "symbol": "NQ=F",
-    "label": "US100 (NQ=F · CNBC · notowanie z 08:14, sprzed 2 min · nie XTB)",
-    "price": 27715.0,
-    "price_pl": "27 715,0",
+    "label": "US100 (NQ=F · CNBC · notowanie z 08:19, sprzed 2 min · nie XTB)",
+    "price": 27714.25,
+    "price_pl": "27 714,2",
     "prev_close": 27795.5,
-    "change_pct": -0.29,
+    "change_pct": -0.292,
     "change_pl": "-0,29% · vs NQ=F na zamknięciu sesji USA",
     "market_open": true,
     "data_stale": false,
     "status": "OTWARTY",
-    "last_trade_pl": "31.12.2026 08:14",
-    "last_trade_ts": 1798701240,
+    "last_trade_pl": "31.12.2026 08:19",
+    "last_trade_ts": 1798701540,
     "day_high": 27884.0,
     "day_low": 27710.0,
     "data_ok": true,
-    "note": "Cena kontraktu futures NQ=F z CNBC: notowanie z 08:14, sprzed 2 min; może różnić się od XTB. Tendencja i strzałka 'teraz' są liczone z NQ=F. Zmiana vs NQ=F na zamknięciu sesji USA: 27 795,50.",
+    "note": "Cena kontraktu futures NQ=F z CNBC: notowanie z 08:19, sprzed 2 min; może różnić się od XTB. Tendencja i strzałka 'teraz' są liczone z NQ=F. Zmiana vs NQ=F na zamknięciu sesji USA: 27 795,50.",
     "live_qqq": null,
     "change_reference": "vs NQ=F na zamknięciu sesji USA",
     "delay_minutes": 2,
@@ -28,27 +28,27 @@
     "day_range_provider": "CNBC",
     "change_basis": {
       "symbol": "NQ=F",
-      "price": 27715.0,
+      "price": 27714.25,
       "reference": 27795.5
     },
     "futures_selection": {
       "Yahoo Finance": "2026-12-31T08:04:59+01:00",
-      "CNBC": "2026-12-31T08:14:00+01:00",
+      "CNBC": "2026-12-31T08:19:00+01:00",
       "selected": "CNBC"
     }
   },
   "trend": {
     "status": "SPADKOWY",
-    "basis": "Trend: NQ=F (notowanie z 08:14, sprzed 2 min) · 15m",
+    "basis": "Trend: NQ=F (notowanie z 08:19, sprzed 2 min) · 15m",
     "detail": "EMA20 < EMA50 · RSI 31",
-    "ema5": 27742.13,
-    "ema20": 27778.38,
-    "ema50": 27818.24,
-    "rsi14": 30.8,
-    "atr14": 32.22,
-    "ema_gap_atr": -1.237,
-    "ema20_slope_1h": -20.48,
-    "close_15m": 27715.0,
+    "ema5": 27732.84,
+    "ema20": 27772.27,
+    "ema50": 27814.16,
+    "rsi14": 30.7,
+    "atr14": 30.92,
+    "ema_gap_atr": -1.355,
+    "ema20_slope_1h": -23.39,
+    "close_15m": 27714.25,
     "strength": 0,
     "confirmed": true,
     "edge_strong": true,
@@ -58,8 +58,8 @@
       "status": "SPADKOWY",
       "label": "teraz",
       "basis": "1m · ostatnie 25 min · NQ=F",
-      "bar_ts": 1798701240,
-      "range_high": 27747.0,
+      "bar_ts": 1798701540,
+      "range_high": 27744.75,
       "range_low": 27710.0,
       "source": "NQ=F"
     }
@@ -153,7 +153,7 @@
     {
       "id": "1fd9ece26a499feb",
       "source": "FinancialJuice",
-      "url": "https://www.financialjuice.com/News/9912307/Saudi-led-coalition-intercepted-ballistic-missile-launched-by-Yemens-Houthis-toward-Riyadh.aspx?xy=rss",
+      "url": "https://www.financialjuice.com/News/9912307/Saudi-led-coalition-intercepted-ballistic-missile-launched-by-Yemens-Houthis-toward-Riyadh.aspx",
       "title_original": "Saudi-led coalition: intercepted ballistic missile launched by Yemen's Houthis toward Riyadh",
       "published_at": "2026-12-31T01:29+01:00",
       "time_pl": "01:29",
@@ -195,7 +195,7 @@
     {
       "id": "57d9c1163f6f51c1",
       "source": "FinancialJuice",
-      "url": "https://www.financialjuice.com/News/9912222/Yemens-Houthis-demand-evacuation-of-commercial-tower-in-Riyadh-military-spokesperson-says-it-is-a-military-target.aspx?xy=rss",
+      "url": "https://www.financialjuice.com/News/9912222/Yemens-Houthis-demand-evacuation-of-commercial-tower-in-Riyadh-military-spokesperson-says-it-is-a-military-target.aspx",
       "title_original": "Yemen's Houthis demand evacuation of commercial tower in Riyadh: military spokesperson says it is a military target",
       "published_at": "2026-12-30T23:53+01:00",
       "time_pl": "30.12 23:53",
@@ -248,13 +248,13 @@
       "impact": 1,
       "direction": "SPADKOWY",
       "ai": "fallback",
+      "translated_by": "mt",
       "pierwsza_publikacja": "2026-12-30T22:01+00:00",
       "wplyw_spozniona": true,
       "wplyw": 1,
       "wplyw_pl": "minimalny",
       "wplyw_powod": "zapowiedź protokołu Fed (spóźniona, agregator)",
       "sentiment_pl": "NIEKORZYSTNA",
-      "translated_by": "mt",
       "server_verified": true
     },
     {
@@ -282,7 +282,7 @@
     {
       "id": "864be976fc43d956",
       "source": "FinancialJuice",
-      "url": "https://www.financialjuice.com/News/9911990/Hackers-unsuccessfully-tried-to-compromise-Anthropic-at-the-same-time-as-Googles-breach---Source-GOOGL-ANT.aspx?xy=rss",
+      "url": "https://www.financialjuice.com/News/9911990/Hackers-unsuccessfully-tried-to-compromise-Anthropic-at-the-same-time-as-Googles-breach---Source-GOOGL-ANT.aspx",
       "title_original": "Hackers unsuccessfully tried to compromise Anthropic at the same time as Google's breach - Source $GOOGL $ANT",
       "published_at": "2026-12-30T19:32+01:00",
       "time_pl": "30.12 19:32",
@@ -302,14 +302,14 @@
     }
   ],
   "analysis": {
-    "text_pl": "(08:16) NQ=F: 27 715,0 (-0,29% dziś), CNBC, notowanie z 08:14, sprzed 2 min, nie XTB; ostatnio -18 pkt w 30 min, -66 pkt w 60 min; zakres dnia 27 710,0 (08:00) do 27 884,0 (03:45) według NQ=F. Najbliższe poziomy w skali NQ=F: wsparcie 27 631,0 (lokalny dołek 15m z 30.12 20:30), opór 27 764,5 (lokalny dołek 15m z 00:15 / lokalny dołek 15m z 06:15). Tendencja 15m jest spadkowa, przewagę mają sprzedający (RSI 31). Brak nowych ważnych wiadomości; dalej liczy się utrzymanie 27 631,0 lub wybicie 27 764,5.",
+    "text_pl": "(08:21) NQ=F: 27 714,2 (-0,29% dziś), CNBC, notowanie z 08:19, sprzed 2 min, nie XTB; ostatnio -29 pkt w 30 min, -61 pkt w 60 min; zakres dnia 27 710,0 (08:00) do 27 884,0 (03:45) według NQ=F. Najbliższe poziomy w skali NQ=F: wsparcie 27 631,0 (lokalny dołek 15m z 30.12 20:30), opór 27 764,5 (lokalny dołek 15m z 00:15 / lokalny dołek 15m z 06:15). Tendencja 15m jest spadkowa, przewagę mają sprzedający (RSI 31). Brak nowych ważnych wiadomości; dalej liczy się utrzymanie 27 631,0 lub wybicie 27 764,5.",
     "source": "fallback",
-    "generated_at_pl": "08:16",
-    "generated_at": "2026-12-31T07:16:08+00:00",
+    "generated_at_pl": "08:21",
+    "generated_at": "2026-12-31T07:21:27+00:00",
     "concrete": true,
     "analysis_version": 8,
     "facts_sig": {
-      "price": 27715.0,
+      "price": 27714.25,
       "trend": "SPADKOWY",
       "move_now": "SPADKOWY",
       "price_symbol": "NQ=F",
@@ -321,19 +321,19 @@
     },
     "refresh_reason": "dane publikowanej aktualizacji",
     "verified_levels": [
-      27715.0,
+      27714.25,
       27795.5,
       27884.0,
       27710.0,
-      27778.4,
-      27818.2,
+      27772.3,
+      27814.2,
       27764.5,
-      27778.4,
+      27795.5,
       27631.0
     ],
     "snapshot": {
-      "updated_at": "2026-12-31T08:16:04+01:00",
-      "quote_pl": "NQ=F: 27 715,0 (-0,29% dziś), CNBC, notowanie z 08:14, sprzed 2 min, nie XTB",
+      "updated_at": "2026-12-31T08:21:23+01:00",
+      "quote_pl": "NQ=F: 27 714,2 (-0,29% dziś), CNBC, notowanie z 08:19, sprzed 2 min, nie XTB",
       "trend_strong": true
     }
   },
@@ -358,7 +358,7 @@
       "Google News Nasdaq: 100",
       "Google News Fed: 100",
       "Google News Big Tech: 100",
-      "Google News Geopolitics: 74",
+      "Google News Geopolitics: 69",
       "Federal Reserve: 20"
     ],
     "push_sent": [],
@@ -603,7 +603,7 @@
   },
   "health": {
     "status": "ok",
-    "checked_at": "2026-12-31T08:16:08+01:00",
+    "checked_at": "2026-12-31T08:21:27+01:00",
     "message_pl": "Automatyczna kontrola danych: wszystko w porządku.",
     "issues": [],
     "auto_fixes": [],
@@ -611,7 +611,7 @@
       {
         "source": "^NDX",
         "type": "cena kontraktu względem indeksu",
-        "difference_pct": 0.58,
+        "difference_pct": 0.577,
         "ok": true
       }
     ],
@@ -646,7 +646,7 @@
       "cnbc_mismatch": false
     },
     "alerts": {},
-    "prepublish_at": "2026-12-31T08:16:08+01:00"
+    "prepublish_at": "2026-12-31T08:21:27+01:00"
   },
   "suppressed_phone_news": [
     "White House: tariff terms, applicable percentage thresholds to Haiti under section 213a of CBERA effective through Dec. 31, 2028",
