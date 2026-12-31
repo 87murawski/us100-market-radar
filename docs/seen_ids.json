@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-31T02:31:25+00:00",
+  "updated_at": "2026-12-31T02:35:49+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -439,7 +439,9 @@
     "e894565624cccc62": "2026-12-30T23:08:38+00:00",
     "5f2b3c96c57d905d": "2026-12-30T23:31:22+00:00",
     "1fd9ece26a499feb": "2026-12-31T00:31:26+00:00",
-    "7ced932ddeb54976": "2026-12-31T00:41:17+00:00"
+    "7ced932ddeb54976": "2026-12-31T00:41:17+00:00",
+    "4d17a537aa7eaf54": "2026-12-31T02:35:49+00:00",
+    "976e4773017ecf67": "2026-12-31T02:35:49+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -858,7 +860,9 @@
     "Yemen's Houthis demand evacuation of commercial tower in Riyadh: military spokesperson says it is a military target": "Hutsi z Jemenu żądają ewakuacji wieżowca komercyjnego w Rijadzie: rzecznik wojskowy twierdzi, że jest to cel wojskowy",
     "Cybersecurity Stocks Climb After Google AI Code Theft Highlights Attack Risks": "Akcje cyberbezpieczeństwa rosną po kradzieży kodu Google AI, która podkreśla ryzyko ataku",
     "Wednesday’s Charts – The S&P 500 Slides Further Below Its Key Averages as the 30-Year Yield and Dollar Climb": "Środowe wykresy – S&P 500 spada dalej poniżej swoich kluczowych średnich w miarę 30-letniej rentowności i wzrostu dolara",
-    "Saudi-led coalition: intercepted ballistic missile launched by Yemen's Houthis toward Riyadh": "Koalicja pod przewodnictwem Arabii Saudyjskiej: przechwycona rakieta balistyczna wystrzelona przez jemeńskich Houthi w stronę Riyadu"
+    "Saudi-led coalition: intercepted ballistic missile launched by Yemen's Houthis toward Riyadh": "Koalicja pod przewodnictwem Arabii Saudyjskiej: przechwycona rakieta balistyczna wystrzelona przez jemeńskich Houthi w stronę Riyadu",
+    "Trump weighs fresh Iran strikes as Hormuz tensions threaten escalation - report": "Trump rozważa nowe ataki Iranu w związku z groźbą eskalacji napięć w Hormuzie – raport",
+    "Exclusive-China reliant on foreign chipmaking gear as US curbs loom, records show": "Z danych wynika, że ​​wyłącznie Chiny są uzależnione od zagranicznego sprzętu do produkcji chipów w obliczu zbliżających się ograniczeń w USA"
   },
   "notified_events": [
     {
@@ -2166,6 +2170,22 @@
       "url": "https://www.investing.com/news/stock-market-news/us-airlines-urge-trump-not-to-impose-10-tariffs-on-imports-of-brazilian-airplanes-5108389",
       "published_at": "2026-12-31T01:30+01:00",
       "impact": 5
+    },
+    {
+      "id": "4d17a537aa7eaf54",
+      "title_original": "Trump weighs fresh Iran strikes as Hormuz tensions threaten escalation - report",
+      "title_pl": "Trump rozważa nowe ataki Iranu w związku z groźbą eskalacji napięć w Hormuzie – raport",
+      "url": "https://www.investing.com/news/economy-news/trump-weighs-fresh-iran-strikes-as-hormuz-tensions-threaten-escalation--report-5108429",
+      "published_at": "2026-12-31T03:32+01:00",
+      "impact": 3
+    },
+    {
+      "id": "976e4773017ecf67",
+      "title_original": "Exclusive-China reliant on foreign chipmaking gear as US curbs loom, records show",
+      "title_pl": "Z danych wynika, że wyłącznie Chiny są uzależnione od zagranicznego sprzętu do produkcji chipów w obliczu zbliżających się ograniczeń w USA",
+      "url": "https://www.investing.com/news/stock-market-news/exclusivechina-reliant-on-foreign-chipmaking-gear-as-us-curbs-loom-records-show-5108425",
+      "published_at": "2026-12-31T03:24+01:00",
+      "impact": 2
     }
   ],
   "push_retry": {}
