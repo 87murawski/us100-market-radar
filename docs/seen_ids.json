@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-31T23:11:21+00:00",
+  "updated_at": "2026-12-31T23:16:03+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -551,7 +551,8 @@
     "e581983947adbcf0": "2026-12-31T22:51:09+00:00",
     "32abdf71a4d555e4": "2026-12-31T22:51:09+00:00",
     "bb8d544b8bd601d9": "2026-12-31T23:01:35+00:00",
-    "1d6782668c86dbb4": "2026-12-31T23:01:35+00:00"
+    "1d6782668c86dbb4": "2026-12-31T23:01:35+00:00",
+    "d51fbb8902985a05": "2026-12-31T23:16:03+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -1087,7 +1088,8 @@
     "Stocks Fall as Oil, Treasury Yields Jump on Prospect of Attack on Iran": "Giełdy spadają wraz z ropą naftową, rentowności obligacji skarbowych skaczą w związku z perspektywą ataku na Iran",
     "Canada’s PM Carney: Canada is closely examining new U.S. tariffs and will act to protect Canadian workers and businesses if imposed": "Premier Kanady Carney: Kanada dokładnie analizuje nowe amerykańskie cła i podejmie działania, aby chronić kanadyjskich pracowników i przedsiębiorstwa, jeśli zostaną wprowadzone",
     "Canada's PM Carney: tariff measures are completely unjustified and breach U.S. commitments under Canada-US-Mexico pact": "Premier Kanady Carney: środki taryfowe są całkowicie nieuzasadnione i naruszają zobowiązania USA wynikające z paktu Kanada-USA-Meksyk",
-    "Wall Street closes 2026 with weakest gains in four years as S&P 500 logs rare losing streak": "Wall Street zamyka rok 2026 najsłabszymi wzrostami od czterech lat, podczas gdy S&P 500 odnotowuje rzadką passę spadków"
+    "Wall Street closes 2026 with weakest gains in four years as S&P 500 logs rare losing streak": "Wall Street zamyka rok 2026 najsłabszymi wzrostami od czterech lat, podczas gdy S&P 500 odnotowuje rzadką passę spadków",
+    "Trump to impose 35% tariff on Canadian auto imports": "Trump nałoży 35% cło na import samochodów z Kanady"
   },
   "notified_events": [
     {
@@ -2882,6 +2884,14 @@
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeDc3SUxRZFVJaWFPa3UwUkQ1UlQzRkJieHRvQlNtQWwwR0MwbmFkLTRnekFGdTh1TElPT1dwR2FIV1lZbWNGS2xRRDRIUnFvRjBhZTJIZ0VJRnRvRmdSM1Q3Q28wMm9Yd0w1RTdTZUFDU0Y3b2JOOGsyWXhaNF8tbWlEZjZsQjFXSzB6NEtrTG9QRkszVk5STks0d2JtVGNXd2ZV?oc=5",
       "published_at": "2026-12-31T23:34+01:00",
       "impact": 1
+    },
+    {
+      "id": "d51fbb8902985a05",
+      "title_original": "Trump to impose 35% tariff on Canadian auto imports",
+      "title_pl": "Trump nałoży 35% cło na import samochodów z Kanady",
+      "url": "https://www.investing.com/news/economy-news/trump-to-impose-35-tariff-on-canadian-auto-imports-5109511",
+      "published_at": "2027-01-01T00:08+01:00",
+      "impact": 3
     }
   ],
   "push_retry": {}
