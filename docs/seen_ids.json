@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-31T19:15:59+00:00",
+  "updated_at": "2026-12-31T19:21:04+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -2768,7 +2768,7 @@
     {
       "id": "c11aa84bb22bcae6",
       "title_original": "The Fed Now Lists an AI Spending Pullback as a Risk to the Economy, and Nvidia Stock Is Down 27%",
-      "title_pl": "Fed wymienia spadek wydatków na AI jako ryzyko dla gospodarki, akcje Nvidia w dół o 27%",
+      "title_pl": "Fed wymienia spadek wydatków na AI jako ryzyko dla gospodarki, akcje Nvidii w dół",
       "url": "https://247wallst.com/investing/2026/12/31/the-fed-now-lists-an-ai-spending-pullback-as-a-risk-to-the-economy-and-nvidia-stock-is-down-27/?.tsrc=rss",
       "published_at": "2026-12-31T18:32+01:00",
       "impact": 2
@@ -2800,7 +2800,7 @@
     {
       "id": "e834c76604666588",
       "title_original": "Traders expect three Fed rate hikes by June as inflation risks rise",
-      "title_pl": "Handlowcy oczekują trzech podwyżek stóp przez Fed do czerwca w obliczu rosnących ryzyk inflacyjnych",
+      "title_pl": "Handlowcy spodziewają się trzech podwyżek stóp przez Fed do czerwca w obliczu rosnących ryzyc inflacyjnych",
       "url": "https://www.investing.com/news/economy-news/traders-expect-three-fed-rate-hikes-by-june-as-inflation-risks-rise-5109006",
       "published_at": "2026-12-31T19:23+01:00",
       "impact": 4

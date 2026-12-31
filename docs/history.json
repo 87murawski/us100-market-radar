@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-31T20:01:37+01:00",
-  "updated_label": "Historia zaktualizowana: 31.12.2026 20:01 (czas PL)",
+  "updated_at": "2026-12-31T20:21:04+01:00",
+  "updated_label": "Historia zaktualizowana: 31.12.2026 20:21 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2026-12-31T18:55:51+00:00",
   "last_headline_attempt_at": "2026-12-31T18:55:51+00:00",
@@ -70,9 +70,9 @@
     },
     {
       "id": "e834c76604666588",
-      "title_pl": "Handlowcy oczekują trzech podwyżek stóp przez Fed do czerwca w obliczu rosnących ryzyk inflacyjnych",
+      "title_pl": "Handlowcy spodziewają się trzech podwyżek stóp przez Fed do czerwca w obliczu rosnących ryzyc inflacyjnych",
       "title_original": "Traders expect three Fed rate hikes by June as inflation risks rise",
-      "summary_pl": "Perspektywa agresywnego zacieśniania polityki monetarnej podnosi rentowności obligacji i silnie uderza w sektory wzrostowe.",
+      "summary_pl": "Perspektywa agresywnego zacieśniania polityki monetarnej przez Fed mocno ogranicza apetyt na ryzykowne aktywa technologiczne.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "SPADKOWY",
@@ -150,7 +150,7 @@
     },
     {
       "id": "c11aa84bb22bcae6",
-      "title_pl": "Fed wymienia spadek wydatków na AI jako ryzyko dla gospodarki, akcje Nvidia w dół o 27%",
+      "title_pl": "Fed wymienia spadek wydatków na AI jako ryzyko dla gospodarki, akcje Nvidii w dół",
       "title_original": "The Fed Now Lists an AI Spending Pullback as a Risk to the Economy, and Nvidia Stock Is Down 27%",
       "summary_pl": "Fed wskazuje ryzyko dla gospodarki, co jest niekorzystne dla US100.",
       "category": "MAKRO",
@@ -4240,7 +4240,7 @@
       "date_pl": "czwartek, 31.12.2026",
       "headline_pl": "Rentowność 10-letnich obligacji USA rośnie powyżej 5; Nowe ograniczenia eksportu chipów i incydent z Gemini AI",
       "headline_source": "fallback",
-      "items_sig": "55539ef9c45e",
+      "items_sig": "10dcbdf5b0aa",
       "items": [
         {
           "id": "d7eb908cd320b4d0",
@@ -4305,9 +4305,9 @@
         },
         {
           "id": "e834c76604666588",
-          "title_pl": "Handlowcy oczekują trzech podwyżek stóp przez Fed do czerwca w obliczu rosnących ryzyk inflacyjnych",
+          "title_pl": "Handlowcy spodziewają się trzech podwyżek stóp przez Fed do czerwca w obliczu rosnących ryzyc inflacyjnych",
           "title_original": "Traders expect three Fed rate hikes by June as inflation risks rise",
-          "summary_pl": "Perspektywa agresywnego zacieśniania polityki monetarnej podnosi rentowności obligacji i silnie uderza w sektory wzrostowe.",
+          "summary_pl": "Perspektywa agresywnego zacieśniania polityki monetarnej przez Fed mocno ogranicza apetyt na ryzykowne aktywa technologiczne.",
           "category": "WAŻNE",
           "impact": 4,
           "direction": "SPADKOWY",
@@ -4385,7 +4385,7 @@
         },
         {
           "id": "c11aa84bb22bcae6",
-          "title_pl": "Fed wymienia spadek wydatków na AI jako ryzyko dla gospodarki, akcje Nvidia w dół o 27%",
+          "title_pl": "Fed wymienia spadek wydatków na AI jako ryzyko dla gospodarki, akcje Nvidii w dół",
           "title_original": "The Fed Now Lists an AI Spending Pullback as a Risk to the Economy, and Nvidia Stock Is Down 27%",
           "summary_pl": "Fed wskazuje ryzyko dla gospodarki, co jest niekorzystne dla US100.",
           "category": "MAKRO",
