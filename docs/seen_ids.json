@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-31T21:05:51+00:00",
+  "updated_at": "2026-12-31T21:11:01+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -1756,14 +1756,6 @@
       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQZFhWNkR6cTBWcFJwOGhJcEh1OWpRV2NpcjUwRUVrTXhrYjdTMVR5WlJxdlI5Rjl4cndHeDFkWks3X011RVpBTjVEWnl5bHBRM3E2azRkaVdYNER0bDl5cElhT1BKUmxyYWNwN0dldHZWNmdsLXkxSXJfZ3FnUHlyekxUX3RrZi11cGdvamJzcHE4UkY0TnFheXZUb1BUS1FMODI0cWh3dEdkMzZITFJCQWJMdkZHOXMwM3UzR2ZQbWhJZmQ0NVktM3l2NGwxbWs?oc=5",
       "published_at": "2026-12-29T22:25+01:00",
       "impact": 2
-    },
-    {
-      "id": "03cd988b619346a1",
-      "title_original": "S&P 500, Nasdaq end lower as AI worries, rising yields stir caution",
-      "title_pl": "Nasdaq i S&P 500 kończą sesję spadkami z powodu obaw o AI i rosnących rentowności",
-      "url": "https://www.investing.com/news/economy-news/us-stock-futures-slip-as-ai-trade-and-cuba-jitters-persist-yields-jump-5105892",
-      "published_at": "2026-12-29T22:06+01:00",
-      "impact": 3
     },
     {
       "id": "27ab1ab84ce0a951",
