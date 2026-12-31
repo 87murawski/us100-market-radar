@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-31T18:41:02+00:00",
+  "updated_at": "2026-12-31T18:46:02+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -527,7 +527,8 @@
     "d92cdc50ceaa1945": "2026-12-31T17:51:02+00:00",
     "12f9cd2d8d4ae86f": "2026-12-31T18:05:48+00:00",
     "abb794e672b4d358": "2026-12-31T18:25:50+00:00",
-    "e834c76604666588": "2026-12-31T18:31:18+00:00"
+    "e834c76604666588": "2026-12-31T18:31:18+00:00",
+    "60a705179f8587ae": "2026-12-31T18:46:02+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -1028,7 +1029,8 @@
     "2026's economic takeaways: sticky inflation, Fed hikes, declining egg prices": "Wnioski gospodarcze na rok 2026: utrzymująca się inflacja, podwyżki Fed, spadające ceny jaj",
     "Traders expect three Fed rate hikes by June as inflation risks rise": "Traderzy spodziewają się trzech podwyżek stóp procentowych Fed do czerwca w związku ze wzrostem ryzyka inflacji",
     "Trump imposes 15% tariff on refined copper imports, jolting metals and stock markets": "Trump nakłada 15% cło na import rafinowanej miedzi, wstrząsające metale i giełdy",
-    "Markets dip, oil prices soar and Treasury yields rise to close out a turbulent 2026": "Rynki spadają, ceny ropy gwałtownie rosną, a rentowności obligacji skarbowych rosną, kończąc burzliwy rok 2026"
+    "Markets dip, oil prices soar and Treasury yields rise to close out a turbulent 2026": "Rynki spadają, ceny ropy gwałtownie rosną, a rentowności obligacji skarbowych rosną, kończąc burzliwy rok 2026",
+    "Trump: Cuban drones aren't dangerous if known to us - NBC": "Trump: Kubańskie drony nie są niebezpieczne, jeśli są nam znane – NBC"
   },
   "notified_events": [
     {
@@ -1836,14 +1838,6 @@
       "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQdzZjRjdWMmRJa0ZUcmFhbGJmVllsX29aUDNhdUtSVG01ZGZfZ2h0UGxLX1BOc2pwcVVKWm1nN3ZUOHhvekN4N2NaMU43ekJPUUo5QXVERmRFRnh1eXlkWW95QkhETHVkUGVSZFQzbXhyX05vM0dwMVVrbGNabFZESXhXUDJNZG50WGs1ZWRLVV9jelNpTmVWMXQxTXBLeUNsa2w5OGlyU3NYMkRTallOLUFPX21aZjJucEw5WFhpeXlzQW1oeVROaFc0ekt5d1Y0b0NqNTl3bXk2OGstTWtTYVJscmFMNXlhdHhPYkZBZEJmQ3NRVGFucXItT0xSRHQ1NmtkVHlRRQ?oc=5",
       "published_at": "2026-12-29T19:48+01:00",
       "impact": 1
-    },
-    {
-      "id": "49acfae0fe76184e",
-      "title_original": "Net-zero economy? GDP could show no growth at the end of 2026 — but don’t be fooled.",
-      "title_pl": "Gospodarka zerowa netto? PKB może nie wykazywać wzrostu na koniec 2026 r. – ale nie dajcie się zwieść.",
-      "url": "https://www.marketwatch.com/story/net-zero-economy-gdp-could-show-no-growth-at-the-end-of-2026-but-dont-be-fooled-19fd449b?mod=mw_rss_topstories",
-      "published_at": "2026-12-29T19:43+01:00",
-      "impact": 2
     },
     {
       "id": "27ab1ab84ce0a951",
@@ -2829,9 +2823,17 @@
       "id": "e834c76604666588",
       "title_original": "Traders expect three Fed rate hikes by June as inflation risks rise",
       "title_pl": "Traderzy spodziewają się trzech podwyżek stóp procentowych Fed do czerwca w związku ze wzrostem ryzyka inflacji",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTFRvOTJDZmJIemJfN0M3OHNkaWNsZmExUklvWUxuRGN2RmNnNmpTVzVjQUVORE54UnNkN0tsZHRoejhkYjdGWnJjT2ZvRFlJZDJ3Z1Y1S1lNS3F1OElTX3Qzc0pmcmttMmF5NHhkand4MHFlR1UxOWwwcXdtbzRqV0ljMVctYlRES2Q2ZEttMnVpdmVWTXBqd2JwalFtN2RuY1JnbXd4cUhZWGpYVFE?oc=5",
+      "url": "https://www.investing.com/news/economy-news/traders-expect-three-fed-rate-hikes-by-june-as-inflation-risks-rise-5109006",
       "published_at": "2026-12-31T19:23+01:00",
       "impact": 4
+    },
+    {
+      "id": "60a705179f8587ae",
+      "title_original": "Trump: Cuban drones aren't dangerous if known to us - NBC",
+      "title_pl": "Trump: Kubańskie drony nie są niebezpieczne, jeśli są nam znane – NBC",
+      "url": "https://www.financialjuice.com/News/9913213/Trump-Cuban-drones-arent-dangerous-if-known-to-us---NBC.aspx?xy=rss",
+      "published_at": "2026-12-31T19:45+01:00",
+      "impact": 3
     }
   ],
   "push_retry": {}
