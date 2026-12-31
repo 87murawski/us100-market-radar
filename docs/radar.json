@@ -1,35 +1,35 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-31T15:21:09+01:00",
-  "updated_time_pl": "15:21",
-  "updated_label": "Aktualizacja: 15:22 (czas PL)",
+  "updated_at": "2026-12-31T15:25:54+01:00",
+  "updated_time_pl": "15:25",
+  "updated_label": "Aktualizacja: 15:26 (czas PL)",
   "market": {
     "symbol": "NQ=F",
-    "label": "US100 (NQ=F · CNBC · notowanie z 15:19, sprzed 2 min · nie XTB)",
-    "price": 27716.0,
-    "price_pl": "27 716,0",
-    "prev_close": 27794.1,
-    "change_pct": -0.281,
+    "label": "US100 (NQ=F · CNBC · notowanie z 15:23, sprzed 2 min · nie XTB)",
+    "price": 27702.0,
+    "price_pl": "27 702,0",
+    "prev_close": 27779.23,
+    "change_pct": -0.278,
     "change_pl": "-0,28% · zmiana QQQ vs zamknięcie QQQ",
     "market_open": true,
     "data_stale": false,
     "status": "OTWARTY",
-    "last_trade_pl": "31.12.2026 15:19",
-    "last_trade_ts": 1798726740,
+    "last_trade_pl": "31.12.2026 15:23",
+    "last_trade_ts": 1798726980,
     "day_high": 27884.0,
     "day_low": 27584.25,
     "data_ok": true,
-    "note": "Cena kontraktu futures NQ=F z CNBC: notowanie z 15:19, sprzed 2 min; może różnić się od XTB. Tendencja i strzałka 'teraz' są liczone na żywo z QQQ. Podana zmiana procentowa dotyczy QQQ względem jego poprzedniego zamknięcia (669,63), a nie NQ=F.",
+    "note": "Cena kontraktu futures NQ=F z CNBC: notowanie z 15:23, sprzed 2 min; może różnić się od XTB. Tendencja i strzałka 'teraz' są liczone na żywo z QQQ. Podana zmiana procentowa dotyczy QQQ względem jego poprzedniego zamknięcia (669,63), a nie NQ=F.",
     "live_qqq": {
       "symbol": "QQQ",
-      "price": 667.75,
+      "price": 667.77,
       "prev_close": 669.63,
-      "change_pct": -0.281,
-      "time_pl": "15:20",
-      "time_ts": 1798726853,
-      "label": "QQQ na żywo: -0,28% (15:20) · nie XTB",
-      "change_15m_pct": 0.037,
-      "change_15m_label": "15 min: +0,04%"
+      "change_pct": -0.278,
+      "time_pl": "15:25",
+      "time_ts": 1798727133,
+      "label": "QQQ na żywo: -0,28% (15:25) · nie XTB",
+      "change_15m_pct": 0.034,
+      "change_15m_label": "15 min: +0,03%"
     },
     "change_reference": "zmiana QQQ vs zamknięcie QQQ",
     "delay_minutes": 2,
@@ -39,13 +39,13 @@
     "change_from": "QQQ",
     "change_basis": {
       "symbol": "QQQ",
-      "price": 667.75,
+      "price": 667.77,
       "reference": 669.63,
       "reference_date": "2026-12-30"
     },
     "futures_selection": {
       "Yahoo Finance": "2026-12-31T15:04:59+01:00",
-      "CNBC": "2026-12-31T15:19:00+01:00",
+      "CNBC": "2026-12-31T15:23:00+01:00",
       "selected": "CNBC"
     },
     "reference_check": {
@@ -84,34 +84,56 @@
   },
   "trend": {
     "status": "BRAK PRZEWAGI",
-    "basis": "Trend na żywo: QQQ 15:20",
+    "basis": "Trend na żywo: QQQ 15:25",
     "detail": "EMA20 < EMA50 · RSI 53 · QQQ -0,28% (przed sesją)",
-    "ema5": 667.29,
-    "ema20": 667.13,
-    "ema50": 668.5,
-    "rsi14": 53.3,
-    "atr14": 1.09,
-    "ema_gap_atr": -1.261,
-    "ema20_slope_1h": 0.21,
-    "close_15m": 667.75,
+    "ema5": 667.23,
+    "ema20": 667.1,
+    "ema50": 668.49,
+    "rsi14": 53.5,
+    "atr14": 1.11,
+    "ema_gap_atr": -1.253,
+    "ema20_slope_1h": 0.19,
+    "close_15m": 667.77,
     "strength": 50,
     "confirmed": false,
     "edge_strong": false,
     "interval": "15m",
     "source": "QQQ",
-    "source_time_pl": "15:20",
-    "source_change_pct": -0.281,
+    "source_time_pl": "15:25",
+    "source_change_pct": -0.278,
     "move_now": {
       "status": "KONSOLIDACJA",
       "label": "teraz",
       "basis": "1m · ostatnie 25 min · QQQ",
-      "bar_ts": 1798726853,
+      "bar_ts": 1798727133,
       "range_high": 667.97,
-      "range_low": 667.0,
+      "range_low": 667.14,
       "source": "QQQ"
     }
   },
   "news": [
+    {
+      "id": "09d448b7484b54f9",
+      "source": "Google News Nasdaq / Finviz",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZHNHX1hwUVVzeUFNbnZ4YWo2Y2dEZWk1MHVpUFNiUWNJa1RYUUFkSlBMUDVPQnNNQzVubktWNHIya2VMMHVqTHVkZnd0RGlnQl9odjBvVHlDdF9PLUQ3MlNBUklrVjhGVjViRlZtcHBQMTFablJZRmoxdF9sU2IzMkpEMHFwano0RkV3?oc=5",
+      "title_original": "Stock Futures Stumble as Oil Adds to Investor Unease",
+      "published_at": "2026-12-31T15:18+01:00",
+      "time_pl": "15:18",
+      "title_pl": "Kontrakty terminowe na akcje tracą, ponieważ ropa naftowa zwiększa niepokój inwestorów",
+      "summary_pl": "Wiadomość rynkowa (Google News Nasdaq / Finviz) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "category": "RYNEK",
+      "impact": 1,
+      "direction": "SPADKOWY",
+      "ai": "fallback",
+      "pierwsza_publikacja": "2026-12-31T14:25+00:00",
+      "wplyw_spozniona": false,
+      "wplyw": 1,
+      "wplyw_pl": "minimalny",
+      "wplyw_powod": "pozostałe (agregator)",
+      "sentiment_pl": "NIEKORZYSTNA",
+      "translated_by": "mt",
+      "server_verified": true
+    },
     {
       "id": "38e539d2bfdded95",
       "source": "Google News Fed / Ag Bull Trading",
@@ -131,28 +153,6 @@
       "wplyw_pl": "niski",
       "wplyw_powod": "protokół Fed (agregator)",
       "sentiment_pl": "NIEKORZYSTNA",
-      "server_verified": true
-    },
-    {
-      "id": "6b3db1fefbdad244",
-      "source": "Google News Nasdaq / ChartMill",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQb0NDSFB2cHpLTk5rczN3OEVlRC12a2hHNFd3T3FtUFgySS1JRjh1VzVCOTdGRGlDdDZQNXZnLVZlOGFoUUFlNUpQeWh3Qkc0ZVBBX2w4QXF6bjQwa3JibGVlM3g1ZloxYTdzQlNydGJXOGdPX2Z1OWtOTk55d1lYNDdUS2o0UDFzZ01aMGV4R1h4NVBfU19jYlVMbHUwa282MUZlREgxamF3VXg4eW52dnBZQ1FuYVRHbXNUTA?oc=5",
-      "title_original": "S&P 500 Premarket Movers for December 31: Energy Gains, Airlines Decline",
-      "published_at": "2026-12-31T14:35+01:00",
-      "time_pl": "14:35",
-      "title_pl": "Zmiany przed sesją S&P 500 na 31 grudnia: zyski energii, spadek linii lotniczych",
-      "summary_pl": "Ogólny opis ruchu rynku (Google News Nasdaq / ChartMill).",
-      "category": "RYNEK",
-      "impact": 1,
-      "direction": "NEUTRALNY",
-      "ai": "fallback",
-      "translated_by": "mt",
-      "pierwsza_publikacja": "2026-12-31T14:05+00:00",
-      "wplyw_spozniona": true,
-      "sentiment_pl": "NEUTRALNA",
-      "wplyw": 1,
-      "wplyw_pl": "minimalny",
-      "wplyw_powod": "pozostałe (spóźniona, agregator)",
       "server_verified": true
     },
     {
@@ -487,14 +487,14 @@
     }
   ],
   "analysis": {
-    "text_pl": "(15:22) NQ=F: 27 716,0 (-0,28% wg QQQ), CNBC, notowanie z 15:19, sprzed 3 min, nie XTB; ostatnio +19 pkt w 30 min, +92 pkt w 60 min; zakres dnia 27 584,2 (14:00) do 27 884,0 (03:45) według NQ=F. Najbliższe poziomy w skali NQ=F: wsparcie 27 690,3 (EMA20 / lokalny dołek 15m z 11:15), opór 27 735,3 (lokalny szczyt 15m z 12:00). Tendencja 15m: brak wyraźnej przewagi żadnej ze stron (RSI 53). Ważny odczyt makro (14:30): Wnioski o zasiłek dla bezrobotnych (USA): 1,637 mln (prognoza 1,6545 mln, poprzednio 1,652 mln), poniżej prognozy; wiadomość (13:00): „Wall Street zmierza ku najsłabszemu roku od 2022 z powodu obaw o sztuczną inteligencję i podwyżki stóp”; kolejne wydarzenie: Zapasy gazu w USA (EIA) o 16:30.",
+    "text_pl": "(15:26) NQ=F: 27 702,0 (-0,28% wg QQQ), CNBC, notowanie z 15:23, sprzed 3 min, nie XTB; ostatnio +20 pkt w 30 min, +105 pkt w 60 min; zakres dnia 27 584,2 (14:00) do 27 884,0 (03:45) według NQ=F. Najbliższe poziomy w skali NQ=F: wsparcie 27 674,2 (EMA20 / lokalny dołek 15m z 11:15), opór 27 720,5 (lokalny szczyt 15m z 12:00). Tendencja 15m: brak wyraźnej przewagi żadnej ze stron (RSI 54). Ważny odczyt makro (14:30): Wnioski o zasiłek dla bezrobotnych (USA): 1,637 mln (prognoza 1,6545 mln, poprzednio 1,652 mln), poniżej prognozy; wiadomość (13:00): „Wall Street zmierza ku najsłabszemu roku od 2022 z powodu obaw o sztuczną inteligencję i podwyżki stóp”; kolejne wydarzenie: Zapasy gazu w USA (EIA) o 16:30.",
     "source": "fallback",
-    "generated_at_pl": "15:22",
-    "generated_at": "2026-12-31T14:22:59+00:00",
+    "generated_at_pl": "15:26",
+    "generated_at": "2026-12-31T14:26:01+00:00",
     "concrete": true,
     "analysis_version": 8,
     "facts_sig": {
-      "price": 27716.0,
+      "price": 27702.0,
       "trend": "BRAK PRZEWAGI",
       "move_now": "KONSOLIDACJA",
       "price_symbol": "NQ=F",
@@ -509,26 +509,26 @@
     },
     "refresh_reason": "dane publikowanej aktualizacji",
     "verified_levels": [
-      27716.0,
-      27794.1,
+      27702.0,
+      27779.23,
       27884.0,
       27584.25,
-      27690.3,
-      27747.1,
-      27735.3,
-      27747.1,
-      27690.3,
-      27667.6
+      27674.2,
+      27731.9,
+      27720.5,
+      27731.9,
+      27674.2,
+      27652.8
     ],
     "snapshot": {
-      "updated_at": "2026-12-31T15:21:09+01:00",
-      "quote_pl": "NQ=F: 27 716,0 (-0,28% wg QQQ), CNBC, notowanie z 15:19, sprzed 3 min, nie XTB",
+      "updated_at": "2026-12-31T15:25:54+01:00",
+      "quote_pl": "NQ=F: 27 702,0 (-0,28% wg QQQ), CNBC, notowanie z 15:23, sprzed 3 min, nie XTB",
       "trend_strong": false
     }
   },
   "meta": {
     "ai": "fallback",
-    "ai_note": "gemini-flash-latest: HTTP 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
+    "ai_note": "Gemini: ostatnie zapytanie nie powiodło się, użyto zapisanych tłumaczeń",
     "news_count": 17,
     "feeds": [
       "FinancialJuice: 100",
@@ -547,7 +547,7 @@
       "Google News Nasdaq: 100",
       "Google News Fed: 100",
       "Google News Big Tech: 100",
-      "Google News Geopolitics: 83",
+      "Google News Geopolitics: 80",
       "Federal Reserve: 20"
     ],
     "push_sent": [],
@@ -556,7 +556,7 @@
       "last_attempt_at": "2026-12-31T14:21:09+00:00",
       "last_ok": false,
       "last_success_at": "2026-12-31T14:05:58+00:00",
-      "analysis_ai_attempt_at": "2026-12-31T14:16:05+00:00",
+      "analysis_ai_attempt_at": "2026-12-31T14:25:54+00:00",
       "limited_models": {},
       "rate_limited": false,
       "submitted_news": [
@@ -887,12 +887,13 @@
       "The S&P 500 Isn't as Passive as Most Investors Think. Here's What Happens Behind the Scenes.": "2026-12-31T13:35:02+00:00",
       "Wall Street Thinks Nvidia Will Hit $233 in 2027. I Think It Will Go Far Higher.": "2026-12-31T14:00:02+00:00",
       "Wall Street Analysts Think MongoDB (MDB) Could Surge 45.13%: Read This Before Placing a Bet": "2026-12-31T14:04:08+00:00",
-      "Trump's Cuba strikes raise stakes for Rubio in 2028": "2026-12-30T13:48:53+00:00"
+      "Trump's Cuba strikes raise stakes for Rubio in 2028": "2026-12-30T13:48:53+00:00",
+      "The 3 Consumer Stocks Wall Street Expects to Grow Earnings the Fastest in 2027": "2026-12-31T14:21:02+00:00"
     }
   },
   "health": {
     "status": "warning",
-    "checked_at": "2026-12-31T15:22:59+01:00",
+    "checked_at": "2026-12-31T15:26:01+01:00",
     "message_pl": "Radar działa z ograniczeniami: Analiza AI jest chwilowo niedostępna; radar używa analizy wyliczanej automatycznie.",
     "issues": [
       {
@@ -906,7 +907,7 @@
       {
         "source": "^NDX",
         "type": "cena kontraktu względem indeksu",
-        "difference_pct": 0.584,
+        "difference_pct": 0.533,
         "ok": true
       }
     ],
@@ -941,7 +942,7 @@
       "cnbc_mismatch": false
     },
     "alerts": {},
-    "prepublish_at": "2026-12-31T15:22:59+01:00"
+    "prepublish_at": "2026-12-31T15:26:01+01:00"
   },
   "suppressed_phone_news": [
     "White House: tariff terms, applicable percentage thresholds to Haiti under section 213a of CBERA effective through Dec. 31, 2028",
@@ -1012,6 +1013,7 @@
     "The S&P 500 Isn't as Passive as Most Investors Think. Here's What Happens Behind the Scenes.",
     "Wall Street Thinks Nvidia Will Hit $233 in 2027. I Think It Will Go Far Higher.",
     "Wall Street Analysts Think MongoDB (MDB) Could Surge 45.13%: Read This Before Placing a Bet",
-    "Trump's Cuba strikes raise stakes for Rubio in 2028"
+    "Trump's Cuba strikes raise stakes for Rubio in 2028",
+    "The 3 Consumer Stocks Wall Street Expects to Grow Earnings the Fastest in 2027"
   ]
 }

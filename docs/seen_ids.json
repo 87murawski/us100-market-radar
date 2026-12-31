@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-31T14:21:09+00:00",
+  "updated_at": "2026-12-31T14:25:54+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -508,7 +508,8 @@
     "15e37a1063ba1cf7": "2026-12-31T13:35:52+00:00",
     "38e539d2bfdded95": "2026-12-31T13:46:04+00:00",
     "6b3db1fefbdad244": "2026-12-31T14:05:58+00:00",
-    "257c50e8e82318a2": "2026-12-31T14:21:09+00:00"
+    "257c50e8e82318a2": "2026-12-31T14:21:09+00:00",
+    "09d448b7484b54f9": "2026-12-31T14:25:54+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -989,7 +990,8 @@
     "US Equity Futures Decline Pre-Bell Amid Trade, War Worries": "Spadek kontraktów futures na akcje amerykańskie przed otwarciem sesji w związku z obawami dotyczącymi wojny handlowej",
     "Video: Trump jolts markets with copper tariffs, Iran discussions | Reuters World News": "Wideo: Trump wstrząsa rynkami zapowiedziami ceł na miedź i rozmowami na temat Iranu | Reuters World News",
     "S&P 500 Premarket Movers for December 31: Energy Gains, Airlines Decline": "Zmiany przed rynkiem S&P 500 na 31 grudnia: zyski energii, spadek linii lotniczych",
-    "World Stocks Fall as New US tariffs Loom, AI Rebound Fizzles": "Światowe giełdy spadają wraz z pojawieniem się nowych amerykańskich ceł, odbicie AI zanika"
+    "World Stocks Fall as New US tariffs Loom, AI Rebound Fizzles": "Światowe giełdy spadają wraz z pojawieniem się nowych amerykańskich ceł, odbicie AI zanika",
+    "Stock Futures Stumble as Oil Adds to Investor Unease": "Kontrakty terminowe na akcje tracą, ponieważ ropa naftowa zwiększa niepokój inwestorów"
   },
   "notified_events": [
     {
@@ -2727,6 +2729,14 @@
       "title_pl": "Światowe giełdy spadają wraz z pojawieniem się nowych amerykańskich ceł, odbicie AI zanika",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVDh5QUpfOHJZSXI1b0dSUUJHbWFKYk54UnRtNkhPNlR1Q3pGVENXVE10QU9wM01PRjh5cjJtUHNmWmk3emNMTjBrZXg3OXRMLTFSaHl6QTNZU1g2Tkl3d2dtZlBxZVNmdGN4LW5PTkJRLW0ta2xrZGVrelFIQy16MlBpd0pxbi1jRFNJS3FLSjNub0s5?oc=5",
       "published_at": "2026-12-31T13:46+01:00",
+      "impact": 1
+    },
+    {
+      "id": "09d448b7484b54f9",
+      "title_original": "Stock Futures Stumble as Oil Adds to Investor Unease",
+      "title_pl": "Kontrakty terminowe na akcje tracą, ponieważ ropa naftowa zwiększa niepokój inwestorów",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZHNHX1hwUVVzeUFNbnZ4YWo2Y2dEZWk1MHVpUFNiUWNJa1RYUUFkSlBMUDVPQnNNQzVubktWNHIya2VMMHVqTHVkZnd0RGlnQl9odjBvVHlDdF9PLUQ3MlNBUklrVjhGVjViRlZtcHBQMTFablJZRmoxdF9sU2IzMkpEMHFwano0RkV3?oc=5",
+      "published_at": "2026-12-31T15:18+01:00",
       "impact": 1
     }
   ],
