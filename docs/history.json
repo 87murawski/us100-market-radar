@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-31T04:25:51+01:00",
-  "updated_label": "Historia zaktualizowana: 31.12.2026 04:25 (czas PL)",
+  "updated_at": "2026-12-31T04:41:06+01:00",
+  "updated_label": "Historia zaktualizowana: 31.12.2026 04:41 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2026-12-31T01:51:07+00:00",
   "last_headline_attempt_at": "2026-12-31T01:51:07+00:00",
@@ -89,9 +89,9 @@
     },
     {
       "id": "4d17a537aa7eaf54",
-      "title_pl": "Trump rozważa nowe ataki Iranu w związku z groźbą eskalacji napięć w Hormuzie – raport",
+      "title_pl": "Trump rozważa nowe uderzenia na Iran, ponieważ napięcia w Cieśninie Ormuz grożą eskalacją",
       "title_original": "Trump weighs fresh Iran strikes as Hormuz tensions threaten escalation - report",
-      "summary_pl": "Wiadomość rynkowa (Investing.com Economy) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "summary_pl": "Groźba nowego konfliktu zbrojnego potęguje niepewność na rynkach globalnych i sprzyja spadkom US100.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -105,13 +105,13 @@
       "datetime_pl": "31.12.2026 03:32",
       "source": "Investing.com Economy",
       "url": "https://www.investing.com/news/economy-news/trump-weighs-fresh-iran-strikes-as-hormuz-tensions-threaten-escalation--report-5108429",
-      "ai": "fallback"
+      "ai": "gemini"
     },
     {
       "id": "976e4773017ecf67",
-      "title_pl": "Z danych wynika, że wyłącznie Chiny są uzależnione od zagranicznego sprzętu do produkcji chipów w obliczu zbliżających się ograniczeń w USA",
+      "title_pl": "Chiny są uzależnione od zagranicznego sprzętu do produkcji chipów w obliczu zbliżających się amerykańskich ograniczeń",
       "title_original": "Exclusive-China reliant on foreign chipmaking gear as US curbs loom, records show",
-      "summary_pl": "Wiadomość rynkowa (Investing.com Stocks) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "summary_pl": "Ograniczenia eksportowe uderzają w łańcuch dostaw półprzewodników, co negatywnie wpływa na spółki z US100.",
       "category": "RYNEK",
       "impact": 2,
       "direction": "SPADKOWY",
@@ -125,7 +125,7 @@
       "datetime_pl": "31.12.2026 03:24",
       "source": "Investing.com Stocks",
       "url": "https://www.investing.com/news/stock-market-news/exclusivechina-reliant-on-foreign-chipmaking-gear-as-us-curbs-loom-records-show-5108425",
-      "ai": "fallback"
+      "ai": "gemini"
     },
     {
       "id": "5d4b687d6fb9a513",
@@ -169,9 +169,9 @@
     },
     {
       "id": "1fd9ece26a499feb",
-      "title_pl": "Koalicja pod wodzą Saudyjczyków przechwyciła pocisk Houthi nad Rijadem",
+      "title_pl": "Koalica pod wodzą Arabii Saudyjskiej przechwyciła pocisk balistyczny wystrzelony przez Houthi w stronę Rijadu",
       "title_original": "Saudi-led coalition: intercepted ballistic missile launched by Yemen's Houthis toward Riyadh",
-      "summary_pl": "Eskalacja na Bliskim Wschodzie zwiększa ryzyko geopolityczne dla rynków.",
+      "summary_pl": "Eskalacja konfliktu na Bliskim Wschodzie podnosi geopolityczną premię za ryzyko, ciążąc kontraktom na US100.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -210,9 +210,9 @@
     {
       "market_contradiction": true,
       "id": "e894565624cccc62",
-      "title_pl": "Akcje cyberbezpieczeństwa rosną po incydencie z kodem Google AI",
+      "title_pl": "Akcje spółek cyberbezpieczeństwa rosną po kradzieży kodu AI w Google",
       "title_original": "Cybersecurity Stocks Climb After Google AI Code Theft Highlights Attack Risks",
-      "summary_pl": "Wzrost obaw o bezpieczeństwo cyfrowe premiuje spółki z tego sektora.",
+      "summary_pl": "Wzrost obaw o cyberbezpieczeństwo przekierowuje kapitał do wyselekcjonowanych segmentów technologicznych.",
       "category": "RYNEK",
       "impact": 2,
       "direction": "NEUTRALNY",
@@ -510,9 +510,9 @@
     },
     {
       "id": "24cc84b260aaad8a",
-      "title_pl": "Protokoły Fed: niepewność co do wpływu cen energii i AI na inflację",
+      "title_pl": "Protokoły Fed: Uczestnicy widzą dużą niepewność co do wpływu cen energii i AI na inflację",
       "title_original": "Fed Minutes: participants noted 'considerable uncertainty' about the extent to which lower energy prices, moderation in AI investment could help reduce inflation",
-      "summary_pl": "Sygnalizuje ostrożność Rezerwy Federalnej wobec inflacji i utrzymania stóp.",
+      "summary_pl": "Sygnały o uporczywej inflacji mogą skłonić Fed do dłuższego utrzymywania wyższych stóp, co negatywnie wpływa na wyceny US100.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -570,9 +570,9 @@
     },
     {
       "id": "3bd4d0b4ad3df8e7",
-      "title_pl": "Protokoły Fed: możliwość większych podwyżek stóp w razie braku spadku inflacji",
+      "title_pl": "Protokoły Fed: Dwóch uczestników uznało, że podwyżki stóp o ponad 25 pb mogą być konieczne",
       "title_original": "Fed Minutes: A couple of participants judged that rate hikes greater than 25 basis points might become appropriate if inflation failed to show convincing progress to 2%",
-      "summary_pl": "Jastrzębi ton Fed zwiększa presję na wyceny technologicznych spółek z US100.",
+      "summary_pl": "Jastrzębie stanowisko Fed zwiększa obawy o koszt kapitału, co mocno uderza w technologiczny indeks US100.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -4260,7 +4260,7 @@
       "date_pl": "czwartek, 31.12.2026",
       "headline_pl": "Amerykańskie linie lotnicze proszą Trumpa o brak cł na brazylijskie samoloty",
       "headline_source": "fallback",
-      "items_sig": "2eb9c574ae25",
+      "items_sig": "8891ad07f9aa",
       "items": [
         {
           "id": "7c036ba3027dc4f7",
@@ -4344,9 +4344,9 @@
         },
         {
           "id": "4d17a537aa7eaf54",
-          "title_pl": "Trump rozważa nowe ataki Iranu w związku z groźbą eskalacji napięć w Hormuzie – raport",
+          "title_pl": "Trump rozważa nowe uderzenia na Iran, ponieważ napięcia w Cieśninie Ormuz grożą eskalacją",
           "title_original": "Trump weighs fresh Iran strikes as Hormuz tensions threaten escalation - report",
-          "summary_pl": "Wiadomość rynkowa (Investing.com Economy) dotycząca spółek lub nastrojów na giełdzie USA.",
+          "summary_pl": "Groźba nowego konfliktu zbrojnego potęguje niepewność na rynkach globalnych i sprzyja spadkom US100.",
           "category": "RYNEK",
           "impact": 3,
           "direction": "SPADKOWY",
@@ -4360,13 +4360,13 @@
           "datetime_pl": "31.12.2026 03:32",
           "source": "Investing.com Economy",
           "url": "https://www.investing.com/news/economy-news/trump-weighs-fresh-iran-strikes-as-hormuz-tensions-threaten-escalation--report-5108429",
-          "ai": "fallback"
+          "ai": "gemini"
         },
         {
           "id": "976e4773017ecf67",
-          "title_pl": "Z danych wynika, że wyłącznie Chiny są uzależnione od zagranicznego sprzętu do produkcji chipów w obliczu zbliżających się ograniczeń w USA",
+          "title_pl": "Chiny są uzależnione od zagranicznego sprzętu do produkcji chipów w obliczu zbliżających się amerykańskich ograniczeń",
           "title_original": "Exclusive-China reliant on foreign chipmaking gear as US curbs loom, records show",
-          "summary_pl": "Wiadomość rynkowa (Investing.com Stocks) dotycząca spółek lub nastrojów na giełdzie USA.",
+          "summary_pl": "Ograniczenia eksportowe uderzają w łańcuch dostaw półprzewodników, co negatywnie wpływa na spółki z US100.",
           "category": "RYNEK",
           "impact": 2,
           "direction": "SPADKOWY",
@@ -4380,7 +4380,7 @@
           "datetime_pl": "31.12.2026 03:24",
           "source": "Investing.com Stocks",
           "url": "https://www.investing.com/news/stock-market-news/exclusivechina-reliant-on-foreign-chipmaking-gear-as-us-curbs-loom-records-show-5108425",
-          "ai": "fallback"
+          "ai": "gemini"
         },
         {
           "id": "5d4b687d6fb9a513",
@@ -4424,9 +4424,9 @@
         },
         {
           "id": "1fd9ece26a499feb",
-          "title_pl": "Koalicja pod wodzą Saudyjczyków przechwyciła pocisk Houthi nad Rijadem",
+          "title_pl": "Koalica pod wodzą Arabii Saudyjskiej przechwyciła pocisk balistyczny wystrzelony przez Houthi w stronę Rijadu",
           "title_original": "Saudi-led coalition: intercepted ballistic missile launched by Yemen's Houthis toward Riyadh",
-          "summary_pl": "Eskalacja na Bliskim Wschodzie zwiększa ryzyko geopolityczne dla rynków.",
+          "summary_pl": "Eskalacja konfliktu na Bliskim Wschodzie podnosi geopolityczną premię za ryzyko, ciążąc kontraktom na US100.",
           "category": "RYNEK",
           "impact": 3,
           "direction": "NEUTRALNY",
@@ -4465,9 +4465,9 @@
         {
           "market_contradiction": true,
           "id": "e894565624cccc62",
-          "title_pl": "Akcje cyberbezpieczeństwa rosną po incydencie z kodem Google AI",
+          "title_pl": "Akcje spółek cyberbezpieczeństwa rosną po kradzieży kodu AI w Google",
           "title_original": "Cybersecurity Stocks Climb After Google AI Code Theft Highlights Attack Risks",
-          "summary_pl": "Wzrost obaw o bezpieczeństwo cyfrowe premiuje spółki z tego sektora.",
+          "summary_pl": "Wzrost obaw o cyberbezpieczeństwo przekierowuje kapitał do wyselekcjonowanych segmentów technologicznych.",
           "category": "RYNEK",
           "impact": 2,
           "direction": "NEUTRALNY",
@@ -4490,7 +4490,7 @@
       "date_pl": "środa, 30.12.2026",
       "headline_pl": "Protokoły Fed: restrykcyjna polityka może osłabić rynek pracy; Protokoły Fed: większość uczestników oceniła, że postęp w walce z inflacją utknął",
       "headline_source": "fallback",
-      "items_sig": "f1cefaa7eb93",
+      "items_sig": "f6169086a42a",
       "items": [
         {
           "id": "57d9c1163f6f51c1",
@@ -4774,9 +4774,9 @@
         },
         {
           "id": "24cc84b260aaad8a",
-          "title_pl": "Protokoły Fed: niepewność co do wpływu cen energii i AI na inflację",
+          "title_pl": "Protokoły Fed: Uczestnicy widzą dużą niepewność co do wpływu cen energii i AI na inflację",
           "title_original": "Fed Minutes: participants noted 'considerable uncertainty' about the extent to which lower energy prices, moderation in AI investment could help reduce inflation",
-          "summary_pl": "Sygnalizuje ostrożność Rezerwy Federalnej wobec inflacji i utrzymania stóp.",
+          "summary_pl": "Sygnały o uporczywej inflacji mogą skłonić Fed do dłuższego utrzymywania wyższych stóp, co negatywnie wpływa na wyceny US100.",
           "category": "MAKRO",
           "impact": 3,
           "direction": "SPADKOWY",
@@ -4834,9 +4834,9 @@
         },
         {
           "id": "3bd4d0b4ad3df8e7",
-          "title_pl": "Protokoły Fed: możliwość większych podwyżek stóp w razie braku spadku inflacji",
+          "title_pl": "Protokoły Fed: Dwóch uczestników uznało, że podwyżki stóp o ponad 25 pb mogą być konieczne",
           "title_original": "Fed Minutes: A couple of participants judged that rate hikes greater than 25 basis points might become appropriate if inflation failed to show convincing progress to 2%",
-          "summary_pl": "Jastrzębi ton Fed zwiększa presję na wyceny technologicznych spółek z US100.",
+          "summary_pl": "Jastrzębie stanowisko Fed zwiększa obawy o koszt kapitału, co mocno uderza w technologiczny indeks US100.",
           "category": "RYNEK",
           "impact": 3,
           "direction": "SPADKOWY",
