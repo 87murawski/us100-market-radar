@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-31T15:26:13+00:00",
+  "updated_at": "2026-12-31T15:31:28+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -2746,7 +2746,7 @@
     {
       "id": "cal_rem_73021ebd59b2",
       "title_original": "Macro reminder Zapasy gazu w USA (EIA) at 16:30",
-      "title_pl": "Za 9 min (16:30): Zapasy gazu w USA (EIA) (prognoza -92B)",
+      "title_pl": "Za 4 min (16:30): Zapasy gazu w USA (EIA) (prognoza -92B)",
       "url": "",
       "published_at": "2026-12-31T16:16+01:00",
       "impact": 3

@@ -1,21 +1,21 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-31T16:26:13+01:00",
-  "updated_time_pl": "16:26",
-  "updated_label": "Aktualizacja: 16:26 (czas PL)",
+  "updated_at": "2026-12-31T16:31:28+01:00",
+  "updated_time_pl": "16:31",
+  "updated_label": "Aktualizacja: 16:31 (czas PL)",
   "market": {
     "symbol": "^NDX",
     "label": "US100 (^NDX · na żywo · nie XTB)",
-    "price": 27289.97,
-    "price_pl": "27 290,0",
+    "price": 27308.35,
+    "price_pl": "27 308,3",
     "prev_close": 27555.18,
-    "change_pct": -0.962,
-    "change_pl": "-0,96% · vs zamknięcie ^NDX",
+    "change_pct": -0.896,
+    "change_pl": "-0,90% · vs zamknięcie ^NDX",
     "market_open": true,
     "data_stale": false,
     "status": "NA ŻYWO",
-    "last_trade_pl": "31.12.2026 16:26",
-    "last_trade_ts": 1798730771,
+    "last_trade_pl": "31.12.2026 16:31",
+    "last_trade_ts": 1798731086,
     "day_high": 27536.717,
     "day_low": 27288.021,
     "data_ok": true,
@@ -26,6 +26,11 @@
     "price_provider": "Yahoo Finance",
     "day_range_source": "^NDX",
     "day_range_provider": "Yahoo Finance",
+    "futures_feed": {
+      "problem": "cena NQ=F z Yahoo ma 26 min",
+      "attempts": [],
+      "resolved_by": "^NDX na żywo"
+    },
     "reference_check": {
       "status": "ok",
       "symbol": "^NDX",
@@ -71,57 +76,34 @@
   },
   "trend": {
     "status": "SPADKOWY",
-    "basis": "Trend na żywo: ^NDX 16:26",
-    "detail": "EMA20 < EMA50 · RSI 33",
-    "ema5": 27354.61,
-    "ema20": 27466.07,
-    "ema50": 27598.87,
-    "rsi14": 33.4,
-    "atr14": 69.29,
-    "ema_gap_atr": -1.917,
-    "ema20_slope_1h": -57.07,
-    "close_15m": 27289.97,
+    "basis": "Trend na żywo: ^NDX 16:31",
+    "detail": "EMA20 < EMA50 · RSI 35",
+    "ema5": 27344.57,
+    "ema20": 27453.56,
+    "ema50": 27588.62,
+    "rsi14": 34.6,
+    "atr14": 66.15,
+    "ema_gap_atr": -2.042,
+    "ema20_slope_1h": -63.06,
+    "close_15m": 27308.35,
     "strength": 0,
     "confirmed": true,
     "edge_strong": true,
     "interval": "15m",
     "source": "^NDX",
-    "source_time_pl": "16:26",
-    "source_change_pct": -0.962,
+    "source_time_pl": "16:31",
+    "source_change_pct": -0.896,
     "move_now": {
       "status": "SPADKOWY",
       "label": "teraz",
       "basis": "1m · ostatnie 25 min · QQQ",
-      "bar_ts": 1798730773,
-      "range_high": 667.04,
-      "range_low": 663.39,
+      "bar_ts": 1798731088,
+      "range_high": 666.68,
+      "range_low": 663.35,
       "source": "QQQ"
     }
   },
   "news": [
-    {
-      "id": "cal_rem_73021ebd59b2",
-      "source": "Kalendarz makro",
-      "url": "",
-      "title_original": "Macro reminder Zapasy gazu w USA (EIA) at 16:30",
-      "published_at": "2026-12-31T16:26+01:00",
-      "time_pl": "16:26",
-      "title_pl": "Za 4 min (16:30): Zapasy gazu w USA (EIA) (prognoza -92B)",
-      "summary_pl": "Zbliża się publikacja danych makroekonomicznych z USA – możliwa podwyższona zmienność na US100.",
-      "category": "MAKRO",
-      "impact": 3,
-      "direction": "NEUTRALNY",
-      "sentiment_pl": "NEUTRALNA",
-      "ai": "calendar",
-      "synthetic": true,
-      "event_time": "2026-12-31T15:30:00+00:00",
-      "pierwsza_publikacja": "2026-12-30T19:00",
-      "wplyw_spozniona": false,
-      "wplyw": 3,
-      "wplyw_pl": "średni",
-      "wplyw_powod": "przypomnienie makro",
-      "server_verified": true
-    },
     {
       "id": "c9ce55c778e0428c",
       "source": "Investing.com Economy",
@@ -207,39 +189,6 @@
       "wplyw_pl": "minimalny",
       "wplyw_powod": "pozostałe (spóźniona, agregator)",
       "translated_by": "mt",
-      "server_verified": true
-    },
-    {
-      "id": "15e37a1063ba1cf7",
-      "source": "FinancialJuice",
-      "url": "https://www.financialjuice.com/News/9912946/US-Continued-Jobless-Claims-Actual-1637M-Forecast-16545M-Previous-1652M-Revised-1638M.aspx?xy=rss",
-      "title_original": "US Continued Jobless Claims Actual 1.637M (Forecast 1.6545M, Previous 1.652M, Revised 1.638M)",
-      "published_at": "2026-12-31T14:30+01:00",
-      "time_pl": "14:30",
-      "title_pl": "Osoby nadal pobierające zasiłek dla bezrobotnych (USA): 1,637 mln (prognoza 1,6545 mln, poprzednio 1,652 mln), poniżej prognozy",
-      "summary_pl": "Odczyt makro USA (FinancialJuice): Osoby nadal pobierające zasiłek dla bezrobotnych (USA): 1,637 mln (prognoza 1,6545 mln, poprzednio 1,652 mln), poniżej prognozy.",
-      "category": "MAKRO",
-      "impact": 1,
-      "direction": "NEUTRALNY",
-      "ai": "macro",
-      "macro_actual": {
-        "label_pl": "Osoby nadal pobierające zasiłek dla bezrobotnych (USA)",
-        "actual": "1.637M",
-        "forecast": "1.6545M",
-        "previous": "1.652M",
-        "diff": -0.01750000000000007,
-        "big_surprise": false,
-        "surprise_pl": "poniżej prognozy",
-        "impact": 3,
-        "direction": "NEUTRALNY",
-        "title_pl": "Osoby nadal pobierające zasiłek dla bezrobotnych (USA): 1,637M (prognoza 1,6545M, poprzednio 1,652M) – poniżej prognozy"
-      },
-      "pierwsza_publikacja": "2026-12-31T14:55+00:00",
-      "wplyw_spozniona": true,
-      "wplyw": 1,
-      "wplyw_pl": "minimalny",
-      "wplyw_powod": "inny odczyt makro (spóźniona)",
-      "sentiment_pl": "NEUTRALNA",
       "server_verified": true
     },
     {
@@ -543,45 +492,46 @@
     }
   ],
   "analysis": {
-    "text_pl": "(16:26) ^NDX na żywo: 27 290,0 (-0,96% dziś), nie XTB; ostatnio -107 pkt w 30 min; zakres dnia 27 288,0 (16:26) do 27 536,7 (15:30) według ^NDX. Najbliższe poziomy w skali ^NDX: opór 27 374,6 (lokalny dołek 15m z 30.12 20:30). Tendencja 15m jest spadkowa, przewagę mają sprzedający (RSI 33). Ważny odczyt makro (14:30): Osoby nadal pobierające zasiłek dla bezrobotnych (USA): 1,637 mln (prognoza 1,6545 mln, poprzednio 1,652 mln), poniżej prognozy; wiadomość (15:48): „Wall Street zmierza ku najsłabszemu rokowi od 2022 roku z powodu obaw o sztuczną inteligencję i podwyżki stóp”; w ciągu 60 min makro: Zapasy gazu w USA (EIA) o 16:30.",
+    "text_pl": "(16:31) ^NDX na żywo: 27 308,3 (-0,90% dziś), nie XTB; ostatnio -110 pkt w 30 min, -181 pkt w 60 min; zakres dnia 27 288,0 (16:26) do 27 536,7 (15:30) według ^NDX. Najbliższe poziomy w skali ^NDX: wsparcie 27 288,0 (lokalny dołek 15m z 16:15 / dołek dnia z 16:26), opór 27 374,6 (lokalny dołek 15m z 30.12 20:30). Tendencja 15m jest spadkowa, przewagę mają sprzedający (RSI 35). Ostatnia ważna wiadomość (15:48): „Wall Street zmierza ku najsłabszemu rokowi od 2022 roku z powodu obaw o sztuczną inteligencję i podwyżki stóp”; dalej liczy się utrzymanie 27 288,0 lub wybicie 27 374,6.",
     "source": "fallback",
-    "generated_at_pl": "16:26",
-    "generated_at": "2026-12-31T15:26:19+00:00",
+    "generated_at_pl": "16:31",
+    "generated_at": "2026-12-31T15:31:34+00:00",
     "concrete": true,
     "analysis_version": 8,
     "facts_sig": {
-      "price": 27289.97,
+      "price": 27308.35,
       "trend": "SPADKOWY",
       "move_now": "SPADKOWY",
       "price_symbol": "^NDX",
       "headline_ids": [],
       "selected_news": [
         "c9ce55c778e0428c",
-        "Osoby nadal pobierające zasiłek dla bezrobotnych (USA): 1,637 mln (prognoza 1,6545 mln, poprzednio 1,652 mln), poniżej prognozy"
+        ""
       ],
       "price_provider": "Yahoo Finance"
     },
     "refresh_reason": "dane publikowanej aktualizacji",
     "verified_levels": [
-      27289.97,
+      27308.35,
       27555.18,
       27536.72,
       27288.02,
-      27466.1,
-      27598.9,
+      27453.6,
+      27588.6,
       27374.6,
-      27466.1
+      27453.6,
+      27288.0
     ],
     "snapshot": {
-      "updated_at": "2026-12-31T16:26:13+01:00",
-      "quote_pl": "^NDX na żywo: 27 290,0 (-0,96% dziś), nie XTB",
+      "updated_at": "2026-12-31T16:31:28+01:00",
+      "quote_pl": "^NDX na żywo: 27 308,3 (-0,90% dziś), nie XTB",
       "trend_strong": true
     }
   },
   "meta": {
     "ai": "gemini",
     "ai_note": "bez nowych zapytań do Gemini (oszczędzanie limitu)",
-    "news_count": 20,
+    "news_count": 18,
     "feeds": [
       "FinancialJuice: 100",
       "Investing.com Economy: 10",
@@ -598,7 +548,7 @@
       "Yahoo Finance MSFT: 20",
       "Google News Nasdaq: 100",
       "Google News Fed: 100",
-      "Google News Big Tech: 100",
+      "Google News Big Tech: BLAD HTTPError",
       "Google News Geopolitics: 85",
       "Federal Reserve: 20"
     ],
@@ -963,18 +913,32 @@
     }
   },
   "health": {
-    "status": "ok",
-    "checked_at": "2026-12-31T16:26:19+01:00",
-    "message_pl": "Automatyczna kontrola danych: wszystko w porządku.",
-    "issues": [],
+    "status": "warning",
+    "checked_at": "2026-12-31T16:31:34+01:00",
+    "message_pl": "Radar działa z ograniczeniami: Problem z podstawowym kanałem kontraktów: cena NQ=F z Yahoo ma 26 min. Radar automatycznie używa zapasowych danych: ^NDX na żywo. Niedostępne źródła wiadomości: 1 z 18.",
+    "issues": [
+      {
+        "code": "futures_feed",
+        "severity": "critical",
+        "message": "Problem z podstawowym kanałem kontraktów: cena NQ=F z Yahoo ma 26 min. Radar automatycznie używa zapasowych danych: ^NDX na żywo.",
+        "auto_fallback": true,
+        "fallback_source": "^NDX na żywo"
+      },
+      {
+        "code": "feeds_partial",
+        "severity": "warning",
+        "message": "Niedostępne źródła wiadomości: 1 z 18."
+      }
+    ],
     "auto_fixes": [
+      "automatyczne źródło zapasowe: ^NDX na żywo",
       "uzgodniono kierunek lub opis wiadomości"
     ],
     "price_checks": [
       {
         "source": "QQQ",
         "type": "zmiana dzienna",
-        "difference_pp": 0.053,
+        "difference_pp": 0.035,
         "ok": true
       }
     ],
@@ -1009,7 +973,7 @@
       "cnbc_mismatch": false
     },
     "alerts": {},
-    "prepublish_at": "2026-12-31T16:26:19+01:00"
+    "prepublish_at": "2026-12-31T16:31:34+01:00"
   },
   "suppressed_phone_news": [
     "White House: tariff terms, applicable percentage thresholds to Haiti under section 213a of CBERA effective through Dec. 31, 2028",
