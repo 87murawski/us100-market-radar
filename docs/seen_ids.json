@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-31T18:25:50+00:00",
+  "updated_at": "2026-12-31T18:31:18+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -526,7 +526,8 @@
     "c11aa84bb22bcae6": "2026-12-31T17:51:02+00:00",
     "d92cdc50ceaa1945": "2026-12-31T17:51:02+00:00",
     "12f9cd2d8d4ae86f": "2026-12-31T18:05:48+00:00",
-    "abb794e672b4d358": "2026-12-31T18:25:50+00:00"
+    "abb794e672b4d358": "2026-12-31T18:25:50+00:00",
+    "e834c76604666588": "2026-12-31T18:31:18+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -697,7 +698,8 @@
     "a5e50b2c1e8b5f13": "2026-12-31T09:05:52+00:00",
     "4e55dfaafb4e0fb1": "2026-12-31T09:31:33+00:00",
     "30db70211214e661": "2026-12-31T09:41:08+00:00",
-    "fcaef84bf607f6a2": "2026-12-31T12:11:09+00:00"
+    "fcaef84bf607f6a2": "2026-12-31T12:11:09+00:00",
+    "e834c76604666588": "2026-12-31T18:31:18+00:00"
   },
   "translations": {
     "Stock Market Today, Dec. 28: Markets Weigh Cuba Strike and Trump’s Chip Bill Reversal as Final Trading Week Begins": "Giełda dzisiaj, 28 grudnia: Rynki grożą strajkiem Kuby i cofnięciem ustawy o chipach Trumpa wraz z rozpoczęciem ostatniego tygodnia handlowego",
@@ -1023,7 +1025,9 @@
     "Wall Street Ends 2026 Lower as Iran Risk Sends Oil Higher": "Wall Street kończy 2026 r. na minusie, ponieważ ryzyko związane z Iranem podnosi cenę ropy naftowej",
     "R.I.P. Santa Rally, killed by drama from Washington in the form of copper tariffs, war, and hawks at the Fed": "Spoczywaj w pokoju, rajdzie Świętego Mikołaja, zabity przez dramatyczne wydarzenia z Waszyngtonu w postaci ceł na miedź, wojny i jastrzębi w Fedzie.",
     "Stock Market Today: S&P 500 SPX Eyes 7,520, Nasdaq IXIC, Dow DJI Slip on 5.14% Yields; FCX Jumps 11%": "Dzisiejsza giełda: S&P 500 SPX Eyes 7,520, Nasdaq IXIC, Dow DJI Spadek rentowności 5,14%; FCX skacze 11%",
-    "2026's economic takeaways: sticky inflation, Fed hikes, declining egg prices": "Wnioski gospodarcze na rok 2026: utrzymująca się inflacja, podwyżki Fed, spadające ceny jaj"
+    "2026's economic takeaways: sticky inflation, Fed hikes, declining egg prices": "Wnioski gospodarcze na rok 2026: utrzymująca się inflacja, podwyżki Fed, spadające ceny jaj",
+    "Traders expect three Fed rate hikes by June as inflation risks rise": "Traderzy spodziewają się trzech podwyżek stóp procentowych Fed do czerwca w związku ze wzrostem ryzyka inflacji",
+    "Trump imposes 15% tariff on refined copper imports, jolting metals and stock markets": "Trump nakłada 15% cło na import rafinowanej miedzi, wstrząsające metale i giełdy"
   },
   "notified_events": [
     {
@@ -1220,6 +1224,16 @@
       "impact": 4,
       "title": "Wall St set for weakest year since 2022 as AI jitters, rate hikes dent appetite",
       "at": "2026-12-31T12:11:09+00:00"
+    },
+    {
+      "id": "e834c76604666588",
+      "title_original": "Traders expect three Fed rate hikes by June as inflation risks rise",
+      "title_pl": "Traderzy spodziewają się trzech podwyżek stóp procentowych Fed do czerwca w związku ze wzrostem ryzyka inflacji",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTFRvOTJDZmJIemJfN0M3OHNkaWNsZmExUklvWUxuRGN2RmNnNmpTVzVjQUVORE54UnNkN0tsZHRoejhkYjdGWnJjT2ZvRFlJZDJ3Z1Y1S1lNS3F1OElTX3Qzc0pmcmttMmF5NHhkand4MHFlR1UxOWwwcXdtbzRqV0ljMVctYlRES2Q2ZEttMnVpdmVWTXBqd2JwalFtN2RuY1JnbXd4cUhZWGpYVFE?oc=5",
+      "published_at": "2026-12-31T19:23+01:00",
+      "impact": 4,
+      "title": "Traders expect three Fed rate hikes by June as inflation risks rise",
+      "at": "2026-12-31T18:31:18+00:00"
     }
   ],
   "sudden_move_alerts": [
@@ -2811,9 +2825,17 @@
       "id": "abb794e672b4d358",
       "title_original": "2026's economic takeaways: sticky inflation, Fed hikes, declining egg prices",
       "title_pl": "Wnioski gospodarcze na rok 2026: utrzymująca się inflacja, podwyżki Fed, spadające ceny jaj",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSXBRWUxwZ1JycFF5TW5KS3ZJWU9BQ2JqR3RuUVRWbGNuN0ZRSWc2U3l5Y21hcDgzbXk5M0lvTjE5YU5NQWZiaU0zMzZueUJQZkN4Wmt1YUs2NHNpaXlGYlZNN19sRHRpV1dTMS13ZDlYdkRtRHEwUWVZOUNidkhqcVh6MkV1OGlzN1N3TmhfY1NZS3ZlTDVVYlc5STVwWGFBWGZRaHVTeGxRa2xMMmYw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPOWlfY0xkZnBzaWtwY0puMlI3eDdZWnVNaHZzNWRvNk5kdkZpd0RRVEFmUWVtV1ozQU9RNzNnejdHWGpZdGNFRFFxbHdvTGwxSG5IR2VDRlN5Vk1sM0VWMS1tUEJBSm1HYlFoa0MxM2hwSW1RMFduQ081N085U0RxSmc0dWZPVVlVTXBQWWJ4QVRPZEZfUklfd3VZeGs2cUcyR2lRd3VsU0UtLUtfVXNrazdhZzRmTnh6QnMwRmJqTTZVNTlQQWdaLXZ3bGpLTnZocFE?oc=5",
       "published_at": "2026-12-31T19:19+01:00",
       "impact": 1
+    },
+    {
+      "id": "e834c76604666588",
+      "title_original": "Traders expect three Fed rate hikes by June as inflation risks rise",
+      "title_pl": "Traderzy spodziewają się trzech podwyżek stóp procentowych Fed do czerwca w związku ze wzrostem ryzyka inflacji",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTFRvOTJDZmJIemJfN0M3OHNkaWNsZmExUklvWUxuRGN2RmNnNmpTVzVjQUVORE54UnNkN0tsZHRoejhkYjdGWnJjT2ZvRFlJZDJ3Z1Y1S1lNS3F1OElTX3Qzc0pmcmttMmF5NHhkand4MHFlR1UxOWwwcXdtbzRqV0ljMVctYlRES2Q2ZEttMnVpdmVWTXBqd2JwalFtN2RuY1JnbXd4cUhZWGpYVFE?oc=5",
+      "published_at": "2026-12-31T19:23+01:00",
+      "impact": 4
     }
   ],
   "push_retry": {}
