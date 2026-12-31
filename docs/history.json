@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-31T12:31:28+01:00",
-  "updated_label": "Historia zaktualizowana: 31.12.2026 12:31 (czas PL)",
+  "updated_at": "2026-12-31T12:36:00+01:00",
+  "updated_label": "Historia zaktualizowana: 31.12.2026 12:36 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2026-12-31T09:01:39+00:00",
   "last_headline_attempt_at": "2026-12-31T11:01:47+00:00",
@@ -9,9 +9,9 @@
   "items": [
     {
       "id": "b6da8077e415e27d",
-      "title_pl": "Kontrakty terminowe na amerykańskie akcje spadają po jastrzębich minutach Fed, sztuczna inteligencja martwi się zachmurzeniem ostatniej sesji 26",
+      "title_pl": "Kontrakty w USA spadają pod wpływem Fed i obaw o AI",
       "title_original": "U.S. stock futures slip as hawkish Fed minutes, AI worries cloud 26’ final session",
-      "summary_pl": "Informacja makroekonomiczna (Investing.com Stocks), która może wpłynąć na nastroje na Nasdaq 100.",
+      "summary_pl": "Jastrzębie protokoły FOMC oraz niepewność w sektorze technologicznym ciążą indeksom.",
       "category": "MAKRO",
       "impact": 2,
       "direction": "SPADKOWY",
@@ -25,13 +25,13 @@
       "datetime_pl": "31.12.2026 12:07",
       "source": "Investing.com Stocks",
       "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-streets-third-straight-decline-5108392",
-      "ai": "fallback"
+      "ai": "gemini"
     },
     {
       "id": "773b83909171d748",
-      "title_pl": "Rajd Świętego Mikołaja zatrzymany przez cła na miedź, wojnę i działania Fed",
+      "title_pl": "Rajd Świętego Mikołaja przerwany przez Waszyngton",
       "title_original": "Stocks: R.I.P. Santa Rally, killed by drama from Washington via copper tariffs, war, and the Fed",
-      "summary_pl": "Zbieg negatywnych czynników makroekonomicznych i geopolitycznych negatywnie wpływa na nastroje inwestorów.",
+      "summary_pl": "Cła na miedź, konflikty zbrojne i polityka Fed negatywnie wpływają na nastroje inwestorów na giełdzie.",
       "category": "MAKRO",
       "impact": 2,
       "direction": "SPADKOWY",
@@ -49,9 +49,9 @@
     },
     {
       "id": "5ce4edeb26129a6a",
-      "title_pl": "Turcja oczekuje, że Stany Zjednoczone zaczną znosić sankcje i ograniczenia w związku z usunięciem rosyjskich S-400",
+      "title_pl": "Turcja oczekuje zniesienia sankcji USA po usunięciu systemów S-400",
       "title_original": "Turkey expects US to start lifting sanctions, restrictions as Russian-made S-400s removed",
-      "summary_pl": "Wiadomość rynkowa (Investing.com Stocks) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "summary_pl": "Potencjalne złagodzenie sankcji poprawia relacje handlowe i sprzyja wybranym spółkom.",
       "category": "RYNEK",
       "impact": 1,
       "direction": "SPADKOWY",
@@ -65,13 +65,13 @@
       "datetime_pl": "31.12.2026 11:48",
       "source": "Investing.com Stocks",
       "url": "https://www.investing.com/news/stock-market-news/turkey-says-us-must-lift-sanctions-restrictions-after-removal-of-s400-systems-5108538",
-      "ai": "fallback"
+      "ai": "gemini"
     },
     {
       "id": "85586466e308011e",
-      "title_pl": "Kontrakty terminowe na Dow Jones i S&P 500 spadają po protokole Fed sugerującym dalsze podwyżki stóp",
+      "title_pl": "Kontrakty terminowe spadają po jastrzębich zapowiedziach Fed",
       "title_original": "Stock Market Today: Dow Jones, S&P 500 Futures Fall After Fed Minutes Hint at Further Rate Hikes — FCX, N",
-      "summary_pl": "Perspektywa dalszych podwyżek stóp uderza w wyceny technologiczne i futures na US100.",
+      "summary_pl": "Sygnały o możliwych dalszych podwyżkach stóp procentowych uderzają w wyceny spółek technologicznych.",
       "category": "RYNEK",
       "impact": 1,
       "direction": "SPADKOWY",
@@ -89,9 +89,9 @@
     },
     {
       "id": "17b1a626ae5f54ac",
-      "title_pl": "Giełdy w USA spadają po atakach USA na Kubę i wyhamowaniu akcji spółek dużych spółek technologicznych – ABC News",
+      "title_pl": "Spadek amerykańskich akcji po uderzeniach na Kubę",
       "title_original": "US stocks fall following US strikes on Cuba, pullback in big tech stocks - ABC News",
-      "summary_pl": "Istotna wiadomość rynkowa (Google News Nasdaq / Breaking News, Latest News and Videos) – warto obserwować reakcję US100.",
+      "summary_pl": "Geopolityczna eskalacja oraz przecena liderów technologicznych obniżają wyceny giełdowe.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -105,13 +105,13 @@
       "datetime_pl": "31.12.2026 10:39",
       "source": "Google News Nasdaq / Breaking News, Latest News and Videos",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNYkV0MWRMQ0pWWnlqdUJaYkZVMmt1MFIxNFpMVkFHYllTTElRMnV4NUtfbkQ0MEpyS045NE82dV95WDc5WFNJXzlYQmtWeDRtRmFURHk1bXQ1YzktNmlHb3c5RWU2QzZmY013RWZUX0pIcWxuNGxjTTlPd2FrOExGUFdaVFdzV3JhajZXLXRlY19xYWlJUUxIaNIBngFBVV95cUxPOEJOSFpJSmZCNnFQME44aXB2VmpwdGZXcll0RGVJbzVwY3ljbkQtY3pUNEwtSXlPc3NiRmlzaHpIeGJwTjZFZEdqdnFzVURlYWJMSF9rV1BkQS0yU1Y0aERzMU5jc0V2b0t2NWpBUmgyMjR4X1pDS29vNnh4eWU4YWxGMHZnT3hVRHllSjVPTFY3WDREN3NlYTMwWW5QUQ?oc=5",
-      "ai": "fallback"
+      "ai": "gemini"
     },
     {
       "id": "d11075f7900d4dea",
-      "title_pl": "Minister spraw zagranicznych Iranu Araghchi: Droga do zakończenia wojny istnieje, jeśli USA będą poważne",
+      "title_pl": "Deklaracja szefa MSZ Iranu w sprawie zakończenia wojny",
       "title_original": "Iran’s Foreign Minister Araghchi: Path to ending war is there if the US is willing and serious",
-      "summary_pl": "Wiadomość wskazuje na napięcie regionalne, które na razie nie ma bezpośredniego wpływu na US100.",
+      "summary_pl": "Iran sygnalizuje gotowość do rozmów, o ile USA wykażą powagę w dążeniu do pokoju.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -230,9 +230,9 @@
     },
     {
       "id": "4e55dfaafb4e0fb1",
-      "title_pl": "Nowe ograniczenia dotyczące chipów i włamanie do Gemini AI utrzymują inwestorów technologicznych w czujności",
+      "title_pl": "Nowe ograniczenia eksportu chipów i incydent z Gemini AI",
       "title_original": "New Chip Curbs And Gemini AI Hack Keep Tech Investors On Alert As 2026 Closes",
-      "summary_pl": "Zaostrzanie polityki eksportowej oraz problemy z bezpieczeństwem AI ciążą nastrojom na Wall Street.",
+      "summary_pl": "Zaostrzanie przez Waszyngton kontroli technologicznych utrzymuje presję na spółki z sektora AI.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "SPADKOWY",
@@ -310,9 +310,9 @@
     },
     {
       "id": "dd84228601cd4179",
-      "title_pl": "Fed zmienia swoją diagnozę inflacyjną",
+      "title_pl": "Fed zmienia swoją diagnozę dotyczącą inflacji",
       "title_original": "The Fed changes its inflation diagnosis",
-      "summary_pl": "Informacja makroekonomiczna (Google News Fed / www.marketscreener.com), która może wpłynąć na nastroje na Nasdaq 100.",
+      "summary_pl": "Nowe podejście banku centralnego do presji cenowej zwiększa niepewność co do przyszłych stóp.",
       "category": "MAKRO",
       "impact": 1,
       "direction": "NEUTRALNY",
@@ -326,7 +326,7 @@
       "datetime_pl": "31.12.2026 09:32",
       "source": "Google News Fed / www.marketscreener.com",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZmVEeXUzUTgyUDBHNHdTZXc1d2VYOVJScmZrV3RhaGUyZ2xMZHdZMmJ0SHc2eVRJb0tmdk5KNl9Ma29BUmxOcmVSb09zZnJoRjBsb3pkdS1vZ1N2TUJGeVJIZ3ZTQmIxWFNHQk5ERHlQU25ZaC1IalFnOVJ3Mm83T3JfUmpjWHhzUlBFbjhZNndudGh2bjBB?oc=5",
-      "ai": "fallback"
+      "ai": "gemini"
     },
     {
       "id": "104e45f76a765223",
@@ -472,7 +472,7 @@
     },
     {
       "id": "82071ae5ad9dd285",
-      "title_pl": "Armia Iranu: Siedem tankerów zapaliło się po uderzeniu w miny morskie w Cieśninie Ormuz",
+      "title_pl": "Pożary tankowców w Cieśninie Ormuz po uderzeniach min",
       "title_original": "Iran Army: 7 tankers caught fire after hitting naval mines in the Strait of Hormuz since 23:30 on Wednesday - State media",
       "summary_pl": "Według doniesień doszło do incydentu zagrażającego żegludze w rejonie Cieśniny Ormuz. Ryzyko zakłóceń dostaw i droższej ropy jest niekorzystne dla US100.",
       "category": "RYNEK",
@@ -4361,15 +4361,15 @@
     {
       "date": "2026-12-31",
       "date_pl": "czwartek, 31.12.2026",
-      "headline_pl": "Rentowność 10-letnich obligacji USA przekracza 5,1% po skoku cen ropy; Amerykańskie linie lotnicze apelują do Trumpa",
+      "headline_pl": "Rentowność 10-letnich obligacji USA przekracza 5,1% po skoku cen ropy; Nowe ograniczenia eksportu chipów i incydent z Gemini AI",
       "headline_source": "fallback",
-      "items_sig": "6a263325be3f",
+      "items_sig": "29df6f626ffe",
       "items": [
         {
           "id": "b6da8077e415e27d",
-          "title_pl": "Kontrakty terminowe na amerykańskie akcje spadają po jastrzębich minutach Fed, sztuczna inteligencja martwi się zachmurzeniem ostatniej sesji 26",
+          "title_pl": "Kontrakty w USA spadają pod wpływem Fed i obaw o AI",
           "title_original": "U.S. stock futures slip as hawkish Fed minutes, AI worries cloud 26’ final session",
-          "summary_pl": "Informacja makroekonomiczna (Investing.com Stocks), która może wpłynąć na nastroje na Nasdaq 100.",
+          "summary_pl": "Jastrzębie protokoły FOMC oraz niepewność w sektorze technologicznym ciążą indeksom.",
           "category": "MAKRO",
           "impact": 2,
           "direction": "SPADKOWY",
@@ -4383,13 +4383,13 @@
           "datetime_pl": "31.12.2026 12:07",
           "source": "Investing.com Stocks",
           "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-streets-third-straight-decline-5108392",
-          "ai": "fallback"
+          "ai": "gemini"
         },
         {
           "id": "773b83909171d748",
-          "title_pl": "Rajd Świętego Mikołaja zatrzymany przez cła na miedź, wojnę i działania Fed",
+          "title_pl": "Rajd Świętego Mikołaja przerwany przez Waszyngton",
           "title_original": "Stocks: R.I.P. Santa Rally, killed by drama from Washington via copper tariffs, war, and the Fed",
-          "summary_pl": "Zbieg negatywnych czynników makroekonomicznych i geopolitycznych negatywnie wpływa na nastroje inwestorów.",
+          "summary_pl": "Cła na miedź, konflikty zbrojne i polityka Fed negatywnie wpływają na nastroje inwestorów na giełdzie.",
           "category": "MAKRO",
           "impact": 2,
           "direction": "SPADKOWY",
@@ -4407,9 +4407,9 @@
         },
         {
           "id": "5ce4edeb26129a6a",
-          "title_pl": "Turcja oczekuje, że Stany Zjednoczone zaczną znosić sankcje i ograniczenia w związku z usunięciem rosyjskich S-400",
+          "title_pl": "Turcja oczekuje zniesienia sankcji USA po usunięciu systemów S-400",
           "title_original": "Turkey expects US to start lifting sanctions, restrictions as Russian-made S-400s removed",
-          "summary_pl": "Wiadomość rynkowa (Investing.com Stocks) dotycząca spółek lub nastrojów na giełdzie USA.",
+          "summary_pl": "Potencjalne złagodzenie sankcji poprawia relacje handlowe i sprzyja wybranym spółkom.",
           "category": "RYNEK",
           "impact": 1,
           "direction": "SPADKOWY",
@@ -4423,13 +4423,13 @@
           "datetime_pl": "31.12.2026 11:48",
           "source": "Investing.com Stocks",
           "url": "https://www.investing.com/news/stock-market-news/turkey-says-us-must-lift-sanctions-restrictions-after-removal-of-s400-systems-5108538",
-          "ai": "fallback"
+          "ai": "gemini"
         },
         {
           "id": "85586466e308011e",
-          "title_pl": "Kontrakty terminowe na Dow Jones i S&P 500 spadają po protokole Fed sugerującym dalsze podwyżki stóp",
+          "title_pl": "Kontrakty terminowe spadają po jastrzębich zapowiedziach Fed",
           "title_original": "Stock Market Today: Dow Jones, S&P 500 Futures Fall After Fed Minutes Hint at Further Rate Hikes — FCX, N",
-          "summary_pl": "Perspektywa dalszych podwyżek stóp uderza w wyceny technologiczne i futures na US100.",
+          "summary_pl": "Sygnały o możliwych dalszych podwyżkach stóp procentowych uderzają w wyceny spółek technologicznych.",
           "category": "RYNEK",
           "impact": 1,
           "direction": "SPADKOWY",
@@ -4447,9 +4447,9 @@
         },
         {
           "id": "17b1a626ae5f54ac",
-          "title_pl": "Giełdy w USA spadają po atakach USA na Kubę i wyhamowaniu akcji spółek dużych spółek technologicznych – ABC News",
+          "title_pl": "Spadek amerykańskich akcji po uderzeniach na Kubę",
           "title_original": "US stocks fall following US strikes on Cuba, pullback in big tech stocks - ABC News",
-          "summary_pl": "Istotna wiadomość rynkowa (Google News Nasdaq / Breaking News, Latest News and Videos) – warto obserwować reakcję US100.",
+          "summary_pl": "Geopolityczna eskalacja oraz przecena liderów technologicznych obniżają wyceny giełdowe.",
           "category": "RYNEK",
           "impact": 3,
           "direction": "SPADKOWY",
@@ -4463,13 +4463,13 @@
           "datetime_pl": "31.12.2026 10:39",
           "source": "Google News Nasdaq / Breaking News, Latest News and Videos",
           "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNYkV0MWRMQ0pWWnlqdUJaYkZVMmt1MFIxNFpMVkFHYllTTElRMnV4NUtfbkQ0MEpyS045NE82dV95WDc5WFNJXzlYQmtWeDRtRmFURHk1bXQ1YzktNmlHb3c5RWU2QzZmY013RWZUX0pIcWxuNGxjTTlPd2FrOExGUFdaVFdzV3JhajZXLXRlY19xYWlJUUxIaNIBngFBVV95cUxPOEJOSFpJSmZCNnFQME44aXB2VmpwdGZXcll0RGVJbzVwY3ljbkQtY3pUNEwtSXlPc3NiRmlzaHpIeGJwTjZFZEdqdnFzVURlYWJMSF9rV1BkQS0yU1Y0aERzMU5jc0V2b0t2NWpBUmgyMjR4X1pDS29vNnh4eWU4YWxGMHZnT3hVRHllSjVPTFY3WDREN3NlYTMwWW5QUQ?oc=5",
-          "ai": "fallback"
+          "ai": "gemini"
         },
         {
           "id": "d11075f7900d4dea",
-          "title_pl": "Minister spraw zagranicznych Iranu Araghchi: Droga do zakończenia wojny istnieje, jeśli USA będą poważne",
+          "title_pl": "Deklaracja szefa MSZ Iranu w sprawie zakończenia wojny",
           "title_original": "Iran’s Foreign Minister Araghchi: Path to ending war is there if the US is willing and serious",
-          "summary_pl": "Wiadomość wskazuje na napięcie regionalne, które na razie nie ma bezpośredniego wpływu na US100.",
+          "summary_pl": "Iran sygnalizuje gotowość do rozmów, o ile USA wykażą powagę w dążeniu do pokoju.",
           "category": "RYNEK",
           "impact": 3,
           "direction": "NEUTRALNY",
@@ -4588,9 +4588,9 @@
         },
         {
           "id": "4e55dfaafb4e0fb1",
-          "title_pl": "Nowe ograniczenia dotyczące chipów i włamanie do Gemini AI utrzymują inwestorów technologicznych w czujności",
+          "title_pl": "Nowe ograniczenia eksportu chipów i incydent z Gemini AI",
           "title_original": "New Chip Curbs And Gemini AI Hack Keep Tech Investors On Alert As 2026 Closes",
-          "summary_pl": "Zaostrzanie polityki eksportowej oraz problemy z bezpieczeństwem AI ciążą nastrojom na Wall Street.",
+          "summary_pl": "Zaostrzanie przez Waszyngton kontroli technologicznych utrzymuje presję na spółki z sektora AI.",
           "category": "WAŻNE",
           "impact": 4,
           "direction": "SPADKOWY",
@@ -4668,9 +4668,9 @@
         },
         {
           "id": "dd84228601cd4179",
-          "title_pl": "Fed zmienia swoją diagnozę inflacyjną",
+          "title_pl": "Fed zmienia swoją diagnozę dotyczącą inflacji",
           "title_original": "The Fed changes its inflation diagnosis",
-          "summary_pl": "Informacja makroekonomiczna (Google News Fed / www.marketscreener.com), która może wpłynąć na nastroje na Nasdaq 100.",
+          "summary_pl": "Nowe podejście banku centralnego do presji cenowej zwiększa niepewność co do przyszłych stóp.",
           "category": "MAKRO",
           "impact": 1,
           "direction": "NEUTRALNY",
@@ -4684,7 +4684,7 @@
           "datetime_pl": "31.12.2026 09:32",
           "source": "Google News Fed / www.marketscreener.com",
           "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZmVEeXUzUTgyUDBHNHdTZXc1d2VYOVJScmZrV3RhaGUyZ2xMZHdZMmJ0SHc2eVRJb0tmdk5KNl9Ma29BUmxOcmVSb09zZnJoRjBsb3pkdS1vZ1N2TUJGeVJIZ3ZTQmIxWFNHQk5ERHlQU25ZaC1IalFnOVJ3Mm83T3JfUmpjWHhzUlBFbjhZNndudGh2bjBB?oc=5",
-          "ai": "fallback"
+          "ai": "gemini"
         },
         {
           "id": "104e45f76a765223",
@@ -4830,7 +4830,7 @@
         },
         {
           "id": "82071ae5ad9dd285",
-          "title_pl": "Armia Iranu: Siedem tankerów zapaliło się po uderzeniu w miny morskie w Cieśninie Ormuz",
+          "title_pl": "Pożary tankowców w Cieśninie Ormuz po uderzeniach min",
           "title_original": "Iran Army: 7 tankers caught fire after hitting naval mines in the Strait of Hormuz since 23:30 on Wednesday - State media",
           "summary_pl": "Według doniesień doszło do incydentu zagrażającego żegludze w rejonie Cieśniny Ormuz. Ryzyko zakłóceń dostaw i droższej ropy jest niekorzystne dla US100.",
           "category": "RYNEK",

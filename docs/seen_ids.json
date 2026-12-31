@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-31T11:31:28+00:00",
+  "updated_at": "2026-12-31T11:36:00+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -956,7 +956,8 @@
     "China passes financial law to boost investor protections, curb illegal activity": "Chiny uchwalają prawo finansowe, aby zwiększyć ochronę inwestorów i ograniczyć nielegalną działalność",
     "Turkey expects US to start lifting sanctions, restrictions as Russian-made S-400s removed": "Turcja oczekuje, że Stany Zjednoczone zaczną znosić sankcje i ograniczenia w związku z usunięciem rosyjskich S-400",
     "US stocks fall following US strikes on Cuba, pullback in big tech stocks - ABC News": "Giełdy w USA spadają po atakach USA na Kubę i wyhamowaniu akcji spółek dużych spółek technologicznych – ABC News",
-    "U.S. stock futures slip as hawkish Fed minutes, AI worries cloud 26’ final session": "Kontrakty terminowe na amerykańskie akcje spadają po jastrzębich minutach Fed, sztuczna inteligencja martwi się zachmurzeniem ostatniej sesji 26"
+    "U.S. stock futures slip as hawkish Fed minutes, AI worries cloud 26’ final session": "Kontrakty terminowe na amerykańskie akcje spadają po jastrzębich minutach Fed, sztuczna inteligencja martwi się zachmurzeniem ostatniej sesji 26",
+    "Oil and copper jump as Trump imposes new tariffs and speculation grows over Iran - Euronext Markets: Real-time Stock Market Data | live": "Skoki ropy i miedzi w związku z wprowadzeniem przez Trumpa nowych ceł i wzrostem spekulacji na temat Iranu - Euronext Markets: Dane giełdowe w czasie rzeczywistym | na żywo"
   },
   "notified_events": [
     {
@@ -2418,7 +2419,7 @@
     {
       "id": "82071ae5ad9dd285",
       "title_original": "Iran Army: 7 tankers caught fire after hitting naval mines in the Strait of Hormuz since 23:30 on Wednesday - State media",
-      "title_pl": "Armia Iranu: Siedem tankerów zapaliło się po uderzeniu w miny morskie w Cieśninie Ormuz",
+      "title_pl": "Pożary tankowców w Cieśninie Ormuz po uderzeniach min",
       "url": "https://www.financialjuice.com/News/9912599/Iran-Army-7-tankers-caught-fire-after-hitting-naval-mines-in-the-Strait-of-Hormuz-since-2330-on-Wednesday---State-media.aspx?xy=rss",
       "published_at": "2026-12-31T07:20+01:00",
       "impact": 3
@@ -2474,8 +2475,8 @@
     {
       "id": "dd84228601cd4179",
       "title_original": "The Fed changes its inflation diagnosis",
-      "title_pl": "Fed zmienia swoją diagnozę inflacyjną",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZmVEeXUzUTgyUDBHNHdTZXc1d2VYOVJScmZrV3RhaGUyZ2xMZHdZMmJ0SHc2eVRJb0tmdk5KNl9Ma29BUmxOcmVSb09zZnJoRjBsb3pkdS1vZ1N2TUJGeVJIZ3ZTQmIxWFNHQk5ERHlQU25ZaC1IalFnOVJ3Mm83T3JfUmpjWHhzUlBFbjhZNndudGh2bjBB?oc=5",
+      "title_pl": "Fed zmienia swoją diagnozę dotyczącą inflacji",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOLWM4ZGRVV2JsMklWbXl5Z1ZKdl9tY1IwZWMwVEpjcl9hR0MxUDJSaG12TkphXzR6cVdfRHc1eUdaOG1HMFE4aExiZ05MRkxES2ZsWklXMHZpLXpqdnNIa3NjRnpfRVprUjVHMmNraDliVV9UUkRaWUdtejNBOXVkYXFFUUJCTkd6UWM5cmMwNDVtV0thNmFiVm9BbTJreFVieVA5WUdSRVVWdWU4ekJKQ3VCb0FtN3JsWEVySEhXRkJpRTFMZ0NJLVV3QmprVGpCVlZVU2RYU0xNVnlZeVNuTHM2VG95c0k5czFWUEo1bDVvZm8yQ2hhc2tCM0xFZXJUNmc?oc=5",
       "published_at": "2026-12-31T09:32+01:00",
       "impact": 1
     },
@@ -2506,7 +2507,7 @@
     {
       "id": "4e55dfaafb4e0fb1",
       "title_original": "New Chip Curbs And Gemini AI Hack Keep Tech Investors On Alert As 2026 Closes",
-      "title_pl": "Nowe ograniczenia dotyczące chipów i włamanie do Gemini AI utrzymują inwestorów technologicznych w czujności",
+      "title_pl": "Nowe ograniczenia eksportu chipów i incydent z Gemini AI",
       "url": "https://stocktwits.com/news-articles/markets/equity/new-chip-curbs-and-gemini-ai-hack-keep-tech-investors-on-alert-as-2026-closes/cN3bRhLRaXv?.tsrc=rss",
       "published_at": "2026-12-31T10:17+01:00",
       "impact": 4
@@ -2514,7 +2515,7 @@
     {
       "id": "d11075f7900d4dea",
       "title_original": "Iran’s Foreign Minister Araghchi: Path to ending war is there if the US is willing and serious",
-      "title_pl": "Minister spraw zagranicznych Iranu Araghchi: Droga do zakończenia wojny istnieje, jeśli USA będą poważne",
+      "title_pl": "Deklaracja szefa MSZ Iranu w sprawie zakończenia wojny",
       "url": "https://www.financialjuice.com/News/9912757/Irans-Foreign-Minister-Araghchi-Path-to-ending-war-is-there-if-the-US-is-willing-and-serious.aspx?xy=rss",
       "published_at": "2026-12-31T10:38+01:00",
       "impact": 3
@@ -2562,7 +2563,7 @@
     {
       "id": "85586466e308011e",
       "title_original": "Stock Market Today: Dow Jones, S&P 500 Futures Fall After Fed Minutes Hint at Further Rate Hikes — FCX, N",
-      "title_pl": "Kontrakty terminowe na Dow Jones i S&P 500 spadają po protokole Fed sugerującym dalsze podwyżki stóp",
+      "title_pl": "Kontrakty terminowe spadają po jastrzębich zapowiedziach Fed",
       "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPZTFjYTMtckx2cUNiWTFMQTBoZTdmTDdSUm5jWm0yT3hseE1VSUV4VlM0YlRkcnRwU0dqTUpMRWhPeXZocUpoOXNsaHluNmFsMlp1TWJnd3dxY205RFdpWDF1ZGlPa0V3YmdsUXRsN2VDajB4NHRTWVF2MEZYNzUtNjdNbXJ4UVo4OEV4anNLYTg4VzhILTk2N2R3NU90YUZtQlpzbkN3TUE5bHcyeFo2aGZ2cDJkRjgxb0lGcFg0bjQ1UHRJTUlMTUhLM2RUenhTX0N0Mlpvekl4eUtoSDNlVGlNVTNUVjNtYUJWME1yT2ZEMmktaGhpVDRWcHpScHM5?oc=5",
       "published_at": "2026-12-31T10:53+01:00",
       "impact": 1
@@ -2586,7 +2587,7 @@
     {
       "id": "773b83909171d748",
       "title_original": "Stocks: R.I.P. Santa Rally, killed by drama from Washington via copper tariffs, war, and the Fed",
-      "title_pl": "Rajd Świętego Mikołaja zatrzymany przez cła na miedź, wojnę i działania Fed",
+      "title_pl": "Rajd Świętego Mikołaja przerwany przez Waszyngton",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQYWtsM3g2OTJSYklYZmdjRV9pZm1NQWJrbHNGLVExYXRiSWtJR25jdGlTdTRSY24xSUx5dzBURVNTTllSb1RQZTRnZHFRWHpZNTF1cmE5N2dHSmo3MjBEb08yY0JSNXE5ZS1vLThvQzdBY2Q1V045dmV4Q3B2eG5hcHdSekNSY3o2U2ZJeVBpZFhnVEw3a1RmSGpRNEloXzB2ZEJvNA?oc=5",
       "published_at": "2026-12-31T11:57+01:00",
       "impact": 2
@@ -2602,7 +2603,7 @@
     {
       "id": "5ce4edeb26129a6a",
       "title_original": "Turkey expects US to start lifting sanctions, restrictions as Russian-made S-400s removed",
-      "title_pl": "Turcja oczekuje, że Stany Zjednoczone zaczną znosić sankcje i ograniczenia w związku z usunięciem rosyjskich S-400",
+      "title_pl": "Turcja oczekuje zniesienia sankcji USA po usunięciu systemów S-400",
       "url": "https://www.investing.com/news/stock-market-news/turkey-says-us-must-lift-sanctions-restrictions-after-removal-of-s400-systems-5108538",
       "published_at": "2026-12-31T11:48+01:00",
       "impact": 1
@@ -2610,7 +2611,7 @@
     {
       "id": "3b9016c2f8ad8c39",
       "title_original": "Wall Street futures slide as oil jumps over 5% on report of possible US strikes on Iran",
-      "title_pl": "Kontrakty na Wall Street spadają, gdy ropy drożeje o ponad 5% po doniesieniach o możliwych uderzeniach USA na Iran",
+      "title_pl": "Gwałtowny skok cen ropy o ponad 5% po doniesieniach o Iranie",
       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPRGpfdE1DckJIMDEtYk9sb3hoMF9ZM0NTUDQ1NzVWQ2Q0TG5XSjNUcW5zLS1reWgwZUlobzlVaVg4clpfWVEzS2QwamE2Wm5Yc0pKN1NWRDBGRmN3QXBTcldKektKQTc0ZGNwZTZsdTZkM0ZjY2J6eUNmSW14d01qQkR0eU9WSWk1MG5hMVhPTUNMalYwNm1DSHlHZDVkS2UtOXhFN1BCaDQ3eUViWGhjaWx6UVhhMmlfTW5GNXNHU1pFUDZmMlZ0dGZYOGFiOC1IaXB1Z1NCdjVzeE00SXAzdVBfVQ?oc=5",
       "published_at": "2026-12-31T11:43+01:00",
       "impact": 3
@@ -2618,7 +2619,7 @@
     {
       "id": "17b1a626ae5f54ac",
       "title_original": "US stocks fall following US strikes on Cuba, pullback in big tech stocks - ABC News",
-      "title_pl": "Giełdy w USA spadają po atakach USA na Kubę i wyhamowaniu akcji spółek dużych spółek technologicznych – ABC News",
+      "title_pl": "Spadek amerykańskich akcji po uderzeniach na Kubę",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNYkV0MWRMQ0pWWnlqdUJaYkZVMmt1MFIxNFpMVkFHYllTTElRMnV4NUtfbkQ0MEpyS045NE82dV95WDc5WFNJXzlYQmtWeDRtRmFURHk1bXQ1YzktNmlHb3c5RWU2QzZmY013RWZUX0pIcWxuNGxjTTlPd2FrOExGUFdaVFdzV3JhajZXLXRlY19xYWlJUUxIaNIBngFBVV95cUxPOEJOSFpJSmZCNnFQME44aXB2VmpwdGZXcll0RGVJbzVwY3ljbkQtY3pUNEwtSXlPc3NiRmlzaHpIeGJwTjZFZEdqdnFzVURlYWJMSF9rV1BkQS0yU1Y0aERzMU5jc0V2b0t2NWpBUmgyMjR4X1pDS29vNnh4eWU4YWxGMHZnT3hVRHllSjVPTFY3WDREN3NlYTMwWW5QUQ?oc=5",
       "published_at": "2026-12-31T10:39+01:00",
       "impact": 3
@@ -2626,7 +2627,7 @@
     {
       "id": "b6da8077e415e27d",
       "title_original": "U.S. stock futures slip as hawkish Fed minutes, AI worries cloud 26’ final session",
-      "title_pl": "Kontrakty terminowe na amerykańskie akcje spadają po jastrzębich minutach Fed, sztuczna inteligencja martwi się zachmurzeniem ostatniej sesji 26",
+      "title_pl": "Kontrakty w USA spadają pod wpływem Fed i obaw o AI",
       "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-streets-third-straight-decline-5108392",
       "published_at": "2026-12-31T12:07+01:00",
       "impact": 2
