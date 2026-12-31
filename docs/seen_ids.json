@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-31T09:34:32+00:00",
+  "updated_at": "2026-12-31T09:41:08+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -476,7 +476,10 @@
     "0eb8d33a8115606b": "2026-12-31T08:41:06+00:00",
     "a5e50b2c1e8b5f13": "2026-12-31T09:05:52+00:00",
     "820850baf3303615": "2026-12-31T09:31:33+00:00",
-    "4e55dfaafb4e0fb1": "2026-12-31T09:31:33+00:00"
+    "4e55dfaafb4e0fb1": "2026-12-31T09:31:33+00:00",
+    "d11075f7900d4dea": "2026-12-31T09:41:08+00:00",
+    "30db70211214e661": "2026-12-31T09:41:08+00:00",
+    "104e45f76a765223": "2026-12-31T09:41:08+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -645,7 +648,8 @@
     "603d67c327295464": "2026-12-30T19:18:38+00:00",
     "7ced932ddeb54976": "2026-12-31T00:41:17+00:00",
     "a5e50b2c1e8b5f13": "2026-12-31T09:05:52+00:00",
-    "4e55dfaafb4e0fb1": "2026-12-31T09:31:33+00:00"
+    "4e55dfaafb4e0fb1": "2026-12-31T09:31:33+00:00",
+    "30db70211214e661": "2026-12-31T09:41:08+00:00"
   },
   "translations": {
     "Stock Market Today, Dec. 28: Markets Weigh Cuba Strike and Trump’s Chip Bill Reversal as Final Trading Week Begins": "Giełda dzisiaj, 28 grudnia: Rynki grożą strajkiem Kuby i cofnięciem ustawy o chipach Trumpa wraz z rozpoczęciem ostatniego tygodnia handlowego",
@@ -2213,7 +2217,7 @@
     {
       "id": "1fd9ece26a499feb",
       "title_original": "Saudi-led coalition: intercepted ballistic missile launched by Yemen's Houthis toward Riyadh",
-      "title_pl": "Koalicja pod wodzą Saudyjczyków przechwyciła pocisk balistyczny wystrzelony przez jemeńskich Houthich w stronę Rijadu",
+      "title_pl": "Koalicja saudyjska przechwyciła rakietę balistyczną Huti wystrzeloną w stronę Rijadu",
       "url": "https://www.financialjuice.com/News/9912307/Saudi-led-coalition-intercepted-ballistic-missile-launched-by-Yemens-Houthis-toward-Riyadh.aspx?xy=rss",
       "published_at": "2026-12-31T01:29+01:00",
       "impact": 3
@@ -2421,7 +2425,7 @@
     {
       "id": "a65fd6475b338eb5",
       "title_original": "Cash, Bribes And Restricted Nvidia Chips: Super Micro Lawsuit Lifts Lid On Alleged $2.5 Billion China Smuggling Scheme",
-      "title_pl": "Gotówka, łapówki i objęte ograniczeniami chipy Nvidia: pozew przeciwko Super Micro ujawnia rzekomy proceder przemytu do Chin o wartości 2,5 mld USD",
+      "title_pl": "Pozew przeciw Super Micro zarzuca przemyt chipów Nvidii do Chin za 2,5 mld USD",
       "url": "https://finance.yahoo.com/markets/stocks/articles/cash-bribes-restricted-nvidia-chips-061321451.html?.tsrc=rss",
       "published_at": "2026-12-31T07:13+01:00",
       "impact": 3
@@ -2429,7 +2433,7 @@
     {
       "id": "82071ae5ad9dd285",
       "title_original": "Iran Army: 7 tankers caught fire after hitting naval mines in the Strait of Hormuz since 23:30 on Wednesday - State media",
-      "title_pl": "Armia Iranu: 7 tankerów zapaliło się po uderzeniu min morskich w Cieśninie Ormuz od środy",
+      "title_pl": "Armia Iranu: 7 tankowców zapaliło się po uderzeniu w miny w Cieśninie Ormuz",
       "url": "https://www.financialjuice.com/News/9912599/Iran-Army-7-tankers-caught-fire-after-hitting-naval-mines-in-the-Strait-of-Hormuz-since-2330-on-Wednesday---State-media.aspx?xy=rss",
       "published_at": "2026-12-31T07:20+01:00",
       "impact": 3
@@ -2445,7 +2449,7 @@
     {
       "id": "bc834c1728ac77b9",
       "title_original": "‘Good news’ coming: China teases chip gains at Z.ai amid tightening US curbs",
-      "title_pl": "Chiny zapowiadają postępy w dziedzinie chipów w Z.ai pomimo zaostrzających się amerykańskich restrykcji",
+      "title_pl": "Chiny zapowiadają postępy w produkcji chipów mimo amerykańskich sankcji",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWF9ScFZlUURoS2ZRa18xOGVlY2V4ZjZ5ZWIzRWZIdjZfeHJZaE9QS28tZzNWc1RLRG14VW5YQjl4M1I5YWpmNEVZTUI4YkpqREZkRlVMYTZTNEduOXNtMUlZT2ZFSWRfbmpyempKZTRmcDM3cFJXSVVabTZZa0NUd2RlSXBsUVJtY2RQWUNkbGpRWGRWOHZuenowMkpDTHp0UExtVy1QQmh1bGlGWWpJQlowckhTdmxSQTF0ctIBvAFBVV95cUxQLVNhd2VweEVmcW5pSzE2REFsTUpkQ2xPS1VFTG1QcnpQMU1vU0hKQWJlMUFtaV9XMDU0Vzl2UC1iejAxYkdkdFpLXy1RNmh3U04yZVY5V200V1RMMjZ3bm1QUmZyMENrZnJSRjBUaEgwYU53cF9IMFFWNVN2T0RxU0RISTI1TC10QS16RC1OYmgtaWRqYXJYY2NIbkpSUEc4YmhEOVl0MmV1eURuUXhlOVVOOTRPY3o2MzNfOA?oc=5",
       "published_at": "2026-12-31T08:00+01:00",
       "impact": 1
@@ -2501,7 +2505,7 @@
     {
       "id": "a5e50b2c1e8b5f13",
       "title_original": "10-year Treasury yield jumps above 5.1% as oil rallies on Iran report",
-      "title_pl": "Rentowność 10-letnich obligacji USA rośnie powyżej 5,1% w reakcji na skok cen ropy po doniesieniach z Iranu",
+      "title_pl": "Rentowność 10-letnich obligacji USA przekracza 5,1% po skoku cen ropy",
       "url": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html",
       "published_at": "2026-12-31T09:59+01:00",
       "impact": 4
@@ -2517,10 +2521,34 @@
     {
       "id": "4e55dfaafb4e0fb1",
       "title_original": "New Chip Curbs And Gemini AI Hack Keep Tech Investors On Alert As 2026 Closes",
-      "title_pl": "Nowe ograniczenia chipów i hackowanie AI Gemini utrzymują inwestorów technologicznych w czujności do końca 2026 roku",
+      "title_pl": "Nowe restrykcje eksportowe na chipy i incydent z Gemini AI niepokoją sektor tech",
       "url": "https://stocktwits.com/news-articles/markets/equity/new-chip-curbs-and-gemini-ai-hack-keep-tech-investors-on-alert-as-2026-closes/cN3bRhLRaXv?.tsrc=rss",
       "published_at": "2026-12-31T10:17+01:00",
       "impact": 4
+    },
+    {
+      "id": "d11075f7900d4dea",
+      "title_original": "Iran’s Foreign Minister Araghchi: Path to ending war is there if the US is willing and serious",
+      "title_pl": "Szef MSZ Iranu: istnieje droga do zakończenia wojny, jeśli USA będą gotowe",
+      "url": "https://www.financialjuice.com/News/9912757/Irans-Foreign-Minister-Araghchi-Path-to-ending-war-is-there-if-the-US-is-willing-and-serious.aspx?xy=rss",
+      "published_at": "2026-12-31T10:38+01:00",
+      "impact": 3
+    },
+    {
+      "id": "30db70211214e661",
+      "title_original": "Oil prices jump over 5% on reports Trump is considering new strikes on Iran",
+      "title_pl": "Ceny ropy rosną ponad 5% wobec doniesień o rozważaniu przez Trumpa ataków na Iran",
+      "url": "https://www.marketwatch.com/bulletins/redirect/go?g=1e9fd77d-b989-46db-a716-46287e336438&mod=mw_rss_bulletins",
+      "published_at": "2026-12-31T10:37+01:00",
+      "impact": 5
+    },
+    {
+      "id": "104e45f76a765223",
+      "title_original": "US to Impose 15% Tariff on Refined Copper Imports Jan. 1",
+      "title_pl": "USA wprowadzą 15% cła na import miedzi rafinowanej od 1 stycznia",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNM0ZpTWY3V2FZTWFQbVh5LXZJbGloUWcwNjMzV1NQU2gzZWdYS1BwMVVHNXhJTElPelJlQVplN1laT3g4QVZjektMckRMY3Z2QlYxT3BwMkVKRlZ3Q0xjdUZiVHVoakItckZTZE9CYVY2TDdWYzB5dFBjV0dkQVRiYTB3LTRDSFIxblVoaEZ2S1pObjMzNl96bFpiUzU1alBScFJDX1pFLVo1SmtEZ3FB?oc=5",
+      "published_at": "2026-12-31T09:16+01:00",
+      "impact": 2
     }
   ],
   "push_retry": {}
