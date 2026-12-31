@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-31T18:01:32+01:00",
-  "updated_label": "Historia zaktualizowana: 31.12.2026 18:01 (czas PL)",
+  "updated_at": "2026-12-31T18:16:03+01:00",
+  "updated_label": "Historia zaktualizowana: 31.12.2026 18:16 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2026-12-31T17:01:32+00:00",
   "last_headline_attempt_at": "2026-12-31T17:01:32+00:00",
@@ -410,9 +410,9 @@
     },
     {
       "id": "d11075f7900d4dea",
-      "title_pl": "Szef MSZ Iranu: Istnieje droga do zakończenia wojny, jeśli USA są gotowe i poważnie podchodzą do rozmów",
+      "title_pl": "Minister spraw zagranicznych Iranu Araghchi: Droga do zakończenia wojny istnieje, jeśli USA są gotowe i poważnie podchodzą do rozmów",
       "title_original": "Iran’s Foreign Minister Araghchi: Path to ending war is there if the US is willing and serious",
-      "summary_pl": "Sygnały dyplomatyczne z Iranu mogą przejściowo łagodzić napięcia wokół dostaw ropy.",
+      "summary_pl": "Wiadomość wskazuje na napięcie regionalne, które na razie nie ma bezpośredniego wpływu na US100.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -4639,9 +4639,9 @@
     {
       "date": "2026-12-31",
       "date_pl": "czwartek, 31.12.2026",
-      "headline_pl": "Spadki na Wall Street w obliczu obaw o sztuczną inteligencję, drożejącej ropy i sygnałów o podwyżkach stóp przez Fed",
-      "headline_source": "gemini",
-      "items_sig": "1c3b0c1e798f",
+      "headline_pl": "Rentowność 10-letnich obligacji USA rośnie powyżej 5; Nowe ograniczenia eksportu chipów i incydent z Gemini AI",
+      "headline_source": "fallback",
+      "items_sig": "eeea00374540",
       "items": [
         {
           "id": "6f278ff04bcf9829",
@@ -5046,9 +5046,9 @@
         },
         {
           "id": "d11075f7900d4dea",
-          "title_pl": "Szef MSZ Iranu: Istnieje droga do zakończenia wojny, jeśli USA są gotowe i poważnie podchodzą do rozmów",
+          "title_pl": "Minister spraw zagranicznych Iranu Araghchi: Droga do zakończenia wojny istnieje, jeśli USA są gotowe i poważnie podchodzą do rozmów",
           "title_original": "Iran’s Foreign Minister Araghchi: Path to ending war is there if the US is willing and serious",
-          "summary_pl": "Sygnały dyplomatyczne z Iranu mogą przejściowo łagodzić napięcia wokół dostaw ropy.",
+          "summary_pl": "Wiadomość wskazuje na napięcie regionalne, które na razie nie ma bezpośredniego wpływu na US100.",
           "category": "RYNEK",
           "impact": 3,
           "direction": "NEUTRALNY",

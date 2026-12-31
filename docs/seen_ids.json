@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-31T17:11:04+00:00",
+  "updated_at": "2026-12-31T17:16:03+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -1842,14 +1842,6 @@
       "impact": 2
     },
     {
-      "id": "76cb3271fc9cf5a8",
-      "title_original": "Wall St slips as AI jitters, rising yields curb risk appetite",
-      "title_pl": "Wall Street słabnie pod wpływem obaw o AI i rosnących rentowności obligacji",
-      "url": "https://www.investing.com/news/economy-news/us-stock-futures-slip-as-ai-trade-and-cuba-jitters-persist-yields-jump-5105892",
-      "published_at": "2026-12-29T18:12+01:00",
-      "impact": 3
-    },
-    {
       "id": "27ab1ab84ce0a951",
       "title_original": "EIA: US distillate stocks hit 10-mth high, PADD3 nears pre-war levels",
       "title_pl": "EIA: Zapasy olejów opałowych w USA osiągnęły najwyższy poziom od 10 miesięcy, PADD3 zbliża się do poziomów sprzed wojny",
@@ -2420,7 +2412,7 @@
     {
       "id": "d11075f7900d4dea",
       "title_original": "Iran’s Foreign Minister Araghchi: Path to ending war is there if the US is willing and serious",
-      "title_pl": "Szef MSZ Iranu: Istnieje droga do zakończenia wojny, jeśli USA są gotowe i poważnie podchodzą do rozmów",
+      "title_pl": "Minister spraw zagranicznych Iranu Araghchi: Droga do zakończenia wojny istnieje, jeśli USA są gotowe i poważnie podchodzą do rozmów",
       "url": "https://www.financialjuice.com/News/9912757/Irans-Foreign-Minister-Araghchi-Path-to-ending-war-is-there-if-the-US-is-willing-and-serious.aspx?xy=rss",
       "published_at": "2026-12-31T10:38+01:00",
       "impact": 3
@@ -2604,7 +2596,7 @@
     {
       "id": "325b3e731ba6f6b0",
       "title_original": "Copper prices surge as Trump puts 15% tariff on refined product",
-      "title_pl": "Ceny miedzi rosną po tym, jak Trump nałożył 15% cła na produkty rafinowane",
+      "title_pl": "Ceny miedzi rosną po tym, jak Trump nałożył 15% cło na produkt rafinowany",
       "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
       "published_at": "2026-12-31T13:52+01:00",
       "impact": 2
@@ -2673,7 +2665,7 @@
       "id": "6b3db1fefbdad244",
       "title_original": "S&P 500 Premarket Movers for December 31: Energy Gains, Airlines Decline",
       "title_pl": "Zmiany przed sesją S&P 500 na 31 grudnia: zyski energii, spadek linii lotniczych",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQb0NDSFB2cHpLTk5rczN3OEVlRC12a2hHNFd3T3FtUFgySS1JRjh1VzVCOTdGRGlDdDZQNXZnLVZlOGFoUUFlNUpQeWh3Qkc0ZVBBX2w4QXF6bjQwa3JibGVlM3g1ZloxYTdzQlNydGJXOGdPX2Z1OWtOTk55d1lYNDdUS2o0UDFzZ01aMGV4R1h4NVBfU19jYlVMbHUwa282MUZlREgxamF3VXg4eW52dnBZQ1FuYVRHbXNUTA?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQT1BxRkRPS2tCeGhOTlFLT21IODBDeDZhWjhRT0Rxb3lNVkMzaE9PRkN6TkxJNXFHbzVnaDZzaDg4dWRNMExCQ0JYV0dBb1ZMQ1kzaWpLSktmRHdoYmFMTGE5clNFSmloV1hTMHBkUGk5Z25zdFdKblpycVA2X1ZxaWkxWjdpckMxOW5QWWM0SktyR0ZTSjZIQzhxRlJtOFl0czdlVkV6YWZFdENMX1ZnYVZqUDc0Ulp5bGYxYw?oc=5",
       "published_at": "2026-12-31T14:35+01:00",
       "impact": 1
     },
