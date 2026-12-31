@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-31T11:04:32+01:00",
-  "updated_label": "Historia zaktualizowana: 31.12.2026 11:04 (czas PL)",
+  "updated_at": "2026-12-31T11:11:01+01:00",
+  "updated_label": "Historia zaktualizowana: 31.12.2026 11:11 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2026-12-31T09:01:39+00:00",
   "last_headline_attempt_at": "2026-12-31T10:01:39+00:00",
@@ -49,9 +49,9 @@
     },
     {
       "id": "30db70211214e661",
-      "title_pl": "Ceny ropy rosną ponad 5% wobec doniesień o rozważaniu przez Trumpa ataków na Iran",
+      "title_pl": "Ceny ropy skaczą o ponad 5% po doniesieniach, że Trump rozważa nowe ataki na Iran",
       "title_original": "Oil prices jump over 5% on reports Trump is considering new strikes on Iran",
-      "summary_pl": "Gwałtowny wzrost cen ropy w związku z napięciem geopolitycznym zwiększa ryzyko inflacji i jest niekorzystny dla US100.",
+      "summary_pl": "Eskalacja napięć geopolitycznych wokół Iranu i drożejąca ropa negatywnie wpływają na nastroje inwestorów na giełdzie.",
       "category": "WAŻNE",
       "impact": 5,
       "direction": "SPADKOWY",
@@ -70,7 +70,7 @@
     {
       "market_contradiction": true,
       "id": "d031d9e985b7e588",
-      "title_pl": "Akcje spółek zajmujących się cyberbezpieczeństwem kontynuują wzrosty, gdy Google i incydenty antropiczne wywołują alarm",
+      "title_pl": "Spółki z sektora cyberbezpieczeństwa przedłużają rajd po incydentach w Google i Anthropic",
       "title_original": "Cybersecurity stocks extend rally as Google, Anthropic incidents spark alarm",
       "summary_pl": "Ogólny opis ruchu rynku z chwili publikacji; nie odpowiada obecnemu ruchowi indeksu.",
       "category": "RYNEK",
@@ -86,7 +86,7 @@
       "datetime_pl": "31.12.2026 10:37",
       "source": "Investing.com Stocks",
       "url": "https://www.investing.com/news/stock-market-news/cybersecurity-stocks-extend-rally-as-google-anthropic-incidents-spark-alarm-5108540",
-      "ai": "fallback"
+      "ai": "gemini"
     },
     {
       "id": "65ded1cf657f8ae6",
@@ -130,9 +130,9 @@
     },
     {
       "id": "4e55dfaafb4e0fb1",
-      "title_pl": "Nowe restrykcje eksportowe na chipy i incydent z Gemini AI niepokoją sektor tech",
+      "title_pl": "Nowe ograniczenia dotyczące chipów i włamanie do Gemini AI utrzymują inwestorów technologicznych w stanie czujności",
       "title_original": "New Chip Curbs And Gemini AI Hack Keep Tech Investors On Alert As 2026 Closes",
-      "summary_pl": "Zaostrzenie kontroli eksportu sztucznej inteligencji wywiera presję na liderów sektora półprzewodników w Nasdaq 100.",
+      "summary_pl": "Zaostrzanie kontroli eksportu AI oraz kwestie bezpieczeństwa zwiększają niepewność wokół sektora technologicznego.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "SPADKOWY",
@@ -210,9 +210,9 @@
     },
     {
       "id": "104e45f76a765223",
-      "title_pl": "USA wprowadzą 15% cła na import miedzi rafinowanej od 1 stycznia",
+      "title_pl": "USA nałożą 15% cło na import rafinowanej miedzi od 1 stycznia",
       "title_original": "US to Impose 15% Tariff on Refined Copper Imports Jan. 1",
-      "summary_pl": "Nowe cła podnoszą koszty surowców przemysłowych i podtrzymują obawy o inflację kosztową w gospodarce USA.",
+      "summary_pl": "Nowe restrykcje handlowe wprowadzone przez USA mogą potęgować obawy o koszty i inflację.",
       "category": "RYNEK",
       "impact": 2,
       "direction": "SPADKOWY",
@@ -352,7 +352,7 @@
     },
     {
       "id": "82071ae5ad9dd285",
-      "title_pl": "Armia Iranu: 7 tankowców zapaliło się po uderzeniu w miny w Cieśninie Ormuz",
+      "title_pl": "Armia Iranu: 7 tankerów zapaliło się po uderzeniu w miny morskie w Cieśninie Ormuz",
       "title_original": "Iran Army: 7 tankers caught fire after hitting naval mines in the Strait of Hormuz since 23:30 on Wednesday - State media",
       "summary_pl": "Według doniesień doszło do incydentu zagrażającego żegludze w rejonie Cieśniny Ormuz. Ryzyko zakłóceń dostaw i droższej ropy jest niekorzystne dla US100.",
       "category": "RYNEK",
@@ -4241,9 +4241,9 @@
     {
       "date": "2026-12-31",
       "date_pl": "czwartek, 31.12.2026",
-      "headline_pl": "Ceny ropy rosną ponad 5% wobec doniesień o rozważaniu przez Trumpa ataków na Iran",
+      "headline_pl": "Ceny ropy skaczą o ponad 5% po doniesieniach, że Trump rozważa nowe ataki na Iran",
       "headline_source": "fallback",
-      "items_sig": "23e0e74d0edc",
+      "items_sig": "8e5fee5365a7",
       "items": [
         {
           "id": "85586466e308011e",
@@ -4287,9 +4287,9 @@
         },
         {
           "id": "30db70211214e661",
-          "title_pl": "Ceny ropy rosną ponad 5% wobec doniesień o rozważaniu przez Trumpa ataków na Iran",
+          "title_pl": "Ceny ropy skaczą o ponad 5% po doniesieniach, że Trump rozważa nowe ataki na Iran",
           "title_original": "Oil prices jump over 5% on reports Trump is considering new strikes on Iran",
-          "summary_pl": "Gwałtowny wzrost cen ropy w związku z napięciem geopolitycznym zwiększa ryzyko inflacji i jest niekorzystny dla US100.",
+          "summary_pl": "Eskalacja napięć geopolitycznych wokół Iranu i drożejąca ropa negatywnie wpływają na nastroje inwestorów na giełdzie.",
           "category": "WAŻNE",
           "impact": 5,
           "direction": "SPADKOWY",
@@ -4308,7 +4308,7 @@
         {
           "market_contradiction": true,
           "id": "d031d9e985b7e588",
-          "title_pl": "Akcje spółek zajmujących się cyberbezpieczeństwem kontynuują wzrosty, gdy Google i incydenty antropiczne wywołują alarm",
+          "title_pl": "Spółki z sektora cyberbezpieczeństwa przedłużają rajd po incydentach w Google i Anthropic",
           "title_original": "Cybersecurity stocks extend rally as Google, Anthropic incidents spark alarm",
           "summary_pl": "Ogólny opis ruchu rynku z chwili publikacji; nie odpowiada obecnemu ruchowi indeksu.",
           "category": "RYNEK",
@@ -4324,7 +4324,7 @@
           "datetime_pl": "31.12.2026 10:37",
           "source": "Investing.com Stocks",
           "url": "https://www.investing.com/news/stock-market-news/cybersecurity-stocks-extend-rally-as-google-anthropic-incidents-spark-alarm-5108540",
-          "ai": "fallback"
+          "ai": "gemini"
         },
         {
           "id": "65ded1cf657f8ae6",
@@ -4368,9 +4368,9 @@
         },
         {
           "id": "4e55dfaafb4e0fb1",
-          "title_pl": "Nowe restrykcje eksportowe na chipy i incydent z Gemini AI niepokoją sektor tech",
+          "title_pl": "Nowe ograniczenia dotyczące chipów i włamanie do Gemini AI utrzymują inwestorów technologicznych w stanie czujności",
           "title_original": "New Chip Curbs And Gemini AI Hack Keep Tech Investors On Alert As 2026 Closes",
-          "summary_pl": "Zaostrzenie kontroli eksportu sztucznej inteligencji wywiera presję na liderów sektora półprzewodników w Nasdaq 100.",
+          "summary_pl": "Zaostrzanie kontroli eksportu AI oraz kwestie bezpieczeństwa zwiększają niepewność wokół sektora technologicznego.",
           "category": "WAŻNE",
           "impact": 4,
           "direction": "SPADKOWY",
@@ -4448,9 +4448,9 @@
         },
         {
           "id": "104e45f76a765223",
-          "title_pl": "USA wprowadzą 15% cła na import miedzi rafinowanej od 1 stycznia",
+          "title_pl": "USA nałożą 15% cło na import rafinowanej miedzi od 1 stycznia",
           "title_original": "US to Impose 15% Tariff on Refined Copper Imports Jan. 1",
-          "summary_pl": "Nowe cła podnoszą koszty surowców przemysłowych i podtrzymują obawy o inflację kosztową w gospodarce USA.",
+          "summary_pl": "Nowe restrykcje handlowe wprowadzone przez USA mogą potęgować obawy o koszty i inflację.",
           "category": "RYNEK",
           "impact": 2,
           "direction": "SPADKOWY",
@@ -4590,7 +4590,7 @@
         },
         {
           "id": "82071ae5ad9dd285",
-          "title_pl": "Armia Iranu: 7 tankowców zapaliło się po uderzeniu w miny w Cieśninie Ormuz",
+          "title_pl": "Armia Iranu: 7 tankerów zapaliło się po uderzeniu w miny morskie w Cieśninie Ormuz",
           "title_original": "Iran Army: 7 tankers caught fire after hitting naval mines in the Strait of Hormuz since 23:30 on Wednesday - State media",
           "summary_pl": "Według doniesień doszło do incydentu zagrażającego żegludze w rejonie Cieśniny Ormuz. Ryzyko zakłóceń dostaw i droższej ropy jest niekorzystne dla US100.",
           "category": "RYNEK",

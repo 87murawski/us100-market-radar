@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-31T10:01:39+00:00",
+  "updated_at": "2026-12-31T10:11:01+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -482,7 +482,8 @@
     "104e45f76a765223": "2026-12-31T09:41:08+00:00",
     "d031d9e985b7e588": "2026-12-31T09:46:20+00:00",
     "65ded1cf657f8ae6": "2026-12-31T09:46:20+00:00",
-    "b83954f03725b139": "2026-12-31T09:46:20+00:00"
+    "b83954f03725b139": "2026-12-31T09:46:20+00:00",
+    "85586466e308011e": "2026-12-31T10:11:01+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -2431,7 +2432,7 @@
     {
       "id": "82071ae5ad9dd285",
       "title_original": "Iran Army: 7 tankers caught fire after hitting naval mines in the Strait of Hormuz since 23:30 on Wednesday - State media",
-      "title_pl": "Armia Iranu: 7 tankowców zapaliło się po uderzeniu w miny w Cieśninie Ormuz",
+      "title_pl": "Armia Iranu: 7 tankerów zapaliło się po uderzeniu w miny morskie w Cieśninie Ormuz",
       "url": "https://www.financialjuice.com/News/9912599/Iran-Army-7-tankers-caught-fire-after-hitting-naval-mines-in-the-Strait-of-Hormuz-since-2330-on-Wednesday---State-media.aspx?xy=rss",
       "published_at": "2026-12-31T07:20+01:00",
       "impact": 3
@@ -2488,7 +2489,7 @@
       "id": "dd84228601cd4179",
       "title_original": "The Fed changes its inflation diagnosis",
       "title_pl": "Fed zmienia swoją diagnozę inflacyjną",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZmVEeXUzUTgyUDBHNHdTZXc1d2VYOVJScmZrV3RhaGUyZ2xMZHdZMmJ0SHc2eVRJb0tmdk5KNl9Ma29BUmxOcmVSb09zZnJoRjBsb3pkdS1vZ1N2TUJGeVJIZ3ZTQmIxWFNHQk5ERHlQU25ZaC1IalFnOVJ3Mm83T3JfUmpjWHhzUlBFbjhZNndudGh2bjBB?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOLWM4ZGRVV2JsMklWbXl5Z1ZKdl9tY1IwZWMwVEpjcl9hR0MxUDJSaG12TkphXzR6cVdfRHc1eUdaOG1HMFE4aExiZ05MRkxES2ZsWklXMHZpLXpqdnNIa3NjRnpfRVprUjVHMmNraDliVV9UUkRaWUdtejNBOXVkYXFFUUJCTkd6UWM5cmMwNDVtV0thNmFiVm9BbTJreFVieVA5WUdSRVVWdWU4ekJKQ3VCb0FtN3JsWEVySEhXRkJpRTFMZ0NJLVV3QmprVGpCVlZVU2RYU0xNVnlZeVNuTHM2VG95c0k5czFWUEo1bDVvZm8yQ2hhc2tCM0xFZXJUNmc?oc=5",
       "published_at": "2026-12-31T09:32+01:00",
       "impact": 1
     },
@@ -2519,7 +2520,7 @@
     {
       "id": "4e55dfaafb4e0fb1",
       "title_original": "New Chip Curbs And Gemini AI Hack Keep Tech Investors On Alert As 2026 Closes",
-      "title_pl": "Nowe restrykcje eksportowe na chipy i incydent z Gemini AI niepokoją sektor tech",
+      "title_pl": "Nowe ograniczenia dotyczące chipów i włamanie do Gemini AI utrzymują inwestorów technologicznych w stanie czujności",
       "url": "https://stocktwits.com/news-articles/markets/equity/new-chip-curbs-and-gemini-ai-hack-keep-tech-investors-on-alert-as-2026-closes/cN3bRhLRaXv?.tsrc=rss",
       "published_at": "2026-12-31T10:17+01:00",
       "impact": 4
@@ -2535,7 +2536,7 @@
     {
       "id": "30db70211214e661",
       "title_original": "Oil prices jump over 5% on reports Trump is considering new strikes on Iran",
-      "title_pl": "Ceny ropy rosną ponad 5% wobec doniesień o rozważaniu przez Trumpa ataków na Iran",
+      "title_pl": "Ceny ropy skaczą o ponad 5% po doniesieniach, że Trump rozważa nowe ataki na Iran",
       "url": "https://www.marketwatch.com/bulletins/redirect/go?g=1e9fd77d-b989-46db-a716-46287e336438&mod=mw_rss_bulletins",
       "published_at": "2026-12-31T10:37+01:00",
       "impact": 5
@@ -2543,7 +2544,7 @@
     {
       "id": "104e45f76a765223",
       "title_original": "US to Impose 15% Tariff on Refined Copper Imports Jan. 1",
-      "title_pl": "USA wprowadzą 15% cła na import miedzi rafinowanej od 1 stycznia",
+      "title_pl": "USA nałożą 15% cło na import rafinowanej miedzi od 1 stycznia",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNM0ZpTWY3V2FZTWFQbVh5LXZJbGloUWcwNjMzV1NQU2gzZWdYS1BwMVVHNXhJTElPelJlQVplN1laT3g4QVZjektMckRMY3Z2QlYxT3BwMkVKRlZ3Q0xjdUZiVHVoakItckZTZE9CYVY2TDdWYzB5dFBjV0dkQVRiYTB3LTRDSFIxblVoaEZ2S1pObjMzNl96bFpiUzU1alBScFJDX1pFLVo1SmtEZ3FB?oc=5",
       "published_at": "2026-12-31T09:16+01:00",
       "impact": 2
@@ -2551,7 +2552,7 @@
     {
       "id": "d031d9e985b7e588",
       "title_original": "Cybersecurity stocks extend rally as Google, Anthropic incidents spark alarm",
-      "title_pl": "Akcje spółek zajmujących się cyberbezpieczeństwem kontynuują wzrosty, gdy Google i incydenty antropiczne wywołują alarm",
+      "title_pl": "Spółki z sektora cyberbezpieczeństwa przedłużają rajd po incydentach w Google i Anthropic",
       "url": "https://www.investing.com/news/stock-market-news/cybersecurity-stocks-extend-rally-as-google-anthropic-incidents-spark-alarm-5108540",
       "published_at": "2026-12-31T10:37+01:00",
       "impact": 3
@@ -2570,6 +2571,14 @@
       "title_pl": "Model Nvidia z otwartą wagą może konkurować z Frontier Labs, mówi Daniel Newman – NVIDIA (NASDAQ:NVDA)",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNc2N2YVNZbW9lSEdaVEx0Z2lOZWxrTW0yeks3b2F0bW51OGJ6UzlINlZvc1Y5S0kxSERwXzI2OF9WVUo5T3ZnTnpaVE5aWnFDTVplSWZCWWFtUEJ3X3hUZ3RuSWNLYzVEUklrMDB6Y1djaEo4ZUNqRTFMLWZ4T2xjdHFJMFIwTVVBMWxGNUo5LVRLTThZRU1sdUJ3ZDNQQjgyam5NaGlfSXdIeUdndi1iOHVjZ3Qydw?oc=5",
       "published_at": "2026-12-31T09:40+01:00",
+      "impact": 1
+    },
+    {
+      "id": "85586466e308011e",
+      "title_original": "Stock Market Today: Dow Jones, S&P 500 Futures Fall After Fed Minutes Hint at Further Rate Hikes — FCX, N",
+      "title_pl": "Dzisiejsza giełda: Kontrakty terminowe na Dow Jones i S&P 500 spadają po protokole Fed wskazującym na dalsze podwyżki stóp procentowych — FCX, N",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPZTFjYTMtckx2cUNiWTFMQTBoZTdmTDdSUm5jWm0yT3hseE1VSUV4VlM0YlRkcnRwU0dqTUpMRWhPeXZocUpoOXNsaHluNmFsMlp1TWJnd3dxY205RFdpWDF1ZGlPa0V3YmdsUXRsN2VDajB4NHRTWVF2MEZYNzUtNjdNbXJ4UVo4OEV4anNLYTg4VzhILTk2N2R3NU90YUZtQlpzbkN3TUE5bHcyeFo2aGZ2cDJkRjgxb0lGcFg0bjQ1UHRJTUlMTUhLM2RUenhTX0N0Mlpvekl4eUtoSDNlVGlNVTNUVjNtYUJWME1yT2ZEMmktaGhpVDRWcHpScHM5?oc=5",
+      "published_at": "2026-12-31T10:53+01:00",
       "impact": 1
     }
   ],
