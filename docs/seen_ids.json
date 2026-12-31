@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-31T14:11:07+00:00",
+  "updated_at": "2026-12-31T14:16:05+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -990,11 +990,6 @@
     "S&P 500 Premarket Movers for December 31: Energy Gains, Airlines Decline": "Zmiany przed rynkiem S&P 500 na 31 grudnia: zyski energii, spadek linii lotniczych"
   },
   "notified_events": [
-    {
-      "id": "e28bfdfc7f852a6b",
-      "title": "Trump: Some Congress leaders were contacted before strikes - NBC.",
-      "at": "2026-12-28T14:16:02+00:00"
-    },
     {
       "id": "8b2b8ae41b254fd3",
       "title": "Update: Shares of US Chipmakers Fall, Rare Earth Stocks Rise Premarket as Trump to Allow Export Controls Modernization Act to Become Law",
@@ -2676,7 +2671,7 @@
       "id": "6c434f393fc3fdb6",
       "title_original": "US Equity Futures Decline Pre-Bell Amid Trade, War Worries",
       "title_pl": "Kontrakty na akcje w USA spadają przed sesją z powodu obaw handlowych i wojennych",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMzkwS1FHQ0MteVlaNEo5Mk9Qd1NrdEdIeTZ2LW9uTDV6UEVyV3FPQVpsM0laczZyZmNKdFd5dEFBZFNja0VCRVVIZ2o0RnVBeGFXOTlhNWVfUGU3MVNZM2RaUmNISWVoMzhlWGZxQTN1X2lRZWhoRkIyXy1TeTdHdTFRNUhpY2N4U3I1UE5rZTRpZHdnMlRLeE9tNlJ3Qkp0dGVHamlSOWVmZlBQUU8w?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNElUODdLZ1hfRW5ZcEw5VUxSZ2VBZU9ZYTRXbDFmdXJyM2M2X0V5Z3BXS1JqcWlyazBwR0JQT0VLeUtaeHJwdDZXdHZTT29IQXQ0Q2ZhOFlFbnAyeHVXNno3LVJreFlYSEZvMjlRTEE4LXNfcVYxcFNhTzBUalV5dWY2WEsyTHZlakI4LTNtaGJxYTBqU1NVN1MxZld0aGFtcjVWeDB3VEJUNU92YVNr?oc=5",
       "published_at": "2026-12-31T14:09+01:00",
       "impact": 1
     },
