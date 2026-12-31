@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-31T22:40:59+01:00",
-  "updated_label": "Historia zaktualizowana: 31.12.2026 22:40 (czas PL)",
+  "updated_at": "2026-12-31T22:45:58+01:00",
+  "updated_label": "Historia zaktualizowana: 31.12.2026 22:45 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-31T20:46:04+00:00",
-  "last_headline_attempt_at": "2026-12-31T20:46:04+00:00",
+  "last_headline_ai_at": "2026-12-31T21:45:58+00:00",
+  "last_headline_attempt_at": "2026-12-31T21:45:58+00:00",
   "last_history_translation_at": "2026-12-30T18:05:55+00:00",
   "items": [
     {
@@ -69,9 +69,9 @@
     },
     {
       "id": "8721c780db9e6304",
-      "title_pl": "Factbox-Airlines zawieszają loty na Kubę w związku z atakami wojskowymi USA",
+      "title_pl": "Linie lotnicze zawieszają loty na Kubę po amerykańskich uderzeniach wojskowych",
       "title_original": "Factbox-Airlines suspend flights to Cuba following US military strikes",
-      "summary_pl": "Wiadomość rynkowa (Investing.com Stocks) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "summary_pl": "Militarna eskalacja w regionie podwyższa awersję do ryzyka na globalnych giełdach.",
       "category": "WAŻNE",
       "impact": 5,
       "direction": "SPADKOWY",
@@ -85,7 +85,7 @@
       "datetime_pl": "31.12.2026 22:24",
       "source": "Investing.com Stocks",
       "url": "https://www.investing.com/news/stock-market-news/factboxairlines-suspend-flights-to-cuba-following-us-military-strikes-5109185",
-      "ai": "fallback"
+      "ai": "gemini"
     },
     {
       "id": "b5f66ec8a6cb4a61",
@@ -252,9 +252,9 @@
     },
     {
       "id": "e834c76604666588",
-      "title_pl": "Triderzy spodziewają się trzech podwyżek stóp przez Fed do czerwca w obliczu rosnących ryzyk inflacyjnych",
+      "title_pl": "Triderzy oczekują trzech podwyżek stóp przez Fed do czerwca w obliczu ryzyka inflacyjnego",
       "title_original": "Traders expect three Fed rate hikes by June as inflation risks rise",
-      "summary_pl": "Rosnące oczekiwania na podwyżki stóp procentowych wywierają silną presję spadkową na technologie.",
+      "summary_pl": "Perspektywa agresywnej polityki stóp procentowych Fed jest silnie niekorzystna dla US100.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "SPADKOWY",
@@ -4420,9 +4420,9 @@
     {
       "date": "2026-12-31",
       "date_pl": "czwartek, 31.12.2026",
-      "headline_pl": "Rentowność 10-letnich obligacji USA rośnie powyżej 5; Factbox-Airlines zawieszają loty na Kubę w związku z atakami wojskowymi USA",
-      "headline_source": "fallback",
-      "items_sig": "1784b66c49cf",
+      "headline_pl": "Obawy o podwyżki stóp Fed i napięcia geopolityczne ciążą rynkom na koniec roku",
+      "headline_source": "gemini",
+      "items_sig": "5bdae9e29e98",
       "items": [
         {
           "id": "4109bf5cecef1618",
@@ -4486,9 +4486,9 @@
         },
         {
           "id": "8721c780db9e6304",
-          "title_pl": "Factbox-Airlines zawieszają loty na Kubę w związku z atakami wojskowymi USA",
+          "title_pl": "Linie lotnicze zawieszają loty na Kubę po amerykańskich uderzeniach wojskowych",
           "title_original": "Factbox-Airlines suspend flights to Cuba following US military strikes",
-          "summary_pl": "Wiadomość rynkowa (Investing.com Stocks) dotycząca spółek lub nastrojów na giełdzie USA.",
+          "summary_pl": "Militarna eskalacja w regionie podwyższa awersję do ryzyka na globalnych giełdach.",
           "category": "WAŻNE",
           "impact": 5,
           "direction": "SPADKOWY",
@@ -4502,7 +4502,7 @@
           "datetime_pl": "31.12.2026 22:24",
           "source": "Investing.com Stocks",
           "url": "https://www.investing.com/news/stock-market-news/factboxairlines-suspend-flights-to-cuba-following-us-military-strikes-5109185",
-          "ai": "fallback"
+          "ai": "gemini"
         },
         {
           "id": "b5f66ec8a6cb4a61",
@@ -4669,9 +4669,9 @@
         },
         {
           "id": "e834c76604666588",
-          "title_pl": "Triderzy spodziewają się trzech podwyżek stóp przez Fed do czerwca w obliczu rosnących ryzyk inflacyjnych",
+          "title_pl": "Triderzy oczekują trzech podwyżek stóp przez Fed do czerwca w obliczu ryzyka inflacyjnego",
           "title_original": "Traders expect three Fed rate hikes by June as inflation risks rise",
-          "summary_pl": "Rosnące oczekiwania na podwyżki stóp procentowych wywierają silną presję spadkową na technologie.",
+          "summary_pl": "Perspektywa agresywnej polityki stóp procentowych Fed jest silnie niekorzystna dla US100.",
           "category": "WAŻNE",
           "impact": 4,
           "direction": "SPADKOWY",
