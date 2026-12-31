@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-31T03:41:06+00:00",
+  "updated_at": "2026-12-31T03:46:01+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -446,7 +446,9 @@
     "84d8a00f26ceb4b4": "2026-12-31T03:01:40+00:00",
     "fd1a926d54864257": "2026-12-31T03:01:40+00:00",
     "d57cfa08d92e7de8": "2026-12-31T03:01:40+00:00",
-    "5d4b687d6fb9a513": "2026-12-31T03:25:51+00:00"
+    "5d4b687d6fb9a513": "2026-12-31T03:25:51+00:00",
+    "cd35844b9ac2da80": "2026-12-31T03:46:01+00:00",
+    "11c9c4cc93bf0974": "2026-12-31T03:46:01+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -872,7 +874,9 @@
     "China finance ministry: china to keep suspending 25% tariffs on Canadian lobster and crab": "Ministerstwo finansów Chin: Chiny w dalszym ciągu zawieszają 25% cła na kanadyjskie homary i kraby",
     "China finance ministry adjusts tariff measures on certain imported goods from Canada": "Ministerstwo finansów Chin dostosowuje środki celne na niektóre towary importowane z Kanady",
     "China commerce ministry: will continue waiving extra tariffs on select Canadian imports under anti-discrimination rules": "Chińskie Ministerstwo Handlu: zgodnie z zasadami przeciwdziałania dyskryminacji nadal będziemy znosić dodatkowe cła na wybrane towary importowane z Kanady",
-    "Vance and Rubio Are Navigating a 2028 Tightrope After U.S. Strike on Cuba": "Vance i Rubio balansują na linie wyborów w 2028 roku po ataku USA na Kubę"
+    "Vance and Rubio Are Navigating a 2028 Tightrope After U.S. Strike on Cuba": "Vance i Rubio balansują na linie wyborów w 2028 roku po ataku USA na Kubę",
+    "White House: tariff terms, applicable percentage thresholds to Haiti under section 213a of CBERA effective through Dec. 31, 2028": "Biały Dom: warunki taryfowe, obowiązujące progi procentowe wobec Haiti na podstawie sekcji 213a CBERA obowiązujące do 31 grudnia 2028 r.",
+    "Google's Quiet AI Chip Surge Puts Nvidia Stock on Alert": "Cichy wzrost popularności chipów AI firmy Google niepokoi inwestorów akcji Nvidii"
   },
   "notified_events": [
     {
@@ -2236,6 +2240,22 @@
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOEZFVFpWZEhFSmdWVHBXMjN2NUloc09GMmhQcmU4NFhYS0U0RjhpRnNpMGVTdjJtZHh5ZnBjS1VYNm5MS1JqSEZHSmxfR1dPaXg4WWlfRDU4dWlHUTN5N0tPWWFMODZUMWxaX2xGVHJqS2x2QkNSN2RRQmRteldVVERSTGJGUVhOX29SR3pWY2RSVjRGc0pzWEtaWVR2ZGRibHhWX3pDMEZzemc?oc=5",
       "published_at": "2026-12-31T03:00+01:00",
       "impact": 3
+    },
+    {
+      "id": "cd35844b9ac2da80",
+      "title_original": "White House: tariff terms, applicable percentage thresholds to Haiti under section 213a of CBERA effective through Dec. 31, 2028",
+      "title_pl": "Biały Dom: warunki taryfowe, obowiązujące progi procentowe wobec Haiti na podstawie sekcji 213a CBERA obowiązujące do 31 grudnia 2028 r.",
+      "url": "https://www.financialjuice.com/News/9912480/White-House-tariff-terms-applicable-percentage-thresholds-to-Haiti-under-section-213a-of-CBERA-effective-through-Dec-31-2028.aspx?xy=rss",
+      "published_at": "2026-12-31T04:43+01:00",
+      "impact": 3
+    },
+    {
+      "id": "11c9c4cc93bf0974",
+      "title_original": "Google's Quiet AI Chip Surge Puts Nvidia Stock on Alert",
+      "title_pl": "Cichy wzrost popularności chipów AI firmy Google niepokoi inwestorów akcji Nvidii",
+      "url": "https://finance.yahoo.com/technology/ai/articles/googles-quiet-ai-chip-surge-231016023.html?.tsrc=rss",
+      "published_at": "2026-12-31T00:10+01:00",
+      "impact": 2
     }
   ],
   "push_retry": {}
