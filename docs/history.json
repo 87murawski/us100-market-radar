@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-31T22:45:58+01:00",
-  "updated_label": "Historia zaktualizowana: 31.12.2026 22:45 (czas PL)",
+  "updated_at": "2026-12-31T23:18:21+01:00",
+  "updated_label": "Historia zaktualizowana: 31.12.2026 23:18 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2026-12-31T21:45:58+00:00",
   "last_headline_attempt_at": "2026-12-31T21:45:58+00:00",
@@ -106,6 +106,26 @@
       "source": "FinancialJuice",
       "url": "https://www.financialjuice.com/News/9913305/White-House-on-Canada-Necessary-and-appropriate-to-increase-to-35-ad-valorem-tariffs-imposed-on-passenger-vehicles-that-are-products-of-Canada.aspx?xy=rss",
       "ai": "gemini"
+    },
+    {
+      "id": "6864141cd69cb39d",
+      "title_pl": "Otwarty model sztucznej inteligencji Nvidii może wywrócić branżę do góry nogami, jeśli Kongres na to pozwoli",
+      "title_original": "Nvidia's Open-Weight AI Model Could Upend the Industry—If Congress Lets It",
+      "summary_pl": "Wiadomość rynkowa (Google News Big Tech / Reason Magazine) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "category": "RYNEK",
+      "impact": 1,
+      "direction": "SPADKOWY",
+      "wplyw": 1,
+      "wplyw_pl": "minimalny",
+      "wplyw_powod": "megaspółka / AI (spóźniona, agregator)",
+      "wplyw_spozniona": true,
+      "pierwsza_publikacja": "2026-12-31T22:18+00:00",
+      "sentiment_pl": "NIEKORZYSTNA",
+      "published_at": "2026-12-31T22:05+01:00",
+      "datetime_pl": "31.12.2026 22:05",
+      "source": "Google News Big Tech / Reason Magazine",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUWtMelRVTTVGZmVSeXdLMFNEckxLV3JmcVh5TzV6NVM3aVRvWHd3UmVSV0NuMUhUY2MtWTlkdkd4S2xaZldFTWp2a1lqS3Rld1dwSG8zWXNkN2VJNE5iTlk2SU9idFkwdEQyci1sbWFPelgwNmRlZEt3VnViMUxaeWE1MjVqQ3M0VnBOaTZEZGI1UkRJUmdpMk5jNGpvV3Bzc3dMVXVaZw?oc=5",
+      "ai": "fallback"
     },
     {
       "id": "87f6964f1eeb77ee",
@@ -4420,9 +4440,9 @@
     {
       "date": "2026-12-31",
       "date_pl": "czwartek, 31.12.2026",
-      "headline_pl": "Obawy o podwyżki stóp Fed i napięcia geopolityczne ciążą rynkom na koniec roku",
-      "headline_source": "gemini",
-      "items_sig": "5bdae9e29e98",
+      "headline_pl": "Rentowność 10-letnich obligacji USA rośnie powyżej 5; Linie lotnicze zawieszają loty na Kubę po amerykańskich uderzeniach wojskowych",
+      "headline_source": "fallback",
+      "items_sig": "e27275b2640a",
       "items": [
         {
           "id": "4109bf5cecef1618",
@@ -4523,6 +4543,26 @@
           "source": "FinancialJuice",
           "url": "https://www.financialjuice.com/News/9913305/White-House-on-Canada-Necessary-and-appropriate-to-increase-to-35-ad-valorem-tariffs-imposed-on-passenger-vehicles-that-are-products-of-Canada.aspx?xy=rss",
           "ai": "gemini"
+        },
+        {
+          "id": "6864141cd69cb39d",
+          "title_pl": "Otwarty model sztucznej inteligencji Nvidii może wywrócić branżę do góry nogami, jeśli Kongres na to pozwoli",
+          "title_original": "Nvidia's Open-Weight AI Model Could Upend the Industry—If Congress Lets It",
+          "summary_pl": "Wiadomość rynkowa (Google News Big Tech / Reason Magazine) dotycząca spółek lub nastrojów na giełdzie USA.",
+          "category": "RYNEK",
+          "impact": 1,
+          "direction": "SPADKOWY",
+          "wplyw": 1,
+          "wplyw_pl": "minimalny",
+          "wplyw_powod": "megaspółka / AI (spóźniona, agregator)",
+          "wplyw_spozniona": true,
+          "pierwsza_publikacja": "2026-12-31T22:18+00:00",
+          "sentiment_pl": "NIEKORZYSTNA",
+          "published_at": "2026-12-31T22:05+01:00",
+          "datetime_pl": "31.12.2026 22:05",
+          "source": "Google News Big Tech / Reason Magazine",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUWtMelRVTTVGZmVSeXdLMFNEckxLV3JmcVh5TzV6NVM3aVRvWHd3UmVSV0NuMUhUY2MtWTlkdkd4S2xaZldFTWp2a1lqS3Rld1dwSG8zWXNkN2VJNE5iTlk2SU9idFkwdEQyci1sbWFPelgwNmRlZEt3VnViMUxaeWE1MjVqQ3M0VnBOaTZEZGI1UkRJUmdpMk5jNGpvV3Bzc3dMVXVaZw?oc=5",
+          "ai": "fallback"
         },
         {
           "id": "87f6964f1eeb77ee",
