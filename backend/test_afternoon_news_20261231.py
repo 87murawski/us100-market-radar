@@ -78,6 +78,17 @@ class AfternoonNewsTest(unittest.TestCase):
         self.assertFalse(news_events.is_noise(crash))
         self.assertEqual(news_events.cleanup([copy.deepcopy(canada)]), [])
 
+    def test_continued_claims_have_distinct_name(self):
+        original = "US Continued Jobless Claims Actual 1.637M (Forecast 1.6545M, Previous 1.652M, Revised 1.638M)"
+        parsed = news_filter.parse_macro_actual(original)
+        self.assertEqual(parsed["label_pl"], "Osoby nadal pobierające zasiłek dla bezrobotnych (USA)")
+        n = item(original, "Wnioski o zasiłek dla bezrobotnych (USA): 1,637 mln")
+        n["macro_actual"] = parsed
+        news_events.correct(n)
+        self.assertEqual(n["title_pl"], "Osoby nadal pobierające zasiłek dla bezrobotnych (USA): 1,637 mln")
+        initial = news_filter.parse_macro_actual("US Initial Jobless Claims Actual 188k (Forecast 190k, Previous 181k)")
+        self.assertEqual(initial["label_pl"], "Wnioski o zasiłek dla bezrobotnych (USA)")
+
     def test_shared_rules(self):
         root = Path(__file__).resolve().parent.parent
         self.assertEqual(

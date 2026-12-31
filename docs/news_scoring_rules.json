@@ -108,6 +108,10 @@
       "Zapasy benzyny w USA (EIA)"
     ],
     [
+      "\\bcontinu(?:ed|ing|ous)\\s+(?:jobless\\s+|unemployment\\s+)?claims\\b",
+      "Osoby nadal pobierające zasiłek dla bezrobotnych (USA)"
+    ],
+    [
       "initial jobless claims|jobless claims|unemployment claims",
       "Wnioski o zasiłek dla bezrobotnych (USA)"
     ],
@@ -200,7 +204,7 @@
       "PMI USA"
     ]
   ],
-  "rules_version": 8,
+  "rules_version": 9,
   "direction_overrides": [
     {
       "name": "advice_evergreen",

@@ -235,6 +235,9 @@ def fix_stock_translation(o, s):
     if re.search(r"\bBOK\b", o) and re.search(r"\b(?:rates?|inflation|hike|cut|policy|monetary|won)\b", o, re.I):
         s = re.sub(r"^BOK\b", "Bank Korei (BOK)", s) if "Bank Korei" not in s and "Banku Korei" not in s else s
 
+    if re.search(r"\bcontinu(?:ed|ing|ous)\s+(?:jobless\s+|unemployment\s+)?claims\b", o, re.I) and not re.search(r"\binitial\b", o, re.I):
+        s = s.replace("Wnioski o zasiłek dla bezrobotnych (USA)", "Osoby nadal pobierające zasiłek dla bezrobotnych (USA)")
+
     if not re.search(r"(?:s)?zapas", s, re.I) and not re.search(r"\bzapas", s, re.I):
         return s
     if _INVENTORY.search(o):

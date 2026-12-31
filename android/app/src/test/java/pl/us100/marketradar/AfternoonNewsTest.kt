@@ -58,4 +58,13 @@ class AfternoonNewsTest {
             "2026-12-31T10:00:00Z", now, listOf(canada))
         assertEquals(listOf(keep), remaining.map { it.titleOriginal })
     }
+    @Test fun remoteRulesDistinguishContinuedClaims() {
+        val remote = listOf(File("../../docs/news_scoring_rules.json"), File("../docs/news_scoring_rules.json"))
+            .first { it.exists() }.readText()
+        assertTrue(SharedNewsScore.installRules(remote))
+        val continued = SharedNewsScore.parseMacro("US Continued Jobless Claims Actual 1.637M (Forecast 1.6545M, Previous 1.652M)")
+        val initial = SharedNewsScore.parseMacro("US Initial Jobless Claims Actual 188k (Forecast 190k, Previous 181k)")
+        assertEquals("Osoby nadal pobierające zasiłek dla bezrobotnych (USA)", continued?.label)
+        assertEquals("Wnioski o zasiłek dla bezrobotnych (USA)", initial?.label)
+    }
 }

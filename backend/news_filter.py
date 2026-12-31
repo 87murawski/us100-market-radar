@@ -230,6 +230,7 @@ _MACRO_PL_NAMES = [
     (r"chicago pmi", "Chicago PMI"),
     (r"crude oil inventories|eia crude", "Zapasy ropy w USA (EIA)"),
     (r"gasoline inventories", "Zapasy benzyny w USA (EIA)"),
+    ('\\bcontinu(?:ed|ing|ous)\\s+(?:jobless\\s+|unemployment\\s+)?claims\\b', "Osoby nadal pobierające zasiłek dla bezrobotnych (USA)"),
     (r"initial jobless claims|jobless claims|unemployment claims", "Wnioski o zasiłek dla bezrobotnych (USA)"),
     (r"nonfarm payrolls|non-farm payrolls|\bnfp\b", "Raport z rynku pracy USA (NFP)"),
     (r"unemployment rate", "Stopa bezrobocia w USA"),

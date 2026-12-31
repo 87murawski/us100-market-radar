@@ -555,6 +555,12 @@ def build_facts(market: dict, trend: dict, news: list, now: datetime, *, price_b
         if best_macro is None or key > best_macro:
             best_macro = key
             cleaned = dict(ma)
+            if re.search(r"\bcontinu(?:ed|ing|ous)\s+(?:jobless\s+|unemployment\s+)?claims\b", original, re.I) and not re.search(r"\binitial\b", original, re.I):
+                for key in ("label_pl", "title_pl"):
+                    if isinstance(cleaned.get(key), str):
+                        cleaned[key] = cleaned[key].replace(
+                            "Wnioski o zasiłek dla bezrobotnych (USA)",
+                            "Osoby nadal pobierające zasiłek dla bezrobotnych (USA)")
             cleaned["forecast"] = forecast
             if not cleaned.get("label_pl"):
                 cleaned["label_pl"] = news_filter.remove_missing_forecast(n.get("title_pl") or "")
