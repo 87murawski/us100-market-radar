@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-31T12:21:05+00:00",
+  "updated_at": "2026-12-31T12:25:47+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -496,7 +496,8 @@
     "9f68b0ad719ab74f": "2026-12-31T12:11:09+00:00",
     "fcaef84bf607f6a2": "2026-12-31T12:11:09+00:00",
     "793bdd2ae756bd68": "2026-12-31T12:11:09+00:00",
-    "16b2fe7fab30545a": "2026-12-31T12:16:05+00:00"
+    "16b2fe7fab30545a": "2026-12-31T12:16:05+00:00",
+    "59386dcc50b13e47": "2026-12-31T12:25:47+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -1926,14 +1927,6 @@
       "impact": 1
     },
     {
-      "id": "fd5ad7bc9eca8a29",
-      "title_original": "Wall Street Futures Lean Lower Amid Higher Bond Yields",
-      "title_pl": "Kontrakty terminowe na Wall Street niżej w obliczu rosnących rentowności obligacji",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRTVZQ281N1pVQUl2NXJGTzNDUVlLSHljNERhSmR0QzlESTZjTXJoVGlBLTVhUVNFMENxSk1KUkJpUVhBNkpLRjBhbU1sejVXOW0ybEg4bDBkci1DZS1jNERaamE5YnJRak5udERHWTUydXBNcDVoZHFVLTRGajBydUowQmZvWGwzbi1nVGxaUE5VbjlwOFhwd0I4MmpKLXM?oc=5",
-      "published_at": "2026-12-29T13:22+01:00",
-      "impact": 1
-    },
-    {
       "id": "27ab1ab84ce0a951",
       "title_original": "EIA: US distillate stocks hit 10-mth high, PADD3 nears pre-war levels",
       "title_pl": "EIA: Zapasy olejów opałowych w USA osiągnęły najwyższy poziom od 10 miesięcy, PADD3 zbliża się do poziomów sprzed wojny",
@@ -2409,7 +2402,7 @@
       "id": "82071ae5ad9dd285",
       "title_original": "Iran Army: 7 tankers caught fire after hitting naval mines in the Strait of Hormuz since 23:30 on Wednesday - State media",
       "title_pl": "Armia Iranu: siedem tankowców zapaliło się po uderzeniu w miny morskie w Cieśninie Ormuz",
-      "url": "https://www.financialjuice.com/News/9912599/Iran-Army-7-tankers-caught-fire-after-hitting-naval-mines-in-the-Strait-of-Hormuz-since-2330-on-Wednesday---State-media.aspx",
+      "url": "https://www.financialjuice.com/News/9912599/Iran-Army-7-tankers-caught-fire-after-hitting-naval-mines-in-the-Strait-of-Hormuz-since-2330-on-Wednesday---State-media.aspx?xy=rss",
       "published_at": "2026-12-31T07:20+01:00",
       "impact": 3
     },
@@ -2505,7 +2498,7 @@
       "id": "d11075f7900d4dea",
       "title_original": "Iran’s Foreign Minister Araghchi: Path to ending war is there if the US is willing and serious",
       "title_pl": "Deklaracja szefa MSZ Iranu w sprawie zakończenia wojny",
-      "url": "https://www.financialjuice.com/News/9912757/Irans-Foreign-Minister-Araghchi-Path-to-ending-war-is-there-if-the-US-is-willing-and-serious.aspx",
+      "url": "https://www.financialjuice.com/News/9912757/Irans-Foreign-Minister-Araghchi-Path-to-ending-war-is-there-if-the-US-is-willing-and-serious.aspx?xy=rss",
       "published_at": "2026-12-31T10:38+01:00",
       "impact": 3
     },
@@ -2608,7 +2601,7 @@
     {
       "id": "17b1a626ae5f54ac",
       "title_original": "US stocks fall following US strikes on Cuba, pullback in big tech stocks - ABC News",
-      "title_pl": "Spadek amerykańskich akcji po uderzeniach na Kubę",
+      "title_pl": "Akcje w USA spadają po amerykańskich atakach na Kubę i przecenie w sektorze big tech",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNYkV0MWRMQ0pWWnlqdUJaYkZVMmt1MFIxNFpMVkFHYllTTElRMnV4NUtfbkQ0MEpyS045NE82dV95WDc5WFNJXzlYQmtWeDRtRmFURHk1bXQ1YzktNmlHb3c5RWU2QzZmY013RWZUX0pIcWxuNGxjTTlPd2FrOExGUFdaVFdzV3JhajZXLXRlY19xYWlJUUxIaNIBngFBVV95cUxPOEJOSFpJSmZCNnFQME44aXB2VmpwdGZXcll0RGVJbzVwY3ljbkQtY3pUNEwtSXlPc3NiRmlzaHpIeGJwTjZFZEdqdnFzVURlYWJMSF9rV1BkQS0yU1Y0aERzMU5jc0V2b0t2NWpBUmgyMjR4X1pDS29vNnh4eWU4YWxGMHZnT3hVRHllSjVPTFY3WDREN3NlYTMwWW5QUQ?oc=5",
       "published_at": "2026-12-31T10:39+01:00",
       "impact": 3
@@ -2656,9 +2649,17 @@
     {
       "id": "16b2fe7fab30545a",
       "title_original": "Oil Jumps on Iran Report, Copper Surges on Tariffs: Markets Wrap",
-      "title_pl": "Skoki ropy w związku z raportem Iranu, wzrost cen miedzi: podsumowanie rynków",
+      "title_pl": "Ropa drożeje po doniesieniach z Iranu, a miedź rośnie pod wpływem ceł",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTVpucy1uMWxGRkFKOWg5QlRoN1hteWhaakMwTFZlYjN0b2J4YUcwQVppSlp0Z2pSVFBKejdXX1lYc1VfNERyUWZ4cW12YWMxU1dIeDduRnNaTVdOQndsRVlGNk01NzF4a1F6NFk0LWdUT3dLOFpPMUlxY1QzVUMybFNMMUpPU09JSVk2dk11UHV6aWVE?oc=5",
       "published_at": "2026-12-31T09:57+01:00",
+      "impact": 2
+    },
+    {
+      "id": "59386dcc50b13e47",
+      "title_original": "Oil Prices Surge 6% As Fresh Iran Strike Fears Rattle Global Markets",
+      "title_pl": "Ceny ropy rosną o 6% z powodu obaw rynków przed nowymi uderzeniami na Iran",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPam5rWE1OYXVCM242T0xDVVJOQVktRnlGTy1IWTZ6OXNSNjBxQlp4cUJQOTdBdmdOTVJiZUdkUHJCeEQ2VzZweDExQTdlcU9YeXBZeTVxT0JyNnJVcndBeHlPaWhyM2UwUjhhWlpJMllWdGc3aU42QnNZN2FsWm5NUlJvWmRsVTNFZktVUE5SSnY5bVZhS1E?oc=5",
+      "published_at": "2026-12-31T13:14+01:00",
       "impact": 2
     }
   ],

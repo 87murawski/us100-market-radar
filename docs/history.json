@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-31T13:11:09+01:00",
-  "updated_label": "Historia zaktualizowana: 31.12.2026 13:11 (czas PL)",
+  "updated_at": "2026-12-31T13:25:47+01:00",
+  "updated_label": "Historia zaktualizowana: 31.12.2026 13:25 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2026-12-31T12:00:05+00:00",
   "last_headline_attempt_at": "2026-12-31T12:00:05+00:00",
@@ -149,9 +149,9 @@
     },
     {
       "id": "17b1a626ae5f54ac",
-      "title_pl": "Spadek amerykańskich akcji po uderzeniach na Kubę",
+      "title_pl": "Akcje w USA spadają po amerykańskich atakach na Kubę i przecenie w sektorze big tech",
       "title_original": "US stocks fall following US strikes on Cuba, pullback in big tech stocks - ABC News",
-      "summary_pl": "Geopolityczna eskalacja oraz przecena liderów technologicznych obniżają wyceny giełdowe.",
+      "summary_pl": "Interwencja militarna oraz słabość liderów technologicznych ciągną indeksy w dół.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -4379,7 +4379,7 @@
       "date_pl": "czwartek, 31.12.2026",
       "headline_pl": "Rentowność 10-letnich obligacji USA przekracza 5,1% po skoku cen ropy",
       "headline_source": "fallback",
-      "items_sig": "08222566dde5",
+      "items_sig": "60ac66f2b95a",
       "items": [
         {
           "id": "9f68b0ad719ab74f",
@@ -4523,9 +4523,9 @@
         },
         {
           "id": "17b1a626ae5f54ac",
-          "title_pl": "Spadek amerykańskich akcji po uderzeniach na Kubę",
+          "title_pl": "Akcje w USA spadają po amerykańskich atakach na Kubę i przecenie w sektorze big tech",
           "title_original": "US stocks fall following US strikes on Cuba, pullback in big tech stocks - ABC News",
-          "summary_pl": "Geopolityczna eskalacja oraz przecena liderów technologicznych obniżają wyceny giełdowe.",
+          "summary_pl": "Interwencja militarna oraz słabość liderów technologicznych ciągną indeksy w dół.",
           "category": "RYNEK",
           "impact": 3,
           "direction": "SPADKOWY",
