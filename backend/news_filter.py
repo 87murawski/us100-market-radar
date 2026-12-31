@@ -1302,3 +1302,21 @@ def correct_market_direction(title: str, direction: str) -> str:
     if shared_news_score.macro_direction(title or ""):
         return shared_news_score.direction(title or "")
     return _correct_before_shared(title, direction)
+
+
+# Incydenty z udziałem tankowców na ważnych szlakach dostaw energii.
+_classify_before_shipping = classify
+
+def classify(title: str, desc: str = "") -> dict:
+    res = _classify_before_shipping(title, desc)
+    import news_shipping
+    loc = news_shipping.incident(title)
+    if loc and not res.get("macro_actual"):
+        from news_events import BROAD
+        if not BROAD.search(str(title or "")):
+            res = dict(res)
+            res.update({"keep": True, "impact": max(3, int(res.get("impact") or 0)),
+                        "direction": "SPADKOWY", "topic": "geopolityka",
+                        "reason": "zagrożenie dla żeglugi i dostaw energii",
+                        "shipping_location": loc})
+    return res

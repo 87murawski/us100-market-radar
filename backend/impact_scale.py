@@ -136,6 +136,12 @@ def base_score(n: dict) -> tuple[int, str]:
             return 2, "wskaźnik koniunktury"
         return (3 if big else 2), "inny odczyt makro"
 
+    import news_shipping
+    if news_shipping.incident(title) and not n.get("macro_actual"):
+        import news_events
+        if not news_events.BROAD.search(title):
+            return 4, "zagrożenie dla szlaku dostaw energii"
+
     if OIL_DETAIL.search(t) or OIL_HEADLINE.search(t) or OIL_SETTLE.search(t) or nf.is_minor_macro(title):
         return 1, "ropa / drobny odczyt"
 

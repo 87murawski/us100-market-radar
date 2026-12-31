@@ -217,7 +217,7 @@ def _headline_bucket(n: dict) -> int | None:
     if topic == "ropa" and imp < 4:
         return None
     geo = topic in ("geopolityka", "deeskalacja") or bool(_GEO_TOPIC.search(low))
-    major_geo = geo and (imp >= 5 or bool(_MAJOR_GEO.search(low)))
+    major_geo = geo and (imp >= 5 or bool(_MAJOR_GEO.search(low)) or bool(c.get("shipping_location")))
     direct = bool(_DIRECT_TOPIC.search(low)) or topic in ("Fed/stopy", "makro USA", "megaspółka", "półprzewodniki", "cła/eksport")
     foreign = bool(news_filter.FOREIGN_ECON.search(low)) and not bool(
         re.search(r"\b(us|u\.s\.|united states|american|fed|nasdaq|wall street)\b", low)) and not news_filter.AI_LEADERS.search(low)

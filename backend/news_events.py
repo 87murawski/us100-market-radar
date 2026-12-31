@@ -4,6 +4,8 @@ from __future__ import annotations
 import re
 from datetime import datetime
 
+REVERSED_MIXED = '\\b(?:fell|falls|dropped|drops|declined|declines|slipped|slumps|slumped|lost|tumbled)\\b.{0,100}\\bafter\\b.{0,45}\\b(?:jump\\w*|gain\\w*|ris(?:e|es|ing)|rose|rally|rall(?:y|ied)|surg\\w*|climb\\w*)\\b|\\bspad\\w*.{0,100}\\bpo\\b.{0,35}\\bwzro\\w*|\\b(?:jumped|rose|gained|rallied|surged|climbed)\\b.{0,100}\\bafter\\b.{0,45}\\b(?:drop\\w*|fall\\w*|declin\\w*|loss\\w*|sell-?off|slump\\w*)\\b'
+
 LABELS = {1: "minimalny", 2: "niski", 3: "średni", 4: "wysoki", 5: "bardzo wysoki"}
 SENTIMENT = {"WZROSTOWY": "KORZYSTNA", "SPADKOWY": "NIEKORZYSTNA", "NEUTRALNY": "NEUTRALNA"}
 
@@ -341,6 +343,13 @@ def correct(n):
                 "Wzrost wąskiego sektora reagującego na ryzyko nie wskazuje korzyści dla całego US100."
             )
 
+    import shared_news_score
+    shared_override = shared_news_score.direction_override(t)
+    if shared_override == "NEUTRALNY" and not BROAD.search(t) and re.search(REVERSED_MIXED, t, re.I):
+        n["direction"] = "NEUTRALNY"
+        n["sentiment_pl"] = "NEUTRALNA"
+        n["summary_pl"] = "Podsumowanie wcześniejszych, przeciwnych ruchów jednej spółki; nie wskazuje obecnego kierunku US100."
+
     # Mieszany lub historyczny opis ruchu pojedynczej spółki.
     if (not BROAD.search(t)
         and re.search(r"\b(?:jumped|rose|gained|surged|rallied)\b.{0,100}\bthen\b.{0,30}\b(?:fell|dropped|declined|lost)\b", t, re.I)):
@@ -513,6 +522,56 @@ def cleanup(items, window_h=24.0):
                 int(directional),
                 int(not news_filter.is_aggregator(n)),
                 -(tm.timestamp() if tm else 0),
+            )
+        best = max(idx, key=priority)
+        for i in idx:
+            if i != best:
+                remove.add(i)
+                _remember(result[i])
+    return [n for i, n in enumerate(result) if i not in remove]
+
+def _shipping(n):
+    if not isinstance(n, dict) or special(n) or n.get("macro_actual"):
+        return ""
+    import news_shipping
+    t = title(n)
+    if BROAD.search(t):
+        return ""
+    return news_shipping.incident(t)
+
+
+_cleanup_before_shipping = cleanup
+
+def cleanup(items, window_h=24.0):
+    result = _cleanup_before_shipping(items, window_h=window_h)
+    import news_shipping
+    import news_filter
+    groups = []
+    for i, n in enumerate(result):
+        loc = _shipping(n)
+        if not loc:
+            continue
+        t = title(n)
+        n["direction"] = "SPADKOWY"
+        n["sentiment_pl"] = "NIEKORZYSTNA"
+        n["summary_pl"] = news_shipping.summary(loc, t)
+        tm = _time(n)
+        for g in groups:
+            if g[0] == loc and tm is not None and g[1] is not None and abs((tm-g[1]).total_seconds()) <= min(window_h, 12.0)*3600:
+                g[2].append(i)
+                break
+        else:
+            groups.append((loc, tm, [i]))
+    remove = set()
+    for _, _, idx in groups:
+        if len(idx) < 2:
+            continue
+        def priority(i):
+            n = result[i]
+            tm = _time(n)
+            return (
+                int(not news_filter.is_aggregator(n)),
+                tm.timestamp() if tm else 0,
             )
         best = max(idx, key=priority)
         for i in idx:

@@ -200,7 +200,7 @@
       "PMI USA"
     ]
   ],
-  "rules_version": 3,
+  "rules_version": 4,
   "direction_overrides": [
     {
       "name": "advice_evergreen",
@@ -214,6 +214,29 @@
       "direction": "NEUTRALNY",
       "require": [
         "stands firmly behind|rare earth stocks jump after escalation|gold.?s worst drop|why are .{0,80} explained"
+      ]
+    },
+    {
+      "name": "mixed_move_after_opposite_move",
+      "direction": "NEUTRALNY",
+      "require": [
+        "\\b(?:fell|falls|dropped|drops|declined|declines|slipped|slumps|slumped|lost|tumbled)\\b.{0,100}\\bafter\\b.{0,45}\\b(?:jump\\w*|gain\\w*|ris(?:e|es|ing)|rose|rally|rall(?:y|ied)|surg\\w*|climb\\w*)\\b|\\bspad\\w*.{0,100}\\bpo\\b.{0,35}\\bwzro\\w*|\\b(?:jumped|rose|gained|rallied|surged|climbed)\\b.{0,100}\\bafter\\b.{0,45}\\b(?:drop\\w*|fall\\w*|declin\\w*|loss\\w*|sell-?off|slump\\w*)\\b"
+      ],
+      "exclude": [
+        "^(?:(?:snapshot|breaking|update|live)\\s*[:\\-]?\\s*)?(?:(?:us|u\\.s\\.|american|stock|equity|nasdaq|s&p(?: 500)?|dow)\\s+)?(?:stock futures|futures|nasdaq(?:[- ]100)?|s&p(?: 500)?|dow(?: jones)?|wall street|stocks|equities|markets|tech stocks|semiconductor stocks|chip stocks)\\b.{0,45}\\b(?:fall\\w*|fell|drop\\w*|slid\\w*|slip\\w*|sink\\w*|sank|plung\\w*|tumbl\\w*|declin\\w*|lower|ris\\w*|rose|gain\\w*|jump\\w*|rall\\w*|rebound\\w*|higher|surg\\w*|soar\\w*)"
+      ]
+    },
+    {
+      "name": "energy_shipping_incident",
+      "direction": "SPADKOWY",
+      "require": [
+        "\\bhormuz\\b|\\bormuz\\w*|\\bpersian gulf\\b|\\bgulf of oman\\b|\\bfujairah\\b|\\bkharg\\b|\\bred sea\\b|\\bbab[ -]el[ -]mandeb\\b|\\bgulf of aden\\b|\\bsuez\\b",
+        "(?:\\b(?:(?:oil|lng|gas|commercial|merchant)\\s+)?(?:(?:super)?tankers?|ships?|vessels?|carriers?)\\b.{0,75}?\\b(?:hit|hits|hitting|struck|strike|striking|attack\\w*|seiz\\w*|hijack\\w*|sank|sunk|caught fire|catch(?:es)? fire|on fire|ablaze|burn\\w*|explod\\w*|damaged)\\b|\\b(?:attacks?|attacked|seiz\\w*|hijack\\w*|sinks?|sank)\\b.{0,45}\\b(?:tankers?|ships?|vessels?)\\b|\\b(?:fires?|explosions?|blast)\\b.{0,35}\\b(?:on|aboard|hits?|rock\\w*)\\b.{0,25}\\b(?:tankers?|ships?|vessels?)\\b|\\b(?:attack|attacks|strike|strikes)\\s+(?:on|against)\\b.{0,30}\\b(?:tankers?|ships?|vessels?)\\b|\\bshipping\\b.{0,35}\\b(?:halt\\w*|suspend\\w*|disrupt\\w*)\\b|\\b(?:halt\\w*|suspend\\w*)\\b.{0,25}\\bshipping\\b)|(?:\\b(?:clos(?:e|es|ed|ing|ure)|block(?:s|ed)?|blockad\\w*|shut(?:s|down)?)\\b.{0,45}\\b(?:hormuz|red sea|suez|bab[ -]el[ -]mandeb)\\b|\\b(?:hormuz|red sea|suez|bab[ -]el[ -]mandeb)\\b.{0,30}\\b(?:is |was |remains |has been )?(?:closed|blocked|shut)\\b)"
+      ],
+      "exclude": [
+        "\\b(?:denies|denied|deny|refutes?|false|no (?:ships?|tankers?|vessels?|attack)|not (?:hit|attacked|closed)|could|may|might|threat\\w*|plans? to|planning to|prepar\\w*|drills?|exercises?|anniversary|years ago|last year|last week|timeline|explained|explainer|opinion|analysis|insurance premiums?|reopen\\w*|resum\\w*|restor\\w*|extinguish\\w*)\\b",
+        "\\?|how \\d+ outlets|\\brecap\\b|suspected of|planting mines|laying mines|clear(?:s|ed|ing)? .*mines",
+        "^(?:(?:snapshot|breaking|update|live)\\s*[:\\-]?\\s*)?(?:(?:us|u\\.s\\.|american|stock|equity|nasdaq|s&p(?: 500)?|dow)\\s+)?(?:stock futures|futures|nasdaq(?:[- ]100)?|s&p(?: 500)?|dow(?: jones)?|wall street|stocks|equities|markets|tech stocks|semiconductor stocks|chip stocks)\\b.{0,45}\\b(?:fall\\w*|fell|drop\\w*|slid\\w*|slip\\w*|sink\\w*|sank|plung\\w*|tumbl\\w*|declin\\w*|lower|ris\\w*|rose|gain\\w*|jump\\w*|rall\\w*|rebound\\w*|higher|surg\\w*|soar\\w*)"
       ]
     },
     {
