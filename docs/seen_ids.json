@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-31T22:11:02+00:00",
+  "updated_at": "2026-12-31T22:16:04+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -1074,7 +1074,8 @@
     "Factbox-Airlines suspend flights to Cuba following US military strikes": "Factbox-Airlines zawieszają loty na Kubę w związku z atakami wojskowymi USA",
     "White House: For Canadian passenger vehicles and core automobile parts that qualify for preferential treatment under USMCA, tariff will only apply to value of non-US content": "Biały Dom: W przypadku kanadyjskich pojazdów osobowych i podstawowych części samochodowych, które kwalifikują się do preferencyjnego traktowania w ramach USMCA, taryfa będzie miała zastosowanie wyłącznie do wartości treści spoza USA",
     "White House: Tariffs on Canadian passenger vehicles will increase from 25% to 35% ad valorem": "Biały Dom: Cła na kanadyjskie pojazdy osobowe wzrosną z 25% do 35% ad valorem",
-    "Stock Market Today, Dec. 31: Dow, S&P 500, and Nasdaq Tumble as Oil Surges and Copper Tariffs Shake Wall Street on 2026's Final Trading Day": "Giełda dzisiaj, 31 grudnia: Dow, S&P 500 i Nasdaq spadają w obliczu gwałtownych wzrostów cen ropy i ceł na miedź wstrząsających Wall Street w ostatnim dniu handlu w 2026 r."
+    "Stock Market Today, Dec. 31: Dow, S&P 500, and Nasdaq Tumble as Oil Surges and Copper Tariffs Shake Wall Street on 2026's Final Trading Day": "Giełda dzisiaj, 31 grudnia: Dow, S&P 500 i Nasdaq spadają w obliczu gwałtownych wzrostów cen ropy i ceł na miedź wstrząsających Wall Street w ostatnim dniu handlu w 2026 r.",
+    "Copper Tariffs Just Changed The Case For Freeport McMoRan Stock": "Taryfy na miedź właśnie zmieniły sytuację w przypadku akcji Freeport McMoRan"
   },
   "notified_events": [
     {
@@ -1718,14 +1719,6 @@
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOFc1b01Vb2F2cjYwVGRNamdKWmVjd0NKYzIxV2Qydm5uS0ZkeE1ZUHBmNVNqYnd2Yk9UNDFEd0NFZFNzajZYWEN3RUJHbmhNenVwSU96YmFxYTdSdVF4RktnMzhzeXlmZk5XMEM2cEJ1WnNTN3pLbTNnYVNMWjhfZk5Jd0MyQ0Rs?oc=5",
       "published_at": "2026-12-29T23:24+01:00",
       "impact": 1
-    },
-    {
-      "id": "903f2499c8c193ff",
-      "title_original": "Trump suggests stock market motive behind his military strikes: ‘Cuba rally?’",
-      "title_pl": "Trump sugeruje motyw giełdowy za swoimi uderzeniami wojskowymi: 'raj na Kubie?'",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVWRDRExVTzBtSWRIWFBXaDF4eEEyVW44YnFSbWVmakFEMjdycTFtMHR3ekY4MXVnNnFQU1F6WWpzbnptTU9iNDJPX1E3Q285ODRnMVRwQllLUGZPcGhUNjBXZmpJNGlyNjl3bEJCUUgzeFZ5M1NyRUppa2ZRRzdxSmFhUXZHbWNCQnBoTndXTXVlZUV6MVl1Z1AxZEhReW9Idkd5NWdzem1ndw?oc=5",
-      "published_at": "2026-12-29T23:16+01:00",
-      "impact": 2
     },
     {
       "id": "27ab1ab84ce0a951",
