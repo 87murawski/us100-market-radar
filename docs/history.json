@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-31T13:25:47+01:00",
-  "updated_label": "Historia zaktualizowana: 31.12.2026 13:25 (czas PL)",
+  "updated_at": "2026-12-31T13:41:05+01:00",
+  "updated_label": "Historia zaktualizowana: 31.12.2026 13:41 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2026-12-31T12:00:05+00:00",
   "last_headline_attempt_at": "2026-12-31T12:00:05+00:00",
@@ -25,6 +25,26 @@
       "datetime_pl": "31.12.2026 13:02",
       "source": "Google News Fed / Korea JoongAng Daily",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPaVVQUjFaa21GaFlzWDI4QmpTZXliaUNDeVZQbVVjVjA5QUhkM1lZdEJ5ZzRiaHBPMWx2VnVhNWtfTWw4VFFqelRfNEFRVFc4eC1ISWVOWkhfT2hoT3pWTnhSQzItbWxMSG9oTHctSFd0a3FUWXNNNEQ5WEdKSENMYUg0RkY0QjRuZVhVVkliU3BfdlU0TGlLa3QyNXNISEpsTE5XMkRkd0drWDkySF9KMkR4b3FjdzVOTl9ucE9FY2VXdG1X?oc=5",
+      "ai": "fallback"
+    },
+    {
+      "id": "894fc9c68d3ff425",
+      "title_pl": "Kontrakty terminowe na akcje spadają, gdy inwestorzy zbliżają się do ostatniego dnia notowań w 2026 r",
+      "title_original": "Stock futures fall as traders limp into final trading day of 2026",
+      "summary_pl": "Informacja makroekonomiczna (Google News Nasdaq / CNBC), która może wpłynąć na nastroje na Nasdaq 100.",
+      "category": "RYNEK",
+      "impact": 1,
+      "direction": "SPADKOWY",
+      "wplyw": 1,
+      "wplyw_pl": "minimalny",
+      "wplyw_powod": "opis rynku (spóźniona, agregator)",
+      "wplyw_spozniona": true,
+      "pierwsza_publikacja": "2026-12-31T12:41+00:00",
+      "sentiment_pl": "NIEKORZYSTNA",
+      "published_at": "2026-12-31T13:01+01:00",
+      "datetime_pl": "31.12.2026 13:01",
+      "source": "Google News Nasdaq / CNBC",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZlplaEFsT1cxc0I1MDJCYlBJQVlVejBSY1F2TUlueGY1LVBFNklaOWswbzdSQ29NbWRwamUwSEZZQVNaRDc1cHJjZmZBQ0IwQU9RaFU4UVNnckJBTncwM1pzaTBTUjVWUFFiaEctS0dvSThTZWMyMUtja0NpbUx5VV90bmw5ak94YnpGYjFZdGVpc0FHdFhJZ1h3X1hwdW9kbHkzQ19aSDJDMjEw?oc=5",
       "ai": "fallback"
     },
     {
@@ -65,6 +85,26 @@
       "datetime_pl": "31.12.2026 12:56",
       "source": "Google News Geopolitics / TradingKey",
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNLUhwTUpfSFF0eEJLRkVkRXV2SjBXdkM2bHM0Tjg1QTVWMHFOelRWSk1qbXhnb1ExQVNNdDl4cThvaXBrSmZ5UnFKaG93cnpDREw3M1FiMVVDekhCZUtLY0tXLUdzbUVGdm9zT2J3c0dKNWtibXY2RHNwOFJXZktKN2RKZVhfZmxpRjBfUGlTT1F6Vlg4X0VMbHA4aC1ZeEtheFZEM2QzUUVrNWl3Y01CV2ZvLWE4Z3ZndEJ6MDBQR2JfNHk5ZFpaaV95YlVuLU9rbHAzNG9XeHE?oc=5",
+      "ai": "fallback"
+    },
+    {
+      "id": "df75ceec05492df2",
+      "title_pl": "Kontrakty terminowe na Wall Street spadają wraz ze wzrostem cen ropy",
+      "title_original": "Wall Street Futures Slip As Oil Prices Rise",
+      "summary_pl": "Wiadomość rynkowa (Google News Nasdaq / Finimize) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "category": "RYNEK",
+      "impact": 1,
+      "direction": "SPADKOWY",
+      "wplyw": 1,
+      "wplyw_pl": "minimalny",
+      "wplyw_powod": "opis rynku (spóźniona, agregator)",
+      "wplyw_spozniona": true,
+      "pierwsza_publikacja": "2026-12-31T12:41+00:00",
+      "sentiment_pl": "NIEKORZYSTNA",
+      "published_at": "2026-12-31T12:22+01:00",
+      "datetime_pl": "31.12.2026 12:22",
+      "source": "Google News Nasdaq / Finimize",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBSdFNvU1BrcUlhNXJMM3FsLWlQMDlOSWpGZThGNDZWcU0wN3hvZUJ0S3F3UHkxWEJuM1lLci1RbjNzd3l0ZVc4RVVxUExuN3lSZVJheTNhclN0cFZfeUo3cjlnYjZsamdVZk56SVZ6bERaNmt3ZEZiY2FhOGY?oc=5",
       "ai": "fallback"
     },
     {
@@ -4379,7 +4419,7 @@
       "date_pl": "czwartek, 31.12.2026",
       "headline_pl": "Rentowność 10-letnich obligacji USA przekracza 5,1% po skoku cen ropy",
       "headline_source": "fallback",
-      "items_sig": "60ac66f2b95a",
+      "items_sig": "5a2f670e1abb",
       "items": [
         {
           "id": "9f68b0ad719ab74f",
@@ -4399,6 +4439,26 @@
           "datetime_pl": "31.12.2026 13:02",
           "source": "Google News Fed / Korea JoongAng Daily",
           "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPaVVQUjFaa21GaFlzWDI4QmpTZXliaUNDeVZQbVVjVjA5QUhkM1lZdEJ5ZzRiaHBPMWx2VnVhNWtfTWw4VFFqelRfNEFRVFc4eC1ISWVOWkhfT2hoT3pWTnhSQzItbWxMSG9oTHctSFd0a3FUWXNNNEQ5WEdKSENMYUg0RkY0QjRuZVhVVkliU3BfdlU0TGlLa3QyNXNISEpsTE5XMkRkd0drWDkySF9KMkR4b3FjdzVOTl9ucE9FY2VXdG1X?oc=5",
+          "ai": "fallback"
+        },
+        {
+          "id": "894fc9c68d3ff425",
+          "title_pl": "Kontrakty terminowe na akcje spadają, gdy inwestorzy zbliżają się do ostatniego dnia notowań w 2026 r",
+          "title_original": "Stock futures fall as traders limp into final trading day of 2026",
+          "summary_pl": "Informacja makroekonomiczna (Google News Nasdaq / CNBC), która może wpłynąć na nastroje na Nasdaq 100.",
+          "category": "RYNEK",
+          "impact": 1,
+          "direction": "SPADKOWY",
+          "wplyw": 1,
+          "wplyw_pl": "minimalny",
+          "wplyw_powod": "opis rynku (spóźniona, agregator)",
+          "wplyw_spozniona": true,
+          "pierwsza_publikacja": "2026-12-31T12:41+00:00",
+          "sentiment_pl": "NIEKORZYSTNA",
+          "published_at": "2026-12-31T13:01+01:00",
+          "datetime_pl": "31.12.2026 13:01",
+          "source": "Google News Nasdaq / CNBC",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZlplaEFsT1cxc0I1MDJCYlBJQVlVejBSY1F2TUlueGY1LVBFNklaOWswbzdSQ29NbWRwamUwSEZZQVNaRDc1cHJjZmZBQ0IwQU9RaFU4UVNnckJBTncwM1pzaTBTUjVWUFFiaEctS0dvSThTZWMyMUtja0NpbUx5VV90bmw5ak94YnpGYjFZdGVpc0FHdFhJZ1h3X1hwdW9kbHkzQ19aSDJDMjEw?oc=5",
           "ai": "fallback"
         },
         {
@@ -4439,6 +4499,26 @@
           "datetime_pl": "31.12.2026 12:56",
           "source": "Google News Geopolitics / TradingKey",
           "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNLUhwTUpfSFF0eEJLRkVkRXV2SjBXdkM2bHM0Tjg1QTVWMHFOelRWSk1qbXhnb1ExQVNNdDl4cThvaXBrSmZ5UnFKaG93cnpDREw3M1FiMVVDekhCZUtLY0tXLUdzbUVGdm9zT2J3c0dKNWtibXY2RHNwOFJXZktKN2RKZVhfZmxpRjBfUGlTT1F6Vlg4X0VMbHA4aC1ZeEtheFZEM2QzUUVrNWl3Y01CV2ZvLWE4Z3ZndEJ6MDBQR2JfNHk5ZFpaaV95YlVuLU9rbHAzNG9XeHE?oc=5",
+          "ai": "fallback"
+        },
+        {
+          "id": "df75ceec05492df2",
+          "title_pl": "Kontrakty terminowe na Wall Street spadają wraz ze wzrostem cen ropy",
+          "title_original": "Wall Street Futures Slip As Oil Prices Rise",
+          "summary_pl": "Wiadomość rynkowa (Google News Nasdaq / Finimize) dotycząca spółek lub nastrojów na giełdzie USA.",
+          "category": "RYNEK",
+          "impact": 1,
+          "direction": "SPADKOWY",
+          "wplyw": 1,
+          "wplyw_pl": "minimalny",
+          "wplyw_powod": "opis rynku (spóźniona, agregator)",
+          "wplyw_spozniona": true,
+          "pierwsza_publikacja": "2026-12-31T12:41+00:00",
+          "sentiment_pl": "NIEKORZYSTNA",
+          "published_at": "2026-12-31T12:22+01:00",
+          "datetime_pl": "31.12.2026 12:22",
+          "source": "Google News Nasdaq / Finimize",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBSdFNvU1BrcUlhNXJMM3FsLWlQMDlOSWpGZThGNDZWcU0wN3hvZUJ0S3F3UHkxWEJuM1lLci1RbjNzd3l0ZVc4RVVxUExuN3lSZVJheTNhclN0cFZfeUo3cjlnYjZsamdVZk56SVZ6bERaNmt3ZEZiY2FhOGY?oc=5",
           "ai": "fallback"
         },
         {

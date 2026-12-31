@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-31T12:35:54+00:00",
+  "updated_at": "2026-12-31T12:41:05+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -497,7 +497,9 @@
     "fcaef84bf607f6a2": "2026-12-31T12:11:09+00:00",
     "793bdd2ae756bd68": "2026-12-31T12:11:09+00:00",
     "16b2fe7fab30545a": "2026-12-31T12:16:05+00:00",
-    "59386dcc50b13e47": "2026-12-31T12:25:47+00:00"
+    "59386dcc50b13e47": "2026-12-31T12:25:47+00:00",
+    "894fc9c68d3ff425": "2026-12-31T12:41:05+00:00",
+    "df75ceec05492df2": "2026-12-31T12:41:05+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -969,14 +971,12 @@
     "BMO Capital comments on Trump administration copper tariffs and price surge": "BMO Capital komentuje cła administracji Trumpa na miedź i wzrost cen",
     "BOK faces rate hike dilemma as inflation stays near 3%, slowdown fears grow": "BOK stoi przed dylematem podwyżki stóp procentowych, inflacja utrzymuje się w pobliżu 3%, rosną obawy przed spowolnieniem",
     "Copper miners rise as Trump announces tariffs on refined copper imports": "Górnicy miedzi rosną po ogłoszeniu przez Trumpa ceł na import miedzi rafinowanej",
-    "Oil and copper jump as Trump imposes new tariffs and speculation grows over Iran": "Ropa naftowa i miedź gwałtownie rosną w miarę nakładania przez Trumpa nowych ceł i wzrostu spekulacji na temat Iranu"
+    "Oil and copper jump as Trump imposes new tariffs and speculation grows over Iran": "Ropa naftowa i miedź gwałtownie rosną w miarę nakładania przez Trumpa nowych ceł i wzrostu spekulacji na temat Iranu",
+    "Stock futures fall as traders limp into final trading day of 2026": "Kontrakty terminowe na akcje spadają, gdy inwestorzy zbliżają się do ostatniego dnia notowań w 2026 r",
+    "S&P 500 has fallen on every year-end trading day since 2021: Can 2026 break the trend? (SPY)": "Od 2021 r. indeks S&P 500 spada w każdym dniu notowań na koniec roku: czy rok 2026 może przełamać ten trend? (SZPIEG)",
+    "Wall Street Futures Slip As Oil Prices Rise": "Kontrakty terminowe na Wall Street spadają wraz ze wzrostem cen ropy"
   },
   "notified_events": [
-    {
-      "id": "3396b8418cc1bcc8",
-      "title": "Market Wrap: Trump escalates, the Wall Street declines",
-      "at": "2026-12-28T12:35:59+00:00"
-    },
     {
       "id": "ed5e0bcd464c89c7",
       "title": "Chip shares fall as strict new U.S. chip export curbs loom",
@@ -1912,14 +1912,6 @@
       "impact": 2
     },
     {
-      "id": "2ea286c4aae1ce81",
-      "title_original": "Stock Futures Fall as Investors Assess Renewed Geopolitical Tensions",
-      "title_pl": "Kontrakty na akcje spadają, gdyż inwestorów niepokoją odnowione napięcia geopolityczne",
-      "url": "https://finance.yahoo.com/markets/articles/stock-futures-fall-investors-assess-123722585.html?.tsrc=rss",
-      "published_at": "2026-12-29T13:37+01:00",
-      "impact": 2
-    },
-    {
       "id": "27ab1ab84ce0a951",
       "title_original": "EIA: US distillate stocks hit 10-mth high, PADD3 nears pre-war levels",
       "title_pl": "EIA: Zapasy olejów opałowych w USA osiągnęły najwyższy poziom od 10 miesięcy, PADD3 zbliża się do poziomów sprzed wojny",
@@ -2654,6 +2646,22 @@
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPam5rWE1OYXVCM242T0xDVVJOQVktRnlGTy1IWTZ6OXNSNjBxQlp4cUJQOTdBdmdOTVJiZUdkUHJCeEQ2VzZweDExQTdlcU9YeXBZeTVxT0JyNnJVcndBeHlPaWhyM2UwUjhhWlpJMllWdGc3aU42QnNZN2FsWm5NUlJvWmRsVTNFZktVUE5SSnY5bVZhS1E?oc=5",
       "published_at": "2026-12-31T13:14+01:00",
       "impact": 2
+    },
+    {
+      "id": "894fc9c68d3ff425",
+      "title_original": "Stock futures fall as traders limp into final trading day of 2026",
+      "title_pl": "Kontrakty terminowe na akcje spadają, gdy inwestorzy zbliżają się do ostatniego dnia notowań w 2026 r",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZlplaEFsT1cxc0I1MDJCYlBJQVlVejBSY1F2TUlueGY1LVBFNklaOWswbzdSQ29NbWRwamUwSEZZQVNaRDc1cHJjZmZBQ0IwQU9RaFU4UVNnckJBTncwM1pzaTBTUjVWUFFiaEctS0dvSThTZWMyMUtja0NpbUx5VV90bmw5ak94YnpGYjFZdGVpc0FHdFhJZ1h3X1hwdW9kbHkzQ19aSDJDMjEw?oc=5",
+      "published_at": "2026-12-31T13:01+01:00",
+      "impact": 1
+    },
+    {
+      "id": "df75ceec05492df2",
+      "title_original": "Wall Street Futures Slip As Oil Prices Rise",
+      "title_pl": "Kontrakty terminowe na Wall Street spadają wraz ze wzrostem cen ropy",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBSdFNvU1BrcUlhNXJMM3FsLWlQMDlOSWpGZThGNDZWcU0wN3hvZUJ0S3F3UHkxWEJuM1lLci1RbjNzd3l0ZVc4RVVxUExuN3lSZVJheTNhclN0cFZfeUo3cjlnYjZsamdVZk56SVZ6bERaNmt3ZEZiY2FhOGY?oc=5",
+      "published_at": "2026-12-31T12:22+01:00",
+      "impact": 1
     }
   ],
   "push_retry": {}
