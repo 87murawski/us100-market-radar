@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-31T14:01:34+00:00",
+  "updated_at": "2026-12-31T14:05:58+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -506,7 +506,8 @@
     "6c434f393fc3fdb6": "2026-12-31T13:21:01+00:00",
     "8a0d1e37dded2f77": "2026-12-31T13:31:27+00:00",
     "15e37a1063ba1cf7": "2026-12-31T13:35:52+00:00",
-    "38e539d2bfdded95": "2026-12-31T13:46:04+00:00"
+    "38e539d2bfdded95": "2026-12-31T13:46:04+00:00",
+    "6b3db1fefbdad244": "2026-12-31T14:05:58+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -985,7 +986,8 @@
     "US Copper Tariffs to Begin at 15% as Futures Reach $6.02 a Pound": "Cła na miedź w USA zaczną się od 15%, a kontrakty futures osiągną poziom 6,02 USD za funt",
     "Canada futures flat on New Year’s Eve, caps 11.4% annual gain": "Kontrakty futures na kanadyjskie akcje bez zmian w sylwestra, zamykają rok wzrostem o 11,4%",
     "US Equity Futures Decline Pre-Bell Amid Trade, War Worries": "Spadek kontraktów futures na akcje amerykańskie przed otwarciem sesji w związku z obawami dotyczącymi wojny handlowej",
-    "Video: Trump jolts markets with copper tariffs, Iran discussions | Reuters World News": "Wideo: Trump wstrząsa rynkami zapowiedziami ceł na miedź i rozmowami na temat Iranu | Reuters World News"
+    "Video: Trump jolts markets with copper tariffs, Iran discussions | Reuters World News": "Wideo: Trump wstrząsa rynkami zapowiedziami ceł na miedź i rozmowami na temat Iranu | Reuters World News",
+    "S&P 500 Premarket Movers for December 31: Energy Gains, Airlines Decline": "Zmiany przed rynkiem S&P 500 na 31 grudnia: zyski energii, spadek linii lotniczych"
   },
   "notified_events": [
     {
@@ -2586,7 +2588,7 @@
       "id": "16f9090b7566cb78",
       "title_original": "US Stock Futures Fall as Copper Tariffs Drive Pre-Market Surge in Copper Stocks",
       "title_pl": "Kontrakty terminowe na akcje w USA spadają przez cła na miedź",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNLUhwTUpfSFF0eEJLRkVkRXV2SjBXdkM2bHM0Tjg1QTVWMHFOelRWSk1qbXhnb1ExQVNNdDl4cThvaXBrSmZ5UnFKaG93cnpDREw3M1FiMVVDekhCZUtLY0tXLUdzbUVGdm9zT2J3c0dKNWtibXY2RHNwOFJXZktKN2RKZVhfZmxpRjBfUGlTT1F6Vlg4X0VMbHA4aC1ZeEtheFZEM2QzUUVrNWl3Y01CV2ZvLWE4Z3ZndEJ6MDBQR2JfNHk5ZFpaaV95YlVuLU9rbHAzNG9XeHE?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQVnhUUUp1a1dTQ2pBV2hLWmhXQmRZekg3ZHpGRmMwRzFwa1FPaUc0Nk9OelQ3U19zRzBXdWhQQU5vbVZMMXZwRFBRMDZwMUo0Q1ppWW1DNWNvenFmN0RZVUlCbWRJLTJ0b2dRTUdsdmV3S1piWlBlOU1TNURZSlRGWDhKVHhSU280aXZKN0ExSGpnOWstZFpORV9SOXFUM2hURjJjZTVVZjZPd0ZWM0lHNW5QZGxDSXVpNnVIN0p5QVRSeXY4cG40WDlIU1N6VC11REZUdlpzdw?oc=5",
       "published_at": "2026-12-31T12:52+01:00",
       "impact": 2
     },
@@ -2649,7 +2651,7 @@
     {
       "id": "325b3e731ba6f6b0",
       "title_original": "Copper prices surge as Trump puts 15% tariff on refined product",
-      "title_pl": "Ceny miedzi rosną po nałożeniu przez Trumpa 15% cła na produkt rafinowany",
+      "title_pl": "Ceny miedzi rosną po nałożeniu 15% cła przez Trumpa",
       "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
       "published_at": "2026-12-31T13:52+01:00",
       "impact": 3
@@ -2673,7 +2675,7 @@
     {
       "id": "6c434f393fc3fdb6",
       "title_original": "US Equity Futures Decline Pre-Bell Amid Trade, War Worries",
-      "title_pl": "Kontrakty terminowe na akcje w USA spadają w obawie przed wojną i handlem",
+      "title_pl": "Kontrakty na akcje w USA spadają przed sesją z powodu obaw handlowych i wojennych",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMzkwS1FHQ0MteVlaNEo5Mk9Qd1NrdEdIeTZ2LW9uTDV6UEVyV3FPQVpsM0laczZyZmNKdFd5dEFBZFNja0VCRVVIZ2o0RnVBeGFXOTlhNWVfUGU3MVNZM2RaUmNISWVoMzhlWGZxQTN1X2lRZWhoRkIyXy1TeTdHdTFRNUhpY2N4U3I1UE5rZTRpZHdnMlRLeE9tNlJ3Qkp0dGVHamlSOWVmZlBQUU8w?oc=5",
       "published_at": "2026-12-31T14:09+01:00",
       "impact": 1
@@ -2684,7 +2686,19 @@
       "title_pl": "Wnioski o zasiłek dla bezrobotnych (USA): 188k (prognoza 190k, poprzednio 181k), poniżej prognozy",
       "url": "https://www.financialjuice.com/News/9912945/US-Initial-Jobless-Claims-Actual-188k-Forecast-190k-Previous-181k-Revised-182k.aspx?xy=rss",
       "published_at": "2026-12-31T14:30+01:00",
-      "impact": 2
+      "impact": 2,
+      "macro_actual": {
+        "label_pl": "Wnioski o zasiłek dla bezrobotnych (USA)",
+        "actual": "188k",
+        "forecast": "190k",
+        "previous": "181k",
+        "diff": -2.0,
+        "big_surprise": false,
+        "surprise_pl": "poniżej prognozy",
+        "impact": 3,
+        "direction": "NEUTRALNY",
+        "title_pl": "Wnioski o zasiłek dla bezrobotnych (USA): 188k (prognoza 190k, poprzednio 181k) – poniżej prognozy"
+      }
     },
     {
       "id": "15e37a1063ba1cf7",
@@ -2709,10 +2723,18 @@
     {
       "id": "38e539d2bfdded95",
       "title_original": "Fed Minutes Signal More Rate Hikes as Inflation Fight Stalls",
-      "title_pl": "Protokoły Fed sygnalizują kolejne podwyżki stóp w obliczu uporczywej inflacji",
+      "title_pl": "Protokoły Fed sygnalizują kolejne podwyżki stóp",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSjlRYkViQW9ZdXEwS2g2N1c2WEFhTUFNRGY1MHhpZEZJQ054ZTIwUFVKOTZaWHlPQmdsdVBtN2RiV2Mxc2tZZ3JRZk5TN0hLWHlvMDh4Z1hwWXppb0h2ZnlUMGU5OVZSUnVRX2JlaHFhdno1TUlQbGoxV19nbmJUUHl1a3N5V0hLX2xQcA?oc=5",
       "published_at": "2026-12-31T14:41+01:00",
       "impact": 2
+    },
+    {
+      "id": "6b3db1fefbdad244",
+      "title_original": "S&P 500 Premarket Movers for December 31: Energy Gains, Airlines Decline",
+      "title_pl": "Zmiany przed sesją S&P 500 na 31 grudnia: zyski energii, spadek linii lotniczych",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQb0NDSFB2cHpLTk5rczN3OEVlRC12a2hHNFd3T3FtUFgySS1JRjh1VzVCOTdGRGlDdDZQNXZnLVZlOGFoUUFlNUpQeWh3Qkc0ZVBBX2w4QXF6bjQwa3JibGVlM3g1ZloxYTdzQlNydGJXOGdPX2Z1OWtOTk55d1lYNDdUS2o0UDFzZ01aMGV4R1h4NVBfU19jYlVMbHUwa282MUZlREgxamF3VXg4eW52dnBZQ1FuYVRHbXNUTA?oc=5",
+      "published_at": "2026-12-31T14:35+01:00",
+      "impact": 1
     }
   ],
   "push_retry": {}
