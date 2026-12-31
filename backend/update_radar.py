@@ -44,6 +44,7 @@ import analysis_concrete
 import impact_scale
 import macro_release
 import news_consistency
+import reference_close
 
 ROOT = Path(__file__).resolve().parent.parent
 DOCS = ROOT / "docs"
@@ -357,6 +358,13 @@ def futures_fallback_age(market: dict, now: datetime) -> tuple[int | None, str]:
 
 
 def fetch_market() -> dict:
+    market = _fetch_market_any()
+    if reference_close.enabled():
+        reference_close.correct_futures_market(sys.modules[__name__], market)
+    return market
+
+
+def _fetch_market_any() -> dict:
     try:
         return _fetch_market_primary()
     except Exception as primary_error:  # noqa
@@ -910,7 +918,7 @@ def fetch_chart(symbol: str, interval: str, range_: str) -> dict:
     if rows:
         import pandas as pd
         frame = pd.DataFrame(rows, columns=["t", "Open", "High", "Low", "Close"]).set_index("t")
-    return {
+    chart = {
         "symbol": symbol,
         "bars": bars,
         "frame": frame,
@@ -925,6 +933,7 @@ def fetch_chart(symbol: str, interval: str, range_: str) -> dict:
         "last_bar_price": float(bars[-1]["c"]) if bars else None,
         "fullday_price": _positive(meta.get("fulldayPrice")),
     }
+    return reference_close.correct_chart(sys.modules[__name__], chart)
 
 
 def chart_age_sec(chart: dict | None, now: datetime) -> float:
@@ -2602,6 +2611,12 @@ def qqq_extended_quote(qqq: dict) -> tuple[float | None, int, float | None]:
 
 
 def nq_cash_close_ref(m15, now: datetime) -> float | None:
+    if reference_close.enabled():
+        return reference_close.nq_cash(sys.modules[__name__], m15, now)
+    return _legacy_nq_cash_close_ref(m15, now)
+
+
+def _legacy_nq_cash_close_ref(m15, now: datetime) -> float | None:
     """Cena NQ=F z ostatniego zakończonego zamknięcia sesji kasowej USA (16:00 ET / 13:00 ET w skrócony dzień).
     Pozwala liczyć zmianę % NQ=F względem zamknięcia ^NDX bez przekłamania przez bazę futures."""
     if m15 is None or len(m15) == 0:
@@ -3325,6 +3340,13 @@ def limit_news(news: list, now: datetime, limit: int = MAX_NEWS) -> list:
 
 
 def main() -> int:
+    try:
+        return _main()
+    finally:
+        reference_close.stop()
+
+
+def _main() -> int:
     DOCS.mkdir(parents=True, exist_ok=True)
     dry = os.environ.get("RADAR_DRY_RUN") == "1"
     now = now_utc()
@@ -3363,6 +3385,7 @@ def main() -> int:
     }
 
     # --- rynek ---
+    reference_close.start(sys.modules[__name__], now, prev)
     market_ok = True
     try:
         market = fetch_market()
@@ -3452,6 +3475,35 @@ def main() -> int:
             trend["confirmed"] = False
         if pm.get("last_trade_pl"):
             market["last_trade_pl_prev"] = pm.get("last_trade_pl")
+
+    # Sprawdź punkt odniesienia przed analizą i powiadomieniami.
+    _early_ref = dict(market)
+    try:
+        _early_ref["live_qqq"] = (qqq_live_change(live_info.get("qqq"), now)
+                                 if market_ok and not displayed_price_is_live(market) else None)
+    except Exception:
+        _early_ref["live_qqq"] = None
+    _ref_problems, _ref_report = reference_close.validate(sys.modules[__name__], _early_ref, trend, now,
+                                                         stale_time=None if market_ok else prev.get("updated_at"))
+    if _ref_problems:
+        log("Kontrola poprzedniego zamknięcia:", "; ".join(_ref_problems))
+        # Zapisane, wcześniej zweryfikowane dane mogą pozostać oznaczone jako stare,
+        # o ile bieżące źródła nie wykazują sprzeczności.
+        contradicted = any(
+            c.get("ok") is False and c.get("expected") is not None
+            or (c.get("kind") == "zamknięcie sesji USA" and c.get("published") is not None and c.get("sources"))
+            for c in (_ref_report.get("checks") or [])
+        )
+        carried = (reference_close.stale_fallback(market, prev)
+                   if not market_ok and not contradicted else None)
+        if carried:
+            reference_close.STATE["carried"] = carried
+            _ref_report = carried
+        else:
+            market, trend = reference_close.unavailable_market(sys.modules[__name__], market, now)
+            market_ok = False
+            live_info = {}
+            _ref_report = {"status": "brak ceny", "problems": _ref_problems, "checks": [], "references": {}}
 
     # --- newsy ---
     raw_news, feed_status = fetch_news()
@@ -4231,6 +4283,8 @@ def main() -> int:
         radar["market"]["change_from"] = market["change_from"]
     if market.get("change_basis"):
         radar["market"]["change_basis"] = dict(market["change_basis"])
+        if _ref_report.get("date"):
+            radar["market"]["change_basis"]["reference_date"] = _ref_report["date"]
     if market.get("futures_feed"):
         radar["market"]["futures_feed"] = market["futures_feed"]
     if market.get("futures_selection"):
@@ -4292,6 +4346,7 @@ def main() -> int:
         facts=facts, inputs=_snapshot_inputs,
         calendar=load_json(DOCS / "calendar.json", {}) or {})
     analysis = radar["analysis"]
+    radar["market"]["reference_check"] = reference_close.require(sys.modules[__name__], radar)
     save_json(RADAR_PATH, radar)
     try:
         # v1.19: telefon pobiera te same reguły oceny wiadomości, których używa serwer.

@@ -114,6 +114,18 @@ def clean_artifacts(text: str, original: str = "") -> str:
     return s
 
 
+def _oil_escalation(title: str) -> bool:
+    import shared_news_score
+    for rule in shared_news_score.DATA.get("direction_overrides") or []:
+        if rule.get("name") != "oil_jump_on_geopolitical_strikes":
+            continue
+        t = str(title or "").replace("’", "'")
+        return (bool(re.search(rule["start"], t, re.I))
+                and all(re.search(p, t, re.I) for p in rule.get("require") or [])
+                and not any(re.search(p, t, re.I) for p in rule.get("exclude") or []))
+    return False
+
+
 def reconcile(n: dict) -> bool:
     """Uzgadnia etykietę z treścią. Zwraca True, jeśli coś zmieniono."""
     if not isinstance(n, dict):
@@ -127,6 +139,25 @@ def reconcile(n: dict) -> bool:
     d = str(n.get("direction") or "").upper()
     if d not in ("WZROSTOWY", "SPADKOWY", "NEUTRALNY"):
         d = "NEUTRALNY"
+
+    import shared_news_score
+    geopolitical_oil = (
+        not n.get("synthetic")
+        and bool(original)
+        and shared_news_score.direction_override(original) == "SPADKOWY"
+        and _oil_escalation(original)
+        and not n.get("market_contradiction")
+        and not n.get("stale_duplicate_push")
+        and not (n.get("no_push") and n.get("correction_note"))
+    )
+    if geopolitical_oil:
+        n["direction"] = "SPADKOWY"
+        n["sentiment_pl"] = "NIEKORZYSTNA"
+        sm = summary_direction(str(n.get("summary_pl") or ""))
+        if sm != "SPADKOWY":
+            n["summary_pl"] = ("Gwałtowny wzrost cen ropy w związku z napięciem geopolitycznym "
+                               "zwiększa ryzyko inflacji i jest niekorzystny dla US100.")
+        return before != (n.get("direction"), n.get("sentiment_pl"), n.get("summary_pl"), n.get("title_pl"))
 
     if not n.get("synthetic"):
         summary = str(n.get("summary_pl") or "")

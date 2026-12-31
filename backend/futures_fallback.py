@@ -310,6 +310,12 @@ def _ndx_close_from(u, c, now):
         if md.date() != end.date():
             # Metadane mogą już dotyczyć nowej sesji.
             prev = None
+    import reference_close
+    if reference_close.enabled():
+        # Wyświetlane jest zamknięcie ostatniej sesji i zmiana tej właśnie sesji.
+        d = reference_close.previous_cash_day(u, end.date())
+        ref = reference_close.resolve(u, "^NDX", d)
+        prev = ref["value"] if ref else None
     return {
         "price": price,
         "time": end.astimezone(timezone.utc),
@@ -794,5 +800,24 @@ _use_candidate_base = use_candidate
 
 def use_candidate(u, market, now, out, chosen):
     market.pop("day_range_provider", None)
+    import reference_close
+    if reference_close.enabled():
+        chosen = dict(chosen)
+        value = reference_close.futures_value(u, now)
+        if value:
+            chosen["prev_close"] = value
+        else:
+            cash = u.nq_cash_close_ref(market.get("m15"), now)
+            if not cash:
+                cash = u.nq_cash_close_ref(frame_from_bars(chosen.get("bars") or []), now)
+            chosen["prev_close"] = cash
+            market["prev_close"] = cash
+            market["change_reference"] = u.NQ_SESSION_CHANGE_REF if cash else "vs wcześniejsze notowanie NQ=F"
     _use_candidate_base(u, market, now, out, chosen)
+    if reference_close.enabled() and not reference_close.futures_value(u, now):
+        cash = u.nq_cash_close_ref(market.get("m15"), now)
+        if cash:
+            market["prev_close"] = cash
+            market["change_pct"] = (float(market["price"]) / cash - 1.0) * 100.0
+            market["change_reference"] = u.NQ_SESSION_CHANGE_REF
     market["day_range_provider"] = chosen.get("range_provider") or chosen.get("provider") or "Yahoo Finance"

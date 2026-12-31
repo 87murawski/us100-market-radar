@@ -359,6 +359,9 @@ def correct(n):
             )
 
     import shared_news_score
+    import news_consistency
+    if news_consistency._oil_escalation(t):
+        news_consistency.reconcile(n)
     shared_override = shared_news_score.direction_override(t)
     if shared_override == "NEUTRALNY" and not BROAD.search(t) and re.search(REVERSED_MIXED, t, re.I):
         n["direction"] = "NEUTRALNY"

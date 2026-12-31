@@ -1299,6 +1299,9 @@ _correct_before_shared = correct_market_direction
 
 def correct_market_direction(title: str, direction: str) -> str:
     import shared_news_score
+    import news_consistency
+    if news_consistency._oil_escalation(title or ""):
+        return "SPADKOWY"
     if shared_news_score.macro_direction(title or ""):
         return shared_news_score.direction(title or "")
     return _correct_before_shared(title, direction)

@@ -200,7 +200,7 @@
       "PMI USA"
     ]
   ],
-  "rules_version": 4,
+  "rules_version": 5,
   "direction_overrides": [
     {
       "name": "advice_evergreen",
@@ -224,6 +224,22 @@
       ],
       "exclude": [
         "^(?:(?:snapshot|breaking|update|live)\\s*[:\\-]?\\s*)?(?:(?:us|u\\.s\\.|american|stock|equity|nasdaq|s&p(?: 500)?|dow)\\s+)?(?:stock futures|futures|nasdaq(?:[- ]100)?|s&p(?: 500)?|dow(?: jones)?|wall street|stocks|equities|markets|tech stocks|semiconductor stocks|chip stocks)\\b.{0,45}\\b(?:fall\\w*|fell|drop\\w*|slid\\w*|slip\\w*|sink\\w*|sank|plung\\w*|tumbl\\w*|declin\\w*|lower|ris\\w*|rose|gain\\w*|jump\\w*|rall\\w*|rebound\\w*|higher|surg\\w*|soar\\w*)"
+      ]
+    },
+    {
+      "name": "oil_jump_on_geopolitical_strikes",
+      "direction": "SPADKOWY",
+      "start": "^\\s*(?:(?:financialjuice|breaking|update)\\s*:\\s*)*(?:(?:oil|crude(?: oil)?|brent(?: crude)?|wti)(?: prices?| futures)?|(?:ceny? ropy|ropa(?: naftowa)?))\\b",
+      "require": [
+        "^(?:(?:financialjuice|breaking|update)\\s*:\\s*)*(?:(?:oil|crude(?: oil)?|brent(?: crude)?|wti)(?: prices?| futures)?|(?:ceny? ropy|ropa(?: naftowa)?))\\s+(?:(?:sharply|further|again|mocno|gwałtownie|ponownie)\\s+)?(?:jump\\w*|surg\\w*|soar\\w*|ris(?:e|es|ing)|rose|climb\\w*|gain\\w*|rally|rallies|rallied|spike\\w*|wzros\\w*|rosn\\w*|podroż\\w*|skocz\\w*)",
+        "\\b(?:iran\\w*|hormuz|ormuz\\w*|middle east|blisk\\w* wschod\\w*|houth\\w*|huthi\\w*|russia\\w*|rosj\\w*|ukrain\\w*|israel\\w*|izrael\\w*)\\b",
+        "\\b(?:strik\\w*|struck|attack\\w*|war|wars|missil\\w*|escalat\\w*|airstrik\\w*|blockad\\w*|atak\\w*|uderz\\w*|wojn\\w*|wojen\\w*|eskalacj\\w*|blokad\\w*)\\b"
+      ],
+      "exclude": [
+        "\\b(?:fall\\w*|fell|drop\\w*|declin\\w*|retreat\\w*|revers\\w*|then|ceas[ef]\\w*|ceasefire|de-?escalat\\w*|denies|denied|deny|rules? out|ruled out|cancels?|cancelled|canceled)\\b",
+        "\\b(?:spad\\w*|zawieszeni\\w* broni|deeskalac\\w*|odwoła\\w*|zaprzecz\\w*)\\b",
+        "\\b(?:nasdaq|s&p\\s*500|wall street|stocks|equities|akcje|giełd\\w*)\\b.*\\b(?:ris\\w*|rose|rally|rallies|gain\\w*|surg\\w*|jump\\w*|rosn\\w*|wzros\\w*)\\b",
+        "\\?"
       ]
     },
     {

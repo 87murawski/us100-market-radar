@@ -228,19 +228,64 @@ def fetch_known_sequences(topic: str) -> set | None:
 
 
 def refresh_radar_snapshot() -> dict:
-    """Świeże dane do podsumowania: pobierz NQ=F i policz tendencję; newsy z ostatniego radar.json."""
+    """Świeże dane do podsumowania z tym samym zweryfikowanym punktem odniesienia co w aplikacji."""
+    import reference_close
     radar = ur.load_json(ur.RADAR_PATH, {}) or {}
+    nested = reference_close.enabled()
     try:
+        now = ur.now_utc()
+        if nested:
+            # Harmonogram jest odświeżany na końcu głównej aktualizacji: użyj właśnie zapisanych,
+            # zweryfikowanych danych, jeśli pochodzą z tego samego dnia.
+            updated = _parse(radar.get("updated_at")) if radar.get("updated_at") else None
+            if (updated and 0 <= (now - updated).total_seconds() <= 15 * 60
+                    and not reference_close.offline_check(radar)
+                    and (radar.get("market") or {}).get("price")):
+                m = radar["market"]
+                radar = dict(radar)
+                radar["_fresh_trend"] = radar.get("trend") or {}
+                radar["_fresh_market"] = {
+                    "price_pl": m.get("price_pl"),
+                    "change_pl": m.get("change_pl"),
+                }
+                return radar
+        else:
+            reference_close.start(ur, now, radar)
         market = ur.fetch_market()
-        trend = ur.compute_trend(market["m15"])
+        live = ur.apply_realtime_sources(market, now)
+        trend = live.get("trend_obj")
+        if trend is None:
+            trend = ur.compute_trend(market["m15"], market["change_pct"], market["price"])
+        check = dict(market)
+        if not ur.displayed_price_is_live(market):
+            check["live_qqq"] = ur.qqq_live_change(live.get("qqq"), now)
+        problems, _ = reference_close.validate(ur, check, trend, now)
+        if problems:
+            raise reference_close.ReferenceError_("; ".join(problems))
         radar = dict(radar)
         radar["_fresh_trend"] = trend
+        change = ur.pl_pct(market["change_pct"])
+        if market.get("change_reference"):
+            change += " · " + market["change_reference"]
         radar["_fresh_market"] = {
             "price_pl": ur.pl_number(market["price"], 1),
-            "change_pl": ur.pl_pct(market["change_pct"]),
+            "change_pl": change,
         }
     except Exception as e:  # noqa
         log("Nie udało się odświeżyć danych rynkowych, używam radar.json:", e)
+        radar = dict(ur.load_json(ur.RADAR_PATH, {}) or {})
+        m = dict(radar.get("market") or {})
+        if reference_close.offline_check(radar):
+            # Nie wysyłaj niepotwierdzonej zmiany procentowej.
+            m["change_pl"] = "zmiana dzienna niepotwierdzona"
+            radar["market"] = m
+            t = dict(radar.get("trend") or {})
+            t.update(status=ur.TREND_NEUTRAL if hasattr(ur, "TREND_NEUTRAL") else "BRAK PRZEWAGI", detail="")
+            radar["trend"] = t
+            radar["analysis"] = {"text_pl": "Brak potwierdzonych danych o zmianie dziennej. BRAK PRZEWAGI."}
+    finally:
+        if not nested:
+            reference_close.stop()
     return radar
 
 
