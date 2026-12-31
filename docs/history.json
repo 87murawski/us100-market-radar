@@ -1,12 +1,33 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-31T20:41:06+01:00",
-  "updated_label": "Historia zaktualizowana: 31.12.2026 20:41 (czas PL)",
+  "updated_at": "2026-12-31T20:46:04+01:00",
+  "updated_label": "Historia zaktualizowana: 31.12.2026 20:46 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2026-12-31T18:55:51+00:00",
   "last_headline_attempt_at": "2026-12-31T18:55:51+00:00",
   "last_history_translation_at": "2026-12-30T18:05:55+00:00",
   "items": [
+    {
+      "market_contradiction": true,
+      "id": "7f590f8aa2661e74",
+      "title_pl": "Kontrakty terminowe na ropę Brent wzrosną w 2026 r. o około 48%, co stanowi największy wzrost od 2021 r.",
+      "title_original": "Brent crude futures rise about 48% in 2026, the largest gains since 2021",
+      "summary_pl": "Ogólny opis ruchu rynku z chwili publikacji; nie odpowiada obecnemu ruchowi indeksu.",
+      "category": "RYNEK",
+      "impact": 1,
+      "direction": "NEUTRALNY",
+      "wplyw": 1,
+      "wplyw_pl": "minimalny",
+      "wplyw_powod": "ropa / drobny odczyt",
+      "wplyw_spozniona": false,
+      "pierwsza_publikacja": "2026-12-31T19:46+00:00",
+      "sentiment_pl": "NEUTRALNA",
+      "published_at": "2026-12-31T20:42+01:00",
+      "datetime_pl": "31.12.2026 20:42",
+      "source": "FinancialJuice",
+      "url": "https://www.financialjuice.com/News/9913246/Brent-crude-futures-rise-about-48-in-2026-the-largest-gains-since-2021.aspx?xy=rss",
+      "ai": "fallback"
+    },
     {
       "market_contradiction": true,
       "id": "407755dc3aa5e362",
@@ -111,9 +132,9 @@
     },
     {
       "id": "e834c76604666588",
-      "title_pl": "Handlowcy spodziewają się trzech podwyżek stóp przez Fed do czerwca w obliczu rosnących ryzyc inflacyjnych",
+      "title_pl": "Tracerzy oczekują trzech podwyżek stóp przez Fed do czerwca z powodu wzrostu ryzyka inflacyjnego",
       "title_original": "Traders expect three Fed rate hikes by June as inflation risks rise",
-      "summary_pl": "Perspektywa agresywnego zacieśniania polityki monetarnej przez Fed mocno ogranicza apetyt na ryzykowne aktywa technologiczne.",
+      "summary_pl": "Wiadomość jest niekorzystna dla US100.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "SPADKOWY",
@@ -211,9 +232,9 @@
     },
     {
       "id": "12f9cd2d8d4ae86f",
-      "title_pl": "Dzisiejsza giełda: S&P 500 SPX Eyes 7,520, Nasdaq IXIC, Dow DJI Spadek rentowności 5,14%; FCX skacze 11%",
+      "title_pl": "Indeksy giełdowe spadają pod wpływem rentowności obligacji na poziomie 5,14%",
       "title_original": "Stock Market Today: S&P 500 SPX Eyes 7,520, Nasdaq IXIC, Dow DJI Slip on 5.14% Yields; FCX Jumps 11%",
-      "summary_pl": "Informacja makroekonomiczna (Google News Nasdaq / TradingNEWS), która może wpłynąć na nastroje na Nasdaq 100.",
+      "summary_pl": "Wysokie rentowności obligacji skarbowych silnie ciążą wycenom spółek wzrostowych.",
       "category": "RYNEK",
       "impact": 2,
       "direction": "SPADKOWY",
@@ -227,7 +248,7 @@
       "datetime_pl": "31.12.2026 18:04",
       "source": "Google News Nasdaq / TradingNEWS",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOd0lMWko1T043YXdiSlA5R25BWWxleUZzeDEwUmRma0hmR1JtN25XVFpQNm11TjdrVjJoWGZMaXV5cGU4a3ktRnBBb01Za1BYS1I4UHBRTjJLajB2b1BHNXQ5YkVMTklFVExQLWhVajJiWUZyR041MnVjclg2LUFSdGFPaGdUU2Z5bEZkNXkyd0FJbTRpMTcxNmhZd3ZaODRUSVJnRzlzc1N1WXlmZ0dQbmtwUQ?oc=5",
-      "ai": "fallback"
+      "ai": "gemini"
     },
     {
       "id": "38e539d2bfdded95",
@@ -4281,8 +4302,29 @@
       "date_pl": "czwartek, 31.12.2026",
       "headline_pl": "Rentowność 10-letnich obligacji USA rośnie powyżej 5; Nowe ograniczenia eksportu chipów i incydent z Gemini AI",
       "headline_source": "fallback",
-      "items_sig": "7ecce07b111d",
+      "items_sig": "fe162d775836",
       "items": [
+        {
+          "market_contradiction": true,
+          "id": "7f590f8aa2661e74",
+          "title_pl": "Kontrakty terminowe na ropę Brent wzrosną w 2026 r. o około 48%, co stanowi największy wzrost od 2021 r.",
+          "title_original": "Brent crude futures rise about 48% in 2026, the largest gains since 2021",
+          "summary_pl": "Ogólny opis ruchu rynku z chwili publikacji; nie odpowiada obecnemu ruchowi indeksu.",
+          "category": "RYNEK",
+          "impact": 1,
+          "direction": "NEUTRALNY",
+          "wplyw": 1,
+          "wplyw_pl": "minimalny",
+          "wplyw_powod": "ropa / drobny odczyt",
+          "wplyw_spozniona": false,
+          "pierwsza_publikacja": "2026-12-31T19:46+00:00",
+          "sentiment_pl": "NEUTRALNA",
+          "published_at": "2026-12-31T20:42+01:00",
+          "datetime_pl": "31.12.2026 20:42",
+          "source": "FinancialJuice",
+          "url": "https://www.financialjuice.com/News/9913246/Brent-crude-futures-rise-about-48-in-2026-the-largest-gains-since-2021.aspx?xy=rss",
+          "ai": "fallback"
+        },
         {
           "market_contradiction": true,
           "id": "407755dc3aa5e362",
@@ -4387,9 +4429,9 @@
         },
         {
           "id": "e834c76604666588",
-          "title_pl": "Handlowcy spodziewają się trzech podwyżek stóp przez Fed do czerwca w obliczu rosnących ryzyc inflacyjnych",
+          "title_pl": "Tracerzy oczekują trzech podwyżek stóp przez Fed do czerwca z powodu wzrostu ryzyka inflacyjnego",
           "title_original": "Traders expect three Fed rate hikes by June as inflation risks rise",
-          "summary_pl": "Perspektywa agresywnego zacieśniania polityki monetarnej przez Fed mocno ogranicza apetyt na ryzykowne aktywa technologiczne.",
+          "summary_pl": "Wiadomość jest niekorzystna dla US100.",
           "category": "WAŻNE",
           "impact": 4,
           "direction": "SPADKOWY",
@@ -4487,9 +4529,9 @@
         },
         {
           "id": "12f9cd2d8d4ae86f",
-          "title_pl": "Dzisiejsza giełda: S&P 500 SPX Eyes 7,520, Nasdaq IXIC, Dow DJI Spadek rentowności 5,14%; FCX skacze 11%",
+          "title_pl": "Indeksy giełdowe spadają pod wpływem rentowności obligacji na poziomie 5,14%",
           "title_original": "Stock Market Today: S&P 500 SPX Eyes 7,520, Nasdaq IXIC, Dow DJI Slip on 5.14% Yields; FCX Jumps 11%",
-          "summary_pl": "Informacja makroekonomiczna (Google News Nasdaq / TradingNEWS), która może wpłynąć na nastroje na Nasdaq 100.",
+          "summary_pl": "Wysokie rentowności obligacji skarbowych silnie ciążą wycenom spółek wzrostowych.",
           "category": "RYNEK",
           "impact": 2,
           "direction": "SPADKOWY",
@@ -4503,7 +4545,7 @@
           "datetime_pl": "31.12.2026 18:04",
           "source": "Google News Nasdaq / TradingNEWS",
           "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOd0lMWko1T043YXdiSlA5R25BWWxleUZzeDEwUmRma0hmR1JtN25XVFpQNm11TjdrVjJoWGZMaXV5cGU4a3ktRnBBb01Za1BYS1I4UHBRTjJLajB2b1BHNXQ5YkVMTklFVExQLWhVajJiWUZyR041MnVjclg2LUFSdGFPaGdUU2Z5bEZkNXkyd0FJbTRpMTcxNmhZd3ZaODRUSVJnRzlzc1N1WXlmZ0dQbmtwUQ?oc=5",
-          "ai": "fallback"
+          "ai": "gemini"
         },
         {
           "id": "38e539d2bfdded95",

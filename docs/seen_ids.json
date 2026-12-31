@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-31T19:41:06+00:00",
+  "updated_at": "2026-12-31T19:46:04+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -535,7 +535,8 @@
     "d7eb908cd320b4d0": "2026-12-31T19:01:37+00:00",
     "385931bc7250101d": "2026-12-31T19:35:54+00:00",
     "f2cf6cdbbe45e85c": "2026-12-31T19:35:54+00:00",
-    "407755dc3aa5e362": "2026-12-31T19:41:06+00:00"
+    "407755dc3aa5e362": "2026-12-31T19:41:06+00:00",
+    "7f590f8aa2661e74": "2026-12-31T19:46:04+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -707,7 +708,8 @@
     "4e55dfaafb4e0fb1": "2026-12-31T09:31:33+00:00",
     "30db70211214e661": "2026-12-31T09:41:08+00:00",
     "fcaef84bf607f6a2": "2026-12-31T12:11:09+00:00",
-    "e834c76604666588": "2026-12-31T18:31:18+00:00"
+    "e834c76604666588": "2026-12-31T18:31:18+00:00",
+    "d92cdc50ceaa1945": "2026-12-31T19:46:04+00:00"
   },
   "translations": {
     "Stock Market Today, Dec. 28: Markets Weigh Cuba Strike and Trump’s Chip Bill Reversal as Final Trading Week Begins": "Giełda dzisiaj, 28 grudnia: Rynki grożą strajkiem Kuby i cofnięciem ustawy o chipach Trumpa wraz z rozpoczęciem ostatniego tygodnia handlowego",
@@ -1045,7 +1047,11 @@
     "S&P 500 Slides 1% on Final Day of 2026 as Copper Soars, Oil Jumps: Stock Market Today": "S&P 500 spada o 1% w ostatnim dniu 2026 r. w miarę wzrostu miedzi i skoków ropy: dzisiejsza giełda",
     "US natural gas futures fall around 27% in 2026, its worst year since 2023": "W 2026 r. kontrakty terminowe na gaz ziemny w USA spadną o około 27%, co będzie najgorszym rokiem od 2023 r",
     "Trump: Been briefed on Israeli intelligence that Cuban drones could target Mar-a-Lago estate - NBC News": "Trump: Został poinformowany przez izraelski wywiad, że kubańskie drony mogą atakować posiadłość Mar-a-Lago – NBC News",
-    "US crude futures rise about 41% in 2026, the most since 2021": "Kontrakty terminowe na ropę naftową w USA wzrosną w 2026 r. o około 41%, najwięcej od 2021 r"
+    "US crude futures rise about 41% in 2026, the most since 2021": "Kontrakty terminowe na ropę naftową w USA wzrosną w 2026 r. o około 41%, najwięcej od 2021 r",
+    "Oil and copper jump as Trump's Iran warnings and new tariffs jolt markets": "Ropa naftowa i miedź gwałtownie rosną w odpowiedzi na ostrzeżenia Trumpa dotyczące Iranu i nowe cła wstrząsające rynkami",
+    "Trump shocks markets with copper tariffs, weighing on last trading day of 2026": "Trump szokuje rynki cłami na miedź, które będą miały wpływ na ostatni dzień handlowy 2026 r",
+    "Idaho Copper Stock Explodes Higher As Trump’s Import Tariffs Fuel Copper Rally": "Akcje miedzi w Idaho eksplodują w górę w miarę wzrostu ceł importowych Trumpa na paliwo",
+    "Brent crude futures rise about 48% in 2026, the largest gains since 2021": "Kontrakty terminowe na ropę Brent wzrosną w 2026 r. o około 48%, co stanowi największy wzrost od 2021 r."
   },
   "notified_events": [
     {
@@ -2755,12 +2761,12 @@
       "title_pl": "Ceny ropy rosną w reakcji na rozważane uderzenia USA na Iran",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeEdMVmZyS1k0Ump2Y0R2X1lMNVNJOEszQ1Z5WDY0RHRpblNRdHlDTzN1eXZHWXVoQUgxdGd3NUNJZ25pSUw3d3Zjb1E2c3RlS0I3N2xHbzZpWGJTbHpxSUotNnlxc0JTNXRuNjNtVUZ3VHNvUmhuNUVyUlpETXlIOUpoMGsxMG94OXBhWjYySGxodFRaRmdGZGFreEpYZFh2NW94QXpNaTBJUQ?oc=5",
       "published_at": "2026-12-31T15:43+01:00",
-      "impact": 3
+      "impact": 4
     },
     {
       "id": "12f9cd2d8d4ae86f",
       "title_original": "Stock Market Today: S&P 500 SPX Eyes 7,520, Nasdaq IXIC, Dow DJI Slip on 5.14% Yields; FCX Jumps 11%",
-      "title_pl": "Dzisiejsza giełda: S&P 500 SPX Eyes 7,520, Nasdaq IXIC, Dow DJI Spadek rentowności 5,14%; FCX skacze 11%",
+      "title_pl": "Indeksy giełdowe spadają pod wpływem rentowności obligacji na poziomie 5,14%",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOd0lMWko1T043YXdiSlA5R25BWWxleUZzeDEwUmRma0hmR1JtN25XVFpQNm11TjdrVjJoWGZMaXV5cGU4a3ktRnBBb01Za1BYS1I4UHBRTjJLajB2b1BHNXQ5YkVMTklFVExQLWhVajJiWUZyR041MnVjclg2LUFSdGFPaGdUU2Z5bEZkNXkyd0FJbTRpMTcxNmhZd3ZaODRUSVJnRzlzc1N1WXlmZ0dQbmtwUQ?oc=5",
       "published_at": "2026-12-31T18:04+01:00",
       "impact": 2
@@ -2776,7 +2782,7 @@
     {
       "id": "e834c76604666588",
       "title_original": "Traders expect three Fed rate hikes by June as inflation risks rise",
-      "title_pl": "Handlowcy spodziewają się trzech podwyżek stóp przez Fed do czerwca w obliczu rosnących ryzyc inflacyjnych",
+      "title_pl": "Tracerzy oczekują trzech podwyżek stóp przez Fed do czerwca z powodu wzrostu ryzyka inflacyjnego",
       "url": "https://www.investing.com/news/economy-news/traders-expect-three-fed-rate-hikes-by-june-as-inflation-risks-rise-5109006",
       "published_at": "2026-12-31T19:23+01:00",
       "impact": 4
@@ -2844,6 +2850,14 @@
       "url": "https://www.financialjuice.com/News/9913244/US-crude-futures-rise-about-41-in-2026-the-most-since-2021.aspx?xy=rss",
       "published_at": "2026-12-31T20:36+01:00",
       "impact": 2
+    },
+    {
+      "id": "7f590f8aa2661e74",
+      "title_original": "Brent crude futures rise about 48% in 2026, the largest gains since 2021",
+      "title_pl": "Kontrakty terminowe na ropę Brent wzrosną w 2026 r. o około 48%, co stanowi największy wzrost od 2021 r.",
+      "url": "https://www.financialjuice.com/News/9913246/Brent-crude-futures-rise-about-48-in-2026-the-largest-gains-since-2021.aspx?xy=rss",
+      "published_at": "2026-12-31T20:42+01:00",
+      "impact": 1
     }
   ],
   "push_retry": {}
