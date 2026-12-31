@@ -1,35 +1,35 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-31T11:04:32+01:00",
-  "updated_time_pl": "11:04",
-  "updated_label": "Aktualizacja: 11:04 (czas PL)",
+  "updated_at": "2026-12-31T11:06:23+01:00",
+  "updated_time_pl": "11:06",
+  "updated_label": "Aktualizacja: 11:06 (czas PL)",
   "market": {
     "symbol": "NQ=F",
-    "label": "US100 (NQ=F · CNBC · notowanie z 11:03, sprzed 1 min · nie XTB)",
-    "price": 27740.25,
-    "price_pl": "27 740,2",
-    "prev_close": 27784.98,
-    "change_pct": -0.161,
-    "change_pl": "-0,16% · zmiana QQQ vs zamknięcie QQQ",
+    "label": "US100 (NQ=F · CNBC · notowanie z 11:05, sprzed 1 min · nie XTB)",
+    "price": 27736.75,
+    "price_pl": "27 736,8",
+    "prev_close": 27790.66,
+    "change_pct": -0.194,
+    "change_pl": "-0,19% · zmiana QQQ vs zamknięcie QQQ",
     "market_open": true,
     "data_stale": false,
     "status": "OTWARTY",
-    "last_trade_pl": "31.12.2026 11:03",
-    "last_trade_ts": 1798711380,
+    "last_trade_pl": "31.12.2026 11:05",
+    "last_trade_ts": 1798711500,
     "day_high": 27884.0,
     "day_low": 27660.0,
     "data_ok": true,
-    "note": "Cena kontraktu futures NQ=F z CNBC: notowanie z 11:03, sprzed 1 min; może różnić się od XTB. Tendencja i strzałka 'teraz' są liczone na żywo z QQQ. Podana zmiana procentowa dotyczy QQQ względem jego poprzedniego zamknięcia (669,63), a nie NQ=F.",
+    "note": "Cena kontraktu futures NQ=F z CNBC: notowanie z 11:05, sprzed 1 min; może różnić się od XTB. Tendencja i strzałka 'teraz' są liczone na żywo z QQQ. Podana zmiana procentowa dotyczy QQQ względem jego poprzedniego zamknięcia (669,63), a nie NQ=F.",
     "live_qqq": {
       "symbol": "QQQ",
-      "price": 668.55,
+      "price": 668.33,
       "prev_close": 669.63,
-      "change_pct": -0.161,
-      "time_pl": "11:04",
-      "time_ts": 1798711470,
-      "label": "QQQ na żywo: -0,16% (11:04) · nie XTB",
-      "change_15m_pct": 0.118,
-      "change_15m_label": "15 min: +0,12%"
+      "change_pct": -0.194,
+      "time_pl": "11:05",
+      "time_ts": 1798711553,
+      "label": "QQQ na żywo: -0,19% (11:05) · nie XTB",
+      "change_15m_pct": 0.085,
+      "change_15m_label": "15 min: +0,09%"
     },
     "change_reference": "zmiana QQQ vs zamknięcie QQQ",
     "delay_minutes": 1,
@@ -39,12 +39,12 @@
     "change_from": "QQQ",
     "change_basis": {
       "symbol": "QQQ",
-      "price": 668.55,
+      "price": 668.33,
       "reference": 669.63,
       "reference_date": "2026-12-30"
     },
     "futures_feed": {
-      "problem": "cena NQ=F z Yahoo ma 59 min",
+      "problem": "cena NQ=F z Yahoo ma 61 min",
       "attempts": [
         "Yahoo 5m/2d: błąd ValueError",
         "Yahoo 15m/1d query2: błąd ValueError",
@@ -89,30 +89,30 @@
   },
   "trend": {
     "status": "SPADKOWY",
-    "basis": "Trend na żywo: QQQ 11:04",
-    "detail": "EMA20 < EMA50 · RSI 46 · QQQ -0,16% (przed sesją)",
-    "ema5": 668.27,
-    "ema20": 668.78,
-    "ema50": 670.26,
-    "rsi14": 45.8,
-    "atr14": 0.87,
-    "ema_gap_atr": -1.71,
-    "ema20_slope_1h": -0.26,
-    "close_15m": 668.55,
-    "strength": 3,
+    "basis": "Trend na żywo: QQQ 11:05",
+    "detail": "EMA20 < EMA50 · RSI 44 · QQQ -0,19% (przed sesją)",
+    "ema5": 668.29,
+    "ema20": 668.79,
+    "ema50": 670.27,
+    "rsi14": 44.1,
+    "atr14": 0.88,
+    "ema_gap_atr": -1.674,
+    "ema20_slope_1h": -0.25,
+    "close_15m": 668.33,
+    "strength": 2,
     "confirmed": true,
     "edge_strong": false,
     "interval": "15m",
     "source": "QQQ",
-    "source_time_pl": "11:04",
-    "source_change_pct": -0.161,
+    "source_time_pl": "11:05",
+    "source_change_pct": -0.194,
     "move_now": {
       "status": "WZROSTOWY",
       "label": "teraz",
       "basis": "1m · ostatnie 25 min · QQQ",
-      "bar_ts": 1798711470,
-      "range_high": 668.55,
-      "range_low": 667.15,
+      "bar_ts": 1798711553,
+      "range_high": 668.59,
+      "range_low": 667.46,
       "source": "QQQ"
     }
   },
@@ -130,13 +130,13 @@
       "impact": 1,
       "direction": "SPADKOWY",
       "ai": "fallback",
-      "sentiment_pl": "NIEKORZYSTNA",
+      "translated_by": "mt",
       "pierwsza_publikacja": "2026-12-31T10:04+00:00",
       "wplyw_spozniona": false,
+      "sentiment_pl": "NIEKORZYSTNA",
       "wplyw": 1,
       "wplyw_pl": "minimalny",
       "wplyw_powod": "zapowiedź protokołu Fed (agregator)",
-      "translated_by": "mt",
       "server_verified": true
     },
     {
@@ -485,14 +485,14 @@
     }
   ],
   "analysis": {
-    "text_pl": "(11:04) NQ=F: 27 740,2 (-0,16% wg QQQ), CNBC, notowanie z 11:03, sprzed 1 min, nie XTB; ostatnio +50 pkt w 30 min, +65 pkt w 60 min; zakres dnia 27 660,0 (10:15) do 27 884,0 (03:45) według NQ=F. Najbliższe poziomy w skali NQ=F: wsparcie 27 660,0 (dołek dnia z 10:15 / lokalny dołek 15m z 10:15), opór 27 748,3 (lokalny dołek 15m z 00:15 / EMA20). Tendencja 15m jest umiarkowanie spadkowa, ale bez wyraźnej przewagi sprzedających (RSI 46). Ostatnia ważna wiadomość (10:37): „Ceny ropy rosną ponad 5% wobec doniesień o rozważaniu przez Trumpa ataków na Iran”; dalej uwaga na Wnioski o zasiłek dla bezrobotnych o 14:30.",
+    "text_pl": "(11:06) NQ=F: 27 736,8 (-0,19% wg QQQ), CNBC, notowanie z 11:05, sprzed 1 min, nie XTB; ostatnio +48 pkt w 30 min, +65 pkt w 60 min; zakres dnia 27 660,0 (10:15) do 27 884,0 (03:45) według NQ=F. Najbliższe poziomy w skali NQ=F: wsparcie 27 660,0 (lokalny dołek 15m z 10:15 / dołek dnia z 10:15), opór 27 754,0 (lokalny dołek 15m z 00:15 / EMA20). Tendencja 15m jest umiarkowanie spadkowa, ale bez wyraźnej przewagi sprzedających (RSI 44). Ostatnia ważna wiadomość (10:37): „Ceny ropy rosną ponad 5% wobec doniesień o rozważaniu przez Trumpa ataków na Iran”; dalej uwaga na Wnioski o zasiłek dla bezrobotnych o 14:30.",
     "source": "fallback",
-    "generated_at_pl": "11:04",
-    "generated_at": "2026-12-31T10:04:39+00:00",
+    "generated_at_pl": "11:06",
+    "generated_at": "2026-12-31T10:06:28+00:00",
     "concrete": true,
     "analysis_version": 8,
     "facts_sig": {
-      "price": 27740.25,
+      "price": 27736.75,
       "trend": "SPADKOWY",
       "move_now": "WZROSTOWY",
       "price_symbol": "NQ=F",
@@ -509,20 +509,20 @@
     },
     "refresh_reason": "dane publikowanej aktualizacji",
     "verified_levels": [
-      27740.25,
-      27784.98,
+      27736.75,
+      27790.66,
       27884.0,
       27660.0,
-      27749.8,
-      27811.2,
-      27748.3,
-      27785.0,
+      27755.8,
+      27817.3,
+      27754.0,
+      27790.7,
       27660.0,
-      27610.4
+      27616.0
     ],
     "snapshot": {
-      "updated_at": "2026-12-31T11:04:32+01:00",
-      "quote_pl": "NQ=F: 27 740,2 (-0,16% wg QQQ), CNBC, notowanie z 11:03, sprzed 1 min, nie XTB",
+      "updated_at": "2026-12-31T11:06:23+01:00",
+      "quote_pl": "NQ=F: 27 736,8 (-0,19% wg QQQ), CNBC, notowanie z 11:05, sprzed 1 min, nie XTB",
       "trend_strong": false
     }
   },
@@ -547,7 +547,7 @@
       "Google News Nasdaq: 100",
       "Google News Fed: 100",
       "Google News Big Tech: 100",
-      "Google News Geopolitics: 72",
+      "Google News Geopolitics: 71",
       "Federal Reserve: 20"
     ],
     "push_sent": [],
@@ -792,7 +792,6 @@
       "China extends tariff suspensions on Canadian farm, seafood goods through 2028": "2026-12-31T03:54:17+00:00",
       "Not Nvidia. Not AMD. This Is the AI Computing Stock I'm Eyeing in 2027.": "2026-12-30T20:30:02+00:00",
       "Trump's Cuba strikes raise stakes for Rubio in 2028": "2026-12-30T13:48:53+00:00",
-      "Jim Cramer Just Called These 2 Artificial Intelligence (AI) Stocks \"Generational Companies.\" Nvidia Wasn't One of Them.": "2026-12-30T10:06:01+00:00",
       "The S&P 500 May Have Cooled Off in Recent Months, but One of Warren Buffett's Favorite Market Indicators Is Still Sending an Ominous Warning to Wall Street": "2026-12-30T20:35:01+00:00",
       "China finance ministry: will keep suspending 100% tariffs on Canadian rapeseed meal and peas from Jan 1, 2027 to Dec 31, 2028": "2026-12-31T02:57:51+00:00",
       "Nvidia vs. AMD: My Prediction Is That a $5,000 Investment in This One Will Be Worth More by Year-End 2027": "2026-12-30T16:15:01+00:00",
@@ -819,18 +818,19 @@
       "Anthropic Jumped 13% Before Joining the Nasdaq-100, Then Fell 4.2% on Day One": "2026-12-31T06:30:02+00:00",
       "Is a Reckoning Coming for the Second-Priciest Stock Market in 2027? History Couldn't Be Any Clearer.": "2026-12-31T09:02:01+00:00",
       "Hindustan Copper share price jumps nearly 10% after Trump imposes tariffs on copper imports; MCX copper futures surge 9%": "2026-12-31T04:22:37+00:00",
-      "Global copper stocks soar as U.S. tariff decision lifts metal prices": "2026-12-31T09:25:00+01:00"
+      "Global copper stocks soar as U.S. tariff decision lifts metal prices": "2026-12-31T09:25:00+01:00",
+      "Wall Street Sees Up to 74% Upside in 3 AI Stocks for 2027": "2026-12-31T10:02:02+00:00"
     }
   },
   "health": {
     "status": "warning",
-    "checked_at": "2026-12-31T11:04:39+01:00",
-    "message_pl": "Radar działa z ograniczeniami: Problem z podstawowym kanałem kontraktów: cena NQ=F z Yahoo ma 59 min. Radar automatycznie używa zapasowych danych: CNBC @ND.1 1D.",
+    "checked_at": "2026-12-31T11:06:28+01:00",
+    "message_pl": "Radar działa z ograniczeniami: Problem z podstawowym kanałem kontraktów: cena NQ=F z Yahoo ma 61 min. Radar automatycznie używa zapasowych danych: CNBC @ND.1 1D.",
     "issues": [
       {
         "code": "futures_feed",
         "severity": "critical",
-        "message": "Problem z podstawowym kanałem kontraktów: cena NQ=F z Yahoo ma 59 min. Radar automatycznie używa zapasowych danych: CNBC @ND.1 1D.",
+        "message": "Problem z podstawowym kanałem kontraktów: cena NQ=F z Yahoo ma 61 min. Radar automatycznie używa zapasowych danych: CNBC @ND.1 1D.",
         "auto_fallback": true,
         "fallback_source": "CNBC @ND.1 1D"
       }
@@ -842,7 +842,7 @@
       {
         "source": "^NDX",
         "type": "cena kontraktu względem indeksu",
-        "difference_pct": 0.672,
+        "difference_pct": 0.659,
         "ok": true
       }
     ],
@@ -877,7 +877,7 @@
       "cnbc_mismatch": false
     },
     "alerts": {},
-    "prepublish_at": "2026-12-31T11:04:39+01:00"
+    "prepublish_at": "2026-12-31T11:06:28+01:00"
   },
   "suppressed_phone_news": [
     "White House: tariff terms, applicable percentage thresholds to Haiti under section 213a of CBERA effective through Dec. 31, 2028",
@@ -897,7 +897,6 @@
     "China extends tariff suspensions on Canadian farm, seafood goods through 2028",
     "Not Nvidia. Not AMD. This Is the AI Computing Stock I'm Eyeing in 2027.",
     "Trump's Cuba strikes raise stakes for Rubio in 2028",
-    "Jim Cramer Just Called These 2 Artificial Intelligence (AI) Stocks \"Generational Companies.\" Nvidia Wasn't One of Them.",
     "The S&P 500 May Have Cooled Off in Recent Months, but One of Warren Buffett's Favorite Market Indicators Is Still Sending an Ominous Warning to Wall Street",
     "China finance ministry: will keep suspending 100% tariffs on Canadian rapeseed meal and peas from Jan 1, 2027 to Dec 31, 2028",
     "Nvidia vs. AMD: My Prediction Is That a $5,000 Investment in This One Will Be Worth More by Year-End 2027",
@@ -924,6 +923,7 @@
     "Anthropic Jumped 13% Before Joining the Nasdaq-100, Then Fell 4.2% on Day One",
     "Is a Reckoning Coming for the Second-Priciest Stock Market in 2027? History Couldn't Be Any Clearer.",
     "Hindustan Copper share price jumps nearly 10% after Trump imposes tariffs on copper imports; MCX copper futures surge 9%",
-    "Global copper stocks soar as U.S. tariff decision lifts metal prices"
+    "Global copper stocks soar as U.S. tariff decision lifts metal prices",
+    "Wall Street Sees Up to 74% Upside in 3 AI Stocks for 2027"
   ]
 }
