@@ -173,6 +173,8 @@ def check(radar: dict, u=None) -> list[str]:
         d = n.get("direction")
         if d not in SENTIMENT or n.get("sentiment_pl") != SENTIMENT.get(d):
             problems.append("niezgodna ocena wiadomości")
+        import summary_consistency
+        problems.extend(summary_consistency.problems([n]))
         pt = hc.parse(n.get("published_at"))
         times.append(pt.timestamp() if pt else float("-inf"))
     if any(times[i] < times[i + 1] for i in range(len(times) - 1)):
@@ -230,6 +232,8 @@ def finalize(u, radar: dict, now: datetime, *, facts=None, inputs=None, calendar
             d = "NEUTRALNY"
             n["direction"] = d
         n["sentiment_pl"] = SENTIMENT[d]
+        import summary_consistency
+        summary_consistency.normalize(n)
         nid = n.get("id")
         title = hc.normalize_key(n.get("title_pl"))
         if (nid and nid in ids) or (title and title in titles):

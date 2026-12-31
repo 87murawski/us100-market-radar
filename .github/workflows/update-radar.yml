@@ -62,13 +62,13 @@ jobs:
           if git diff --cached --quiet; then
             echo "Brak zmian."
           else
-            if ! python backend/snapshot_consistency.py docs/radar.json; then
+            if ! python backend/snapshot_consistency.py docs/radar.json || ! python backend/summary_consistency.py docs/history.json; then
               exit 1
             fi
             git commit -m "Aktualizacja US100 Market Radar [skip ci]"
             for i in 1 2 3 4 5; do
               if git pull --rebase origin "${GITHUB_REF_NAME}"; then
-                if python backend/validate_docs.py "origin/${GITHUB_REF_NAME}" && python backend/snapshot_consistency.py docs/radar.json && git push; then exit 0; fi
+                if python backend/validate_docs.py "origin/${GITHUB_REF_NAME}" && python backend/snapshot_consistency.py docs/radar.json && python backend/summary_consistency.py docs/history.json && git push; then exit 0; fi
               else
                 # konflikt stanu powiadomień: scal wpisy; pozostałe pliki docs/ bierzemy w nowszej lokalnej wersji
                 if git diff --name-only --diff-filter=U | grep -qx "docs/notify_state.json"; then
@@ -84,7 +84,7 @@ jobs:
                   fi
                 done
                 if GIT_EDITOR=true git rebase --continue; then
-                  if python backend/validate_docs.py "origin/${GITHUB_REF_NAME}" && python backend/snapshot_consistency.py docs/radar.json && git push; then exit 0; fi
+                  if python backend/validate_docs.py "origin/${GITHUB_REF_NAME}" && python backend/snapshot_consistency.py docs/radar.json && python backend/summary_consistency.py docs/history.json && git push; then exit 0; fi
                 fi
                 git rebase --abort || true
               fi

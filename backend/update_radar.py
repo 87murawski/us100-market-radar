@@ -4921,6 +4921,14 @@ def update_history(radar: dict, prev_radar: dict, now: datetime) -> dict:
             d["headline_pl"] = fallback_day_headline(d["items"])
             d["headline_source"] = "fallback"
 
+    import summary_consistency
+    history_doc = {"items": items, "days": days_out}
+    for rec in summary_consistency.history_items(history_doc):
+        summary_consistency.normalize(rec)
+    summary_errors = summary_consistency.problems(summary_consistency.history_items(history_doc))
+    if summary_errors:
+        raise ValueError("; ".join(summary_errors))
+
     doc = {
         "schema": 1,
         "updated_at": now.astimezone(WARSAW).isoformat(timespec="seconds"),
