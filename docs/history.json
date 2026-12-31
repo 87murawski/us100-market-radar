@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-31T01:41:17+01:00",
-  "updated_label": "Historia zaktualizowana: 31.12.2026 01:41 (czas PL)",
+  "updated_at": "2026-12-31T02:51:07+01:00",
+  "updated_label": "Historia zaktualizowana: 31.12.2026 02:51 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-30T23:51:06+00:00",
-  "last_headline_attempt_at": "2026-12-30T23:51:06+00:00",
+  "last_headline_ai_at": "2026-12-31T01:51:07+00:00",
+  "last_headline_attempt_at": "2026-12-31T01:51:07+00:00",
   "last_history_translation_at": "2026-12-30T18:05:55+00:00",
   "items": [
     {
@@ -4118,8 +4118,8 @@
     {
       "date": "2026-12-31",
       "date_pl": "czwartek, 31.12.2026",
-      "headline_pl": "Amerykańskie linie lotnicze wzywają Trumpa do rezygnacji z cł na brazylijskie samoloty",
-      "headline_source": "fallback",
+      "headline_pl": "Linie lotnicze wzywają Trumpa do rezygnacji z ceł, a akcje cyberbezpieczeństwa rosną po incydencie z Google AI",
+      "headline_source": "gemini",
       "items_sig": "60dd09a260cd",
       "items": [
         {
@@ -4208,8 +4208,8 @@
     {
       "date": "2026-12-30",
       "date_pl": "środa, 30.12.2026",
-      "headline_pl": "Protokoły Fed: restrykcyjna polityka może osłabić rynek pracy; Protokoły Fed: większość uczestników oceniła, że postęp w walce z inflacją utknął",
-      "headline_source": "fallback",
+      "headline_pl": "Protokoły Fed sygnalizują możliwe podwyżki stóp z powodu inflacji, a Anthropic odcina SpaceX i Teslę od modeli",
+      "headline_source": "gemini",
       "items_sig": "41dae2423c74",
       "items": [
         {
