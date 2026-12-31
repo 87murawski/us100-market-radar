@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-31T04:36:05+00:00",
+  "updated_at": "2026-12-31T04:41:02+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -452,7 +452,9 @@
     "dc29bcbc085c0d1c": "2026-12-31T03:56:04+00:00",
     "a683c9ab2bb056e2": "2026-12-31T04:21:13+00:00",
     "8ddade8197ad410f": "2026-12-31T04:31:24+00:00",
-    "a698ef394ac85972": "2026-12-31T04:31:24+00:00"
+    "a698ef394ac85972": "2026-12-31T04:31:24+00:00",
+    "17c1f46eed9984d0": "2026-12-31T04:41:02+00:00",
+    "6007bf0e4694aa21": "2026-12-31T04:41:02+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -883,7 +885,9 @@
     "Google's Quiet AI Chip Surge Puts Nvidia Stock on Alert": "Cichy wzrost popularności chipów AI firmy Google niepokoi inwestorów akcji Nvidii",
     "ETF Movement Alert | CSOP 2x Long NVIDIA (07788) Drops Over 4% as Fed Minutes Turn Hawkish, Potentially Heightening Risk of Market Share Erosion for NVIDIA's Custom AI Chips": "Alert dotyczący zmian w ETF-ach | CSOP 2x Long NVIDIA (07788) spada o ponad 4%, ponieważ protokół z posiedzenia Fed wskazuje na bardziej restrykcyjne podejście, co potencjalnie zwiększa ryzyko utraty udziału w rynku przez niestandardowe chipy AI firmy NVIDIA",
     "U.S. to impose 15% tariff on refined copper imports; prices spike": "Stany Zjednoczone nałożą 15% cło na import rafinowanej miedzi; ceny gwałtownie rosną",
-    "Hindustan Copper share price jumps nearly 10% after Trump imposes tariffs on copper imports; MCX copper futures surge 9%": "Cena akcji Hindustan Copper wzrosła o niemal 10% po nałożeniu przez Trumpa ceł na import miedzi; kontrakty terminowe na miedź na giełdzie MCX podrożały o 9%"
+    "Hindustan Copper share price jumps nearly 10% after Trump imposes tariffs on copper imports; MCX copper futures surge 9%": "Cena akcji Hindustan Copper wzrosła o niemal 10% po nałożeniu przez Trumpa ceł na import miedzi; kontrakty terminowe na miedź na giełdzie MCX podrożały o 9%",
+    "Trump Tariffs Impact: Voltas, Blue Star Lead Losses As AC Stocks Fall After US Copper Tariff Order": "Wpływ ceł nałożonych przez Trumpa: Voltas i Blue Star ponoszą największe straty w związku ze spadkiem wartości akcji producentów klimatyzatorów po decyzji USA o nałożeniu ceł na miedź",
+    "Hindustan Copper shares rally 10% as red metal prices soar after Trump slaps 15% tariff on refined copper": "Akcje Hindustan Copper drożeją o 10%, gdy ceny czerwonego metalu gwałtownie rosną po nałożeniu przez Trumpa 15% cła na rafinowany miedź"
   },
   "notified_events": [
     {
@@ -2276,7 +2280,7 @@
       "id": "8ddade8197ad410f",
       "title_original": "Hindustan Copper share price jumps nearly 10% after Trump imposes tariffs on copper imports; MCX copper futures surge 9%",
       "title_pl": "Cena akcji Hindustan Copper wzrosła o niemal 10% po nałożeniu przez Trumpa ceł na import miedzi; kontrakty terminowe na miedź na giełdzie MCX podrożały o 9%",
-      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNWWRMY2tpcTduSl9FOFZkRnNteUVEdTFDOFRtN294YXk3TjIycjdOMGtBeGxMQllDX2VqX0tuaWtJamNuT0JnRXdiMTBfdUNidXBmNEdKdndCc0lVVjhKNnlaZmpNLWk2dkNtcXZSLVFhMkUxcGZhVWMxRWN0RFJJWlpRYUk3ZE5BbEV3OWdPQ3ZUcGxEVnNrdmk5dkxrNDZVd0lTNG13b2NkdkxqSlN2a3EybFRkLVAxZE1FRDRhbTdROFMtWUdSS3lrRWNWUV9vYzNvTExxVkYzVWFSaWQzeXBJLUR6bi1pdzZfMGczdk1kRFg3MVdPUDItSXp2Um0wSFBYa3ZWRHFKLTFucnVMOTNEY2dsUdIBmwJBVV95cUxPbzNPcFI0dTZqTFoxcjhmUDVCenNpN0pKZklkVzBpS2V5TW9OWGQzNFdPN2N4and0YjExM2pvd0xvOTNuYTRnUXB3Z0UyQXp5c28zd1ZCamJKLWRCdXlmZHh4TjQ5ekt2dmo3SzFnT3BvUTk0X3JsNWU0YnNDNlJGdGFGZlJQaWVudl9SdzluVlpVODRmSHMzWFFiWE1DU3VENFZrM2ZiZXRyMVE0b1NqTEo5VmNzbzJ3a1YwZnhJNkp4WXlwV29ZZ3g5ZWJEQmhvQlBnQWdjWkl1cE9mTkIwcVFBVzdNdUZ3MDRxVllkcmtSeEVKSUxWRDQ2VTljcm41NUdKUUhCVGRqbEFNbUNMNUstR3Q0bFJlQ3Zv?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNWWRMY2tpcTduSl9FOFZkRnNteUVEdTFDOFRtN294YXk3TjIycjdOMGtBeGxMQllDX2VqX0tuaWtJamNuT0JnRXdiMTBfdUNidXBmNEdKdndCc0lVVjhKNnlaZmpNLWk2dkNtcXZSLVFhMkUxcGZhVWMxRWN0RFJJWlpRYUk3ZE5BbEV3OWdPQ3ZUcGxEVnNrdmk5dkxrNDZVd0lTNG13b2NkdkxqSlN2a3EybFRkLVAxZE1FRDRhbTdROFMtWUdSS3lrRWNWUV9vYzNvTExxVkYzVWFSaWQzeXBJLUR6bi1pdzZfMGczdk1kRFg3MVdPUDItSXp2Um0wSFBYa3ZWRHFKLTFucnVMOTNEY2dsUQ?oc=5",
       "published_at": "2026-12-31T05:22+01:00",
       "impact": 3
     },
@@ -2287,6 +2291,22 @@
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPelozd1BBOXhHZElqMEhzU09ld0JRTjFOZnNZeUVCS0lDYWRtTmFKN1pxMmMxR054Y3RRSTBLM1R6eUxYVmllakE1STQ1aUhoa3k1UVRUWVF2NE83SnZEQklWV1hoUkJtR1FGeFpEelpoQ19VelNYMVU2OEltbmFoYkxOZ090LUk?oc=5",
       "published_at": "2026-12-31T03:41+01:00",
       "impact": 3
+    },
+    {
+      "id": "17c1f46eed9984d0",
+      "title_original": "Trump Tariffs Impact: Voltas, Blue Star Lead Losses As AC Stocks Fall After US Copper Tariff Order",
+      "title_pl": "Wpływ ceł nałożonych przez Trumpa: Voltas i Blue Star ponoszą największe straty w związku ze spadkiem wartości akcji producentów klimatyzatorów po decyzji USA o nałożeniu ceł na miedź",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOdENYRHAxOW1rVloydTVaWEdzS3ZISzdrSVhhWlhYdWZJTE15WnFRTTIwZzg2dnpwRG1MTFFPQkh3NHhDcWkxVEkxaGhtOENNQ2hjaXowNE56RVhZTjJOTW52TXY5a00zclhtblNHRzFJaTJERmJLWmMydjRuVmlWbE1HOEd5WWpPR3R1WUlnMzFjaThuSkRmeXhCZkFQeVpPeHp4MVdQVVFLbjd6QndmY054TjNndG5fWlpPT0dmTGxJLU92dUxVeERkNXF5TC1TMmhTWVQxVdIB3wFBVV95cUxPZTdla2FXNjgzWFJweVl5YVFWeG9vbzhDeTR6X0o3MXVkbFBibnRVNHZrM3JHTmEtbVU4U2pmMDdmdUt4Z2lucVZ5YldVOF82UTlZVzJ3bDBVeGpwcktxUEN6U1Jockx4RWptTmpUb1c1M1VYSmI2RldDakhWYXBXVUVTandzbTY1NU9STU94NC05ZFpIQk1YS3AtX2twajJTUXNMRDRONkE1TGtqREEtWU9EdVV5aUc5Ym5ldUMxRG5vUGlUd01PNEoyVmxtZ0dESkwtYkdRV1pCb2dNeTM4?oc=5",
+      "published_at": "2026-12-31T05:24+01:00",
+      "impact": 1
+    },
+    {
+      "id": "6007bf0e4694aa21",
+      "title_original": "Hindustan Copper shares rally 10% as red metal prices soar after Trump slaps 15% tariff on refined copper",
+      "title_pl": "Akcje Hindustan Copper drożeją o 10%, gdy ceny czerwonego metalu gwałtownie rosną po nałożeniu przez Trumpa 15% cła na rafinowany miedź",
+      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPcHk2dW5lSzItNWs5QXZWRV9BR2RnelZGNG1STm16NEVlbVpLR1dCYm92eWVVcjcyVHhla19iZUp6cnY2ZXJobWNPc1FUbjN5a014dEhESmFDaDBoVTJtcjlHX0ZxdWRtNzdWQjdLaWxWMkRUdGZwZUd1UFJVZVhGcFotUm1iOFRDOFo1ck93M3dBNEdkMmZBUFdkcm00c3F3NDMxRjF4RlJQOGFLZkJucE4xVjFaeDNQaHpfdkV0YmJZVjl6b3QtQk1tX21FY2tKcHpuNFQzcXZZVmlTVHBXWlVYZkJBZmxURTBuajQwNUZBU3dBRlFxMWwxREEyM0k0Z3NsNnNjWmRiZVRPWDd5ZHQxWdIBmAJBVV95cUxPV0k0VU96UVJtN29FbG9xQzE5OW84aXJPVTFrQXRmb094WTBtcGVoRVRDUndTMG9qaGtBV001aEQ2MEluSFVrU0RRR0N5UWxVTEZYRk93MGVQejRLTG1vcURTVThYcTlfVFhqcG9tckJnRTByX2tmY1VfS1lxRi1JWXlxampUbERzQzNZRkJmSFVsam5mMUVORGlnQlBCcGZaSTdkblAzSHRDS0lyallONXhjSTNxOEwxcVJGZ1Z1cnJaTWNGSTRIVjN4N2FqVVRWVEtnZHpxYURsXy1Dbl9WU0w5WTFqZEVtQWRiZWY0U25FaUlIcGxtTTJlWmdKMFhNb21TaFZmQUZ5bW9lZVE4c1pkSmRKNEdO?oc=5",
+      "published_at": "2026-12-31T05:03+01:00",
+      "impact": 1
     }
   ],
   "push_retry": {}
