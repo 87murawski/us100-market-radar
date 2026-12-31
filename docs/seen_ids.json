@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-31T19:25:49+00:00",
+  "updated_at": "2026-12-31T19:30:38+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -1802,14 +1802,6 @@
       "url": "https://stocktwits.com/news-articles/markets/equity/google-amd-reportedly-gain-ground-on-nvidia-as-huang-faces-washington-fallout/cNdDcoKRafJ?.tsrc=rss",
       "published_at": "2026-12-29T20:38+01:00",
       "impact": 3
-    },
-    {
-      "id": "9014ec42fedc1b23",
-      "title_original": "NYMEX WTI crude futures settle at $78.93 a barrel, down 96 cents, 1.20%",
-      "title_pl": "Kontrakty na ropę WTI zamykają się na poziomie 78,93 USD za baryłkę",
-      "url": "https://www.financialjuice.com/News/9910823/NYMEX-WTI-crude-futures-settle-at-7893-a-barrel-down-96-cents-120.aspx?xy=rss",
-      "published_at": "2026-12-29T20:30+01:00",
-      "impact": 1
     },
     {
       "id": "27ab1ab84ce0a951",
