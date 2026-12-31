@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-31T06:05:52+01:00",
-  "updated_label": "Historia zaktualizowana: 31.12.2026 06:05 (czas PL)",
+  "updated_at": "2026-12-31T06:45:59+01:00",
+  "updated_label": "Historia zaktualizowana: 31.12.2026 06:45 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2026-12-31T03:51:09+00:00",
   "last_headline_attempt_at": "2026-12-31T03:51:09+00:00",
@@ -105,6 +105,26 @@
       "datetime_pl": "31.12.2026 04:43",
       "source": "FinancialJuice",
       "url": "https://www.financialjuice.com/News/9912480/White-House-tariff-terms-applicable-percentage-thresholds-to-Haiti-under-section-213a-of-CBERA-effective-through-Dec-31-2028.aspx?xy=rss",
+      "ai": "fallback"
+    },
+    {
+      "id": "05570c1612f4a957",
+      "title_pl": "Rynki amerykańskie dzisiaj: akcje Anthropic, Nvidia, AMD pod presją? Co ciągnie akcje AI w dół w miarę spadku Nasdaq",
+      "title_original": "US markets today: Anthropic, Nvidia, AMD shares under pressure? What's dragging AI stocks lower as Nasdaq slides",
+      "summary_pl": "Wiadomość rynkowa (Google News Big Tech / Livemint) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "category": "RYNEK",
+      "impact": 1,
+      "direction": "SPADKOWY",
+      "wplyw": 1,
+      "wplyw_pl": "minimalny",
+      "wplyw_powod": "megaspółka / AI (spóźniona, agregator)",
+      "wplyw_spozniona": true,
+      "pierwsza_publikacja": "2026-12-31T05:45+00:00",
+      "sentiment_pl": "NIEKORZYSTNA",
+      "published_at": "2026-12-31T04:24+01:00",
+      "datetime_pl": "31.12.2026 04:24",
+      "source": "Google News Big Tech / Livemint",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNZFh2bFFnenN3ZVJOUXdfUEV3T2dLb1FlYjluTXVTdWVycDZYVHRvUEU3OWRVUHpZNnE3WTloTW1POTMwUXJCV3UtTkhURC0ya2MzVXJ0eVoyNXZvU1Qxb3U2SjhNM3pBc1ZQUEtfeUpURHpNTnhaczJud3MzTFJrRGlieGhtSU1LbDY4QmpPUmhJRnBhemZjYUE2cVFMVUJ6VklzV29SS3UtWlpHMVVIWHk0YTdlM3Awam1vbGxteEpsZ2dBNGQ1aFFjdjVGanJLVWw0dEtFZFNwRGJwQTRxWlVXbksyUVFzMU40eDlrQkkwSHFKQ1VtQWNWblY3UzhJS3VJMnVJY9IBjAJBVV95cUxPSWVLZ1dyc2JuZ1kyUUlZQk9hY3I1VFFXb1cxT3VhUVAxbHRKY3llTFRCdnZWdld4Q0x1a2ZmYi15dkI5a3JUUnhNTXdDZVVIOTJJUlhtTWZQajJVZVA0OUtWYng1QmxoS0dWdXBaSVhJYk51UWZYQ0RoMVdQZ092WUhHX2hfd1NXaVFfWjJfamlJZktkUktpVnFXVDRBSXk1N1h0QXY1VWs4U2VFbW9jbDBYSHpHR1ZkQ1ZPY2JyWU5VWnZYM0ZackczVF95ajVyeXdIOUR2SmRvSHE1TTdLc1dLcWNDdExPWVB1NzlrZ0VFYVFTZ1lBWGF0UldBRzd6U3lxX3Q2RmpHTDJF?oc=5",
       "ai": "fallback"
     },
     {
@@ -4380,7 +4400,7 @@
       "date_pl": "czwartek, 31.12.2026",
       "headline_pl": "Amerykańskie linie lotnicze proszą Trumpa o brak cł na brazylijskie samoloty",
       "headline_source": "fallback",
-      "items_sig": "ca7890a51e70",
+      "items_sig": "8b2a1955774e",
       "items": [
         {
           "id": "17c1f46eed9984d0",
@@ -4480,6 +4500,26 @@
           "datetime_pl": "31.12.2026 04:43",
           "source": "FinancialJuice",
           "url": "https://www.financialjuice.com/News/9912480/White-House-tariff-terms-applicable-percentage-thresholds-to-Haiti-under-section-213a-of-CBERA-effective-through-Dec-31-2028.aspx?xy=rss",
+          "ai": "fallback"
+        },
+        {
+          "id": "05570c1612f4a957",
+          "title_pl": "Rynki amerykańskie dzisiaj: akcje Anthropic, Nvidia, AMD pod presją? Co ciągnie akcje AI w dół w miarę spadku Nasdaq",
+          "title_original": "US markets today: Anthropic, Nvidia, AMD shares under pressure? What's dragging AI stocks lower as Nasdaq slides",
+          "summary_pl": "Wiadomość rynkowa (Google News Big Tech / Livemint) dotycząca spółek lub nastrojów na giełdzie USA.",
+          "category": "RYNEK",
+          "impact": 1,
+          "direction": "SPADKOWY",
+          "wplyw": 1,
+          "wplyw_pl": "minimalny",
+          "wplyw_powod": "megaspółka / AI (spóźniona, agregator)",
+          "wplyw_spozniona": true,
+          "pierwsza_publikacja": "2026-12-31T05:45+00:00",
+          "sentiment_pl": "NIEKORZYSTNA",
+          "published_at": "2026-12-31T04:24+01:00",
+          "datetime_pl": "31.12.2026 04:24",
+          "source": "Google News Big Tech / Livemint",
+          "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNZFh2bFFnenN3ZVJOUXdfUEV3T2dLb1FlYjluTXVTdWVycDZYVHRvUEU3OWRVUHpZNnE3WTloTW1POTMwUXJCV3UtTkhURC0ya2MzVXJ0eVoyNXZvU1Qxb3U2SjhNM3pBc1ZQUEtfeUpURHpNTnhaczJud3MzTFJrRGlieGhtSU1LbDY4QmpPUmhJRnBhemZjYUE2cVFMVUJ6VklzV29SS3UtWlpHMVVIWHk0YTdlM3Awam1vbGxteEpsZ2dBNGQ1aFFjdjVGanJLVWw0dEtFZFNwRGJwQTRxWlVXbksyUVFzMU40eDlrQkkwSHFKQ1VtQWNWblY3UzhJS3VJMnVJY9IBjAJBVV95cUxPSWVLZ1dyc2JuZ1kyUUlZQk9hY3I1VFFXb1cxT3VhUVAxbHRKY3llTFRCdnZWdld4Q0x1a2ZmYi15dkI5a3JUUnhNTXdDZVVIOTJJUlhtTWZQajJVZVA0OUtWYng1QmxoS0dWdXBaSVhJYk51UWZYQ0RoMVdQZ092WUhHX2hfd1NXaVFfWjJfamlJZktkUktpVnFXVDRBSXk1N1h0QXY1VWs4U2VFbW9jbDBYSHpHR1ZkQ1ZPY2JyWU5VWnZYM0ZackczVF95ajVyeXdIOUR2SmRvSHE1TTdLc1dLcWNDdExPWVB1NzlrZ0VFYVFTZ1lBWGF0UldBRzd6U3lxX3Q2RmpHTDJF?oc=5",
           "ai": "fallback"
         },
         {

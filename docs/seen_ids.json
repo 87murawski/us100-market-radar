@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-31T05:40:57+00:00",
+  "updated_at": "2026-12-31T05:45:59+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -455,7 +455,8 @@
     "a698ef394ac85972": "2026-12-31T04:31:24+00:00",
     "17c1f46eed9984d0": "2026-12-31T04:41:02+00:00",
     "6007bf0e4694aa21": "2026-12-31T04:41:02+00:00",
-    "308b050aec0201ff": "2026-12-31T04:51:05+00:00"
+    "308b050aec0201ff": "2026-12-31T04:51:05+00:00",
+    "05570c1612f4a957": "2026-12-31T05:45:59+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -889,7 +890,8 @@
     "Hindustan Copper share price jumps nearly 10% after Trump imposes tariffs on copper imports; MCX copper futures surge 9%": "Cena akcji Hindustan Copper wzrosła o niemal 10% po nałożeniu przez Trumpa ceł na import miedzi; kontrakty terminowe na miedź na giełdzie MCX podrożały o 9%",
     "Trump Tariffs Impact: Voltas, Blue Star Lead Losses As AC Stocks Fall After US Copper Tariff Order": "Wpływ ceł nałożonych przez Trumpa: Voltas i Blue Star ponoszą największe straty w związku ze spadkiem wartości akcji producentów klimatyzatorów po decyzji USA o nałożeniu ceł na miedź",
     "Hindustan Copper shares rally 10% as red metal prices soar after Trump slaps 15% tariff on refined copper": "Akcje Hindustan Copper drożeją o 10%, gdy ceny czerwonego metalu gwałtownie rosną po nałożeniu przez Trumpa 15% cła na rafinowany miedź",
-    "Hindustan Copper shares surge 10%, Hindalco jumps 5% as Trump’s tariffs send copper prices soaring": "Akcje Hindustan Copper drożeją o 10%, Hindalco zyskuje 5%, ponieważ cła nałożone przez Trumpa powodują gwałtowny wzrost cen miedzi"
+    "Hindustan Copper shares surge 10%, Hindalco jumps 5% as Trump’s tariffs send copper prices soaring": "Akcje Hindustan Copper drożeją o 10%, Hindalco zyskuje 5%, ponieważ cła nałożone przez Trumpa powodują gwałtowny wzrost cen miedzi",
+    "US markets today: Anthropic, Nvidia, AMD shares under pressure? What's dragging AI stocks lower as Nasdaq slides": "Rynki amerykańskie dzisiaj: akcje Anthropic, Nvidia, AMD pod presją? Co ciągnie akcje AI w dół w miarę spadku Nasdaq"
   },
   "notified_events": [
     {
@@ -2317,6 +2319,14 @@
       "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNc3QzNTNHM0UyYTM0QkY4bF83OXRqRDZOX19OV3lnVWVDbGgzSVNMbVRsWmpFTnFwOTNzTTlRV3lpLWk2RmtERFMyUUlVemo5d2J1WEJwckNXdTRnUGlGOUxySVY3alZJLUMzVUlEUHJsTTAtOUVTWXhVcVptS3RBODQxazQxTEpGSHZkSXJHVUZyTjVvMWxQMUhjTmktaHpmRzhTUjE1R1Fmb293bFllX1RYbU1oamlUUkEzSkhKaFZaVFdobHhoN1NYNUJRN3VWNGk0OEZocmlwRXlPZnJJMzdRMjFGUWttd3ZhM3dkTXNnZ9IB9wFBVV95cUxNbkl5SnIyd2N3MGV4dHh4c0JGMVY5Rk9QZGJ5elNvOVlBT0Z2VUtkRkRWVEQ2SFZCeml0NEEyM0dPWC1jVzFUdlZfYWhyWDhqZXlOa29Cdk9ZNnl5WlpKYWRZT2JJaGhLUmdQcDVUNTUwVHJaTXo1aVFxWGNxbUlwd1FOdGFzbHBaTzB0NFQxWVRMdmt4MzZ3M09GVFB0VHF3WU5ITTQyMV9VV3BqS3Z6VGhDb3pSSkJDVFVBbXZ4eGRLMXZ6NzZCcHRFUWdDSGdHSjVkb1RNeE03RmpZZ3RBM2FtWFo1b3JWcTFjeTc1MVpleGNzR1pr?oc=5",
       "published_at": "2026-12-31T05:36+01:00",
       "impact": 2
+    },
+    {
+      "id": "05570c1612f4a957",
+      "title_original": "US markets today: Anthropic, Nvidia, AMD shares under pressure? What's dragging AI stocks lower as Nasdaq slides",
+      "title_pl": "Rynki amerykańskie dzisiaj: akcje Anthropic, Nvidia, AMD pod presją? Co ciągnie akcje AI w dół w miarę spadku Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNZFh2bFFnenN3ZVJOUXdfUEV3T2dLb1FlYjluTXVTdWVycDZYVHRvUEU3OWRVUHpZNnE3WTloTW1POTMwUXJCV3UtTkhURC0ya2MzVXJ0eVoyNXZvU1Qxb3U2SjhNM3pBc1ZQUEtfeUpURHpNTnhaczJud3MzTFJrRGlieGhtSU1LbDY4QmpPUmhJRnBhemZjYUE2cVFMVUJ6VklzV29SS3UtWlpHMVVIWHk0YTdlM3Awam1vbGxteEpsZ2dBNGQ1aFFjdjVGanJLVWw0dEtFZFNwRGJwQTRxWlVXbksyUVFzMU40eDlrQkkwSHFKQ1VtQWNWblY3UzhJS3VJMnVJY9IBjAJBVV95cUxPSWVLZ1dyc2JuZ1kyUUlZQk9hY3I1VFFXb1cxT3VhUVAxbHRKY3llTFRCdnZWdld4Q0x1a2ZmYi15dkI5a3JUUnhNTXdDZVVIOTJJUlhtTWZQajJVZVA0OUtWYng1QmxoS0dWdXBaSVhJYk51UWZYQ0RoMVdQZ092WUhHX2hfd1NXaVFfWjJfamlJZktkUktpVnFXVDRBSXk1N1h0QXY1VWs4U2VFbW9jbDBYSHpHR1ZkQ1ZPY2JyWU5VWnZYM0ZackczVF95ajVyeXdIOUR2SmRvSHE1TTdLc1dLcWNDdExPWVB1NzlrZ0VFYVFTZ1lBWGF0UldBRzd6U3lxX3Q2RmpHTDJF?oc=5",
+      "published_at": "2026-12-31T04:24+01:00",
+      "impact": 1
     }
   ],
   "push_retry": {}
