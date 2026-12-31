@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-31T19:55:54+00:00",
+  "updated_at": "2026-12-31T20:01:46+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -1785,14 +1785,6 @@
       "impact": 2
     },
     {
-      "id": "f8ea91e1410b7fd7",
-      "title_original": "Critical Metals Jumps 17% as Trump Lets a China Chip Ban Become Law and Rare-Earth Fears Rise. The Stock Is Still Down 41% This Year",
-      "title_pl": "Metali krytyczne rosną o 17%, gdy Trump pozwala, by zakaz chipów w Chinach stał się prawem, a obawy o metali ziem rzadkich rosną",
-      "url": "https://247wallst.com/investing/2026/12/29/critical-metals-jumps-17-as-trump-lets-a-china-chip-ban-become-law-and-rare-earth-fears-rise-the-stock-is-still-down-41-this-year/?.tsrc=rss",
-      "published_at": "2026-12-29T20:57+01:00",
-      "impact": 4
-    },
-    {
       "id": "27ab1ab84ce0a951",
       "title_original": "EIA: US distillate stocks hit 10-mth high, PADD3 nears pre-war levels",
       "title_pl": "EIA: Zapasy olejów opałowych w USA osiągnęły najwyższy poziom od 10 miesięcy, PADD3 zbliża się do poziomów sprzed wojny",
@@ -2364,7 +2356,7 @@
       "id": "d11075f7900d4dea",
       "title_original": "Iran’s Foreign Minister Araghchi: Path to ending war is there if the US is willing and serious",
       "title_pl": "Minister spraw zagranicznych Iranu Araghchi: Droga do końca wojny istnieje, jeśli USA są gotowe i poważnie podchodzą do rozmów",
-      "url": "https://www.financialjuice.com/News/9912757/Irans-Foreign-Minister-Araghchi-Path-to-ending-war-is-there-if-the-US-is-willing-and-serious.aspx?xy=rss",
+      "url": "https://www.financialjuice.com/News/9912757/Irans-Foreign-Minister-Araghchi-Path-to-ending-war-is-there-if-the-US-is-willing-and-serious.aspx",
       "published_at": "2026-12-31T10:38+01:00",
       "impact": 3
     },
@@ -2824,7 +2816,7 @@
       "id": "385931bc7250101d",
       "title_original": "Trump: Been briefed on Israeli intelligence that Cuban drones could target Mar-a-Lago estate - NBC News",
       "title_pl": "Trump: Został poinformowany przez izraelski wywiad, że kubańskie drony mogą atakować posiadłość Mar-a-Lago – NBC News",
-      "url": "https://www.financialjuice.com/News/9913243/Trump-Been-briefed-on-Israeli-intelligence-that-Cuban-drones-could-target-Mar-a-Lago-estate---NBC-News.aspx?xy=rss",
+      "url": "https://www.financialjuice.com/News/9913243/Trump-Been-briefed-on-Israeli-intelligence-that-Cuban-drones-could-target-Mar-a-Lago-estate---NBC-News.aspx",
       "published_at": "2026-12-31T20:35+01:00",
       "impact": 3
     },
@@ -2832,7 +2824,7 @@
       "id": "f2cf6cdbbe45e85c",
       "title_original": "US natural gas futures fall around 27% in 2026, its worst year since 2023",
       "title_pl": "W 2026 r. kontrakty terminowe na gaz ziemny w USA spadną o około 27%, co będzie najgorszym rokiem od 2023 r",
-      "url": "https://www.financialjuice.com/News/9913242/US-natural-gas-futures-fall-around-27-in-2026-its-worst-year-since-2023.aspx?xy=rss",
+      "url": "https://www.financialjuice.com/News/9913242/US-natural-gas-futures-fall-around-27-in-2026-its-worst-year-since-2023.aspx",
       "published_at": "2026-12-31T20:33+01:00",
       "impact": 2
     },
@@ -2840,7 +2832,7 @@
       "id": "407755dc3aa5e362",
       "title_original": "US crude futures rise about 41% in 2026, the most since 2021",
       "title_pl": "Kontrakty terminowe na ropę naftową w USA wzrosną w 2026 r. o około 41%, najwięcej od 2021 r",
-      "url": "https://www.financialjuice.com/News/9913244/US-crude-futures-rise-about-41-in-2026-the-most-since-2021.aspx?xy=rss",
+      "url": "https://www.financialjuice.com/News/9913244/US-crude-futures-rise-about-41-in-2026-the-most-since-2021.aspx",
       "published_at": "2026-12-31T20:36+01:00",
       "impact": 2
     },
@@ -2848,7 +2840,7 @@
       "id": "7f590f8aa2661e74",
       "title_original": "Brent crude futures rise about 48% in 2026, the largest gains since 2021",
       "title_pl": "Kontrakty terminowe na ropę Brent wzrosną w 2026 r. o około 48%, co stanowi największy wzrost od 2021 r.",
-      "url": "https://www.financialjuice.com/News/9913246/Brent-crude-futures-rise-about-48-in-2026-the-largest-gains-since-2021.aspx?xy=rss",
+      "url": "https://www.financialjuice.com/News/9913246/Brent-crude-futures-rise-about-48-in-2026-the-largest-gains-since-2021.aspx",
       "published_at": "2026-12-31T20:42+01:00",
       "impact": 1
     }
