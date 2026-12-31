@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-31T11:01:47+00:00",
+  "updated_at": "2026-12-31T11:05:50+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -485,7 +485,9 @@
     "b83954f03725b139": "2026-12-31T09:46:20+00:00",
     "85586466e308011e": "2026-12-31T10:11:01+00:00",
     "427d18971f03586b": "2026-12-31T10:35:54+00:00",
-    "2a41f797f065dca6": "2026-12-31T11:01:47+00:00"
+    "2a41f797f065dca6": "2026-12-31T11:01:47+00:00",
+    "773b83909171d748": "2026-12-31T11:05:50+00:00",
+    "6268fedf864e9cfd": "2026-12-31T11:05:50+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -2414,7 +2416,7 @@
     {
       "id": "82071ae5ad9dd285",
       "title_original": "Iran Army: 7 tankers caught fire after hitting naval mines in the Strait of Hormuz since 23:30 on Wednesday - State media",
-      "title_pl": "Armia Iranu: 7 tankerów zapaliło się po uderzeniu min morskich w Cieśninie Ormuz",
+      "title_pl": "Armia Iranu: 7 tankerów zapaliło się po uderzeniu w miny morskie w Cieśninie Ormuz",
       "url": "https://www.financialjuice.com/News/9912599/Iran-Army-7-tankers-caught-fire-after-hitting-naval-mines-in-the-Strait-of-Hormuz-since-2330-on-Wednesday---State-media.aspx?xy=rss",
       "published_at": "2026-12-31T07:20+01:00",
       "impact": 3
@@ -2471,7 +2473,7 @@
       "id": "dd84228601cd4179",
       "title_original": "The Fed changes its inflation diagnosis",
       "title_pl": "Fed zmienia swoją diagnozę inflacyjną",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOLWM4ZGRVV2JsMklWbXl5Z1ZKdl9tY1IwZWMwVEpjcl9hR0MxUDJSaG12TkphXzR6cVdfRHc1eUdaOG1HMFE4aExiZ05MRkxES2ZsWklXMHZpLXpqdnNIa3NjRnpfRVprUjVHMmNraDliVV9UUkRaWUdtejNBOXVkYXFFUUJCTkd6UWM5cmMwNDVtV0thNmFiVm9BbTJreFVieVA5WUdSRVVWdWU4ekJKQ3VCb0FtN3JsWEVySEhXRkJpRTFMZ0NJLVV3QmprVGpCVlZVU2RYU0xNVnlZeVNuTHM2VG95c0k5czFWUEo1bDVvZm8yQ2hhc2tCM0xFZXJUNmc?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZmVEeXUzUTgyUDBHNHdTZXc1d2VYOVJScmZrV3RhaGUyZ2xMZHdZMmJ0SHc2eVRJb0tmdk5KNl9Ma29BUmxOcmVSb09zZnJoRjBsb3pkdS1vZ1N2TUJGeVJIZ3ZTQmIxWFNHQk5ERHlQU25ZaC1IalFnOVJ3Mm83T3JfUmpjWHhzUlBFbjhZNndudGh2bjBB?oc=5",
       "published_at": "2026-12-31T09:32+01:00",
       "impact": 1
     },
@@ -2502,7 +2504,7 @@
     {
       "id": "4e55dfaafb4e0fb1",
       "title_original": "New Chip Curbs And Gemini AI Hack Keep Tech Investors On Alert As 2026 Closes",
-      "title_pl": "Nowe ograniczenia dotyczące chipów i włam do Gemini AI utrzymują inwestorów technologicznych w stanie czujności",
+      "title_pl": "Nowe ograniczenia na chipy i wyciek Gemini AI trzymają inwestorów technologicznych w napięciu pod koniec 2026 roku",
       "url": "https://stocktwits.com/news-articles/markets/equity/new-chip-curbs-and-gemini-ai-hack-keep-tech-investors-on-alert-as-2026-closes/cN3bRhLRaXv?.tsrc=rss",
       "published_at": "2026-12-31T10:17+01:00",
       "impact": 4
@@ -2526,7 +2528,7 @@
     {
       "id": "104e45f76a765223",
       "title_original": "US to Impose 15% Tariff on Refined Copper Imports Jan. 1",
-      "title_pl": "USA nałożą 15% cło na import rafinowanej miedzi od 1 stycznia",
+      "title_pl": "USA nałoży 15% cło na import rafinowanej miedzi od 1 stycznia",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNM0ZpTWY3V2FZTWFQbVh5LXZJbGloUWcwNjMzV1NQU2gzZWdYS1BwMVVHNXhJTElPelJlQVplN1laT3g4QVZjektMckRMY3Z2QlYxT3BwMkVKRlZ3Q0xjdUZiVHVoakItckZTZE9CYVY2TDdWYzB5dFBjV0dkQVRiYTB3LTRDSFIxblVoaEZ2S1pObjMzNl96bFpiUzU1alBScFJDX1pFLVo1SmtEZ3FB?oc=5",
       "published_at": "2026-12-31T09:16+01:00",
       "impact": 2
@@ -2578,6 +2580,22 @@
       "url": "https://www.investing.com/news/economy-news/china-passes-financial-law-to-boost-investor-protections-curb-illegal-activity-5108529",
       "published_at": "2026-12-31T09:53+01:00",
       "impact": 1
+    },
+    {
+      "id": "773b83909171d748",
+      "title_original": "Stocks: R.I.P. Santa Rally, killed by drama from Washington via copper tariffs, war, and the Fed",
+      "title_pl": "Giełda: Koniec rajdu Świętego Mikołaja z powodu cła na miedź, wojny i Fed",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQYWtsM3g2OTJSYklYZmdjRV9pZm1NQWJrbHNGLVExYXRiSWtJR25jdGlTdTRSY24xSUx5dzBURVNTTllSb1RQZTRnZHFRWHpZNTF1cmE5N2dHSmo3MjBEb08yY0JSNXE5ZS1vLThvQzdBY2Q1V045dmV4Q3B2eG5hcHdSekNSY3o2U2ZJeVBpZFhnVEw3a1RmSGpRNEloXzB2ZEJvNA?oc=5",
+      "published_at": "2026-12-31T11:57+01:00",
+      "impact": 2
+    },
+    {
+      "id": "6268fedf864e9cfd",
+      "title_original": "Oil futures: Crude rebounds on report US considering strikes on Iran",
+      "title_pl": "Ceny ropy odbijają po doniesieniach o rozważaniu przez USA uderzeń na Iran",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZkplOWpfT2M3N21HNmxkMEJPT0FreXJqaHNMb1I3bzQzMkZMLVFUeTdHZWEyU0pFaERkQUplM0poRklBU3VuQWZXU2ZFa2QtaFRJZVR6elBVYTJoZzRkaks3X0FKZ01oUkxvWFpTbWFyNFpJZlhGT3hRTEpTV3pIZUZmc3dsRi1SdUFYalZCSWVCM2NiTGhFV2Q4eGZ3Ym9CMThpbWNvTUNvNlZTbDI0?oc=5",
+      "published_at": "2026-12-31T07:33+01:00",
+      "impact": 3
     }
   ],
   "push_retry": {}
