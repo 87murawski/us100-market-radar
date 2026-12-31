@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-31T11:55:50+00:00",
+  "updated_at": "2026-12-31T12:00:05+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -491,7 +491,8 @@
     "5ce4edeb26129a6a": "2026-12-31T11:11:03+00:00",
     "3b9016c2f8ad8c39": "2026-12-31T11:21:02+00:00",
     "17b1a626ae5f54ac": "2026-12-31T11:25:54+00:00",
-    "b6da8077e415e27d": "2026-12-31T11:31:28+00:00"
+    "b6da8077e415e27d": "2026-12-31T11:31:28+00:00",
+    "16f9090b7566cb78": "2026-12-31T12:00:05+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -956,7 +957,8 @@
     "Turkey expects US to start lifting sanctions, restrictions as Russian-made S-400s removed": "Turcja oczekuje, że Stany Zjednoczone zaczną znosić sankcje i ograniczenia w związku z usunięciem rosyjskich S-400",
     "US stocks fall following US strikes on Cuba, pullback in big tech stocks - ABC News": "Giełdy w USA spadają po atakach USA na Kubę i wyhamowaniu akcji dużych spółek technologicznych – ABC News",
     "U.S. stock futures slip as hawkish Fed minutes, AI worries cloud 26’ final session": "Kontrakty terminowe na amerykańskie akcje spadają po jastrzębich minutach Fed, sztuczna inteligencja martwi się zachmurzeniem ostatniej sesji 26",
-    "Oil and copper jump as Trump imposes new tariffs and speculation grows over Iran - Euronext Markets: Real-time Stock Market Data | live": "Skoki ropy i miedzi w związku z wprowadzeniem przez Trumpa nowych ceł i wzrostem spekulacji na temat Iranu - Euronext Markets: Dane giełdowe w czasie rzeczywistym | na żywo"
+    "Oil and copper jump as Trump imposes new tariffs and speculation grows over Iran - Euronext Markets: Real-time Stock Market Data | live": "Skoki ropy i miedzi w związku z wprowadzeniem przez Trumpa nowych ceł i wzrostem spekulacji na temat Iranu - Euronext Markets: Dane giełdowe w czasie rzeczywistym | na żywo",
+    "US Stock Futures Fall as Copper Tariffs Drive Pre-Market Surge in Copper Stocks": "Kontrakty terminowe na amerykańskie akcje spadają, ponieważ cła na miedź powodują gwałtowny wzrost zapasów miedzi przed otwarciem rynku"
   },
   "notified_events": [
     {
@@ -2614,6 +2616,14 @@
       "title_pl": "Kontrakty w USA spadają pod wpływem Fed i obaw o AI",
       "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-streets-third-straight-decline-5108392",
       "published_at": "2026-12-31T12:07+01:00",
+      "impact": 2
+    },
+    {
+      "id": "16f9090b7566cb78",
+      "title_original": "US Stock Futures Fall as Copper Tariffs Drive Pre-Market Surge in Copper Stocks",
+      "title_pl": "Kontrakty terminowe na amerykańskie akcje spadają, ponieważ cła na miedź powodują gwałtowny wzrost zapasów miedzi przed sesją",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNLUhwTUpfSFF0eEJLRkVkRXV2SjBXdkM2bHM0Tjg1QTVWMHFOelRWSk1qbXhnb1ExQVNNdDl4cThvaXBrSmZ5UnFKaG93cnpDREw3M1FiMVVDekhCZUtLY0tXLUdzbUVGdm9zT2J3c0dKNWtibXY2RHNwOFJXZktKN2RKZVhfZmxpRjBfUGlTT1F6Vlg4X0VMbHA4aC1ZeEtheFZEM2QzUUVrNWl3Y01CV2ZvLWE4Z3ZndEJ6MDBQR2JfNHk5ZFpaaV95YlVuLU9rbHAzNG9XeHE?oc=5",
+      "published_at": "2026-12-31T12:56+01:00",
       "impact": 2
     }
   ],
