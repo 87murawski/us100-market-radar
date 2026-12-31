@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-31T14:41:06+00:00",
+  "updated_at": "2026-12-31T14:45:27+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -1000,16 +1000,6 @@
     "Oil prices surge on Iran worries, stocks struggle at year-end": "Ceny ropy rosną w odpowiedzi na obawy Iranu, a zapasy borykają się z trudnościami pod koniec roku"
   },
   "notified_events": [
-    {
-      "id": "8b2b8ae41b254fd3",
-      "title": "Update: Shares of US Chipmakers Fall, Rare Earth Stocks Rise Premarket as Trump to Allow Export Controls Modernization Act to Become Law",
-      "at": "2026-12-28T14:41:08+00:00"
-    },
-    {
-      "id": "66655431a7240fdc",
-      "title": "Russian Foreign Ministry: US strike was irresponsible and aimed at undermining stability and security in Latin America",
-      "at": "2026-12-28T14:41:08+00:00"
-    },
     {
       "id": "56c616a0327d32bf",
       "title": "Micron, SK Hynix slide as US removes major Chinese chipmaker from military companies list",
@@ -2758,6 +2748,14 @@
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOY0dwNW90Z0xmRlBqVHNLUmkwZVJUSS1qdVB2SHpJUHhUN2ZTNzdpVDkweFp5dUlqM3dSV1h5RmdabHlrUWNfR3lLY3piM0xyOE9kY3JNam00WGpya0o5b2g5R2hWS0lDc2ZvUWVGRzJTLWdIN2FwNUtZLXY0Y1cybXlIdmczOUwwemRpTHZDV3hwZWFFbk9pZ2piLWhrcERZeVdiZF9nUUJBb1ZWUjhlSWFBS3l1QU1IQl9OX3BaMEg4ZWNyMjhuZkw2eEpaZw?oc=5",
       "published_at": "2026-12-31T05:55+01:00",
       "impact": 3
+    },
+    {
+      "id": "sudden_spadkowy_20261231_15_1",
+      "title_original": "Sudden move ^NDX -0.41% in 10m",
+      "title_pl": "NAGŁY RUCH: US100 (^NDX) spadł o 0,41% w 10 min",
+      "url": "",
+      "published_at": "2026-12-31T15:41+01:00",
+      "impact": 4
     }
   ],
   "push_retry": {}
