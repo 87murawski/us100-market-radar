@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-31T21:35:45+00:00",
+  "updated_at": "2026-12-31T21:40:59+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -544,7 +544,8 @@
     "09482c86fd02d7bf": "2026-12-31T21:25:52+00:00",
     "40bae2edf12bf9a2": "2026-12-31T21:31:18+00:00",
     "8721c780db9e6304": "2026-12-31T21:35:45+00:00",
-    "11a3d27e62dcd92d": "2026-12-31T21:35:45+00:00"
+    "11a3d27e62dcd92d": "2026-12-31T21:35:45+00:00",
+    "4109bf5cecef1618": "2026-12-31T21:40:59+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -1069,7 +1070,9 @@
     "White House posts revised proclamation removing reference to 35% tariffs on Canadian passenger vehicles and core auto parts": "Biały Dom publikuje zmienioną proklamację, w której usuwa odniesienia do 35% ceł na kanadyjskie samochody osobowe i podstawowe części samochodowe",
     "Trump does not specify effective date for higher Canada tariffs": "Trump nie określa daty wejścia w życie wyższych ceł w Kanadzie",
     "Morgan Stanley sees three Fed rate hikes by April as inflation fears grow": "Morgan Stanley przewiduje trzy podwyżki stóp procentowych Fed do kwietnia w miarę wzrostu obaw inflacyjnych",
-    "Factbox-Airlines suspend flights to Cuba following US military strikes": "Factbox-Airlines zawieszają loty na Kubę w związku z atakami wojskowymi USA"
+    "Factbox-Airlines suspend flights to Cuba following US military strikes": "Factbox-Airlines zawieszają loty na Kubę w związku z atakami wojskowymi USA",
+    "White House: For Canadian passenger vehicles and core automobile parts that qualify for preferential treatment under USMCA, tariff will only apply to value of non-US content": "Biały Dom: W przypadku kanadyjskich pojazdów osobowych i podstawowych części samochodowych, które kwalifikują się do preferencyjnego traktowania w ramach USMCA, taryfa będzie miała zastosowanie wyłącznie do wartości treści spoza USA",
+    "White House: Tariffs on Canadian passenger vehicles will increase from 25% to 35% ad valorem": "Biały Dom: Cła na kanadyjskie pojazdy osobowe wzrosną z 25% do 35% ad valorem"
   },
   "notified_events": [
     {
@@ -2877,6 +2880,14 @@
       "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
       "published_at": "2026-12-31T20:21+01:00",
       "impact": 2
+    },
+    {
+      "id": "4109bf5cecef1618",
+      "title_original": "White House: For Canadian passenger vehicles and core automobile parts that qualify for preferential treatment under USMCA, tariff will only apply to value of non-US content",
+      "title_pl": "Biały Dom: W przypadku kanadyjskich pojazdów osobowych i podstawowych części samochodowych, które kwalifikują się do preferencyjnego traktowania w ramach USMCA, taryfa będzie miała zastosowanie wyłącznie do wartości treści spoza USA",
+      "url": "https://www.financialjuice.com/News/9913320/White-House-For-Canadian-passenger-vehicles-and-core-automobile-parts-that-qualify-for-preferential-treatment-under-USMCA-tariff-will-only-apply-to-value-of-non-US-content.aspx?xy=rss",
+      "published_at": "2026-12-31T22:38+01:00",
+      "impact": 3
     }
   ],
   "push_retry": {}
