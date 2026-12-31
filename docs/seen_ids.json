@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-31T07:49:11+00:00",
+  "updated_at": "2026-12-31T08:01:37+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -465,7 +465,9 @@
     "3052b80cffc54201": "2026-12-31T07:16:04+00:00",
     "f9da540d5399863a": "2026-12-31T07:25:55+00:00",
     "a65fd6475b338eb5": "2026-12-31T07:31:26+00:00",
-    "82071ae5ad9dd285": "2026-12-31T07:43:24+00:00"
+    "82071ae5ad9dd285": "2026-12-31T07:43:24+00:00",
+    "6f76d6388ba8580c": "2026-12-31T08:01:37+00:00",
+    "bc834c1728ac77b9": "2026-12-31T08:01:37+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -2401,6 +2403,22 @@
       "url": "https://www.financialjuice.com/News/9912599/Iran-Army-7-tankers-caught-fire-after-hitting-naval-mines-in-the-Strait-of-Hormuz-since-2330-on-Wednesday---State-media.aspx?xy=rss",
       "published_at": "2026-12-31T07:20+01:00",
       "impact": 3
+    },
+    {
+      "id": "6f76d6388ba8580c",
+      "title_original": "Iran's Foreign Minister: Iran is ready for war more than anytime before",
+      "title_pl": "Minister spraw zagranicznych Iranu: Iran jest bardziej niż kiedykolwiek wcześniej gotowy do wojny",
+      "url": "https://www.financialjuice.com/News/9912668/Irans-Foreign-Minister-Iran-is-ready-for-war-more-than-anytime-before.aspx?xy=rss",
+      "published_at": "2026-12-31T08:52+01:00",
+      "impact": 3
+    },
+    {
+      "id": "bc834c1728ac77b9",
+      "title_original": "‘Good news’ coming: China teases chip gains at Z.ai amid tightening US curbs",
+      "title_pl": "‘Good news’ coming: China teases chip gains at Z.ai amid tightening US curbs",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWF9ScFZlUURoS2ZRa18xOGVlY2V4ZjZ5ZWIzRWZIdjZfeHJZaE9QS28tZzNWc1RLRG14VW5YQjl4M1I5YWpmNEVZTUI4YkpqREZkRlVMYTZTNEduOXNtMUlZT2ZFSWRfbmpyempKZTRmcDM3cFJXSVVabTZZa0NUd2RlSXBsUVJtY2RQWUNkbGpRWGRWOHZuenowMkpDTHp0UExtVy1QQmh1bGlGWWpJQlowckhTdmxSQTF0ctIBvAFBVV95cUxQLVNhd2VweEVmcW5pSzE2REFsTUpkQ2xPS1VFTG1QcnpQMU1vU0hKQWJlMUFtaV9XMDU0Vzl2UC1iejAxYkdkdFpLXy1RNmh3U04yZVY5V200V1RMMjZ3bm1QUmZyMENrZnJSRjBUaEgwYU53cF9IMFFWNVN2T0RxU0RISTI1TC10QS16RC1OYmgtaWRqYXJYY2NIbkpSUEc4YmhEOVl0MmV1eURuUXhlOVVOOTRPY3o2MzNfOA?oc=5",
+      "published_at": "2026-12-31T08:00+01:00",
+      "impact": 1
     }
   ],
   "push_retry": {}

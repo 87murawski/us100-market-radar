@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-31T08:55:26+01:00",
-  "updated_label": "Historia zaktualizowana: 31.12.2026 08:55 (czas PL)",
+  "updated_at": "2026-12-31T09:01:37+01:00",
+  "updated_label": "Historia zaktualizowana: 31.12.2026 09:01 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-31T07:00:47+00:00",
-  "last_headline_attempt_at": "2026-12-31T07:00:47+00:00",
+  "last_headline_ai_at": "2026-12-31T08:01:37+00:00",
+  "last_headline_attempt_at": "2026-12-31T08:01:37+00:00",
   "last_history_translation_at": "2026-12-30T18:05:55+00:00",
   "items": [
     {
@@ -25,6 +25,26 @@
       "datetime_pl": "31.12.2026 08:52",
       "source": "FinancialJuice",
       "url": "https://www.financialjuice.com/News/9912668/Irans-Foreign-Minister-Iran-is-ready-for-war-more-than-anytime-before.aspx?xy=rss",
+      "ai": "fallback"
+    },
+    {
+      "id": "bc834c1728ac77b9",
+      "title_pl": "‘Good news’ coming: China teases chip gains at Z.ai amid tightening US curbs",
+      "title_original": "‘Good news’ coming: China teases chip gains at Z.ai amid tightening US curbs",
+      "summary_pl": "Wiadomość rynkowa (Google News Big Tech / South China Morning Post) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "category": "RYNEK",
+      "impact": 1,
+      "direction": "NEUTRALNY",
+      "wplyw": 1,
+      "wplyw_pl": "minimalny",
+      "wplyw_powod": "megaspółka / AI (spóźniona, agregator)",
+      "wplyw_spozniona": true,
+      "pierwsza_publikacja": "2026-12-31T08:01+00:00",
+      "sentiment_pl": "NEUTRALNA",
+      "published_at": "2026-12-31T08:00+01:00",
+      "datetime_pl": "31.12.2026 08:00",
+      "source": "Google News Big Tech / South China Morning Post",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWF9ScFZlUURoS2ZRa18xOGVlY2V4ZjZ5ZWIzRWZIdjZfeHJZaE9QS28tZzNWc1RLRG14VW5YQjl4M1I5YWpmNEVZTUI4YkpqREZkRlVMYTZTNEduOXNtMUlZT2ZFSWRfbmpyempKZTRmcDM3cFJXSVVabTZZa0NUd2RlSXBsUVJtY2RQWUNkbGpRWGRWOHZuenowMkpDTHp0UExtVy1QQmh1bGlGWWpJQlowckhTdmxSQTF0ctIBvAFBVV95cUxQLVNhd2VweEVmcW5pSzE2REFsTUpkQ2xPS1VFTG1QcnpQMU1vU0hKQWJlMUFtaV9XMDU0Vzl2UC1iejAxYkdkdFpLXy1RNmh3U04yZVY5V200V1RMMjZ3bm1QUmZyMENrZnJSRjBUaEgwYU53cF9IMFFWNVN2T0RxU0RISTI1TC10QS16RC1OYmgtaWRqYXJYY2NIbkpSUEc4YmhEOVl0MmV1eURuUXhlOVVOOTRPY3o2MzNfOA?oc=5",
       "ai": "fallback"
     },
     {
@@ -3999,9 +4019,9 @@
     {
       "date": "2026-12-31",
       "date_pl": "czwartek, 31.12.2026",
-      "headline_pl": "Amerykańskie linie lotnicze apelują do Trumpa; Gotówka, łapówki i objęte ograniczeniami chipy Nvidia",
-      "headline_source": "fallback",
-      "items_sig": "9e3e01208cfe",
+      "headline_pl": "Napięcia geopolityczne na Bliskim Wschodzie i obawy o restrykcje handlowe wpływają na rynki technologiczne",
+      "headline_source": "gemini",
+      "items_sig": "1260ed017bc2",
       "items": [
         {
           "id": "6f76d6388ba8580c",
@@ -4021,6 +4041,26 @@
           "datetime_pl": "31.12.2026 08:52",
           "source": "FinancialJuice",
           "url": "https://www.financialjuice.com/News/9912668/Irans-Foreign-Minister-Iran-is-ready-for-war-more-than-anytime-before.aspx?xy=rss",
+          "ai": "fallback"
+        },
+        {
+          "id": "bc834c1728ac77b9",
+          "title_pl": "‘Good news’ coming: China teases chip gains at Z.ai amid tightening US curbs",
+          "title_original": "‘Good news’ coming: China teases chip gains at Z.ai amid tightening US curbs",
+          "summary_pl": "Wiadomość rynkowa (Google News Big Tech / South China Morning Post) dotycząca spółek lub nastrojów na giełdzie USA.",
+          "category": "RYNEK",
+          "impact": 1,
+          "direction": "NEUTRALNY",
+          "wplyw": 1,
+          "wplyw_pl": "minimalny",
+          "wplyw_powod": "megaspółka / AI (spóźniona, agregator)",
+          "wplyw_spozniona": true,
+          "pierwsza_publikacja": "2026-12-31T08:01+00:00",
+          "sentiment_pl": "NEUTRALNA",
+          "published_at": "2026-12-31T08:00+01:00",
+          "datetime_pl": "31.12.2026 08:00",
+          "source": "Google News Big Tech / South China Morning Post",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWF9ScFZlUURoS2ZRa18xOGVlY2V4ZjZ5ZWIzRWZIdjZfeHJZaE9QS28tZzNWc1RLRG14VW5YQjl4M1I5YWpmNEVZTUI4YkpqREZkRlVMYTZTNEduOXNtMUlZT2ZFSWRfbmpyempKZTRmcDM3cFJXSVVabTZZa0NUd2RlSXBsUVJtY2RQWUNkbGpRWGRWOHZuenowMkpDTHp0UExtVy1QQmh1bGlGWWpJQlowckhTdmxSQTF0ctIBvAFBVV95cUxQLVNhd2VweEVmcW5pSzE2REFsTUpkQ2xPS1VFTG1QcnpQMU1vU0hKQWJlMUFtaV9XMDU0Vzl2UC1iejAxYkdkdFpLXy1RNmh3U04yZVY5V200V1RMMjZ3bm1QUmZyMENrZnJSRjBUaEgwYU53cF9IMFFWNVN2T0RxU0RISTI1TC10QS16RC1OYmgtaWRqYXJYY2NIbkpSUEc4YmhEOVl0MmV1eURuUXhlOVVOOTRPY3o2MzNfOA?oc=5",
           "ai": "fallback"
         },
         {
@@ -4230,8 +4270,8 @@
     {
       "date": "2026-12-30",
       "date_pl": "środa, 30.12.2026",
-      "headline_pl": "Wall Street szuka wskazówek co do kolejnej podwyżki stóp; PKB Finlandii w listopadzie wzrasta o 0,4% rok do roku: Statistics Finland",
-      "headline_source": "fallback",
+      "headline_pl": "Protokoły Fed sygnalizują możliwe podwyżki stóp procentowych, a Wall Street reaguje na doniesienia z sektora AI",
+      "headline_source": "gemini",
       "items_sig": "fbd69bcb8aef",
       "items": [
         {
