@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-31T23:05:50+00:00",
+  "updated_at": "2026-12-31T23:11:21+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -1090,11 +1090,6 @@
     "Wall Street closes 2026 with weakest gains in four years as S&P 500 logs rare losing streak": "Wall Street zamyka rok 2026 najsłabszymi wzrostami od czterech lat, podczas gdy S&P 500 odnotowuje rzadką passę spadków"
   },
   "notified_events": [
-    {
-      "id": "3df07cea4bc9cdcd",
-      "title": "Cuba's Diaz-Canel: Cuba willing to establish constructive dialogue with US",
-      "at": "2026-12-28T23:06:03+00:00"
-    },
     {
       "id": "712bfffb8d089d38",
       "title": "US markets today: USA Rare Earth, MP Materials and other rare earth stocks jump after escalation in US-China trade war",
