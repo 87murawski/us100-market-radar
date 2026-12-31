@@ -1,11 +1,11 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-31T23:35:48+01:00",
-  "updated_label": "Kalendarz zaktualizowany: 31.12.2026 23:35 (czas PL)",
+  "updated_at": "2026-12-31T23:41:13+01:00",
+  "updated_label": "Kalendarz zaktualizowany: 31.12.2026 23:41 (czas PL)",
   "timezone": "Europe/Warsaw",
   "note": "Godziny w czasie polskim. Przypomnienie ok. 15 minut przed wydarzeniami o wysokiej ważności.",
   "sources": [
-    "ForexFactory thisweek: 38",
+    "ForexFactory thisweek: niedostępny (HTTP 429)",
     "ForexFactory nextweek: jeszcze nieopublikowany (oficjalne harmonogramy)",
     "BEA: ok",
     "Census: ok",
@@ -36,9 +36,9 @@
       "date_pl": "środa, 30.12.2026",
       "importance": "średnia",
       "reminder": false,
-      "forecast": "0.5M",
-      "previous": "0.8M",
-      "source": "Forex Factory"
+      "forecast": "",
+      "previous": "",
+      "source": "EIA (publikacja co środę)"
     },
     {
       "id": "e2072f8c7582",
@@ -52,7 +52,7 @@
       "reminder": true,
       "forecast": "",
       "previous": "",
-      "source": "Forex Factory"
+      "source": "Rezerwa Federalna"
     },
     {
       "id": "ccaf9187ee04",
@@ -64,9 +64,9 @@
       "date_pl": "czwartek, 31.12.2026",
       "importance": "średnia",
       "reminder": false,
-      "forecast": "188K",
-      "previous": "181K",
-      "source": "Forex Factory"
+      "forecast": "",
+      "previous": "",
+      "source": "Departament Pracy USA (publikacja co czwartek)"
     },
     {
       "id": "73021ebd59b2",
@@ -83,8 +83,8 @@
       "source": "Forex Factory"
     },
     {
-      "id": "1ea47c1d9e41",
-      "title_pl": "Święto w USA: dzień wolny od handlu",
+      "id": "2107a393a6fe",
+      "title_pl": "Święto w USA: Nowy Rok",
       "time_utc": "2027-01-01T13:00+00:00",
       "time_pl": "2027-01-01T14:00+01:00",
       "date": "2027-01-01",
@@ -94,7 +94,7 @@
       "reminder": false,
       "forecast": "",
       "previous": "",
-      "source": "Forex Factory"
+      "source": "NYSE/Nasdaq (kalendarz świąt)"
     },
     {
       "id": "9aecfce3b66f",
@@ -530,5 +530,6 @@
       "previous": "",
       "source": "BLS (harmonogram 2027)"
     }
-  ]
+  ],
+  "retained_from_previous": 2
 }
