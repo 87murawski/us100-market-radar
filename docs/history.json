@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-31T18:35:53+01:00",
-  "updated_label": "Historia zaktualizowana: 31.12.2026 18:35 (czas PL)",
+  "updated_at": "2026-12-31T18:51:02+01:00",
+  "updated_label": "Historia zaktualizowana: 31.12.2026 18:51 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2026-12-31T17:01:32+00:00",
   "last_headline_attempt_at": "2026-12-31T17:01:32+00:00",
@@ -25,6 +25,26 @@
       "datetime_pl": "31.12.2026 18:32",
       "source": "Google News Fed / Eurasia Business News",
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNbG1YMk5zRTZBTkFXeUljNVUwdlBIWGxNeU85dWdhS1hDQmh0UDZHOUYzRElSV0JMMDRueXNtYUtabUczeVJybW1FOHkzMmFiTkgzWkR3Wmg5Zkp1NW9BUmM1SEd5ZGVJQVJvTkRyMlpYaE9aQl95alBFYWlYV3lrQVNxbFZvNU90cnlZY1U1RlYtRDNXd0ZWUjlqMjlFMHBOOFpFN2FFUGdhRVJacWY2dzBwT3Zoak9zUEd5M1R0b0NlN1J0YWtyNHhFbVhQa1VSSHc?oc=5",
+      "ai": "gemini"
+    },
+    {
+      "id": "c11aa84bb22bcae6",
+      "title_pl": "Fed wskazuje ograniczenie wydatków na AI jako ryzyko gospodarcze",
+      "title_original": "The Fed Now Lists an AI Spending Pullback as a Risk to the Economy, and Nvidia Stock Is Down 27%",
+      "summary_pl": "Oficjalna ostrożność Fed wobec boomu na sztuczną inteligencję zwiększa presję sprzedażową na akcjach Nvidii.",
+      "category": "MAKRO",
+      "impact": 2,
+      "direction": "NEUTRALNY",
+      "wplyw": 2,
+      "wplyw_pl": "niski",
+      "wplyw_powod": "megaspółka / AI (spóźniona)",
+      "wplyw_spozniona": true,
+      "pierwsza_publikacja": "2026-12-31T17:51+00:00",
+      "sentiment_pl": "NEUTRALNA",
+      "published_at": "2026-12-31T18:32+01:00",
+      "datetime_pl": "31.12.2026 18:32",
+      "source": "Yahoo Finance NVDA",
+      "url": "https://247wallst.com/investing/2026/12/31/the-fed-now-lists-an-ai-spending-pullback-as-a-risk-to-the-economy-and-nvidia-stock-is-down-27/?.tsrc=rss",
       "ai": "gemini"
     },
     {
@@ -4661,7 +4681,7 @@
       "date_pl": "czwartek, 31.12.2026",
       "headline_pl": "Rentowność 10-letnich obligacji USA rośnie powyżej 5; Nowe ograniczenia eksportu chipów i incydent z Gemini AI",
       "headline_source": "fallback",
-      "items_sig": "64206f54ddc2",
+      "items_sig": "8da07cc2244a",
       "items": [
         {
           "id": "95c05fc2d66202a2",
@@ -4681,6 +4701,26 @@
           "datetime_pl": "31.12.2026 18:32",
           "source": "Google News Fed / Eurasia Business News",
           "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNbG1YMk5zRTZBTkFXeUljNVUwdlBIWGxNeU85dWdhS1hDQmh0UDZHOUYzRElSV0JMMDRueXNtYUtabUczeVJybW1FOHkzMmFiTkgzWkR3Wmg5Zkp1NW9BUmM1SEd5ZGVJQVJvTkRyMlpYaE9aQl95alBFYWlYV3lrQVNxbFZvNU90cnlZY1U1RlYtRDNXd0ZWUjlqMjlFMHBOOFpFN2FFUGdhRVJacWY2dzBwT3Zoak9zUEd5M1R0b0NlN1J0YWtyNHhFbVhQa1VSSHc?oc=5",
+          "ai": "gemini"
+        },
+        {
+          "id": "c11aa84bb22bcae6",
+          "title_pl": "Fed wskazuje ograniczenie wydatków na AI jako ryzyko gospodarcze",
+          "title_original": "The Fed Now Lists an AI Spending Pullback as a Risk to the Economy, and Nvidia Stock Is Down 27%",
+          "summary_pl": "Oficjalna ostrożność Fed wobec boomu na sztuczną inteligencję zwiększa presję sprzedażową na akcjach Nvidii.",
+          "category": "MAKRO",
+          "impact": 2,
+          "direction": "NEUTRALNY",
+          "wplyw": 2,
+          "wplyw_pl": "niski",
+          "wplyw_powod": "megaspółka / AI (spóźniona)",
+          "wplyw_spozniona": true,
+          "pierwsza_publikacja": "2026-12-31T17:51+00:00",
+          "sentiment_pl": "NEUTRALNA",
+          "published_at": "2026-12-31T18:32+01:00",
+          "datetime_pl": "31.12.2026 18:32",
+          "source": "Yahoo Finance NVDA",
+          "url": "https://247wallst.com/investing/2026/12/31/the-fed-now-lists-an-ai-spending-pullback-as-a-risk-to-the-economy-and-nvidia-stock-is-down-27/?.tsrc=rss",
           "ai": "gemini"
         },
         {

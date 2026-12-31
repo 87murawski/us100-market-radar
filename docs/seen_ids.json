@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-31T17:46:18+00:00",
+  "updated_at": "2026-12-31T17:51:02+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -522,7 +522,9 @@
     "6f278ff04bcf9829": "2026-12-31T16:35:54+00:00",
     "7a7ddb5fc4142fc0": "2026-12-31T16:46:21+00:00",
     "f42854fc10a79fc5": "2026-12-31T16:46:21+00:00",
-    "95c05fc2d66202a2": "2026-12-31T17:35:53+00:00"
+    "95c05fc2d66202a2": "2026-12-31T17:35:53+00:00",
+    "c11aa84bb22bcae6": "2026-12-31T17:51:02+00:00",
+    "d92cdc50ceaa1945": "2026-12-31T17:51:02+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -1014,7 +1016,8 @@
     "Montaka Exited Taiwan Semiconductor Manufacturing Company Limited (TSM) Following Strong Gain": "Montaka odszedł z firmy Taiwan Semiconductor Manufacturing Company Limited (TSM) w następstwie znacznych zysków",
     "Canada Faces Export Challenges as Trade War Reshapes Markets": "Kanada stoi przed wyzwaniami eksportowymi w miarę jak wojna handlowa zmienia rynki",
     "Copper prices surge as Trump puts 15% tariff on refined product": "Ceny miedzi rosną po tym, jak Trump nałożył 15% cła na produkty rafinowane",
-    "Ivanhoe Electric Stock Surges As Trump’s Copper Tariffs Spark Sector-Wide Rally": "Giełda akcji Ivanhoe Electric po wprowadzeniu przez Trumpa taryf na miedź wywołuje wzrost w całym sektorze"
+    "Ivanhoe Electric Stock Surges As Trump’s Copper Tariffs Spark Sector-Wide Rally": "Giełda akcji Ivanhoe Electric po wprowadzeniu przez Trumpa taryf na miedź wywołuje wzrost w całym sektorze",
+    "Oil and copper jump as Trump imposes tariffs, US stocks pull back": "Ceny ropy naftowej i miedzi rosną w związku z nałożeniem ceł przez Trumpa, a amerykańskie akcje tracą na wartości"
   },
   "notified_events": [
     {
@@ -2581,7 +2584,7 @@
     {
       "id": "325b3e731ba6f6b0",
       "title_original": "Copper prices surge as Trump puts 15% tariff on refined product",
-      "title_pl": "Ceny miedzi rosną po nałożeniu przez Trumpa 15% cła na produkty rafinowane",
+      "title_pl": "Prezydent USA Donald Trump nakłada 15% cło na miedź",
       "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
       "published_at": "2026-12-31T13:52+01:00",
       "impact": 2
@@ -2773,6 +2776,22 @@
       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNbG1YMk5zRTZBTkFXeUljNVUwdlBIWGxNeU85dWdhS1hDQmh0UDZHOUYzRElSV0JMMDRueXNtYUtabUczeVJybW1FOHkzMmFiTkgzWkR3Wmg5Zkp1NW9BUmM1SEd5ZGVJQVJvTkRyMlpYaE9aQl95alBFYWlYV3lrQVNxbFZvNU90cnlZY1U1RlYtRDNXd0ZWUjlqMjlFMHBOOFpFN2FFUGdhRVJacWY2dzBwT3Zoak9zUEd5M1R0b0NlN1J0YWtyNHhFbVhQa1VSSHc?oc=5",
       "published_at": "2026-12-31T18:32+01:00",
       "impact": 1
+    },
+    {
+      "id": "c11aa84bb22bcae6",
+      "title_original": "The Fed Now Lists an AI Spending Pullback as a Risk to the Economy, and Nvidia Stock Is Down 27%",
+      "title_pl": "Fed wskazuje ograniczenie wydatków na AI jako ryzyko gospodarcze",
+      "url": "https://247wallst.com/investing/2026/12/31/the-fed-now-lists-an-ai-spending-pullback-as-a-risk-to-the-economy-and-nvidia-stock-is-down-27/?.tsrc=rss",
+      "published_at": "2026-12-31T18:32+01:00",
+      "impact": 2
+    },
+    {
+      "id": "d92cdc50ceaa1945",
+      "title_original": "Oil futures: Crude surges over 5% as US considers strikes on Iran",
+      "title_pl": "Ceny ropy rosną w reakcji na rozważane uderzenia USA na Iran",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeEdMVmZyS1k0Ump2Y0R2X1lMNVNJOEszQ1Z5WDY0RHRpblNRdHlDTzN1eXZHWXVoQUgxdGd3NUNJZ25pSUw3d3Zjb1E2c3RlS0I3N2xHbzZpWGJTbHpxSUotNnlxc0JTNXRuNjNtVUZ3VHNvUmhuNUVyUlpETXlIOUpoMGsxMG94OXBhWjYySGxodFRaRmdGZGFreEpYZFh2NW94QXpNaTBJUQ?oc=5",
+      "published_at": "2026-12-31T15:43+01:00",
+      "impact": 3
     }
   ],
   "push_retry": {}

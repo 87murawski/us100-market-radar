@@ -1,21 +1,21 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-31T18:46:18+01:00",
-  "updated_time_pl": "18:46",
-  "updated_label": "Aktualizacja: 18:46 (czas PL)",
+  "updated_at": "2026-12-31T18:51:02+01:00",
+  "updated_time_pl": "18:51",
+  "updated_label": "Aktualizacja: 18:51 (czas PL)",
   "market": {
     "symbol": "^NDX",
     "label": "US100 (^NDX · na żywo · nie XTB)",
-    "price": 27053.0,
-    "price_pl": "27 053,0",
+    "price": 27041.6,
+    "price_pl": "27 041,6",
     "prev_close": 27555.18,
-    "change_pct": -1.822,
-    "change_pl": "-1,82% · vs zamknięcie ^NDX",
+    "change_pct": -1.864,
+    "change_pl": "-1,86% · vs zamknięcie ^NDX",
     "market_open": true,
     "data_stale": false,
     "status": "NA ŻYWO",
-    "last_trade_pl": "31.12.2026 18:46",
-    "last_trade_ts": 1798739178,
+    "last_trade_pl": "31.12.2026 18:51",
+    "last_trade_ts": 1798739462,
     "day_high": 27536.717,
     "day_low": 27027.938,
     "data_ok": true,
@@ -27,7 +27,7 @@
     "day_range_source": "^NDX",
     "day_range_provider": "Yahoo Finance",
     "futures_feed": {
-      "problem": "cena NQ=F z Yahoo ma 41 min",
+      "problem": "cena NQ=F z Yahoo ma 46 min",
       "attempts": [],
       "resolved_by": "^NDX na żywo"
     },
@@ -76,29 +76,29 @@
   },
   "trend": {
     "status": "SPADKOWY",
-    "basis": "Trend na żywo: ^NDX 18:46",
-    "detail": "EMA20 < EMA50 · RSI 28",
-    "ema5": 27074.23,
-    "ema20": 27233.48,
-    "ema50": 27436.34,
-    "rsi14": 27.5,
-    "atr14": 61.73,
-    "ema_gap_atr": -3.286,
-    "ema20_slope_1h": -84.38,
-    "close_15m": 27053.0,
+    "basis": "Trend na żywo: ^NDX 18:51",
+    "detail": "EMA20 < EMA50 · RSI 26",
+    "ema5": 27069.39,
+    "ema20": 27231.99,
+    "ema50": 27435.72,
+    "rsi14": 26.1,
+    "atr14": 62.12,
+    "ema_gap_atr": -3.279,
+    "ema20_slope_1h": -85.86,
+    "close_15m": 27041.6,
     "strength": 0,
     "confirmed": true,
     "edge_strong": true,
     "interval": "15m",
     "source": "^NDX",
-    "source_time_pl": "18:46",
-    "source_change_pct": -1.822,
+    "source_time_pl": "18:51",
+    "source_change_pct": -1.864,
     "move_now": {
       "status": "SPADKOWY",
       "label": "teraz",
       "basis": "1m · ostatnie 25 min · QQQ",
-      "bar_ts": 1798739178,
-      "range_high": 659.83,
+      "bar_ts": 1798739462,
+      "range_high": 659.73,
       "range_low": 656.97,
       "source": "QQQ"
     }
@@ -123,6 +123,27 @@
       "wplyw": 1,
       "wplyw_pl": "minimalny",
       "wplyw_powod": "opis rynku (agregator)",
+      "server_verified": true
+    },
+    {
+      "id": "c11aa84bb22bcae6",
+      "source": "Yahoo Finance NVDA",
+      "url": "https://247wallst.com/investing/2026/12/31/the-fed-now-lists-an-ai-spending-pullback-as-a-risk-to-the-economy-and-nvidia-stock-is-down-27/?.tsrc=rss",
+      "title_original": "The Fed Now Lists an AI Spending Pullback as a Risk to the Economy, and Nvidia Stock Is Down 27%",
+      "published_at": "2026-12-31T18:32+01:00",
+      "time_pl": "18:32",
+      "title_pl": "Fed wskazuje ograniczenie wydatków na AI jako ryzyko gospodarcze",
+      "summary_pl": "Oficjalna ostrożność Fed wobec boomu na sztuczną inteligencję zwiększa presję sprzedażową na akcjach Nvidii.",
+      "category": "MAKRO",
+      "impact": 2,
+      "direction": "NEUTRALNY",
+      "ai": "gemini",
+      "pierwsza_publikacja": "2026-12-31T17:51+00:00",
+      "wplyw_spozniona": true,
+      "wplyw": 2,
+      "wplyw_pl": "niski",
+      "wplyw_powod": "megaspółka / AI (spóźniona)",
+      "sentiment_pl": "NEUTRALNA",
       "server_verified": true
     },
     {
@@ -213,6 +234,27 @@
       "server_verified": true
     },
     {
+      "id": "d92cdc50ceaa1945",
+      "source": "Google News Geopolitics / Quantum Commodity Intelligence",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeEdMVmZyS1k0Ump2Y0R2X1lMNVNJOEszQ1Z5WDY0RHRpblNRdHlDTzN1eXZHWXVoQUgxdGd3NUNJZ25pSUw3d3Zjb1E2c3RlS0I3N2xHbzZpWGJTbHpxSUotNnlxc0JTNXRuNjNtVUZ3VHNvUmhuNUVyUlpETXlIOUpoMGsxMG94OXBhWjYySGxodFRaRmdGZGFreEpYZFh2NW94QXpNaTBJUQ?oc=5",
+      "title_original": "Oil futures: Crude surges over 5% as US considers strikes on Iran",
+      "published_at": "2026-12-31T15:43+01:00",
+      "time_pl": "15:43",
+      "title_pl": "Ceny ropy rosną w reakcji na rozważane uderzenia USA na Iran",
+      "summary_pl": "Eskalacja konfliktu na Bliskim Wschodzie i drożejąca ropa zwiększają ryzyko inflacyjne, uderzając w wyceny spółek w US100.",
+      "category": "RYNEK",
+      "impact": 3,
+      "direction": "SPADKOWY",
+      "ai": "gemini",
+      "pierwsza_publikacja": "2026-12-31T17:51+00:00",
+      "wplyw_spozniona": true,
+      "wplyw": 3,
+      "wplyw_pl": "średni",
+      "wplyw_powod": "poważny atak wojskowy (spóźniona, agregator)",
+      "sentiment_pl": "NIEKORZYSTNA",
+      "server_verified": true
+    },
+    {
       "id": "09d448b7484b54f9",
       "source": "Google News Nasdaq / Schaeffer's Investment Research",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOT010a25CT0pRbGJoU015VllXZDNOV1BwY0xoZ0szN0did25DZWhUOExZYzVROWpjZ1Y4SVYzVUpkQ3hkbEpBSjlZeDdDU2FuMjRhWVc4NE43aFlacW9MYlNKWWMzT1oxdm1PdGttcnpoT2NIdm9kV3pqbDVuWktuaEFvdkRkd3VoTmR1TnFYOUVkbGdtNjF4TnpuaVFvQk4xRlVaR3FMT0RuQVRQLTBiWl9mQQ?oc=5",
@@ -241,8 +283,8 @@
       "title_original": "Copper prices surge as Trump puts 15% tariff on refined product",
       "published_at": "2026-12-31T14:11+01:00",
       "time_pl": "14:11",
-      "title_pl": "Ceny miedzi rosną po nałożeniu przez Trumpa 15% cła na produkty rafinowane",
-      "summary_pl": "Wyższe cła na miedź napędzają presję kosztową w sektorze technologicznym i szerszej giełdzie.",
+      "title_pl": "Prezydent USA Donald Trump nakłada 15% cło na miedź",
+      "summary_pl": "Nowe cła importowe napędzają inflację i presję kosztową, co negatywnie przekłada się na nastroje wokół indeksu US100.",
       "category": "MAKRO",
       "impact": 2,
       "direction": "SPADKOWY",
@@ -275,27 +317,6 @@
       "wplyw": 1,
       "wplyw_pl": "minimalny",
       "wplyw_powod": "cła (spóźniona, agregator)",
-      "server_verified": true
-    },
-    {
-      "id": "59386dcc50b13e47",
-      "source": "Google News Geopolitics / Belaaz",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPam5rWE1OYXVCM242T0xDVVJOQVktRnlGTy1IWTZ6OXNSNjBxQlp4cUJQOTdBdmdOTVJiZUdkUHJCeEQ2VzZweDExQTdlcU9YeXBZeTVxT0JyNnJVcndBeHlPaWhyM2UwUjhhWlpJMllWdGc3aU42QnNZN2FsWm5NUlJvWmRsVTNFZktVUE5SSnY5bVZhS1E?oc=5",
-      "title_original": "Oil Prices Surge 6% As Fresh Iran Strike Fears Rattle Global Markets",
-      "published_at": "2026-12-31T13:14+01:00",
-      "time_pl": "13:14",
-      "title_pl": "Ceny ropy rosną o 6% z powodu obaw rynków przed nowymi uderzeniami na Iran",
-      "summary_pl": "Gwałtowny wzrost cen ropy w związku z napięciem geopolitycznym zwiększa ryzyko inflacji i jest niekorzystny dla US100.",
-      "category": "RYNEK",
-      "impact": 2,
-      "direction": "SPADKOWY",
-      "ai": "gemini",
-      "pierwsza_publikacja": "2026-12-31T12:25+00:00",
-      "wplyw_spozniona": false,
-      "wplyw": 2,
-      "wplyw_pl": "niski",
-      "wplyw_powod": "geopolityka bez eskalacji (agregator)",
-      "sentiment_pl": "NIEKORZYSTNA",
       "server_verified": true
     },
     {
@@ -448,14 +469,14 @@
     }
   ],
   "analysis": {
-    "text_pl": "(18:46) ^NDX na żywo: 27 053,0 (-1,82% dziś), nie XTB; ostatnio -49 pkt w 30 min, -94 pkt w 60 min; zakres dnia 27 027,9 (18:43) do 27 536,7 (15:30) według ^NDX. Najbliższe poziomy w skali ^NDX: wsparcie 27 027,9 (lokalny dołek 15m z 18:30 / dołek dnia z 18:43), opór 27 158,4 (lokalny szczyt 15m z 18:00). Tendencja 15m jest spadkowa, przewagę mają sprzedający (RSI 28). Ostatnia ważna wiadomość (17:00): „Wall Street notuje najsłabszy rok od 2022 z powodu obaw o AI i stopy”; dalej liczy się utrzymanie 27 027,9 lub wybicie 27 158,4.",
+    "text_pl": "(18:51) ^NDX na żywo: 27 041,6 (-1,86% dziś), nie XTB; ostatnio -73 pkt w 30 min, -67 pkt w 60 min; zakres dnia 27 027,9 (18:43) do 27 536,7 (15:30) według ^NDX. Najbliższe poziomy w skali ^NDX: wsparcie 27 027,9 (lokalny dołek 15m z 18:30 / dołek dnia z 18:43), opór 27 158,4 (lokalny szczyt 15m z 18:00). Tendencja 15m jest spadkowa, przewagę mają sprzedający (RSI 26). Ostatnia ważna wiadomość (17:00): „Wall Street notuje najsłabszy rok od 2022 z powodu obaw o AI i stopy”; dalej liczy się utrzymanie 27 027,9 lub wybicie 27 158,4.",
     "source": "fallback",
-    "generated_at_pl": "18:46",
-    "generated_at": "2026-12-31T17:46:35+00:00",
+    "generated_at_pl": "18:51",
+    "generated_at": "2026-12-31T17:51:14+00:00",
     "concrete": true,
     "analysis_version": 8,
     "facts_sig": {
-      "price": 27053.0,
+      "price": 27041.6,
       "trend": "SPADKOWY",
       "move_now": "SPADKOWY",
       "price_symbol": "^NDX",
@@ -468,26 +489,26 @@
     },
     "refresh_reason": "dane publikowanej aktualizacji",
     "verified_levels": [
-      27053.0,
+      27041.6,
       27555.18,
       27536.72,
       27027.94,
-      27233.5,
-      27436.3,
+      27232.0,
+      27435.7,
       27158.4,
-      27233.5,
+      27232.0,
       27027.9
     ],
     "snapshot": {
-      "updated_at": "2026-12-31T18:46:18+01:00",
-      "quote_pl": "^NDX na żywo: 27 053,0 (-1,82% dziś), nie XTB",
+      "updated_at": "2026-12-31T18:51:02+01:00",
+      "quote_pl": "^NDX na żywo: 27 041,6 (-1,86% dziś), nie XTB",
       "trend_strong": true
     }
   },
   "meta": {
     "ai": "gemini",
-    "ai_note": "bez nowych zapytań do Gemini (oszczędzanie limitu)",
-    "news_count": 16,
+    "ai_note": "gemini-3.5-flash-lite",
+    "news_count": 17,
     "feeds": [
       "FinancialJuice: 100",
       "Investing.com Economy: 10",
@@ -502,7 +523,7 @@
       "Yahoo Finance NVDA: 20",
       "Yahoo Finance AAPL: 20",
       "Yahoo Finance MSFT: 20",
-      "Google News Nasdaq: 100",
+      "Google News Nasdaq: BLAD HTTPError",
       "Google News Fed: 100",
       "Google News Big Tech: 100",
       "Google News Geopolitics: 85",
@@ -511,10 +532,10 @@
     "push_sent": [],
     "generator": "us100-market-radar backend",
     "ai_state": {
-      "last_attempt_at": "2026-12-31T17:35:53+00:00",
+      "last_attempt_at": "2026-12-31T17:51:02+00:00",
       "last_ok": true,
-      "last_success_at": "2026-12-31T17:35:53+00:00",
-      "analysis_ai_attempt_at": "2026-12-31T17:41:05+00:00",
+      "last_success_at": "2026-12-31T17:51:02+00:00",
+      "analysis_ai_attempt_at": "2026-12-31T17:51:02+00:00",
       "limited_models": {},
       "rate_limited": false,
       "submitted_news": [
@@ -751,7 +772,6 @@
         "257c50e8e82318a2:66e3e52a",
         "9996bc68d6d8283c:8a69cf63",
         "f6b7a5ac4a855830:389a4bca",
-        "dc29bcbc085c0d1c:28b0876f",
         "7a7ddb5fc4142fc0:f6330bae",
         "f42854fc10a79fc5:f80f27ab",
         "09d448b7484b54f9:28e97e2f",
@@ -762,7 +782,16 @@
         "fd52589f0f3cab0f:da88286c",
         "16384e4f25a14bab:88a3f9b5",
         "fd82da072fc7ea8e:09b196a7",
+        "988a30a5a103371a:ad1ff025",
+        "e894565624cccc62:2568526a",
+        "b2a0dac31d35fbc5:28aab88d",
+        "7af4700e620fc6ef:6ef6d46b",
+        "39937a3635a8f4ae:7a19d3ef",
+        "afb69f03caf58467:dfb4cc28",
         "05570c1612f4a957:fce79a9b",
+        "dc29bcbc085c0d1c:28b0876f",
+        "11b0f1b84f96083d:1b922ff6",
+        "6587a33efb3cfe7d:773df02d",
         "6f9321947b39d6f6:e2718e3c",
         "16f9090b7566cb78:87d04255",
         "0da36c0df41ec463:decd4d60",
@@ -773,10 +802,10 @@
         "fd1a926d54864257:4966a72b",
         "d57cfa08d92e7de8:0ddc874a",
         "0edd6caba273fbe9:05dfcc80",
-        "988a30a5a103371a:ad1ff025",
         "8ddade8197ad410f:95d1a61c",
         "15e37a1063ba1cf7:3536cfdd",
         "8a0d1e37dded2f77:c22a77fd",
+        "c11aa84bb22bcae6:0b338078",
         "5476fcc1ce4f850f:7062b7dc",
         "dca8ca92ba8d05cc:dafc0ec5",
         "325b3e731ba6f6b0:2e60e11d",
@@ -790,16 +819,12 @@
         "95c05fc2d66202a2:cbfc7a13",
         "d01c44bbcae342ac:3a060831",
         "67e045a184b13a88:7d6e5b3d",
+        "d92cdc50ceaa1945:3eb6098b",
         "1fd9ece26a499feb:dc2f7e25",
         "b92d8bb956e947c5:66edc462",
-        "e894565624cccc62:2568526a",
-        "b2a0dac31d35fbc5:28aab88d",
         "e848ad1d6df73dba:23ea5df2",
-        "7af4700e620fc6ef:6ef6d46b",
-        "39937a3635a8f4ae:7a19d3ef",
         "6f278ff04bcf9829:462438ca",
         "d1a16eaf883535c4:c15ed66c",
-        "afb69f03caf58467:dfb4cc28",
         "7c830906aef2bca3:6965d2a7"
       ],
       "analysis_ai_failed": true
@@ -881,20 +906,26 @@
       "2 Things Nvidia Has to Do in 2027 to Hit Wall Street's $217 Price Target": "2026-12-31T16:45:01+00:00",
       "Ivanhoe Electric Stock Surges As Trump's Copper Tariffs Spark Sector-Wide Rally": "2026-12-31T16:15:06+00:00",
       "This Overlooked Corner of the Stock Market Beat the S&P 500 Over 35 Years. Is It Time to Buy Again?": "2026-12-31T17:00:02+00:00",
+      "Oil and copper jump as Trump imposes tariffs, US stocks pull back": "2026-12-31T17:43:42+00:00",
       "Trump's Cuba strikes raise stakes for Rubio in 2028": "2026-12-30T13:48:53+00:00"
     }
   },
   "health": {
     "status": "warning",
-    "checked_at": "2026-12-31T18:46:35+01:00",
-    "message_pl": "Radar działa z ograniczeniami: Problem z podstawowym kanałem kontraktów: cena NQ=F z Yahoo ma 41 min. Radar automatycznie używa zapasowych danych: ^NDX na żywo.",
+    "checked_at": "2026-12-31T18:51:14+01:00",
+    "message_pl": "Radar działa z ograniczeniami: Problem z podstawowym kanałem kontraktów: cena NQ=F z Yahoo ma 46 min. Radar automatycznie używa zapasowych danych: ^NDX na żywo. Niedostępne źródła wiadomości: 1 z 18.",
     "issues": [
       {
         "code": "futures_feed",
         "severity": "critical",
-        "message": "Problem z podstawowym kanałem kontraktów: cena NQ=F z Yahoo ma 41 min. Radar automatycznie używa zapasowych danych: ^NDX na żywo.",
+        "message": "Problem z podstawowym kanałem kontraktów: cena NQ=F z Yahoo ma 46 min. Radar automatycznie używa zapasowych danych: ^NDX na żywo.",
         "auto_fallback": true,
         "fallback_source": "^NDX na żywo"
+      },
+      {
+        "code": "feeds_partial",
+        "severity": "warning",
+        "message": "Niedostępne źródła wiadomości: 1 z 18."
       }
     ],
     "auto_fixes": [
@@ -904,7 +935,7 @@
       {
         "source": "QQQ",
         "type": "zmiana dzienna",
-        "difference_pp": 0.029,
+        "difference_pp": 0.039,
         "ok": true
       }
     ],
@@ -939,7 +970,7 @@
       "cnbc_mismatch": false
     },
     "alerts": {},
-    "prepublish_at": "2026-12-31T18:46:35+01:00"
+    "prepublish_at": "2026-12-31T18:51:14+01:00"
   },
   "suppressed_phone_news": [
     "White House: tariff terms, applicable percentage thresholds to Haiti under section 213a of CBERA effective through Dec. 31, 2028",
@@ -1016,6 +1047,7 @@
     "2 Things Nvidia Has to Do in 2027 to Hit Wall Street's $217 Price Target",
     "Ivanhoe Electric Stock Surges As Trump's Copper Tariffs Spark Sector-Wide Rally",
     "This Overlooked Corner of the Stock Market Beat the S&P 500 Over 35 Years. Is It Time to Buy Again?",
+    "Oil and copper jump as Trump imposes tariffs, US stocks pull back",
     "Trump's Cuba strikes raise stakes for Rubio in 2028"
   ]
 }
