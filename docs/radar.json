@@ -202,28 +202,6 @@
       "server_verified": true
     },
     {
-      "id": "7acc3a8bd3f157e0",
-      "source": "Investing.com Stocks",
-      "url": "https://www.investing.com/news/stock-market-news/canada-futures-flat-on-new-years-eve-caps-114-annual-gain-5108714",
-      "title_original": "Canada futures flat on New Year’s Eve, caps 11.4% annual gain",
-      "published_at": "2026-12-31T13:58+01:00",
-      "time_pl": "13:58",
-      "title_pl": "Kontrakty futures na kanadyjskie akcje bez zmian w sylwestra, zamykają rok wzrostem o 11,4%",
-      "summary_pl": "Wiadomość rynkowa (Investing.com Stocks) dotycząca spółek lub nastrojów na giełdzie USA.",
-      "category": "RYNEK",
-      "impact": 3,
-      "direction": "WZROSTOWY",
-      "ai": "fallback",
-      "translated_by": "mt",
-      "pierwsza_publikacja": "2026-12-31T13:05+00:00",
-      "wplyw_spozniona": false,
-      "wplyw": 3,
-      "wplyw_pl": "średni",
-      "wplyw_powod": "pozostałe",
-      "sentiment_pl": "KORZYSTNA",
-      "server_verified": true
-    },
-    {
       "id": "325b3e731ba6f6b0",
       "source": "CNBC Top News",
       "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
@@ -252,17 +230,17 @@
       "published_at": "2026-12-31T13:46+01:00",
       "time_pl": "13:46",
       "title_pl": "Światowe giełdy spadają wraz z pojawieniem się nowych amerykańskich ceł, odbicie AI zanika",
-      "summary_pl": "Informacja makroekonomiczna (Google News Geopolitics / EnergyNow.com), która może wpłynąć na nastroje na Nasdaq 100.",
+      "summary_pl": "Spadek lub osłabienie szerokiego rynku akcji jest niekorzystne dla US100.",
       "category": "RYNEK",
       "impact": 1,
-      "direction": "NEUTRALNY",
+      "direction": "SPADKOWY",
       "ai": "fallback",
       "pierwsza_publikacja": "2026-12-31T14:21+00:00",
       "wplyw_spozniona": true,
       "wplyw": 1,
       "wplyw_pl": "minimalny",
       "wplyw_powod": "cła (spóźniona, agregator)",
-      "sentiment_pl": "NEUTRALNA",
+      "sentiment_pl": "NIEKORZYSTNA",
       "translated_by": "mt",
       "server_verified": true
     },
@@ -294,7 +272,7 @@
       "title_original": "BOK faces rate hike dilemma as inflation stays near 3%, slowdown fears grow",
       "published_at": "2026-12-31T13:02+01:00",
       "time_pl": "13:02",
-      "title_pl": "BOK stoi przed dylematem podwyżki stóp procentowych, inflacja utrzymuje się w pobliżu 3%, rosną obawy przed spowolnieniem",
+      "title_pl": "Bank Korei (BOK) stoi przed dylematem podwyżki stóp procentowych, inflacja utrzymuje się w pobliżu 3%, rosną obawy przed spowolnieniem",
       "summary_pl": "Informacja makroekonomiczna (Google News Fed / Korea JoongAng Daily), która może wpłynąć na nastroje na Nasdaq 100.",
       "category": "MAKRO",
       "impact": 3,
@@ -358,18 +336,18 @@
       "title_original": "Oil prices surge on Iran worries, stocks struggle at year-end",
       "published_at": "2026-12-31T12:13+01:00",
       "time_pl": "12:13",
-      "title_pl": "Ceny ropy rosną w odpowiedzi na obawy Iranu, a zapasy borykają się z trudnościami pod koniec roku",
-      "summary_pl": "Istotna wiadomość rynkowa (Google News Geopolitics / Yahoo Finance Singapore) – warto obserwować reakcję US100.",
+      "title_pl": "Ceny ropy rosną w odpowiedzi na obawy w sprawie Iranu, a akcje mają trudności pod koniec roku",
+      "summary_pl": "Spadek lub osłabienie szerokiego rynku akcji jest niekorzystne dla US100.",
       "category": "RYNEK",
       "impact": 1,
-      "direction": "NEUTRALNY",
+      "direction": "SPADKOWY",
       "ai": "fallback",
       "pierwsza_publikacja": "2026-12-31T14:35+00:00",
       "wplyw_spozniona": true,
       "wplyw": 1,
       "wplyw_pl": "minimalny",
       "wplyw_powod": "pozostałe (spóźniona, agregator)",
-      "sentiment_pl": "NEUTRALNA",
+      "sentiment_pl": "NIEKORZYSTNA",
       "translated_by": "mt",
       "server_verified": true
     },
@@ -506,7 +484,7 @@
       "title_original": "Indian copper stocks surge after Trump announces import tariffs",
       "published_at": "2026-12-31T05:55+01:00",
       "time_pl": "05:55",
-      "title_pl": "Indyjskie zapasy miedzi rosną po ogłoszeniu przez Trumpa ceł importowych",
+      "title_pl": "Akcje indyjskich spółek miedziowych rosną po ogłoszeniu przez Trumpa ceł importowych",
       "summary_pl": "Istotna wiadomość rynkowa (Google News Geopolitics / TradingView) – warto obserwować reakcję US100.",
       "category": "RYNEK",
       "impact": 3,
@@ -564,7 +542,7 @@
   "meta": {
     "ai": "gemini",
     "ai_note": "bez nowych zapytań do Gemini (oszczędzanie limitu)",
-    "news_count": 19,
+    "news_count": 18,
     "feeds": [
       "FinancialJuice: 100",
       "Investing.com Economy: 10",
@@ -938,7 +916,9 @@
       "Wall Street Analysts Think MongoDB (MDB) Could Surge 45.13%: Read This Before Placing a Bet": "2026-12-31T14:04:08+00:00",
       "The 3 Consumer Stocks Wall Street Expects to Grow Earnings the Fastest in 2027": "2026-12-31T14:21:02+00:00",
       "Oil and copper jump as Trump imposes tariffs and Iran speculation grows": "2026-12-31T14:18:42+00:00",
-      "Trump's Cuba strikes raise stakes for Rubio in 2028": "2026-12-30T13:48:53+00:00"
+      "Trump's Cuba strikes raise stakes for Rubio in 2028": "2026-12-30T13:48:53+00:00",
+      "Canada futures flat on New Year's Eve, caps 11.4% annual gain": "2026-12-31T13:58:00+01:00",
+      "Canada stocks flat on New Year’s Eve, on course to log 11.4% annual gain": "2026-12-31T14:57:54.364641+00:00"
     }
   },
   "health": {
@@ -1069,6 +1049,8 @@
     "Wall Street Analysts Think MongoDB (MDB) Could Surge 45.13%: Read This Before Placing a Bet",
     "The 3 Consumer Stocks Wall Street Expects to Grow Earnings the Fastest in 2027",
     "Oil and copper jump as Trump imposes tariffs and Iran speculation grows",
-    "Trump's Cuba strikes raise stakes for Rubio in 2028"
+    "Trump's Cuba strikes raise stakes for Rubio in 2028",
+    "Canada futures flat on New Year's Eve, caps 11.4% annual gain",
+    "Canada stocks flat on New Year’s Eve, on course to log 11.4% annual gain"
   ]
 }
