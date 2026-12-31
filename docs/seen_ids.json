@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-31T14:51:01+00:00",
+  "updated_at": "2026-12-31T14:55:53+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -1874,14 +1874,6 @@
       "impact": 3
     },
     {
-      "id": "e48c649af52fc560",
-      "title_original": "U.S. Bans Nvidia Blackwell Chip Sales to China",
-      "title_pl": "USA zakazują sprzedaży chipów Nvidia Blackwell do Chin",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUk5ISGtSZEF2WVkyN1FuU0F5OFoyR1hOSzNpTjRaT0tpcnZZa1FwbTd1RnAzREpnd0pPSVNNLURWSjhQTWtITlJWdzJIaGFfVGhmNDBTOVhiOGxwMTZzSC1Ld3FOWVNUaGhrNkpJRkJwbXpzSzI3Q1o2Ri1tYmxOZl90ZEpQM01VX1hUMFBZMUwwdw?oc=5",
-      "published_at": "2026-12-29T15:52+01:00",
-      "impact": 3
-    },
-    {
       "id": "27ab1ab84ce0a951",
       "title_original": "EIA: US distillate stocks hit 10-mth high, PADD3 nears pre-war levels",
       "title_pl": "EIA: Zapasy olejów opałowych w USA osiągnęły najwyższy poziom od 10 miesięcy, PADD3 zbliża się do poziomów sprzed wojny",
@@ -2671,19 +2663,7 @@
       "title_pl": "Wnioski o zasiłek dla bezrobotnych (USA): 188k (prognoza 190k, poprzednio 181k), poniżej prognozy",
       "url": "https://www.financialjuice.com/News/9912945/US-Initial-Jobless-Claims-Actual-188k-Forecast-190k-Previous-181k-Revised-182k.aspx?xy=rss",
       "published_at": "2026-12-31T14:30+01:00",
-      "impact": 2,
-      "macro_actual": {
-        "label_pl": "Wnioski o zasiłek dla bezrobotnych (USA)",
-        "actual": "188k",
-        "forecast": "190k",
-        "previous": "181k",
-        "diff": -2.0,
-        "big_surprise": false,
-        "surprise_pl": "poniżej prognozy",
-        "impact": 3,
-        "direction": "NEUTRALNY",
-        "title_pl": "Wnioski o zasiłek dla bezrobotnych (USA): 188k (prognoza 190k, poprzednio 181k) – poniżej prognozy"
-      }
+      "impact": 2
     },
     {
       "id": "15e37a1063ba1cf7",
