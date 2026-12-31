@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-31T14:35:56+00:00",
+  "updated_at": "2026-12-31T14:41:06+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -511,7 +511,8 @@
     "257c50e8e82318a2": "2026-12-31T14:21:09+00:00",
     "09d448b7484b54f9": "2026-12-31T14:25:54+00:00",
     "bd1e3eeaa701250e": "2026-12-31T14:35:56+00:00",
-    "386ac4615cdd1b44": "2026-12-31T14:35:56+00:00"
+    "386ac4615cdd1b44": "2026-12-31T14:35:56+00:00",
+    "sudden_spadkowy_20261231_15_1": "2026-12-31T14:41:06+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -1210,7 +1211,13 @@
       "at": "2026-12-31T12:11:09+00:00"
     }
   ],
-  "sudden_move_alerts": [],
+  "sudden_move_alerts": [
+    {
+      "id": "sudden_spadkowy_20261231_15_1",
+      "direction": "SPADKOWY",
+      "at": "2026-12-31T14:41:06+00:00"
+    }
+  ],
   "seen_news": [
     {
       "id": "9c368ced8dc51468",
@@ -1891,14 +1898,6 @@
       "url": "https://finance.yahoo.com/markets/stocks/articles/jensen-huangs-massive-nvidia-stock-145124818.html?.tsrc=rss",
       "published_at": "2026-12-29T15:51+01:00",
       "impact": 3
-    },
-    {
-      "id": "85af1d6c40fed2de",
-      "title_original": "US Stock Market Today: Nvidia Bounces After Selloff, But Dow, S&P 500 Barely Move At Open",
-      "title_pl": "Nvidia odbija po wyprzedaży na otwarciu sesji w USA",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQcTNWaEFJczJqa1QwdmdFUHd1eUE3OHg5M2NCbUNsSFRlYkxQNjk1RUcteWtKX3lNOE14WG9NVGdRR3BGd1lBV09rNGQ5dmpCX1QyeWwtMVVuLXJucEZPaWlmUXdWdEM2SDFwbFRJaC1uMUtUSFRoMTVtU2ZmYUhtdkR6dWVhMEdCdVJwbmdmMEpFbklWekV2Znl0cmxvWWlycEFENjRiU3BxeHJVMTBNdGItM3l3MWdKbUlpdlR6cDRYWE9ta3c3Ti130gHSAUFVX3lxTE55SWxpdGdWbFZwUDBSWmhmSXFtUktoNDhYQzdCaGUxLXEtWl9JNmViLWtuWUQ0V3F5bnRnYmk5eWR3WjVBTVZMMS1XVHlLTUtXZ1BQMGtaY3o2SnFydG5DNDNGcHJXU1dJbnFNZk1Odi1Vb1pkbGRDd2pjZTRkLW5ZTFV1c0hManhyaXBPVi00RlhGb3dpdm1hNFVkQmNwSFFXaVZKUjBDX1cyb0I0ellzbTc3ZFEtRUlCYTZEQnVpQTlBWHczN0ZKbk1DOUxzRW9xZw?oc=5",
-      "published_at": "2026-12-29T15:39+01:00",
-      "impact": 1
     },
     {
       "id": "27ab1ab84ce0a951",
@@ -2740,8 +2739,8 @@
       "id": "09d448b7484b54f9",
       "title_original": "Stock Futures Stumble as Oil Adds to Investor Unease",
       "title_pl": "Kontrakty terminowe na akcje tracą, ponieważ ropa naftowa zwiększa niepokój inwestorów",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZHNHX1hwUVVzeUFNbnZ4YWo2Y2dEZWk1MHVpUFNiUWNJa1RYUUFkSlBMUDVPQnNNQzVubktWNHIya2VMMHVqTHVkZnd0RGlnQl9odjBvVHlDdF9PLUQ3MlNBUklrVjhGVjViRlZtcHBQMTFablJZRmoxdF9sU2IzMkpEMHFwano0RkV3?oc=5",
-      "published_at": "2026-12-31T15:18+01:00",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOT010a25CT0pRbGJoU015VllXZDNOV1BwY0xoZ0szN0did25DZWhUOExZYzVROWpjZ1Y4SVYzVUpkQ3hkbEpBSjlZeDdDU2FuMjRhWVc4NE43aFlacW9MYlNKWWMzT1oxdm1PdGttcnpoT2NIdm9kV3pqbDVuWktuaEFvdkRkd3VoTmR1TnFYOUVkbGdtNjF4TnpuaVFvQk4xRlVaR3FMT0RuQVRQLTBiWl9mQQ?oc=5",
+      "published_at": "2026-12-31T15:14+01:00",
       "impact": 1
     },
     {
