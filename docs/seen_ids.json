@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-31T21:15:57+00:00",
+  "updated_at": "2026-12-31T21:21:04+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -539,7 +539,8 @@
     "7f590f8aa2661e74": "2026-12-31T19:46:04+00:00",
     "99d33797fdc96315": "2026-12-31T20:21:00+00:00",
     "87f6964f1eeb77ee": "2026-12-31T20:25:50+00:00",
-    "831edf0ed903dc6a": "2026-12-31T20:46:04+00:00"
+    "831edf0ed903dc6a": "2026-12-31T20:46:04+00:00",
+    "b5f66ec8a6cb4a61": "2026-12-31T21:21:04+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -2735,7 +2736,7 @@
     {
       "id": "e834c76604666588",
       "title_original": "Traders expect three Fed rate hikes by June as inflation risks rise",
-      "title_pl": "Triderzy oczekują trzech podwyżek stóp przez Fed do czerwca w obliczu rosnących ryzykiem inflacyjnych",
+      "title_pl": "Triderzy spodziewają się trzech podwyżek stóp przez Fed do czerwca w obliczu rosnących ryzyk inflacyjnych",
       "url": "https://www.investing.com/news/economy-news/traders-expect-three-fed-rate-hikes-by-june-as-inflation-risks-rise-5109006",
       "published_at": "2026-12-31T19:23+01:00",
       "impact": 4
@@ -2815,7 +2816,7 @@
     {
       "id": "99d33797fdc96315",
       "title_original": "Stocks Fall as Oil, Treasury Yields Jump on Prospect of Attack on Iran",
-      "title_pl": "Akcje spadają, rosną ceny ropy i rentowności obligacji w obliczu groźby ataku na Iran",
+      "title_pl": "Akcje spadają, rośnie ropa i rentowności obligacji w obliczu perspektywy ataku na Iran",
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRXFzWmVwRVotTUdaVDM0S1lveWVjZ1VWT1JsMmI3RWJxNDNnck85OG5ETWFjSHhFWGJOWTdvazd3eUQ5cVQyTG1mTEZHM3JqU0FlWnBGbEZmVnoxN1Utd1g1Q2hoQ1FPamNycndfb1ppV1p1RDhHeVpXeTBtb2o2eDNIOFhfYWRGUjV3S0JES1ZmNjlzZFprbi11RmtSNUZDVHBlaHZ4SlA4TFRkRENmVURFY3Nfb2JaQnNjOXBqczdYWXFNR1A1Q1Nlbw?oc=5",
       "published_at": "2026-12-31T21:09+01:00",
       "impact": 2
@@ -2835,6 +2836,14 @@
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVE5EcFpRcFhza2FBRkZJb0JxZmlGQkNpMldyT0pRenMtbkJCcG5kQmh2QVYwRHZlOVVuVTg5S1djckZxdXBvVjllUHVVdDBEekdnNXBDWkExS1hrTDhzRWRLdzk0OUJoTmJyTC10dGRBNE9FWnNrc3ZHX1g4bUhFNWxkX1BkeERnRFI4eDBoaUI?oc=5",
       "published_at": "2026-12-31T20:39+01:00",
       "impact": 1
+    },
+    {
+      "id": "b5f66ec8a6cb4a61",
+      "title_original": "White House on Canada: Necessary and appropriate to increase to 35% ad valorem tariffs imposed on passenger vehicles that are products of Canada",
+      "title_pl": "Biały Dom: Podniesienie cła na kanadyjskie samochody osobowe do 35%",
+      "url": "https://www.financialjuice.com/News/9913305/White-House-on-Canada-Necessary-and-appropriate-to-increase-to-35-ad-valorem-tariffs-imposed-on-passenger-vehicles-that-are-products-of-Canada.aspx?xy=rss",
+      "published_at": "2026-12-31T22:19+01:00",
+      "impact": 3
     }
   ],
   "push_retry": {}
