@@ -1,25 +1,25 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-31T02:26:07+01:00",
-  "updated_time_pl": "02:26",
-  "updated_label": "Aktualizacja: 02:26 (czas PL)",
+  "updated_at": "2026-12-31T02:30:30+01:00",
+  "updated_time_pl": "02:30",
+  "updated_label": "Aktualizacja: 02:30 (czas PL)",
   "market": {
     "symbol": "NQ=F",
-    "label": "US100 (NQ=F · CNBC · notowanie z 02:25, sprzed 1 min · nie XTB)",
-    "price": 27811.75,
-    "price_pl": "27 811,8",
+    "label": "US100 (NQ=F · CNBC · notowanie z 02:29, sprzed 1 min · nie XTB)",
+    "price": 27786.0,
+    "price_pl": "27 786,0",
     "prev_close": 27795.5,
-    "change_pct": 0.058,
-    "change_pl": "+0,06% · vs NQ=F na zamknięciu sesji USA",
+    "change_pct": -0.034,
+    "change_pl": "-0,03% · vs NQ=F na zamknięciu sesji USA",
     "market_open": true,
     "data_stale": false,
     "status": "OTWARTY",
-    "last_trade_pl": "31.12.2026 02:25",
-    "last_trade_ts": 1798680300,
+    "last_trade_pl": "31.12.2026 02:29",
+    "last_trade_ts": 1798680540,
     "day_high": 27843.75,
     "day_low": 27764.5,
     "data_ok": true,
-    "note": "Cena kontraktu futures NQ=F z CNBC: notowanie z 02:25, sprzed 1 min; może różnić się od XTB. Tendencja i strzałka 'teraz' są liczone z NQ=F. Zmiana vs NQ=F na zamknięciu sesji USA: 27 795,50.",
+    "note": "Cena kontraktu futures NQ=F z CNBC: notowanie z 02:29, sprzed 1 min; może różnić się od XTB. Tendencja i strzałka 'teraz' są liczone z NQ=F. Zmiana vs NQ=F na zamknięciu sesji USA: 27 795,50.",
     "live_qqq": null,
     "change_reference": "vs NQ=F na zamknięciu sesji USA",
     "delay_minutes": 1,
@@ -28,27 +28,32 @@
     "day_range_provider": "CNBC",
     "change_basis": {
       "symbol": "NQ=F",
-      "price": 27811.75,
+      "price": 27786.0,
       "reference": 27795.5
     },
-    "futures_selection": {
-      "Yahoo Finance": "2026-12-31T02:04:52+01:00",
-      "CNBC": "2026-12-31T02:25:00+01:00",
-      "selected": "CNBC"
+    "futures_feed": {
+      "problem": "cena NQ=F z Yahoo ma 25 min",
+      "attempts": [
+        "Yahoo 5m/2d: błąd ValueError",
+        "Yahoo 15m/1d query2: błąd ValueError",
+        "CNBC 1m: aktualne",
+        "CNBC notowanie: aktualne"
+      ],
+      "resolved_by": "CNBC @ND.1 1D"
     }
   },
   "trend": {
     "status": "BRAK PRZEWAGI",
-    "basis": "Trend: NQ=F (notowanie z 02:25, sprzed 1 min) · 15m",
-    "detail": "EMA20 < EMA50 · RSI 50",
-    "ema5": 27797.82,
-    "ema20": 27797.78,
-    "ema50": 27865.41,
-    "rsi14": 50.1,
+    "basis": "Trend: NQ=F (notowanie z 02:29, sprzed 1 min) · 15m",
+    "detail": "EMA20 < EMA50 · RSI 44",
+    "ema5": 27789.24,
+    "ema20": 27795.33,
+    "ema50": 27864.4,
+    "rsi14": 44.3,
     "atr14": 44.27,
-    "ema_gap_atr": -1.528,
-    "ema20_slope_1h": 0.6,
-    "close_15m": 27811.75,
+    "ema_gap_atr": -1.56,
+    "ema20_slope_1h": -1.85,
+    "close_15m": 27786.0,
     "strength": 50,
     "confirmed": false,
     "edge_strong": false,
@@ -58,8 +63,8 @@
       "status": "KONSOLIDACJA",
       "label": "teraz",
       "basis": "1m · ostatnie 25 min · NQ=F",
-      "bar_ts": 1798680300,
-      "range_high": 27832.0,
+      "bar_ts": 1798680540,
+      "range_high": 27825.25,
       "range_low": 27772.5,
       "source": "NQ=F"
     }
@@ -495,14 +500,14 @@
     }
   ],
   "analysis": {
-    "text_pl": "(02:26) NQ=F: 27 811,8 (+0,06% dziś), CNBC, notowanie z 02:25, sprzed 1 min, nie XTB; ostatnio +18 pkt w 30 min, +8 pkt w 60 min; zakres dnia 27 764,5 (00:15) do 27 843,8 (00:30) według NQ=F. Najbliższe poziomy w skali NQ=F: wsparcie 27 797,8 (EMA20 / poprzednie zamknięcie), opór 27 843,8 (lokalny dołek 15m z 30.12 17:45 / lokalny szczyt 15m z 00:30). Tendencja 15m: brak wyraźnej przewagi żadnej ze stron (RSI 50). Ostatnia ważna wiadomość (01:30): „Amerykańskie linie lotnicze wzywają Trumpa do rezygnacji z cł na brazylijskie samoloty”; dalej liczy się utrzymanie 27 797,8 lub wybicie 27 843,8.",
+    "text_pl": "(02:30) NQ=F: 27 786,0 (-0,03% dziś), CNBC, notowanie z 02:29, sprzed 1 min, nie XTB; ostatnio -8 pkt w 30 min, -3 pkt w 60 min; zakres dnia 27 764,5 (00:15) do 27 843,8 (00:30) według NQ=F. Najbliższe poziomy w skali NQ=F: wsparcie 27 764,5 (lokalny dołek 15m z 00:15 / dołek dnia z 00:15), opór 27 795,3 (EMA20 / poprzednie zamknięcie). Tendencja 15m: brak wyraźnej przewagi żadnej ze stron (RSI 44). Ostatnia ważna wiadomość (01:30): „Amerykańskie linie lotnicze wzywają Trumpa do rezygnacji z cł na brazylijskie samoloty”; dalej liczy się utrzymanie 27 764,5 lub wybicie 27 795,3.",
     "source": "fallback",
-    "generated_at_pl": "02:26",
-    "generated_at": "2026-12-31T01:26:07+00:00",
+    "generated_at_pl": "02:30",
+    "generated_at": "2026-12-31T01:30:30+00:00",
     "concrete": true,
     "analysis_version": 8,
     "facts_sig": {
-      "price": 27811.75,
+      "price": 27786.0,
       "trend": "BRAK PRZEWAGI",
       "move_now": "KONSOLIDACJA",
       "price_symbol": "NQ=F",
@@ -517,16 +522,16 @@
     },
     "refresh_reason": "ruch ceny",
     "verified_levels": [
-      27811.75,
+      27786.0,
       27795.5,
       27843.75,
       27764.5,
-      27797.8,
-      27865.4,
+      27795.3,
+      27864.4,
+      27795.3,
       27843.8,
-      27865.4,
-      27797.8,
-      27764.5
+      27764.5,
+      27631.0
     ]
   },
   "meta": {
@@ -550,7 +555,7 @@
       "Google News Nasdaq: 100",
       "Google News Fed: 100",
       "Google News Big Tech: 100",
-      "Google News Geopolitics: 58",
+      "Google News Geopolitics: 57",
       "Federal Reserve: 20"
     ],
     "push_sent": [],
@@ -739,16 +744,26 @@
     "push_retry": {}
   },
   "health": {
-    "status": "ok",
-    "checked_at": "2026-12-31T02:26:11+01:00",
-    "message_pl": "Automatyczna kontrola danych: wszystko w porządku.",
-    "issues": [],
-    "auto_fixes": [],
+    "status": "warning",
+    "checked_at": "2026-12-31T02:30:33+01:00",
+    "message_pl": "Radar działa z ograniczeniami: Problem z podstawowym kanałem kontraktów: cena NQ=F z Yahoo ma 25 min. Radar automatycznie używa zapasowych danych: CNBC @ND.1 1D.",
+    "issues": [
+      {
+        "code": "futures_feed",
+        "severity": "critical",
+        "message": "Problem z podstawowym kanałem kontraktów: cena NQ=F z Yahoo ma 25 min. Radar automatycznie używa zapasowych danych: CNBC @ND.1 1D.",
+        "auto_fallback": true,
+        "fallback_source": "CNBC @ND.1 1D"
+      }
+    ],
+    "auto_fixes": [
+      "automatyczne źródło zapasowe: CNBC @ND.1 1D"
+    ],
     "price_checks": [
       {
         "source": "^NDX",
         "type": "cena kontraktu względem indeksu",
-        "difference_pct": 0.931,
+        "difference_pct": 0.838,
         "ok": true
       }
     ],
