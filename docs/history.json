@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-31T09:35:56+01:00",
-  "updated_label": "Historia zaktualizowana: 31.12.2026 09:35 (czas PL)",
+  "updated_at": "2026-12-31T09:41:06+01:00",
+  "updated_label": "Historia zaktualizowana: 31.12.2026 09:41 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2026-12-31T08:01:37+00:00",
   "last_headline_attempt_at": "2026-12-31T08:01:37+00:00",
@@ -25,6 +25,26 @@
       "datetime_pl": "31.12.2026 09:32",
       "source": "Google News Fed / www.marketscreener.com",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZmVEeXUzUTgyUDBHNHdTZXc1d2VYOVJScmZrV3RhaGUyZ2xMZHdZMmJ0SHc2eVRJb0tmdk5KNl9Ma29BUmxOcmVSb09zZnJoRjBsb3pkdS1vZ1N2TUJGeVJIZ3ZTQmIxWFNHQk5ERHlQU25ZaC1IalFnOVJ3Mm83T3JfUmpjWHhzUlBFbjhZNndudGh2bjBB?oc=5",
+      "ai": "fallback"
+    },
+    {
+      "id": "0eb8d33a8115606b",
+      "title_pl": "Akcje Nvidii stają w obliczu niewygodnej rzeczywistości ukrytej w protokołach Fed",
+      "title_original": "Nvidia stock faces an uncomfortable reality buried in the Fed minutes",
+      "summary_pl": "Informacja makroekonomiczna (Google News Big Tech / Invezz), która może wpłynąć na nastroje na Nasdaq 100.",
+      "category": "MAKRO",
+      "impact": 1,
+      "direction": "NEUTRALNY",
+      "wplyw": 1,
+      "wplyw_pl": "minimalny",
+      "wplyw_powod": "protokół Fed (spóźniona, agregator)",
+      "wplyw_spozniona": true,
+      "pierwsza_publikacja": "2026-12-31T08:41+00:00",
+      "sentiment_pl": "NEUTRALNA",
+      "published_at": "2026-12-31T09:15+01:00",
+      "datetime_pl": "31.12.2026 09:15",
+      "source": "Google News Big Tech / Invezz",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOY21lYklmUS1idG1kYThrdDE5UE54RDVyRFFuSmtKQVIwRHVlY2l3SzZpNWlTYWdWS2cycWVoOFQ1QzRZVGVZY3dPOWxsTWkyc2hoRjJPZGJCb0FMcVFJb0RVUVUxVFRwWEhYWEVubDhJZlkyLW4tY3BleTNlUmlJMjZWSkhFREMwMlpmU3AyZVBaOXFMNTRHd0dyYW9ldzcwbE1CVjdtMGk?oc=5",
       "ai": "fallback"
     },
     {
@@ -4102,7 +4122,7 @@
       "date_pl": "czwartek, 31.12.2026",
       "headline_pl": "Amerykańskie linie lotnicze apelują do Trumpa; Gotówka, łapówki i objęte ograniczeniami chipy Nvidia",
       "headline_source": "fallback",
-      "items_sig": "2b5e98ba813c",
+      "items_sig": "c7d4441cab5c",
       "items": [
         {
           "id": "dd84228601cd4179",
@@ -4122,6 +4142,26 @@
           "datetime_pl": "31.12.2026 09:32",
           "source": "Google News Fed / www.marketscreener.com",
           "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZmVEeXUzUTgyUDBHNHdTZXc1d2VYOVJScmZrV3RhaGUyZ2xMZHdZMmJ0SHc2eVRJb0tmdk5KNl9Ma29BUmxOcmVSb09zZnJoRjBsb3pkdS1vZ1N2TUJGeVJIZ3ZTQmIxWFNHQk5ERHlQU25ZaC1IalFnOVJ3Mm83T3JfUmpjWHhzUlBFbjhZNndudGh2bjBB?oc=5",
+          "ai": "fallback"
+        },
+        {
+          "id": "0eb8d33a8115606b",
+          "title_pl": "Akcje Nvidii stają w obliczu niewygodnej rzeczywistości ukrytej w protokołach Fed",
+          "title_original": "Nvidia stock faces an uncomfortable reality buried in the Fed minutes",
+          "summary_pl": "Informacja makroekonomiczna (Google News Big Tech / Invezz), która może wpłynąć na nastroje na Nasdaq 100.",
+          "category": "MAKRO",
+          "impact": 1,
+          "direction": "NEUTRALNY",
+          "wplyw": 1,
+          "wplyw_pl": "minimalny",
+          "wplyw_powod": "protokół Fed (spóźniona, agregator)",
+          "wplyw_spozniona": true,
+          "pierwsza_publikacja": "2026-12-31T08:41+00:00",
+          "sentiment_pl": "NEUTRALNA",
+          "published_at": "2026-12-31T09:15+01:00",
+          "datetime_pl": "31.12.2026 09:15",
+          "source": "Google News Big Tech / Invezz",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOY21lYklmUS1idG1kYThrdDE5UE54RDVyRFFuSmtKQVIwRHVlY2l3SzZpNWlTYWdWS2cycWVoOFQ1QzRZVGVZY3dPOWxsTWkyc2hoRjJPZGJCb0FMcVFJb0RVUVUxVFRwWEhYWEVubDhJZlkyLW4tY3BleTNlUmlJMjZWSkhFREMwMlpmU3AyZVBaOXFMNTRHd0dyYW9ldzcwbE1CVjdtMGk?oc=5",
           "ai": "fallback"
         },
         {

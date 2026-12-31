@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-31T08:38:43+00:00",
+  "updated_at": "2026-12-31T08:41:06+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -472,7 +472,8 @@
     "d2ae41821d2a0fa8": "2026-12-31T08:11:07+00:00",
     "4808c0a797b5921d": "2026-12-31T08:16:05+00:00",
     "c56b5700269f406b": "2026-12-31T08:31:21+00:00",
-    "dd84228601cd4179": "2026-12-31T08:35:56+00:00"
+    "dd84228601cd4179": "2026-12-31T08:35:56+00:00",
+    "0eb8d33a8115606b": "2026-12-31T08:41:06+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -921,7 +922,8 @@
     "Trump Signs DEATH BETS Act: War, Assassination and Death Contracts Banned": "Trump podpisuje ustawę DEATH BETS Act: zakazane wojny, zamachy i umowy o śmierć",
     "Wall Street Rallies to Close Shortened Week as AI Stocks Rebound Despite Nvidia Drag": "Wall Street kończy skrócony tydzień wzrostami, a akcje spółek z branży sztucznej inteligencji odrabiają straty pomimo negatywnego wpływu Nvidii",
     "Global copper stocks soar as U.S. tariff decision lifts metal prices": "Globalne zapasy miedzi rosną po decyzji celnej USA podnoszącej ceny metali",
-    "The Fed changes its inflation diagnosis": "Fed zmienia swoją diagnozę inflacyjną"
+    "The Fed changes its inflation diagnosis": "Fed zmienia swoją diagnozę inflacyjną",
+    "Nvidia stock faces an uncomfortable reality buried in the Fed minutes": "Akcje Nvidii stają w obliczu niewygodnej rzeczywistości ukrytej w protokołach Fed"
   },
   "notified_events": [
     {
@@ -2468,6 +2470,14 @@
       "title_pl": "Fed zmienia swoją diagnozę inflacyjną",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZmVEeXUzUTgyUDBHNHdTZXc1d2VYOVJScmZrV3RhaGUyZ2xMZHdZMmJ0SHc2eVRJb0tmdk5KNl9Ma29BUmxOcmVSb09zZnJoRjBsb3pkdS1vZ1N2TUJGeVJIZ3ZTQmIxWFNHQk5ERHlQU25ZaC1IalFnOVJ3Mm83T3JfUmpjWHhzUlBFbjhZNndudGh2bjBB?oc=5",
       "published_at": "2026-12-31T09:32+01:00",
+      "impact": 1
+    },
+    {
+      "id": "0eb8d33a8115606b",
+      "title_original": "Nvidia stock faces an uncomfortable reality buried in the Fed minutes",
+      "title_pl": "Akcje Nvidii stają w obliczu niewygodnej rzeczywistości ukrytej w protokołach Fed",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOY21lYklmUS1idG1kYThrdDE5UE54RDVyRFFuSmtKQVIwRHVlY2l3SzZpNWlTYWdWS2cycWVoOFQ1QzRZVGVZY3dPOWxsTWkyc2hoRjJPZGJCb0FMcVFJb0RVUVUxVFRwWEhYWEVubDhJZlkyLW4tY3BleTNlUmlJMjZWSkhFREMwMlpmU3AyZVBaOXFMNTRHd0dyYW9ldzcwbE1CVjdtMGk?oc=5",
+      "published_at": "2026-12-31T09:15+01:00",
       "impact": 1
     }
   ],
