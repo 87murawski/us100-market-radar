@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-31T02:51:07+01:00",
-  "updated_label": "Historia zaktualizowana: 31.12.2026 02:51 (czas PL)",
+  "updated_at": "2026-12-31T03:11:09+01:00",
+  "updated_label": "Historia zaktualizowana: 31.12.2026 03:11 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2026-12-31T01:51:07+00:00",
   "last_headline_attempt_at": "2026-12-31T01:51:07+00:00",
@@ -9,9 +9,9 @@
   "items": [
     {
       "id": "7ced932ddeb54976",
-      "title_pl": "Amerykańskie linie lotnicze wzywają Trumpa do rezygnacji z cł na brazylijskie samoloty",
+      "title_pl": "Amerykańskie linie lotnicze proszą Trumpa o brak cł na brazylijskie samoloty",
       "title_original": "US airlines urge Trump not to impose 10% tariffs on imports of Brazilian airplanes",
-      "summary_pl": "Obawy o protekcjonizm handlowy i cła generują dodatkową niepewność w handlu międzynarodowym.",
+      "summary_pl": "Potencjalne cła wpływają na nastroje w handlu międzynarodowym.",
       "category": "WAŻNE",
       "impact": 5,
       "direction": "SPADKOWY",
@@ -29,9 +29,9 @@
     },
     {
       "id": "1fd9ece26a499feb",
-      "title_pl": "Koalicja pod wodzą Saudyjczyków przechwyciła pocisk balistyczny nad Rijadem",
+      "title_pl": "Koalicja pod wodzą Saudyjczyków przechwyciła pocisk Houthi nad Rijadem",
       "title_original": "Saudi-led coalition: intercepted ballistic missile launched by Yemen's Houthis toward Riyadh",
-      "summary_pl": "Eskalacja konfliktów na Bliskim Wschodzie podnosi awersję do ryzyka na globalnych rynkach.",
+      "summary_pl": "Eskalacja na Bliskim Wschodzie zwiększa ryzyko geopolityczne dla rynków.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -70,9 +70,9 @@
     {
       "market_contradiction": true,
       "id": "e894565624cccc62",
-      "title_pl": "Akcje cyberbezpieczeństwa rosną po kradzieży kodu Google AI, która podkreśla ryzyko ataku",
+      "title_pl": "Akcje cyberbezpieczeństwa rosną po incydencie z kodem Google AI",
       "title_original": "Cybersecurity Stocks Climb After Google AI Code Theft Highlights Attack Risks",
-      "summary_pl": "Ogólny opis ruchu rynku z chwili publikacji; nie odpowiada obecnemu ruchowi indeksu.",
+      "summary_pl": "Wzrost obaw o bezpieczeństwo cyfrowe premiuje spółki z tego sektora.",
       "category": "RYNEK",
       "impact": 2,
       "direction": "NEUTRALNY",
@@ -86,13 +86,13 @@
       "datetime_pl": "31.12.2026 00:05",
       "source": "Google News Geopolitics / NAI500",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdEFFRXM0TGt6NDNLaFJCNWhfdk10WFJoVFRkM1B1QXBtQzlXalF6QlhsOEEzS1lZSVZISS1tRExMYjZEZURDaFVWTmpaWk96NnhRUXM1MG94V3I2V05lWlUwWmRXR3BXUzBWdFNMYjc4NHNhcjBJd2VYVXprTHQyZkVxNzdMb1dZS29HQ1p0anVFU2dIb0tkQ0liWmQ2bHRrdmNsSFBLTTd2UGhENUtJ?oc=5",
-      "ai": "fallback"
+      "ai": "gemini"
     },
     {
       "id": "57d9c1163f6f51c1",
-      "title_pl": "Jemeńscy Houthi żądają ewakuacji wieżowca handlowego w Rijadzie jako celu wojskowego",
+      "title_pl": "Huti w Jemenie żądają ewakuacji wieżowca w Rijadzie jako celu wojskowego",
       "title_original": "Yemen's Houthis demand evacuation of commercial tower in Riyadh: military spokesperson says it is a military target",
-      "summary_pl": "Eskalacja napięć na Bliskim Wschodzie grozi wzrostem awersji do ryzyka na rynkach.",
+      "summary_pl": "Napięcia geopolityczne na Bliskim Wschodzie mogą wywołać awersję do ryzyka.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -372,7 +372,7 @@
       "id": "24cc84b260aaad8a",
       "title_pl": "Protokoły Fed: niepewność co do wpływu cen energii i AI na inflację",
       "title_original": "Fed Minutes: participants noted 'considerable uncertainty' about the extent to which lower energy prices, moderation in AI investment could help reduce inflation",
-      "summary_pl": "Sygnały z protokołu Fed o problemach z obniżeniem inflacji wywierają presję na spadek indeksu.",
+      "summary_pl": "Sygnalizuje ostrożność Rezerwy Federalnej wobec inflacji i utrzymania stóp.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -430,9 +430,9 @@
     },
     {
       "id": "3bd4d0b4ad3df8e7",
-      "title_pl": "Protokoły Fed: możliwa podwyżka stóp o ponad 25 pb w razie braku postępów z inflacją",
+      "title_pl": "Protokoły Fed: możliwość większych podwyżek stóp w razie braku spadku inflacji",
       "title_original": "Fed Minutes: A couple of participants judged that rate hikes greater than 25 basis points might become appropriate if inflation failed to show convincing progress to 2%",
-      "summary_pl": "Jastrzębi ton Fed i zapowiedзь silniejszych podwyżek stóp szkodzą wycenom spółek technologicznych.",
+      "summary_pl": "Jastrzębi ton Fed zwiększa presję na wyceny technologicznych spółek z US100.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -4118,15 +4118,15 @@
     {
       "date": "2026-12-31",
       "date_pl": "czwartek, 31.12.2026",
-      "headline_pl": "Linie lotnicze wzywają Trumpa do rezygnacji z ceł, a akcje cyberbezpieczeństwa rosną po incydencie z Google AI",
-      "headline_source": "gemini",
-      "items_sig": "60dd09a260cd",
+      "headline_pl": "Amerykańskie linie lotnicze proszą Trumpa o brak cł na brazylijskie samoloty; Koalicja pod wodzą Saudyjczyków przechwyciła pocisk Houthi nad Rijadem",
+      "headline_source": "fallback",
+      "items_sig": "c08887d4273e",
       "items": [
         {
           "id": "7ced932ddeb54976",
-          "title_pl": "Amerykańskie linie lotnicze wzywają Trumpa do rezygnacji z cł na brazylijskie samoloty",
+          "title_pl": "Amerykańskie linie lotnicze proszą Trumpa o brak cł na brazylijskie samoloty",
           "title_original": "US airlines urge Trump not to impose 10% tariffs on imports of Brazilian airplanes",
-          "summary_pl": "Obawy o protekcjonizm handlowy i cła generują dodatkową niepewność w handlu międzynarodowym.",
+          "summary_pl": "Potencjalne cła wpływają na nastroje w handlu międzynarodowym.",
           "category": "WAŻNE",
           "impact": 5,
           "direction": "SPADKOWY",
@@ -4144,9 +4144,9 @@
         },
         {
           "id": "1fd9ece26a499feb",
-          "title_pl": "Koalicja pod wodzą Saudyjczyków przechwyciła pocisk balistyczny nad Rijadem",
+          "title_pl": "Koalicja pod wodzą Saudyjczyków przechwyciła pocisk Houthi nad Rijadem",
           "title_original": "Saudi-led coalition: intercepted ballistic missile launched by Yemen's Houthis toward Riyadh",
-          "summary_pl": "Eskalacja konfliktów na Bliskim Wschodzie podnosi awersję do ryzyka na globalnych rynkach.",
+          "summary_pl": "Eskalacja na Bliskim Wschodzie zwiększa ryzyko geopolityczne dla rynków.",
           "category": "RYNEK",
           "impact": 3,
           "direction": "NEUTRALNY",
@@ -4185,9 +4185,9 @@
         {
           "market_contradiction": true,
           "id": "e894565624cccc62",
-          "title_pl": "Akcje cyberbezpieczeństwa rosną po kradzieży kodu Google AI, która podkreśla ryzyko ataku",
+          "title_pl": "Akcje cyberbezpieczeństwa rosną po incydencie z kodem Google AI",
           "title_original": "Cybersecurity Stocks Climb After Google AI Code Theft Highlights Attack Risks",
-          "summary_pl": "Ogólny opis ruchu rynku z chwili publikacji; nie odpowiada obecnemu ruchowi indeksu.",
+          "summary_pl": "Wzrost obaw o bezpieczeństwo cyfrowe premiuje spółki z tego sektora.",
           "category": "RYNEK",
           "impact": 2,
           "direction": "NEUTRALNY",
@@ -4201,22 +4201,22 @@
           "datetime_pl": "31.12.2026 00:05",
           "source": "Google News Geopolitics / NAI500",
           "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdEFFRXM0TGt6NDNLaFJCNWhfdk10WFJoVFRkM1B1QXBtQzlXalF6QlhsOEEzS1lZSVZISS1tRExMYjZEZURDaFVWTmpaWk96NnhRUXM1MG94V3I2V05lWlUwWmRXR3BXUzBWdFNMYjc4NHNhcjBJd2VYVXprTHQyZkVxNzdMb1dZS29HQ1p0anVFU2dIb0tkQ0liWmQ2bHRrdmNsSFBLTTd2UGhENUtJ?oc=5",
-          "ai": "fallback"
+          "ai": "gemini"
         }
       ]
     },
     {
       "date": "2026-12-30",
       "date_pl": "środa, 30.12.2026",
-      "headline_pl": "Protokoły Fed sygnalizują możliwe podwyżki stóp z powodu inflacji, a Anthropic odcina SpaceX i Teslę od modeli",
-      "headline_source": "gemini",
-      "items_sig": "41dae2423c74",
+      "headline_pl": "Protokoły Fed: restrykcyjna polityka może osłabić rynek pracy; Protokoły Fed: większość uczestników oceniła, że postęp w walce z inflacją utknął",
+      "headline_source": "fallback",
+      "items_sig": "f1cefaa7eb93",
       "items": [
         {
           "id": "57d9c1163f6f51c1",
-          "title_pl": "Jemeńscy Houthi żądają ewakuacji wieżowca handlowego w Rijadzie jako celu wojskowego",
+          "title_pl": "Huti w Jemenie żądają ewakuacji wieżowca w Rijadzie jako celu wojskowego",
           "title_original": "Yemen's Houthis demand evacuation of commercial tower in Riyadh: military spokesperson says it is a military target",
-          "summary_pl": "Eskalacja napięć na Bliskim Wschodzie grozi wzrostem awersji do ryzyka na rynkach.",
+          "summary_pl": "Napięcia geopolityczne na Bliskim Wschodzie mogą wywołać awersję do ryzyka.",
           "category": "RYNEK",
           "impact": 3,
           "direction": "NEUTRALNY",
@@ -4496,7 +4496,7 @@
           "id": "24cc84b260aaad8a",
           "title_pl": "Protokoły Fed: niepewność co do wpływu cen energii i AI na inflację",
           "title_original": "Fed Minutes: participants noted 'considerable uncertainty' about the extent to which lower energy prices, moderation in AI investment could help reduce inflation",
-          "summary_pl": "Sygnały z protokołu Fed o problemach z obniżeniem inflacji wywierają presję na spadek indeksu.",
+          "summary_pl": "Sygnalizuje ostrożność Rezerwy Federalnej wobec inflacji i utrzymania stóp.",
           "category": "MAKRO",
           "impact": 3,
           "direction": "SPADKOWY",
@@ -4554,9 +4554,9 @@
         },
         {
           "id": "3bd4d0b4ad3df8e7",
-          "title_pl": "Protokoły Fed: możliwa podwyżka stóp o ponad 25 pb w razie braku postępów z inflacją",
+          "title_pl": "Protokoły Fed: możliwość większych podwyżek stóp w razie braku spadku inflacji",
           "title_original": "Fed Minutes: A couple of participants judged that rate hikes greater than 25 basis points might become appropriate if inflation failed to show convincing progress to 2%",
-          "summary_pl": "Jastrzębi ton Fed i zapowiedзь silniejszych podwyżek stóp szkodzą wycenom spółek technologicznych.",
+          "summary_pl": "Jastrzębi ton Fed zwiększa presję na wyceny technologicznych spółek z US100.",
           "category": "RYNEK",
           "impact": 3,
           "direction": "SPADKOWY",
