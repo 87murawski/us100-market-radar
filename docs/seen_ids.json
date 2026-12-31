@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-31T09:41:08+00:00",
+  "updated_at": "2026-12-31T09:46:20+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -479,7 +479,10 @@
     "4e55dfaafb4e0fb1": "2026-12-31T09:31:33+00:00",
     "d11075f7900d4dea": "2026-12-31T09:41:08+00:00",
     "30db70211214e661": "2026-12-31T09:41:08+00:00",
-    "104e45f76a765223": "2026-12-31T09:41:08+00:00"
+    "104e45f76a765223": "2026-12-31T09:41:08+00:00",
+    "d031d9e985b7e588": "2026-12-31T09:46:20+00:00",
+    "65ded1cf657f8ae6": "2026-12-31T09:46:20+00:00",
+    "b83954f03725b139": "2026-12-31T09:46:20+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -935,7 +938,10 @@
     "Nvidia stock faces an uncomfortable reality buried in the Fed minutes": "Akcje Nvidii stają w obliczu niewygodnej rzeczywistości ukrytej w protokołach Fed",
     "Oil Jumps on Iran Report, Copper Surges on Tariffs: Markets Wrap": "Skoki ropy w związku z raportem Iranu, wzrost cen miedzi: podsumowanie rynków",
     "New Chip Curbs And Gemini AI Hack Keep Tech Investors On Alert As 2026 Closes": "Nowe ograniczenia chipów i hackowanie AI Gemini utrzymują inwestorów technologicznych w czujności do końca 2026 roku",
-    "Turkey says US must lift sanctions, restrictions after removal of S-400 systems": "Turcja twierdzi, że USA muszą znieść sankcje i ograniczenia po usunięciu systemów S-400"
+    "Turkey says US must lift sanctions, restrictions after removal of S-400 systems": "Turcja twierdzi, że USA muszą znieść sankcje i ograniczenia po usunięciu systemów S-400",
+    "Cybersecurity stocks extend rally as Google, Anthropic incidents spark alarm": "Akcje spółek zajmujących się cyberbezpieczeństwem kontynuują wzrosty, gdy Google i incydenty antropiczne wywołują alarm",
+    "Broadcom Climbs 15% as Nvidia and Chip ETF Slide": "Broadcom rośnie o 15% po spadku ETF Nvidii i Chipa",
+    "Nvidia Open Weight Model Can Rival Frontier Labs, Says Daniel Newman - NVIDIA (NASDAQ:NVDA)": "Model Nvidia z otwartą wagą może konkurować z Frontier Labs, mówi Daniel Newman – NVIDIA (NASDAQ:NVDA)"
   },
   "notified_events": [
     {
@@ -2549,6 +2555,30 @@
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNM0ZpTWY3V2FZTWFQbVh5LXZJbGloUWcwNjMzV1NQU2gzZWdYS1BwMVVHNXhJTElPelJlQVplN1laT3g4QVZjektMckRMY3Z2QlYxT3BwMkVKRlZ3Q0xjdUZiVHVoakItckZTZE9CYVY2TDdWYzB5dFBjV0dkQVRiYTB3LTRDSFIxblVoaEZ2S1pObjMzNl96bFpiUzU1alBScFJDX1pFLVo1SmtEZ3FB?oc=5",
       "published_at": "2026-12-31T09:16+01:00",
       "impact": 2
+    },
+    {
+      "id": "d031d9e985b7e588",
+      "title_original": "Cybersecurity stocks extend rally as Google, Anthropic incidents spark alarm",
+      "title_pl": "Akcje spółek zajmujących się cyberbezpieczeństwem kontynuują wzrosty, gdy Google i incydenty antropiczne wywołują alarm",
+      "url": "https://www.investing.com/news/stock-market-news/cybersecurity-stocks-extend-rally-as-google-anthropic-incidents-spark-alarm-5108540",
+      "published_at": "2026-12-31T10:37+01:00",
+      "impact": 3
+    },
+    {
+      "id": "65ded1cf657f8ae6",
+      "title_original": "Broadcom Climbs 15% as Nvidia and Chip ETF Slide",
+      "title_pl": "Broadcom rośnie o 15% po spadku ETF Nvidii i Chipa",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQ0o4WWpvdGhmaHBRQUpISXBEWEVWXzRrdGg2d3UtWTJNZ1pYZllrN3I1cllhcHdhd0FNNDFuaUNPam1aZWtVbjhZR3B5UzJxUU5PNDViMTVGX1VDZXl3NEhyMjZsM2Y2V2VRdUNleFdmbkhYQTJZbjdPMUxZU0pyRllBQjBFY21qVkd0SEF5NA?oc=5",
+      "published_at": "2026-12-31T10:29+01:00",
+      "impact": 1
+    },
+    {
+      "id": "b83954f03725b139",
+      "title_original": "Nvidia Open Weight Model Can Rival Frontier Labs, Says Daniel Newman - NVIDIA (NASDAQ:NVDA)",
+      "title_pl": "Model Nvidia z otwartą wagą może konkurować z Frontier Labs, mówi Daniel Newman – NVIDIA (NASDAQ:NVDA)",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNc2N2YVNZbW9lSEdaVEx0Z2lOZWxrTW0yeks3b2F0bW51OGJ6UzlINlZvc1Y5S0kxSERwXzI2OF9WVUo5T3ZnTnpaVE5aWnFDTVplSWZCWWFtUEJ3X3hUZ3RuSWNLYzVEUklrMDB6Y1djaEo4ZUNqRTFMLWZ4T2xjdHFJMFIwTVVBMWxGNUo5LVRLTThZRU1sdUJ3ZDNQQjgyam5NaGlfSXdIeUdndi1iOHVjZ3Qydw?oc=5",
+      "published_at": "2026-12-31T09:40+01:00",
+      "impact": 1
     }
   ],
   "push_retry": {}
