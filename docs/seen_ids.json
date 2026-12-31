@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-31T07:21:23+00:00",
+  "updated_at": "2026-12-31T07:25:55+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -462,7 +462,8 @@
     "51bcc870daeeea9b": "2026-12-31T05:55:56+00:00",
     "988a30a5a103371a": "2026-12-31T06:35:56+00:00",
     "4ea6516433e2c6d3": "2026-12-31T06:56:07+00:00",
-    "3052b80cffc54201": "2026-12-31T07:16:04+00:00"
+    "3052b80cffc54201": "2026-12-31T07:16:04+00:00",
+    "f9da540d5399863a": "2026-12-31T07:25:55+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -903,7 +904,8 @@
     "Anthropic Jumped 13% Before Joining the Nasdaq-100, Then Fell 4.2% on Day One": "Akcje Anthropic wzrosły o 13% przed dołączeniem do indeksu Nasdaq-100, a następnie spadły o 4,2% pierwszego dnia",
     "Chinese copper stocks surge as U.S. tariff decision lifts metal prices": "Chińskie zapasy miedzi rosną wraz ze wzrostem cen metali w wyniku decyzji USA w sprawie ceł",
     "Trump’s surprise copper tariffs send mining stocks soaring": "Niespodziewane cła Trumpa na miedź powodują gwałtowny wzrost cen akcji spółek górniczych",
-    "Wall Street falls for third day as Fed minutes signal hawkish stance": "Wall Street spada trzeci dzień po protokołach Fed sygnalizujących jastrzębie stanowisko"
+    "Wall Street falls for third day as Fed minutes signal hawkish stance": "Wall Street spada trzeci dzień po protokołach Fed sygnalizujących jastrzębie stanowisko",
+    "Anthropic Fell 4.2% on Its First Day in the Nasdaq-100 After a 13% Jump": "Anthropic spadł o 4,2% pierwszego dnia notowania w indeksie Nasdaq-100 po wzroście o 13%"
   },
   "notified_events": [
     {
@@ -1968,7 +1970,7 @@
       "id": "864be976fc43d956",
       "title_original": "Hackers unsuccessfully tried to compromise Anthropic at the same time as Google's breach - Source $GOOGL $ANT",
       "title_pl": "Hakerzy próbowali skompromitować Anthropic",
-      "url": "https://www.financialjuice.com/News/9911990/Hackers-unsuccessfully-tried-to-compromise-Anthropic-at-the-same-time-as-Googles-breach---Source-GOOGL-ANT.aspx",
+      "url": "https://www.financialjuice.com/News/9911990/Hackers-unsuccessfully-tried-to-compromise-Anthropic-at-the-same-time-as-Googles-breach---Source-GOOGL-ANT.aspx?xy=rss",
       "published_at": "2026-12-30T19:32+01:00",
       "impact": 4
     },
@@ -2152,7 +2154,7 @@
       "id": "57d9c1163f6f51c1",
       "title_original": "Yemen's Houthis demand evacuation of commercial tower in Riyadh: military spokesperson says it is a military target",
       "title_pl": "Jemeńscy Houthi żądają ewakuacji wieżowca komercyjnego w Rijadzie, uznając go za cel wojskowy",
-      "url": "https://www.financialjuice.com/News/9912222/Yemens-Houthis-demand-evacuation-of-commercial-tower-in-Riyadh-military-spokesperson-says-it-is-a-military-target.aspx",
+      "url": "https://www.financialjuice.com/News/9912222/Yemens-Houthis-demand-evacuation-of-commercial-tower-in-Riyadh-military-spokesperson-says-it-is-a-military-target.aspx?xy=rss",
       "published_at": "2026-12-30T23:53+01:00",
       "impact": 3
     },
@@ -2176,7 +2178,7 @@
       "id": "1fd9ece26a499feb",
       "title_original": "Saudi-led coalition: intercepted ballistic missile launched by Yemen's Houthis toward Riyadh",
       "title_pl": "Koalicja pod wodzą Saudyjczyków: przechwycono pocisk balistyczny wystrzelony przez Houthi w kierunku Rijadu",
-      "url": "https://www.financialjuice.com/News/9912307/Saudi-led-coalition-intercepted-ballistic-missile-launched-by-Yemens-Houthis-toward-Riyadh.aspx",
+      "url": "https://www.financialjuice.com/News/9912307/Saudi-led-coalition-intercepted-ballistic-missile-launched-by-Yemens-Houthis-toward-Riyadh.aspx?xy=rss",
       "published_at": "2026-12-31T01:29+01:00",
       "impact": 3
     },
@@ -2370,6 +2372,14 @@
       "title_pl": "Wall Street spada trzeci dzień po protokołach Fed sygnalizujących jastrzębie stanowisko",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOalRBYWYwNnlLUExiVEVNWk5jc21iVDdDMG1nbVU0YnczRmlEdTlDT1R3bG1DT2Y4NW81bmRhTEYzMEVXSTZrQW80cGUzUUFnLWtiQWVJZ2JSbjU5QTF0UmdxRTVSc2tSMHVJOUxpTnJQYUtsdGM1VG53U1ZtNDdiZjdESEd1andxUjM1QUU3bEc5dm5VLV9MVE51a2dBVDg?oc=5",
       "published_at": "2026-12-30T22:55+01:00",
+      "impact": 1
+    },
+    {
+      "id": "f9da540d5399863a",
+      "title_original": "Anthropic Fell 4.2% on Its First Day in the Nasdaq-100 After a 13% Jump",
+      "title_pl": "Anthropic spadł o 4,2% pierwszego dnia notowania w indeksie Nasdaq-100 po wzroście o 13%",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVW90dzJYMDY0Y0VWMDRCNVVLYVEydktPRkpMcWhKV0N3UzlvR2gzNGl0SmIyX3NScUI1bGExSFg0OHJRNDEwVVRJSVI0NUU3SWpqVFlXeDd1UVpBS29CTGh3bmJ5VnJEMTE3QUtXWnJacjJUNVlJTEFpNzFZcXBqQjRCQXNadS1jZ3lUWm5ZaHE1dVM3N0k3d245Yw?oc=5",
+      "published_at": "2026-12-31T08:03+01:00",
       "impact": 1
     }
   ],
