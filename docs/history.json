@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-31T16:01:38+01:00",
-  "updated_label": "Historia zaktualizowana: 31.12.2026 16:01 (czas PL)",
+  "updated_at": "2026-12-31T16:05:56+01:00",
+  "updated_label": "Historia zaktualizowana: 31.12.2026 16:05 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2026-12-31T15:01:38+00:00",
   "last_headline_attempt_at": "2026-12-31T15:01:38+00:00",
@@ -29,9 +29,9 @@
     },
     {
       "id": "38e539d2bfdded95",
-      "title_pl": "Protokoły Fed sygnalizują kolejne podwyżki stóp, gdyż walka z inflacją grzęźnie w martwym punkcie",
+      "title_pl": "Protokoły Fed sygnalizują dalsze podwyżki stóp, ponieważ walka z inflacją grzęźnie w martwym punkcie",
       "title_original": "Fed Minutes Signal More Rate Hikes as Inflation Fight Stalls",
-      "summary_pl": "Jastrzębi komunikat Rezerwy Federalnej obniża apetyt na ryzyko i wywiera presję na technologiczny US100.",
+      "summary_pl": "Wiadomość jest niekorzystna dla US100.",
       "category": "MAKRO",
       "impact": 2,
       "direction": "SPADKOWY",
@@ -90,9 +90,9 @@
     },
     {
       "id": "6c434f393fc3fdb6",
-      "title_pl": "Kontrakty na akcje w USA spadają przed sesją z powodu obaw handlowych i wojennych",
+      "title_pl": "Kontrakty terminowe na amerykańskie akcje spadają przed sesją z powodu obaw handlowych i wojennych",
       "title_original": "US Equity Futures Decline Pre-Bell Amid Trade, War Worries",
-      "summary_pl": "Negatywne nastroje przed otwarciem rynku bezpośrednio obciążają notowania indeksu US100.",
+      "summary_pl": "Negatywne nastroje wokół handlu i konfliktów geopolitycznych przekładają się na słabsze otwarcie sesji dla US100.",
       "category": "RYNEK",
       "impact": 1,
       "direction": "SPADKOWY",
@@ -4579,9 +4579,9 @@
     {
       "date": "2026-12-31",
       "date_pl": "czwartek, 31.12.2026",
-      "headline_pl": "Wall Street notuje słaby koniec roku pod wpływem obaw o sztuczną inteligencję, politykę Fed i rosnące ceny ropy",
-      "headline_source": "gemini",
-      "items_sig": "fea6d18f2528",
+      "headline_pl": "Rentowność 10-letnich obligacji USA rośnie powyżej 5; Nowe ograniczenia eksportu chipów i incydent z Gemini AI",
+      "headline_source": "fallback",
+      "items_sig": "480d17c00643",
       "items": [
         {
           "id": "09d448b7484b54f9",
@@ -4605,9 +4605,9 @@
         },
         {
           "id": "38e539d2bfdded95",
-          "title_pl": "Protokoły Fed sygnalizują kolejne podwyżki stóp, gdyż walka z inflacją grzęźnie w martwym punkcie",
+          "title_pl": "Protokoły Fed sygnalizują dalsze podwyżki stóp, ponieważ walka z inflacją grzęźnie w martwym punkcie",
           "title_original": "Fed Minutes Signal More Rate Hikes as Inflation Fight Stalls",
-          "summary_pl": "Jastrzębi komunikat Rezerwy Federalnej obniża apetyt na ryzyko i wywiera presję na technologiczny US100.",
+          "summary_pl": "Wiadomość jest niekorzystna dla US100.",
           "category": "MAKRO",
           "impact": 2,
           "direction": "SPADKOWY",
@@ -4666,9 +4666,9 @@
         },
         {
           "id": "6c434f393fc3fdb6",
-          "title_pl": "Kontrakty na akcje w USA spadają przed sesją z powodu obaw handlowych i wojennych",
+          "title_pl": "Kontrakty terminowe na amerykańskie akcje spadają przed sesją z powodu obaw handlowych i wojennych",
           "title_original": "US Equity Futures Decline Pre-Bell Amid Trade, War Worries",
-          "summary_pl": "Negatywne nastroje przed otwarciem rynku bezpośrednio obciążają notowania indeksu US100.",
+          "summary_pl": "Negatywne nastroje wokół handlu i konfliktów geopolitycznych przekładają się na słabsze otwarcie sesji dla US100.",
           "category": "RYNEK",
           "impact": 1,
           "direction": "SPADKOWY",
