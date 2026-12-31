@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-31T16:46:21+00:00",
+  "updated_at": "2026-12-31T16:51:10+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -1011,7 +1011,8 @@
     "Your 'Safe' NRG Stock Now Falls With Nvidia": "Twoje „bezpieczne” zapasy NRG są teraz dostępne w ofercie Nvidii",
     "Stock Market Today: Dow Jones, S&P 500, Nasdaq 100 Futures Fall After Fed Minutes Hint at Further Rate Hi": "Dzisiejsza giełda: Dow Jones, S&P 500, Nasdaq 100 spadają po minutach Fed wskazujących na dalsze stopy procentowe",
     "Montaka Exited Taiwan Semiconductor Manufacturing Company Limited (TSM) Following Strong Gain": "Montaka odszedł z firmy Taiwan Semiconductor Manufacturing Company Limited (TSM) w następstwie znacznych zysków",
-    "Canada Faces Export Challenges as Trade War Reshapes Markets": "Kanada stoi przed wyzwaniami eksportowymi w miarę jak wojna handlowa zmienia rynki"
+    "Canada Faces Export Challenges as Trade War Reshapes Markets": "Kanada stoi przed wyzwaniami eksportowymi w miarę jak wojna handlowa zmienia rynki",
+    "Copper prices surge as Trump puts 15% tariff on refined product": "Ceny miedzi rosną po tym, jak Trump nałożył 15% cła na produkty rafinowane"
   },
   "notified_events": [
     {
@@ -2544,7 +2545,7 @@
       "id": "16f9090b7566cb78",
       "title_original": "US Stock Futures Fall as Copper Tariffs Drive Pre-Market Surge in Copper Stocks",
       "title_pl": "Kontrakty terminowe na akcje w USA spadają pod wpływem ceł na miedź",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNLUhwTUpfSFF0eEJLRkVkRXV2SjBXdkM2bHM0Tjg1QTVWMHFOelRWSk1qbXhnb1ExQVNNdDl4cThvaXBrSmZ5UnFKaG93cnpDREw3M1FiMVVDekhCZUtLY0tXLUdzbUVGdm9zT2J3c0dKNWtibXY2RHNwOFJXZktKN2RKZVhfZmxpRjBfUGlTT1F6Vlg4X0VMbHA4aC1ZeEtheFZEM2QzUUVrNWl3Y01CV2ZvLWE4Z3ZndEJ6MDBQR2JfNHk5ZFpaaV95YlVuLU9rbHAzNG9XeHE?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQVnhUUUp1a1dTQ2pBV2hLWmhXQmRZekg3ZHpGRmMwRzFwa1FPaUc0Nk9OelQ3U19zRzBXdWhQQU5vbVZMMXZwRFBRMDZwMUo0Q1ppWW1DNWNvenFmN0RZVUlCbWRJLTJ0b2dRTUdsdmV3S1piWlBlOU1TNURZSlRGWDhKVHhSU280aXZKN0ExSGpnOWstZFpORV9SOXFUM2hURjJjZTVVZjZPd0ZWM0lHNW5QZGxDSXVpNnVIN0p5QVRSeXY4cG40WDlIU1N6VC11REZUdlpzdw?oc=5",
       "published_at": "2026-12-31T12:52+01:00",
       "impact": 2
     },
@@ -2607,10 +2608,10 @@
     {
       "id": "325b3e731ba6f6b0",
       "title_original": "Copper prices surge as Trump puts 15% tariff on refined product",
-      "title_pl": "Ceny miedzi rosną po nałożeniu przez Trumpa 15% cła na produkt rafinowany",
+      "title_pl": "Ceny miedzi rosną po tym, jak Trump nałożył 15% cła na produkty rafinowane",
       "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
       "published_at": "2026-12-31T13:52+01:00",
-      "impact": 3
+      "impact": 2
     },
     {
       "id": "7acc3a8bd3f157e0",

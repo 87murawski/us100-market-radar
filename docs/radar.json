@@ -1,21 +1,21 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-31T17:46:21+01:00",
-  "updated_time_pl": "17:46",
-  "updated_label": "Aktualizacja: 17:46 (czas PL)",
+  "updated_at": "2026-12-31T17:51:10+01:00",
+  "updated_time_pl": "17:51",
+  "updated_label": "Aktualizacja: 17:51 (czas PL)",
   "market": {
     "symbol": "^NDX",
     "label": "US100 (^NDX · na żywo · nie XTB)",
-    "price": 27151.87,
-    "price_pl": "27 151,9",
+    "price": 27119.58,
+    "price_pl": "27 119,6",
     "prev_close": 27555.18,
-    "change_pct": -1.464,
-    "change_pl": "-1,46% · vs zamknięcie ^NDX",
+    "change_pct": -1.581,
+    "change_pl": "-1,58% · vs zamknięcie ^NDX",
     "market_open": true,
     "data_stale": false,
     "status": "NA ŻYWO",
-    "last_trade_pl": "31.12.2026 17:46",
-    "last_trade_ts": 1798735579,
+    "last_trade_pl": "31.12.2026 17:51",
+    "last_trade_ts": 1798735870,
     "day_high": 27536.717,
     "day_low": 27111.0,
     "data_ok": true,
@@ -27,7 +27,7 @@
     "day_range_source": "^NDX",
     "day_range_provider": "Yahoo Finance",
     "futures_feed": {
-      "problem": "cena NQ=F z Yahoo ma 41 min",
+      "problem": "cena NQ=F z Yahoo ma 46 min",
       "attempts": [],
       "resolved_by": "^NDX na żywo"
     },
@@ -76,29 +76,29 @@
   },
   "trend": {
     "status": "SPADKOWY",
-    "basis": "Trend na żywo: ^NDX 17:46",
-    "detail": "EMA20 < EMA50 · RSI 30",
-    "ema5": 27162.17,
-    "ema20": 27322.24,
-    "ema50": 27502.84,
-    "rsi14": 30.1,
-    "atr14": 63.19,
-    "ema_gap_atr": -2.858,
-    "ema20_slope_1h": -92.79,
-    "close_15m": 27151.87,
+    "basis": "Trend na żywo: ^NDX 17:51",
+    "detail": "EMA20 < EMA50 · RSI 27",
+    "ema5": 27147.06,
+    "ema20": 27317.47,
+    "ema50": 27500.84,
+    "rsi14": 26.9,
+    "atr14": 63.83,
+    "ema_gap_atr": -2.873,
+    "ema20_slope_1h": -97.55,
+    "close_15m": 27119.58,
     "strength": 0,
     "confirmed": true,
     "edge_strong": true,
     "interval": "15m",
     "source": "^NDX",
-    "source_time_pl": "17:46",
-    "source_change_pct": -1.464,
+    "source_time_pl": "17:51",
+    "source_change_pct": -1.581,
     "move_now": {
       "status": "KONSOLIDACJA",
       "label": "teraz",
       "basis": "1m · ostatnie 25 min · QQQ",
-      "bar_ts": 1798735582,
-      "range_high": 660.59,
+      "bar_ts": 1798735870,
+      "range_high": 660.24,
       "range_low": 659.04,
       "source": "QQQ"
     }
@@ -182,33 +182,12 @@
       "impact": 2,
       "direction": "SPADKOWY",
       "ai": "fallback",
+      "translated_by": "mt",
       "pierwsza_publikacja": "2026-12-31T16:01+00:00",
       "wplyw_spozniona": true,
       "wplyw": 2,
       "wplyw_pl": "niski",
       "wplyw_powod": "megaspółka / AI (spóźniona)",
-      "sentiment_pl": "NIEKORZYSTNA",
-      "translated_by": "mt",
-      "server_verified": true
-    },
-    {
-      "id": "f42854fc10a79fc5",
-      "source": "Investing.com Economy",
-      "url": "https://www.investing.com/news/economy-news/stocks-dip-dollar-stands-tall-as-ai-worries-loom-over-2027-5108446",
-      "title_original": "Oil and copper jump as Trump imposes tariffs and Iran speculation grows",
-      "published_at": "2026-12-31T15:18+01:00",
-      "time_pl": "15:18",
-      "title_pl": "Ropa i miedź w górę po cłach Trumpa i spekulacjach o Iranie",
-      "summary_pl": "Nowe cła na surowce podnoszą koszty produkcji, co jest niekorzystne dla US100. Wzrost cen surowca lub lokalnych spółek nie oznacza korzyści dla indeksu.",
-      "category": "MAKRO",
-      "impact": 3,
-      "direction": "SPADKOWY",
-      "ai": "gemini",
-      "pierwsza_publikacja": "2026-12-31T16:46+00:00",
-      "wplyw_spozniona": true,
-      "wplyw": 3,
-      "wplyw_pl": "średni",
-      "wplyw_powod": "cła na pojedynczy surowiec lub sektor",
       "sentiment_pl": "NIEKORZYSTNA",
       "server_verified": true
     },
@@ -232,6 +211,28 @@
       "wplyw": 1,
       "wplyw_pl": "minimalny",
       "wplyw_powod": "pozostałe (agregator)",
+      "server_verified": true
+    },
+    {
+      "id": "325b3e731ba6f6b0",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+      "title_original": "Copper prices surge as Trump puts 15% tariff on refined product",
+      "published_at": "2026-12-31T14:11+01:00",
+      "time_pl": "14:11",
+      "title_pl": "Ceny miedzi rosną po tym, jak Trump nałożył 15% cła na produkty rafinowane",
+      "summary_pl": "Istotna wiadomość rynkowa (CNBC Top News) – warto obserwować reakcję US100.",
+      "category": "MAKRO",
+      "impact": 2,
+      "direction": "SPADKOWY",
+      "ai": "fallback",
+      "pierwsza_publikacja": "2026-12-31T16:51+00:00",
+      "wplyw_spozniona": true,
+      "wplyw": 2,
+      "wplyw_pl": "niski",
+      "wplyw_powod": "cła (spóźniona)",
+      "sentiment_pl": "NIEKORZYSTNA",
+      "translated_by": "mt",
       "server_verified": true
     },
     {
@@ -318,6 +319,27 @@
       "wplyw_pl": "średni",
       "wplyw_powod": "decyzja Fed (agregator)",
       "sentiment_pl": "NIEKORZYSTNA",
+      "server_verified": true
+    },
+    {
+      "id": "16f9090b7566cb78",
+      "source": "Google News Nasdaq / NewsBreak: Local News & Alerts",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQVnhUUUp1a1dTQ2pBV2hLWmhXQmRZekg3ZHpGRmMwRzFwa1FPaUc0Nk9OelQ3U19zRzBXdWhQQU5vbVZMMXZwRFBRMDZwMUo0Q1ppWW1DNWNvenFmN0RZVUlCbWRJLTJ0b2dRTUdsdmV3S1piWlBlOU1TNURZSlRGWDhKVHhSU280aXZKN0ExSGpnOWstZFpORV9SOXFUM2hURjJjZTVVZjZPd0ZWM0lHNW5QZGxDSXVpNnVIN0p5QVRSeXY4cG40WDlIU1N6VC11REZUdlpzdw?oc=5",
+      "title_original": "US Stock Futures Fall as Copper Tariffs Drive Pre-Market Surge in Copper Stocks",
+      "published_at": "2026-12-31T12:52+01:00",
+      "time_pl": "12:52",
+      "title_pl": "Kontrakty terminowe na akcje w USA spadają pod wpływem ceł na miedź",
+      "summary_pl": "Pogorszenie nastrojów przed otwarciem sesji przekłada się na przewagę strony podażowej na kontraktach.",
+      "category": "MAKRO",
+      "impact": 2,
+      "direction": "SPADKOWY",
+      "ai": "gemini",
+      "pierwsza_publikacja": "2026-12-31T12:00+00:00",
+      "wplyw_spozniona": false,
+      "sentiment_pl": "NIEKORZYSTNA",
+      "wplyw": 2,
+      "wplyw_pl": "niski",
+      "wplyw_powod": "cła (agregator)",
       "server_verified": true
     },
     {
@@ -470,14 +492,14 @@
     }
   ],
   "analysis": {
-    "text_pl": "(17:46) ^NDX na żywo: 27 151,9 (-1,46% dziś), nie XTB; ostatnio -13 pkt w 30 min, -69 pkt w 60 min; zakres dnia 27 111,0 (17:36) do 27 536,7 (15:30) według ^NDX. Najbliższe poziomy w skali ^NDX: wsparcie 27 111,0 (lokalny dołek 15m z 17:30 / dołek dnia z 17:36), opór 27 322,2 (EMA20). Tendencja 15m jest spadkowa, przewagę mają sprzedający (RSI 30). Ostatnia ważna wiadomość (17:00): „Wall Street notuje najsłabszy rok od 2022 z powodu obaw o AI i stopy”; dalej liczy się utrzymanie 27 111,0 lub wybicie 27 322,2.",
+    "text_pl": "(17:51) ^NDX na żywo: 27 119,6 (-1,58% dziś), nie XTB; ostatnio -48 pkt w 30 min, -111 pkt w 60 min; zakres dnia 27 111,0 (17:36) do 27 536,7 (15:30) według ^NDX. Najbliższe poziomy w skali ^NDX: wsparcie 27 111,0 (lokalny dołek 15m z 17:30 / dołek dnia z 17:36), opór 27 317,5 (EMA20). Tendencja 15m jest spadkowa, przewagę mają sprzedający (RSI 27). Ostatnia ważna wiadomość (17:00): „Wall Street notuje najsłabszy rok od 2022 z powodu obaw o AI i stopy”; dalej liczy się utrzymanie 27 111,0 lub wybicie 27 317,5.",
     "source": "fallback",
-    "generated_at_pl": "17:46",
-    "generated_at": "2026-12-31T16:46:42+00:00",
+    "generated_at_pl": "17:51",
+    "generated_at": "2026-12-31T16:51:15+00:00",
     "concrete": true,
     "analysis_version": 8,
     "facts_sig": {
-      "price": 27151.87,
+      "price": 27119.58,
       "trend": "SPADKOWY",
       "move_now": "KONSOLIDACJA",
       "price_symbol": "^NDX",
@@ -490,26 +512,26 @@
     },
     "refresh_reason": "dane publikowanej aktualizacji",
     "verified_levels": [
-      27151.87,
+      27119.58,
       27555.18,
       27536.72,
       27111.0,
-      27322.2,
-      27502.8,
-      27322.2,
+      27317.5,
+      27500.8,
+      27317.5,
       27374.6,
       27111.0
     ],
     "snapshot": {
-      "updated_at": "2026-12-31T17:46:21+01:00",
-      "quote_pl": "^NDX na żywo: 27 151,9 (-1,46% dziś), nie XTB",
+      "updated_at": "2026-12-31T17:51:10+01:00",
+      "quote_pl": "^NDX na żywo: 27 119,6 (-1,58% dziś), nie XTB",
       "trend_strong": true
     }
   },
   "meta": {
     "ai": "gemini",
-    "ai_note": "gemini-3.5-flash-lite",
-    "news_count": 17,
+    "ai_note": "bez nowych zapytań do Gemini (oszczędzanie limitu)",
+    "news_count": 18,
     "feeds": [
       "FinancialJuice: 100",
       "Investing.com Economy: 10",
@@ -524,10 +546,10 @@
       "Yahoo Finance NVDA: 20",
       "Yahoo Finance AAPL: 20",
       "Yahoo Finance MSFT: 20",
-      "Google News Nasdaq: BLAD HTTPError",
+      "Google News Nasdaq: 100",
       "Google News Fed: 100",
       "Google News Big Tech: 100",
-      "Google News Geopolitics: 89",
+      "Google News Geopolitics: BLAD HTTPError",
       "Federal Reserve: 20"
     ],
     "push_sent": [],
@@ -894,18 +916,20 @@
       "Canada stocks flat on New Year's Eve, on course to log 11.4% annual gain": "2026-12-31T14:54:30+00:00",
       "Trump Jolts Metal Markets With 15% Tariff on Refined Copper": "2026-12-31T13:45:47+00:00",
       "Is Nvidia Stock a Buy Below $145?": "2026-12-31T15:30:02+00:00",
-      "Trump's Cuba strikes raise stakes for Rubio in 2028": "2026-12-30T13:48:53+00:00"
+      "Oil and copper jump as Trump imposes tariffs and Iran speculation grows": "2026-12-31T14:18:42+00:00",
+      "Trump's Cuba strikes raise stakes for Rubio in 2028": "2026-12-30T13:48:53+00:00",
+      "2 Things Nvidia Has to Do in 2027 to Hit Wall Street's $217 Price Target": "2026-12-31T16:45:01+00:00"
     }
   },
   "health": {
     "status": "warning",
-    "checked_at": "2026-12-31T17:46:42+01:00",
-    "message_pl": "Radar działa z ograniczeniami: Problem z podstawowym kanałem kontraktów: cena NQ=F z Yahoo ma 41 min. Radar automatycznie używa zapasowych danych: ^NDX na żywo. Niedostępne źródła wiadomości: 1 z 18.",
+    "checked_at": "2026-12-31T17:51:15+01:00",
+    "message_pl": "Radar działa z ograniczeniami: Problem z podstawowym kanałem kontraktów: cena NQ=F z Yahoo ma 46 min. Radar automatycznie używa zapasowych danych: ^NDX na żywo. Niedostępne źródła wiadomości: 1 z 18.",
     "issues": [
       {
         "code": "futures_feed",
         "severity": "critical",
-        "message": "Problem z podstawowym kanałem kontraktów: cena NQ=F z Yahoo ma 41 min. Radar automatycznie używa zapasowych danych: ^NDX na żywo.",
+        "message": "Problem z podstawowym kanałem kontraktów: cena NQ=F z Yahoo ma 46 min. Radar automatycznie używa zapasowych danych: ^NDX na żywo.",
         "auto_fallback": true,
         "fallback_source": "^NDX na żywo"
       },
@@ -916,14 +940,13 @@
       }
     ],
     "auto_fixes": [
-      "automatyczne źródło zapasowe: ^NDX na żywo",
-      "zastąpiono analizę tekstem wyliczonym z danych: brak oznaczenia nie XTB"
+      "automatyczne źródło zapasowe: ^NDX na żywo"
     ],
     "price_checks": [
       {
         "source": "QQQ",
         "type": "zmiana dzienna",
-        "difference_pp": 0.014,
+        "difference_pp": 0.038,
         "ok": true
       }
     ],
@@ -958,7 +981,7 @@
       "cnbc_mismatch": false
     },
     "alerts": {},
-    "prepublish_at": "2026-12-31T17:46:42+01:00"
+    "prepublish_at": "2026-12-31T17:51:15+01:00"
   },
   "suppressed_phone_news": [
     "White House: tariff terms, applicable percentage thresholds to Haiti under section 213a of CBERA effective through Dec. 31, 2028",
@@ -1031,6 +1054,8 @@
     "Canada stocks flat on New Year's Eve, on course to log 11.4% annual gain",
     "Trump Jolts Metal Markets With 15% Tariff on Refined Copper",
     "Is Nvidia Stock a Buy Below $145?",
-    "Trump's Cuba strikes raise stakes for Rubio in 2028"
+    "Oil and copper jump as Trump imposes tariffs and Iran speculation grows",
+    "Trump's Cuba strikes raise stakes for Rubio in 2028",
+    "2 Things Nvidia Has to Do in 2027 to Hit Wall Street's $217 Price Target"
   ]
 }
