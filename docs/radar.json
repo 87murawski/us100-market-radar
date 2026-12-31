@@ -1,25 +1,25 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-31T09:16:05+01:00",
-  "updated_time_pl": "09:16",
-  "updated_label": "Aktualizacja: 09:16 (czas PL)",
+  "updated_at": "2026-12-31T09:21:12+01:00",
+  "updated_time_pl": "09:21",
+  "updated_label": "Aktualizacja: 09:21 (czas PL)",
   "market": {
     "symbol": "NQ=F",
-    "label": "US100 (NQ=F · CNBC · notowanie z 09:14, sprzed 2 min · nie XTB)",
-    "price": 27687.75,
-    "price_pl": "27 687,8",
+    "label": "US100 (NQ=F · CNBC · notowanie z 09:19, sprzed 2 min · nie XTB)",
+    "price": 27685.5,
+    "price_pl": "27 685,5",
     "prev_close": 27795.5,
-    "change_pct": -0.388,
-    "change_pl": "-0,39% · vs NQ=F na zamknięciu sesji USA",
+    "change_pct": -0.396,
+    "change_pl": "-0,40% · vs NQ=F na zamknięciu sesji USA",
     "market_open": true,
     "data_stale": false,
     "status": "OTWARTY",
-    "last_trade_pl": "31.12.2026 09:14",
-    "last_trade_ts": 1798704840,
+    "last_trade_pl": "31.12.2026 09:19",
+    "last_trade_ts": 1798705140,
     "day_high": 27884.0,
-    "day_low": 27681.25,
+    "day_low": 27678.5,
     "data_ok": true,
-    "note": "Cena kontraktu futures NQ=F z CNBC: notowanie z 09:14, sprzed 2 min; może różnić się od XTB. Tendencja i strzałka 'teraz' są liczone z NQ=F. Zmiana vs NQ=F na zamknięciu sesji USA: 27 795,50.",
+    "note": "Cena kontraktu futures NQ=F z CNBC: notowanie z 09:19, sprzed 2 min; może różnić się od XTB. Tendencja i strzałka 'teraz' są liczone z NQ=F. Zmiana vs NQ=F na zamknięciu sesji USA: 27 795,50.",
     "live_qqq": null,
     "change_reference": "vs NQ=F na zamknięciu sesji USA",
     "delay_minutes": 2,
@@ -28,27 +28,27 @@
     "day_range_provider": "CNBC",
     "change_basis": {
       "symbol": "NQ=F",
-      "price": 27687.75,
+      "price": 27685.5,
       "reference": 27795.5
     },
     "futures_selection": {
       "Yahoo Finance": "2026-12-31T09:04:56+01:00",
-      "CNBC": "2026-12-31T09:14:00+01:00",
+      "CNBC": "2026-12-31T09:19:00+01:00",
       "selected": "CNBC"
     }
   },
   "trend": {
     "status": "SPADKOWY",
-    "basis": "Trend: NQ=F (notowanie z 09:14, sprzed 2 min) · 15m",
-    "detail": "EMA20 < EMA50 · RSI 30",
-    "ema5": 27706.59,
-    "ema20": 27752.33,
-    "ema50": 27800.7,
-    "rsi14": 29.5,
-    "atr14": 32.63,
-    "ema_gap_atr": -1.483,
-    "ema20_slope_1h": -26.05,
-    "close_15m": 27687.75,
+    "basis": "Trend: NQ=F (notowanie z 09:19, sprzed 2 min) · 15m",
+    "detail": "EMA20 < EMA50 · RSI 29",
+    "ema5": 27699.56,
+    "ema20": 27745.96,
+    "ema50": 27796.18,
+    "rsi14": 29.2,
+    "atr14": 31.35,
+    "ema_gap_atr": -1.602,
+    "ema20_slope_1h": -25.35,
+    "close_15m": 27685.5,
     "strength": 0,
     "confirmed": true,
     "edge_strong": true,
@@ -58,9 +58,9 @@
       "status": "KONSOLIDACJA",
       "label": "teraz",
       "basis": "1m · ostatnie 25 min · NQ=F",
-      "bar_ts": 1798704840,
+      "bar_ts": 1798705140,
       "range_high": 27732.75,
-      "range_low": 27681.25,
+      "range_low": 27678.5,
       "source": "NQ=F"
     }
   },
@@ -143,14 +143,14 @@
       "impact": 1,
       "direction": "NEUTRALNY",
       "ai": "fallback",
-      "sentiment_pl": "NEUTRALNA",
-      "market_contradiction": true,
+      "translated_by": "mt",
       "pierwsza_publikacja": "2026-12-31T08:16+00:00",
       "wplyw_spozniona": true,
+      "sentiment_pl": "NEUTRALNA",
+      "market_contradiction": true,
       "wplyw": 1,
       "wplyw_pl": "minimalny",
       "wplyw_powod": "opis rynku (spóźniona, agregator)",
-      "translated_by": "mt",
       "server_verified": true
     },
     {
@@ -369,14 +369,14 @@
     }
   ],
   "analysis": {
-    "text_pl": "(09:16) NQ=F: 27 687,8 (-0,39% dziś), CNBC, notowanie z 09:14, sprzed 2 min, nie XTB; ostatnio -9 pkt w 30 min, -27 pkt w 60 min; zakres dnia 27 681,2 (09:00) do 27 884,0 (03:45) według NQ=F. Najbliższe poziomy w skali NQ=F: wsparcie 27 681,2 (dołek dnia z 09:00), opór 27 752,3 (EMA20). Tendencja 15m jest spadkowa, przewagę mają sprzedający (RSI 30). Ostatnia ważna wiadomość (07:20): „Armia Iranu: 7 tankowców zapaliło się po uderzeniu min w Cieśninie Ormuz”; dalej uwaga na Wnioski o zasiłek dla bezrobotnych o 14:30.",
+    "text_pl": "(09:21) NQ=F: 27 685,5 (-0,40% dziś), CNBC, notowanie z 09:19, sprzed 2 min, nie XTB; ostatnio -25 pkt w 30 min, -29 pkt w 60 min; zakres dnia 27 678,5 (09:15) do 27 884,0 (03:45) według NQ=F. Najbliższe poziomy w skali NQ=F: wsparcie 27 678,5 (dołek dnia z 09:15), opór 27 746,0 (EMA20). Tendencja 15m jest spadkowa, przewagę mają sprzedający (RSI 29). Ostatnia ważna wiadomość (07:20): „Armia Iranu: 7 tankowców zapaliło się po uderzeniu min w Cieśninie Ormuz”; dalej uwaga na Wnioski o zasiłek dla bezrobotnych o 14:30.",
     "source": "fallback",
-    "generated_at_pl": "09:16",
-    "generated_at": "2026-12-31T08:16:11+00:00",
+    "generated_at_pl": "09:21",
+    "generated_at": "2026-12-31T08:21:17+00:00",
     "concrete": true,
     "analysis_version": 8,
     "facts_sig": {
-      "price": 27687.75,
+      "price": 27685.5,
       "trend": "SPADKOWY",
       "move_now": "KONSOLIDACJA",
       "price_symbol": "NQ=F",
@@ -389,20 +389,20 @@
     },
     "refresh_reason": "dane publikowanej aktualizacji",
     "verified_levels": [
-      27687.75,
+      27685.5,
       27795.5,
       27884.0,
-      27681.25,
-      27752.3,
-      27800.7,
-      27752.3,
+      27678.5,
+      27746.0,
+      27796.2,
+      27746.0,
       27764.5,
-      27681.2,
+      27678.5,
       27631.0
     ],
     "snapshot": {
-      "updated_at": "2026-12-31T09:16:05+01:00",
-      "quote_pl": "NQ=F: 27 687,8 (-0,39% dziś), CNBC, notowanie z 09:14, sprzed 2 min, nie XTB",
+      "updated_at": "2026-12-31T09:21:12+01:00",
+      "quote_pl": "NQ=F: 27 685,5 (-0,40% dziś), CNBC, notowanie z 09:19, sprzed 2 min, nie XTB",
       "trend_strong": true
     }
   },
@@ -684,7 +684,7 @@
   },
   "health": {
     "status": "ok",
-    "checked_at": "2026-12-31T09:16:11+01:00",
+    "checked_at": "2026-12-31T09:21:17+01:00",
     "message_pl": "Automatyczna kontrola danych: wszystko w porządku.",
     "issues": [],
     "auto_fixes": [
@@ -694,7 +694,7 @@
       {
         "source": "^NDX",
         "type": "cena kontraktu względem indeksu",
-        "difference_pct": 0.481,
+        "difference_pct": 0.473,
         "ok": true
       }
     ],
@@ -729,7 +729,7 @@
       "cnbc_mismatch": false
     },
     "alerts": {},
-    "prepublish_at": "2026-12-31T09:16:11+01:00"
+    "prepublish_at": "2026-12-31T09:21:17+01:00"
   },
   "suppressed_phone_news": [
     "White House: tariff terms, applicable percentage thresholds to Haiti under section 213a of CBERA effective through Dec. 31, 2028",
