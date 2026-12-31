@@ -1,54 +1,54 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-31T05:16:16+01:00",
-  "updated_time_pl": "05:16",
-  "updated_label": "Aktualizacja: 05:16 (czas PL)",
+  "updated_at": "2026-12-31T05:21:13+01:00",
+  "updated_time_pl": "05:21",
+  "updated_label": "Aktualizacja: 05:21 (czas PL)",
   "market": {
     "symbol": "NQ=F",
-    "label": "US100 (NQ=F · CNBC · notowanie z 05:15, sprzed 1 min · nie XTB)",
-    "price": 27814.5,
-    "price_pl": "27 814,5",
+    "label": "US100 (NQ=F · CNBC · notowanie z 05:19, sprzed 2 min · nie XTB)",
+    "price": 27809.75,
+    "price_pl": "27 809,8",
     "prev_close": 27795.5,
-    "change_pct": 0.068,
-    "change_pl": "+0,07% · vs NQ=F na zamknięciu sesji USA",
+    "change_pct": 0.051,
+    "change_pl": "+0,05% · vs NQ=F na zamknięciu sesji USA",
     "market_open": true,
     "data_stale": false,
     "status": "OTWARTY",
-    "last_trade_pl": "31.12.2026 05:15",
-    "last_trade_ts": 1798690500,
+    "last_trade_pl": "31.12.2026 05:19",
+    "last_trade_ts": 1798690740,
     "day_high": 27884.0,
     "day_low": 27764.5,
     "data_ok": true,
-    "note": "Cena kontraktu futures NQ=F z CNBC: notowanie z 05:15, sprzed 1 min; może różnić się od XTB. Tendencja i strzałka 'teraz' są liczone z NQ=F. Zmiana vs NQ=F na zamknięciu sesji USA: 27 795,50.",
+    "note": "Cena kontraktu futures NQ=F z CNBC: notowanie z 05:19, sprzed 2 min; może różnić się od XTB. Tendencja i strzałka 'teraz' są liczone z NQ=F. Zmiana vs NQ=F na zamknięciu sesji USA: 27 795,50.",
     "live_qqq": null,
     "change_reference": "vs NQ=F na zamknięciu sesji USA",
-    "delay_minutes": 1,
+    "delay_minutes": 2,
     "price_provider": "CNBC",
     "day_range_source": "NQ=F",
     "day_range_provider": "CNBC",
     "change_basis": {
       "symbol": "NQ=F",
-      "price": 27814.5,
+      "price": 27809.75,
       "reference": 27795.5
     },
     "futures_selection": {
       "Yahoo Finance": "2026-12-31T05:04:56+01:00",
-      "CNBC": "2026-12-31T05:15:00+01:00",
+      "CNBC": "2026-12-31T05:19:00+01:00",
       "selected": "CNBC"
     }
   },
   "trend": {
     "status": "BRAK PRZEWAGI",
-    "basis": "Trend: NQ=F (notowanie z 05:15, sprzed 1 min) · 15m",
-    "detail": "EMA20 < EMA50 · RSI 50",
-    "ema5": 27818.71,
-    "ema20": 27812.46,
-    "ema50": 27847.01,
-    "rsi14": 49.8,
-    "atr14": 35.48,
-    "ema_gap_atr": -0.974,
-    "ema20_slope_1h": 1.73,
-    "close_15m": 27814.5,
+    "basis": "Trend: NQ=F (notowanie z 05:19, sprzed 2 min) · 15m",
+    "detail": "EMA20 < EMA50 · RSI 49",
+    "ema5": 27817.13,
+    "ema20": 27812.01,
+    "ema50": 27846.82,
+    "rsi14": 48.7,
+    "atr14": 36.32,
+    "ema_gap_atr": -0.959,
+    "ema20_slope_1h": 1.28,
+    "close_15m": 27809.75,
     "strength": 50,
     "confirmed": false,
     "edge_strong": false,
@@ -58,13 +58,35 @@
       "status": "KONSOLIDACJA",
       "label": "teraz",
       "basis": "1m · ostatnie 25 min · NQ=F",
-      "bar_ts": 1798690500,
+      "bar_ts": 1798690740,
       "range_high": 27835.5,
-      "range_low": 27803.75,
+      "range_low": 27792.0,
       "source": "NQ=F"
     }
   },
   "news": [
+    {
+      "id": "a683c9ab2bb056e2",
+      "source": "Investing.com Economy",
+      "url": "https://www.investing.com/news/economy-news/us-to-impose-15-tariff-on-refined-copper-imports-prices-spike-5108453",
+      "title_original": "U.S. to impose 15% tariff on refined copper imports; prices spike",
+      "published_at": "2026-12-31T04:59+01:00",
+      "time_pl": "04:59",
+      "title_pl": "Stany Zjednoczone nałożą 15% cło na import rafinowanej miedzi; ceny gwałtownie rosną",
+      "summary_pl": "Informacja makroekonomiczna (Investing.com Economy), która może wpłynąć na nastroje na Nasdaq 100.",
+      "category": "RYNEK",
+      "impact": 2,
+      "direction": "SPADKOWY",
+      "ai": "fallback",
+      "pierwsza_publikacja": "2026-12-31T04:21+00:00",
+      "wplyw_spozniona": true,
+      "wplyw": 2,
+      "wplyw_pl": "niski",
+      "wplyw_powod": "cła (spóźniona)",
+      "sentiment_pl": "NIEKORZYSTNA",
+      "translated_by": "mt",
+      "server_verified": true
+    },
     {
       "id": "cd35844b9ac2da80",
       "source": "FinancialJuice",
@@ -509,7 +531,7 @@
   "meta": {
     "ai": "gemini",
     "ai_note": "bez nowych zapytań do Gemini (oszczędzanie limitu)",
-    "news_count": 19,
+    "news_count": 20,
     "feeds": [
       "FinancialJuice: 100",
       "Investing.com Economy: 10",
@@ -525,7 +547,7 @@
       "Yahoo Finance AAPL: 20",
       "Yahoo Finance MSFT: 20",
       "Google News Nasdaq: 100",
-      "Google News Fed: 100",
+      "Google News Fed: BLAD HTTPError",
       "Google News Big Tech: 100",
       "Google News Geopolitics: 63",
       "Federal Reserve: 20"
@@ -724,16 +746,22 @@
     "push_retry": {}
   },
   "health": {
-    "status": "ok",
-    "checked_at": "2026-12-31T05:16:25+01:00",
-    "message_pl": "Automatyczna kontrola danych: wszystko w porządku.",
-    "issues": [],
+    "status": "warning",
+    "checked_at": "2026-12-31T05:21:19+01:00",
+    "message_pl": "Radar działa z ograniczeniami: Niedostępne źródła wiadomości: 1 z 18.",
+    "issues": [
+      {
+        "code": "feeds_partial",
+        "severity": "warning",
+        "message": "Niedostępne źródła wiadomości: 1 z 18."
+      }
+    ],
     "auto_fixes": [],
     "price_checks": [
       {
         "source": "^NDX",
         "type": "cena kontraktu względem indeksu",
-        "difference_pct": 0.941,
+        "difference_pct": 0.924,
         "ok": true
       }
     ],
