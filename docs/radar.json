@@ -1,21 +1,21 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-31T16:11:06+01:00",
-  "updated_time_pl": "16:11",
-  "updated_label": "Aktualizacja: 16:11 (czas PL)",
+  "updated_at": "2026-12-31T16:16:03+01:00",
+  "updated_time_pl": "16:16",
+  "updated_label": "Aktualizacja: 16:16 (czas PL)",
   "market": {
     "symbol": "^NDX",
     "label": "US100 (^NDX · na żywo · nie XTB)",
-    "price": 27395.42,
-    "price_pl": "27 395,4",
+    "price": 27380.34,
+    "price_pl": "27 380,3",
     "prev_close": 27555.18,
-    "change_pct": -0.58,
-    "change_pl": "-0,58% · vs zamknięcie ^NDX",
+    "change_pct": -0.635,
+    "change_pl": "-0,64% · vs zamknięcie ^NDX",
     "market_open": true,
     "data_stale": false,
     "status": "NA ŻYWO",
-    "last_trade_pl": "31.12.2026 16:11",
-    "last_trade_ts": 1798729862,
+    "last_trade_pl": "31.12.2026 16:16",
+    "last_trade_ts": 1798730165,
     "day_high": 27536.717,
     "day_low": 27321.785,
     "data_ok": true,
@@ -26,11 +26,6 @@
     "price_provider": "Yahoo Finance",
     "day_range_source": "^NDX",
     "day_range_provider": "Yahoo Finance",
-    "futures_feed": {
-      "problem": "cena NQ=F z Yahoo ma 66 min",
-      "attempts": [],
-      "resolved_by": "^NDX na żywo"
-    },
     "reference_check": {
       "status": "ok",
       "symbol": "^NDX",
@@ -76,34 +71,55 @@
   },
   "trend": {
     "status": "SPADKOWY",
-    "basis": "Trend na żywo: ^NDX 16:11",
-    "detail": "EMA20 < EMA50 · RSI 39",
-    "ema5": 27422.13,
-    "ema20": 27494.77,
-    "ema50": 27615.67,
-    "rsi14": 38.9,
-    "atr14": 66.6,
-    "ema_gap_atr": -1.815,
-    "ema20_slope_1h": -47.35,
-    "close_15m": 27395.42,
+    "basis": "Trend na żywo: ^NDX 16:16",
+    "detail": "EMA20 < EMA50 · RSI 38",
+    "ema5": 27403.6,
+    "ema20": 27481.99,
+    "ema50": 27605.61,
+    "rsi14": 38.1,
+    "atr14": 62.95,
+    "ema_gap_atr": -1.964,
+    "ema20_slope_1h": -41.15,
+    "close_15m": 27380.34,
     "strength": 0,
     "confirmed": true,
     "edge_strong": true,
     "interval": "15m",
     "source": "^NDX",
-    "source_time_pl": "16:11",
-    "source_change_pct": -0.58,
+    "source_time_pl": "16:16",
+    "source_change_pct": -0.635,
     "move_now": {
       "status": "KONSOLIDACJA",
       "label": "teraz",
       "basis": "1m · ostatnie 25 min · QQQ",
-      "bar_ts": 1798729800,
+      "bar_ts": 1798730164,
       "range_high": 667.67,
       "range_low": 664.53,
       "source": "QQQ"
     }
   },
   "news": [
+    {
+      "id": "cal_rem_73021ebd59b2",
+      "source": "Kalendarz makro",
+      "url": "",
+      "title_original": "Macro reminder Zapasy gazu w USA (EIA) at 16:30",
+      "published_at": "2026-12-31T16:16+01:00",
+      "time_pl": "16:16",
+      "title_pl": "Za 14 min (16:30): Zapasy gazu w USA (EIA) (prognoza -92B)",
+      "summary_pl": "Zbliża się publikacja danych makroekonomicznych z USA – możliwa podwyższona zmienność na US100.",
+      "category": "MAKRO",
+      "impact": 3,
+      "direction": "NEUTRALNY",
+      "sentiment_pl": "NEUTRALNA",
+      "ai": "calendar",
+      "synthetic": true,
+      "event_time": "2026-12-31T15:30:00+00:00",
+      "wplyw": 3,
+      "wplyw_pl": "średni",
+      "wplyw_powod": "przypomnienie makro",
+      "server_verified": true
+    },
     {
       "id": "09d448b7484b54f9",
       "source": "Google News Nasdaq / Schaeffer's Investment Research",
@@ -502,14 +518,14 @@
     }
   ],
   "analysis": {
-    "text_pl": "(16:11) ^NDX na żywo: 27 395,4 (-0,58% dziś), nie XTB; ostatnio +27 pkt w 30 min; zakres dnia 27 321,8 (15:45) do 27 536,7 (15:30) według ^NDX. Najbliższe poziomy w skali ^NDX: wsparcie 27 374,6 (lokalny dołek 15m z 30.12 20:30), opór 27 494,8 (EMA20). Tendencja 15m jest spadkowa, przewagę mają sprzedający (RSI 39). Ważny odczyt makro (14:30): Osoby nadal pobierające zasiłek dla bezrobotnych (USA): 1,637 mln (prognoza 1,6545 mln, poprzednio 1,652 mln), poniżej prognozy; wiadomość (13:52): „Ceny miedzi rosną po nałożeniu przez Trumpa 15% cła na produkt rafinowany”; w ciągu 60 min makro: Zapasy gazu w USA (EIA) o 16:30.",
+    "text_pl": "(16:16) ^NDX na żywo: 27 380,3 (-0,64% dziś), nie XTB; ostatnio -13 pkt w 30 min; zakres dnia 27 321,8 (15:45) do 27 536,7 (15:30) według ^NDX. Najbliższe poziomy w skali ^NDX: wsparcie 27 374,6 (lokalny dołek 15m z 30.12 20:30), opór 27 482,0 (EMA20). Tendencja 15m jest spadkowa, przewagę mają sprzedający (RSI 38). Ważny odczyt makro (14:30): Osoby nadal pobierające zasiłek dla bezrobotnych (USA): 1,637 mln (prognoza 1,6545 mln, poprzednio 1,652 mln), poniżej prognozy; wiadomość (13:52): „Ceny miedzi rosną po nałożeniu przez Trumpa 15% cła na produkt rafinowany”; w ciągu 60 min makro: Zapasy gazu w USA (EIA) o 16:30.",
     "source": "fallback",
-    "generated_at_pl": "16:11",
-    "generated_at": "2026-12-31T15:11:10+00:00",
+    "generated_at_pl": "16:16",
+    "generated_at": "2026-12-31T15:16:19+00:00",
     "concrete": true,
     "analysis_version": 8,
     "facts_sig": {
-      "price": 27395.42,
+      "price": 27380.34,
       "trend": "SPADKOWY",
       "move_now": "KONSOLIDACJA",
       "price_symbol": "^NDX",
@@ -522,27 +538,27 @@
     },
     "refresh_reason": "dane publikowanej aktualizacji",
     "verified_levels": [
-      27395.42,
+      27380.34,
       27555.18,
       27536.72,
       27321.78,
-      27494.8,
-      27615.7,
-      27494.8,
+      27482.0,
+      27605.6,
+      27482.0,
       27536.7,
       27374.6,
       27321.8
     ],
     "snapshot": {
-      "updated_at": "2026-12-31T16:11:06+01:00",
-      "quote_pl": "^NDX na żywo: 27 395,4 (-0,58% dziś), nie XTB",
+      "updated_at": "2026-12-31T16:16:03+01:00",
+      "quote_pl": "^NDX na żywo: 27 380,3 (-0,64% dziś), nie XTB",
       "trend_strong": true
     }
   },
   "meta": {
     "ai": "gemini",
     "ai_note": "bez nowych zapytań do Gemini (oszczędzanie limitu)",
-    "news_count": 18,
+    "news_count": 19,
     "feeds": [
       "FinancialJuice: 100",
       "Investing.com Economy: 10",
@@ -558,9 +574,9 @@
       "Yahoo Finance AAPL: 20",
       "Yahoo Finance MSFT: 19",
       "Google News Nasdaq: 100",
-      "Google News Fed: BLAD HTTPError",
+      "Google News Fed: 100",
       "Google News Big Tech: 100",
-      "Google News Geopolitics: 86",
+      "Google News Geopolitics: 82",
       "Federal Reserve: 20"
     ],
     "push_sent": [],
@@ -569,7 +585,7 @@
       "last_attempt_at": "2026-12-31T15:05:56+00:00",
       "last_ok": true,
       "last_success_at": "2026-12-31T15:05:56+00:00",
-      "analysis_ai_attempt_at": "2026-12-31T15:05:56+00:00",
+      "analysis_ai_attempt_at": "2026-12-31T15:16:03+00:00",
       "limited_models": {},
       "rate_limited": false,
       "submitted_news": [
@@ -906,7 +922,6 @@
       "Oil Jumps on Iran Report, Copper Surges on Tariffs: Markets Wrap": "2026-12-31T09:57:00+01:00",
       "2 Stocks That Are Better Buys Than Nvidia Right Now": "2026-12-31T12:52:01+00:00",
       "Prediction: This Is What a $5,000 Investment in Nvidia Right Now Could Be Worth by the End of 2027 in a Best-Case and Worst-Case Scenario": "2026-12-31T13:00:02+00:00",
-      "2 Dirt-Cheap AI Chip Stocks to Buy Hand Over Fist in 2027": "2026-12-30T15:15:02+00:00",
       "SpaceX or Nvidia? Here's Which Stock Analysts Expect to Perform Better in 2027.": "2026-12-31T02:13:00+00:00",
       "I Asked AI to Pick 7 Stocks for 2027. Surprisingly, the Results Weren't Half Bad": "2026-12-31T10:11:02+00:00",
       "Warren Buffett's Successor, Greg Abel, Enters 2027 With 61% of Berkshire Hathaway's $352 Billion Portfolio in 5 Unstoppable Stocks": "2026-12-31T10:06:02+00:00",
@@ -923,45 +938,39 @@
     }
   },
   "health": {
-    "status": "warning",
-    "checked_at": "2026-12-31T16:11:10+01:00",
-    "message_pl": "Radar działa z ograniczeniami: Problem z podstawowym kanałem kontraktów: cena NQ=F z Yahoo ma 66 min. Radar automatycznie używa zapasowych danych: ^NDX na żywo. Niedostępne źródła wiadomości: 1 z 18.",
-    "issues": [
-      {
-        "code": "futures_feed",
-        "severity": "critical",
-        "message": "Problem z podstawowym kanałem kontraktów: cena NQ=F z Yahoo ma 66 min. Radar automatycznie używa zapasowych danych: ^NDX na żywo.",
-        "auto_fallback": true,
-        "fallback_source": "^NDX na żywo"
-      },
-      {
-        "code": "feeds_partial",
-        "severity": "warning",
-        "message": "Niedostępne źródła wiadomości: 1 z 18."
-      }
-    ],
+    "status": "ok",
+    "checked_at": "2026-12-31T16:16:18+01:00",
+    "message_pl": "Automatyczna kontrola danych: wszystko w porządku.",
+    "issues": [],
     "auto_fixes": [
-      "automatyczne źródło zapasowe: ^NDX na żywo",
+      "poprawiono zapis zmiany dziennej",
       "uzgodniono kierunek lub opis wiadomości"
     ],
     "price_checks": [
       {
         "source": "QQQ",
         "type": "zmiana dzienna",
-        "difference_pp": 0.023,
+        "difference_pp": 0.034,
+        "ok": true
+      },
+      {
+        "source": "CNBC",
+        "type": "ta sama cena",
+        "price": 27380.877,
+        "difference_pct": 0.002,
         "ok": true
       }
     ],
     "periodic": {
-      "checked_at": "2026-12-31T14:16:13+00:00",
+      "checked_at": "2026-12-31T15:16:18+00:00",
       "cnbc": {
         "source": "CNBC",
-        "symbol": "NQ=F",
-        "price": 27699.25,
-        "time": "2026-12-31T09:06:04-05:00",
-        "previous_close": 27819.25
+        "symbol": "^NDX",
+        "price": 27380.877,
+        "time": "2026-12-31T10:16:06-05:00",
+        "previous_close": 27555.183
       },
-      "pages_updated_at": "2026-12-31T15:11:07+01:00",
+      "pages_updated_at": "2026-12-31T16:11:06+01:00",
       "official_calendar": {
         "checked_at": "2026-12-31T09:31:44+00:00",
         "events": [
@@ -983,7 +992,7 @@
       "cnbc_mismatch": false
     },
     "alerts": {},
-    "prepublish_at": "2026-12-31T16:11:10+01:00"
+    "prepublish_at": "2026-12-31T16:16:19+01:00"
   },
   "suppressed_phone_news": [
     "White House: tariff terms, applicable percentage thresholds to Haiti under section 213a of CBERA effective through Dec. 31, 2028",
@@ -1045,7 +1054,6 @@
     "Oil Jumps on Iran Report, Copper Surges on Tariffs: Markets Wrap",
     "2 Stocks That Are Better Buys Than Nvidia Right Now",
     "Prediction: This Is What a $5,000 Investment in Nvidia Right Now Could Be Worth by the End of 2027 in a Best-Case and Worst-Case Scenario",
-    "2 Dirt-Cheap AI Chip Stocks to Buy Hand Over Fist in 2027",
     "SpaceX or Nvidia? Here's Which Stock Analysts Expect to Perform Better in 2027.",
     "I Asked AI to Pick 7 Stocks for 2027. Surprisingly, the Results Weren't Half Bad",
     "Warren Buffett's Successor, Greg Abel, Enters 2027 With 61% of Berkshire Hathaway's $352 Billion Portfolio in 5 Unstoppable Stocks",
