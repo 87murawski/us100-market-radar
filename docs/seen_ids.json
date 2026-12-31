@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-31T14:16:05+00:00",
+  "updated_at": "2026-12-31T14:21:09+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -507,7 +507,8 @@
     "8a0d1e37dded2f77": "2026-12-31T13:31:27+00:00",
     "15e37a1063ba1cf7": "2026-12-31T13:35:52+00:00",
     "38e539d2bfdded95": "2026-12-31T13:46:04+00:00",
-    "6b3db1fefbdad244": "2026-12-31T14:05:58+00:00"
+    "6b3db1fefbdad244": "2026-12-31T14:05:58+00:00",
+    "257c50e8e82318a2": "2026-12-31T14:21:09+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -987,7 +988,8 @@
     "Canada futures flat on New Year’s Eve, caps 11.4% annual gain": "Kontrakty futures na kanadyjskie akcje bez zmian w sylwestra, zamykają rok wzrostem o 11,4%",
     "US Equity Futures Decline Pre-Bell Amid Trade, War Worries": "Spadek kontraktów futures na akcje amerykańskie przed otwarciem sesji w związku z obawami dotyczącymi wojny handlowej",
     "Video: Trump jolts markets with copper tariffs, Iran discussions | Reuters World News": "Wideo: Trump wstrząsa rynkami zapowiedziami ceł na miedź i rozmowami na temat Iranu | Reuters World News",
-    "S&P 500 Premarket Movers for December 31: Energy Gains, Airlines Decline": "Zmiany przed rynkiem S&P 500 na 31 grudnia: zyski energii, spadek linii lotniczych"
+    "S&P 500 Premarket Movers for December 31: Energy Gains, Airlines Decline": "Zmiany przed rynkiem S&P 500 na 31 grudnia: zyski energii, spadek linii lotniczych",
+    "World Stocks Fall as New US tariffs Loom, AI Rebound Fizzles": "Światowe giełdy spadają wraz z pojawieniem się nowych amerykańskich ceł, odbicie AI zanika"
   },
   "notified_events": [
     {
@@ -2717,6 +2719,14 @@
       "title_pl": "Zmiany przed sesją S&P 500 na 31 grudnia: zyski energii, spadek linii lotniczych",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQb0NDSFB2cHpLTk5rczN3OEVlRC12a2hHNFd3T3FtUFgySS1JRjh1VzVCOTdGRGlDdDZQNXZnLVZlOGFoUUFlNUpQeWh3Qkc0ZVBBX2w4QXF6bjQwa3JibGVlM3g1ZloxYTdzQlNydGJXOGdPX2Z1OWtOTk55d1lYNDdUS2o0UDFzZ01aMGV4R1h4NVBfU19jYlVMbHUwa282MUZlREgxamF3VXg4eW52dnBZQ1FuYVRHbXNUTA?oc=5",
       "published_at": "2026-12-31T14:35+01:00",
+      "impact": 1
+    },
+    {
+      "id": "257c50e8e82318a2",
+      "title_original": "World Stocks Fall as New US tariffs Loom, AI Rebound Fizzles",
+      "title_pl": "Światowe giełdy spadają wraz z pojawieniem się nowych amerykańskich ceł, odbicie AI zanika",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVDh5QUpfOHJZSXI1b0dSUUJHbWFKYk54UnRtNkhPNlR1Q3pGVENXVE10QU9wM01PRjh5cjJtUHNmWmk3emNMTjBrZXg3OXRMLTFSaHl6QTNZU1g2Tkl3d2dtZlBxZVNmdGN4LW5PTkJRLW0ta2xrZGVrelFIQy16MlBpd0pxbi1jRFNJS3FLSjNub0s5?oc=5",
+      "published_at": "2026-12-31T13:46+01:00",
       "impact": 1
     }
   ],
