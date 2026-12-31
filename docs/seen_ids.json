@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-31T15:55:53+00:00",
+  "updated_at": "2026-12-31T16:01:32+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -515,7 +515,9 @@
     "sudden_spadkowy_20261231_15_1": "2026-12-31T14:41:06+00:00",
     "cal_rem_73021ebd59b2": "2026-12-31T15:16:03+00:00",
     "c9ce55c778e0428c": "2026-12-31T15:21:07+00:00",
-    "sudden_spadkowy_20261231_16_1": "2026-12-31T15:41:11+00:00"
+    "sudden_spadkowy_20261231_16_1": "2026-12-31T15:41:11+00:00",
+    "16384e4f25a14bab": "2026-12-31T16:01:32+00:00",
+    "274a29c4b9821a25": "2026-12-31T16:01:32+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -1001,7 +1003,9 @@
     "Oil and copper jump as Trump imposes tariffs and Iran speculation grows": "Ropa naftowa i miedź gwałtownie rosną wraz z nałożeniem ceł przez Trumpa i wzrostem spekulacji z Iranu",
     "Indian copper stocks surge after Trump announces import tariffs": "Akcje indyjskich spółek miedziowych rosną po ogłoszeniu przez Trumpa ceł importowych",
     "Oil prices surge on Iran worries, stocks struggle at year-end": "Ceny ropy rosną w odpowiedzi na obawy w sprawie Iranu, a akcje mają trudności pod koniec roku",
-    "Trump Jolts Metal Markets With 15% Tariff on Refined Copper": "Trump wstrząsa rynkami metali, wprowadzając 15% taryfę na miedź rafinowaną"
+    "Trump Jolts Metal Markets With 15% Tariff on Refined Copper": "Trump wstrząsa rynkami metali, wprowadzając 15% taryfę na miedź rafinowaną",
+    "Your 'Safe' NRG Stock Now Falls With Nvidia": "Twoje „bezpieczne” zapasy NRG są teraz dostępne w ofercie Nvidii",
+    "Stock Market Today: Dow Jones, S&P 500, Nasdaq 100 Futures Fall After Fed Minutes Hint at Further Rate Hi": "Dzisiejsza giełda: Dow Jones, S&P 500, Nasdaq 100 spadają po minutach Fed wskazujących na dalsze stopy procentowe"
   },
   "notified_events": [
     {
@@ -2682,7 +2686,7 @@
       "id": "6b3db1fefbdad244",
       "title_original": "S&P 500 Premarket Movers for December 31: Energy Gains, Airlines Decline",
       "title_pl": "Zmiany przed sesją S&P 500 na 31 grudnia: zyski energii, spadek linii lotniczych",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQT1BxRkRPS2tCeGhOTlFLT21IODBDeDZhWjhRT0Rxb3lNVkMzaE9PRkN6TkxJNXFHbzVnaDZzaDg4dWRNMExCQ0JYV0dBb1ZMQ1kzaWpLSktmRHdoYmFMTGE5clNFSmloV1hTMHBkUGk5Z25zdFdKblpycVA2X1ZxaWkxWjdpckMxOW5QWWM0SktyR0ZTSjZIQzhxRlJtOFl0czdlVkV6YWZFdENMX1ZnYVZqUDc0Ulp5bGYxYw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQb0NDSFB2cHpLTk5rczN3OEVlRC12a2hHNFd3T3FtUFgySS1JRjh1VzVCOTdGRGlDdDZQNXZnLVZlOGFoUUFlNUpQeWh3Qkc0ZVBBX2w4QXF6bjQwa3JibGVlM3g1ZloxYTdzQlNydGJXOGdPX2Z1OWtOTk55d1lYNDdUS2o0UDFzZ01aMGV4R1h4NVBfU19jYlVMbHUwa282MUZlREgxamF3VXg4eW52dnBZQ1FuYVRHbXNUTA?oc=5",
       "published_at": "2026-12-31T14:35+01:00",
       "impact": 1
     },
@@ -2749,6 +2753,22 @@
       "url": "",
       "published_at": "2026-12-31T16:41+01:00",
       "impact": 4
+    },
+    {
+      "id": "16384e4f25a14bab",
+      "title_original": "Your 'Safe' NRG Stock Now Falls With Nvidia",
+      "title_pl": "Twoje „bezpieczne” zapasy NRG są teraz dostępne w ofercie Nvidii",
+      "url": "https://www.trefis.com/stock/nrg/articles/640747/your-safe-nrg-stock-now-falls-with-nvidia/2026-12-31?.tsrc=rss",
+      "published_at": "2026-12-31T16:45+01:00",
+      "impact": 2
+    },
+    {
+      "id": "274a29c4b9821a25",
+      "title_original": "Stock Market Today: Dow Jones, S&P 500, Nasdaq 100 Futures Fall After Fed Minutes Hint at Further Rate Hi",
+      "title_pl": "Dzisiejsza giełda: Dow Jones, S&P 500, Nasdaq 100 spadają po minutach Fed wskazujących na dalsze stopy procentowe",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPZTFjYTMtckx2cUNiWTFMQTBoZTdmTDdSUm5jWm0yT3hseE1VSUV4VlM0YlRkcnRwU0dqTUpMRWhPeXZocUpoOXNsaHluNmFsMlp1TWJnd3dxY205RFdpWDF1ZGlPa0V3YmdsUXRsN2VDajB4NHRTWVF2MEZYNzUtNjdNbXJ4UVo4OEV4anNLYTg4VzhILTk2N2R3NU90YUZtQlpzbkN3TUE5bHcyeFo2aGZ2cDJkRjgxb0lGcFg0bjQ1UHRJTUlMTUhLM2RUenhTX0N0Mlpvekl4eUtoSDNlVGlNVTNUVjNtYUJWME1yT2ZEMmktaGhpVDRWcHpScHM5?oc=5",
+      "published_at": "2026-12-31T14:39+01:00",
+      "impact": 1
     }
   ],
   "push_retry": {}
