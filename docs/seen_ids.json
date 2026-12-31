@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-31T08:31:21+00:00",
+  "updated_at": "2026-12-31T08:35:56+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -471,7 +471,8 @@
     "0d9d18f747ff44b2": "2026-12-31T08:05:57+00:00",
     "d2ae41821d2a0fa8": "2026-12-31T08:11:07+00:00",
     "4808c0a797b5921d": "2026-12-31T08:16:05+00:00",
-    "c56b5700269f406b": "2026-12-31T08:31:21+00:00"
+    "c56b5700269f406b": "2026-12-31T08:31:21+00:00",
+    "dd84228601cd4179": "2026-12-31T08:35:56+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -919,7 +920,8 @@
     "Secret RAND Study: US Missile Stocks Run Low": "Tajne badanie RAND: amerykańskie zapasy pocisków kurczą się",
     "Trump Signs DEATH BETS Act: War, Assassination and Death Contracts Banned": "Trump podpisuje ustawę DEATH BETS Act: zakazane wojny, zamachy i umowy o śmierć",
     "Wall Street Rallies to Close Shortened Week as AI Stocks Rebound Despite Nvidia Drag": "Wall Street kończy skrócony tydzień wzrostami, a akcje spółek z branży sztucznej inteligencji odrabiają straty pomimo negatywnego wpływu Nvidii",
-    "Global copper stocks soar as U.S. tariff decision lifts metal prices": "Globalne zapasy miedzi rosną po decyzji celnej USA podnoszącej ceny metali"
+    "Global copper stocks soar as U.S. tariff decision lifts metal prices": "Globalne zapasy miedzi rosną po decyzji celnej USA podnoszącej ceny metali",
+    "The Fed changes its inflation diagnosis": "Fed zmienia swoją diagnozę inflacyjną"
   },
   "notified_events": [
     {
@@ -2191,7 +2193,7 @@
     {
       "id": "1fd9ece26a499feb",
       "title_original": "Saudi-led coalition: intercepted ballistic missile launched by Yemen's Houthis toward Riyadh",
-      "title_pl": "Koalicja pod wodzą Saudyjczyków przechwyciła pocisk balistyczny Houthi w kierunku Rijadu",
+      "title_pl": "Koalicja pod wodzą Saudyjczyków przechwyciła pocisk balistyczny Houthi",
       "url": "https://www.financialjuice.com/News/9912307/Saudi-led-coalition-intercepted-ballistic-missile-launched-by-Yemens-Houthis-toward-Riyadh.aspx?xy=rss",
       "published_at": "2026-12-31T01:29+01:00",
       "impact": 3
@@ -2407,7 +2409,7 @@
     {
       "id": "82071ae5ad9dd285",
       "title_original": "Iran Army: 7 tankers caught fire after hitting naval mines in the Strait of Hormuz since 23:30 on Wednesday - State media",
-      "title_pl": "Armia Iranu: 7 tankowców zapaliło się po uderzeniu min w Cieśninie Ormuz",
+      "title_pl": "Armia Iranu: 7 tankowców w płomieniach po uderzeniu w miny w Cieśninie Ormuz",
       "url": "https://www.financialjuice.com/News/9912599/Iran-Army-7-tankers-caught-fire-after-hitting-naval-mines-in-the-Strait-of-Hormuz-since-2330-on-Wednesday---State-media.aspx?xy=rss",
       "published_at": "2026-12-31T07:20+01:00",
       "impact": 3
@@ -2423,7 +2425,7 @@
     {
       "id": "bc834c1728ac77b9",
       "title_original": "‘Good news’ coming: China teases chip gains at Z.ai amid tightening US curbs",
-      "title_pl": "Chiny zapowiadają postępy w dziedzinie chipów w obliczu zaostrzających się amerykańskich ograniczeń",
+      "title_pl": "Chiny zapowiadają postępy w dziedzinie chipów pomimo amerykańskich sankcji",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWF9ScFZlUURoS2ZRa18xOGVlY2V4ZjZ5ZWIzRWZIdjZfeHJZaE9QS28tZzNWc1RLRG14VW5YQjl4M1I5YWpmNEVZTUI4YkpqREZkRlVMYTZTNEduOXNtMUlZT2ZFSWRfbmpyempKZTRmcDM3cFJXSVVabTZZa0NUd2RlSXBsUVJtY2RQWUNkbGpRWGRWOHZuenowMkpDTHp0UExtVy1QQmh1bGlGWWpJQlowckhTdmxSQTF0ctIBvAFBVV95cUxQLVNhd2VweEVmcW5pSzE2REFsTUpkQ2xPS1VFTG1QcnpQMU1vU0hKQWJlMUFtaV9XMDU0Vzl2UC1iejAxYkdkdFpLXy1RNmh3U04yZVY5V200V1RMMjZ3bm1QUmZyMENrZnJSRjBUaEgwYU53cF9IMFFWNVN2T0RxU0RISTI1TC10QS16RC1OYmgtaWRqYXJYY2NIbkpSUEc4YmhEOVl0MmV1eURuUXhlOVVOOTRPY3o2MzNfOA?oc=5",
       "published_at": "2026-12-31T08:00+01:00",
       "impact": 1
@@ -2459,6 +2461,14 @@
       "url": "https://www.investing.com/news/stock-market-news/chinese-copper-stocks-surge-as-us-tariff-decision-lifts-metal-prices-5108460",
       "published_at": "2026-12-31T09:25+01:00",
       "impact": 3
+    },
+    {
+      "id": "dd84228601cd4179",
+      "title_original": "The Fed changes its inflation diagnosis",
+      "title_pl": "Fed zmienia swoją diagnozę inflacyjną",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZmVEeXUzUTgyUDBHNHdTZXc1d2VYOVJScmZrV3RhaGUyZ2xMZHdZMmJ0SHc2eVRJb0tmdk5KNl9Ma29BUmxOcmVSb09zZnJoRjBsb3pkdS1vZ1N2TUJGeVJIZ3ZTQmIxWFNHQk5ERHlQU25ZaC1IalFnOVJ3Mm83T3JfUmpjWHhzUlBFbjhZNndudGh2bjBB?oc=5",
+      "published_at": "2026-12-31T09:32+01:00",
+      "impact": 1
     }
   ],
   "push_retry": {}
