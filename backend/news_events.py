@@ -210,9 +210,67 @@ def _time(n):
                 pass
     return None
 
+TARIFF_IMPORT_CASE = rx(
+    r"\b((?:cło|cła|ceł|cłom|cłami|taryf\w*)(?:\s+(?:w wysokości\s+)?\d+(?:[,.]\d+)?\s*%?)?\s+na\s+)(imporcie|eksporcie)\b"
+)
+FED_UNCERTAINTY = rx(
+    r"^\s*(?:financialjuice\s*:\s*|breaking\s*:\s*)*"
+    r"(?:(?:fed(?:eral reserve)?|fomc)(?:\s+\w+){0,2}\s+minutes\b|"
+    r"minutes (?:of|from) (?:the )?(?:fed|fomc|federal reserve)\b|protok\w*\s+(?:z\s+\w+\s+)?fed\b)"
+)
+EXPLICIT_FED_POLICY = rx(
+    r"\b(?:hawkish|dovish|hikes?|hiking|cuts?|tighten\w*|eas(?:e|es|ing))\b|"
+    r"jastrzęb\w*|gołęb\w*|podwyż\w*|obniż\w*\s+stóp"
+)
+
+
+def is_uncertain_fed_minutes(t: str) -> bool:
+    t = str(t or "").replace("’", "'")
+    return bool(
+        FED_UNCERTAINTY.search(t)
+        and re.search(r"\b(?:uncertain\w*|unsure|unclear)\b|\bniepewno\w*", t, re.I)
+        and not EXPLICIT_FED_POLICY.search(t)
+        and not BROAD.search(t)
+    )
+
+
+def fix_tariff_grammar(text):
+    if not isinstance(text, str):
+        return text
+    return TARIFF_IMPORT_CASE.sub(
+        lambda m: m.group(1) + ("import" if m.group(2).lower() == "imporcie" else "eksport"), text)
+
+
+def correct_wording(n):
+    if not isinstance(n, dict) or special(n):
+        return n
+    for key in ("title_pl", "summary_pl"):
+        if isinstance(n.get(key), str):
+            n[key] = fix_tariff_grammar(n[key])
+    t = title(n)
+    if t.startswith("Gold and silver extend losses as hawkish Fed minutes sink Wall Street, crude oil tumbles"):
+        n["title_pl"] = "Złoto i srebro dalej tracą, a jastrzębi protokół Fed obniża notowania na Wall Street; ropa spada"
+    if is_uncertain_fed_minutes(t):
+        n["direction"] = "NEUTRALNY"
+        n["sentiment_pl"] = "NEUTRALNA"
+        if re.search(r"energy prices", t, re.I) and re.search(r"\bAI\b", t) and re.search(r"inflation", t, re.I):
+            n["title_pl"] = "Protokół Fed: duża niepewność, czy ceny energii i zmiany inwestycji w AI pomogą obniżyć inflację"
+            n["summary_pl"] = (
+                "Uczestnicy Fed nie mieli pewności, w jakim stopniu niższe ceny energii i spowolnienie inwestycji w AI "
+                "pomogą obniżyć inflację. Ta informacja nie wskazuje kierunku dla US100."
+            ) if re.search(r"lower energy prices", t, re.I) and re.search(r"moderation in AI", t, re.I) else (
+                "W protokole Fed opisano niepewność dotyczącą wpływu cen energii i inwestycji w AI na inflację. "
+                "Ta informacja nie wskazuje kierunku dla US100."
+            )
+        else:
+            n["summary_pl"] = "W protokole Fed opisano niepewność. Ta informacja nie wskazuje kierunku dla US100."
+    return n
+
+
 def correct(n):
     if not isinstance(n, dict) or special(n):
         return n
+    correct_wording(n)
     t = title(n)
     if t == "US airlines urge Trump not to impose 10% tariffs on imports of Brazilian airplanes":
         n["title_pl"] = "Amerykańskie linie lotnicze apelują do Trumpa, by nie nakładał 10% ceł na import brazylijskich samolotów"

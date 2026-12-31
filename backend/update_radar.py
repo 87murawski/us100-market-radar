@@ -3773,6 +3773,7 @@ def main() -> int:
     prev_analysis = health_check.strip_warning(prev_analysis)
     prev_analysis = macro_release.without_release_sentence(prev_analysis)
     facts = None
+    _snapshot_inputs = None
     try:
         li = live_info if isinstance(live_info, dict) else {}
         psym = market.get("symbol") or "NQ=F"
@@ -3815,6 +3816,13 @@ def main() -> int:
             price_bars_1m=price_1m, price_bars_15m=price_15m,
             level_bars_15m=level_15m, level_last_price=trend.get("close_15m"),
             qqq_bars_1m=qqq_1m, calendar=cal, prev_analysis=prev_analysis)
+        _snapshot_inputs = {
+            "price_bars_1m": price_1m,
+            "price_bars_15m": price_15m,
+            "level_bars_15m": level_15m,
+            "qqq_bars_1m": qqq_1m,
+            "day_range_times": dict(market.get("day_range_times") or {}),
+        }
     except Exception as e:  # noqa
         log("Analiza: nie udało się policzyć faktów:", repr(e))
         facts = None
@@ -4277,6 +4285,13 @@ def main() -> int:
     _suppressed = dict(list(_suppressed.items())[-200:])
     radar["meta"]["suppressed_phone_news_state"] = _suppressed
     radar["suppressed_phone_news"] = list(_suppressed)
+    # Ostatni krok przed zapisem: wszystkie widoczne pola z tego samego zestawu danych.
+    import snapshot_consistency
+    radar = snapshot_consistency.finalize(
+        sys.modules[__name__], radar, max(_final_now, now_utc()),
+        facts=facts, inputs=_snapshot_inputs,
+        calendar=load_json(DOCS / "calendar.json", {}) or {})
+    analysis = radar["analysis"]
     save_json(RADAR_PATH, radar)
     try:
         update_history(radar, prev, now)

@@ -153,6 +153,9 @@ def direction(title):
     ma = nf.parse_macro_actual(title or "")
     if ma:
         return ma["direction"]
+    import news_events
+    if news_events.is_uncertain_fed_minutes(title or ""):
+        return NEUTRAL
     t = normalize(title)
     if not t or has("STRUCTURED", t) or has("hypothetical", t):
         return NEUTRAL
