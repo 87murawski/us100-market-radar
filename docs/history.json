@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-31T15:41:06+01:00",
-  "updated_label": "Historia zaktualizowana: 31.12.2026 15:41 (czas PL)",
+  "updated_at": "2026-12-31T16:01:38+01:00",
+  "updated_label": "Historia zaktualizowana: 31.12.2026 16:01 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-31T14:01:34+00:00",
-  "last_headline_attempt_at": "2026-12-31T14:01:34+00:00",
+  "last_headline_ai_at": "2026-12-31T15:01:38+00:00",
+  "last_headline_attempt_at": "2026-12-31T15:01:38+00:00",
   "last_history_translation_at": "2026-12-30T18:05:55+00:00",
   "items": [
     {
@@ -713,7 +713,7 @@
       "id": "386ac4615cdd1b44",
       "title_pl": "Akcje indyjskich spółek miedziowych rosną po ogłoszeniu przez Trumpa ceł importowych",
       "title_original": "Indian copper stocks surge after Trump announces import tariffs",
-      "summary_pl": "Istotna wiadomość rynkowa (Google News Geopolitics / TradingView) – warto obserwować reakcję US100.",
+      "summary_pl": "Nowe cła na surowce podnoszą koszty produkcji, co jest niekorzystne dla US100. Wzrost cen surowca lub lokalnych spółek nie oznacza korzyści dla indeksu.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -727,7 +727,8 @@
       "datetime_pl": "31.12.2026 05:55",
       "source": "Google News Geopolitics / TradingView",
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOY0dwNW90Z0xmRlBqVHNLUmkwZVJUSS1qdVB2SHpJUHhUN2ZTNzdpVDkweFp5dUlqM3dSV1h5RmdabHlrUWNfR3lLY3piM0xyOE9kY3JNam00WGpya0o5b2g5R2hWS0lDc2ZvUWVGRzJTLWdIN2FwNUtZLXY0Y1cybXlIdmczOUwwemRpTHZDV3hwZWFFbk9pZ2piLWhrcERZeVdiZF9nUUJBb1ZWUjhlSWFBS3l1QU1IQl9OX3BaMEg4ZWNyMjhuZkw2eEpaZw?oc=5",
-      "ai": "fallback"
+      "ai": "fallback",
+      "market_contradiction": true
     },
     {
       "id": "976e4773017ecf67",
@@ -4578,9 +4579,9 @@
     {
       "date": "2026-12-31",
       "date_pl": "czwartek, 31.12.2026",
-      "headline_pl": "Rentowność 10-letnich obligacji USA rośnie powyżej 5; Bank Korei (BOK) stoi przed dylematem podwyżki stóp procentowych, inflacja utrzymuje się w pobliżu 3%",
-      "headline_source": "fallback",
-      "items_sig": "3ef3a822b695",
+      "headline_pl": "Wall Street notuje słaby koniec roku pod wpływem obaw o sztuczną inteligencję, politykę Fed i rosnące ceny ropy",
+      "headline_source": "gemini",
+      "items_sig": "fea6d18f2528",
       "items": [
         {
           "id": "09d448b7484b54f9",
@@ -5288,7 +5289,7 @@
           "id": "386ac4615cdd1b44",
           "title_pl": "Akcje indyjskich spółek miedziowych rosną po ogłoszeniu przez Trumpa ceł importowych",
           "title_original": "Indian copper stocks surge after Trump announces import tariffs",
-          "summary_pl": "Istotna wiadomość rynkowa (Google News Geopolitics / TradingView) – warto obserwować reakcję US100.",
+          "summary_pl": "Nowe cła na surowce podnoszą koszty produkcji, co jest niekorzystne dla US100. Wzrost cen surowca lub lokalnych spółek nie oznacza korzyści dla indeksu.",
           "category": "RYNEK",
           "impact": 3,
           "direction": "SPADKOWY",
@@ -5302,7 +5303,8 @@
           "datetime_pl": "31.12.2026 05:55",
           "source": "Google News Geopolitics / TradingView",
           "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOY0dwNW90Z0xmRlBqVHNLUmkwZVJUSS1qdVB2SHpJUHhUN2ZTNzdpVDkweFp5dUlqM3dSV1h5RmdabHlrUWNfR3lLY3piM0xyOE9kY3JNam00WGpya0o5b2g5R2hWS0lDc2ZvUWVGRzJTLWdIN2FwNUtZLXY0Y1cybXlIdmczOUwwemRpTHZDV3hwZWFFbk9pZ2piLWhrcERZeVdiZF9nUUJBb1ZWUjhlSWFBS3l1QU1IQl9OX3BaMEg4ZWNyMjhuZkw2eEpaZw?oc=5",
-          "ai": "fallback"
+          "ai": "fallback",
+          "market_contradiction": true
         },
         {
           "id": "976e4773017ecf67",
