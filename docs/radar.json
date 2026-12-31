@@ -1,25 +1,25 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-31T03:16:03+01:00",
-  "updated_time_pl": "03:16",
-  "updated_label": "Aktualizacja: 03:16 (czas PL)",
+  "updated_at": "2026-12-31T03:21:11+01:00",
+  "updated_time_pl": "03:21",
+  "updated_label": "Aktualizacja: 03:21 (czas PL)",
   "market": {
     "symbol": "NQ=F",
-    "label": "US100 (NQ=F · CNBC · notowanie z 03:14, sprzed 2 min · nie XTB)",
-    "price": 27801.25,
-    "price_pl": "27 801,2",
+    "label": "US100 (NQ=F · CNBC · notowanie z 03:19, sprzed 2 min · nie XTB)",
+    "price": 27810.75,
+    "price_pl": "27 810,8",
     "prev_close": 27795.5,
-    "change_pct": 0.021,
-    "change_pl": "+0,02% · vs NQ=F na zamknięciu sesji USA",
+    "change_pct": 0.055,
+    "change_pl": "+0,06% · vs NQ=F na zamknięciu sesji USA",
     "market_open": true,
     "data_stale": false,
     "status": "OTWARTY",
-    "last_trade_pl": "31.12.2026 03:14",
-    "last_trade_ts": 1798683240,
+    "last_trade_pl": "31.12.2026 03:19",
+    "last_trade_ts": 1798683540,
     "day_high": 27843.75,
     "day_low": 27764.5,
     "data_ok": true,
-    "note": "Cena kontraktu futures NQ=F z CNBC: notowanie z 03:14, sprzed 2 min; może różnić się od XTB. Tendencja i strzałka 'teraz' są liczone z NQ=F. Zmiana vs NQ=F na zamknięciu sesji USA: 27 795,50.",
+    "note": "Cena kontraktu futures NQ=F z CNBC: notowanie z 03:19, sprzed 2 min; może różnić się od XTB. Tendencja i strzałka 'teraz' są liczone z NQ=F. Zmiana vs NQ=F na zamknięciu sesji USA: 27 795,50.",
     "live_qqq": null,
     "change_reference": "vs NQ=F na zamknięciu sesji USA",
     "delay_minutes": 2,
@@ -28,27 +28,27 @@
     "day_range_provider": "CNBC",
     "change_basis": {
       "symbol": "NQ=F",
-      "price": 27801.25,
+      "price": 27810.75,
       "reference": 27795.5
     },
     "futures_selection": {
       "Yahoo Finance": "2026-12-31T03:04:59+01:00",
-      "CNBC": "2026-12-31T03:14:00+01:00",
+      "CNBC": "2026-12-31T03:19:00+01:00",
       "selected": "CNBC"
     }
   },
   "trend": {
     "status": "BRAK PRZEWAGI",
-    "basis": "Trend: NQ=F (notowanie z 03:14, sprzed 2 min) · 15m",
-    "detail": "EMA20 < EMA50 · RSI 49",
-    "ema5": 27792.75,
-    "ema20": 27794.47,
-    "ema50": 27856.19,
-    "rsi14": 48.8,
-    "atr14": 41.24,
-    "ema_gap_atr": -1.496,
-    "ema20_slope_1h": -1.84,
-    "close_15m": 27801.25,
+    "basis": "Trend: NQ=F (notowanie z 03:19, sprzed 2 min) · 15m",
+    "detail": "EMA20 < EMA50 · RSI 51",
+    "ema5": 27798.75,
+    "ema20": 27796.02,
+    "ema50": 27854.41,
+    "rsi14": 51.2,
+    "atr14": 40.1,
+    "ema_gap_atr": -1.456,
+    "ema20_slope_1h": 0.69,
+    "close_15m": 27810.75,
     "strength": 50,
     "confirmed": false,
     "edge_strong": false,
@@ -58,8 +58,8 @@
       "status": "KONSOLIDACJA",
       "label": "teraz",
       "basis": "1m · ostatnie 25 min · NQ=F",
-      "bar_ts": 1798683240,
-      "range_high": 27810.0,
+      "bar_ts": 1798683540,
+      "range_high": 27823.75,
       "range_low": 27777.25,
       "source": "NQ=F"
     }
@@ -494,14 +494,14 @@
     }
   ],
   "analysis": {
-    "text_pl": "(03:01) NQ=F: 27 785,0 (-0,04% dziś), CNBC, notowanie z 03:00, sprzed 1 min, nie XTB; ostatnio +2 pkt w 30 min, -32 pkt w 60 min; zakres dnia 27 764,5 (00:15) do 27 843,8 (00:30) według NQ=F. Najbliższe poziomy w skali NQ=F: wsparcie 27 764,5 (lokalny dołek 15m z 02:30 / lokalny dołek 15m z 00:15), opór 27 792,9 (EMA20 / poprzednie zamknięcie). Tendencja 15m: brak wyraźnej przewagi żadnej ze stron (RSI 45). Ostatnia ważna wiadomość (01:30): „Amerykańskie linie lotnicze wzywają Trumpa do rezygnacji z cł na brazylijskie samoloty”; dalej liczy się utrzymanie 27 764,5 lub wybicie 27 792,9.",
+    "text_pl": "(03:21) NQ=F: 27 810,8 (+0,05% dziś), CNBC, notowanie z 03:19, sprzed 2 min, nie XTB; ostatnio +24 pkt w 30 min, +16 pkt w 60 min; zakres dnia 27 764,5 (00:15) do 27 843,8 (00:30) według NQ=F. Najbliższe poziomy w skali NQ=F: wsparcie 27 796,0 (EMA20 / poprzednie zamknięcie), opór 27 832,0 (lokalny szczyt 15m z 02:00 / lokalny dołek 15m z 30.12 17:45). Tendencja 15m: brak wyraźnej przewagi żadnej ze stron (RSI 51). Ostatnia ważna wiadomość (01:30): „Amerykańskie linie lotnicze proszą Trumpa o brak cł na brazylijskie samoloty”; dalej liczy się utrzymanie 27 796,0 lub wybicie 27 832,0.",
     "source": "fallback",
-    "generated_at_pl": "03:01",
-    "generated_at": "2026-12-31T02:01:53+00:00",
+    "generated_at_pl": "03:21",
+    "generated_at": "2026-12-31T02:21:11+00:00",
     "concrete": true,
     "analysis_version": 8,
     "facts_sig": {
-      "price": 27785.0,
+      "price": 27810.75,
       "trend": "BRAK PRZEWAGI",
       "move_now": "KONSOLIDACJA",
       "price_symbol": "NQ=F",
@@ -514,18 +514,18 @@
       ],
       "price_provider": "CNBC"
     },
-    "refresh_reason": "kontrola automatyczna: brak oznaczenia nie XTB",
+    "refresh_reason": "ruch ceny",
     "verified_levels": [
-      27785.0,
+      27810.75,
       27795.5,
       27843.75,
       27764.5,
-      27792.9,
-      27855.5,
-      27792.9,
+      27796.0,
+      27854.4,
       27832.0,
-      27764.5,
-      27631.0
+      27843.8,
+      27796.0,
+      27764.5
     ]
   },
   "meta": {
@@ -547,9 +547,9 @@
       "Yahoo Finance AAPL: 20",
       "Yahoo Finance MSFT: 20",
       "Google News Nasdaq: 100",
-      "Google News Fed: BLAD HTTPError",
+      "Google News Fed: 100",
       "Google News Big Tech: 100",
-      "Google News Geopolitics: 64",
+      "Google News Geopolitics: 63",
       "Federal Reserve: 20"
     ],
     "push_sent": [],
@@ -739,22 +739,18 @@
     "push_retry": {}
   },
   "health": {
-    "status": "warning",
-    "checked_at": "2026-12-31T03:16:07+01:00",
-    "message_pl": "Radar działa z ograniczeniami: Niedostępne źródła wiadomości: 1 z 18.",
-    "issues": [
-      {
-        "code": "feeds_partial",
-        "severity": "warning",
-        "message": "Niedostępne źródła wiadomości: 1 z 18."
-      }
+    "status": "ok",
+    "checked_at": "2026-12-31T03:21:15+01:00",
+    "message_pl": "Automatyczna kontrola danych: wszystko w porządku.",
+    "issues": [],
+    "auto_fixes": [
+      "poprawiono zapis zmiany dziennej"
     ],
-    "auto_fixes": [],
     "price_checks": [
       {
         "source": "^NDX",
         "type": "cena kontraktu względem indeksu",
-        "difference_pct": 0.893,
+        "difference_pct": 0.927,
         "ok": true
       }
     ],
