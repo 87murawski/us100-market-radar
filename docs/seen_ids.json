@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-31T13:31:27+00:00",
+  "updated_at": "2026-12-31T13:35:52+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -504,7 +504,8 @@
     "7acc3a8bd3f157e0": "2026-12-31T13:05:56+00:00",
     "cal_rem_ccaf9187ee04": "2026-12-31T13:16:09+00:00",
     "6c434f393fc3fdb6": "2026-12-31T13:21:01+00:00",
-    "8a0d1e37dded2f77": "2026-12-31T13:31:27+00:00"
+    "8a0d1e37dded2f77": "2026-12-31T13:31:27+00:00",
+    "15e37a1063ba1cf7": "2026-12-31T13:35:52+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -2686,18 +2687,26 @@
       "title_pl": "Wnioski o zasiłek dla bezrobotnych (USA): 188k (prognoza 190k, poprzednio 181k), poniżej prognozy",
       "url": "https://www.financialjuice.com/News/9912945/US-Initial-Jobless-Claims-Actual-188k-Forecast-190k-Previous-181k-Revised-182k.aspx?xy=rss",
       "published_at": "2026-12-31T14:30+01:00",
+      "impact": 2
+    },
+    {
+      "id": "15e37a1063ba1cf7",
+      "title_original": "US Continued Jobless Claims Actual 1.637M (Forecast 1.6545M, Previous 1.652M, Revised 1.638M)",
+      "title_pl": "Wnioski o zasiłek dla bezrobotnych (USA): 1,637 mln (prognoza 1,6545 mln, poprzednio 1,652 mln), poniżej prognozy",
+      "url": "https://www.financialjuice.com/News/9912946/US-Continued-Jobless-Claims-Actual-1637M-Forecast-16545M-Previous-1652M-Revised-1638M.aspx?xy=rss",
+      "published_at": "2026-12-31T14:30+01:00",
       "impact": 2,
       "macro_actual": {
         "label_pl": "Wnioski o zasiłek dla bezrobotnych (USA)",
-        "actual": "188k",
-        "forecast": "190k",
-        "previous": "181k",
-        "diff": -2.0,
+        "actual": "1.637M",
+        "forecast": "1.6545M",
+        "previous": "1.652M",
+        "diff": -0.01750000000000007,
         "big_surprise": false,
         "surprise_pl": "poniżej prognozy",
         "impact": 3,
         "direction": "NEUTRALNY",
-        "title_pl": "Wnioski o zasiłek dla bezrobotnych (USA): 188k (prognoza 190k, poprzednio 181k) – poniżej prognozy"
+        "title_pl": "Wnioski o zasiłek dla bezrobotnych (USA): 1,637M (prognoza 1,6545M, poprzednio 1,652M) – poniżej prognozy"
       }
     }
   ],
