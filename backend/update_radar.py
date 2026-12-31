@@ -2008,6 +2008,19 @@ def reconcile_analysis_with_live(analysis: dict, facts: dict | None, trend: dict
             "facts_sig": analysis_concrete.facts_sig(facts),
             "refresh_reason": "zmiana dostawcy ceny",
         }
+    # Analiza automatyczna nie zużywa limitu Gemini: aktualizuj jej liczby przy każdym przebiegu.
+    if analysis.get("source") == "fallback" and analysis.get("concrete"):
+        body = analysis_concrete.strip_arrow_mentions(analysis_concrete.fallback_concrete(facts))
+        gen_pl = pl_time(now)
+        refreshed = dict(analysis)
+        refreshed.pop("verified_levels", None)
+        refreshed.update({
+            "text_pl": f"({gen_pl}) {analysis_concrete.strip_time_prefix(body)}",
+            "generated_at_pl": gen_pl,
+            "generated_at": now.isoformat(timespec="seconds"),
+            "facts_sig": analysis_concrete.facts_sig(facts),
+        })
+        return refreshed
     age = _minutes_since(analysis.get("generated_at"), now)
     arrow_now = (trend.get("move_now") or {}).get("status")
     arrow_changed = bool(sig) and sig.get("move_now") != facts.get("move_now")
