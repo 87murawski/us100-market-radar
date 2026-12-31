@@ -164,6 +164,8 @@ def polish(original: str, text: str) -> str:
     if re.search(r"willing and serious", o, re.I):
         s = re.sub(r"jeśli USA będą poważne", "jeśli USA są gotowe i poważnie podchodzą do rozmów", s)
     s = fix_stock_translation(o, s)
+    import news_quality_evening
+    s = news_quality_evening.polish(o, s)
     # Końcówki „FCX, N” i podobne to ucięte listy instrumentów dodane przez agregator.
     if re.search(r"\s[—–-]\s+[A-Z]{1,5}(?:,\s*[A-Z]{0,5})+\s*$", o):
         s = re.sub(r"\s+[—–-]\s+[A-Z]{1,5}(?:,\s*[A-Z]{0,5})+\s*$", "", s)

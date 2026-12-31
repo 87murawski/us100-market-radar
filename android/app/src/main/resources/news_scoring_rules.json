@@ -63,7 +63,7 @@
     "YIELD_SPIKE": "(yields?|treasury)\\b.{0,40}(spike|soar|surge|jump|shoot|highest since|hit .{0,10}high)|(spike|soar|surge|jump) .{0,20}yields",
     "SUDDEN_AI": "cut(s|ting)? .{0,30}off|cuts? access|covert|secret|breach|hack|ban(s|ned)?|probe|lawsuit|antitrust|halts?|suspend",
     "OFFICIAL_COMMENT": "^(trump|president|white house|rubio|bessent|lutnick|musk|[A-Z][a-z]+'s [A-Z])|\\b(trump|rubio|bessent|lutnick|powell)\\s*:",
-    "STRUCTURED": "\\bstructured\\s+(?:notes?|products?)\\b|\\bnotes?\\s+(?:offer\\w*|paying|pay|linked)\\b.{0,80}\\b(?:return|yield|coupon|%)|\\b(?:autos?callable|autocallable)\\b|\\b(?:buy|sell)\\s+(?:the\\s+)?(?:new\\s+)?(?:certificate|certificates)\\b|\\bthink you can\\b|\\bmissing\\b.{0,80}\\bbest days\\b|\\bshould (?:you|i) (?:buy|invest)\\b|\\bshould not buy\\b|\\banalysts? (?:think|believe)\\b|\\bhistory (?:suggests|says)\\b|\\bhere'?s my pick\\b|\\bread this before\\b|\\bhow to trade\\b|\\bstocks? to (?:buy|watch|own)\\b|\\b\\d+ (?:\\w+ ){0,4}stocks\\b|\\bkey takeaways\\b|401\\(k\\)|\\bmy prediction\\b|\\bcould double\\b|\\bmotley fool\\b|\\bstrategist sees\\b|here'?s what .{0,60} means for|\\bhow .{0,90} (?:reacted|performed)\\b",
+    "STRUCTURED": "\\bstructured\\s+(?:notes?|products?)\\b|\\bnotes?\\s+(?:offer\\w*|paying|pay|linked)\\b.{0,80}\\b(?:return|yield|coupon|%)|\\b(?:autos?callable|autocallable)\\b|\\b(?:buy|sell)\\s+(?:the\\s+)?(?:new\\s+)?(?:certificate|certificates)\\b|\\bthink you can\\b|\\bmissing\\b.{0,80}\\bbest days\\b|\\bshould (?:you|i) (?:buy|invest)\\b|\\bshould not buy\\b|\\banalysts? (?:think|believe)\\b|\\bhistory (?:suggests|says)\\b|\\bhere'?s my pick\\b|\\bread this before\\b|\\bhow to trade\\b|\\bstocks? to (?:buy|watch|own)\\b|\\b(?!20\\d{2}\\b)\\d+ (?:\\w+ ){0,4}stocks\\b|\\bkey takeaways\\b|401\\(k\\)|\\bmy prediction\\b|\\bcould double\\b|\\bmotley fool\\b|\\bstrategist sees\\b|here'?s what .{0,60} means for|\\bhow .{0,90} (?:reacted|performed)\\b",
     "HAWKISH_OLD": "\\b(?:fed|fomc|federal reserve)\\b.{0,100}(?:(?:lean\\w*|bias\\w*|inclin\\w*|open)\\s+(?:to|toward|towards)\\s+(?:more|further|additional)?\\s*(?:rate\\s+)?hikes?|(?:see|sees|expect\\w*|signal\\w*|support\\w*|favor\\w*|favour\\w*|back\\w*|consider\\w*)\\s+(?:more|further|additional|another|a|an)?\\s*(?:\\d+[- ]basis[- ]point\\s+)?(?:rate\\s+)?hikes?|hawkish)|\\bhawkish\\s+(?:fed|fomc)\\b|\\b(?:fed|fomc)\\b.{0,80}heightened inflation concern",
     "FALLING_YIELDS": "^(?:(?:us|u\\.s\\.)\\s+)?(?:(?:\\d+-year)\\s+)?(?:treasury|bond|treasuries)\\s+(?:bond\\s+)?yields?\\s+(?:(?:inch|edge|tick|move|drift)\\s+)?(?:lower|fall\\w*|fell|drop\\w*|declin\\w*|eas\\w*|slip\\w*|dip\\w*|retreat\\w*)\\b",
     "purpose": "(?:\\b(?:in order )?to|\\bso as to|\\baimed at|\\bin an effort to)\\s+(?:keep|bring|get|put|hold|curb|tame|control|contain|fight|combat|reduce|lower|cool)\\s+(?:\\w+\\s+){0,2}inflation(?:\\s+(?:under control|in check|to .{0,15}))?|(?:aby|żeby|w celu|by)\\s+(?:utrzymać|utrzymania|utrzymać|przywrócić|zbić|obniżyć|ograniczyć|opanować|zahamować|zwalczyć|kontrolować|okiełznać|powstrzymać|zwalczania|ograniczenia|obniżenia)[^,;.]{0,60}",
@@ -210,7 +210,7 @@
       "name": "advice_evergreen",
       "direction": "NEUTRALNY",
       "require": [
-        "\\bthink you can\\b|\\bmissing\\b.{0,80}\\bbest days\\b|\\bshould (?:you|i) (?:buy|invest)\\b|\\bshould not buy\\b|\\banalysts? (?:think|believe)\\b|\\bhistory (?:suggests|says)\\b|\\bhere'?s what investors should know\\b|\\bhere'?s my pick\\b|\\bread this before\\b|\\bhow to trade\\b|\\bstocks? to (?:buy|watch|own)\\b|\\b\\d+ (?:\\w+ ){0,4}stocks\\b|\\bkey takeaways\\b|401\\(k\\)|\\bmy prediction\\b|\\bcould double\\b|\\bwhat it means for\\b|\\bhere'?s why i\\b|\\bmotley fool\\b|\\bwhy are\\b.{0,80}\\bexplained\\b|\\bsees the s&p 500 plunging\\b|\\bstrategist sees\\b|here'?s what .{0,60} means for|\\bhow .{0,90} (?:reacted|performed)\\b|could mean for|muted impact|doesn.?t move|tightrope|impotent clown|christmas markets|ethereum foundation|polymarket|haiti under section|adjusts tariff measures|terrorist attack warning"
+        "\\bthink you can\\b|\\bmissing\\b.{0,80}\\bbest days\\b|\\bshould (?:you|i) (?:buy|invest)\\b|\\bshould not buy\\b|\\banalysts? (?:think|believe)\\b|\\bhistory (?:suggests|says)\\b|\\bhere'?s what investors should know\\b|\\bhere'?s my pick\\b|\\bread this before\\b|\\bhow to trade\\b|\\bstocks? to (?:buy|watch|own)\\b|\\b(?!20\\d{2}\\b)\\d+ (?:\\w+ ){0,4}stocks\\b|\\bkey takeaways\\b|401\\(k\\)|\\bmy prediction\\b|\\bcould double\\b|\\bwhat it means for\\b|\\bhere'?s why i\\b|\\bmotley fool\\b|\\bwhy are\\b.{0,80}\\bexplained\\b|\\bsees the s&p 500 plunging\\b|\\bstrategist sees\\b|here'?s what .{0,60} means for|\\bhow .{0,90} (?:reacted|performed)\\b|could mean for|muted impact|doesn.?t move|tightrope|impotent clown|christmas markets|ethereum foundation|polymarket|haiti under section|adjusts tariff measures|terrorist attack warning"
       ]
     },
     {
@@ -324,6 +324,79 @@
       "exclude": [
         "\\b(?:but|then)\\b.{0,40}\\b(?:fall\\w*|fell|drop\\w*|slid\\w*)\\b"
       ]
+    },
+    {
+      "name": "fed_warns_economic_risk",
+      "direction": "SPADKOWY",
+      "require": [
+        "\\b(?:fed|federal reserve|fomc)\\b.{0,100}\\b(?:as a risk|as risks|as a threat|as threats)\\b|\\b(?:fed|federal reserve|fomc)\\b.{0,45}\\b(?:warns?|warned)\\b.{0,60}\\b(?:risks?|downturn|recession|slowdown)\\b"
+      ],
+      "exclude": [
+        "\\b(?:downplays?|dismiss\\w*|no longer|not a risk)\\b",
+        "^(?:(?:us|u\\.s\\.)\\s+)?(?:wall street|nasdaq|stocks|stock futures|s&p 500)\\s+(?:rise|rises|rally|rallies|gain|gains|rebound|rebounds|higher)\\b"
+      ]
+    },
+    {
+      "name": "market_opening_decline",
+      "direction": "SPADKOWY",
+      "start": "^\\s*(?:(?:financialjuice|breaking|update|snapshot)\\s*:\\s*)*(?:(?:us|u\\.s\\.|american|world|global)\\s+)?(?:wall street|nasdaq(?:[- ]100)?|s&p(?: 500)?|dow(?: jones)?|stock futures|stocks|stock market|equities|markets)\\s+(?:dip|dips|dipped|sink|sinks|sank|plunge|plunges|plunged|tumble|tumbles|tumbled|slump|slumps|slumped|lower|lose|loses|lost|extend losses|struggle|struggles|struggled|stumble|stumbles|stumbled)\\b",
+      "require": [],
+      "exclude": [
+        "\\b(?:mixed|little changed|could|may|might)\\b",
+        "\\?",
+        "\\b(?:but|then)\\b"
+      ]
+    },
+    {
+      "name": "market_opening_gain",
+      "direction": "WZROSTOWY",
+      "start": "^\\s*(?:(?:financialjuice|breaking|update|snapshot)\\s*:\\s*)*(?:(?:us|u\\.s\\.|american|world|global)\\s+)?(?:wall street|nasdaq(?:[- ]100)?|s&p(?: 500)?|dow(?: jones)?|stock futures|stocks|stock market|equities|markets)\\s*,?\\s*(?:rise|rises|rose|rally|rallies|rallied|gain|gains|gained|rebound|rebounds|rebounded|jump|jumps|jumped|climb|climbs|climbed|surge|surges|surged|soar|soars|soared)\\b",
+      "require": [],
+      "exclude": [
+        "\\b(?:mixed|little changed|could|may|might)\\b",
+        "\\?",
+        "\\b(?:but|then)\\b",
+        "\\b(?:fails?|failed|fade|fades|stall\\w*)\\b"
+      ]
+    },
+    {
+      "name": "market_closes_lower_period",
+      "direction": "SPADKOWY",
+      "start": "^\\s*(?:(?:financialjuice|breaking|update|snapshot)\\s*:\\s*)*(?:(?:us|u\\.s\\.|american|world|global|worldwide)\\s+)?(?:wall street|wall st\\.?|nasdaq(?:[- ]100)?|s&p(?: 500)?|dow(?: jones)?|stock futures|stocks|stock market|equities|markets)\\s+(?:(?:is|was)\\s+)?(?:(?:set for|headed for|heading for|on track for|poised for)\\s+(?:its\\s+)?weakest\\b|(?:ends?|ended|finishes|finished|closes?|closed)\\s+(?:(?:the|its)\\s+)?(?:(?:year|day|week|month|session|trading|20\\d\\d)\\s+){0,2}(?:lower|down|in the red|with losses)\\b|bids farewell to 20\\d\\d with losses\\b)",
+      "require": [],
+      "exclude": [
+        "\\b(?:mixed|little changed)\\b",
+        "\\?"
+      ]
+    },
+    {
+      "name": "market_closes_higher_period",
+      "direction": "WZROSTOWY",
+      "start": "^\\s*(?:(?:financialjuice|breaking|update|snapshot)\\s*:\\s*)*(?:(?:us|u\\.s\\.|american|world|global|worldwide)\\s+)?(?:wall street|wall st\\.?|nasdaq(?:[- ]100)?|s&p(?: 500)?|dow(?: jones)?|stock futures|stocks|stock market|equities|markets)\\s+(?:(?:ends?|ended|finishes|finished|closes?|closed)\\s+(?:(?:the|its)\\s+)?(?:(?:year|day|week|month|session|trading|20\\d\\d)\\s+){0,2}(?:higher|up|in the green|with gains)\\b|bids farewell to 20\\d\\d with gains\\b)",
+      "require": [],
+      "exclude": [
+        "\\b(?:mixed|little changed)\\b",
+        "\\?"
+      ]
+    },
+    {
+      "name": "market_faces_pressure",
+      "direction": "SPADKOWY",
+      "require": [
+        "\\b(?:wall street|nasdaq|s&p 500|(?:us|u\\.s\\.) stocks|stock futures|equities)\\s+(?:now\\s+)?faces?\\s+(?:(?:year[- ]end|fresh|renewed|new|growing|increasing|selling)\\s+)*pressure\\b"
+      ],
+      "exclude": [
+        "\\bmixed\\b",
+        "^\\s*.*\\b(?:wall street|nasdaq|stocks)\\s+(?:rise|rises|rally|rallies|gain|gains)\\b"
+      ]
+    },
+    {
+      "name": "stock_falls_with_megacap",
+      "direction": "SPADKOWY",
+      "require": [
+        "\\b(?:stock|shares)\\s+(?:now\\s+)?(?:falls?|fell|drops?|dropped|slides?|slumps?|plunges?)\\s+(?:with|alongside)\\s+(?:nvidia|apple|microsoft|alphabet|google|amazon|meta|tesla|broadcom)\\b"
+      ],
+      "exclude": []
     },
     {
       "name": "oil_rebound_geopolitical_risk",

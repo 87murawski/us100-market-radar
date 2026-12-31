@@ -26,7 +26,7 @@ def _rx(p):
 ADVICE = _rx(
     r"(\?\s*$|^\s*(should|is|are|will|can|could|did|do|does|why|how|what|where|which|would|want)\b|"
     r"should (you|i|investors)|here'?s (why|how|what)|\bprediction\b|\bforecast|\boutlook|"
-    r"stocks? to (buy|watch|own)|\b\d+ (\w+ ){0,3}stocks\b|stock picks?|top picks|picks (and|for)|price targets?|"
+    r"stocks? to (buy|watch|own)|\b(?!20\d{2}\b)\d+ (\w+ ){0,3}stocks\b|stock picks?|top picks|picks (and|for)|price targets?|"
     r"history (says|shows|on)|motley fool|\bzacks\b|simply wall|analysts? (say|think|believe|see|expect)|"
     r"wall street pro|expects? \d+%|could (double|surge|soar|rally|gain|be)|\bin \d+ years\b|by (the end of )?20(2[7-9]|3\d)|"
     r"what to know|what (it|this) means|things to (know|watch)|\bscenarios?\b|games out|op-ed|commentary|opinion:|"
@@ -1343,3 +1343,15 @@ def classify(title: str, desc: str = "") -> dict:
         res = dict(res)
         res["direction"] = rule["direction"]
     return res
+
+
+# 31.12 wieczór: ten sam filtr przed wyborem kandydatów, w historii i przy publikacji.
+_classify_before_evening = classify
+
+def classify(title: str, desc: str = "") -> dict:
+    import news_quality_evening
+    reason = news_quality_evening.noise_reason(title or "")
+    if reason:
+        return {"keep": False, "impact": 1, "direction": "NEUTRALNY", "topic": "",
+                "reason": reason}
+    return _classify_before_evening(title, desc)

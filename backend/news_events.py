@@ -106,6 +106,9 @@ def special(n):
 def is_noise(n):
     if not isinstance(n, dict) or special(n):
         return False
+    import news_quality_evening
+    if not n.get("macro_actual") and news_quality_evening.noise_reason(title(n)):
+        return True
     import news_cleanup_midday
     if news_cleanup_midday.is_forum(n) or news_cleanup_midday.is_foreign_year_recap(n):
         return True
@@ -293,6 +296,14 @@ def correct(n):
         return n
     correct_wording(n)
     t = title(n)
+    if n.get("macro_actual"):
+        import news_quality_evening
+        if news_quality_evening.CONTINUED.search(t) and not re.search(r"\binitial\b",t,re.I):
+            ma=dict(n["macro_actual"])
+            for k in ("label_pl","title_pl"):
+                if isinstance(ma.get(k),str):
+                    ma[k]=news_quality_evening.polish(t,ma[k])
+            n["macro_actual"]=ma
     if t == "US airlines urge Trump not to impose 10% tariffs on imports of Brazilian airplanes":
         n["title_pl"] = "Amerykańskie linie lotnicze apelują do Trumpa, by nie nakładał 10% ceł na import brazylijskich samolotów"
     if n.get("macro_actual"):
@@ -675,3 +686,14 @@ def cleanup(items, window_h=24.0):
     for i in remove:
         _remember(result[i])
     return [n for i, n in enumerate(result) if i not in remove]
+
+
+_cleanup_before_evening = cleanup
+
+def cleanup(items, window_h=24.0):
+    import news_quality_evening
+    result = _cleanup_before_evening(items, window_h=window_h)
+    for n in result:
+        if isinstance(n, dict):
+            news_quality_evening.correct(n)
+    return news_quality_evening.dedupe_reactions(result)

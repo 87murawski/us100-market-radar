@@ -1121,7 +1121,7 @@ RELEVANCE = [
     (2, r"earnings|shares|market|investor|economy|economic"),
 ]
 NOISE = r"\b(recipe|horoscope|celebrity|nfl|nba|movie|travel|credit card|best savings|personal finance|retirement|moneyist|secret santa|dividend|declares)\b"
-CLICKBAIT = r"(history says|if a crash|usually costs|analytics: price dynamics|historical data for|price dynamics|quarterly returns|stock forum|i asked chatgpt|according to wall street|what to expect|\b\d+ (\w+ ){0,3}stocks\b|stocks to|bargain|better buy|stock forum|buy ratings|moats|upside|growth stock|reasons why|could surge|could rally|analysts think|analysts believe|takeaways|i'm buying|i’d add|i'd add|favorite stock|momentum stock|incredible|should you buy|prediction:|\bstocks? to (buy|watch|own)|reasons to buy|best \d+ stocks|in \d+ years|what a \$|here.s what|is .* fully valued|could grow into|price target|according to history|opinion:|forget |\?$)"
+CLICKBAIT = r"(history says|if a crash|usually costs|analytics: price dynamics|historical data for|price dynamics|quarterly returns|stock forum|i asked chatgpt|according to wall street|what to expect|\b(?!20\d{2}\b)\d+ (\w+ ){0,3}stocks\b|stocks to|bargain|better buy|stock forum|buy ratings|moats|upside|growth stock|reasons why|could surge|could rally|analysts think|analysts believe|takeaways|i'm buying|i’d add|i'd add|favorite stock|momentum stock|incredible|should you buy|prediction:|\bstocks? to (buy|watch|own)|reasons to buy|best \d+ stocks|in \d+ years|what a \$|here.s what|is .* fully valued|could grow into|price target|according to history|opinion:|forget |\?$)"
 SOURCE_BONUS = {
     "Investing.com": 4,
     "CNBC": 3,
@@ -1272,15 +1272,19 @@ def _keep_case(original: str, replacement: str) -> str:
 
 
 def prepare_for_translation(text: str) -> str:
-    """Tekst dla tłumacza: wojskowe strike/strikes/struck -> attack/attacks/attacked (strajki pracownicze bez zmian)."""
+    """Tekst dla tłumacza: doprecyzowanie pojęć finansowych i militarnych."""
+    import news_quality_evening
+    prepared = news_quality_evening.prepare(text)
     if not is_military_strike(text):
-        return text
-    s = re.sub(r"\bair[ -]?strikes\b", "air attacks", text, flags=re.I)
+        return prepared
+    s = re.sub(r"\bair[ -]?strikes\b", "air attacks", prepared, flags=re.I)
     s = re.sub(r"\bair[ -]?strike\b", "air attack", s, flags=re.I)
     s = re.sub(r"\bstrikes\b", lambda m: _keep_case(m.group(0), "attacks"), s, flags=re.I)
     s = re.sub(r"\bstrike\b", lambda m: _keep_case(m.group(0), "attack"), s, flags=re.I)
     s = re.sub(r"\bstruck\b", lambda m: _keep_case(m.group(0), "attacked"), s, flags=re.I)
     return s
+
+
 
 
 _STRAJK_FORMS = [
@@ -1628,7 +1632,7 @@ def ensure_published_polish(items: list, stored: list | None = None) -> list:
                 _TRANSLATE_STATE["mm_fails"] = 0
                 pl = translate_to_polish(src)
         if src and _valid_translation(src, pl):
-            n["title_pl"] = news_filter.fix_market_translation(src, fix_translation_artifacts(pl))[:200]
+            n["title_pl"] = news_filter.fix_market_translation(src, fix_translation_artifacts(pl))[:800]
             n["translated_by"] = "mt"
         if title_needs_translation(n):
             log("Pominięto wiadomość bez polskiego tłumaczenia:", src)
@@ -1670,7 +1674,7 @@ def rule_translate(title: str) -> str:
 EVERGREEN_PAT = (
     r"(history says|if an? (\w+ ){0,3}crash|usually costs|analytics: price dynamics|historical data for|price dynamics|"
     r"quarterly returns|stock forum|i asked chatgpt|in decades|over the past|what happens next|tend to|"
-    r"history on (their|its) side|\bstocks? to (buy|watch|own)|\b\d+ (\w+ ){0,3}stocks\b|best \d+ stocks|"
+    r"history on (their|its) side|\bstocks? to (buy|watch|own)|\b(?!20\d{2}\b)\d+ (\w+ ){0,3}stocks\b|best \d+ stocks|"
     r"reasons to buy|should you buy|better buy|\bis .{0,40} a buy\b|prediction:|could double|could surge|could soar|"
     r"investment opportunity|what a \$|here.s (why|what)|in \d+ years|by the end of|motley fool|zacks|simply wall st|"
     r"analysts? (think|believe)|price target|how the world.s super rich|why is .{0,40} stock (sliding|moving|falling|rising|up|down)|"
@@ -3528,10 +3532,11 @@ def _main() -> int:
     # wersja 1.8: tylko wiadomości, które realnie mogą poruszyć US100
     feeds_ok = any("BLAD" not in s for s in feed_status)
     relevant_raw = []
+    import news_events as _early_events
     for it in raw_news:
         c = news_filter.classify(it["title"])
         it["_rel"] = c
-        if c["keep"]:
+        if c["keep"] and not _early_events.is_noise(it):
             # wersja 1.9: istotna depesza FinancialJuice ma trafić do kandydatów, nawet gdy nie wymienia Nasdaq ani futures
             if it["source"] == "FinancialJuice":
                 it["relevance"] = it.get("relevance", 0) + 12
@@ -3616,8 +3621,8 @@ def _main() -> int:
         if it["id"] in ai_items:
             rr = ai_items[it["id"]]
             base.update({
-                "title_pl": strip_html(str(rr.get("title_pl") or it["title"]))[:200],
-                "summary_pl": strip_html(str(rr.get("summary_pl") or ""))[:220],
+                "title_pl": strip_html(str(rr.get("title_pl") or it["title"]))[:800],
+                "summary_pl": strip_html(str(rr.get("summary_pl") or ""))[:1000],
                 "category": clean_cat(rr.get("category")),
                 "impact": clamp_impact(rr.get("impact")),
                 "direction": clean_dir(rr.get("direction")),
@@ -3800,7 +3805,7 @@ def _main() -> int:
         source_title = original or current
         pl = translate_to_polish(source_title)
         if pl and pl != source_title:
-            n["title_pl"] = pl[:200]
+            n["title_pl"] = pl[:800]
             n["translated_by"] = "mt"
             translated += 1
     if translated:
@@ -4365,7 +4370,17 @@ def _main() -> int:
         + list(prev.get("news") or [])
     )
     _suppressed.update(_nc_stored.stored_phone_suppressions(_stored_items, radar["news"], _final_now))
-    _suppressed = dict(list(_suppressed.items())[-200:])
+    import news_quality_evening as _nc_evening
+    _ev_hidden = _nc_evening.phone_suppressions(
+        list(_stored_items) + list(raw_news), radar["news"], _final_now)
+    for _t, _stamp in _ev_hidden.items():
+        _suppressed.pop(_t, None)
+        _suppressed[_t] = _stamp
+    _visible_titles = {news_events.title(n) for n in radar["news"] if isinstance(n, dict)}
+    _suppressed = {t: stamp for t, stamp in _suppressed.items() if t not in _visible_titles}
+    # Zachowaj najnowsze wpisy. Telefon odczytuje prostą listę dokładnych nagłówków.
+    if len(_suppressed) > 1500:
+        _suppressed = dict(sorted(_suppressed.items(), key=lambda kv: str(kv[1] or ""))[-1500:])
     radar["meta"]["suppressed_phone_news_state"] = _suppressed
     radar["suppressed_phone_news"] = list(_suppressed)
     # Ostatni krok przed zapisem: wszystkie widoczne pola z tego samego zestawu danych.
@@ -4374,6 +4389,18 @@ def _main() -> int:
         sys.modules[__name__], radar, max(_final_now, now_utc()),
         facts=facts, inputs=_snapshot_inputs,
         calendar=load_json(DOCS / "calendar.json", {}) or {})
+    # Lista blokuje w aplikacji tylko kopie pobrane przez telefon.
+    # Dla tej samej depeszy telefon ma wyświetlić sprawdzoną wersję z serwera.
+    import news_events as _final_events
+    _phone_block = list(radar.get("suppressed_phone_news") or [])
+    _phone_block_set = set(_phone_block)
+    for _n in radar.get("news") or []:
+        if isinstance(_n, dict) and not _final_events.special(_n):
+            _t = _final_events.title(_n)
+            if _t and _t not in _phone_block_set:
+                _phone_block.append(_t)
+                _phone_block_set.add(_t)
+    radar["suppressed_phone_news"] = _phone_block
     analysis = radar["analysis"]
     radar["market"]["reference_check"] = reference_close.require(sys.modules[__name__], radar)
     save_json(RADAR_PATH, radar)
@@ -4583,7 +4610,7 @@ def gemini_translate_titles(records: list, api_key: str) -> dict:
             if isinstance(rr, dict) and rr.get("id") in ids and isinstance(rr.get("title_pl"), str):
                 t = strip_html(rr["title_pl"]).strip()
                 if t and is_polish_text(t):
-                    out[rr["id"]] = t[:200]
+                    out[rr["id"]] = t[:800]
     return out
 
 
@@ -4630,7 +4657,7 @@ def ensure_history_polish(items: list, api_key: str) -> int:
         if pl and pl.strip() != src and (is_polish_text(pl) or pl.strip().lower() != src.lower()):
             # akceptuj tłumaczenie, jeśli różni się od oryginału i nie wygląda na angielski
             if is_polish_text(pl) or not history_title_needs_polish({"title_pl": pl, "title_original": src}):
-                r["title_pl"] = pl.strip()[:200]
+                r["title_pl"] = pl.strip()[:800]
                 r["translated_by"] = "mt"
                 done += 1
     fix_strikes()

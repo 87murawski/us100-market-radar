@@ -251,7 +251,11 @@ def finalize(u, radar: dict, now: datetime, *, facts=None, inputs=None, calendar
         if not hc.countdown(n) and u.title_needs_translation(n):
             continue
         if not hc.countdown(n):
+            import news_quality_evening
+            if not news_events.special(n) and not n.get("macro_actual") and news_quality_evening.noise_reason(news_events.title(n)):
+                continue
             news_events.correct(n)
+            news_quality_evening.correct(n)
         d = n.get("direction")
         if d not in SENTIMENT:
             d = "NEUTRALNY"
