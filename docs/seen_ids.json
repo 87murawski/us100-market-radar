@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-31T18:51:20+00:00",
+  "updated_at": "2026-12-31T18:55:51+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -530,7 +530,8 @@
     "e834c76604666588": "2026-12-31T18:31:18+00:00",
     "60a705179f8587ae": "2026-12-31T18:46:02+00:00",
     "6be4dd4064776389": "2026-12-31T18:51:20+00:00",
-    "2b9675c2b1ecef22": "2026-12-31T18:51:20+00:00"
+    "2b9675c2b1ecef22": "2026-12-31T18:51:20+00:00",
+    "3b3ec40fbb930105": "2026-12-31T18:55:51+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -1032,7 +1033,8 @@
     "Traders expect three Fed rate hikes by June as inflation risks rise": "Traderzy spodziewają się trzech podwyżek stóp procentowych Fed do czerwca w związku ze wzrostem ryzyka inflacji",
     "Trump imposes 15% tariff on refined copper imports, jolting metals and stock markets": "Trump nakłada 15% cło na import rafinowanej miedzi, wstrząsające metale i giełdy",
     "Markets dip, oil prices soar and Treasury yields rise to close out a turbulent 2026": "Rynki spadają, ceny ropy gwałtownie rosną, a rentowności obligacji skarbowych rosną, kończąc burzliwy rok 2026",
-    "Trump: Cuban drones aren't dangerous if known to us - NBC": "Trump: Kubańskie drony nie są niebezpieczne, jeśli są nam znane – NBC"
+    "Trump: Cuban drones aren't dangerous if known to us - NBC": "Trump: Kubańskie drony nie są niebezpieczne, jeśli są nam znane – NBC",
+    "S&P 500 posts weakest year since 2022 with just 5.8% gain as Nvidia drops to $3.2 trillion and Fed hikes rates twice": "S&P 500 notuje najsłabszy rok od 2022 r., osiągając zaledwie 5,8% wzrostu, gdy Nvidia spada do 3,2 biliona dolarów, a Fed dwukrotnie podnosi stopy procentowe"
   },
   "notified_events": [
     {
@@ -2839,6 +2841,14 @@
       "url": "https://247wallst.com/investing/2026/12/31/broadcoms-reported-15-7b-oracle-deal-locks-out-nvidia-buy-the-custom-silicon-breakout/?.tsrc=rss",
       "published_at": "2026-12-31T18:55+01:00",
       "impact": 2
+    },
+    {
+      "id": "3b3ec40fbb930105",
+      "title_original": "S&P 500 posts weakest year since 2022 with just 5.8% gain as Nvidia drops to $3.2 trillion and Fed hikes rates twice",
+      "title_pl": "S&P 500 notuje najsłabszy rok od 2022 r., osiągając zaledwie 5,8% wzrostu, gdy Nvidia spada do 3,2 biliona dolarów, a Fed dwukrotnie podnosi stopy procentowe",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPaDFCQXMwdEhBOTZlU2lOQTdkZGFzX1VKLWhObDV0RVdxNTJ1YmEtai1IQ0s3MnJiTVJnMVJTOExJVUJlUzk0LW9yZDhVZ1NrX20xVG1oSkttT3d2MmRVSEstbmR4YzNraWtTbXBmT1RVaWtWOWUtWU93bmhDcUVqdWRXT29KY085SV9OWFJneTV1Vmc?oc=5",
+      "published_at": "2026-12-31T19:48+01:00",
+      "impact": 3
     }
   ],
   "push_retry": {}
