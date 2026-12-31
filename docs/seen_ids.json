@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-31T21:31:18+00:00",
+  "updated_at": "2026-12-31T21:35:45+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -542,7 +542,9 @@
     "831edf0ed903dc6a": "2026-12-31T20:46:04+00:00",
     "b5f66ec8a6cb4a61": "2026-12-31T21:21:04+00:00",
     "09482c86fd02d7bf": "2026-12-31T21:25:52+00:00",
-    "40bae2edf12bf9a2": "2026-12-31T21:31:18+00:00"
+    "40bae2edf12bf9a2": "2026-12-31T21:31:18+00:00",
+    "8721c780db9e6304": "2026-12-31T21:35:45+00:00",
+    "11a3d27e62dcd92d": "2026-12-31T21:35:45+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -715,7 +717,8 @@
     "30db70211214e661": "2026-12-31T09:41:08+00:00",
     "fcaef84bf607f6a2": "2026-12-31T12:11:09+00:00",
     "e834c76604666588": "2026-12-31T18:31:18+00:00",
-    "d92cdc50ceaa1945": "2026-12-31T19:46:04+00:00"
+    "d92cdc50ceaa1945": "2026-12-31T19:46:04+00:00",
+    "8721c780db9e6304": "2026-12-31T21:35:45+00:00"
   },
   "translations": {
     "Stock Market Today, Dec. 28: Markets Weigh Cuba Strike and Trump’s Chip Bill Reversal as Final Trading Week Begins": "Giełda dzisiaj, 28 grudnia: Rynki grożą strajkiem Kuby i cofnięciem ustawy o chipach Trumpa wraz z rozpoczęciem ostatniego tygodnia handlowego",
@@ -1065,7 +1068,8 @@
     "Dow, S&P 500 and Nasdaq close lower, as stocks end turbulent 2026 on a down note": "Dow, S&P 500 i Nasdaq zamykają się w dół, ponieważ giełdy kończą burzliwy rok 2026 notą spadkową",
     "White House posts revised proclamation removing reference to 35% tariffs on Canadian passenger vehicles and core auto parts": "Biały Dom publikuje zmienioną proklamację, w której usuwa odniesienia do 35% ceł na kanadyjskie samochody osobowe i podstawowe części samochodowe",
     "Trump does not specify effective date for higher Canada tariffs": "Trump nie określa daty wejścia w życie wyższych ceł w Kanadzie",
-    "Morgan Stanley sees three Fed rate hikes by April as inflation fears grow": "Morgan Stanley przewiduje trzy podwyżki stóp procentowych Fed do kwietnia w miarę wzrostu obaw inflacyjnych"
+    "Morgan Stanley sees three Fed rate hikes by April as inflation fears grow": "Morgan Stanley przewiduje trzy podwyżki stóp procentowych Fed do kwietnia w miarę wzrostu obaw inflacyjnych",
+    "Factbox-Airlines suspend flights to Cuba following US military strikes": "Factbox-Airlines zawieszają loty na Kubę w związku z atakami wojskowymi USA"
   },
   "notified_events": [
     {
@@ -2857,6 +2861,22 @@
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdTFtNWV1TVkxa1dvdDdHUnR1VXpQYWtlWTRqOElPWTc0Z1NidWhWZVdSMHo4S3RIbmxkQzRFTVRCVG1zTVo5WXExMC1uYU96NFFCbmk0UjVUdDVIWERtTHFvb0E2NXloRVpJSXg3MFNCVTg4eFREMFVUeUVrZF9vQlNjUVpycmN1VG5vNGk5Q0dJR09vTllqWTlPOWJZUTRaWmo3RWZCLUZQWmczVDc5bVVn?oc=5",
       "published_at": "2026-12-31T22:28+01:00",
       "impact": 3
+    },
+    {
+      "id": "8721c780db9e6304",
+      "title_original": "Factbox-Airlines suspend flights to Cuba following US military strikes",
+      "title_pl": "Factbox-Airlines zawieszają loty na Kubę w związku z atakami wojskowymi USA",
+      "url": "https://www.investing.com/news/stock-market-news/factboxairlines-suspend-flights-to-cuba-following-us-military-strikes-5109185",
+      "published_at": "2026-12-31T22:24+01:00",
+      "impact": 5
+    },
+    {
+      "id": "11a3d27e62dcd92d",
+      "title_original": "Copper prices jump the most since July 2025 after Trump’s 15% tariff",
+      "title_pl": "Ceny miedzi skaczą najbardziej od lipca 2025 r. po nałożeniu przez Trumpa 15% cła",
+      "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+      "published_at": "2026-12-31T20:21+01:00",
+      "impact": 2
     }
   ],
   "push_retry": {}
