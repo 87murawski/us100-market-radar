@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-31T19:30:38+00:00",
+  "updated_at": "2026-12-31T19:35:54+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -532,7 +532,9 @@
     "6be4dd4064776389": "2026-12-31T18:51:20+00:00",
     "2b9675c2b1ecef22": "2026-12-31T18:51:20+00:00",
     "3b3ec40fbb930105": "2026-12-31T18:55:51+00:00",
-    "d7eb908cd320b4d0": "2026-12-31T19:01:37+00:00"
+    "d7eb908cd320b4d0": "2026-12-31T19:01:37+00:00",
+    "385931bc7250101d": "2026-12-31T19:35:54+00:00",
+    "f2cf6cdbbe45e85c": "2026-12-31T19:35:54+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -1039,7 +1041,9 @@
     "Fed officials signal support for future interest rate hikes to curb inflation": "Przedstawiciele Fed sygnalizują wsparcie dla przyszłych podwyżek stóp procentowych w celu ograniczenia inflacji",
     "JetBlue and Frontier plunge over 11% as oil’s surge hits airline and cruise stocks": "JetBlue i Frontier spadły o ponad 11% w wyniku gwałtownego wzrostu cen ropy uderzającego w akcje linii lotniczych i statków wycieczkowych",
     "Copper prices jump the most since July 2025 after Trump’s 15% tariff": "Ceny miedzi skaczą najbardziej od lipca 2025 r. po nałożeniu przez Trumpa 15% cła",
-    "S&P 500 Slides 1% on Final Day of 2026 as Copper Soars, Oil Jumps: Stock Market Today": "S&P 500 spada o 1% w ostatnim dniu 2026 r. w miarę wzrostu miedzi i skoków ropy: dzisiejsza giełda"
+    "S&P 500 Slides 1% on Final Day of 2026 as Copper Soars, Oil Jumps: Stock Market Today": "S&P 500 spada o 1% w ostatnim dniu 2026 r. w miarę wzrostu miedzi i skoków ropy: dzisiejsza giełda",
+    "US natural gas futures fall around 27% in 2026, its worst year since 2023": "W 2026 r. kontrakty terminowe na gaz ziemny w USA spadną o około 27%, co będzie najgorszym rokiem od 2023 r",
+    "Trump: Been briefed on Israeli intelligence that Cuban drones could target Mar-a-Lago estate - NBC News": "Trump: Został poinformowany przez izraelski wywiad, że kubańskie drony mogą atakować posiadłość Mar-a-Lago – NBC News"
   },
   "notified_events": [
     {
@@ -2779,7 +2783,7 @@
       "id": "abb794e672b4d358",
       "title_original": "2026's economic takeaways: sticky inflation, Fed hikes, declining egg prices",
       "title_pl": "Wnioski gospodarcze na rok 2026: utrzymująca się inflacja, podwyżki Fed, spadające ceny jaj",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPOWlfY0xkZnBzaWtwY0puMlI3eDdZWnVNaHZzNWRvNk5kdkZpd0RRVEFmUWVtV1ozQU9RNzNnejdHWGpZdGNFRFFxbHdvTGwxSG5IR2VDRlN5Vk1sM0VWMS1tUEJBSm1HYlFoa0MxM2hwSW1RMFduQ081N085U0RxSmc0dWZPVVlVTXBQWWJ4QVRPZEZfUklfd3VZeGs2cUcyR2lRd3VsU0UtLUtfVXNrazdhZzRmTnh6QnMwRmJqTTZVNTlQQWdaLXZ3bGpLTnZocFE?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSXBRWUxwZ1JycFF5TW5KS3ZJWU9BQ2JqR3RuUVRWbGNuN0ZRSWc2U3l5Y21hcDgzbXk5M0lvTjE5YU5NQWZiaU0zMzZueUJQZkN4Wmt1YUs2NHNpaXlGYlZNN19sRHRpV1dTMS13ZDlYdkRtRHEwUWVZOUNidkhqcVh6MkV1OGlzN1N3TmhfY1NZS3ZlTDVVYlc5STVwWGFBWGZRaHVTeGxRa2xMMmYw?oc=5",
       "published_at": "2026-12-31T19:19+01:00",
       "impact": 1
     },
@@ -2830,6 +2834,22 @@
       "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNWlJoM3pHcElEamJVUVh0RGtnQjNSTWRsdVJPT2dwMmxYTTlPdTZOUTVZNHlOUmtOa1NvSlV4LVVnWGdpcms3c3J2UExqR2pGUjl5cVdTOGsxUUFfSTF1ME1SRGE0d0tmUUg1ckZQT18zYWc0NTNfZF9zdGZoVWRBS2dwTU4tWWdUaEpoS1o4ei1pMFVXbDJzdDFSNi0yUzAwUGpTVGR0bnlDTGh1R1ZKYzFJU3pZVDJLeGpHRlMtcEUzRDM2WUIycXBNaEZNekR1c1l0WDNwSUVJMmFOdGNPUlRneUMtMlBzQUk0Ug?oc=5",
       "published_at": "2026-12-31T19:55+01:00",
       "impact": 3
+    },
+    {
+      "id": "385931bc7250101d",
+      "title_original": "Trump: Been briefed on Israeli intelligence that Cuban drones could target Mar-a-Lago estate - NBC News",
+      "title_pl": "Trump: Został poinformowany przez izraelski wywiad, że kubańskie drony mogą atakować posiadłość Mar-a-Lago – NBC News",
+      "url": "https://www.financialjuice.com/News/9913243/Trump-Been-briefed-on-Israeli-intelligence-that-Cuban-drones-could-target-Mar-a-Lago-estate---NBC-News.aspx?xy=rss",
+      "published_at": "2026-12-31T20:35+01:00",
+      "impact": 3
+    },
+    {
+      "id": "f2cf6cdbbe45e85c",
+      "title_original": "US natural gas futures fall around 27% in 2026, its worst year since 2023",
+      "title_pl": "W 2026 r. kontrakty terminowe na gaz ziemny w USA spadną o około 27%, co będzie najgorszym rokiem od 2023 r",
+      "url": "https://www.financialjuice.com/News/9913242/US-natural-gas-futures-fall-around-27-in-2026-its-worst-year-since-2023.aspx?xy=rss",
+      "published_at": "2026-12-31T20:33+01:00",
+      "impact": 2
     }
   ],
   "push_retry": {}
