@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-31T09:25:51+00:00",
+  "updated_at": "2026-12-31T09:31:33+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -474,7 +474,9 @@
     "c56b5700269f406b": "2026-12-31T08:31:21+00:00",
     "dd84228601cd4179": "2026-12-31T08:35:56+00:00",
     "0eb8d33a8115606b": "2026-12-31T08:41:06+00:00",
-    "a5e50b2c1e8b5f13": "2026-12-31T09:05:52+00:00"
+    "a5e50b2c1e8b5f13": "2026-12-31T09:05:52+00:00",
+    "820850baf3303615": "2026-12-31T09:31:33+00:00",
+    "4e55dfaafb4e0fb1": "2026-12-31T09:31:33+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -642,7 +644,8 @@
     "864be976fc43d956": "2026-12-30T18:33:38+00:00",
     "603d67c327295464": "2026-12-30T19:18:38+00:00",
     "7ced932ddeb54976": "2026-12-31T00:41:17+00:00",
-    "a5e50b2c1e8b5f13": "2026-12-31T09:05:52+00:00"
+    "a5e50b2c1e8b5f13": "2026-12-31T09:05:52+00:00",
+    "4e55dfaafb4e0fb1": "2026-12-31T09:31:33+00:00"
   },
   "translations": {
     "Stock Market Today, Dec. 28: Markets Weigh Cuba Strike and Trump’s Chip Bill Reversal as Final Trading Week Begins": "Giełda dzisiaj, 28 grudnia: Rynki grożą strajkiem Kuby i cofnięciem ustawy o chipach Trumpa wraz z rozpoczęciem ostatniego tygodnia handlowego",
@@ -926,7 +929,9 @@
     "Global copper stocks soar as U.S. tariff decision lifts metal prices": "Globalne zapasy miedzi rosną po decyzji celnej USA podnoszącej ceny metali",
     "The Fed changes its inflation diagnosis": "Fed zmienia swoją diagnozę inflacyjną",
     "Nvidia stock faces an uncomfortable reality buried in the Fed minutes": "Akcje Nvidii stają w obliczu niewygodnej rzeczywistości ukrytej w protokołach Fed",
-    "Oil Jumps on Iran Report, Copper Surges on Tariffs: Markets Wrap": "Skoki ropy w związku z raportem Iranu, wzrost cen miedzi: podsumowanie rynków"
+    "Oil Jumps on Iran Report, Copper Surges on Tariffs: Markets Wrap": "Skoki ropy w związku z raportem Iranu, wzrost cen miedzi: podsumowanie rynków",
+    "New Chip Curbs And Gemini AI Hack Keep Tech Investors On Alert As 2026 Closes": "Nowe ograniczenia chipów i hackowanie AI Gemini utrzymują inwestorów technologicznych w czujności do końca 2026 roku",
+    "Turkey says US must lift sanctions, restrictions after removal of S-400 systems": "Turcja twierdzi, że USA muszą znieść sankcje i ograniczenia po usunięciu systemów S-400"
   },
   "notified_events": [
     {
@@ -2481,7 +2486,7 @@
       "id": "dd84228601cd4179",
       "title_original": "The Fed changes its inflation diagnosis",
       "title_pl": "Fed zmienia swoją diagnozę inflacyjną",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZmVEeXUzUTgyUDBHNHdTZXc1d2VYOVJScmZrV3RhaGUyZ2xMZHdZMmJ0SHc2eVRJb0tmdk5KNl9Ma29BUmxOcmVSb09zZnJoRjBsb3pkdS1vZ1N2TUJGeVJIZ3ZTQmIxWFNHQk5ERHlQU25ZaC1IalFnOVJ3Mm83T3JfUmpjWHhzUlBFbjhZNndudGh2bjBB?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOLWM4ZGRVV2JsMklWbXl5Z1ZKdl9tY1IwZWMwVEpjcl9hR0MxUDJSaG12TkphXzR6cVdfRHc1eUdaOG1HMFE4aExiZ05MRkxES2ZsWklXMHZpLXpqdnNIa3NjRnpfRVprUjVHMmNraDliVV9UUkRaWUdtejNBOXVkYXFFUUJCTkd6UWM5cmMwNDVtV0thNmFiVm9BbTJreFVieVA5WUdSRVVWdWU4ekJKQ3VCb0FtN3JsWEVySEhXRkJpRTFMZ0NJLVV3QmprVGpCVlZVU2RYU0xNVnlZeVNuTHM2VG95c0k5czFWUEo1bDVvZm8yQ2hhc2tCM0xFZXJUNmc?oc=5",
       "published_at": "2026-12-31T09:32+01:00",
       "impact": 1
     },
@@ -2499,6 +2504,22 @@
       "title_pl": "Rentowność 10-letnich obligacji USA rośnie powyżej 5,1% w reakcji na skok cen ropy po doniesieniach z Iranu",
       "url": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html",
       "published_at": "2026-12-31T09:59+01:00",
+      "impact": 4
+    },
+    {
+      "id": "820850baf3303615",
+      "title_original": "Turkey says US must lift sanctions, restrictions after removal of S-400 systems",
+      "title_pl": "Turcja twierdzi, że USA muszą znieść sankcje i ograniczenia po usunięciu systemów S-400",
+      "url": "https://www.investing.com/news/stock-market-news/turkey-says-us-must-lift-sanctions-restrictions-after-removal-of-s400-systems-5108538",
+      "published_at": "2026-12-31T10:24+01:00",
+      "impact": 2
+    },
+    {
+      "id": "4e55dfaafb4e0fb1",
+      "title_original": "New Chip Curbs And Gemini AI Hack Keep Tech Investors On Alert As 2026 Closes",
+      "title_pl": "Nowe ograniczenia chipów i hackowanie AI Gemini utrzymują inwestorów technologicznych w czujności do końca 2026 roku",
+      "url": "https://stocktwits.com/news-articles/markets/equity/new-chip-curbs-and-gemini-ai-hack-keep-tech-investors-on-alert-as-2026-closes/cN3bRhLRaXv?.tsrc=rss",
+      "published_at": "2026-12-31T10:17+01:00",
       "impact": 4
     }
   ],
