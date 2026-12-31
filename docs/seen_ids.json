@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-31T13:01:35+00:00",
+  "updated_at": "2026-12-31T13:05:56+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -500,7 +500,8 @@
     "59386dcc50b13e47": "2026-12-31T12:25:47+00:00",
     "894fc9c68d3ff425": "2026-12-31T12:41:05+00:00",
     "df75ceec05492df2": "2026-12-31T12:41:05+00:00",
-    "325b3e731ba6f6b0": "2026-12-31T13:01:35+00:00"
+    "325b3e731ba6f6b0": "2026-12-31T13:01:35+00:00",
+    "7acc3a8bd3f157e0": "2026-12-31T13:05:56+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -976,19 +977,10 @@
     "Stock futures fall as traders limp into final trading day of 2026": "Kontrakty terminowe na akcje spadają, gdy inwestorzy zbliżają się do ostatniego dnia notowań w 2026 r",
     "S&P 500 has fallen on every year-end trading day since 2021: Can 2026 break the trend? (SPY)": "Od 2021 r. indeks S&P 500 spada w każdym dniu notowań na koniec roku: czy rok 2026 może przełamać ten trend? (SZPIEG)",
     "Wall Street Futures Slip As Oil Prices Rise": "Kontrakty terminowe na Wall Street spadają wraz ze wzrostem cen ropy",
-    "US Copper Tariffs to Begin at 15% as Futures Reach $6.02 a Pound": "Cła na miedź w USA zaczną się od 15%, a kontrakty futures osiągną poziom 6,02 USD za funt"
+    "US Copper Tariffs to Begin at 15% as Futures Reach $6.02 a Pound": "Cła na miedź w USA zaczną się od 15%, a kontrakty futures osiągną poziom 6,02 USD za funt",
+    "Canada futures flat on New Year’s Eve, caps 11.4% annual gain": "Kontrakty futures na kanadyjskie akcje bez zmian w sylwestra, zamykają rok wzrostem o 11,4%"
   },
   "notified_events": [
-    {
-      "id": "3cee50bdf967f608",
-      "title": "Chip Stocks Broadly Weaker in US Premarket; Arm Leads Declines Down 3.9%, Nvidia Falls 2.8%",
-      "at": "2026-12-28T13:01:42+00:00"
-    },
-    {
-      "id": "c22940149a6e151d",
-      "title": "Crypto stocks slide premarket as Bitcoin drops on chip-curb jitters",
-      "at": "2026-12-28T13:05:56+00:00"
-    },
     {
       "id": "2239e617062a7ad6",
       "title": "Trump: Cubans told Rubio they want peace - Fox News.",
@@ -2666,6 +2658,14 @@
       "title_pl": "Ceny miedzi rosną po nałożeniu przez USA 15-procentowego cła na produkty rafinowane",
       "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
       "published_at": "2026-12-31T13:52+01:00",
+      "impact": 3
+    },
+    {
+      "id": "7acc3a8bd3f157e0",
+      "title_original": "Canada futures flat on New Year’s Eve, caps 11.4% annual gain",
+      "title_pl": "Kontrakty futures na kanadyjskie akcje bez zmian w sylwestra, zamykają rok wzrostem o 11,4%",
+      "url": "https://www.investing.com/news/stock-market-news/canada-futures-flat-on-new-years-eve-caps-114-annual-gain-5108714",
+      "published_at": "2026-12-31T13:58+01:00",
       "impact": 3
     }
   ],

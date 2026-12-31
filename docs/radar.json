@@ -1,35 +1,35 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-31T14:01:35+01:00",
-  "updated_time_pl": "14:01",
-  "updated_label": "Aktualizacja: 14:01 (czas PL)",
+  "updated_at": "2026-12-31T14:05:56+01:00",
+  "updated_time_pl": "14:05",
+  "updated_label": "Aktualizacja: 14:06 (czas PL)",
   "market": {
     "symbol": "NQ=F",
-    "label": "US100 (NQ=F · CNBC · notowanie z 14:00, sprzed 1 min · nie XTB)",
-    "price": 27596.5,
-    "price_pl": "27 596,5",
-    "prev_close": 27791.04,
-    "change_pct": -0.7,
-    "change_pl": "-0,70% · zmiana QQQ vs zamknięcie QQQ",
+    "label": "US100 (NQ=F · CNBC · notowanie z 14:04, sprzed 1 min · nie XTB)",
+    "price": 27601.5,
+    "price_pl": "27 601,5",
+    "prev_close": 27791.59,
+    "change_pct": -0.684,
+    "change_pl": "-0,68% · zmiana QQQ vs zamknięcie QQQ",
     "market_open": true,
     "data_stale": false,
     "status": "OTWARTY",
-    "last_trade_pl": "31.12.2026 14:00",
-    "last_trade_ts": 1798722000,
+    "last_trade_pl": "31.12.2026 14:04",
+    "last_trade_ts": 1798722240,
     "day_high": 27884.0,
-    "day_low": 27594.75,
+    "day_low": 27589.0,
     "data_ok": true,
-    "note": "Cena kontraktu futures NQ=F z CNBC: notowanie z 14:00, sprzed 1 min; może różnić się od XTB. Tendencja i strzałka 'teraz' są liczone na żywo z QQQ. Podana zmiana procentowa dotyczy QQQ względem jego poprzedniego zamknięcia (669,63), a nie NQ=F.",
+    "note": "Cena kontraktu futures NQ=F z CNBC: notowanie z 14:04, sprzed 1 min; może różnić się od XTB. Tendencja i strzałka 'teraz' są liczone na żywo z QQQ. Podana zmiana procentowa dotyczy QQQ względem jego poprzedniego zamknięcia (669,63), a nie NQ=F.",
     "live_qqq": {
       "symbol": "QQQ",
-      "price": 664.94,
+      "price": 665.05,
       "prev_close": 669.63,
-      "change_pct": -0.7,
-      "time_pl": "14:01",
-      "time_ts": 1798722069,
-      "label": "QQQ na żywo: -0,70% (14:01) · nie XTB",
-      "change_15m_pct": -0.188,
-      "change_15m_label": "15 min: -0,19%"
+      "change_pct": -0.684,
+      "time_pl": "14:05",
+      "time_ts": 1798722333,
+      "label": "QQQ na żywo: -0,68% (14:05) · nie XTB",
+      "change_15m_pct": -0.058,
+      "change_15m_label": "15 min: -0,06%"
     },
     "change_reference": "zmiana QQQ vs zamknięcie QQQ",
     "delay_minutes": 1,
@@ -39,12 +39,12 @@
     "change_from": "QQQ",
     "change_basis": {
       "symbol": "QQQ",
-      "price": 664.94,
+      "price": 665.05,
       "reference": 669.63,
       "reference_date": "2026-12-30"
     },
     "futures_feed": {
-      "problem": "cena NQ=F z Yahoo ma 56 min",
+      "problem": "cena NQ=F z Yahoo ma 61 min",
       "attempts": [
         "Yahoo 5m/2d: błąd ValueError",
         "Yahoo 15m/1d query2: błąd ValueError",
@@ -89,34 +89,56 @@
   },
   "trend": {
     "status": "SPADKOWY",
-    "basis": "Trend na żywo: QQQ 14:01",
-    "detail": "EMA20 < EMA50 · RSI 27 · QQQ -0,70% (przed sesją)",
-    "ema5": 665.42,
-    "ema20": 666.88,
-    "ema50": 668.72,
-    "rsi14": 27.2,
+    "basis": "Trend na żywo: QQQ 14:05",
+    "detail": "EMA20 < EMA50 · RSI 28 · QQQ -0,68% (przed sesją)",
+    "ema5": 665.48,
+    "ema20": 666.9,
+    "ema50": 668.73,
+    "rsi14": 27.9,
     "atr14": 0.79,
-    "ema_gap_atr": -2.316,
-    "ema20_slope_1h": -0.81,
-    "close_15m": 664.94,
+    "ema_gap_atr": -2.32,
+    "ema20_slope_1h": -0.79,
+    "close_15m": 665.05,
     "strength": 0,
     "confirmed": true,
     "edge_strong": true,
     "interval": "15m",
     "source": "QQQ",
-    "source_time_pl": "14:01",
-    "source_change_pct": -0.7,
+    "source_time_pl": "14:05",
+    "source_change_pct": -0.684,
     "move_now": {
       "status": "SPADKOWY",
       "label": "teraz",
       "basis": "1m · ostatnie 25 min · QQQ",
-      "bar_ts": 1798722069,
-      "range_high": 666.79,
-      "range_low": 664.91,
+      "bar_ts": 1798722333,
+      "range_high": 666.27,
+      "range_low": 664.84,
       "source": "QQQ"
     }
   },
   "news": [
+    {
+      "id": "7acc3a8bd3f157e0",
+      "source": "Investing.com Stocks",
+      "url": "https://www.investing.com/news/stock-market-news/canada-futures-flat-on-new-years-eve-caps-114-annual-gain-5108714",
+      "title_original": "Canada futures flat on New Year’s Eve, caps 11.4% annual gain",
+      "published_at": "2026-12-31T13:58+01:00",
+      "time_pl": "13:58",
+      "title_pl": "Kontrakty futures na kanadyjskie akcje bez zmian w sylwestra, zamykają rok wzrostem o 11,4%",
+      "summary_pl": "Wiadomość rynkowa (Investing.com Stocks) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "category": "RYNEK",
+      "impact": 3,
+      "direction": "WZROSTOWY",
+      "ai": "fallback",
+      "pierwsza_publikacja": "2026-12-31T13:05+00:00",
+      "wplyw_spozniona": false,
+      "wplyw": 3,
+      "wplyw_pl": "średni",
+      "wplyw_powod": "pozostałe",
+      "sentiment_pl": "KORZYSTNA",
+      "translated_by": "mt",
+      "server_verified": true
+    },
     {
       "id": "325b3e731ba6f6b0",
       "source": "CNBC Top News",
@@ -438,14 +460,14 @@
     }
   ],
   "analysis": {
-    "text_pl": "(14:01) NQ=F: 27 596,5 (-0,70% wg QQQ), CNBC, notowanie z 14:00, sprzed 1 min, nie XTB; ostatnio -64 pkt w 30 min, -57 pkt w 60 min; zakres dnia 27 594,8 (14:00) do 27 884,0 (03:45) według NQ=F. Najbliższe poziomy w skali NQ=F: opór 27 616,4 (lokalny dołek 15m z 30.12 20:30). Tendencja 15m jest spadkowa, przewagę mają sprzedający (RSI 27). Ostatnia ważna wiadomość (13:00): „Wall Street zmierza ku najsłabszemu roku od 2022 z powodu obaw o sztuczną inteligencję i podwyżki stóp”; w ciągu 60 min makro: Wnioski o zasiłek dla bezrobotnych o 14:30.",
+    "text_pl": "(14:06) NQ=F: 27 601,5 (-0,68% wg QQQ), CNBC, notowanie z 14:04, sprzed 2 min, nie XTB; ostatnio -62 pkt w 30 min, -65 pkt w 60 min; zakres dnia 27 589,0 (14:00) do 27 884,0 (03:45) według NQ=F. Najbliższe poziomy w skali NQ=F: wsparcie 27 589,0 (dołek dnia z 14:00), opór 27 616,9 (lokalny dołek 15m z 30.12 20:30). Tendencja 15m jest spadkowa, przewagę mają sprzedający (RSI 28). Ostatnia ważna wiadomość (13:00): „Wall Street zmierza ku najsłabszemu roku od 2022 z powodu obaw o sztuczną inteligencję i podwyżki stóp”; w ciągu 60 min makro: Wnioski o zasiłek dla bezrobotnych o 14:30.",
     "source": "fallback",
-    "generated_at_pl": "14:01",
-    "generated_at": "2026-12-31T13:01:51+00:00",
+    "generated_at_pl": "14:06",
+    "generated_at": "2026-12-31T13:06:01+00:00",
     "concrete": true,
     "analysis_version": 8,
     "facts_sig": {
-      "price": 27596.5,
+      "price": 27601.5,
       "trend": "SPADKOWY",
       "move_now": "SPADKOWY",
       "price_symbol": "NQ=F",
@@ -460,25 +482,26 @@
     },
     "refresh_reason": "dane publikowanej aktualizacji",
     "verified_levels": [
-      27596.5,
-      27791.04,
+      27601.5,
+      27791.59,
       27884.0,
-      27594.75,
-      27677.0,
-      27753.4,
-      27616.4,
-      27664.8
+      27589.0,
+      27678.3,
+      27754.2,
+      27616.9,
+      27665.2,
+      27589.0
     ],
     "snapshot": {
-      "updated_at": "2026-12-31T14:01:35+01:00",
-      "quote_pl": "NQ=F: 27 596,5 (-0,70% wg QQQ), CNBC, notowanie z 14:00, sprzed 1 min, nie XTB",
+      "updated_at": "2026-12-31T14:05:56+01:00",
+      "quote_pl": "NQ=F: 27 601,5 (-0,68% wg QQQ), CNBC, notowanie z 14:04, sprzed 2 min, nie XTB",
       "trend_strong": true
     }
   },
   "meta": {
     "ai": "gemini",
-    "ai_note": "gemini-3.5-flash-lite",
-    "news_count": 15,
+    "ai_note": "bez nowych zapytań do Gemini (oszczędzanie limitu)",
+    "news_count": 16,
     "feeds": [
       "FinancialJuice: 100",
       "Investing.com Economy: 10",
@@ -495,7 +518,7 @@
       "Yahoo Finance MSFT: 19",
       "Google News Nasdaq: 100",
       "Google News Fed: 100",
-      "Google News Big Tech: BLAD HTTPError",
+      "Google News Big Tech: 100",
       "Google News Geopolitics: 76",
       "Federal Reserve: 20"
     ],
@@ -817,25 +840,23 @@
       "S&P 500 has fallen on every year-end trading day since 2021: Can 2026 break the trend? (SPY)": "2026-12-31T11:35:06+00:00",
       "Apple and Amazon Went From Worst to First in the \"Magnificent Seven\"": "2026-12-30T16:00:02+00:00",
       "US Copper Tariffs to Begin at 15% as Futures Reach $6.02 a Pound": "2026-12-31T12:28:27+00:00",
-      "Oil Jumps on Iran Report, Copper Surges on Tariffs: Markets Wrap": "2026-12-31T09:57:00+01:00"
+      "Oil Jumps on Iran Report, Copper Surges on Tariffs: Markets Wrap": "2026-12-31T09:57:00+01:00",
+      "2 Stocks That Are Better Buys Than Nvidia Right Now": "2026-12-31T12:52:01+00:00",
+      "Prediction: This Is What a $5,000 Investment in Nvidia Right Now Could Be Worth by the End of 2027 in a Best-Case and Worst-Case Scenario": "2026-12-31T13:00:02+00:00",
+      "2 Dirt-Cheap AI Chip Stocks to Buy Hand Over Fist in 2027": "2026-12-30T15:15:02+00:00"
     }
   },
   "health": {
     "status": "warning",
-    "checked_at": "2026-12-31T14:01:51+01:00",
-    "message_pl": "Radar działa z ograniczeniami: Problem z podstawowym kanałem kontraktów: cena NQ=F z Yahoo ma 56 min. Radar automatycznie używa zapasowych danych: CNBC @ND.1 1D. Niedostępne źródła wiadomości: 1 z 18.",
+    "checked_at": "2026-12-31T14:06:01+01:00",
+    "message_pl": "Radar działa z ograniczeniami: Problem z podstawowym kanałem kontraktów: cena NQ=F z Yahoo ma 61 min. Radar automatycznie używa zapasowych danych: CNBC @ND.1 1D.",
     "issues": [
       {
         "code": "futures_feed",
         "severity": "critical",
-        "message": "Problem z podstawowym kanałem kontraktów: cena NQ=F z Yahoo ma 56 min. Radar automatycznie używa zapasowych danych: CNBC @ND.1 1D.",
+        "message": "Problem z podstawowym kanałem kontraktów: cena NQ=F z Yahoo ma 61 min. Radar automatycznie używa zapasowych danych: CNBC @ND.1 1D.",
         "auto_fallback": true,
         "fallback_source": "CNBC @ND.1 1D"
-      },
-      {
-        "code": "feeds_partial",
-        "severity": "warning",
-        "message": "Niedostępne źródła wiadomości: 1 z 18."
       }
     ],
     "auto_fixes": [
@@ -845,7 +866,7 @@
       {
         "source": "^NDX",
         "type": "cena kontraktu względem indeksu",
-        "difference_pct": 0.15,
+        "difference_pct": 0.168,
         "ok": true
       }
     ],
@@ -880,7 +901,7 @@
       "cnbc_mismatch": false
     },
     "alerts": {},
-    "prepublish_at": "2026-12-31T14:01:51+01:00"
+    "prepublish_at": "2026-12-31T14:06:01+01:00"
   },
   "suppressed_phone_news": [
     "White House: tariff terms, applicable percentage thresholds to Haiti under section 213a of CBERA effective through Dec. 31, 2028",
@@ -942,6 +963,9 @@
     "S&P 500 has fallen on every year-end trading day since 2021: Can 2026 break the trend? (SPY)",
     "Apple and Amazon Went From Worst to First in the \"Magnificent Seven\"",
     "US Copper Tariffs to Begin at 15% as Futures Reach $6.02 a Pound",
-    "Oil Jumps on Iran Report, Copper Surges on Tariffs: Markets Wrap"
+    "Oil Jumps on Iran Report, Copper Surges on Tariffs: Markets Wrap",
+    "2 Stocks That Are Better Buys Than Nvidia Right Now",
+    "Prediction: This Is What a $5,000 Investment in Nvidia Right Now Could Be Worth by the End of 2027 in a Best-Case and Worst-Case Scenario",
+    "2 Dirt-Cheap AI Chip Stocks to Buy Hand Over Fist in 2027"
   ]
 }
