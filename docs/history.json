@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-31T18:58:39+01:00",
-  "updated_label": "Historia zaktualizowana: 31.12.2026 18:58 (czas PL)",
+  "updated_at": "2026-12-31T19:05:48+01:00",
+  "updated_label": "Historia zaktualizowana: 31.12.2026 19:05 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2026-12-31T17:58:39+00:00",
   "last_headline_attempt_at": "2026-12-31T17:58:39+00:00",
@@ -26,6 +26,26 @@
       "source": "Yahoo Finance NVDA",
       "url": "https://247wallst.com/investing/2026/12/31/the-fed-now-lists-an-ai-spending-pullback-as-a-risk-to-the-economy-and-nvidia-stock-is-down-27/?.tsrc=rss",
       "ai": "gemini"
+    },
+    {
+      "id": "12f9cd2d8d4ae86f",
+      "title_pl": "Dzisiejsza giełda: S&P 500 SPX Eyes 7,520, Nasdaq IXIC, Dow DJI Spadek rentowności 5,14%; FCX skacze 11%",
+      "title_original": "Stock Market Today: S&P 500 SPX Eyes 7,520, Nasdaq IXIC, Dow DJI Slip on 5.14% Yields; FCX Jumps 11%",
+      "summary_pl": "Informacja makroekonomiczna (Google News Nasdaq / TradingNEWS), która może wpłynąć na nastroje na Nasdaq 100.",
+      "category": "RYNEK",
+      "impact": 2,
+      "direction": "SPADKOWY",
+      "wplyw": 2,
+      "wplyw_pl": "niski",
+      "wplyw_powod": "skok rentowności (spóźniona, agregator)",
+      "wplyw_spozniona": true,
+      "pierwsza_publikacja": "2026-12-31T18:05+00:00",
+      "sentiment_pl": "NIEKORZYSTNA",
+      "published_at": "2026-12-31T18:04+01:00",
+      "datetime_pl": "31.12.2026 18:04",
+      "source": "Google News Nasdaq / TradingNEWS",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOd0lMWko1T043YXdiSlA5R25BWWxleUZzeDEwUmRma0hmR1JtN25XVFpQNm11TjdrVjJoWGZMaXV5cGU4a3ktRnBBb01Za1BYS1I4UHBRTjJLajB2b1BHNXQ5YkVMTklFVExQLWhVajJiWUZyR041MnVjclg2LUFSdGFPaGdUU2Z5bEZkNXkyd0FJbTRpMTcxNmhZd3ZaODRUSVJnRzlzc1N1WXlmZ0dQbmtwUQ?oc=5",
+      "ai": "fallback"
     },
     {
       "id": "38e539d2bfdded95",
@@ -4097,9 +4117,9 @@
     {
       "date": "2026-12-31",
       "date_pl": "czwartek, 31.12.2026",
-      "headline_pl": "Spadki na Wall Street w obliczu obaw o sztuczną inteligencję, wzrostu cen ropy i jastrzębiego stanowiska Fed",
-      "headline_source": "gemini",
-      "items_sig": "8a38713b9de3",
+      "headline_pl": "Rentowność 10-letnich obligacji USA rośnie powyżej 5; Nowe ograniczenia eksportu chipów i incydent z Gemini AI",
+      "headline_source": "fallback",
+      "items_sig": "1fd73dd686eb",
       "items": [
         {
           "id": "c11aa84bb22bcae6",
@@ -4120,6 +4140,26 @@
           "source": "Yahoo Finance NVDA",
           "url": "https://247wallst.com/investing/2026/12/31/the-fed-now-lists-an-ai-spending-pullback-as-a-risk-to-the-economy-and-nvidia-stock-is-down-27/?.tsrc=rss",
           "ai": "gemini"
+        },
+        {
+          "id": "12f9cd2d8d4ae86f",
+          "title_pl": "Dzisiejsza giełda: S&P 500 SPX Eyes 7,520, Nasdaq IXIC, Dow DJI Spadek rentowności 5,14%; FCX skacze 11%",
+          "title_original": "Stock Market Today: S&P 500 SPX Eyes 7,520, Nasdaq IXIC, Dow DJI Slip on 5.14% Yields; FCX Jumps 11%",
+          "summary_pl": "Informacja makroekonomiczna (Google News Nasdaq / TradingNEWS), która może wpłynąć na nastroje na Nasdaq 100.",
+          "category": "RYNEK",
+          "impact": 2,
+          "direction": "SPADKOWY",
+          "wplyw": 2,
+          "wplyw_pl": "niski",
+          "wplyw_powod": "skok rentowności (spóźniona, agregator)",
+          "wplyw_spozniona": true,
+          "pierwsza_publikacja": "2026-12-31T18:05+00:00",
+          "sentiment_pl": "NIEKORZYSTNA",
+          "published_at": "2026-12-31T18:04+01:00",
+          "datetime_pl": "31.12.2026 18:04",
+          "source": "Google News Nasdaq / TradingNEWS",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOd0lMWko1T043YXdiSlA5R25BWWxleUZzeDEwUmRma0hmR1JtN25XVFpQNm11TjdrVjJoWGZMaXV5cGU4a3ktRnBBb01Za1BYS1I4UHBRTjJLajB2b1BHNXQ5YkVMTklFVExQLWhVajJiWUZyR041MnVjclg2LUFSdGFPaGdUU2Z5bEZkNXkyd0FJbTRpMTcxNmhZd3ZaODRUSVJnRzlzc1N1WXlmZ0dQbmtwUQ?oc=5",
+          "ai": "fallback"
         },
         {
           "id": "38e539d2bfdded95",

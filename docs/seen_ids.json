@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-31T18:01:35+00:00",
+  "updated_at": "2026-12-31T18:05:48+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -524,7 +524,8 @@
     "f42854fc10a79fc5": "2026-12-31T16:46:21+00:00",
     "95c05fc2d66202a2": "2026-12-31T17:35:53+00:00",
     "c11aa84bb22bcae6": "2026-12-31T17:51:02+00:00",
-    "d92cdc50ceaa1945": "2026-12-31T17:51:02+00:00"
+    "d92cdc50ceaa1945": "2026-12-31T17:51:02+00:00",
+    "12f9cd2d8d4ae86f": "2026-12-31T18:05:48+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -1019,7 +1020,8 @@
     "Ivanhoe Electric Stock Surges As Trump’s Copper Tariffs Spark Sector-Wide Rally": "Giełda akcji Ivanhoe Electric po wprowadzeniu przez Trumpa taryf na miedź wywołuje wzrost w całym sektorze",
     "Oil and copper jump as Trump imposes tariffs, US stocks pull back": "Ceny ropy naftowej i miedzi rosną w związku z nałożeniem ceł przez Trumpa, a amerykańskie akcje tracą na wartości",
     "Wall Street Ends 2026 Lower as Iran Risk Sends Oil Higher": "Wall Street kończy 2026 r. na minusie, ponieważ ryzyko związane z Iranem podnosi cenę ropy naftowej",
-    "R.I.P. Santa Rally, killed by drama from Washington in the form of copper tariffs, war, and hawks at the Fed": "Spoczywaj w pokoju, rajdzie Świętego Mikołaja, zabity przez dramatyczne wydarzenia z Waszyngtonu w postaci ceł na miedź, wojny i jastrzębi w Fedzie."
+    "R.I.P. Santa Rally, killed by drama from Washington in the form of copper tariffs, war, and hawks at the Fed": "Spoczywaj w pokoju, rajdzie Świętego Mikołaja, zabity przez dramatyczne wydarzenia z Waszyngtonu w postaci ceł na miedź, wojny i jastrzębi w Fedzie.",
+    "Stock Market Today: S&P 500 SPX Eyes 7,520, Nasdaq IXIC, Dow DJI Slip on 5.14% Yields; FCX Jumps 11%": "Dzisiejsza giełda: S&P 500 SPX Eyes 7,520, Nasdaq IXIC, Dow DJI Spadek rentowności 5,14%; FCX skacze 11%"
   },
   "notified_events": [
     {
@@ -2794,6 +2796,14 @@
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeEdMVmZyS1k0Ump2Y0R2X1lMNVNJOEszQ1Z5WDY0RHRpblNRdHlDTzN1eXZHWXVoQUgxdGd3NUNJZ25pSUw3d3Zjb1E2c3RlS0I3N2xHbzZpWGJTbHpxSUotNnlxc0JTNXRuNjNtVUZ3VHNvUmhuNUVyUlpETXlIOUpoMGsxMG94OXBhWjYySGxodFRaRmdGZGFreEpYZFh2NW94QXpNaTBJUQ?oc=5",
       "published_at": "2026-12-31T15:43+01:00",
       "impact": 3
+    },
+    {
+      "id": "12f9cd2d8d4ae86f",
+      "title_original": "Stock Market Today: S&P 500 SPX Eyes 7,520, Nasdaq IXIC, Dow DJI Slip on 5.14% Yields; FCX Jumps 11%",
+      "title_pl": "Dzisiejsza giełda: S&P 500 SPX Eyes 7,520, Nasdaq IXIC, Dow DJI Spadek rentowności 5,14%; FCX skacze 11%",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOd0lMWko1T043YXdiSlA5R25BWWxleUZzeDEwUmRma0hmR1JtN25XVFpQNm11TjdrVjJoWGZMaXV5cGU4a3ktRnBBb01Za1BYS1I4UHBRTjJLajB2b1BHNXQ5YkVMTklFVExQLWhVajJiWUZyR041MnVjclg2LUFSdGFPaGdUU2Z5bEZkNXkyd0FJbTRpMTcxNmhZd3ZaODRUSVJnRzlzc1N1WXlmZ0dQbmtwUQ?oc=5",
+      "published_at": "2026-12-31T18:04+01:00",
+      "impact": 2
     }
   ],
   "push_retry": {}
