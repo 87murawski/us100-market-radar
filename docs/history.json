@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-31T13:41:05+01:00",
-  "updated_label": "Historia zaktualizowana: 31.12.2026 13:41 (czas PL)",
+  "updated_at": "2026-12-31T14:01:35+01:00",
+  "updated_label": "Historia zaktualizowana: 31.12.2026 14:01 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2026-12-31T12:00:05+00:00",
-  "last_headline_attempt_at": "2026-12-31T12:00:05+00:00",
+  "last_headline_ai_at": "2026-12-31T13:01:35+00:00",
+  "last_headline_attempt_at": "2026-12-31T13:01:35+00:00",
   "last_history_translation_at": "2026-12-30T18:05:55+00:00",
   "items": [
     {
@@ -49,9 +49,9 @@
     },
     {
       "id": "fcaef84bf607f6a2",
-      "title_pl": "Wall St najsłabszy rok od 2022 r. ze względu na drgania sztucznej inteligencji i podwyżki stóp ograniczające apetyt",
+      "title_pl": "Wall Street zmierza ku najsłabszemu roku od 2022 z powodu obaw o sztuczną inteligencję i podwyżki stóp",
       "title_original": "Wall St set for weakest year since 2022 as AI jitters, rate hikes dent appetite",
-      "summary_pl": "Informacja makroekonomiczna (Investing.com Economy), która może wpłynąć na nastroje na Nasdaq 100.",
+      "summary_pl": "Negatywne nastawienie inwestorów do sektora AI oraz polityki stóp ogranicza potencjał odbicia.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "SPADKOWY",
@@ -65,7 +65,7 @@
       "datetime_pl": "31.12.2026 13:00",
       "source": "Investing.com Economy",
       "url": "https://www.investing.com/news/economy-news/wall-st-set-for-weakest-year-since-2022-as-ai-jitters-rate-hikes-dent-appetite-5108661",
-      "ai": "fallback"
+      "ai": "gemini"
     },
     {
       "id": "16f9090b7566cb78",
@@ -189,9 +189,9 @@
     },
     {
       "id": "17b1a626ae5f54ac",
-      "title_pl": "Akcje w USA spadają po amerykańskich atakach na Kubę i przecenie w sektorze big tech",
+      "title_pl": "Amerykańskie akcje w dół po uderzeniach USA na Kubę i wyprzedaży technologicznych gigantów",
       "title_original": "US stocks fall following US strikes on Cuba, pullback in big tech stocks - ABC News",
-      "summary_pl": "Interwencja militarna oraz słabość liderów technologicznych ciągną indeksy w dół.",
+      "summary_pl": "Geopolityczne zawirowania i słabość big techów wywołują presję podażową na indeks.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -309,9 +309,9 @@
     },
     {
       "id": "a5e50b2c1e8b5f13",
-      "title_pl": "Rentowność 10-letnich obligacji USA przekracza 5,1% po skoku cen ropy",
+      "title_pl": "Rentowność 10-letnich obligacji USA rośnie powyżej 5,1% w reakcji na rajd cen ropy po doniesieniach z Iranu",
       "title_original": "10-year Treasury yield jumps above 5.1% as oil rallies on Iran report",
-      "summary_pl": "Gwałtowny wzrost rentowności obligacji skarbowych bezpośrednio uderza w wyceny spółek technologicznych o wysokich mnożnikach.",
+      "summary_pl": "Wyższe rentowności obligacji zwiększają koszt kapitału, co mocno uderza w wyceny spółek wzrostowych.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "SPADKOWY",
@@ -530,7 +530,7 @@
     },
     {
       "id": "82071ae5ad9dd285",
-      "title_pl": "Armia Iranu: siedem tankowców zapaliło się po uderzeniu w miny morskie w Cieśninie Ormuz",
+      "title_pl": "Armia Iranu: 7 tankerów zapaliło się po uderzeniu w miny morskie w Cieśninie Ormuz",
       "title_original": "Iran Army: 7 tankers caught fire after hitting naval mines in the Strait of Hormuz since 23:30 on Wednesday - State media",
       "summary_pl": "Według doniesień doszło do incydentu zagrażającego żegludze w rejonie Cieśniny Ormuz. Ryzyko zakłóceń dostaw i droższej ropy jest niekorzystne dla US100.",
       "category": "RYNEK",
@@ -4417,9 +4417,9 @@
     {
       "date": "2026-12-31",
       "date_pl": "czwartek, 31.12.2026",
-      "headline_pl": "Rentowność 10-letnich obligacji USA przekracza 5,1% po skoku cen ropy",
-      "headline_source": "fallback",
-      "items_sig": "5a2f670e1abb",
+      "headline_pl": "Spadek amerykańskich akcji na koniec roku pod presją cen ropy, obaw o sztuczną inteligencję i polityki Fedu",
+      "headline_source": "gemini",
+      "items_sig": "0036ca1235a2",
       "items": [
         {
           "id": "9f68b0ad719ab74f",
@@ -4463,9 +4463,9 @@
         },
         {
           "id": "fcaef84bf607f6a2",
-          "title_pl": "Wall St najsłabszy rok od 2022 r. ze względu na drgania sztucznej inteligencji i podwyżki stóp ograniczające apetyt",
+          "title_pl": "Wall Street zmierza ku najsłabszemu roku od 2022 z powodu obaw o sztuczną inteligencję i podwyżki stóp",
           "title_original": "Wall St set for weakest year since 2022 as AI jitters, rate hikes dent appetite",
-          "summary_pl": "Informacja makroekonomiczna (Investing.com Economy), która może wpłynąć na nastroje na Nasdaq 100.",
+          "summary_pl": "Negatywne nastawienie inwestorów do sektora AI oraz polityki stóp ogranicza potencjał odbicia.",
           "category": "WAŻNE",
           "impact": 4,
           "direction": "SPADKOWY",
@@ -4479,7 +4479,7 @@
           "datetime_pl": "31.12.2026 13:00",
           "source": "Investing.com Economy",
           "url": "https://www.investing.com/news/economy-news/wall-st-set-for-weakest-year-since-2022-as-ai-jitters-rate-hikes-dent-appetite-5108661",
-          "ai": "fallback"
+          "ai": "gemini"
         },
         {
           "id": "16f9090b7566cb78",
@@ -4603,9 +4603,9 @@
         },
         {
           "id": "17b1a626ae5f54ac",
-          "title_pl": "Akcje w USA spadają po amerykańskich atakach na Kubę i przecenie w sektorze big tech",
+          "title_pl": "Amerykańskie akcje w dół po uderzeniach USA na Kubę i wyprzedaży technologicznych gigantów",
           "title_original": "US stocks fall following US strikes on Cuba, pullback in big tech stocks - ABC News",
-          "summary_pl": "Interwencja militarna oraz słabość liderów technologicznych ciągną indeksy w dół.",
+          "summary_pl": "Geopolityczne zawirowania i słabość big techów wywołują presję podażową na indeks.",
           "category": "RYNEK",
           "impact": 3,
           "direction": "SPADKOWY",
@@ -4723,9 +4723,9 @@
         },
         {
           "id": "a5e50b2c1e8b5f13",
-          "title_pl": "Rentowność 10-letnich obligacji USA przekracza 5,1% po skoku cen ropy",
+          "title_pl": "Rentowność 10-letnich obligacji USA rośnie powyżej 5,1% w reakcji na rajd cen ropy po doniesieniach z Iranu",
           "title_original": "10-year Treasury yield jumps above 5.1% as oil rallies on Iran report",
-          "summary_pl": "Gwałtowny wzrost rentowności obligacji skarbowych bezpośrednio uderza w wyceny spółek technologicznych o wysokich mnożnikach.",
+          "summary_pl": "Wyższe rentowności obligacji zwiększają koszt kapitału, co mocno uderza w wyceny spółek wzrostowych.",
           "category": "WAŻNE",
           "impact": 4,
           "direction": "SPADKOWY",
@@ -4944,7 +4944,7 @@
         },
         {
           "id": "82071ae5ad9dd285",
-          "title_pl": "Armia Iranu: siedem tankowców zapaliło się po uderzeniu w miny morskie w Cieśninie Ormuz",
+          "title_pl": "Armia Iranu: 7 tankerów zapaliło się po uderzeniu w miny morskie w Cieśninie Ormuz",
           "title_original": "Iran Army: 7 tankers caught fire after hitting naval mines in the Strait of Hormuz since 23:30 on Wednesday - State media",
           "summary_pl": "Według doniesień doszło do incydentu zagrażającego żegludze w rejonie Cieśniny Ormuz. Ryzyko zakłóceń dostaw i droższej ropy jest niekorzystne dla US100.",
           "category": "RYNEK",

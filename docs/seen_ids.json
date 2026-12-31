@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-31T12:54:09+00:00",
+  "updated_at": "2026-12-31T13:01:35+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -499,7 +499,8 @@
     "16b2fe7fab30545a": "2026-12-31T12:16:05+00:00",
     "59386dcc50b13e47": "2026-12-31T12:25:47+00:00",
     "894fc9c68d3ff425": "2026-12-31T12:41:05+00:00",
-    "df75ceec05492df2": "2026-12-31T12:41:05+00:00"
+    "df75ceec05492df2": "2026-12-31T12:41:05+00:00",
+    "325b3e731ba6f6b0": "2026-12-31T13:01:35+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -2382,7 +2383,7 @@
     {
       "id": "82071ae5ad9dd285",
       "title_original": "Iran Army: 7 tankers caught fire after hitting naval mines in the Strait of Hormuz since 23:30 on Wednesday - State media",
-      "title_pl": "Armia Iranu: siedem tankowców zapaliło się po uderzeniu w miny morskie w Cieśninie Ormuz",
+      "title_pl": "Armia Iranu: 7 tankerów zapaliło się po uderzeniu w miny morskie w Cieśninie Ormuz",
       "url": "https://www.financialjuice.com/News/9912599/Iran-Army-7-tankers-caught-fire-after-hitting-naval-mines-in-the-Strait-of-Hormuz-since-2330-on-Wednesday---State-media.aspx?xy=rss",
       "published_at": "2026-12-31T07:20+01:00",
       "impact": 3
@@ -2454,7 +2455,7 @@
     {
       "id": "a5e50b2c1e8b5f13",
       "title_original": "10-year Treasury yield jumps above 5.1% as oil rallies on Iran report",
-      "title_pl": "Rentowność 10-letnich obligacji USA przekracza 5,1% po skoku cen ropy",
+      "title_pl": "Rentowność 10-letnich obligacji USA rośnie powyżej 5,1% w reakcji na rajd cen ropy po doniesieniach z Iranu",
       "url": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html",
       "published_at": "2026-12-31T09:59+01:00",
       "impact": 4
@@ -2582,7 +2583,7 @@
     {
       "id": "17b1a626ae5f54ac",
       "title_original": "US stocks fall following US strikes on Cuba, pullback in big tech stocks - ABC News",
-      "title_pl": "Akcje w USA spadają po amerykańskich atakach na Kubę i przecenie w sektorze big tech",
+      "title_pl": "Amerykańskie akcje w dół po uderzeniach USA na Kubę i wyprzedaży technologicznych gigantów",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNYkV0MWRMQ0pWWnlqdUJaYkZVMmt1MFIxNFpMVkFHYllTTElRMnV4NUtfbkQ0MEpyS045NE82dV95WDc5WFNJXzlYQmtWeDRtRmFURHk1bXQ1YzktNmlHb3c5RWU2QzZmY013RWZUX0pIcWxuNGxjTTlPd2FrOExGUFdaVFdzV3JhajZXLXRlY19xYWlJUUxIaNIBngFBVV95cUxPOEJOSFpJSmZCNnFQME44aXB2VmpwdGZXcll0RGVJbzVwY3ljbkQtY3pUNEwtSXlPc3NiRmlzaHpIeGJwTjZFZEdqdnFzVURlYWJMSF9rV1BkQS0yU1Y0aERzMU5jc0V2b0t2NWpBUmgyMjR4X1pDS29vNnh4eWU4YWxGMHZnT3hVRHllSjVPTFY3WDREN3NlYTMwWW5QUQ?oc=5",
       "published_at": "2026-12-31T10:39+01:00",
       "impact": 3
@@ -2614,7 +2615,7 @@
     {
       "id": "fcaef84bf607f6a2",
       "title_original": "Wall St set for weakest year since 2022 as AI jitters, rate hikes dent appetite",
-      "title_pl": "Wall St najsłabszy rok od 2022 r. ze względu na drgania sztucznej inteligencji i podwyżki stóp ograniczające apetyt",
+      "title_pl": "Wall Street zmierza ku najsłabszemu roku od 2022 z powodu obaw o sztuczną inteligencję i podwyżki stóp",
       "url": "https://www.investing.com/news/economy-news/wall-st-set-for-weakest-year-since-2022-as-ai-jitters-rate-hikes-dent-appetite-5108661",
       "published_at": "2026-12-31T13:00+01:00",
       "impact": 4
@@ -2658,6 +2659,14 @@
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBSdFNvU1BrcUlhNXJMM3FsLWlQMDlOSWpGZThGNDZWcU0wN3hvZUJ0S3F3UHkxWEJuM1lLci1RbjNzd3l0ZVc4RVVxUExuN3lSZVJheTNhclN0cFZfeUo3cjlnYjZsamdVZk56SVZ6bERaNmt3ZEZiY2FhOGY?oc=5",
       "published_at": "2026-12-31T12:22+01:00",
       "impact": 1
+    },
+    {
+      "id": "325b3e731ba6f6b0",
+      "title_original": "Copper prices surge as Trump puts 15% tariff on refined product",
+      "title_pl": "Ceny miedzi rosną po nałożeniu przez USA 15-procentowego cła na produkty rafinowane",
+      "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
+      "published_at": "2026-12-31T13:52+01:00",
+      "impact": 3
     }
   ],
   "push_retry": {}
