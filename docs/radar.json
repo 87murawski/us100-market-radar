@@ -1,25 +1,25 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-31T08:00:47+01:00",
-  "updated_time_pl": "08:00",
-  "updated_label": "Aktualizacja: 08:00 (czas PL)",
+  "updated_at": "2026-12-31T08:05:52+01:00",
+  "updated_time_pl": "08:05",
+  "updated_label": "Aktualizacja: 08:06 (czas PL)",
   "market": {
     "symbol": "NQ=F",
-    "label": "US100 (NQ=F · CNBC · notowanie z 07:59, sprzed 1 min · nie XTB)",
-    "price": 27740.75,
-    "price_pl": "27 740,8",
+    "label": "US100 (NQ=F · CNBC · notowanie z 08:04, sprzed 1 min · nie XTB)",
+    "price": 27721.0,
+    "price_pl": "27 721,0",
     "prev_close": 27795.5,
-    "change_pct": -0.197,
-    "change_pl": "-0,20% · vs NQ=F na zamknięciu sesji USA",
+    "change_pct": -0.268,
+    "change_pl": "-0,27% · vs NQ=F na zamknięciu sesji USA",
     "market_open": true,
     "data_stale": false,
     "status": "OTWARTY",
-    "last_trade_pl": "31.12.2026 07:59",
-    "last_trade_ts": 1798700340,
+    "last_trade_pl": "31.12.2026 08:04",
+    "last_trade_ts": 1798700640,
     "day_high": 27884.0,
-    "day_low": 27726.75,
+    "day_low": 27719.25,
     "data_ok": true,
-    "note": "Cena kontraktu futures NQ=F z CNBC: notowanie z 07:59, sprzed 1 min; może różnić się od XTB. Tendencja i strzałka 'teraz' są liczone z NQ=F. Zmiana vs NQ=F na zamknięciu sesji USA: 27 795,50.",
+    "note": "Cena kontraktu futures NQ=F z CNBC: notowanie z 08:04, sprzed 1 min; może różnić się od XTB. Tendencja i strzałka 'teraz' są liczone z NQ=F. Zmiana vs NQ=F na zamknięciu sesji USA: 27 795,50.",
     "live_qqq": null,
     "change_reference": "vs NQ=F na zamknięciu sesji USA",
     "delay_minutes": 1,
@@ -28,11 +28,11 @@
     "day_range_provider": "CNBC",
     "change_basis": {
       "symbol": "NQ=F",
-      "price": 27740.75,
+      "price": 27721.0,
       "reference": 27795.5
     },
     "futures_feed": {
-      "problem": "cena NQ=F z Yahoo ma 55 min",
+      "problem": "cena NQ=F z Yahoo ma 60 min",
       "attempts": [
         "Yahoo 5m/2d: błąd ValueError",
         "Yahoo 15m/1d query2: błąd ValueError",
@@ -44,28 +44,28 @@
   },
   "trend": {
     "status": "SPADKOWY",
-    "basis": "Trend: NQ=F (notowanie z 07:59, sprzed 1 min) · 15m",
-    "detail": "EMA20 < EMA50 · RSI 35",
-    "ema5": 27755.7,
-    "ema20": 27785.05,
-    "ema50": 27822.45,
-    "rsi14": 35.4,
-    "atr14": 32.03,
-    "ema_gap_atr": -1.168,
-    "ema20_slope_1h": -15.71,
-    "close_15m": 27740.75,
-    "strength": 6,
+    "basis": "Trend: NQ=F (notowanie z 08:04, sprzed 1 min) · 15m",
+    "detail": "EMA20 < EMA50 · RSI 32",
+    "ema5": 27744.13,
+    "ema20": 27778.95,
+    "ema50": 27818.47,
+    "rsi14": 31.8,
+    "atr14": 31.56,
+    "ema_gap_atr": -1.252,
+    "ema20_slope_1h": -19.91,
+    "close_15m": 27721.0,
+    "strength": 0,
     "confirmed": true,
-    "edge_strong": false,
+    "edge_strong": true,
     "interval": "15m",
     "source": "NQ=F",
     "move_now": {
-      "status": "SPADKOWY",
+      "status": "KONSOLIDACJA",
       "label": "teraz",
       "basis": "1m · ostatnie 25 min · NQ=F",
-      "bar_ts": 1798700340,
-      "range_high": 27760.75,
-      "range_low": 27726.75,
+      "bar_ts": 1798700640,
+      "range_high": 27760.5,
+      "range_low": 27719.25,
       "source": "NQ=F"
     }
   },
@@ -219,6 +219,28 @@
       "server_verified": true
     },
     {
+      "id": "bb4bc9e7a65bc1ea",
+      "source": "Google News Nasdaq / Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNS2J2aUN3cl9LMmROQlRrOGRKM3A1TWw4dUdSY0N1cjJLbWVKdEZMZENCR1VYRkUxWVlCVWE5OW5hMS1QNGR3U1ExbVI3MmdEOVRzc1FaM2wxUlJpZzNNeFJ6THNMd25HSl9wU3dlNUk5LUR6OXEzOXh0Z05oMWVSVWhaTHNrVXQ1eEdKag?oc=5",
+      "title_original": "Wall Street ends lower after FOMC minutes land (DJI)",
+      "published_at": "2026-12-30T22:05+01:00",
+      "time_pl": "30.12 22:05",
+      "title_pl": "Wall Street kończy się spadkiem po wygłoszeniu protokołu FOMC (DJI)",
+      "summary_pl": "Informacja makroekonomiczna (Google News Nasdaq / Seeking Alpha), która może wpłynąć na nastroje na Nasdaq 100.",
+      "category": "RYNEK",
+      "impact": 1,
+      "direction": "SPADKOWY",
+      "ai": "fallback",
+      "pierwsza_publikacja": "2026-12-30T21:36+00:00",
+      "wplyw_spozniona": true,
+      "sentiment_pl": "NIEKORZYSTNA",
+      "wplyw": 1,
+      "wplyw_pl": "minimalny",
+      "wplyw_powod": "zapowiedź protokołu Fed (spóźniona, agregator)",
+      "translated_by": "mt",
+      "server_verified": true
+    },
+    {
       "id": "7af4700e620fc6ef",
       "source": "CNBC Top News",
       "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
@@ -231,34 +253,13 @@
       "impact": 3,
       "direction": "NEUTRALNY",
       "ai": "fallback",
+      "translated_by": "mt",
       "pierwsza_publikacja": "2026-12-30T20:16+00:00",
       "wplyw_spozniona": false,
       "wplyw": 3,
       "wplyw_pl": "średni",
       "wplyw_powod": "protokół Fed",
       "sentiment_pl": "NEUTRALNA",
-      "translated_by": "mt",
-      "server_verified": true
-    },
-    {
-      "id": "3bd4d0b4ad3df8e7",
-      "source": "FinancialJuice",
-      "url": "https://www.financialjuice.com/News/9912009/Fed-Minutes-A-couple-of-participants-judged-that-rate-hikes-greater-than-25-basis-points-might-become-appropriate-if-inflation-failed-to-show-convincing-progress-to-2.aspx?xy=rss",
-      "title_original": "Fed Minutes: A couple of participants judged that rate hikes greater than 25 basis points might become appropriate if inflation failed to show convincing progress to 2%",
-      "published_at": "2026-12-30T20:00+01:00",
-      "time_pl": "30.12 20:00",
-      "title_pl": "Protokoły Fed: Dwóch uczestników uznało, że podwyżki stóp o ponad 25 pb mogą być konieczne",
-      "summary_pl": "Jastrzębie stanowisko Fed zwiększa obawy o koszt kapitału, co mocno uderza w technologiczny indeks US100.",
-      "category": "RYNEK",
-      "impact": 3,
-      "direction": "SPADKOWY",
-      "ai": "gemini",
-      "pierwsza_publikacja": "2026-12-30T19:01+00:00",
-      "wplyw_spozniona": false,
-      "wplyw": 3,
-      "wplyw_pl": "średni",
-      "wplyw_powod": "protokół Fed",
-      "sentiment_pl": "NIEKORZYSTNA",
       "server_verified": true
     },
     {
@@ -284,16 +285,16 @@
     }
   ],
   "analysis": {
-    "text_pl": "(08:00) NQ=F: 27 740,8 (-0,20% dziś), CNBC, notowanie z 07:59, sprzed 1 min, nie XTB; ostatnio -24 pkt w 30 min, -42 pkt w 60 min; zakres dnia 27 726,8 (07:30) do 27 884,0 (03:45) według NQ=F. Najbliższe poziomy w skali NQ=F: wsparcie 27 726,8 (dołek dnia z 07:30), opór 27 764,5 (lokalny dołek 15m z 00:15 / lokalny dołek 15m z 06:15). Tendencja 15m jest umiarkowanie spadkowa, ale bez wyraźnej przewagi sprzedających (RSI 35). Brak nowych ważnych wiadomości; dalej liczy się utrzymanie 27 726,8 lub wybicie 27 764,5.",
-    "source": "fallback",
-    "generated_at_pl": "08:00",
-    "generated_at": "2026-12-31T07:00:55+00:00",
+    "text_pl": "(08:05) NQ=F: 27 721,0 (-0,27% dziś), CNBC, notowanie z 08:04, sprzed 2 min, nie XTB. Cena spadła w ostatnich 30 minutach o -38 pkt (-0,14%) od 07:34, a w 60 minutach o -48 pkt (-0,17%) od 07:04 do poziomu 27 721,0 (NQ=F (CNBC, notowanie z 08:04, sprzed 1 min), nie XTB). Szczyt dnia wyniósł 27 884,0 o 03:45, a dołek dnia 27 719,2 o 08:00 według NQ=F. Przy tendencji spadkowej w skali NQ=F najbliższe wsparcie to 27 631,0, a opór to 27 64,5; przewagę mają sprzedający. O godzinie 08:05 brak nowych ważnych wiadomości, a uwaga skupia się na utrzymaniu wsparcia lub ponownym teście oporu.",
+    "source": "gemini",
+    "generated_at_pl": "08:05",
+    "generated_at": "2026-12-31T07:05:52+00:00",
     "concrete": true,
     "analysis_version": 8,
     "facts_sig": {
-      "price": 27740.75,
+      "price": 27721.0,
       "trend": "SPADKOWY",
-      "move_now": "SPADKOWY",
+      "move_now": "KONSOLIDACJA",
       "price_symbol": "NQ=F",
       "headline_ids": [],
       "selected_news": [
@@ -301,23 +302,23 @@
       ],
       "price_provider": "CNBC"
     },
-    "refresh_reason": "dane publikowanej aktualizacji",
+    "refresh_reason": "zmiana strzałki teraz",
     "verified_levels": [
-      27740.75,
+      27721.0,
       27795.5,
       27884.0,
-      27726.75,
-      27785.0,
-      27822.5,
+      27719.25,
+      27779.0,
+      27818.5,
       27764.5,
-      27785.0,
-      27726.8,
+      27779.0,
       27631.0
     ],
+    "gemini_quote_pl": "NQ=F: 27 721,0 (-0,27% dziś), CNBC, notowanie z 08:04, sprzed 2 min, nie XTB",
     "snapshot": {
-      "updated_at": "2026-12-31T08:00:47+01:00",
-      "quote_pl": "NQ=F: 27 740,8 (-0,20% dziś), CNBC, notowanie z 07:59, sprzed 1 min, nie XTB",
-      "trend_strong": false
+      "updated_at": "2026-12-31T08:05:52+01:00",
+      "quote_pl": "NQ=F: 27 721,0 (-0,27% dziś), CNBC, notowanie z 08:04, sprzed 2 min, nie XTB",
+      "trend_strong": true
     }
   },
   "meta": {
@@ -339,9 +340,9 @@
       "Yahoo Finance AAPL: 20",
       "Yahoo Finance MSFT: 19",
       "Google News Nasdaq: 100",
-      "Google News Fed: 100",
+      "Google News Fed: BLAD HTTPError",
       "Google News Big Tech: 100",
-      "Google News Geopolitics: 73",
+      "Google News Geopolitics: 72",
       "Federal Reserve: 20"
     ],
     "push_sent": [],
@@ -350,7 +351,7 @@
       "last_attempt_at": "2026-12-31T06:51:03+00:00",
       "last_ok": true,
       "last_success_at": "2026-12-31T06:51:03+00:00",
-      "analysis_ai_attempt_at": "2026-12-31T06:26:02+00:00",
+      "analysis_ai_attempt_at": "2026-12-31T07:05:52+00:00",
       "limited_models": {},
       "rate_limited": false,
       "submitted_news": [
@@ -544,7 +545,7 @@
         "4ea6516433e2c6d3:758cc31f",
         "a683c9ab2bb056e2:112904a0"
       ],
-      "analysis_ai_failed": true
+      "analysis_ai_failed": false
     },
     "push_blocked": 1,
     "push_retry": {},
@@ -580,20 +581,26 @@
       "Fed Minutes: A few participants noted that a policy stance sufficiently restrictive to achieve the 2% inflation goal may be associated with softening labor market conditions": "2026-12-30T19:01:24+00:00",
       "Fed minutes: Participants also noted downside risks from a reassessment of tech-sector prospects, financial market volatility, and geopolitical developments": "2026-12-30T19:01:12+00:00",
       "Fed Minutes: participants noted 'considerable uncertainty' about the extent to which lower energy prices, moderation in AI investment could help reduce inflation": "2026-12-30T19:01:03+00:00",
-      "Fed Minutes: Many participants observed financial conditions had tightened somewhat, but on balance were not restraining aggregate demand": "2026-12-30T19:02:03+00:00"
+      "Fed Minutes: Many participants observed financial conditions had tightened somewhat, but on balance were not restraining aggregate demand": "2026-12-30T19:02:03+00:00",
+      "History Suggests the S&P 500 Could Rise 17% in 2027. Here's What Investors Should Know.": "2026-12-31T07:00:02+00:00"
     }
   },
   "health": {
     "status": "warning",
-    "checked_at": "2026-12-31T08:00:55+01:00",
-    "message_pl": "Radar działa z ograniczeniami: Problem z podstawowym kanałem kontraktów: cena NQ=F z Yahoo ma 55 min. Radar automatycznie używa zapasowych danych: CNBC @ND.1 1D.",
+    "checked_at": "2026-12-31T08:06:05+01:00",
+    "message_pl": "Radar działa z ograniczeniami: Problem z podstawowym kanałem kontraktów: cena NQ=F z Yahoo ma 60 min. Radar automatycznie używa zapasowych danych: CNBC @ND.1 1D. Niedostępne źródła wiadomości: 1 z 18.",
     "issues": [
       {
         "code": "futures_feed",
         "severity": "critical",
-        "message": "Problem z podstawowym kanałem kontraktów: cena NQ=F z Yahoo ma 55 min. Radar automatycznie używa zapasowych danych: CNBC @ND.1 1D.",
+        "message": "Problem z podstawowym kanałem kontraktów: cena NQ=F z Yahoo ma 60 min. Radar automatycznie używa zapasowych danych: CNBC @ND.1 1D.",
         "auto_fallback": true,
         "fallback_source": "CNBC @ND.1 1D"
+      },
+      {
+        "code": "feeds_partial",
+        "severity": "warning",
+        "message": "Niedostępne źródła wiadomości: 1 z 18."
       }
     ],
     "auto_fixes": [
@@ -603,7 +610,7 @@
       {
         "source": "^NDX",
         "type": "cena kontraktu względem indeksu",
-        "difference_pct": 0.673,
+        "difference_pct": 0.602,
         "ok": true
       }
     ],
@@ -638,7 +645,7 @@
       "cnbc_mismatch": false
     },
     "alerts": {},
-    "prepublish_at": "2026-12-31T08:00:55+01:00"
+    "prepublish_at": "2026-12-31T08:06:05+01:00"
   },
   "suppressed_phone_news": [
     "Anthropic Jumped 13% Before Joining the Nasdaq-100, Then Fell 4.2% on Day One",
@@ -672,6 +679,7 @@
     "Fed Minutes: A few participants noted that a policy stance sufficiently restrictive to achieve the 2% inflation goal may be associated with softening labor market conditions",
     "Fed minutes: Participants also noted downside risks from a reassessment of tech-sector prospects, financial market volatility, and geopolitical developments",
     "Fed Minutes: participants noted 'considerable uncertainty' about the extent to which lower energy prices, moderation in AI investment could help reduce inflation",
-    "Fed Minutes: Many participants observed financial conditions had tightened somewhat, but on balance were not restraining aggregate demand"
+    "Fed Minutes: Many participants observed financial conditions had tightened somewhat, but on balance were not restraining aggregate demand",
+    "History Suggests the S&P 500 Could Rise 17% in 2027. Here's What Investors Should Know."
   ]
 }
