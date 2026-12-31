@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-31T13:25:54+00:00",
+  "updated_at": "2026-12-31T13:31:27+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -503,7 +503,8 @@
     "325b3e731ba6f6b0": "2026-12-31T13:01:35+00:00",
     "7acc3a8bd3f157e0": "2026-12-31T13:05:56+00:00",
     "cal_rem_ccaf9187ee04": "2026-12-31T13:16:09+00:00",
-    "6c434f393fc3fdb6": "2026-12-31T13:21:01+00:00"
+    "6c434f393fc3fdb6": "2026-12-31T13:21:01+00:00",
+    "8a0d1e37dded2f77": "2026-12-31T13:31:27+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -2650,7 +2651,7 @@
     {
       "id": "325b3e731ba6f6b0",
       "title_original": "Copper prices surge as Trump puts 15% tariff on refined product",
-      "title_pl": "Ceny miedzi rosną po nałożeniu przez USA 15-procentowego cła na produkty rafinowane",
+      "title_pl": "Ceny miedzi rosną po tym, jak Trump nakłada 15% cło na produkty rafinowane",
       "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
       "published_at": "2026-12-31T13:52+01:00",
       "impact": 3
@@ -2666,7 +2667,7 @@
     {
       "id": "cal_rem_ccaf9187ee04",
       "title_original": "Macro reminder Wnioski o zasiłek dla bezrobotnych at 14:30",
-      "title_pl": "Za 9 min (14:30): Wnioski o zasiłek dla bezrobotnych (prognoza 188K)",
+      "title_pl": "Za 4 min (14:30): Wnioski o zasiłek dla bezrobotnych (prognoza 188K)",
       "url": "",
       "published_at": "2026-12-31T14:16+01:00",
       "impact": 3
@@ -2678,6 +2679,26 @@
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMzkwS1FHQ0MteVlaNEo5Mk9Qd1NrdEdIeTZ2LW9uTDV6UEVyV3FPQVpsM0laczZyZmNKdFd5dEFBZFNja0VCRVVIZ2o0RnVBeGFXOTlhNWVfUGU3MVNZM2RaUmNISWVoMzhlWGZxQTN1X2lRZWhoRkIyXy1TeTdHdTFRNUhpY2N4U3I1UE5rZTRpZHdnMlRLeE9tNlJ3Qkp0dGVHamlSOWVmZlBQUU8w?oc=5",
       "published_at": "2026-12-31T14:09+01:00",
       "impact": 1
+    },
+    {
+      "id": "8a0d1e37dded2f77",
+      "title_original": "US Initial Jobless Claims Actual 188k (Forecast 190k, Previous 181k, Revised 182k)",
+      "title_pl": "Wnioski o zasiłek dla bezrobotnych (USA): 188k (prognoza 190k, poprzednio 181k), poniżej prognozy",
+      "url": "https://www.financialjuice.com/News/9912945/US-Initial-Jobless-Claims-Actual-188k-Forecast-190k-Previous-181k-Revised-182k.aspx?xy=rss",
+      "published_at": "2026-12-31T14:30+01:00",
+      "impact": 2,
+      "macro_actual": {
+        "label_pl": "Wnioski o zasiłek dla bezrobotnych (USA)",
+        "actual": "188k",
+        "forecast": "190k",
+        "previous": "181k",
+        "diff": -2.0,
+        "big_surprise": false,
+        "surprise_pl": "poniżej prognozy",
+        "impact": 3,
+        "direction": "NEUTRALNY",
+        "title_pl": "Wnioski o zasiłek dla bezrobotnych (USA): 188k (prognoza 190k, poprzednio 181k) – poniżej prognozy"
+      }
     }
   ],
   "push_retry": {}
