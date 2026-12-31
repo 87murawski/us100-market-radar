@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-31T21:11:01+00:00",
+  "updated_at": "2026-12-31T21:15:57+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -1062,11 +1062,6 @@
     "Dow, S&P 500 and Nasdaq close lower, as stocks end turbulent 2026 on a down note": "Dow, S&P 500 i Nasdaq zamykają się w dół, ponieważ giełdy kończą burzliwy rok 2026 notą spadkową"
   },
   "notified_events": [
-    {
-      "id": "dc494afb392a2074",
-      "title": "US markets wrap: Stocks fall after Cuba strike and China chip curb",
-      "at": "2026-12-28T21:11:07+00:00"
-    },
     {
       "id": "3df07cea4bc9cdcd",
       "title": "Cuba's Diaz-Canel: Cuba willing to establish constructive dialogue with US",
