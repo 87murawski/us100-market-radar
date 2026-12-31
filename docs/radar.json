@@ -1,50 +1,50 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-31T13:02:34+01:00",
-  "updated_time_pl": "13:02",
-  "updated_label": "Aktualizacja: 13:02 (czas PL)",
+  "updated_at": "2026-12-31T13:05:56+01:00",
+  "updated_time_pl": "13:05",
+  "updated_label": "Aktualizacja: 13:06 (czas PL)",
   "market": {
     "symbol": "NQ=F",
-    "label": "US100 (NQ=F · CNBC · notowanie z 13:00, sprzed 2 min · nie XTB)",
-    "price": 27651.5,
-    "price_pl": "27 651,5",
-    "prev_close": 27783.75,
-    "change_pct": -0.476,
-    "change_pl": "-0,48% · zmiana QQQ vs zamknięcie QQQ",
+    "label": "US100 (NQ=F · CNBC · notowanie z 13:04, sprzed 1 min · nie XTB)",
+    "price": 27662.5,
+    "price_pl": "27 662,5",
+    "prev_close": 27786.99,
+    "change_pct": -0.448,
+    "change_pl": "-0,45% · zmiana QQQ vs zamknięcie QQQ",
     "market_open": true,
     "data_stale": false,
     "status": "OTWARTY",
-    "last_trade_pl": "31.12.2026 13:00",
-    "last_trade_ts": 1798718400,
+    "last_trade_pl": "31.12.2026 13:04",
+    "last_trade_ts": 1798718640,
     "day_high": 27884.0,
-    "day_low": 27651.5,
+    "day_low": 27647.0,
     "data_ok": true,
-    "note": "Cena kontraktu futures NQ=F z CNBC: notowanie z 13:00, sprzed 2 min; może różnić się od XTB. Tendencja i strzałka 'teraz' są liczone na żywo z QQQ. Podana zmiana procentowa dotyczy QQQ względem jego poprzedniego zamknięcia (669,63), a nie NQ=F.",
+    "note": "Cena kontraktu futures NQ=F z CNBC: notowanie z 13:04, sprzed 1 min; może różnić się od XTB. Tendencja i strzałka 'teraz' są liczone na żywo z QQQ. Podana zmiana procentowa dotyczy QQQ względem jego poprzedniego zamknięcia (669,63), a nie NQ=F.",
     "live_qqq": {
       "symbol": "QQQ",
-      "price": 666.44,
+      "price": 666.63,
       "prev_close": 669.63,
-      "change_pct": -0.476,
-      "time_pl": "13:02",
-      "time_ts": 1798718554,
-      "label": "QQQ na żywo: -0,48% (13:02) · nie XTB",
-      "change_15m_pct": -0.102,
-      "change_15m_label": "15 min: -0,10%"
+      "change_pct": -0.448,
+      "time_pl": "13:05",
+      "time_ts": 1798718752,
+      "label": "QQQ na żywo: -0,45% (13:05) · nie XTB",
+      "change_15m_pct": -0.076,
+      "change_15m_label": "15 min: -0,08%"
     },
     "change_reference": "zmiana QQQ vs zamknięcie QQQ",
-    "delay_minutes": 2,
+    "delay_minutes": 1,
     "price_provider": "CNBC",
     "day_range_source": "NQ=F",
     "day_range_provider": "CNBC",
     "change_from": "QQQ",
     "change_basis": {
       "symbol": "QQQ",
-      "price": 666.44,
+      "price": 666.63,
       "reference": 669.63,
       "reference_date": "2026-12-30"
     },
     "futures_feed": {
-      "problem": "cena NQ=F z Yahoo ma 57 min",
+      "problem": "cena NQ=F z Yahoo ma 60 min",
       "attempts": [
         "Yahoo 5m/2d: błąd ValueError",
         "Yahoo 15m/1d query2: błąd ValueError",
@@ -89,28 +89,28 @@
   },
   "trend": {
     "status": "SPADKOWY",
-    "basis": "Trend na żywo: QQQ 13:02",
-    "detail": "EMA20 < EMA50 · RSI 36 · QQQ -0,48% (przed sesją)",
-    "ema5": 666.75,
-    "ema20": 667.71,
-    "ema50": 669.33,
-    "rsi14": 35.5,
-    "atr14": 0.76,
-    "ema_gap_atr": -2.114,
-    "ema20_slope_1h": -0.53,
-    "close_15m": 666.44,
+    "basis": "Trend na żywo: QQQ 13:05",
+    "detail": "EMA20 < EMA50 · RSI 36 · QQQ -0,45% (przed sesją)",
+    "ema5": 666.86,
+    "ema20": 667.75,
+    "ema50": 669.34,
+    "rsi14": 36.4,
+    "atr14": 0.77,
+    "ema_gap_atr": -2.062,
+    "ema20_slope_1h": -0.49,
+    "close_15m": 666.63,
     "strength": 0,
     "confirmed": true,
     "edge_strong": true,
     "interval": "15m",
     "source": "QQQ",
-    "source_time_pl": "13:02",
-    "source_change_pct": -0.476,
+    "source_time_pl": "13:05",
+    "source_change_pct": -0.448,
     "move_now": {
       "status": "SPADKOWY",
       "label": "teraz",
       "basis": "1m · ostatnie 25 min · QQQ",
-      "bar_ts": 1798718554,
+      "bar_ts": 1798718752,
       "range_high": 667.39,
       "range_low": 666.22,
       "source": "QQQ"
@@ -308,6 +308,28 @@
       "server_verified": true
     },
     {
+      "id": "65ded1cf657f8ae6",
+      "source": "Google News Big Tech / The Defiant",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQ0o4WWpvdGhmaHBRQUpISXBEWEVWXzRrdGg2d3UtWTJNZ1pYZllrN3I1cllhcHdhd0FNNDFuaUNPam1aZWtVbjhZR3B5UzJxUU5PNDViMTVGX1VDZXl3NEhyMjZsM2Y2V2VRdUNleFdmbkhYQTJZbjdPMUxZU0pyRllBQjBFY21qVkd0SEF5NA?oc=5",
+      "title_original": "Broadcom Climbs 15% as Nvidia and Chip ETF Slide",
+      "published_at": "2026-12-31T10:29+01:00",
+      "time_pl": "10:29",
+      "title_pl": "Broadcom rośnie o 15% po spadku ETF-u Nvidii i sektora chipów",
+      "summary_pl": "Wiadomość rynkowa (Google News Big Tech / The Defiant) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "category": "RYNEK",
+      "impact": 1,
+      "direction": "NEUTRALNY",
+      "ai": "fallback",
+      "pierwsza_publikacja": "2026-12-31T09:46+00:00",
+      "wplyw_spozniona": true,
+      "wplyw": 1,
+      "wplyw_pl": "minimalny",
+      "wplyw_powod": "megaspółka / AI (spóźniona, agregator)",
+      "sentiment_pl": "NEUTRALNA",
+      "translated_by": "mt",
+      "server_verified": true
+    },
+    {
       "id": "4e55dfaafb4e0fb1",
       "source": "Yahoo Finance NVDA",
       "url": "https://stocktwits.com/news-articles/markets/equity/new-chip-curbs-and-gemini-ai-hack-keep-tech-investors-on-alert-as-2026-closes/cN3bRhLRaXv?.tsrc=rss",
@@ -414,48 +436,6 @@
       "server_verified": true
     },
     {
-      "id": "bc834c1728ac77b9",
-      "source": "Google News Big Tech / South China Morning Post",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWF9ScFZlUURoS2ZRa18xOGVlY2V4ZjZ5ZWIzRWZIdjZfeHJZaE9QS28tZzNWc1RLRG14VW5YQjl4M1I5YWpmNEVZTUI4YkpqREZkRlVMYTZTNEduOXNtMUlZT2ZFSWRfbmpyempKZTRmcDM3cFJXSVVabTZZa0NUd2RlSXBsUVJtY2RQWUNkbGpRWGRWOHZuenowMkpDTHp0UExtVy1QQmh1bGlGWWpJQlowckhTdmxSQTF0ctIBvAFBVV95cUxQLVNhd2VweEVmcW5pSzE2REFsTUpkQ2xPS1VFTG1QcnpQMU1vU0hKQWJlMUFtaV9XMDU0Vzl2UC1iejAxYkdkdFpLXy1RNmh3U04yZVY5V200V1RMMjZ3bm1QUmZyMENrZnJSRjBUaEgwYU53cF9IMFFWNVN2T0RxU0RISTI1TC10QS16RC1OYmgtaWRqYXJYY2NIbkpSUEc4YmhEOVl0MmV1eURuUXhlOVVOOTRPY3o2MzNfOA?oc=5",
-      "title_original": "‘Good news’ coming: China teases chip gains at Z.ai amid tightening US curbs",
-      "published_at": "2026-12-31T08:00+01:00",
-      "time_pl": "08:00",
-      "title_pl": "Chiny zapowiadają postępy w produkcji chipów mimo amerykańskich sankcji",
-      "summary_pl": "Lokalny rozwój chińskich układów rodzi długoterminowe obawy o utratę udziału w rynku przez amerykańskich gigantów.",
-      "category": "RYNEK",
-      "impact": 1,
-      "direction": "NEUTRALNY",
-      "ai": "gemini",
-      "pierwsza_publikacja": "2026-12-31T08:01+00:00",
-      "wplyw_spozniona": true,
-      "wplyw": 1,
-      "wplyw_pl": "minimalny",
-      "wplyw_powod": "megaspółka / AI (spóźniona, agregator)",
-      "sentiment_pl": "NEUTRALNA",
-      "server_verified": true
-    },
-    {
-      "id": "988a30a5a103371a",
-      "source": "Google News Nasdaq / Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcXFwSlVWNG5ScFVsclAzMGcxZHJpb3pGajk0YTNOTjNUQlZuNjFGbWtXdEx6TkJXYll6N09pMnpGUmtjV3lWd25XTXNmRjNTS3lJUWMxaEJhX2dvWnpTUHh1MHBXb2NQNW9zVFJ3c0JFUzRvc0g4QTRueFNodnptSEl6U2YxYjZYNkVjaEQ3UlRoT1puWlE?oc=5",
-      "title_original": "Anthropic Jumped 13% Before Joining the Nasdaq-100, Then Fell 4.2% on Day One",
-      "published_at": "2026-12-31T07:50+01:00",
-      "time_pl": "07:50",
-      "title_pl": "Anthropic zyskuje przed dołączeniem do Nasdaq-100, po czym traci na debiucie",
-      "summary_pl": "Podsumowanie wcześniejszych, przeciwnych ruchów jednej spółki; nie wskazuje obecnego kierunku US100.",
-      "category": "RYNEK",
-      "impact": 1,
-      "direction": "NEUTRALNY",
-      "ai": "gemini",
-      "pierwsza_publikacja": "2026-12-31T07:11+00:00",
-      "wplyw_spozniona": true,
-      "wplyw": 1,
-      "wplyw_pl": "minimalny",
-      "wplyw_powod": "megaspółka / AI (spóźniona, agregator)",
-      "sentiment_pl": "NEUTRALNA",
-      "server_verified": true
-    },
-    {
       "id": "82071ae5ad9dd285",
       "source": "FinancialJuice",
       "url": "https://www.financialjuice.com/News/9912599/Iran-Army-7-tankers-caught-fire-after-hitting-naval-mines-in-the-Strait-of-Hormuz-since-2330-on-Wednesday---State-media.aspx?xy=rss",
@@ -499,14 +479,14 @@
     }
   ],
   "analysis": {
-    "text_pl": "(13:02) NQ=F: 27 651,5 (-0,48% wg QQQ), CNBC, notowanie z 13:00, sprzed 2 min, nie XTB; ostatnio -47 pkt w 30 min, -52 pkt w 60 min; zakres dnia 27 651,5 (13:00) do 27 884,0 (03:45) według NQ=F. Najbliższe poziomy w skali NQ=F: wsparcie 27 609,2 (lokalny dołek 15m z 30.12 20:30), opór 27 657,5 (lokalny dołek 15m z 10:15). Tendencja 15m jest spadkowa, przewagę mają sprzedający (RSI 36). Ostatnia ważna wiadomość (10:17): „Nowe ograniczenia eksportu chipów i incydent z Gemini AI”; kolejne wydarzenie: Wnioski o zasiłek dla bezrobotnych o 14:30.",
+    "text_pl": "(13:06) NQ=F: 27 662,5 (-0,45% wg QQQ), CNBC, notowanie z 13:04, sprzed 2 min, nie XTB; ostatnio -20 pkt w 30 min, -48 pkt w 60 min; zakres dnia 27 647,0 (13:00) do 27 884,0 (03:45) według NQ=F. Najbliższe poziomy w skali NQ=F: wsparcie 27 647,0 (dołek dnia z 13:00), opór 27 679,9 (lokalny dołek 15m z 11:15). Tendencja 15m jest spadkowa, przewagę mają sprzedający (RSI 36). Ostatnia ważna wiadomość (10:17): „Nowe ograniczenia eksportu chipów i incydent z Gemini AI”; kolejne wydarzenie: Wnioski o zasiłek dla bezrobotnych o 14:30.",
     "source": "fallback",
-    "generated_at_pl": "13:02",
-    "generated_at": "2026-12-31T12:02:38+00:00",
+    "generated_at_pl": "13:06",
+    "generated_at": "2026-12-31T12:06:01+00:00",
     "concrete": true,
     "analysis_version": 8,
     "facts_sig": {
-      "price": 27651.5,
+      "price": 27662.5,
       "trend": "SPADKOWY",
       "move_now": "SPADKOWY",
       "price_symbol": "NQ=F",
@@ -521,26 +501,27 @@
     },
     "refresh_reason": "dane publikowanej aktualizacji",
     "verified_levels": [
-      27651.5,
-      27783.75,
+      27662.5,
+      27786.99,
       27884.0,
-      27651.5,
-      27704.2,
-      27771.4,
-      27657.5,
-      27676.8,
-      27609.2
+      27647.0,
+      27709.0,
+      27775.0,
+      27679.9,
+      27709.0,
+      27647.0,
+      27612.3
     ],
     "snapshot": {
-      "updated_at": "2026-12-31T13:02:34+01:00",
-      "quote_pl": "NQ=F: 27 651,5 (-0,48% wg QQQ), CNBC, notowanie z 13:00, sprzed 2 min, nie XTB",
+      "updated_at": "2026-12-31T13:05:56+01:00",
+      "quote_pl": "NQ=F: 27 662,5 (-0,45% wg QQQ), CNBC, notowanie z 13:04, sprzed 2 min, nie XTB",
       "trend_strong": true
     }
   },
   "meta": {
     "ai": "fallback",
     "ai_note": "Gemini: ostatnie zapytanie nie powiodło się, użyto zapisanych tłumaczeń",
-    "news_count": 18,
+    "news_count": 17,
     "feeds": [
       "FinancialJuice: 100",
       "Investing.com Economy: 10",
@@ -558,7 +539,7 @@
       "Google News Nasdaq: 100",
       "Google News Fed: 100",
       "Google News Big Tech: 100",
-      "Google News Geopolitics: 74",
+      "Google News Geopolitics: 71",
       "Federal Reserve: 20"
     ],
     "push_sent": [],
@@ -853,18 +834,20 @@
       "Oil and copper jump as Trump imposes new tariffs and speculation grows over Iran - Euronext Markets: Real-time Stock Market Data | live": "2026-12-31T11:23:30+00:00",
       "Turkey says US must lift sanctions, restrictions after removal of S-400 systems": "2026-12-31T10:24:00+01:00",
       "$SPDR S&P 500 ETF (SPY.US)$$NVIDIA (NVDA.US)$$Micron Technology (MU.US)$ Please. Why do you just drop without ever rebounding. Seriously bro.": "2026-12-31T10:18:00+01:00",
-      "Where Will Nvidia Stock Be in 2028?": "2026-12-31T09:06:01+00:00"
+      "Where Will Nvidia Stock Be in 2028?": "2026-12-31T09:06:01+00:00",
+      "Dan Ives Flags ‘Black Cloud' Over NVDA Stock Ahead Of CES 2027 — Sees More Probes Into Blackwell's Path To China": "2026-12-31T09:07:45+00:00",
+      "Nvidia Stock Is Down About 25% This Year, but Vanguard's Tech ETF Is Up About 15%. Here's My Pick.": "2026-12-31T06:03:01+00:00"
     }
   },
   "health": {
     "status": "warning",
-    "checked_at": "2026-12-31T13:02:38+01:00",
-    "message_pl": "Radar działa z ograniczeniami: Problem z podstawowym kanałem kontraktów: cena NQ=F z Yahoo ma 57 min. Radar automatycznie używa zapasowych danych: CNBC @ND.1 1D. Analiza AI jest chwilowo niedostępna; radar używa analizy wyliczanej automatycznie.",
+    "checked_at": "2026-12-31T13:06:01+01:00",
+    "message_pl": "Radar działa z ograniczeniami: Problem z podstawowym kanałem kontraktów: cena NQ=F z Yahoo ma 60 min. Radar automatycznie używa zapasowych danych: CNBC @ND.1 1D. Analiza AI jest chwilowo niedostępna; radar używa analizy wyliczanej automatycznie.",
     "issues": [
       {
         "code": "futures_feed",
         "severity": "critical",
-        "message": "Problem z podstawowym kanałem kontraktów: cena NQ=F z Yahoo ma 57 min. Radar automatycznie używa zapasowych danych: CNBC @ND.1 1D.",
+        "message": "Problem z podstawowym kanałem kontraktów: cena NQ=F z Yahoo ma 60 min. Radar automatycznie używa zapasowych danych: CNBC @ND.1 1D.",
         "auto_fallback": true,
         "fallback_source": "CNBC @ND.1 1D"
       },
@@ -881,7 +864,7 @@
       {
         "source": "^NDX",
         "type": "cena kontraktu względem indeksu",
-        "difference_pct": 0.35,
+        "difference_pct": 0.389,
         "ok": true
       }
     ],
@@ -916,7 +899,7 @@
       "cnbc_mismatch": false
     },
     "alerts": {},
-    "prepublish_at": "2026-12-31T13:02:38+01:00"
+    "prepublish_at": "2026-12-31T13:06:01+01:00"
   },
   "suppressed_phone_news": [
     "White House: tariff terms, applicable percentage thresholds to Haiti under section 213a of CBERA effective through Dec. 31, 2028",
@@ -969,6 +952,8 @@
     "Oil and copper jump as Trump imposes new tariffs and speculation grows over Iran - Euronext Markets: Real-time Stock Market Data | live",
     "Turkey says US must lift sanctions, restrictions after removal of S-400 systems",
     "$SPDR S&P 500 ETF (SPY.US)$$NVIDIA (NVDA.US)$$Micron Technology (MU.US)$ Please. Why do you just drop without ever rebounding. Seriously bro.",
-    "Where Will Nvidia Stock Be in 2028?"
+    "Where Will Nvidia Stock Be in 2028?",
+    "Dan Ives Flags ‘Black Cloud' Over NVDA Stock Ahead Of CES 2027 — Sees More Probes Into Blackwell's Path To China",
+    "Nvidia Stock Is Down About 25% This Year, but Vanguard's Tech ETF Is Up About 15%. Here's My Pick."
   ]
 }
