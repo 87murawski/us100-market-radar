@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-31T18:31:18+00:00",
+  "updated_at": "2026-12-31T18:35:47+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -1030,11 +1030,6 @@
     "Trump imposes 15% tariff on refined copper imports, jolting metals and stock markets": "Trump nakłada 15% cło na import rafinowanej miedzi, wstrząsające metale i giełdy"
   },
   "notified_events": [
-    {
-      "id": "395995a7653ccda0",
-      "title": "NVIDIA and SK hynix shares fall after Trump declines to sign chip export bill",
-      "at": "2026-12-28T18:31:29+00:00"
-    },
     {
       "id": "eb9c315c119e5457",
       "title": "US Tech Stocks and China Concept Stocks Fall in Tandem; Nvidia Drops Over 2%, Bilibili Plunges More Than 6%",
