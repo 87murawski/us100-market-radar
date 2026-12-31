@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-31T12:16:05+00:00",
+  "updated_at": "2026-12-31T12:21:05+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -1934,14 +1934,6 @@
       "impact": 1
     },
     {
-      "id": "64055f43437f4270",
-      "title_original": "Nvidia shares slide sharply as Jensen Huang scandal and federal probes rattle investors",
-      "title_pl": "Akcje Nvidii mocno w dół w obliczu skandalu z Jensenem Huangiem i dochodzeń federalnych",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8yRWJTaVBiZVAwOURKenlQcXhLV083eG81aTVrWDkwbmhacF8yaFpZM2dmR2duWlpEOUJHZU1jOW9GSU40aFNvMFhaem5Xc2JkZmtieWM0aTZnR3o2aU1IZGxHaU9VNlFfQXlqVHBOMFd0dWFFN3V3?oc=5",
-      "published_at": "2026-12-29T13:17+01:00",
-      "impact": 3
-    },
-    {
       "id": "27ab1ab84ce0a951",
       "title_original": "EIA: US distillate stocks hit 10-mth high, PADD3 nears pre-war levels",
       "title_pl": "EIA: Zapasy olejów opałowych w USA osiągnęły najwyższy poziom od 10 miesięcy, PADD3 zbliża się do poziomów sprzed wojny",
@@ -2417,7 +2409,7 @@
       "id": "82071ae5ad9dd285",
       "title_original": "Iran Army: 7 tankers caught fire after hitting naval mines in the Strait of Hormuz since 23:30 on Wednesday - State media",
       "title_pl": "Armia Iranu: siedem tankowców zapaliło się po uderzeniu w miny morskie w Cieśninie Ormuz",
-      "url": "https://www.financialjuice.com/News/9912599/Iran-Army-7-tankers-caught-fire-after-hitting-naval-mines-in-the-Strait-of-Hormuz-since-2330-on-Wednesday---State-media.aspx?xy=rss",
+      "url": "https://www.financialjuice.com/News/9912599/Iran-Army-7-tankers-caught-fire-after-hitting-naval-mines-in-the-Strait-of-Hormuz-since-2330-on-Wednesday---State-media.aspx",
       "published_at": "2026-12-31T07:20+01:00",
       "impact": 3
     },
@@ -2513,7 +2505,7 @@
       "id": "d11075f7900d4dea",
       "title_original": "Iran’s Foreign Minister Araghchi: Path to ending war is there if the US is willing and serious",
       "title_pl": "Deklaracja szefa MSZ Iranu w sprawie zakończenia wojny",
-      "url": "https://www.financialjuice.com/News/9912757/Irans-Foreign-Minister-Araghchi-Path-to-ending-war-is-there-if-the-US-is-willing-and-serious.aspx?xy=rss",
+      "url": "https://www.financialjuice.com/News/9912757/Irans-Foreign-Minister-Araghchi-Path-to-ending-war-is-there-if-the-US-is-willing-and-serious.aspx",
       "published_at": "2026-12-31T10:38+01:00",
       "impact": 3
     },
