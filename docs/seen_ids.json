@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-31T14:45:27+00:00",
+  "updated_at": "2026-12-31T14:51:01+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -1882,14 +1882,6 @@
       "impact": 3
     },
     {
-      "id": "bd0d54137db85f82",
-      "title_original": "Jensen Huang's Massive Nvidia Stock Gift Reveals Bigger Story",
-      "title_pl": "Ogromny dar w postaci akcji Nvidii od Jensena Huanga ujawnia szerszy kontekst",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/jensen-huangs-massive-nvidia-stock-145124818.html?.tsrc=rss",
-      "published_at": "2026-12-29T15:51+01:00",
-      "impact": 3
-    },
-    {
       "id": "27ab1ab84ce0a951",
       "title_original": "EIA: US distillate stocks hit 10-mth high, PADD3 nears pre-war levels",
       "title_pl": "EIA: Zapasy olejów opałowych w USA osiągnęły najwyższy poziom od 10 miesięcy, PADD3 zbliża się do poziomów sprzed wojny",
@@ -2644,7 +2636,7 @@
     {
       "id": "325b3e731ba6f6b0",
       "title_original": "Copper prices surge as Trump puts 15% tariff on refined product",
-      "title_pl": "Ceny miedzi rosną po tym, jak Trump nakłada 15% cło na produkty rafinowane",
+      "title_pl": "Ceny miedzi rosną po nałożeniu przez Trumpa 15% cła na produkty rafinowane",
       "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
       "published_at": "2026-12-31T13:52+01:00",
       "impact": 3
@@ -2679,7 +2671,19 @@
       "title_pl": "Wnioski o zasiłek dla bezrobotnych (USA): 188k (prognoza 190k, poprzednio 181k), poniżej prognozy",
       "url": "https://www.financialjuice.com/News/9912945/US-Initial-Jobless-Claims-Actual-188k-Forecast-190k-Previous-181k-Revised-182k.aspx?xy=rss",
       "published_at": "2026-12-31T14:30+01:00",
-      "impact": 2
+      "impact": 2,
+      "macro_actual": {
+        "label_pl": "Wnioski o zasiłek dla bezrobotnych (USA)",
+        "actual": "188k",
+        "forecast": "190k",
+        "previous": "181k",
+        "diff": -2.0,
+        "big_surprise": false,
+        "surprise_pl": "poniżej prognozy",
+        "impact": 3,
+        "direction": "NEUTRALNY",
+        "title_pl": "Wnioski o zasiłek dla bezrobotnych (USA): 188k (prognoza 190k, poprzednio 181k) – poniżej prognozy"
+      }
     },
     {
       "id": "15e37a1063ba1cf7",
