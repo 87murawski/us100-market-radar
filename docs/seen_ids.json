@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-31T07:11:09+00:00",
+  "updated_at": "2026-12-31T07:16:04+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -461,7 +461,8 @@
     "78873ef793f114ee": "2026-12-31T05:55:56+00:00",
     "51bcc870daeeea9b": "2026-12-31T05:55:56+00:00",
     "988a30a5a103371a": "2026-12-31T06:35:56+00:00",
-    "4ea6516433e2c6d3": "2026-12-31T06:56:07+00:00"
+    "4ea6516433e2c6d3": "2026-12-31T06:56:07+00:00",
+    "3052b80cffc54201": "2026-12-31T07:16:04+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -901,7 +902,8 @@
     "Copper Surges 8.1% After US Announces 15% Import Tariff": "Miedź rośnie o 8,1% po ogłoszeniu przez USA 15% ceł importowych",
     "Anthropic Jumped 13% Before Joining the Nasdaq-100, Then Fell 4.2% on Day One": "Akcje Anthropic wzrosły o 13% przed dołączeniem do indeksu Nasdaq-100, a następnie spadły o 4,2% pierwszego dnia",
     "Chinese copper stocks surge as U.S. tariff decision lifts metal prices": "Chińskie zapasy miedzi rosną wraz ze wzrostem cen metali w wyniku decyzji USA w sprawie ceł",
-    "Trump’s surprise copper tariffs send mining stocks soaring": "Niespodziewane cła Trumpa na miedź powodują gwałtowny wzrost cen akcji spółek górniczych"
+    "Trump’s surprise copper tariffs send mining stocks soaring": "Niespodziewane cła Trumpa na miedź powodują gwałtowny wzrost cen akcji spółek górniczych",
+    "Wall Street falls for third day as Fed minutes signal hawkish stance": "Wall Street spada trzeci dzień po protokołach Fed sygnalizujących jastrzębie stanowisko"
   },
   "notified_events": [
     {
@@ -2360,6 +2362,14 @@
       "title_pl": "Trump nakłada 15% cło na import rafinowanej miedzi od 1 stycznia",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSkp3dUg2NkpMbjFiY1JtbUhpUEh6SWpYMG10TTd1N0R4bTQtQ19iVmdILXZ0dDF0b2xjYi1nd1hKR002eGMyMC1SNVRNSFBtbkpwMFV2bXU0TjBVS1VCcEdnZmRpU25mLVQydHNnbUN4MkdoWE5DSkI2Q182cTVPaTNQNHIwVzd2UzVnYjJQM3hYd3JBaUszaW04OUxaaGZFMk1R?oc=5",
       "published_at": "2026-12-31T07:09+01:00",
+      "impact": 1
+    },
+    {
+      "id": "3052b80cffc54201",
+      "title_original": "Wall Street falls for third day as Fed minutes signal hawkish stance",
+      "title_pl": "Wall Street spada trzeci dzień po protokołach Fed sygnalizujących jastrzębie stanowisko",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOalRBYWYwNnlLUExiVEVNWk5jc21iVDdDMG1nbVU0YnczRmlEdTlDT1R3bG1DT2Y4NW81bmRhTEYzMEVXSTZrQW80cGUzUUFnLWtiQWVJZ2JSbjU5QTF0UmdxRTVSc2tSMHVJOUxpTnJQYUtsdGM1VG53U1ZtNDdiZjdESEd1andxUjM1QUU3bEc5dm5VLV9MVE51a2dBVDg?oc=5",
+      "published_at": "2026-12-30T22:55+01:00",
       "impact": 1
     }
   ],

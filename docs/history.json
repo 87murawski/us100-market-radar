@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-31T08:11:09+01:00",
-  "updated_label": "Historia zaktualizowana: 31.12.2026 08:11 (czas PL)",
+  "updated_at": "2026-12-31T08:16:04+01:00",
+  "updated_label": "Historia zaktualizowana: 31.12.2026 08:16 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2026-12-31T07:00:47+00:00",
   "last_headline_attempt_at": "2026-12-31T07:00:47+00:00",
@@ -206,6 +206,26 @@
       "datetime_pl": "30.12.2026 23:19",
       "source": "Google News Geopolitics / TOKENPOST",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBoR05udGhHaURIaWd3SGlmN1NmbkRoQW13T25sTHZtTXNXdER2MTc0SDdLa3AxaUhWWHhpZ2FHeDVwdHc3Q0dEZjJnS0RwWGhPQnZsSVpKQUFEMHM?oc=5",
+      "ai": "fallback"
+    },
+    {
+      "id": "3052b80cffc54201",
+      "title_pl": "Wall Street spada trzeci dzień po protokołach Fed sygnalizujących jastrzębie stanowisko",
+      "title_original": "Wall Street falls for third day as Fed minutes signal hawkish stance",
+      "summary_pl": "Informacja makroekonomiczna (Google News Nasdaq / China Labour Bulletin), która może wpłynąć na nastroje na Nasdaq 100.",
+      "category": "RYNEK",
+      "impact": 1,
+      "direction": "SPADKOWY",
+      "wplyw": 1,
+      "wplyw_pl": "minimalny",
+      "wplyw_powod": "zapowiedź protokołu Fed (spóźniona, agregator)",
+      "wplyw_spozniona": true,
+      "pierwsza_publikacja": "2026-12-31T07:16+00:00",
+      "sentiment_pl": "NIEKORZYSTNA",
+      "published_at": "2026-12-30T22:55+01:00",
+      "datetime_pl": "30.12.2026 22:55",
+      "source": "Google News Nasdaq / China Labour Bulletin",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOalRBYWYwNnlLUExiVEVNWk5jc21iVDdDMG1nbVU0YnczRmlEdTlDT1R3bG1DT2Y4NW81bmRhTEYzMEVXSTZrQW80cGUzUUFnLWtiQWVJZ2JSbjU5QTF0UmdxRTVSc2tSMHVJOUxpTnJQYUtsdGM1VG53U1ZtNDdiZjdESEd1andxUjM1QUU3bEc5dm5VLV9MVE51a2dBVDg?oc=5",
       "ai": "fallback"
     },
     {
@@ -4088,9 +4108,9 @@
     {
       "date": "2026-12-30",
       "date_pl": "środa, 30.12.2026",
-      "headline_pl": "Protokoły Fed wskazują na możliwość dalszych podwyżek stóp, a Wall Street notuje spadki",
-      "headline_source": "gemini",
-      "items_sig": "2e5caa958b57",
+      "headline_pl": "Wall Street szuka wskazówek co do kolejnej podwyżki stóp; PKB Finlandii w listopadzie wzrasta o 0,4% rok do roku: Statistics Finland",
+      "headline_source": "fallback",
+      "items_sig": "c4ee67eeb243",
       "items": [
         {
           "id": "57d9c1163f6f51c1",
@@ -4130,6 +4150,26 @@
           "datetime_pl": "30.12.2026 23:19",
           "source": "Google News Geopolitics / TOKENPOST",
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBoR05udGhHaURIaWd3SGlmN1NmbkRoQW13T25sTHZtTXNXdER2MTc0SDdLa3AxaUhWWHhpZ2FHeDVwdHc3Q0dEZjJnS0RwWGhPQnZsSVpKQUFEMHM?oc=5",
+          "ai": "fallback"
+        },
+        {
+          "id": "3052b80cffc54201",
+          "title_pl": "Wall Street spada trzeci dzień po protokołach Fed sygnalizujących jastrzębie stanowisko",
+          "title_original": "Wall Street falls for third day as Fed minutes signal hawkish stance",
+          "summary_pl": "Informacja makroekonomiczna (Google News Nasdaq / China Labour Bulletin), która może wpłynąć na nastroje na Nasdaq 100.",
+          "category": "RYNEK",
+          "impact": 1,
+          "direction": "SPADKOWY",
+          "wplyw": 1,
+          "wplyw_pl": "minimalny",
+          "wplyw_powod": "zapowiedź protokołu Fed (spóźniona, agregator)",
+          "wplyw_spozniona": true,
+          "pierwsza_publikacja": "2026-12-31T07:16+00:00",
+          "sentiment_pl": "NIEKORZYSTNA",
+          "published_at": "2026-12-30T22:55+01:00",
+          "datetime_pl": "30.12.2026 22:55",
+          "source": "Google News Nasdaq / China Labour Bulletin",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOalRBYWYwNnlLUExiVEVNWk5jc21iVDdDMG1nbVU0YnczRmlEdTlDT1R3bG1DT2Y4NW81bmRhTEYzMEVXSTZrQW80cGUzUUFnLWtiQWVJZ2JSbjU5QTF0UmdxRTVSc2tSMHVJOUxpTnJQYUtsdGM1VG53U1ZtNDdiZjdESEd1andxUjM1QUU3bEc5dm5VLV9MVE51a2dBVDg?oc=5",
           "ai": "fallback"
         },
         {
