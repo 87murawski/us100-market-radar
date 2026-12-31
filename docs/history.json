@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-31T19:05:48+01:00",
-  "updated_label": "Historia zaktualizowana: 31.12.2026 19:05 (czas PL)",
+  "updated_at": "2026-12-31T19:21:00+01:00",
+  "updated_label": "Historia zaktualizowana: 31.12.2026 19:21 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2026-12-31T17:58:39+00:00",
   "last_headline_attempt_at": "2026-12-31T17:58:39+00:00",
@@ -9,7 +9,7 @@
   "items": [
     {
       "id": "c11aa84bb22bcae6",
-      "title_pl": "Fed wskazuje ograniczenie wydatków na AI jako ryzyko gospodarcze",
+      "title_pl": "Fed wymienia ograniczenie wydatków na AI jako ryzyko, akcje Nvidii w dół",
       "title_original": "The Fed Now Lists an AI Spending Pullback as a Risk to the Economy, and Nvidia Stock Is Down 27%",
       "summary_pl": "Fed wskazuje ryzyko dla gospodarki, co jest niekorzystne dla US100.",
       "category": "MAKRO",
@@ -169,7 +169,7 @@
     },
     {
       "id": "d11075f7900d4dea",
-      "title_pl": "Minister spraw zagranicznych Iranu Araghchi: Droga do zakończenia wojny istnieje, jeśli USA są gotowe i poważnie podchodzą do rozmów",
+      "title_pl": "Szef MSZ Iranu: Istnieje droga do końca wojny, jeśli USA są gotowe i poważnie podchodzą do rozmów",
       "title_original": "Iran’s Foreign Minister Araghchi: Path to ending war is there if the US is willing and serious",
       "summary_pl": "Wiadomość wskazuje na napięcie regionalne, które na razie nie ma bezpośredniego wpływu na US100.",
       "category": "RYNEK",
@@ -4119,11 +4119,11 @@
       "date_pl": "czwartek, 31.12.2026",
       "headline_pl": "Rentowność 10-letnich obligacji USA rośnie powyżej 5; Nowe ograniczenia eksportu chipów i incydent z Gemini AI",
       "headline_source": "fallback",
-      "items_sig": "1fd73dd686eb",
+      "items_sig": "44d678a0f2cf",
       "items": [
         {
           "id": "c11aa84bb22bcae6",
-          "title_pl": "Fed wskazuje ograniczenie wydatków na AI jako ryzyko gospodarcze",
+          "title_pl": "Fed wymienia ograniczenie wydatków na AI jako ryzyko, akcje Nvidii w dół",
           "title_original": "The Fed Now Lists an AI Spending Pullback as a Risk to the Economy, and Nvidia Stock Is Down 27%",
           "summary_pl": "Fed wskazuje ryzyko dla gospodarki, co jest niekorzystne dla US100.",
           "category": "MAKRO",
@@ -4283,7 +4283,7 @@
         },
         {
           "id": "d11075f7900d4dea",
-          "title_pl": "Minister spraw zagranicznych Iranu Araghchi: Droga do zakończenia wojny istnieje, jeśli USA są gotowe i poważnie podchodzą do rozmów",
+          "title_pl": "Szef MSZ Iranu: Istnieje droga do końca wojny, jeśli USA są gotowe i poważnie podchodzą do rozmów",
           "title_original": "Iran’s Foreign Minister Araghchi: Path to ending war is there if the US is willing and serious",
           "summary_pl": "Wiadomość wskazuje na napięcie regionalne, które na razie nie ma bezpośredniego wpływu na US100.",
           "category": "RYNEK",
