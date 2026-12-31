@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-31T17:35:54+01:00",
-  "updated_label": "Historia zaktualizowana: 31.12.2026 17:35 (czas PL)",
+  "updated_at": "2026-12-31T17:46:21+01:00",
+  "updated_label": "Historia zaktualizowana: 31.12.2026 17:46 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2026-12-31T16:01:32+00:00",
   "last_headline_attempt_at": "2026-12-31T16:01:32+00:00",
@@ -410,9 +410,9 @@
     },
     {
       "id": "d11075f7900d4dea",
-      "title_pl": "Szef MSZ Iranu Araghchi: Droga do zakończenia wojny istnieje, jeśli USA są gotowe i poważnie podchodzą do rozmów",
+      "title_pl": "Szef MSZ Iranu: Istnieje droga do zakończenia wojny, jeśli USA są gotowe i poważnie podchodzą do rozmów",
       "title_original": "Iran’s Foreign Minister Araghchi: Path to ending war is there if the US is willing and serious",
-      "summary_pl": "Sygnały o potencjalnej gotowości do dyplomacji dają cień szansy na złagodzenie napięć w rejonie.",
+      "summary_pl": "Sygnały dyplomatyczne z Iranu mogą przejściowo łagodzić napięcia wokół dostaw ropy.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -4641,7 +4641,7 @@
       "date_pl": "czwartek, 31.12.2026",
       "headline_pl": "Rentowność 10-letnich obligacji USA rośnie powyżej 5; Nowe ograniczenia eksportu chipów i incydent z Gemini AI",
       "headline_source": "fallback",
-      "items_sig": "63af08fa4f97",
+      "items_sig": "1c3b0c1e798f",
       "items": [
         {
           "id": "6f278ff04bcf9829",
@@ -5046,9 +5046,9 @@
         },
         {
           "id": "d11075f7900d4dea",
-          "title_pl": "Szef MSZ Iranu Araghchi: Droga do zakończenia wojny istnieje, jeśli USA są gotowe i poważnie podchodzą do rozmów",
+          "title_pl": "Szef MSZ Iranu: Istnieje droga do zakończenia wojny, jeśli USA są gotowe i poważnie podchodzą do rozmów",
           "title_original": "Iran’s Foreign Minister Araghchi: Path to ending war is there if the US is willing and serious",
-          "summary_pl": "Sygnały o potencjalnej gotowości do dyplomacji dają cień szansy na złagodzenie napięć w rejonie.",
+          "summary_pl": "Sygnały dyplomatyczne z Iranu mogą przejściowo łagodzić napięcia wokół dostaw ropy.",
           "category": "RYNEK",
           "impact": 3,
           "direction": "NEUTRALNY",

@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-31T16:41:02+00:00",
+  "updated_at": "2026-12-31T16:46:21+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -519,7 +519,9 @@
     "16384e4f25a14bab": "2026-12-31T16:01:32+00:00",
     "274a29c4b9821a25": "2026-12-31T16:01:32+00:00",
     "67e045a184b13a88": "2026-12-31T16:31:36+00:00",
-    "6f278ff04bcf9829": "2026-12-31T16:35:54+00:00"
+    "6f278ff04bcf9829": "2026-12-31T16:35:54+00:00",
+    "7a7ddb5fc4142fc0": "2026-12-31T16:46:21+00:00",
+    "f42854fc10a79fc5": "2026-12-31T16:46:21+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -2421,7 +2423,7 @@
     {
       "id": "d11075f7900d4dea",
       "title_original": "Iran’s Foreign Minister Araghchi: Path to ending war is there if the US is willing and serious",
-      "title_pl": "Szef MSZ Iranu Araghchi: Droga do zakończenia wojny istnieje, jeśli USA są gotowe i poważnie podchodzą do rozmów",
+      "title_pl": "Szef MSZ Iranu: Istnieje droga do zakończenia wojny, jeśli USA są gotowe i poważnie podchodzą do rozmów",
       "url": "https://www.financialjuice.com/News/9912757/Irans-Foreign-Minister-Araghchi-Path-to-ending-war-is-there-if-the-US-is-willing-and-serious.aspx?xy=rss",
       "published_at": "2026-12-31T10:38+01:00",
       "impact": 3
@@ -2542,7 +2544,7 @@
       "id": "16f9090b7566cb78",
       "title_original": "US Stock Futures Fall as Copper Tariffs Drive Pre-Market Surge in Copper Stocks",
       "title_pl": "Kontrakty terminowe na akcje w USA spadają pod wpływem ceł na miedź",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVVFIZVhiZVlEN3d1X09hQVdjc3lGSG5kdjdNcGNuVW9WeUNkSmdoQmU2c3dlQXBpR0VTYTg5T2N6emxCd1I1dk8waTNEejEwSjRQR3RQT0VBUUt3SDVPQmFrZk53VFlqR21qTThMTzhYSXI5dXEwbWdnNUU5TVJ0WWNjQXlPWHFIWnJIeDhQcC1yUmc2SlZxcjdnc2NVR3pvUlp6T0o1NFVHbVlTZkY1YW1aREh0TGloZGNBclVWSQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNLUhwTUpfSFF0eEJLRkVkRXV2SjBXdkM2bHM0Tjg1QTVWMHFOelRWSk1qbXhnb1ExQVNNdDl4cThvaXBrSmZ5UnFKaG93cnpDREw3M1FiMVVDekhCZUtLY0tXLUdzbUVGdm9zT2J3c0dKNWtibXY2RHNwOFJXZktKN2RKZVhfZmxpRjBfUGlTT1F6Vlg4X0VMbHA4aC1ZeEtheFZEM2QzUUVrNWl3Y01CV2ZvLWE4Z3ZndEJ6MDBQR2JfNHk5ZFpaaV95YlVuLU9rbHAzNG9XeHE?oc=5",
       "published_at": "2026-12-31T12:52+01:00",
       "impact": 2
     },
@@ -2773,6 +2775,22 @@
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9VLTBpUS1xTVlVSVg2aWd3WHdRaTRCN19FN1UxMGZOVUlySzJuSnNBTEliQW9EOE9kbjdoR2dHZno2SFpCRTQ1aDNDUUxzd3pULUFQZXpWWjFZN0QtQjhET3hzQnBKb0RHUlF4VVpCUQ?oc=5",
       "published_at": "2026-12-31T17:30+01:00",
       "impact": 1
+    },
+    {
+      "id": "7a7ddb5fc4142fc0",
+      "title_original": "Wall St set for weakest year since 2022 as AI jitters, rate hikes hurt",
+      "title_pl": "Wall Street notuje najsłabszy rok od 2022 z powodu obaw o AI i stopy",
+      "url": "https://www.investing.com/news/economy-news/wall-st-set-for-weakest-year-since-2022-as-ai-jitters-rate-hikes-dent-appetite-5108661",
+      "published_at": "2026-12-31T17:00+01:00",
+      "impact": 3
+    },
+    {
+      "id": "f42854fc10a79fc5",
+      "title_original": "Oil and copper jump as Trump imposes tariffs and Iran speculation grows",
+      "title_pl": "Ropa i miedź w górę po cłach Trumpa i spekulacjach o Iranie",
+      "url": "https://www.investing.com/news/economy-news/stocks-dip-dollar-stands-tall-as-ai-worries-loom-over-2027-5108446",
+      "published_at": "2026-12-31T15:18+01:00",
+      "impact": 3
     }
   ],
   "push_retry": {}
