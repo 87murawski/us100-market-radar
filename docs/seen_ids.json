@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-31T20:05:49+00:00",
+  "updated_at": "2026-12-31T20:11:04+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -1777,14 +1777,6 @@
       "impact": 3
     },
     {
-      "id": "4da795d290eebdf4",
-      "title_original": "$2.6 billion AI stock with Nvidia ties rebounds from 11% plunge",
-      "title_pl": "Akcje AI o wartości 2,6 miliarda dolarów powiązane z Nvidią odbiły po spadku o 11%.",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxORHRKTkV3VTdLcDB4WUg0ZDA3eGtaQXh6aTdhTUJxMTRlX2xhNWVvZ2lYZFN6dzlXYlpYRlBadFF4VGxzZlhDdm9nUDBJSGlMYkxXLXE1YWc2QldLU1VsRmZrbTFUUU1yMThOVF9YUjBmZlhuaWZtTFl1SDE4ZTNYb1NkT3ZTNk1UTU5XMEJJOFFfVldzUDc0bkZXWllXOVU?oc=5",
-      "published_at": "2026-12-29T21:07+01:00",
-      "impact": 2
-    },
-    {
       "id": "27ab1ab84ce0a951",
       "title_original": "EIA: US distillate stocks hit 10-mth high, PADD3 nears pre-war levels",
       "title_pl": "EIA: Zapasy olejów opałowych w USA osiągnęły najwyższy poziom od 10 miesięcy, PADD3 zbliża się do poziomów sprzed wojny",
@@ -2816,7 +2808,7 @@
       "id": "385931bc7250101d",
       "title_original": "Trump: Been briefed on Israeli intelligence that Cuban drones could target Mar-a-Lago estate - NBC News",
       "title_pl": "Trump: Został poinformowany przez izraelski wywiad, że kubańskie drony mogą atakować posiadłość Mar-a-Lago – NBC News",
-      "url": "https://www.financialjuice.com/News/9913243/Trump-Been-briefed-on-Israeli-intelligence-that-Cuban-drones-could-target-Mar-a-Lago-estate---NBC-News.aspx",
+      "url": "https://www.financialjuice.com/News/9913243/Trump-Been-briefed-on-Israeli-intelligence-that-Cuban-drones-could-target-Mar-a-Lago-estate---NBC-News.aspx?xy=rss",
       "published_at": "2026-12-31T20:35+01:00",
       "impact": 3
     },
@@ -2824,7 +2816,7 @@
       "id": "f2cf6cdbbe45e85c",
       "title_original": "US natural gas futures fall around 27% in 2026, its worst year since 2023",
       "title_pl": "W 2026 r. kontrakty terminowe na gaz ziemny w USA spadną o około 27%, co będzie najgorszym rokiem od 2023 r",
-      "url": "https://www.financialjuice.com/News/9913242/US-natural-gas-futures-fall-around-27-in-2026-its-worst-year-since-2023.aspx",
+      "url": "https://www.financialjuice.com/News/9913242/US-natural-gas-futures-fall-around-27-in-2026-its-worst-year-since-2023.aspx?xy=rss",
       "published_at": "2026-12-31T20:33+01:00",
       "impact": 2
     },
@@ -2832,7 +2824,7 @@
       "id": "407755dc3aa5e362",
       "title_original": "US crude futures rise about 41% in 2026, the most since 2021",
       "title_pl": "Kontrakty terminowe na ropę naftową w USA wzrosną w 2026 r. o około 41%, najwięcej od 2021 r",
-      "url": "https://www.financialjuice.com/News/9913244/US-crude-futures-rise-about-41-in-2026-the-most-since-2021.aspx",
+      "url": "https://www.financialjuice.com/News/9913244/US-crude-futures-rise-about-41-in-2026-the-most-since-2021.aspx?xy=rss",
       "published_at": "2026-12-31T20:36+01:00",
       "impact": 2
     },
@@ -2840,7 +2832,7 @@
       "id": "7f590f8aa2661e74",
       "title_original": "Brent crude futures rise about 48% in 2026, the largest gains since 2021",
       "title_pl": "Kontrakty terminowe na ropę Brent wzrosną w 2026 r. o około 48%, co stanowi największy wzrost od 2021 r.",
-      "url": "https://www.financialjuice.com/News/9913246/Brent-crude-futures-rise-about-48-in-2026-the-largest-gains-since-2021.aspx",
+      "url": "https://www.financialjuice.com/News/9913246/Brent-crude-futures-rise-about-48-in-2026-the-largest-gains-since-2021.aspx?xy=rss",
       "published_at": "2026-12-31T20:42+01:00",
       "impact": 1
     }
