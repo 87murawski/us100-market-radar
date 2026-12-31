@@ -1,45 +1,45 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-31T12:41:05+01:00",
+  "updated_at": "2026-12-31T12:41:39+01:00",
   "updated_time_pl": "12:41",
   "updated_label": "Aktualizacja: 12:41 (czas PL)",
   "market": {
     "symbol": "NQ=F",
-    "label": "US100 (NQ=F · CNBC · notowanie z 12:39, sprzed 2 min · nie XTB)",
-    "price": 27687.25,
-    "price_pl": "27 687,2",
-    "prev_close": 27792.3,
-    "change_pct": -0.378,
-    "change_pl": "-0,38% · zmiana QQQ vs zamknięcie QQQ",
+    "label": "US100 (NQ=F · CNBC · notowanie z 12:40, sprzed 1 min · nie XTB)",
+    "price": 27686.25,
+    "price_pl": "27 686,2",
+    "prev_close": 27788.23,
+    "change_pct": -0.367,
+    "change_pl": "-0,37% · zmiana QQQ vs zamknięcie QQQ",
     "market_open": true,
     "data_stale": false,
     "status": "OTWARTY",
-    "last_trade_pl": "31.12.2026 12:39",
-    "last_trade_ts": 1798717140,
+    "last_trade_pl": "31.12.2026 12:40",
+    "last_trade_ts": 1798717200,
     "day_high": 27884.0,
     "day_low": 27660.0,
     "data_ok": true,
-    "note": "Cena kontraktu futures NQ=F z CNBC: notowanie z 12:39, sprzed 2 min; może różnić się od XTB. Tendencja i strzałka 'teraz' są liczone na żywo z QQQ. Podana zmiana procentowa dotyczy QQQ względem jego poprzedniego zamknięcia (669,63), a nie NQ=F.",
+    "note": "Cena kontraktu futures NQ=F z CNBC: notowanie z 12:40, sprzed 1 min; może różnić się od XTB. Tendencja i strzałka 'teraz' są liczone na żywo z QQQ. Podana zmiana procentowa dotyczy QQQ względem jego poprzedniego zamknięcia (669,63), a nie NQ=F.",
     "live_qqq": {
       "symbol": "QQQ",
-      "price": 667.1,
+      "price": 667.17,
       "prev_close": 669.63,
-      "change_pct": -0.378,
-      "time_pl": "12:40",
-      "time_ts": 1798717221,
-      "label": "QQQ na żywo: -0,38% (12:40) · nie XTB",
-      "change_15m_pct": -0.09,
-      "change_15m_label": "15 min: -0,09%"
+      "change_pct": -0.367,
+      "time_pl": "12:41",
+      "time_ts": 1798717270,
+      "label": "QQQ na żywo: -0,37% (12:41) · nie XTB",
+      "change_15m_pct": -0.032,
+      "change_15m_label": "15 min: -0,03%"
     },
     "change_reference": "zmiana QQQ vs zamknięcie QQQ",
-    "delay_minutes": 2,
+    "delay_minutes": 1,
     "price_provider": "CNBC",
     "day_range_source": "NQ=F",
     "day_range_provider": "CNBC",
     "change_from": "QQQ",
     "change_basis": {
       "symbol": "QQQ",
-      "price": 667.1,
+      "price": 667.17,
       "reference": 669.63,
       "reference_date": "2026-12-30"
     },
@@ -89,29 +89,29 @@
   },
   "trend": {
     "status": "SPADKOWY",
-    "basis": "Trend na żywo: QQQ 12:40",
-    "detail": "EMA20 < EMA50 · RSI 39 · QQQ -0,38% (przed sesją)",
-    "ema5": 667.31,
+    "basis": "Trend na żywo: QQQ 12:41",
+    "detail": "EMA20 < EMA50 · RSI 39 · QQQ -0,37% (przed sesją)",
+    "ema5": 667.32,
     "ema20": 668.04,
     "ema50": 669.59,
-    "rsi14": 38.7,
+    "rsi14": 39.5,
     "atr14": 0.78,
-    "ema_gap_atr": -1.988,
+    "ema_gap_atr": -1.982,
     "ema20_slope_1h": -0.35,
-    "close_15m": 667.1,
+    "close_15m": 667.17,
     "strength": 0,
     "confirmed": true,
     "edge_strong": true,
     "interval": "15m",
     "source": "QQQ",
-    "source_time_pl": "12:40",
-    "source_change_pct": -0.378,
+    "source_time_pl": "12:41",
+    "source_change_pct": -0.367,
     "move_now": {
       "status": "SPADKOWY",
       "label": "teraz",
       "basis": "1m · ostatnie 25 min · QQQ",
-      "bar_ts": 1798717221,
-      "range_high": 668.22,
+      "bar_ts": 1798717270,
+      "range_high": 668.02,
       "range_low": 667.04,
       "source": "QQQ"
     }
@@ -182,7 +182,7 @@
     },
     {
       "id": "3b9016c2f8ad8c39",
-      "source": "Google News Fed / TradingView",
+      "source": "Google News Nasdaq / TradingView",
       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPRGpfdE1DckJIMDEtYk9sb3hoMF9ZM0NTUDQ1NzVWQ2Q0TG5XSjNUcW5zLS1reWgwZUlobzlVaVg4clpfWVEzS2QwamE2Wm5Yc0pKN1NWRDBGRmN3QXBTcldKektKQTc0ZGNwZTZsdTZkM0ZjY2J6eUNmSW14d01qQkR0eU9WSWk1MG5hMVhPTUNMalYwNm1DSHlHZDVkS2UtOXhFN1BCaDQ3eUViWGhjaWx6UVhhMmlfTW5GNXNHU1pFUDZmMlZ0dGZYOGFiOC1IaXB1Z1NCdjVzeE00SXAzdVBfVQ?oc=5",
       "title_original": "Wall Street futures slide as oil jumps over 5% on report of possible US strikes on Iran",
       "published_at": "2026-12-31T11:43+01:00",
@@ -477,14 +477,14 @@
     }
   ],
   "analysis": {
-    "text_pl": "(12:41) NQ=F: 27 687,2 (-0,38% wg QQQ), CNBC, notowanie z 12:39, sprzed 2 min, nie XTB; ostatnio -38 pkt w 30 min, -23 pkt w 60 min; zakres dnia 27 660,0 (10:15) do 27 884,0 (03:45) według NQ=F. Najbliższe poziomy w skali NQ=F: wsparcie 27 660,0 (lokalny dołek 15m z 10:15 / dołek dnia z 10:15), opór 27 726,3 (EMA20 / lokalny szczyt 15m z 12:00). Tendencja 15m jest spadkowa, przewagę mają sprzedający (RSI 39). Ostatnia ważna wiadomość (10:17): „Nowe ograniczenia eksportu chipów i incydent z Gemini AI”; dalej uwaga na Wnioski o zasiłek dla bezrobotnych o 14:30.",
+    "text_pl": "(12:41) NQ=F: 27 686,2 (-0,37% wg QQQ), CNBC, notowanie z 12:40, sprzed 1 min, nie XTB; ostatnio -31 pkt w 30 min, -27 pkt w 60 min; zakres dnia 27 660,0 (10:15) do 27 884,0 (03:45) według NQ=F. Najbliższe poziomy w skali NQ=F: wsparcie 27 660,0 (lokalny dołek 15m z 10:15 / dołek dnia z 10:15), opór 27 722,4 (EMA20 / lokalny szczyt 15m z 12:00). Tendencja 15m jest spadkowa, przewagę mają sprzedający (RSI 40). Ostatnia ważna wiadomość (10:17): „Nowe ograniczenia eksportu chipów i incydent z Gemini AI”; kolejne wydarzenie: Wnioski o zasiłek dla bezrobotnych o 14:30.",
     "source": "fallback",
     "generated_at_pl": "12:41",
-    "generated_at": "2026-12-31T11:41:10+00:00",
+    "generated_at": "2026-12-31T11:41:44+00:00",
     "concrete": true,
     "analysis_version": 8,
     "facts_sig": {
-      "price": 27687.25,
+      "price": 27686.25,
       "trend": "SPADKOWY",
       "move_now": "SPADKOWY",
       "price_symbol": "NQ=F",
@@ -500,20 +500,20 @@
     },
     "refresh_reason": "dane publikowanej aktualizacji",
     "verified_levels": [
-      27687.25,
-      27792.3,
+      27686.25,
+      27788.23,
       27884.0,
       27660.0,
-      27726.3,
-      27790.6,
-      27726.3,
-      27749.1,
+      27722.4,
+      27786.7,
+      27722.4,
+      27745.2,
       27660.0,
-      27617.5
+      27613.6
     ],
     "snapshot": {
-      "updated_at": "2026-12-31T12:41:05+01:00",
-      "quote_pl": "NQ=F: 27 687,2 (-0,38% wg QQQ), CNBC, notowanie z 12:39, sprzed 2 min, nie XTB",
+      "updated_at": "2026-12-31T12:41:39+01:00",
+      "quote_pl": "NQ=F: 27 686,2 (-0,37% wg QQQ), CNBC, notowanie z 12:40, sprzed 1 min, nie XTB",
       "trend_strong": true
     }
   },
@@ -538,7 +538,7 @@
       "Google News Nasdaq: 100",
       "Google News Fed: 100",
       "Google News Big Tech: 100",
-      "Google News Geopolitics: 71",
+      "Google News Geopolitics: 72",
       "Federal Reserve: 20"
     ],
     "push_sent": [],
@@ -831,12 +831,14 @@
       "Copper Jumps After U.S. Imposes New Tariff": "2026-12-31T08:55:00+00:00",
       "This ETF Trounced the S&P 500 in 2026 -- and Could Do It Again in 2027": "2026-12-31T11:14:01+00:00",
       "Where Will SoFi Stock Be in 1 Year? Wall Street's Answer Might Surprise You.": "2026-12-31T11:22:02+00:00",
-      "Oil and copper jump as Trump imposes new tariffs and speculation grows over Iran - Euronext Markets: Real-time Stock Market Data | live": "2026-12-31T11:23:30+00:00"
+      "Oil and copper jump as Trump imposes new tariffs and speculation grows over Iran - Euronext Markets: Real-time Stock Market Data | live": "2026-12-31T11:23:30+00:00",
+      "Turkey says US must lift sanctions, restrictions after removal of S-400 systems": "2026-12-31T10:24:00+01:00",
+      "$SPDR S&P 500 ETF (SPY.US)$$NVIDIA (NVDA.US)$$Micron Technology (MU.US)$ Please. Why do you just drop without ever rebounding. Seriously bro.": "2026-12-31T10:18:00+01:00"
     }
   },
   "health": {
     "status": "warning",
-    "checked_at": "2026-12-31T12:41:10+01:00",
+    "checked_at": "2026-12-31T12:41:44+01:00",
     "message_pl": "Radar działa z ograniczeniami: Problem z podstawowym kanałem kontraktów: cena NQ=F z Yahoo ma 36 min. Radar automatycznie używa zapasowych danych: CNBC @ND.1 1D.",
     "issues": [
       {
@@ -854,7 +856,7 @@
       {
         "source": "^NDX",
         "type": "cena kontraktu względem indeksu",
-        "difference_pct": 0.479,
+        "difference_pct": 0.476,
         "ok": true
       }
     ],
@@ -889,7 +891,7 @@
       "cnbc_mismatch": false
     },
     "alerts": {},
-    "prepublish_at": "2026-12-31T12:41:10+01:00"
+    "prepublish_at": "2026-12-31T12:41:44+01:00"
   },
   "suppressed_phone_news": [
     "White House: tariff terms, applicable percentage thresholds to Haiti under section 213a of CBERA effective through Dec. 31, 2028",
@@ -940,6 +942,8 @@
     "Copper Jumps After U.S. Imposes New Tariff",
     "This ETF Trounced the S&P 500 in 2026 -- and Could Do It Again in 2027",
     "Where Will SoFi Stock Be in 1 Year? Wall Street's Answer Might Surprise You.",
-    "Oil and copper jump as Trump imposes new tariffs and speculation grows over Iran - Euronext Markets: Real-time Stock Market Data | live"
+    "Oil and copper jump as Trump imposes new tariffs and speculation grows over Iran - Euronext Markets: Real-time Stock Market Data | live",
+    "Turkey says US must lift sanctions, restrictions after removal of S-400 systems",
+    "$SPDR S&P 500 ETF (SPY.US)$$NVIDIA (NVDA.US)$$Micron Technology (MU.US)$ Please. Why do you just drop without ever rebounding. Seriously bro."
   ]
 }
