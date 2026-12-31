@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-31T13:16:09+00:00",
+  "updated_at": "2026-12-31T13:21:01+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -502,7 +502,8 @@
     "df75ceec05492df2": "2026-12-31T12:41:05+00:00",
     "325b3e731ba6f6b0": "2026-12-31T13:01:35+00:00",
     "7acc3a8bd3f157e0": "2026-12-31T13:05:56+00:00",
-    "cal_rem_ccaf9187ee04": "2026-12-31T13:16:09+00:00"
+    "cal_rem_ccaf9187ee04": "2026-12-31T13:16:09+00:00",
+    "6c434f393fc3fdb6": "2026-12-31T13:21:01+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -979,7 +980,8 @@
     "S&P 500 has fallen on every year-end trading day since 2021: Can 2026 break the trend? (SPY)": "Od 2021 r. indeks S&P 500 spada w każdym dniu notowań na koniec roku: czy rok 2026 może przełamać ten trend? (SZPIEG)",
     "Wall Street Futures Slip As Oil Prices Rise": "Kontrakty terminowe na Wall Street spadają wraz ze wzrostem cen ropy",
     "US Copper Tariffs to Begin at 15% as Futures Reach $6.02 a Pound": "Cła na miedź w USA zaczną się od 15%, a kontrakty futures osiągną poziom 6,02 USD za funt",
-    "Canada futures flat on New Year’s Eve, caps 11.4% annual gain": "Kontrakty futures na kanadyjskie akcje bez zmian w sylwestra, zamykają rok wzrostem o 11,4%"
+    "Canada futures flat on New Year’s Eve, caps 11.4% annual gain": "Kontrakty futures na kanadyjskie akcje bez zmian w sylwestra, zamykają rok wzrostem o 11,4%",
+    "US Equity Futures Decline Pre-Bell Amid Trade, War Worries": "Spadek kontraktów futures na akcje amerykańskie przed otwarciem sesji w związku z obawami dotyczącymi wojny handlowej"
   },
   "notified_events": [
     {
@@ -2660,6 +2662,22 @@
       "url": "https://www.investing.com/news/stock-market-news/canada-futures-flat-on-new-years-eve-caps-114-annual-gain-5108714",
       "published_at": "2026-12-31T13:58+01:00",
       "impact": 3
+    },
+    {
+      "id": "cal_rem_ccaf9187ee04",
+      "title_original": "Macro reminder Wnioski o zasiłek dla bezrobotnych at 14:30",
+      "title_pl": "Za 14 min (14:30): Wnioski o zasiłek dla bezrobotnych (prognoza 188K)",
+      "url": "",
+      "published_at": "2026-12-31T14:16+01:00",
+      "impact": 3
+    },
+    {
+      "id": "6c434f393fc3fdb6",
+      "title_original": "US Equity Futures Decline Pre-Bell Amid Trade, War Worries",
+      "title_pl": "Spadek kontraktów futures na akcje amerykańskie przed otwarciem sesji w związku z obawami dotyczącymi wojny handlowej",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMzkwS1FHQ0MteVlaNEo5Mk9Qd1NrdEdIeTZ2LW9uTDV6UEVyV3FPQVpsM0laczZyZmNKdFd5dEFBZFNja0VCRVVIZ2o0RnVBeGFXOTlhNWVfUGU3MVNZM2RaUmNISWVoMzhlWGZxQTN1X2lRZWhoRkIyXy1TeTdHdTFRNUhpY2N4U3I1UE5rZTRpZHdnMlRLeE9tNlJ3Qkp0dGVHamlSOWVmZlBQUU8w?oc=5",
+      "published_at": "2026-12-31T14:09+01:00",
+      "impact": 1
     }
   ],
   "push_retry": {}
