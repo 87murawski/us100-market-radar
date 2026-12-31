@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-31T14:25:54+00:00",
+  "updated_at": "2026-12-31T14:31:19+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -991,7 +991,8 @@
     "Video: Trump jolts markets with copper tariffs, Iran discussions | Reuters World News": "Wideo: Trump wstrząsa rynkami zapowiedziami ceł na miedź i rozmowami na temat Iranu | Reuters World News",
     "S&P 500 Premarket Movers for December 31: Energy Gains, Airlines Decline": "Zmiany przed rynkiem S&P 500 na 31 grudnia: zyski energii, spadek linii lotniczych",
     "World Stocks Fall as New US tariffs Loom, AI Rebound Fizzles": "Światowe giełdy spadają wraz z pojawieniem się nowych amerykańskich ceł, odbicie AI zanika",
-    "Stock Futures Stumble as Oil Adds to Investor Unease": "Kontrakty terminowe na akcje tracą, ponieważ ropa naftowa zwiększa niepokój inwestorów"
+    "Stock Futures Stumble as Oil Adds to Investor Unease": "Kontrakty terminowe na akcje tracą, ponieważ ropa naftowa zwiększa niepokój inwestorów",
+    "Oil and copper jump as Trump imposes tariffs and Iran speculation grows": "Ropa naftowa i miedź gwałtownie rosną wraz z nałożeniem ceł przez Trumpa i wzrostem spekulacji z Iranu"
   },
   "notified_events": [
     {
@@ -2710,7 +2711,7 @@
     {
       "id": "38e539d2bfdded95",
       "title_original": "Fed Minutes Signal More Rate Hikes as Inflation Fight Stalls",
-      "title_pl": "Protokoły Fed sygnalizują kolejne podwyżki stóp",
+      "title_pl": "Protokoły Fed sygnalizują kolejne podwyżki stóp, gdyż walka z inflacją grzęźnie w martwym punkcie",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSjlRYkViQW9ZdXEwS2g2N1c2WEFhTUFNRGY1MHhpZEZJQ054ZTIwUFVKOTZaWHlPQmdsdVBtN2RiV2Mxc2tZZ3JRZk5TN0hLWHlvMDh4Z1hwWXppb0h2ZnlUMGU5OVZSUnVRX2JlaHFhdno1TUlQbGoxV19nbmJUUHl1a3N5V0hLX2xQcA?oc=5",
       "published_at": "2026-12-31T14:41+01:00",
       "impact": 2

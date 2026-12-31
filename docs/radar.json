@@ -1,75 +1,67 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-31T15:25:54+01:00",
-  "updated_time_pl": "15:25",
-  "updated_label": "Aktualizacja: 15:26 (czas PL)",
+  "updated_at": "2026-12-31T15:31:19+01:00",
+  "updated_time_pl": "15:31",
+  "updated_label": "Aktualizacja: 15:31 (czas PL)",
   "market": {
-    "symbol": "NQ=F",
-    "label": "US100 (NQ=F · CNBC · notowanie z 15:23, sprzed 2 min · nie XTB)",
-    "price": 27702.0,
-    "price_pl": "27 702,0",
-    "prev_close": 27779.23,
-    "change_pct": -0.278,
-    "change_pl": "-0,28% · zmiana QQQ vs zamknięcie QQQ",
+    "symbol": "^NDX",
+    "label": "US100 (^NDX · na żywo · nie XTB)",
+    "price": 27482.75,
+    "price_pl": "27 482,8",
+    "prev_close": 27555.18,
+    "change_pct": -0.263,
+    "change_pl": "-0,26% · vs zamknięcie ^NDX",
     "market_open": true,
     "data_stale": false,
-    "status": "OTWARTY",
-    "last_trade_pl": "31.12.2026 15:23",
-    "last_trade_ts": 1798726980,
-    "day_high": 27884.0,
-    "day_low": 27584.25,
+    "status": "NA ŻYWO",
+    "last_trade_pl": "31.12.2026 15:31",
+    "last_trade_ts": 1798727474,
+    "day_high": 27536.717,
+    "day_low": 27482.75,
     "data_ok": true,
-    "note": "Cena kontraktu futures NQ=F z CNBC: notowanie z 15:23, sprzed 2 min; może różnić się od XTB. Tendencja i strzałka 'teraz' są liczone na żywo z QQQ. Podana zmiana procentowa dotyczy QQQ względem jego poprzedniego zamknięcia (669,63), a nie NQ=F.",
-    "live_qqq": {
-      "symbol": "QQQ",
-      "price": 667.77,
-      "prev_close": 669.63,
-      "change_pct": -0.278,
-      "time_pl": "15:25",
-      "time_ts": 1798727133,
-      "label": "QQQ na żywo: -0,28% (15:25) · nie XTB",
-      "change_15m_pct": 0.034,
-      "change_15m_label": "15 min: +0,03%"
-    },
-    "change_reference": "zmiana QQQ vs zamknięcie QQQ",
-    "delay_minutes": 2,
-    "price_provider": "CNBC",
-    "day_range_source": "NQ=F",
-    "day_range_provider": "CNBC",
-    "change_from": "QQQ",
-    "change_basis": {
-      "symbol": "QQQ",
-      "price": 667.77,
-      "reference": 669.63,
-      "reference_date": "2026-12-30"
-    },
-    "futures_selection": {
-      "Yahoo Finance": "2026-12-31T15:04:59+01:00",
-      "CNBC": "2026-12-31T15:23:00+01:00",
-      "selected": "CNBC"
+    "note": "Cena indeksu Nasdaq 100 (^NDX) z Yahoo Finance na żywo – może różnić się od ceny US100 na XTB.",
+    "live_qqq": null,
+    "change_reference": "vs zamknięcie ^NDX",
+    "delay_minutes": 0,
+    "price_provider": "Yahoo Finance",
+    "day_range_source": "^NDX",
+    "day_range_provider": "Yahoo Finance",
+    "futures_feed": {
+      "problem": "cena NQ=F z Yahoo ma 26 min",
+      "attempts": [],
+      "resolved_by": "^NDX na żywo"
     },
     "reference_check": {
       "status": "ok",
-      "symbol": "QQQ",
+      "symbol": "^NDX",
       "date": "2026-12-30",
-      "value": 669.63,
+      "value": 27555.1797,
       "checks": [
         {
-          "symbol": "QQQ",
+          "symbol": "^NDX",
           "date": "2026-12-30",
-          "published": 669.63,
-          "expected": 669.63,
+          "published": 27555.18,
+          "expected": 27555.1797,
           "sources": [
             "Yahoo Finance 1d",
             "CNBC 1d"
           ],
           "ok": true,
-          "yahoo": 669.6300048828125,
-          "cnbc": 669.63
+          "yahoo": 27555.1796875,
+          "cnbc": 27555.183
         }
       ],
       "problems": [],
       "references": {
+        "^NDX|2026-12-30": {
+          "symbol": "^NDX",
+          "date": "2026-12-30",
+          "value": 27555.1797,
+          "sources": [
+            "Yahoo Finance 1d",
+            "CNBC 1d"
+          ]
+        },
         "QQQ|2026-12-30": {
           "symbol": "QQQ",
           "date": "2026-12-30",
@@ -83,30 +75,30 @@
     }
   },
   "trend": {
-    "status": "BRAK PRZEWAGI",
-    "basis": "Trend na żywo: QQQ 15:25",
-    "detail": "EMA20 < EMA50 · RSI 53 · QQQ -0,28% (przed sesją)",
-    "ema5": 667.23,
-    "ema20": 667.1,
-    "ema50": 668.49,
-    "rsi14": 53.5,
-    "atr14": 1.11,
-    "ema_gap_atr": -1.253,
-    "ema20_slope_1h": 0.19,
-    "close_15m": 667.77,
-    "strength": 50,
-    "confirmed": false,
-    "edge_strong": false,
+    "status": "SPADKOWY",
+    "basis": "Trend na żywo: ^NDX 15:31",
+    "detail": "EMA20 < EMA50 · RSI 40",
+    "ema5": 27498.44,
+    "ema20": 27532.62,
+    "ema50": 27640.88,
+    "rsi14": 40.4,
+    "atr14": 53.87,
+    "ema_gap_atr": -2.01,
+    "ema20_slope_1h": -9.52,
+    "close_15m": 27482.75,
+    "strength": 0,
+    "confirmed": true,
+    "edge_strong": true,
     "interval": "15m",
-    "source": "QQQ",
-    "source_time_pl": "15:25",
-    "source_change_pct": -0.278,
+    "source": "^NDX",
+    "source_time_pl": "15:31",
+    "source_change_pct": -0.263,
     "move_now": {
       "status": "KONSOLIDACJA",
       "label": "teraz",
       "basis": "1m · ostatnie 25 min · QQQ",
-      "bar_ts": 1798727133,
-      "range_high": 667.97,
+      "bar_ts": 1798727479,
+      "range_high": 669.53,
       "range_low": 667.14,
       "source": "QQQ"
     }
@@ -125,13 +117,13 @@
       "impact": 1,
       "direction": "SPADKOWY",
       "ai": "fallback",
+      "translated_by": "mt",
       "pierwsza_publikacja": "2026-12-31T14:25+00:00",
       "wplyw_spozniona": false,
+      "sentiment_pl": "NIEKORZYSTNA",
       "wplyw": 1,
       "wplyw_pl": "minimalny",
       "wplyw_powod": "pozostałe (agregator)",
-      "sentiment_pl": "NIEKORZYSTNA",
-      "translated_by": "mt",
       "server_verified": true
     },
     {
@@ -141,8 +133,8 @@
       "title_original": "Fed Minutes Signal More Rate Hikes as Inflation Fight Stalls",
       "published_at": "2026-12-31T14:41+01:00",
       "time_pl": "14:41",
-      "title_pl": "Protokoły Fed sygnalizują kolejne podwyżki stóp",
-      "summary_pl": "Jastrzębi komunikat Rezerwy Federalnej podnosi rentowności obligacji i uderza w kontrakty na Nasdaq.",
+      "title_pl": "Protokoły Fed sygnalizują kolejne podwyżki stóp, gdyż walka z inflacją grzęźnie w martwym punkcie",
+      "summary_pl": "Jastrzębi komunikat Rezerwy Federalnej obniża apetyt na ryzyko i wywiera presję na technologiczny US100.",
       "category": "MAKRO",
       "impact": 2,
       "direction": "SPADKOWY",
@@ -487,17 +479,17 @@
     }
   ],
   "analysis": {
-    "text_pl": "(15:26) NQ=F: 27 702,0 (-0,28% wg QQQ), CNBC, notowanie z 15:23, sprzed 3 min, nie XTB; ostatnio +20 pkt w 30 min, +105 pkt w 60 min; zakres dnia 27 584,2 (14:00) do 27 884,0 (03:45) według NQ=F. Najbliższe poziomy w skali NQ=F: wsparcie 27 674,2 (EMA20 / lokalny dołek 15m z 11:15), opór 27 720,5 (lokalny szczyt 15m z 12:00). Tendencja 15m: brak wyraźnej przewagi żadnej ze stron (RSI 54). Ważny odczyt makro (14:30): Wnioski o zasiłek dla bezrobotnych (USA): 1,637 mln (prognoza 1,6545 mln, poprzednio 1,652 mln), poniżej prognozy; wiadomość (13:00): „Wall Street zmierza ku najsłabszemu roku od 2022 z powodu obaw o sztuczną inteligencję i podwyżki stóp”; kolejne wydarzenie: Zapasy gazu w USA (EIA) o 16:30.",
+    "text_pl": "(15:31) ^NDX na żywo: 27 482,8 (-0,26% dziś), nie XTB; zakres dnia 27 482,8 (15:31) do 27 536,7 (15:30) według ^NDX. Najbliższe poziomy w skali ^NDX: wsparcie 27 374,6 (lokalny dołek 15m z 30.12 20:30), opór 27 536,7 (EMA20 / szczyt dnia z 15:30). Tendencja 15m jest spadkowa, przewagę mają sprzedający (RSI 40). Ważny odczyt makro (14:30): Wnioski o zasiłek dla bezrobotnych (USA): 1,637 mln (prognoza 1,6545 mln, poprzednio 1,652 mln), poniżej prognozy; wiadomość (13:00): „Wall Street zmierza ku najsłabszemu roku od 2022 z powodu obaw o sztuczną inteligencję i podwyżki stóp”; w ciągu 60 min makro: Zapasy gazu w USA (EIA) o 16:30.",
     "source": "fallback",
-    "generated_at_pl": "15:26",
-    "generated_at": "2026-12-31T14:26:01+00:00",
+    "generated_at_pl": "15:31",
+    "generated_at": "2026-12-31T14:31:27+00:00",
     "concrete": true,
     "analysis_version": 8,
     "facts_sig": {
-      "price": 27702.0,
-      "trend": "BRAK PRZEWAGI",
+      "price": 27482.75,
+      "trend": "SPADKOWY",
       "move_now": "KONSOLIDACJA",
-      "price_symbol": "NQ=F",
+      "price_symbol": "^NDX",
       "headline_ids": [
         "fcaef84bf607f6a2"
       ],
@@ -505,30 +497,29 @@
         "fcaef84bf607f6a2",
         "Wnioski o zasiłek dla bezrobotnych (USA): 1,637 mln (prognoza 1,6545 mln, poprzednio 1,652 mln), poniżej prognozy"
       ],
-      "price_provider": "CNBC"
+      "price_provider": "Yahoo Finance"
     },
     "refresh_reason": "dane publikowanej aktualizacji",
     "verified_levels": [
-      27702.0,
-      27779.23,
-      27884.0,
-      27584.25,
-      27674.2,
-      27731.9,
-      27720.5,
-      27731.9,
-      27674.2,
-      27652.8
+      27482.75,
+      27555.18,
+      27536.72,
+      27482.75,
+      27532.6,
+      27640.9,
+      27536.7,
+      27555.2,
+      27374.6
     ],
     "snapshot": {
-      "updated_at": "2026-12-31T15:25:54+01:00",
-      "quote_pl": "NQ=F: 27 702,0 (-0,28% wg QQQ), CNBC, notowanie z 15:23, sprzed 3 min, nie XTB",
-      "trend_strong": false
+      "updated_at": "2026-12-31T15:31:19+01:00",
+      "quote_pl": "^NDX na żywo: 27 482,8 (-0,26% dziś), nie XTB",
+      "trend_strong": true
     }
   },
   "meta": {
-    "ai": "fallback",
-    "ai_note": "Gemini: ostatnie zapytanie nie powiodło się, użyto zapisanych tłumaczeń",
+    "ai": "gemini",
+    "ai_note": "gemini-3.5-flash-lite",
     "news_count": 17,
     "feeds": [
       "FinancialJuice: 100",
@@ -546,16 +537,16 @@
       "Yahoo Finance MSFT: 19",
       "Google News Nasdaq: 100",
       "Google News Fed: 100",
-      "Google News Big Tech: 100",
+      "Google News Big Tech: BLAD HTTPError",
       "Google News Geopolitics: 80",
       "Federal Reserve: 20"
     ],
     "push_sent": [],
     "generator": "us100-market-radar backend",
     "ai_state": {
-      "last_attempt_at": "2026-12-31T14:21:09+00:00",
-      "last_ok": false,
-      "last_success_at": "2026-12-31T14:05:58+00:00",
+      "last_attempt_at": "2026-12-31T14:31:19+00:00",
+      "last_ok": true,
+      "last_success_at": "2026-12-31T14:31:19+00:00",
       "analysis_ai_attempt_at": "2026-12-31T14:25:54+00:00",
       "limited_models": {},
       "rate_limited": false,
@@ -773,8 +764,11 @@
         "4808c0a797b5921d:cc0ea078",
         "1b1fe5c5cdfb681a:d4525470",
         "90b3a82046ef63d4:b65927dd",
-        "16f9090b7566cb78:87d04255",
         "a999d6a273271e5c:b2a7ca0e",
+        "fcaef84bf607f6a2:4e7c1673",
+        "e894565624cccc62:2568526a",
+        "793bdd2ae756bd68:213eb686",
+        "16f9090b7566cb78:87d04255",
         "0da36c0df41ec463:decd4d60",
         "6f9321947b39d6f6:e2718e3c",
         "cd35844b9ac2da80:37a2b2f0",
@@ -793,24 +787,25 @@
         "e09ac352d901f89f:8645b311",
         "6f76d6388ba8580c:3d415d2a",
         "82071ae5ad9dd285:0c0ca043",
+        "c9ce55c778e0428c:7cc21572",
         "5a3127f80429ae6e:9e1ef1ce",
         "1fd9ece26a499feb:dc2f7e25",
         "b92d8bb956e947c5:66edc462",
-        "fcaef84bf607f6a2:4e7c1673",
-        "e894565624cccc62:2568526a",
         "57d9c1163f6f51c1:574d7125",
         "b2a0dac31d35fbc5:28aab88d",
         "e848ad1d6df73dba:23ea5df2",
         "7af4700e620fc6ef:6ef6d46b",
         "39937a3635a8f4ae:7a19d3ef",
+        "09d448b7484b54f9:28e97e2f",
+        "f42854fc10a79fc5:f80f27ab",
         "38e539d2bfdded95:f6924e61",
         "6b3db1fefbdad244:90fbc01b",
         "d1a16eaf883535c4:c15ed66c",
         "6f02ae23e8283768:acb3049e",
         "6c434f393fc3fdb6:cb350b3a",
+        "f6b7a5ac4a855830:389a4bca",
         "aa42acf21cb97335:89578514",
         "a698ef394ac85972:e0875006",
-        "793bdd2ae756bd68:213eb686",
         "59386dcc50b13e47:1fa86044",
         "7343d757f280849e:296be044"
       ],
@@ -887,27 +882,37 @@
       "The S&P 500 Isn't as Passive as Most Investors Think. Here's What Happens Behind the Scenes.": "2026-12-31T13:35:02+00:00",
       "Wall Street Thinks Nvidia Will Hit $233 in 2027. I Think It Will Go Far Higher.": "2026-12-31T14:00:02+00:00",
       "Wall Street Analysts Think MongoDB (MDB) Could Surge 45.13%: Read This Before Placing a Bet": "2026-12-31T14:04:08+00:00",
-      "Trump's Cuba strikes raise stakes for Rubio in 2028": "2026-12-30T13:48:53+00:00",
-      "The 3 Consumer Stocks Wall Street Expects to Grow Earnings the Fastest in 2027": "2026-12-31T14:21:02+00:00"
+      "The 3 Consumer Stocks Wall Street Expects to Grow Earnings the Fastest in 2027": "2026-12-31T14:21:02+00:00",
+      "Oil and copper jump as Trump imposes tariffs and Iran speculation grows": "2026-12-31T14:18:42+00:00",
+      "Trump's Cuba strikes raise stakes for Rubio in 2028": "2026-12-30T13:48:53+00:00"
     }
   },
   "health": {
     "status": "warning",
-    "checked_at": "2026-12-31T15:26:01+01:00",
-    "message_pl": "Radar działa z ograniczeniami: Analiza AI jest chwilowo niedostępna; radar używa analizy wyliczanej automatycznie.",
+    "checked_at": "2026-12-31T15:31:27+01:00",
+    "message_pl": "Radar działa z ograniczeniami: Problem z podstawowym kanałem kontraktów: cena NQ=F z Yahoo ma 26 min. Radar automatycznie używa zapasowych danych: ^NDX na żywo. Niedostępne źródła wiadomości: 1 z 18.",
     "issues": [
       {
-        "code": "ai",
+        "code": "futures_feed",
+        "severity": "critical",
+        "message": "Problem z podstawowym kanałem kontraktów: cena NQ=F z Yahoo ma 26 min. Radar automatycznie używa zapasowych danych: ^NDX na żywo.",
+        "auto_fallback": true,
+        "fallback_source": "^NDX na żywo"
+      },
+      {
+        "code": "feeds_partial",
         "severity": "warning",
-        "message": "Analiza AI jest chwilowo niedostępna; radar używa analizy wyliczanej automatycznie."
+        "message": "Niedostępne źródła wiadomości: 1 z 18."
       }
     ],
-    "auto_fixes": [],
+    "auto_fixes": [
+      "automatyczne źródło zapasowe: ^NDX na żywo"
+    ],
     "price_checks": [
       {
-        "source": "^NDX",
-        "type": "cena kontraktu względem indeksu",
-        "difference_pct": 0.533,
+        "source": "QQQ",
+        "type": "zmiana dzienna",
+        "difference_pp": 0.066,
         "ok": true
       }
     ],
@@ -942,7 +947,7 @@
       "cnbc_mismatch": false
     },
     "alerts": {},
-    "prepublish_at": "2026-12-31T15:26:01+01:00"
+    "prepublish_at": "2026-12-31T15:31:27+01:00"
   },
   "suppressed_phone_news": [
     "White House: tariff terms, applicable percentage thresholds to Haiti under section 213a of CBERA effective through Dec. 31, 2028",
@@ -1013,7 +1018,8 @@
     "The S&P 500 Isn't as Passive as Most Investors Think. Here's What Happens Behind the Scenes.",
     "Wall Street Thinks Nvidia Will Hit $233 in 2027. I Think It Will Go Far Higher.",
     "Wall Street Analysts Think MongoDB (MDB) Could Surge 45.13%: Read This Before Placing a Bet",
-    "Trump's Cuba strikes raise stakes for Rubio in 2028",
-    "The 3 Consumer Stocks Wall Street Expects to Grow Earnings the Fastest in 2027"
+    "The 3 Consumer Stocks Wall Street Expects to Grow Earnings the Fastest in 2027",
+    "Oil and copper jump as Trump imposes tariffs and Iran speculation grows",
+    "Trump's Cuba strikes raise stakes for Rubio in 2028"
   ]
 }
