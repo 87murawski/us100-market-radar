@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-31T23:21:02+00:00",
+  "updated_at": "2026-12-31T23:25:51+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -552,7 +552,8 @@
     "32abdf71a4d555e4": "2026-12-31T22:51:09+00:00",
     "bb8d544b8bd601d9": "2026-12-31T23:01:35+00:00",
     "1d6782668c86dbb4": "2026-12-31T23:01:35+00:00",
-    "d51fbb8902985a05": "2026-12-31T23:16:03+00:00"
+    "d51fbb8902985a05": "2026-12-31T23:16:03+00:00",
+    "9c0f84b3daefa755": "2026-12-31T23:25:51+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -1089,7 +1090,8 @@
     "Canada’s PM Carney: Canada is closely examining new U.S. tariffs and will act to protect Canadian workers and businesses if imposed": "Premier Kanady Carney: Kanada dokładnie analizuje nowe amerykańskie cła i podejmie działania, aby chronić kanadyjskich pracowników i przedsiębiorstwa, jeśli zostaną wprowadzone",
     "Canada's PM Carney: tariff measures are completely unjustified and breach U.S. commitments under Canada-US-Mexico pact": "Premier Kanady Carney: środki taryfowe są całkowicie nieuzasadnione i naruszają zobowiązania USA wynikające z paktu Kanada-USA-Meksyk",
     "Wall Street closes 2026 with weakest gains in four years as S&P 500 logs rare losing streak": "Wall Street zamyka rok 2026 najsłabszymi wzrostami od czterech lat, podczas gdy S&P 500 odnotowuje rzadką passę spadków",
-    "Trump to impose 35% tariff on Canadian auto imports": "Trump nałoży 35% cło na import samochodów z Kanady"
+    "Trump to impose 35% tariff on Canadian auto imports": "Trump nałoży 35% cło na import samochodów z Kanady",
+    "Stocks Settle Lower as Crude Oil Surges on Iran War Fears": "Giełdy spadają w związku ze wzrostem cen ropy naftowej w związku ze strachem przed wojną w Iranie"
   },
   "notified_events": [
     {
@@ -2892,6 +2894,14 @@
       "url": "https://www.investing.com/news/economy-news/trump-to-impose-35-tariff-on-canadian-auto-imports-5109511",
       "published_at": "2027-01-01T00:08+01:00",
       "impact": 3
+    },
+    {
+      "id": "9c0f84b3daefa755",
+      "title_original": "Stocks Settle Lower as Crude Oil Surges on Iran War Fears",
+      "title_pl": "Giełdy spadają w związku ze wzrostem cen ropy naftowej w związku ze strachem przed wojną w Iranie",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUnk1YklweERtaWo1WDI1MS1ycE1DWkRhamJwRFBDTmtKaFAwU0ZEbkVMWWlETXd0MkpSU0k5ZEpDLWJ5dWxhZDdqV0ZvWEpOX2RpWnNrTkstN3BlUzRrSU1DRm5HZVktb2dVVm9WZDZwVm1CUEt3NTM3YVd0dS1adVRIWFdkamhYckpB?oc=5",
+      "published_at": "2027-01-01T00:04+01:00",
+      "impact": 1
     }
   ],
   "push_retry": {}

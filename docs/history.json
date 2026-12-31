@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2027-01-01T00:21:02+01:00",
-  "updated_label": "Historia zaktualizowana: 01.01.2027 00:21 (czas PL)",
+  "updated_at": "2027-01-01T00:25:51+01:00",
+  "updated_label": "Historia zaktualizowana: 01.01.2027 00:25 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2026-12-31T21:45:58+00:00",
   "last_headline_attempt_at": "2026-12-31T21:45:58+00:00",
@@ -26,6 +26,26 @@
       "source": "Investing.com Economy",
       "url": "https://www.investing.com/news/economy-news/trump-to-impose-35-tariff-on-canadian-auto-imports-5109511",
       "ai": "gemini"
+    },
+    {
+      "id": "9c0f84b3daefa755",
+      "title_pl": "Giełdy spadają w związku ze wzrostem cen ropy naftowej w związku ze strachem przed wojną w Iranie",
+      "title_original": "Stocks Settle Lower as Crude Oil Surges on Iran War Fears",
+      "summary_pl": "Spadek szerokiego rynku akcji jest niekorzystny dla US100.",
+      "category": "RYNEK",
+      "impact": 1,
+      "direction": "SPADKOWY",
+      "wplyw": 1,
+      "wplyw_pl": "minimalny",
+      "wplyw_powod": "geopolityka bez eskalacji (spóźniona, agregator)",
+      "wplyw_spozniona": true,
+      "pierwsza_publikacja": "2026-12-31T23:25+00:00",
+      "sentiment_pl": "NIEKORZYSTNA",
+      "published_at": "2027-01-01T00:04+01:00",
+      "datetime_pl": "01.01.2027 00:04",
+      "source": "Google News Nasdaq / Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUnk1YklweERtaWo1WDI1MS1ycE1DWkRhamJwRFBDTmtKaFAwU0ZEbkVMWWlETXd0MkpSU0k5ZEpDLWJ5dWxhZDdqV0ZvWEpOX2RpWnNrTkstN3BlUzRrSU1DRm5HZVktb2dVVm9WZDZwVm1CUEt3NTM3YVd0dS1adVRIWFdkamhYckpB?oc=5",
+      "ai": "fallback"
     },
     {
       "id": "bb8d544b8bd601d9",
@@ -4462,7 +4482,7 @@
       "date_pl": "piątek, 01.01.2027",
       "headline_pl": "Prezydent Trump zapowiada 35-procentowe cło na kanadyjski import samochodowy",
       "headline_source": "fallback",
-      "items_sig": "85e34c30c353",
+      "items_sig": "f14a75c063c1",
       "items": [
         {
           "id": "d51fbb8902985a05",
@@ -4483,6 +4503,26 @@
           "source": "Investing.com Economy",
           "url": "https://www.investing.com/news/economy-news/trump-to-impose-35-tariff-on-canadian-auto-imports-5109511",
           "ai": "gemini"
+        },
+        {
+          "id": "9c0f84b3daefa755",
+          "title_pl": "Giełdy spadają w związku ze wzrostem cen ropy naftowej w związku ze strachem przed wojną w Iranie",
+          "title_original": "Stocks Settle Lower as Crude Oil Surges on Iran War Fears",
+          "summary_pl": "Spadek szerokiego rynku akcji jest niekorzystny dla US100.",
+          "category": "RYNEK",
+          "impact": 1,
+          "direction": "SPADKOWY",
+          "wplyw": 1,
+          "wplyw_pl": "minimalny",
+          "wplyw_powod": "geopolityka bez eskalacji (spóźniona, agregator)",
+          "wplyw_spozniona": true,
+          "pierwsza_publikacja": "2026-12-31T23:25+00:00",
+          "sentiment_pl": "NIEKORZYSTNA",
+          "published_at": "2027-01-01T00:04+01:00",
+          "datetime_pl": "01.01.2027 00:04",
+          "source": "Google News Nasdaq / Nasdaq",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUnk1YklweERtaWo1WDI1MS1ycE1DWkRhamJwRFBDTmtKaFAwU0ZEbkVMWWlETXd0MkpSU0k5ZEpDLWJ5dWxhZDdqV0ZvWEpOX2RpWnNrTkstN3BlUzRrSU1DRm5HZVktb2dVVm9WZDZwVm1CUEt3NTM3YVd0dS1adVRIWFdkamhYckpB?oc=5",
+          "ai": "fallback"
         },
         {
           "id": "bb8d544b8bd601d9",
