@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-31T00:25:54+00:00",
+  "updated_at": "2026-12-31T00:31:26+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -437,7 +437,8 @@
     "fd03d91648810734": "2026-12-30T22:35:53+00:00",
     "57d9c1163f6f51c1": "2026-12-30T22:55:55+00:00",
     "e894565624cccc62": "2026-12-30T23:08:38+00:00",
-    "5f2b3c96c57d905d": "2026-12-30T23:31:22+00:00"
+    "5f2b3c96c57d905d": "2026-12-30T23:31:22+00:00",
+    "1fd9ece26a499feb": "2026-12-31T00:31:26+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -854,7 +855,8 @@
     "Trump Signs Law Banning War and Death Bets on Regulated Markets": "Trump podpisuje ustawę zakazującą zakładów wojennych i śmierci na rynkach regulowanych",
     "Yemen's Houthis demand evacuation of commercial tower in Riyadh: military spokesperson says it is a military target": "Hutsi z Jemenu żądają ewakuacji wieżowca komercyjnego w Rijadzie: rzecznik wojskowy twierdzi, że jest to cel wojskowy",
     "Cybersecurity Stocks Climb After Google AI Code Theft Highlights Attack Risks": "Akcje cyberbezpieczeństwa rosną po kradzieży kodu Google AI, która podkreśla ryzyko ataku",
-    "Wednesday’s Charts – The S&P 500 Slides Further Below Its Key Averages as the 30-Year Yield and Dollar Climb": "Środowe wykresy – S&P 500 spada dalej poniżej swoich kluczowych średnich w miarę 30-letniej rentowności i wzrostu dolara"
+    "Wednesday’s Charts – The S&P 500 Slides Further Below Its Key Averages as the 30-Year Yield and Dollar Climb": "Środowe wykresy – S&P 500 spada dalej poniżej swoich kluczowych średnich w miarę 30-letniej rentowności i wzrostu dolara",
+    "Saudi-led coalition: intercepted ballistic missile launched by Yemen's Houthis toward Riyadh": "Koalicja pod przewodnictwem Arabii Saudyjskiej: przechwycona rakieta balistyczna wystrzelona przez jemeńskich Houthi w stronę Riyadu"
   },
   "notified_events": [
     {
@@ -2160,6 +2162,14 @@
       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNZTFlMEFLUy1INHNYNjVkTmRqMzVwbkpMMHRRQmxLYXZKT1EwbHljSWFZRTRod25OOExiQi01Snl2SnRTQXl5Szc0UzFOODl2YU9iU201MlpIMndZRWdUdkgzOHBYZndHTjNCT05ia21EWWU1Z2FsMkFkSW9OTlVRN0l4enpvZkt3ZUREcjVMUFlOaVUyQndzV0lKZy1NNEJiUldHeEFtenNRTHhWN0NUNDRBUDAwQzZjVUhJaE9Bb0Y3M2dfUTZGbGxxY3J4akIwTHZpODhWajZObUxDNEpwNVhn?oc=5",
       "published_at": "2026-12-31T00:15+01:00",
       "impact": 1
+    },
+    {
+      "id": "1fd9ece26a499feb",
+      "title_original": "Saudi-led coalition: intercepted ballistic missile launched by Yemen's Houthis toward Riyadh",
+      "title_pl": "Koalicja pod przewodnictwem Arabii Saudyjskiej: przechwycona rakieta balistyczna wystrzelona przez jemeńskich Houthi w stronę Riyadu",
+      "url": "https://www.financialjuice.com/News/9912307/Saudi-led-coalition-intercepted-ballistic-missile-launched-by-Yemens-Houthis-toward-Riyadh.aspx?xy=rss",
+      "published_at": "2026-12-31T01:29+01:00",
+      "impact": 3
     }
   ],
   "push_retry": {}

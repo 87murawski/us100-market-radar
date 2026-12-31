@@ -1,83 +1,110 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-31T01:25:54+01:00",
-  "updated_time_pl": "01:25",
-  "updated_label": "Aktualizacja: 01:25 (czas PL)",
+  "updated_at": "2026-12-31T01:31:26+01:00",
+  "updated_time_pl": "01:31",
+  "updated_label": "Aktualizacja: 01:31 (czas PL)",
   "market": {
     "symbol": "NQ=F",
-    "label": "US100 (NQ=F · CNBC · notowanie z 01:24, sprzed 1 min · nie XTB)",
-    "price": 27793.0,
-    "price_pl": "27 793,0",
-    "prev_close": 28011.77,
-    "change_pct": -0.781,
+    "label": "US100 (NQ=F · CNBC · notowanie z 01:29, sprzed 2 min · nie XTB)",
+    "price": 27789.25,
+    "price_pl": "27 789,2",
+    "prev_close": 28008.56,
+    "change_pct": -0.783,
     "change_pl": "-0,78% · zmiana QQQ vs zamknięcie QQQ",
     "market_open": true,
     "data_stale": false,
     "status": "OTWARTY",
-    "last_trade_pl": "31.12.2026 01:24",
-    "last_trade_ts": 1798676640,
+    "last_trade_pl": "31.12.2026 01:29",
+    "last_trade_ts": 1798676940,
     "day_high": 27843.75,
     "day_low": 27764.5,
     "data_ok": true,
-    "note": "Cena kontraktu futures NQ=F z CNBC: notowanie z 01:24, sprzed 1 min; może różnić się od XTB. Tendencja i strzałka 'teraz' są liczone na żywo z QQQ. Podana zmiana procentowa dotyczy QQQ względem jego poprzedniego zamknięcia (674,72), a nie NQ=F.",
+    "note": "Cena kontraktu futures NQ=F z CNBC: notowanie z 01:29, sprzed 2 min; może różnić się od XTB. Tendencja i strzałka 'teraz' są liczone na żywo z QQQ. Podana zmiana procentowa dotyczy QQQ względem jego poprzedniego zamknięcia (674,72), a nie NQ=F.",
     "live_qqq": {
       "symbol": "QQQ",
-      "price": 669.45,
+      "price": 669.44,
       "prev_close": 674.72,
-      "change_pct": -0.781,
-      "time_pl": "01:25",
-      "time_ts": 1798676749,
-      "label": "QQQ na żywo: -0,78% (01:25) · nie XTB",
-      "change_15m_pct": -0.001,
-      "change_15m_label": "15 min: -0,00%"
+      "change_pct": -0.783,
+      "time_pl": "01:31",
+      "time_ts": 1798677061,
+      "label": "QQQ na żywo: -0,78% (01:31) · nie XTB",
+      "change_15m_pct": 0.018,
+      "change_15m_label": "15 min: +0,02%"
     },
     "change_reference": "zmiana QQQ vs zamknięcie QQQ",
-    "delay_minutes": 1,
+    "delay_minutes": 2,
     "price_provider": "CNBC",
     "day_range_source": "NQ=F",
     "day_range_provider": "CNBC",
     "change_from": "QQQ",
     "change_basis": {
       "symbol": "QQQ",
-      "price": 669.45,
+      "price": 669.44,
       "reference": 674.72
     },
-    "futures_selection": {
-      "Yahoo Finance": "2026-12-31T01:04:59+01:00",
-      "CNBC": "2026-12-31T01:24:00+01:00",
-      "selected": "CNBC"
+    "futures_feed": {
+      "problem": "cena NQ=F z Yahoo ma 26 min",
+      "attempts": [
+        "Yahoo 5m/2d: błąd ValueError",
+        "Yahoo 15m/1d query2: błąd ValueError",
+        "CNBC 1m: aktualne",
+        "CNBC notowanie: aktualne"
+      ],
+      "resolved_by": "CNBC @ND.1 1D"
     }
   },
   "trend": {
     "status": "SPADKOWY",
-    "basis": "Trend na żywo: QQQ 01:25",
+    "basis": "Trend na żywo: QQQ 01:31",
     "detail": "EMA20 < EMA50 · RSI 47 · QQQ -0,78% (po sesji)",
-    "ema5": 669.37,
+    "ema5": 669.38,
     "ema20": 669.48,
     "ema50": 670.97,
-    "rsi14": 46.9,
-    "atr14": 0.87,
-    "ema_gap_atr": -1.704,
+    "rsi14": 46.8,
+    "atr14": 0.9,
+    "ema_gap_atr": -1.648,
     "ema20_slope_1h": -0.03,
-    "close_15m": 669.45,
-    "strength": 4,
+    "close_15m": 669.44,
+    "strength": 6,
     "confirmed": true,
     "edge_strong": false,
     "interval": "15m",
     "source": "QQQ",
-    "source_time_pl": "01:25",
-    "source_change_pct": -0.781,
+    "source_time_pl": "01:31",
+    "source_change_pct": -0.783,
     "move_now": {
       "status": "KONSOLIDACJA",
       "label": "teraz",
       "basis": "1m · ostatnie 25 min · QQQ",
-      "bar_ts": 1798676749,
-      "range_high": 670.07,
+      "bar_ts": 1798677061,
+      "range_high": 669.81,
       "range_low": 668.87,
       "source": "QQQ"
     }
   },
   "news": [
+    {
+      "id": "1fd9ece26a499feb",
+      "source": "FinancialJuice",
+      "url": "https://www.financialjuice.com/News/9912307/Saudi-led-coalition-intercepted-ballistic-missile-launched-by-Yemens-Houthis-toward-Riyadh.aspx?xy=rss",
+      "title_original": "Saudi-led coalition: intercepted ballistic missile launched by Yemen's Houthis toward Riyadh",
+      "published_at": "2026-12-31T01:29+01:00",
+      "time_pl": "01:29",
+      "title_pl": "Koalicja pod przewodnictwem Arabii Saudyjskiej: przechwycona rakieta balistyczna wystrzelona przez jemeńskich Houthi w stronę Riyadu",
+      "summary_pl": "Wiadomość rynkowa (FinancialJuice) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "category": "RYNEK",
+      "impact": 3,
+      "direction": "NEUTRALNY",
+      "ai": "fallback",
+      "pierwsza_publikacja": "2026-12-31T00:31+00:00",
+      "wplyw_spozniona": false,
+      "wplyw": 3,
+      "wplyw_pl": "średni",
+      "wplyw_powod": "geopolityka bez eskalacji",
+      "sentiment_pl": "NEUTRALNA",
+      "translated_by": "mt",
+      "server_verified": true
+    },
     {
       "id": "5f2b3c96c57d905d",
       "source": "Google News Nasdaq / RealMoney Pro",
@@ -141,28 +168,6 @@
       "wplyw": 3,
       "wplyw_pl": "średni",
       "wplyw_powod": "geopolityka bez eskalacji",
-      "sentiment_pl": "NEUTRALNA",
-      "server_verified": true
-    },
-    {
-      "id": "fd03d91648810734",
-      "source": "Google News Geopolitics / TOKENPOST",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBoR05udGhHaURIaWd3SGlmN1NmbkRoQW13T25sTHZtTXNXdER2MTc0SDdLa3AxaUhWWHhpZ2FHeDVwdHc3Q0dEZjJnS0RwWGhPQnZsSVpKQUFEMHM?oc=5",
-      "title_original": "Trump Signs Law Banning War and Death Bets on Regulated Markets",
-      "published_at": "2026-12-30T23:19+01:00",
-      "time_pl": "30.12 23:19",
-      "title_pl": "Trump podpisuje ustawę zakazującą zakładów wojennych i śmierci na rynkach regulowanych",
-      "summary_pl": "Istotna wiadomość rynkowa (Google News Geopolitics / TOKENPOST) – warto obserwować reakcję US100.",
-      "category": "RYNEK",
-      "impact": 1,
-      "direction": "NEUTRALNY",
-      "ai": "fallback",
-      "translated_by": "mt",
-      "pierwsza_publikacja": "2026-12-30T22:35+00:00",
-      "wplyw_spozniona": true,
-      "wplyw": 1,
-      "wplyw_pl": "minimalny",
-      "wplyw_powod": "pozostałe (spóźniona, agregator)",
       "sentiment_pl": "NEUTRALNA",
       "server_verified": true
     },
@@ -510,36 +515,36 @@
     }
   ],
   "analysis": {
-    "text_pl": "(01:15) NQ=F: 27 785,2 (-0,82% wg QQQ), CNBC, notowanie z 01:14, sprzed 1 min, nie XTB; ostatnio -4 pkt w 30 min, +13 pkt w 60 min; zakres dnia 27 764,5 (00:15) do 27 843,8 (00:30) według NQ=F. Najbliższe poziomy w skali NQ=F: wsparcie 27 764,5 (lokalny dołek 15m z 00:15 / dołek dnia z 00:15), opór 27 796,5 (EMA20). Tendencja 15m jest umiarkowanie spadkowa, ale bez wyraźnej przewagi sprzedających (RSI 45). Ostatnia ważna wiadomość (23:53): „Jemeńscy Houthi żądają ewakuacji wieżowca handlowego w Rijadzie jako celu wojskowego”; dalej liczy się utrzymanie 27 764,5 lub wybicie 27 796,5.",
+    "text_pl": "(01:31) NQ=F: 27 789,2 (-0,78% wg QQQ), CNBC, notowanie z 01:29, sprzed 2 min, nie XTB; ostatnio +6 pkt w 30 min, +19 pkt w 60 min; zakres dnia 27 764,5 (00:15) do 27 843,8 (00:30) według NQ=F. Najbliższe poziomy w skali NQ=F: wsparcie 27 764,5 (dołek dnia z 00:15 / lokalny dołek 15m z 00:15), opór 27 832,4 (lokalny szczyt 15m z 30.12 23:00 / lokalny szczyt 15m z 00:30). Tendencja 15m jest umiarkowanie spadkowa, ale bez wyraźnej przewagi sprzedających (RSI 47). Ostatnia ważna wiadomość (01:29): „Koalicja pod przewodnictwem Arabii Saudyjskiej: przechwycona rakieta balistyczna wystrzelona przez jemeńskich Houthi w stronę Riyadu”; dalej liczy się utrzymanie 27 764,5 lub wybicie 27 832,4.",
     "source": "fallback",
-    "generated_at_pl": "01:15",
-    "generated_at": "2026-12-31T00:15:59+00:00",
+    "generated_at_pl": "01:31",
+    "generated_at": "2026-12-31T00:31:26+00:00",
     "concrete": true,
     "analysis_version": 8,
     "facts_sig": {
-      "price": 27785.25,
+      "price": 27789.25,
       "trend": "SPADKOWY",
       "move_now": "KONSOLIDACJA",
       "price_symbol": "NQ=F",
       "headline_ids": [],
       "selected_news": [
-        "57d9c1163f6f51c1",
+        "1fd9ece26a499feb",
         ""
       ],
       "price_provider": "CNBC"
     },
-    "refresh_reason": "poprzednia analiza starsza niż 30 min",
+    "refresh_reason": "zmiana wybranej wiadomości",
     "verified_levels": [
-      27785.25,
-      28014.41,
+      27789.25,
+      28008.56,
       27843.75,
       27764.5,
-      27796.5,
-      27860.8,
-      27796.5,
+      27790.9,
+      27852.8,
+      27832.4,
       27843.8,
       27764.5,
-      27628.3
+      27622.4
     ]
   },
   "meta": {
@@ -563,7 +568,7 @@
       "Google News Nasdaq: 100",
       "Google News Fed: 100",
       "Google News Big Tech: 100",
-      "Google News Geopolitics: 100",
+      "Google News Geopolitics: BLAD HTTPError",
       "Federal Reserve: 20"
     ],
     "push_sent": [],
@@ -746,16 +751,31 @@
     "push_retry": {}
   },
   "health": {
-    "status": "ok",
-    "checked_at": "2026-12-31T01:25:58+01:00",
-    "message_pl": "Automatyczna kontrola danych: wszystko w porządku.",
-    "issues": [],
-    "auto_fixes": [],
+    "status": "warning",
+    "checked_at": "2026-12-31T01:31:33+01:00",
+    "message_pl": "Radar działa z ograniczeniami: Problem z podstawowym kanałem kontraktów: cena NQ=F z Yahoo ma 26 min. Radar automatycznie używa zapasowych danych: CNBC @ND.1 1D. Niedostępne źródła wiadomości: 1 z 18.",
+    "issues": [
+      {
+        "code": "futures_feed",
+        "severity": "critical",
+        "message": "Problem z podstawowym kanałem kontraktów: cena NQ=F z Yahoo ma 26 min. Radar automatycznie używa zapasowych danych: CNBC @ND.1 1D.",
+        "auto_fallback": true,
+        "fallback_source": "CNBC @ND.1 1D"
+      },
+      {
+        "code": "feeds_partial",
+        "severity": "warning",
+        "message": "Niedostępne źródła wiadomości: 1 z 18."
+      }
+    ],
+    "auto_fixes": [
+      "automatyczne źródło zapasowe: CNBC @ND.1 1D"
+    ],
     "price_checks": [
       {
         "source": "^NDX",
         "type": "cena kontraktu względem indeksu",
-        "difference_pct": 0.863,
+        "difference_pct": 0.849,
         "ok": true
       }
     ],
