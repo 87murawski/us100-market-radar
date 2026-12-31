@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-31T23:18:21+01:00",
-  "updated_label": "Historia zaktualizowana: 31.12.2026 23:18 (czas PL)",
+  "updated_at": "2026-12-31T23:21:01+01:00",
+  "updated_label": "Historia zaktualizowana: 31.12.2026 23:21 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2026-12-31T21:45:58+00:00",
   "last_headline_attempt_at": "2026-12-31T21:45:58+00:00",
@@ -71,7 +71,7 @@
       "id": "8721c780db9e6304",
       "title_pl": "Linie lotnicze zawieszają loty na Kubę po amerykańskich uderzeniach wojskowych",
       "title_original": "Factbox-Airlines suspend flights to Cuba following US military strikes",
-      "summary_pl": "Militarna eskalacja w regionie podwyższa awersję do ryzyka na globalnych giełdach.",
+      "summary_pl": "Kroki militarne USA podnoszą napięcia geopolityczne i wpływają na nastroje rynkowe.",
       "category": "WAŻNE",
       "impact": 5,
       "direction": "SPADKOWY",
@@ -129,7 +129,7 @@
     },
     {
       "id": "87f6964f1eeb77ee",
-      "title_pl": "Emir Kataru i Trump rozmawiają telefonicznie o wysiłkach dyplomatycznych na rzecz deeskalacji",
+      "title_pl": "Emir Kataru i Trump rozmawiają o wysiłkach dyplomatycznych ws. deeskalacji",
       "title_original": "Qatari Emir and Trump discuss in phone call diplomatic efforts to de-escalate and prevent widening of regional conflict - Amiri Diwan",
       "summary_pl": "Wiadomość nie wskazuje obecnie jednoznacznego kierunku dla US100.",
       "category": "RYNEK",
@@ -150,7 +150,7 @@
     {
       "market_contradiction": true,
       "id": "7f590f8aa2661e74",
-      "title_pl": "Kontrakty terminowe na ropę Brent wzrosną w 2026 r. o około 48%, co stanowi największy wzrost od 2021 r.",
+      "title_pl": "Kontrakty terminowe na ropę Brent rosną o ok. 48% w 2026 roku",
       "title_original": "Brent crude futures rise about 48% in 2026, the largest gains since 2021",
       "summary_pl": "Ogólny opis ruchu rynku z chwili publikacji; nie odpowiada obecnemu ruchowi indeksu.",
       "category": "RYNEK",
@@ -166,7 +166,7 @@
       "datetime_pl": "31.12.2026 20:42",
       "source": "FinancialJuice",
       "url": "https://www.financialjuice.com/News/9913246/Brent-crude-futures-rise-about-48-in-2026-the-largest-gains-since-2021.aspx?xy=rss",
-      "ai": "fallback"
+      "ai": "gemini"
     },
     {
       "id": "831edf0ed903dc6a",
@@ -252,7 +252,7 @@
     {
       "market_contradiction": true,
       "id": "3b3ec40fbb930105",
-      "title_pl": "S&P 500 notuje najsłabszy rok od 2022 r., osiągając zaledwie 5,8% wzrostu, gdy Nvidia spada do 3,2 biliona dolarów, a Fed dwukrotnie podnosi stopy procentowe",
+      "title_pl": "S&P 500notuje najsłabszy rok od 2022, Nvidia spada, a Fed podnosi stopy",
       "title_original": "S&P 500 posts weakest year since 2022 with just 5.8% gain as Nvidia drops to $3.2 trillion and Fed hikes rates twice",
       "summary_pl": "Ogólny opis ruchu rynku z chwili publikacji; nie odpowiada obecnemu ruchowi indeksu.",
       "category": "RYNEK",
@@ -268,13 +268,13 @@
       "datetime_pl": "31.12.2026 19:48",
       "source": "Google News Nasdaq / moneywise.com",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPaDFCQXMwdEhBOTZlU2lOQTdkZGFzX1VKLWhObDV0RVdxNTJ1YmEtai1IQ0s3MnJiTVJnMVJTOExJVUJlUzk0LW9yZDhVZ1NrX20xVG1oSkttT3d2MmRVSEstbmR4YzNraWtTbXBmT1RVaWtWOWUtWU93bmhDcUVqdWRXT29KY085SV9OWFJneTV1Vmc?oc=5",
-      "ai": "fallback"
+      "ai": "gemini"
     },
     {
       "id": "e834c76604666588",
-      "title_pl": "Triderzy oczekują trzech podwyżek stóp przez Fed do czerwca w obliczu ryzyka inflacyjnego",
+      "title_pl": "Triderzy oczekują trzech podwyżek stóp przez Fed do czerwca z powodu inflacji",
       "title_original": "Traders expect three Fed rate hikes by June as inflation risks rise",
-      "summary_pl": "Perspektywa agresywnej polityki stóp procentowych Fed jest silnie niekorzystna dla US100.",
+      "summary_pl": "Rosnące oczekiwania na podwyżki stóp procentowych są silnie negatywne dla wycen w indeksie US100.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "SPADKOWY",
@@ -4442,7 +4442,7 @@
       "date_pl": "czwartek, 31.12.2026",
       "headline_pl": "Rentowność 10-letnich obligacji USA rośnie powyżej 5; Linie lotnicze zawieszają loty na Kubę po amerykańskich uderzeniach wojskowych",
       "headline_source": "fallback",
-      "items_sig": "e27275b2640a",
+      "items_sig": "8f605f44e2bf",
       "items": [
         {
           "id": "4109bf5cecef1618",
@@ -4508,7 +4508,7 @@
           "id": "8721c780db9e6304",
           "title_pl": "Linie lotnicze zawieszają loty na Kubę po amerykańskich uderzeniach wojskowych",
           "title_original": "Factbox-Airlines suspend flights to Cuba following US military strikes",
-          "summary_pl": "Militarna eskalacja w regionie podwyższa awersję do ryzyka na globalnych giełdach.",
+          "summary_pl": "Kroki militarne USA podnoszą napięcia geopolityczne i wpływają na nastroje rynkowe.",
           "category": "WAŻNE",
           "impact": 5,
           "direction": "SPADKOWY",
@@ -4566,7 +4566,7 @@
         },
         {
           "id": "87f6964f1eeb77ee",
-          "title_pl": "Emir Kataru i Trump rozmawiają telefonicznie o wysiłkach dyplomatycznych na rzecz deeskalacji",
+          "title_pl": "Emir Kataru i Trump rozmawiają o wysiłkach dyplomatycznych ws. deeskalacji",
           "title_original": "Qatari Emir and Trump discuss in phone call diplomatic efforts to de-escalate and prevent widening of regional conflict - Amiri Diwan",
           "summary_pl": "Wiadomość nie wskazuje obecnie jednoznacznego kierunku dla US100.",
           "category": "RYNEK",
@@ -4587,7 +4587,7 @@
         {
           "market_contradiction": true,
           "id": "7f590f8aa2661e74",
-          "title_pl": "Kontrakty terminowe na ropę Brent wzrosną w 2026 r. o około 48%, co stanowi największy wzrost od 2021 r.",
+          "title_pl": "Kontrakty terminowe na ropę Brent rosną o ok. 48% w 2026 roku",
           "title_original": "Brent crude futures rise about 48% in 2026, the largest gains since 2021",
           "summary_pl": "Ogólny opis ruchu rynku z chwili publikacji; nie odpowiada obecnemu ruchowi indeksu.",
           "category": "RYNEK",
@@ -4603,7 +4603,7 @@
           "datetime_pl": "31.12.2026 20:42",
           "source": "FinancialJuice",
           "url": "https://www.financialjuice.com/News/9913246/Brent-crude-futures-rise-about-48-in-2026-the-largest-gains-since-2021.aspx?xy=rss",
-          "ai": "fallback"
+          "ai": "gemini"
         },
         {
           "id": "831edf0ed903dc6a",
@@ -4689,7 +4689,7 @@
         {
           "market_contradiction": true,
           "id": "3b3ec40fbb930105",
-          "title_pl": "S&P 500 notuje najsłabszy rok od 2022 r., osiągając zaledwie 5,8% wzrostu, gdy Nvidia spada do 3,2 biliona dolarów, a Fed dwukrotnie podnosi stopy procentowe",
+          "title_pl": "S&P 500notuje najsłabszy rok od 2022, Nvidia spada, a Fed podnosi stopy",
           "title_original": "S&P 500 posts weakest year since 2022 with just 5.8% gain as Nvidia drops to $3.2 trillion and Fed hikes rates twice",
           "summary_pl": "Ogólny opis ruchu rynku z chwili publikacji; nie odpowiada obecnemu ruchowi indeksu.",
           "category": "RYNEK",
@@ -4705,13 +4705,13 @@
           "datetime_pl": "31.12.2026 19:48",
           "source": "Google News Nasdaq / moneywise.com",
           "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPaDFCQXMwdEhBOTZlU2lOQTdkZGFzX1VKLWhObDV0RVdxNTJ1YmEtai1IQ0s3MnJiTVJnMVJTOExJVUJlUzk0LW9yZDhVZ1NrX20xVG1oSkttT3d2MmRVSEstbmR4YzNraWtTbXBmT1RVaWtWOWUtWU93bmhDcUVqdWRXT29KY085SV9OWFJneTV1Vmc?oc=5",
-          "ai": "fallback"
+          "ai": "gemini"
         },
         {
           "id": "e834c76604666588",
-          "title_pl": "Triderzy oczekują trzech podwyżek stóp przez Fed do czerwca w obliczu ryzyka inflacyjnego",
+          "title_pl": "Triderzy oczekują trzech podwyżek stóp przez Fed do czerwca z powodu inflacji",
           "title_original": "Traders expect three Fed rate hikes by June as inflation risks rise",
-          "summary_pl": "Perspektywa agresywnej polityki stóp procentowych Fed jest silnie niekorzystna dla US100.",
+          "summary_pl": "Rosnące oczekiwania na podwyżki stóp procentowych są silnie negatywne dla wycen w indeksie US100.",
           "category": "WAŻNE",
           "impact": 4,
           "direction": "SPADKOWY",
