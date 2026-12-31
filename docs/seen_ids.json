@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-31T12:51:02+00:00",
+  "updated_at": "2026-12-31T12:54:09+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -978,11 +978,6 @@
     "US Copper Tariffs to Begin at 15% as Futures Reach $6.02 a Pound": "Cła na miedź w USA zaczną się od 15%, a kontrakty futures osiągną poziom 6,02 USD za funt"
   },
   "notified_events": [
-    {
-      "id": "ed5e0bcd464c89c7",
-      "title": "Chip shares fall as strict new U.S. chip export curbs loom",
-      "at": "2026-12-28T12:51:11+00:00"
-    },
     {
       "id": "3cee50bdf967f608",
       "title": "Chip Stocks Broadly Weaker in US Premarket; Arm Leads Declines Down 3.9%, Nvidia Falls 2.8%",

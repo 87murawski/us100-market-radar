@@ -1,35 +1,35 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-31T13:51:02+01:00",
-  "updated_time_pl": "13:51",
-  "updated_label": "Aktualizacja: 13:51 (czas PL)",
+  "updated_at": "2026-12-31T13:54:09+01:00",
+  "updated_time_pl": "13:54",
+  "updated_label": "Aktualizacja: 13:54 (czas PL)",
   "market": {
     "symbol": "NQ=F",
-    "label": "US100 (NQ=F · CNBC · notowanie z 13:49, sprzed 2 min · nie XTB)",
-    "price": 27608.25,
-    "price_pl": "27 608,2",
-    "prev_close": 27782.17,
-    "change_pct": -0.626,
-    "change_pl": "-0,63% · zmiana QQQ vs zamknięcie QQQ",
+    "label": "US100 (NQ=F · CNBC · notowanie z 13:52, sprzed 2 min · nie XTB)",
+    "price": 27603.0,
+    "price_pl": "27 603,0",
+    "prev_close": 27792.27,
+    "change_pct": -0.681,
+    "change_pl": "-0,68% · zmiana QQQ vs zamknięcie QQQ",
     "market_open": true,
     "data_stale": false,
     "status": "OTWARTY",
-    "last_trade_pl": "31.12.2026 13:49",
-    "last_trade_ts": 1798721340,
+    "last_trade_pl": "31.12.2026 13:52",
+    "last_trade_ts": 1798721520,
     "day_high": 27884.0,
-    "day_low": 27603.5,
+    "day_low": 27599.0,
     "data_ok": true,
-    "note": "Cena kontraktu futures NQ=F z CNBC: notowanie z 13:49, sprzed 2 min; może różnić się od XTB. Tendencja i strzałka 'teraz' są liczone na żywo z QQQ. Podana zmiana procentowa dotyczy QQQ względem jego poprzedniego zamknięcia (669,63), a nie NQ=F.",
+    "note": "Cena kontraktu futures NQ=F z CNBC: notowanie z 13:52, sprzed 2 min; może różnić się od XTB. Tendencja i strzałka 'teraz' są liczone na żywo z QQQ. Podana zmiana procentowa dotyczy QQQ względem jego poprzedniego zamknięcia (669,63), a nie NQ=F.",
     "live_qqq": {
       "symbol": "QQQ",
-      "price": 665.44,
+      "price": 665.07,
       "prev_close": 669.63,
-      "change_pct": -0.626,
-      "time_pl": "13:50",
-      "time_ts": 1798721431,
-      "label": "QQQ na żywo: -0,63% (13:50) · nie XTB",
-      "change_15m_pct": -0.165,
-      "change_15m_label": "15 min: -0,17%"
+      "change_pct": -0.681,
+      "time_pl": "13:54",
+      "time_ts": 1798721648,
+      "label": "QQQ na żywo: -0,68% (13:54) · nie XTB",
+      "change_15m_pct": -0.234,
+      "change_15m_label": "15 min: -0,23%"
     },
     "change_reference": "zmiana QQQ vs zamknięcie QQQ",
     "delay_minutes": 2,
@@ -39,12 +39,12 @@
     "change_from": "QQQ",
     "change_basis": {
       "symbol": "QQQ",
-      "price": 665.44,
+      "price": 665.07,
       "reference": 669.63,
       "reference_date": "2026-12-30"
     },
     "futures_feed": {
-      "problem": "cena NQ=F z Yahoo ma 46 min",
+      "problem": "cena NQ=F z Yahoo ma 49 min",
       "attempts": [
         "Yahoo 5m/2d: błąd ValueError",
         "Yahoo 15m/1d query2: błąd ValueError",
@@ -89,30 +89,30 @@
   },
   "trend": {
     "status": "SPADKOWY",
-    "basis": "Trend na żywo: QQQ 13:50",
-    "detail": "EMA20 < EMA50 · RSI 31 · QQQ -0,63% (przed sesją)",
-    "ema5": 665.84,
-    "ema20": 667.13,
-    "ema50": 668.89,
-    "rsi14": 30.9,
-    "atr14": 0.81,
-    "ema_gap_atr": -2.183,
-    "ema20_slope_1h": -0.72,
-    "close_15m": 665.44,
+    "basis": "Trend na żywo: QQQ 13:54",
+    "detail": "EMA20 < EMA50 · RSI 28 · QQQ -0,68% (przed sesją)",
+    "ema5": 665.69,
+    "ema20": 667.09,
+    "ema50": 668.87,
+    "rsi14": 27.7,
+    "atr14": 0.8,
+    "ema_gap_atr": -2.23,
+    "ema20_slope_1h": -0.77,
+    "close_15m": 665.07,
     "strength": 0,
     "confirmed": true,
     "edge_strong": true,
     "interval": "15m",
     "source": "QQQ",
-    "source_time_pl": "13:50",
-    "source_change_pct": -0.626,
+    "source_time_pl": "13:54",
+    "source_change_pct": -0.681,
     "move_now": {
-      "status": "KONSOLIDACJA",
+      "status": "SPADKOWY",
       "label": "teraz",
       "basis": "1m · ostatnie 25 min · QQQ",
-      "bar_ts": 1798721431,
+      "bar_ts": 1798721648,
       "range_high": 666.79,
-      "range_low": 665.2,
+      "range_low": 665.07,
       "source": "QQQ"
     }
   },
@@ -460,16 +460,16 @@
     }
   ],
   "analysis": {
-    "text_pl": "(13:51) NQ=F: 27 608,2 (-0,63% wg QQQ), CNBC, notowanie z 13:49, sprzed 2 min, nie XTB. Między 12:50 a 13:50 cena straciła 70 pkt (-0,26%), a od 13:20 zniżkowała o kolejne 24 pkt (-0,09%) wg QQQ na żywo, osiągając 27 608,2. Dołek dnia zanotowano o 13:45 na poziomie 27 603,5, a szczyt o 03:45 na 27 884,0 (NQ=F). Tendencja 15m jest spadkowa, a przewagę mają sprzedający (RSI 31); najbliższe wsparcie to dołek dnia 27 603,5, a opór to 27 655,8 (lokalny dołek 15m z 10:15) w skali NQ=F. O 13:00 podano informację o najsłabszym roku Wall St od 2022 r.; o 14:30 należy obserwować wnioski o zasiłek dla bezrobotnych i pilnować ewentualnego wybicia dołka dnia.",
-    "source": "gemini",
-    "generated_at_pl": "13:51",
-    "generated_at": "2026-12-31T12:51:02+00:00",
+    "text_pl": "(13:54) NQ=F: 27 603,0 (-0,68% wg QQQ), CNBC, notowanie z 13:52, sprzed 2 min, nie XTB; ostatnio -42 pkt w 30 min, -64 pkt w 60 min; zakres dnia 27 599,0 (13:45) do 27 884,0 (03:45) według NQ=F. Najbliższe poziomy w skali NQ=F: opór 27 617,5 (lokalny dołek 15m z 30.12 20:30). Tendencja 15m jest spadkowa, przewagę mają sprzedający (RSI 28). Ostatnia ważna wiadomość (13:00): „Wall St najsłabszy rok od 2022 r. ze względu na drgania sztucznej inteligencji i podwyżki stóp ograniczające apetyt”; w ciągu 60 min makro: Wnioski o zasiłek dla bezrobotnych o 14:30.",
+    "source": "fallback",
+    "generated_at_pl": "13:54",
+    "generated_at": "2026-12-31T12:54:14+00:00",
     "concrete": true,
     "analysis_version": 8,
     "facts_sig": {
-      "price": 27608.25,
+      "price": 27603.0,
       "trend": "SPADKOWY",
-      "move_now": "KONSOLIDACJA",
+      "move_now": "SPADKOWY",
       "price_symbol": "NQ=F",
       "headline_ids": [
         "fcaef84bf607f6a2"
@@ -480,21 +480,20 @@
       ],
       "price_provider": "CNBC"
     },
-    "refresh_reason": "ruch ceny",
+    "refresh_reason": "dane publikowanej aktualizacji",
     "verified_levels": [
-      27608.25,
-      27782.17,
+      27603.0,
+      27792.27,
       27884.0,
-      27603.5,
-      27678.4,
-      27751.4,
-      27655.8,
-      27675.0
+      27599.0,
+      27686.8,
+      27760.7,
+      27617.5,
+      27665.9
     ],
-    "gemini_quote_pl": "NQ=F: 27 608,2 (-0,63% wg QQQ), CNBC, notowanie z 13:49, sprzed 2 min, nie XTB",
     "snapshot": {
-      "updated_at": "2026-12-31T13:51:02+01:00",
-      "quote_pl": "NQ=F: 27 608,2 (-0,63% wg QQQ), CNBC, notowanie z 13:49, sprzed 2 min, nie XTB",
+      "updated_at": "2026-12-31T13:54:09+01:00",
+      "quote_pl": "NQ=F: 27 603,0 (-0,68% wg QQQ), CNBC, notowanie z 13:52, sprzed 2 min, nie XTB",
       "trend_strong": true
     }
   },
@@ -519,7 +518,7 @@
       "Google News Nasdaq: 100",
       "Google News Fed: 100",
       "Google News Big Tech: 100",
-      "Google News Geopolitics: 73",
+      "Google News Geopolitics: 78",
       "Federal Reserve: 20"
     ],
     "push_sent": [],
@@ -838,13 +837,13 @@
   },
   "health": {
     "status": "warning",
-    "checked_at": "2026-12-31T13:51:11+01:00",
-    "message_pl": "Radar działa z ograniczeniami: Problem z podstawowym kanałem kontraktów: cena NQ=F z Yahoo ma 46 min. Radar automatycznie używa zapasowych danych: CNBC @ND.1 1D.",
+    "checked_at": "2026-12-31T13:54:14+01:00",
+    "message_pl": "Radar działa z ograniczeniami: Problem z podstawowym kanałem kontraktów: cena NQ=F z Yahoo ma 49 min. Radar automatycznie używa zapasowych danych: CNBC @ND.1 1D.",
     "issues": [
       {
         "code": "futures_feed",
         "severity": "critical",
-        "message": "Problem z podstawowym kanałem kontraktów: cena NQ=F z Yahoo ma 46 min. Radar automatycznie używa zapasowych danych: CNBC @ND.1 1D.",
+        "message": "Problem z podstawowym kanałem kontraktów: cena NQ=F z Yahoo ma 49 min. Radar automatycznie używa zapasowych danych: CNBC @ND.1 1D.",
         "auto_fallback": true,
         "fallback_source": "CNBC @ND.1 1D"
       }
@@ -856,7 +855,7 @@
       {
         "source": "^NDX",
         "type": "cena kontraktu względem indeksu",
-        "difference_pct": 0.193,
+        "difference_pct": 0.174,
         "ok": true
       }
     ],
@@ -891,7 +890,7 @@
       "cnbc_mismatch": false
     },
     "alerts": {},
-    "prepublish_at": "2026-12-31T13:51:11+01:00"
+    "prepublish_at": "2026-12-31T13:54:14+01:00"
   },
   "suppressed_phone_news": [
     "White House: tariff terms, applicable percentage thresholds to Haiti under section 213a of CBERA effective through Dec. 31, 2028",
