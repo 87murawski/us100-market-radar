@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-31T20:41:02+00:00",
+  "updated_at": "2026-12-31T20:46:04+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -538,7 +538,8 @@
     "407755dc3aa5e362": "2026-12-31T19:41:06+00:00",
     "7f590f8aa2661e74": "2026-12-31T19:46:04+00:00",
     "99d33797fdc96315": "2026-12-31T20:21:00+00:00",
-    "87f6964f1eeb77ee": "2026-12-31T20:25:50+00:00"
+    "87f6964f1eeb77ee": "2026-12-31T20:25:50+00:00",
+    "831edf0ed903dc6a": "2026-12-31T20:46:04+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -1055,7 +1056,8 @@
     "Idaho Copper Stock Explodes Higher As Trump’s Import Tariffs Fuel Copper Rally": "Akcje miedzi w Idaho eksplodują w górę w miarę wzrostu ceł importowych Trumpa na paliwo",
     "Brent crude futures rise about 48% in 2026, the largest gains since 2021": "Kontrakty terminowe na ropę Brent wzrosną w 2026 r. o około 48%, co stanowi największy wzrost od 2021 r.",
     "Metal Stocks Rally: Hindustan Copper Surges on US Copper Tariffs": "Wzrost cen metali: miedź w Hindustanie gwałtownie rośnie w związku z amerykańskimi taryfami na miedź",
-    "Qatari Emir and Trump discuss in phone call diplomatic efforts to de-escalate and prevent widening of regional conflict - Amiri Diwan": "Emir Kataru i Trump omawiają przez telefon wysiłki dyplomatyczne mające na celu deeskalację i zapobieganie rozszerzaniu się konfliktu regionalnego – Amiri Diwan"
+    "Qatari Emir and Trump discuss in phone call diplomatic efforts to de-escalate and prevent widening of regional conflict - Amiri Diwan": "Emir Kataru i Trump omawiają przez telefon wysiłki dyplomatyczne mające na celu deeskalację i zapobieganie rozszerzaniu się konfliktu regionalnego – Amiri Diwan",
+    "Markets end 2026 on war fears and fresh tariffs": "Rynki kończą rok 2026 obawami wojennymi i nowymi cłami"
   },
   "notified_events": [
     {
@@ -2854,6 +2856,14 @@
       "url": "https://www.financialjuice.com/News/9913269/Qatari-Emir-and-Trump-discuss-in-phone-call-diplomatic-efforts-to-de-escalate-and-prevent-widening-of-regional-conflict---Amiri-Diwan.aspx?xy=rss",
       "published_at": "2026-12-31T21:24+01:00",
       "impact": 3
+    },
+    {
+      "id": "831edf0ed903dc6a",
+      "title_original": "Markets end 2026 on war fears and fresh tariffs",
+      "title_pl": "Rynki kończą rok 2026 obawami wojennymi i nowymi cłami",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQVE5EcFpRcFhza2FBRkZJb0JxZmlGQkNpMldyT0pRenMtbkJCcG5kQmh2QVYwRHZlOVVuVTg5S1djckZxdXBvVjllUHVVdDBEekdnNXBDWkExS1hrTDhzRWRLdzk0OUJoTmJyTC10dGRBNE9FWnNrc3ZHX1g4bUhFNWxkX1BkeERnRFI4eDBoaUI?oc=5",
+      "published_at": "2026-12-31T20:39+01:00",
+      "impact": 1
     }
   ],
   "push_retry": {}
