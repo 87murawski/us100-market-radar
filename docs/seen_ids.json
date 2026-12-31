@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-31T11:21:02+00:00",
+  "updated_at": "2026-12-31T11:25:54+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -489,7 +489,8 @@
     "773b83909171d748": "2026-12-31T11:05:50+00:00",
     "6268fedf864e9cfd": "2026-12-31T11:05:50+00:00",
     "5ce4edeb26129a6a": "2026-12-31T11:11:03+00:00",
-    "3b9016c2f8ad8c39": "2026-12-31T11:21:02+00:00"
+    "3b9016c2f8ad8c39": "2026-12-31T11:21:02+00:00",
+    "17b1a626ae5f54ac": "2026-12-31T11:25:54+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -952,7 +953,8 @@
     "$SPDR S&P 500 ETF (SPY.US)$$NVIDIA (NVDA.US)$$Micron Technology (MU.US)$ Please. Why do you just drop without ever rebounding. Seriously bro.": "$SPDR S&P 500 ETF (SPY.US)$$NVIDIA (NVDA.US)$$Micron Technology (MU.US)$ Proszę. Dlaczego po prostu upadasz, nie odbijając się. Poważnie, bracie.",
     "Copper Jumps After U.S. Imposes New Tariff": "Miedź skacze po nałożeniu przez USA nowej taryfy",
     "China passes financial law to boost investor protections, curb illegal activity": "Chiny uchwalają prawo finansowe, aby zwiększyć ochronę inwestorów i ograniczyć nielegalną działalność",
-    "Turkey expects US to start lifting sanctions, restrictions as Russian-made S-400s removed": "Turcja oczekuje, że Stany Zjednoczone zaczną znosić sankcje i ograniczenia w związku z usunięciem rosyjskich S-400"
+    "Turkey expects US to start lifting sanctions, restrictions as Russian-made S-400s removed": "Turcja oczekuje, że Stany Zjednoczone zaczną znosić sankcje i ograniczenia w związku z usunięciem rosyjskich S-400",
+    "US stocks fall following US strikes on Cuba, pullback in big tech stocks - ABC News": "Giełdy w USA spadają po atakach USA na Kubę i wyhamowaniu akcji spółek dużych spółek technologicznych – ABC News"
   },
   "notified_events": [
     {
@@ -2609,6 +2611,14 @@
       "title_pl": "Kontrakty na Wall Street spadają, gdy ropy drożeje o ponad 5% po doniesieniach o możliwych uderzeniach USA na Iran",
       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPRGpfdE1DckJIMDEtYk9sb3hoMF9ZM0NTUDQ1NzVWQ2Q0TG5XSjNUcW5zLS1reWgwZUlobzlVaVg4clpfWVEzS2QwamE2Wm5Yc0pKN1NWRDBGRmN3QXBTcldKektKQTc0ZGNwZTZsdTZkM0ZjY2J6eUNmSW14d01qQkR0eU9WSWk1MG5hMVhPTUNMalYwNm1DSHlHZDVkS2UtOXhFN1BCaDQ3eUViWGhjaWx6UVhhMmlfTW5GNXNHU1pFUDZmMlZ0dGZYOGFiOC1IaXB1Z1NCdjVzeE00SXAzdVBfVQ?oc=5",
       "published_at": "2026-12-31T11:43+01:00",
+      "impact": 3
+    },
+    {
+      "id": "17b1a626ae5f54ac",
+      "title_original": "US stocks fall following US strikes on Cuba, pullback in big tech stocks - ABC News",
+      "title_pl": "Giełdy w USA spadają po atakach USA na Kubę i wyhamowaniu akcji spółek dużych spółek technologicznych – ABC News",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNYkV0MWRMQ0pWWnlqdUJaYkZVMmt1MFIxNFpMVkFHYllTTElRMnV4NUtfbkQ0MEpyS045NE82dV95WDc5WFNJXzlYQmtWeDRtRmFURHk1bXQ1YzktNmlHb3c5RWU2QzZmY013RWZUX0pIcWxuNGxjTTlPd2FrOExGUFdaVFdzV3JhajZXLXRlY19xYWlJUUxIaNIBngFBVV95cUxPOEJOSFpJSmZCNnFQME44aXB2VmpwdGZXcll0RGVJbzVwY3ljbkQtY3pUNEwtSXlPc3NiRmlzaHpIeGJwTjZFZEdqdnFzVURlYWJMSF9rV1BkQS0yU1Y0aERzMU5jc0V2b0t2NWpBUmgyMjR4X1pDS29vNnh4eWU4YWxGMHZnT3hVRHllSjVPTFY3WDREN3NlYTMwWW5QUQ?oc=5",
+      "published_at": "2026-12-31T10:39+01:00",
       "impact": 3
     }
   ],
