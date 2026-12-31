@@ -1,59 +1,59 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-31T06:05:52+01:00",
-  "updated_time_pl": "06:05",
-  "updated_label": "Aktualizacja: 06:06 (czas PL)",
+  "updated_at": "2026-12-31T06:11:25+01:00",
+  "updated_time_pl": "06:11",
+  "updated_label": "Aktualizacja: 06:11 (czas PL)",
   "market": {
     "symbol": "NQ=F",
-    "label": "US100 (NQ=F · CNBC · notowanie z 06:04, sprzed 1 min · nie XTB)",
-    "price": 27813.5,
-    "price_pl": "27 813,5",
+    "label": "US100 (NQ=F · CNBC · notowanie z 06:09, sprzed 2 min · nie XTB)",
+    "price": 27801.75,
+    "price_pl": "27 801,8",
     "prev_close": 27795.5,
-    "change_pct": 0.065,
-    "change_pl": "+0,07% · vs NQ=F na zamknięciu sesji USA",
+    "change_pct": 0.022,
+    "change_pl": "+0,02% · vs NQ=F na zamknięciu sesji USA",
     "market_open": true,
     "data_stale": false,
     "status": "OTWARTY",
-    "last_trade_pl": "31.12.2026 06:04",
-    "last_trade_ts": 1798693440,
+    "last_trade_pl": "31.12.2026 06:09",
+    "last_trade_ts": 1798693740,
     "day_high": 27884.0,
     "day_low": 27764.5,
     "data_ok": true,
-    "note": "Cena kontraktu futures NQ=F z CNBC: notowanie z 06:04, sprzed 1 min; może różnić się od XTB. Tendencja i strzałka 'teraz' są liczone z NQ=F. Zmiana vs NQ=F na zamknięciu sesji USA: 27 795,50.",
+    "note": "Cena kontraktu futures NQ=F z CNBC: notowanie z 06:09, sprzed 2 min; może różnić się od XTB. Tendencja i strzałka 'teraz' są liczone z NQ=F. Zmiana vs NQ=F na zamknięciu sesji USA: 27 795,50.",
     "live_qqq": null,
     "change_reference": "vs NQ=F na zamknięciu sesji USA",
-    "delay_minutes": 1,
+    "delay_minutes": 2,
     "price_provider": "CNBC",
     "day_range_source": "NQ=F",
     "day_range_provider": "CNBC",
     "change_basis": {
       "symbol": "NQ=F",
-      "price": 27813.5,
+      "price": 27801.75,
       "reference": 27795.5
     },
     "futures_feed": {
-      "problem": "cena NQ=F z Yahoo ma 60 min",
+      "problem": "cena NQ=F z Yahoo ma 66 min",
       "attempts": [
         "Yahoo 5m/2d: błąd ValueError",
         "Yahoo 15m/1d query2: błąd ValueError",
         "CNBC 1m: aktualne",
-        "CNBC notowanie: nieaktualne (30.12 00:00)"
+        "CNBC notowanie: aktualne"
       ],
       "resolved_by": "CNBC @ND.1 1D"
     }
   },
   "trend": {
     "status": "BRAK PRZEWAGI",
-    "basis": "Trend: NQ=F (notowanie z 06:04, sprzed 1 min) · 15m",
-    "detail": "EMA20 < EMA50 · RSI 50",
-    "ema5": 27811.49,
-    "ema20": 27810.76,
-    "ema50": 27842.31,
-    "rsi14": 50.0,
-    "atr14": 32.4,
-    "ema_gap_atr": -0.974,
-    "ema20_slope_1h": -1.49,
-    "close_15m": 27813.5,
+    "basis": "Trend: NQ=F (notowanie z 06:09, sprzed 2 min) · 15m",
+    "detail": "EMA20 < EMA50 · RSI 47",
+    "ema5": 27807.57,
+    "ema20": 27809.64,
+    "ema50": 27841.85,
+    "rsi14": 46.9,
+    "atr14": 32.95,
+    "ema_gap_atr": -0.978,
+    "ema20_slope_1h": -2.6,
+    "close_15m": 27801.75,
     "strength": 50,
     "confirmed": false,
     "edge_strong": false,
@@ -63,9 +63,9 @@
       "status": "KONSOLIDACJA",
       "label": "teraz",
       "basis": "1m · ostatnie 25 min · NQ=F",
-      "bar_ts": 1798693440,
+      "bar_ts": 1798693740,
       "range_high": 27818.5,
-      "range_low": 27791.25,
+      "range_low": 27800.5,
       "source": "NQ=F"
     }
   },
@@ -399,8 +399,8 @@
       "source": "Google News Geopolitics / NAI500",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdEFFRXM0TGt6NDNLaFJCNWhfdk10WFJoVFRkM1B1QXBtQzlXalF6QlhsOEEzS1lZSVZISS1tRExMYjZEZURDaFVWTmpaWk96NnhRUXM1MG94V3I2V05lWlUwWmRXR3BXUzBWdFNMYjc4NHNhcjBJd2VYVXprTHQyZkVxNzdMb1dZS29HQ1p0anVFU2dIb0tkQ0liWmQ2bHRrdmNsSFBLTTd2UGhENUtJ?oc=5",
       "title_original": "Cybersecurity Stocks Climb After Google AI Code Theft Highlights Attack Risks",
-      "published_at": "2026-12-31T00:05+01:00",
-      "time_pl": "00:05",
+      "published_at": "2026-12-31T00:04+01:00",
+      "time_pl": "00:04",
       "title_pl": "Akcje spółek cyberbezpieczeństwa rosną po kradzieży kodu AI w Google",
       "summary_pl": "Wzrost obaw o cyberbezpieczeństwo przekierowuje kapitał do wyselekcjonowanych segmentów technologicznych.",
       "category": "RYNEK",
@@ -536,7 +536,7 @@
   },
   "meta": {
     "ai": "gemini",
-    "ai_note": "gemini-3.5-flash-lite",
+    "ai_note": "bez nowych zapytań do Gemini (oszczędzanie limitu)",
     "news_count": 20,
     "feeds": [
       "FinancialJuice: 100",
@@ -554,8 +554,8 @@
       "Yahoo Finance MSFT: 20",
       "Google News Nasdaq: 100",
       "Google News Fed: 100",
-      "Google News Big Tech: BLAD HTTPError",
-      "Google News Geopolitics: 69",
+      "Google News Big Tech: 100",
+      "Google News Geopolitics: 68",
       "Federal Reserve: 20"
     ],
     "push_sent": [],
@@ -760,31 +760,25 @@
   },
   "health": {
     "status": "warning",
-    "checked_at": "2026-12-31T06:06:01+01:00",
-    "message_pl": "Radar działa z ograniczeniami: Problem z podstawowym kanałem kontraktów: cena NQ=F z Yahoo ma 60 min. Radar automatycznie używa zapasowych danych: CNBC @ND.1 1D. Niedostępne źródła wiadomości: 1 z 18.",
+    "checked_at": "2026-12-31T06:11:29+01:00",
+    "message_pl": "Radar działa z ograniczeniami: Problem z podstawowym kanałem kontraktów: cena NQ=F z Yahoo ma 66 min. Radar automatycznie używa zapasowych danych: CNBC @ND.1 1D.",
     "issues": [
       {
         "code": "futures_feed",
         "severity": "critical",
-        "message": "Problem z podstawowym kanałem kontraktów: cena NQ=F z Yahoo ma 60 min. Radar automatycznie używa zapasowych danych: CNBC @ND.1 1D.",
+        "message": "Problem z podstawowym kanałem kontraktów: cena NQ=F z Yahoo ma 66 min. Radar automatycznie używa zapasowych danych: CNBC @ND.1 1D.",
         "auto_fallback": true,
         "fallback_source": "CNBC @ND.1 1D"
-      },
-      {
-        "code": "feeds_partial",
-        "severity": "warning",
-        "message": "Niedostępne źródła wiadomości: 1 z 18."
       }
     ],
     "auto_fixes": [
-      "poprawiono zapis zmiany dziennej",
       "automatyczne źródło zapasowe: CNBC @ND.1 1D"
     ],
     "price_checks": [
       {
         "source": "^NDX",
         "type": "cena kontraktu względem indeksu",
-        "difference_pct": 0.937,
+        "difference_pct": 0.895,
         "ok": true
       }
     ],
