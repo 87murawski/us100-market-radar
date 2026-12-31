@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-31T11:41:05+00:00",
+  "updated_at": "2026-12-31T11:46:11+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -951,7 +951,6 @@
     "Cybersecurity stocks extend rally as Google, Anthropic incidents spark alarm": "Akcje spółek zajmujących się cyberbezpieczeństwem kontynuują wzrosty, gdy incydenty w Google i Anthropic wywołują alarm",
     "Broadcom Climbs 15% as Nvidia and Chip ETF Slide": "Broadcom rośnie o 15% po spadku ETF-u Nvidii i sektora chipów",
     "Nvidia Open Weight Model Can Rival Frontier Labs, Says Daniel Newman - NVIDIA (NASDAQ:NVDA)": "Model Nvidia z otwartymi wagami może konkurować z Frontier Labs, mówi Daniel Newman – NVIDIA (NASDAQ:NVDA)",
-    "$SPDR S&P 500 ETF (SPY.US)$$NVIDIA (NVDA.US)$$Micron Technology (MU.US)$ Please. Why do you just drop without ever rebounding. Seriously bro.": "$SPDR S&P 500 ETF (SPY.US)$$NVIDIA (NVDA.US)$$Micron Technology (MU.US)$ Proszę. Dlaczego po prostu upadasz, nie odbijając się. Poważnie, bracie.",
     "Copper Jumps After U.S. Imposes New Tariff": "Miedź skacze po nałożeniu przez USA nowej taryfy",
     "China passes financial law to boost investor protections, curb illegal activity": "Chiny uchwalają prawo finansowe, aby zwiększyć ochronę inwestorów i ograniczyć nielegalną działalność",
     "Turkey expects US to start lifting sanctions, restrictions as Russian-made S-400s removed": "Turcja oczekuje, że Stany Zjednoczone zaczną znosić sankcje i ograniczenia w związku z usunięciem rosyjskich S-400",
@@ -960,11 +959,6 @@
     "Oil and copper jump as Trump imposes new tariffs and speculation grows over Iran - Euronext Markets: Real-time Stock Market Data | live": "Skoki ropy i miedzi w związku z wprowadzeniem przez Trumpa nowych ceł i wzrostem spekulacji na temat Iranu - Euronext Markets: Dane giełdowe w czasie rzeczywistym | na żywo"
   },
   "notified_events": [
-    {
-      "id": "9f7a9301d6c2845f",
-      "title": "SocGen games out three scenarios for Chip War 2.0 (SMH:NASDAQ)",
-      "at": "2026-12-28T11:46:08+00:00"
-    },
     {
       "id": "3396b8418cc1bcc8",
       "title": "Market Wrap: Trump escalates, the Wall Street declines",

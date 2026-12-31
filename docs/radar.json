@@ -1,50 +1,50 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-31T12:41:39+01:00",
-  "updated_time_pl": "12:41",
-  "updated_label": "Aktualizacja: 12:41 (czas PL)",
+  "updated_at": "2026-12-31T12:46:11+01:00",
+  "updated_time_pl": "12:46",
+  "updated_label": "Aktualizacja: 12:46 (czas PL)",
   "market": {
     "symbol": "NQ=F",
-    "label": "US100 (NQ=F · CNBC · notowanie z 12:40, sprzed 1 min · nie XTB)",
-    "price": 27686.25,
-    "price_pl": "27 686,2",
-    "prev_close": 27788.23,
-    "change_pct": -0.367,
-    "change_pl": "-0,37% · zmiana QQQ vs zamknięcie QQQ",
+    "label": "US100 (NQ=F · CNBC · notowanie z 12:44, sprzed 2 min · nie XTB)",
+    "price": 27690.75,
+    "price_pl": "27 690,8",
+    "prev_close": 27789.12,
+    "change_pct": -0.354,
+    "change_pl": "-0,35% · zmiana QQQ vs zamknięcie QQQ",
     "market_open": true,
     "data_stale": false,
     "status": "OTWARTY",
-    "last_trade_pl": "31.12.2026 12:40",
-    "last_trade_ts": 1798717200,
+    "last_trade_pl": "31.12.2026 12:44",
+    "last_trade_ts": 1798717440,
     "day_high": 27884.0,
     "day_low": 27660.0,
     "data_ok": true,
-    "note": "Cena kontraktu futures NQ=F z CNBC: notowanie z 12:40, sprzed 1 min; może różnić się od XTB. Tendencja i strzałka 'teraz' są liczone na żywo z QQQ. Podana zmiana procentowa dotyczy QQQ względem jego poprzedniego zamknięcia (669,63), a nie NQ=F.",
+    "note": "Cena kontraktu futures NQ=F z CNBC: notowanie z 12:44, sprzed 2 min; może różnić się od XTB. Tendencja i strzałka 'teraz' są liczone na żywo z QQQ. Podana zmiana procentowa dotyczy QQQ względem jego poprzedniego zamknięcia (669,63), a nie NQ=F.",
     "live_qqq": {
       "symbol": "QQQ",
-      "price": 667.17,
+      "price": 667.26,
       "prev_close": 669.63,
-      "change_pct": -0.367,
-      "time_pl": "12:41",
-      "time_ts": 1798717270,
-      "label": "QQQ na żywo: -0,37% (12:41) · nie XTB",
-      "change_15m_pct": -0.032,
-      "change_15m_label": "15 min: -0,03%"
+      "change_pct": -0.354,
+      "time_pl": "12:45",
+      "time_ts": 1798717538,
+      "label": "QQQ na żywo: -0,35% (12:45) · nie XTB",
+      "change_15m_pct": -0.024,
+      "change_15m_label": "15 min: -0,02%"
     },
     "change_reference": "zmiana QQQ vs zamknięcie QQQ",
-    "delay_minutes": 1,
+    "delay_minutes": 2,
     "price_provider": "CNBC",
     "day_range_source": "NQ=F",
     "day_range_provider": "CNBC",
     "change_from": "QQQ",
     "change_basis": {
       "symbol": "QQQ",
-      "price": 667.17,
+      "price": 667.26,
       "reference": 669.63,
       "reference_date": "2026-12-30"
     },
     "futures_feed": {
-      "problem": "cena NQ=F z Yahoo ma 36 min",
+      "problem": "cena NQ=F z Yahoo ma 41 min",
       "attempts": [
         "Yahoo 5m/2d: błąd ValueError",
         "Yahoo 15m/1d query2: błąd ValueError",
@@ -89,29 +89,29 @@
   },
   "trend": {
     "status": "SPADKOWY",
-    "basis": "Trend na żywo: QQQ 12:41",
-    "detail": "EMA20 < EMA50 · RSI 39 · QQQ -0,37% (przed sesją)",
-    "ema5": 667.32,
-    "ema20": 668.04,
-    "ema50": 669.59,
-    "rsi14": 39.5,
+    "basis": "Trend na żywo: QQQ 12:45",
+    "detail": "EMA20 < EMA50 · RSI 40 · QQQ -0,35% (przed sesją)",
+    "ema5": 667.38,
+    "ema20": 668.06,
+    "ema50": 669.6,
+    "rsi14": 39.7,
     "atr14": 0.78,
-    "ema_gap_atr": -1.982,
-    "ema20_slope_1h": -0.35,
-    "close_15m": 667.17,
+    "ema_gap_atr": -1.979,
+    "ema20_slope_1h": -0.33,
+    "close_15m": 667.26,
     "strength": 0,
     "confirmed": true,
     "edge_strong": true,
     "interval": "15m",
     "source": "QQQ",
-    "source_time_pl": "12:41",
-    "source_change_pct": -0.367,
+    "source_time_pl": "12:45",
+    "source_change_pct": -0.354,
     "move_now": {
       "status": "SPADKOWY",
       "label": "teraz",
       "basis": "1m · ostatnie 25 min · QQQ",
-      "bar_ts": 1798717270,
-      "range_high": 668.02,
+      "bar_ts": 1798717538,
+      "range_high": 667.83,
       "range_low": 667.04,
       "source": "QQQ"
     }
@@ -182,7 +182,7 @@
     },
     {
       "id": "3b9016c2f8ad8c39",
-      "source": "Google News Nasdaq / TradingView",
+      "source": "Google News Fed / TradingView",
       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPRGpfdE1DckJIMDEtYk9sb3hoMF9ZM0NTUDQ1NzVWQ2Q0TG5XSjNUcW5zLS1reWgwZUlobzlVaVg4clpfWVEzS2QwamE2Wm5Yc0pKN1NWRDBGRmN3QXBTcldKektKQTc0ZGNwZTZsdTZkM0ZjY2J6eUNmSW14d01qQkR0eU9WSWk1MG5hMVhPTUNMalYwNm1DSHlHZDVkS2UtOXhFN1BCaDQ3eUViWGhjaWx6UVhhMmlfTW5GNXNHU1pFUDZmMlZ0dGZYOGFiOC1IaXB1Z1NCdjVzeE00SXAzdVBfVQ?oc=5",
       "title_original": "Wall Street futures slide as oil jumps over 5% on report of possible US strikes on Iran",
       "published_at": "2026-12-31T11:43+01:00",
@@ -392,6 +392,29 @@
       "server_verified": true
     },
     {
+      "id": "4808c0a797b5921d",
+      "source": "Google News Big Tech / Vocal",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORWw1UzJ5SURsRGNMTlVIQmFQMjA1RVh5YTVXOURSZElIWmo3YWpHRGozVTNtbm9RazJYUTRfeXhtakNoMHY3aE0ySVFWLWlVT21oUlU3V3UyNDZmVG8wVlRWQThZWmxITWNoX0wwYVJkMXBiWk54ajQ2emhwTDY4S1JYUHU0Yjc1SkxLSGd2eVhQNm5lX3lRR0xvOE1yVmdoS2ZRUmxRYlpsWWpULWV2OVJB?oc=5",
+      "title_original": "Wall Street Rallies to Close Shortened Week as AI Stocks Rebound Despite Nvidia Drag",
+      "published_at": "2026-12-31T08:26+01:00",
+      "time_pl": "08:26",
+      "title_pl": "Wall Street kończy skrócony tydzień wzrostami, a akcje spółek z branży sztucznej inteligencji odrabiają straty pomimo negatywnego wpływu Nvidii",
+      "summary_pl": "Ogólny opis ruchu rynku z chwili publikacji; nie odpowiada obecnemu ruchowi indeksu.",
+      "category": "RYNEK",
+      "impact": 1,
+      "direction": "NEUTRALNY",
+      "ai": "fallback",
+      "pierwsza_publikacja": "2026-12-31T08:16+00:00",
+      "wplyw_spozniona": true,
+      "sentiment_pl": "NEUTRALNA",
+      "market_contradiction": true,
+      "wplyw": 1,
+      "wplyw_pl": "minimalny",
+      "wplyw_powod": "opis rynku (spóźniona, agregator)",
+      "translated_by": "mt",
+      "server_verified": true
+    },
+    {
       "id": "bc834c1728ac77b9",
       "source": "Google News Big Tech / South China Morning Post",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWF9ScFZlUURoS2ZRa18xOGVlY2V4ZjZ5ZWIzRWZIdjZfeHJZaE9QS28tZzNWc1RLRG14VW5YQjl4M1I5YWpmNEVZTUI4YkpqREZkRlVMYTZTNEduOXNtMUlZT2ZFSWRfbmpyempKZTRmcDM3cFJXSVVabTZZa0NUd2RlSXBsUVJtY2RQWUNkbGpRWGRWOHZuenowMkpDTHp0UExtVy1QQmh1bGlGWWpJQlowckhTdmxSQTF0ctIBvAFBVV95cUxQLVNhd2VweEVmcW5pSzE2REFsTUpkQ2xPS1VFTG1QcnpQMU1vU0hKQWJlMUFtaV9XMDU0Vzl2UC1iejAxYkdkdFpLXy1RNmh3U04yZVY5V200V1RMMjZ3bm1QUmZyMENrZnJSRjBUaEgwYU53cF9IMFFWNVN2T0RxU0RISTI1TC10QS16RC1OYmgtaWRqYXJYY2NIbkpSUEc4YmhEOVl0MmV1eURuUXhlOVVOOTRPY3o2MzNfOA?oc=5",
@@ -477,14 +500,14 @@
     }
   ],
   "analysis": {
-    "text_pl": "(12:41) NQ=F: 27 686,2 (-0,37% wg QQQ), CNBC, notowanie z 12:40, sprzed 1 min, nie XTB; ostatnio -31 pkt w 30 min, -27 pkt w 60 min; zakres dnia 27 660,0 (10:15) do 27 884,0 (03:45) według NQ=F. Najbliższe poziomy w skali NQ=F: wsparcie 27 660,0 (lokalny dołek 15m z 10:15 / dołek dnia z 10:15), opór 27 722,4 (EMA20 / lokalny szczyt 15m z 12:00). Tendencja 15m jest spadkowa, przewagę mają sprzedający (RSI 40). Ostatnia ważna wiadomość (10:17): „Nowe ograniczenia eksportu chipów i incydent z Gemini AI”; kolejne wydarzenie: Wnioski o zasiłek dla bezrobotnych o 14:30.",
+    "text_pl": "(12:46) NQ=F: 27 690,8 (-0,35% wg QQQ), CNBC, notowanie z 12:44, sprzed 2 min, nie XTB; ostatnio -27 pkt w 30 min, -12 pkt w 60 min; zakres dnia 27 660,0 (10:15) do 27 884,0 (03:45) według NQ=F. Najbliższe poziomy w skali NQ=F: wsparcie 27 682,0 (lokalny dołek 15m z 11:15), opór 27 723,9 (EMA20 / lokalny szczyt 15m z 12:00). Tendencja 15m jest spadkowa, przewagę mają sprzedający (RSI 40). Ostatnia ważna wiadomość (10:17): „Nowe ograniczenia eksportu chipów i incydent z Gemini AI”; kolejne wydarzenie: Wnioski o zasiłek dla bezrobotnych o 14:30.",
     "source": "fallback",
-    "generated_at_pl": "12:41",
-    "generated_at": "2026-12-31T11:41:44+00:00",
+    "generated_at_pl": "12:46",
+    "generated_at": "2026-12-31T11:46:16+00:00",
     "concrete": true,
     "analysis_version": 8,
     "facts_sig": {
-      "price": 27686.25,
+      "price": 27690.75,
       "trend": "SPADKOWY",
       "move_now": "SPADKOWY",
       "price_symbol": "NQ=F",
@@ -500,27 +523,27 @@
     },
     "refresh_reason": "dane publikowanej aktualizacji",
     "verified_levels": [
-      27686.25,
-      27788.23,
+      27690.75,
+      27789.12,
       27884.0,
       27660.0,
-      27722.4,
-      27786.7,
-      27722.4,
-      27745.2,
-      27660.0,
-      27613.6
+      27723.9,
+      27787.9,
+      27723.9,
+      27745.9,
+      27682.0,
+      27660.0
     ],
     "snapshot": {
-      "updated_at": "2026-12-31T12:41:39+01:00",
-      "quote_pl": "NQ=F: 27 686,2 (-0,37% wg QQQ), CNBC, notowanie z 12:40, sprzed 1 min, nie XTB",
+      "updated_at": "2026-12-31T12:46:11+01:00",
+      "quote_pl": "NQ=F: 27 690,8 (-0,35% wg QQQ), CNBC, notowanie z 12:44, sprzed 2 min, nie XTB",
       "trend_strong": true
     }
   },
   "meta": {
     "ai": "gemini",
     "ai_note": "bez nowych zapytań do Gemini (oszczędzanie limitu)",
-    "news_count": 17,
+    "news_count": 18,
     "feeds": [
       "FinancialJuice: 100",
       "Investing.com Economy: 10",
@@ -820,7 +843,6 @@
       "AMD Stock Has Beaten Nvidia Stock This Year. Can It Crush Its Rival Once Again in 2027?": "2026-12-30T19:22:00+00:00",
       "Should You Forget Anthropic and Buy Nvidia Instead?": "2026-12-30T20:14:02+00:00",
       "Trump imposes 15% tariff on refined copper imports from January 1": "2026-12-31T06:09:00+00:00",
-      "Should You Buy Microsoft Stock Before Jan. 27?": "2026-12-30T11:46:01+00:00",
       "Oil Jumps on Iran Report, Copper Surges on Tariffs: Markets Wrap": "2026-12-31T08:57:11+00:00",
       "Copper Futures, Mining Stocks Surge On New Trump Tariff": "2026-12-31T03:58:00+00:00",
       "Is a Reckoning Coming for the Second-Priciest Stock Market in 2027? History Couldn't Be Any Clearer.": "2026-12-31T09:02:01+00:00",
@@ -838,13 +860,13 @@
   },
   "health": {
     "status": "warning",
-    "checked_at": "2026-12-31T12:41:44+01:00",
-    "message_pl": "Radar działa z ograniczeniami: Problem z podstawowym kanałem kontraktów: cena NQ=F z Yahoo ma 36 min. Radar automatycznie używa zapasowych danych: CNBC @ND.1 1D.",
+    "checked_at": "2026-12-31T12:46:16+01:00",
+    "message_pl": "Radar działa z ograniczeniami: Problem z podstawowym kanałem kontraktów: cena NQ=F z Yahoo ma 41 min. Radar automatycznie używa zapasowych danych: CNBC @ND.1 1D.",
     "issues": [
       {
         "code": "futures_feed",
         "severity": "critical",
-        "message": "Problem z podstawowym kanałem kontraktów: cena NQ=F z Yahoo ma 36 min. Radar automatycznie używa zapasowych danych: CNBC @ND.1 1D.",
+        "message": "Problem z podstawowym kanałem kontraktów: cena NQ=F z Yahoo ma 41 min. Radar automatycznie używa zapasowych danych: CNBC @ND.1 1D.",
         "auto_fallback": true,
         "fallback_source": "CNBC @ND.1 1D"
       }
@@ -856,7 +878,7 @@
       {
         "source": "^NDX",
         "type": "cena kontraktu względem indeksu",
-        "difference_pct": 0.476,
+        "difference_pct": 0.492,
         "ok": true
       }
     ],
@@ -891,7 +913,7 @@
       "cnbc_mismatch": false
     },
     "alerts": {},
-    "prepublish_at": "2026-12-31T12:41:44+01:00"
+    "prepublish_at": "2026-12-31T12:46:16+01:00"
   },
   "suppressed_phone_news": [
     "White House: tariff terms, applicable percentage thresholds to Haiti under section 213a of CBERA effective through Dec. 31, 2028",
@@ -931,7 +953,6 @@
     "AMD Stock Has Beaten Nvidia Stock This Year. Can It Crush Its Rival Once Again in 2027?",
     "Should You Forget Anthropic and Buy Nvidia Instead?",
     "Trump imposes 15% tariff on refined copper imports from January 1",
-    "Should You Buy Microsoft Stock Before Jan. 27?",
     "Oil Jumps on Iran Report, Copper Surges on Tariffs: Markets Wrap",
     "Copper Futures, Mining Stocks Surge On New Trump Tariff",
     "Is a Reckoning Coming for the Second-Priciest Stock Market in 2027? History Couldn't Be Any Clearer.",
