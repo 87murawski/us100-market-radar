@@ -75,7 +75,53 @@ data class RadarData(
     val healthCheckedAt: String = "",
     val indexCloseFallback: Boolean = false,
     val suppressedPhoneNews: List<String> = emptyList(),
+    /** Cena z radar.json, zanim telefon podmienił ją na własne, nowsze notowanie. */
+    val serverPricePl: String = "",
+    val serverPriceLabel: String = "",
 ) {
+    /**
+     * v1.19: gdy telefon pokazuje własne, nowsze notowanie, analiza z serwera opisuje inną cenę.
+     * Wtedy analiza dostaje wyraźną informację, jakiej ceny i godziny dotyczy, żeby nie przeczyła po cichu cenie u góry.
+     */
+    private fun alignAnalysisWithDisplayedPrice(
+        analysis: String,
+        useLive: Boolean,
+        serverPrice: String,
+        serverLabel: String,
+        shownPrice: String,
+        shownLabel: String,
+        updatedAtIso: String,
+    ): String {
+        if (!useLive || analysis.isBlank()) return analysis
+        val a = priceValue(serverPrice) ?: return analysis
+        val b = priceValue(shownPrice) ?: return analysis
+        val serverSymbol = priceSymbol(serverLabel)
+        val shownSymbol = priceSymbol(shownLabel)
+        if (kotlin.math.abs(a - b) < 0.05 && serverSymbol == shownSymbol) return analysis
+        if (analysis.startsWith("Uwaga: analiza")) return analysis
+        val stamp = Regex("^\\((\\d{2}:\\d{2})\\)").find(analysis.trim())?.groupValues?.get(1)
+            ?: MarketSchedule.parseIsoInstant(updatedAtIso)?.let {
+                it.atZone(MarketSchedule.WARSAW).toLocalTime().toString().take(5)
+            }
+        val when_ = if (stamp != null) " z " + stamp else ""
+        val serverName = if (serverSymbol.isNotEmpty()) " (" + serverSymbol + ")" else ""
+        val shownName = if (shownSymbol.isNotEmpty()) " (" + shownSymbol + ")" else ""
+        return "Uwaga: analiza" + when_ + " dotyczy ceny " + serverPrice + serverName +
+            " z serwera. U góry jest cena " + shownPrice + shownName + " pobrana przez telefon. " + analysis.trim()
+    }
+
+    private fun priceValue(s: String): Double? {
+        val t = s.replace(" ", "").replace("\u00a0", "").replace("\u202f", "").replace(",", ".")
+        return t.toDoubleOrNull()
+    }
+
+    private fun priceSymbol(label: String): String = when {
+        label.contains("^NDX") -> "^NDX"
+        label.contains("NQ=F") -> "NQ=F"
+        label.contains("QQQ") -> "QQQ"
+        else -> ""
+    }
+
     fun withPhoneLabel(label: String): RadarData = if (label.isBlank()) this else copy(phoneNewsLabel = label)
 
     /** Łączy dane z radar.json z bezpośrednim notowaniem z telefonu oraz aktualnym zegarem CME. */
@@ -196,7 +242,14 @@ data class RadarData(
             priceFresh + " · " + newsFresh
         }
 
+        val shownAnalysis = alignAnalysisWithDisplayedPrice(
+            analysisPl, useLive, pricePl, priceLabel, effectivePricePl, effectivePriceLabel, updatedAtIso,
+        )
+
         return copy(
+            analysisPl = shownAnalysis,
+            serverPricePl = pricePl,
+            serverPriceLabel = priceLabel,
             updatedLabel = compactFooter,
             updatedTimePl = effectiveTimePl,
             priceLabel = effectivePriceLabel,

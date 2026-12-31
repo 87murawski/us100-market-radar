@@ -58,7 +58,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git fetch origin "${GITHUB_REF_NAME}" || true
           python backend/validate_docs.py "origin/${GITHUB_REF_NAME}" || true
-          git add docs/radar.json docs/history.json docs/seen_ids.json docs/index.html docs/.nojekyll docs/calendar.json docs/notify_state.json
+          git add docs/radar.json docs/history.json docs/seen_ids.json docs/index.html docs/.nojekyll docs/calendar.json docs/notify_state.json docs/news_scoring_rules.json
           if git diff --cached --quiet; then
             echo "Brak zmian."
           else

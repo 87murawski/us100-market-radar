@@ -16,12 +16,73 @@ object SharedNewsScore {
     const val DOWN = "SPADKOWY"
     const val NEUTRAL = "NEUTRALNY"
 
-    private val data: JSONObject by lazy {
+    private val bundled: JSONObject by lazy {
         val stream = SharedNewsScore::class.java.classLoader!!.getResourceAsStream("news_scoring_rules.json")
             ?: error("Brak news_scoring_rules.json")
         stream.bufferedReader(Charsets.UTF_8).use { JSONObject(it.readText()) }
     }
-    private val patterns: JSONObject by lazy { data.getJSONObject("patterns") }
+    @Volatile private var remote: JSONObject? = null
+    private val data: JSONObject get() = remote ?: bundled
+    private val patterns: JSONObject get() = data.getJSONObject("patterns")
+
+    fun bundledRulesVersion(): Int = bundled.optInt("rules_version", 1)
+
+    /**
+     * v1.19: reguły pobrane z serwera zastępują wbudowane, jeśli są poprawne i nie starsze.
+     * Zwraca true, gdy reguły z serwera są używane.
+     */
+    fun installRules(json: String?): Boolean {
+        if (json.isNullOrBlank()) return false
+        return try {
+            val obj = JSONObject(json)
+            val pats = obj.getJSONObject("patterns")
+            if (pats.length() < 10) return false
+            if (obj.optInt("rules_version", 1) < bundledRulesVersion()) return false
+            val keys = pats.keys()
+            while (keys.hasNext()) compile(pats.getString(keys.next()))
+            remote = obj
+            cache.clear()
+            true
+        } catch (_: Exception) {
+            false
+        }
+    }
+
+    fun usingRemoteRules(): Boolean = remote != null
+
+    private fun directionOverride(title: String): String {
+        val rules = data.optJSONArray("direction_overrides") ?: return ""
+        val t = title.replace('’', '\'')
+        for (i in 0 until rules.length()) {
+            val rule = rules.optJSONObject(i) ?: continue
+            val start = rule.optString("start", "")
+            if (start.isNotEmpty() && !compile(start).containsMatchIn(t)) continue
+            if (!allMatch(rule.optJSONArray("require"), t)) continue
+            if (anyMatch(rule.optJSONArray("exclude"), t)) continue
+            val named = rule.optJSONArray("exclude_patterns")
+            var excluded = false
+            if (named != null) for (j in 0 until named.length()) {
+                val k = named.optString(j)
+                if (patterns.has(k) && has(k, t)) excluded = true
+            }
+            if (excluded) continue
+            val d = rule.optString("direction", "")
+            if (d == UP || d == DOWN || d == NEUTRAL) return d
+        }
+        return ""
+    }
+
+    private fun allMatch(arr: org.json.JSONArray?, t: String): Boolean {
+        if (arr == null) return true
+        for (i in 0 until arr.length()) if (!compile(arr.getString(i)).containsMatchIn(t)) return false
+        return true
+    }
+
+    private fun anyMatch(arr: org.json.JSONArray?, t: String): Boolean {
+        if (arr == null) return false
+        for (i in 0 until arr.length()) if (compile(arr.getString(i)).containsMatchIn(t)) return true
+        return false
+    }
     private val cache = ConcurrentHashMap<String, Regex>()
 
     /** Python traktuje polskie litery jako część słowa; zachowujemy to samo w Kotlinie. */
@@ -258,6 +319,7 @@ object SharedNewsScore {
 
     fun direction(title: String): String {
         parseMacro(title)?.let { return it.direction }
+        directionOverride(title).takeIf { it.isNotEmpty() }?.let { return it }
         var t = normalize(title)
         if (t.isEmpty() || has("STRUCTURED", t) || has("hypothetical", t)) return NEUTRAL
         t = remove("purpose", t)

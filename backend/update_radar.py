@@ -4294,6 +4294,17 @@ def main() -> int:
     analysis = radar["analysis"]
     save_json(RADAR_PATH, radar)
     try:
+        # v1.19: telefon pobiera te same reguły oceny wiadomości, których używa serwer.
+        _rules_src = Path(__file__).resolve().parent.parent / "android" / "app" / "src" / "main" / "resources" / "news_scoring_rules.json"
+        _rules_dst = DOCS / "news_scoring_rules.json"
+        if _rules_src.exists():
+            _rules_text = _rules_src.read_text(encoding="utf-8")
+            json.loads(_rules_text)
+            if not _rules_dst.exists() or _rules_dst.read_text(encoding="utf-8") != _rules_text:
+                _rules_dst.write_text(_rules_text, encoding="utf-8")
+    except Exception as e:  # noqa
+        log("Reguły wiadomości: nie udało się zapisać kopii dla telefonu:", repr(e))
+    try:
         update_history(radar, prev, now)
     except Exception as e:  # noqa
         log("Historia: błąd, pomijam:", repr(e))

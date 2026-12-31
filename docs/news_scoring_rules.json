@@ -1,0 +1,220 @@
+{
+ "patterns": {
+  "BEAR": "(\\bfall|\\bfell|\\bdrop|slump|\\bsink|sank|plunge|tumble|\\bslide|slid|sliding|selloff|sell-off|sell off|\\blower\\b|losses|rout\\b|crash|slip|slips|dip|dips|decline|falter|weigh|unsettle|jitters|worries|fears?\\b|tariffs?|curbs?\\b|restrictions?|hotter|hawkish|strikes?\\b|struck|attacks?\\b|escalat|blockade|rattles?|saps?|sour(?:s|ed)?\\b)",
+  "BULL": "(rally|rallies|\\bsurge|\\bjump|\\bgains?\\b|\\brise|\\brose|rising|higher|record high|all-time high|\\bbeats?\\b|cool(s|ing)?\\b|dovish|rate cuts?|cuts rates|rebound|bounce|climb|ceasefire|truce|deal reached|optimism|settle[sd]? higher)",
+  "EQUITY_DOWN": "(futures|stocks|shares|nasdaq|s&p|dow|equit\\w*)\\b[^.;]{0,40}\\b(fall|fell|drop|slip|dip|slide|sink|plunge|tumble|decline|lower|falter|lose|losses)",
+  "EQUITY_UP": "(futures|stocks|shares|nasdaq|s&p|dow|equit\\w*)\\b[^.;]{0,40}\\b(rise|rose|gain|jump|rally|rebound|higher|climb|surge|soar)",
+  "DEESC": "(want(s)? peace|peace talks|peace deal|peace agreement|peace plan|cease-?fire|\\btruce\\b|de-?escalat\\w*|ready to talk|engage in talks|talks with (cuba|iran|china|russia|ukraine)|spoke with (cuba|iran|china|russia)|talking to (cuban|iranian|chinese|russian)|negotiations? (will )?begin|tariff pause|pause[sd]? (on )?(the )?tariffs?|suspend(s|ed)? (the )?tariffs?|tariffs? (paused|suspended|delayed)|trade truce|deal reached)",
+  "DEESC_WEAK": "(urges? peace|calls? on|preserve international peace|no extraordinary)",
+  "PRESSER": "(press conference|news conference|news briefing|press briefing|to speak at|remarks at)",
+  "MAJOR_ACTOR": "(trump|white house|\\bcuba|cuban|havana|rubio|pentagon|china|chinese|iran|russia|ukraine|israel|taiwan|\\bfed\\b|federal reserve|powell|warsh|\\bu\\.?s\\.?\\b|\\bus\\b)",
+  "FOREIGN_CB": "(\\brbi\\b|\\becb\\b|bank of japan|\\bboj\\b|bank of england|people.s bank|pboc|reserve bank|japan.s inflation|yen)",
+  "FOREIGN_ECON": "(\\buk\\b|u\\.k\\.|britain|british|euro ?zone|euro area|\\beu\\b|german|germany|france|french|ital(y|ian)|spain|spanish|japan|japanese|canada|canadian|australia|australian|china|chinese|swiss|switzerland|\\bsnb\\b|\\brbnz\\b|\\brba\\b|\\bboc\\b|\\bboe\\b|\\becb\\b|\\bboj\\b|pboc|new zealand|sweden|norway|korea|india|brazil|mexico|turkey|russia|russian)",
+  "_MACRO_RISE": "(?:rise|rises|rising|rose|climb\\w*|jump\\w*|surg\\w*|soar\\w*|accelerat\\w*|increas\\w*|higher|hotter)",
+  "_BROAD_INDEX_MOVE": "\\b(?:nasdaq(?: 100| futures)?|s&p(?: 500)?(?: futures)?|dow(?: jones)?|wall street|(?:us |u\\.s\\. )?(?:stock futures|stocks|equities|markets)|stock futures|futures)\\b.{0,25}\\b(?:rise|rises|rose|gain\\w*|jump\\w*|rall\\w*|rebound\\w*|higher|climb\\w*|surg\\w*|soar\\w*|fall\\w*|fell|drop\\w*|slip\\w*|dip\\w*|slid\\w*|sink\\w*|sank|plung\\w*|tumbl\\w*|declin\\w*|lower|los\\w*)",
+  "_GROUP": "(?:(?:ai|artificial intelligence|tech|technology|chip|chips|semiconductor|cybersecurity|us|u\\.s\\.|american|growth|mega-?cap|big tech|energy|banking|canada|european|asian)[ -]+(?:stocks|shares|equities|names)|stocks|shares|equities|stock markets?|markets|futures|nasdaq(?:[- ]100)?(?: futures)?|s&p(?: 500)?(?: futures)?|dow(?: jones)?(?: futures)?|wall street|akcje(?: ai| spółek ai| technologiczne| sektora ai)?|giełd\\w*|kontrakty(?: terminowe)?)",
+  "_UP": "(?:rally|rallies|rallied|rallying|rise|rises|rising|rose|gains?|gain(?:ed|ing)?|jump(?:s|ed)?|surge[sd]?|soar(?:s|ed)?|climb(?:s|ed)?|higher|rebound(?:s|ed)?|recover(?:s|ed)?|advanc(?:e|es|ed)|up|green|rosn\\w*|wzros\\w*|wyżej|drożej\\w*|zyskuj\\w*|odbi\\w*|rajd\\w*|podnosz\\w*)",
+  "_DOWN": "(?:fall(?:s|ing|en)?|fell|drop(?:s|ped)?|slid(?:e|es)?|slip(?:s|ped)?|declin\\w*|sink(?:s)?|sank|slump\\w*|tumbl\\w*|lower|los(?:e|es)|plung\\w*|retreat\\w*|sell-?off|down|mixed|little changed|flat|spad\\w*|obniż\\w*|taniej\\w*|traci\\w*|tracą)",
+  "_POL_ACTOR": "\\b(trump|putin|kremlin|white house|biden|vance|rubio|xi jinping|zelensky\\w*|netanyahu|congress|senate|democrats?|republicans?|cuba\\w*|iran\\w*|russia\\w*|ukraine\\w*|israel\\w*|foreign minist\\w*|president|government|geopolitic\\w*|diplomats?)\\b|\\b(trum\\w* udostępnia|kreml\\w*|puty\\w*|rosj\\w*|kub\\w*)\\b",
+  "_POL_CLEAR_MARKET": "\\b(?:stocks|shares|futures|nasdaq(?:[- ]100)?|s&p(?: 500)?|dow(?: jones)?|wall street|equities|markets|stock market|akcje|kontrakty|indeks\\w*)\\b(?:\\s+[\\w$.,%'-]+){0,4}?\\s+(?:fall\\w*|fell|drop\\w*|slid\\w*|slip\\w*|plunge\\w*|tumbl\\w*|declin\\w*|sink\\w*|sank|rise[sn]?|rose|rising|jump\\w*|gain\\w*|rall(?:y|ies|ied)|surge\\w*|soar\\w*|rebound\\w*|higher|lower|climb\\w*|sell-?off|under pressure|crash\\w*)\\b",
+  "_POL_COMMENT": "\\b(?:charts?|graphs?|photos?|pictures?|videos?|memes?|misleading|(?:posts?|posted|tweets?|tweeted|reposts?|shares|shared)\\b.{0,45}\\b(?:chart|post|photo|video|image|message)|elections?|electoral|polls?|campaign|critic\\w*|accus\\w*|blam\\w*|claims?|suggests?|brushes off|downplay\\w*|dismiss\\w*|mocks?|jokes?|dialogue|talks?|spoke|spoken|speak\\w*|discuss\\w*|conversation|wants? peace|would like|hopes?|willing|ready to|comprehensive settlement|way forward|raises? stakes|urges?|calls? on|condemns?|denounc\\w*|udostępni\\w*|wykres\\w*|rozmawi\\w*|dialog\\w*|wybor\\w*)\\b",
+  "_POL_CONCRETE": "(?:\\b(?:launch\\w*|conduct\\w*|carri\\w* out|begins?|started?|starts?|order\\w*|struck|hits?|bombed|invad\\w*| invaded|declared|declares?)\\b.{0,35}\\b(?:strikes?|attacks?|airstrikes?|war|invasion|military)\\b|\\b(?:invades?|invaded|invasion)\\b|\\bsever\\w* (?:diplomatic )?ties\\b|\\bcuts? diplomatic ties\\b|\\b(?:sign\\w*|agreed?|reached|finaliz\\w*)\\b.{0,35}\\b(?:cease-?fire|truce|peace|deal|agreement|treaty)\\b|\\b(?:cease-?fire|truce|peace deal|trade deal)\\b.{0,20}\\b(?:signed|agreed|reached|takes effect)\\b|\\b(?:impos\\w*|announc\\w*|introduc\\w*|lift\\w*|remov\\w*|paus\\w*|suspend\\w*|delay\\w*)\\b.{0,35}\\b(?:tariffs?|sanctions?|export (?:curbs?|controls?|restrictions?)|blockade)\\b|\\b(?:closes?|closed|blocks?|blocked|reopens?)\\b.{0,25}\\b(?:strait|hormuz)\\b)",
+  "_POL_NEGATED": "\\b(?:not|no|never|without|rejects?|rejected|denies|denied|refuses?|refused)\\b.{0,35}\\b(?:cease-?fire|truce|peace|deal|agreement)\\b|\\b(?:cease-?fire|peace talks?|truce)\\b.{0,25}\\b(?:collaps\\w*|fail\\w*|stall\\w*)\\b",
+  "MINOR_MACRO_DATA": "(\\bcushing\\w*|\\b(gasoline|diesel|distillates?|distillate fuel|heating oil|natural gas|nat ?gas|lng|refined products?|refinery)\\b.{0,45}\\b(inventor\\w*|stocks?|storage|utili[sz]ation)\\b|zapas\\w* (benzyny|destylat\\w*|gazu|oleju opałowego)|\\bsofr\\b|secured overnight financing|effective (fed(eral)? funds|federal funds)|\\beffr\\b|efektywn\\w* stop\\w*|\\bfed\\b.{0,50}\\b(bills?|t-bills?)\\b|\\b(fed|ny fed|new york fed|federal reserve)\\b.{0,45}\\b(reverse repo|repo operations?|bill purchases?)\\b|\\bbill (purchases?|operations?|offer\\w*)\\b)",
+  "DATA_PRINT": "\\bactual\\b.{0,40}\\b(forecast|previous|prior)\\b|\\bactual\\b\\s*[-+]?\\d",
+  "FED_ROUTINE": "(\\bsofr\\b|secured overnight financing|effective (fed(eral)? funds)|\\beffr\\b|\\bfed\\b.{0,50}\\b(bills?|t-bills?)\\b)",
+  "US_MARK": "(^|\\b)(us|u\\.s\\.|united states|american)\\b|\\bfed\\b|federal reserve|fomc|powell|warsh",
+  "HEADLINE_CRUDE": "(\\beia\\b.{0,30}\\bcrude\\b|\\bcrude oil inventories\\b|\\bus crude (oil )?(inventories|stocks?)\\b|\\beia oil inventories\\b)",
+  "MACRO": "(\\bcpi\\b|consumer price|\\bpce\\b|payrolls?|jobs report|nonfarm|unemployment rate|jobless claims|\\bgdp\\b|\\bpmi\\b|retail sales|ism\\b|consumer confidence|inflation (data|report|gauge|reading)|core inflation)",
+  "MAJOR_US_PRINT": "(\\bcpi\\b|consumer price|\\bpce\\b|payrolls?|nonfarm|non-farm|\\bnfp\\b|unemployment rate|jobless claims|initial claims|\\bgdp\\b|retail sales|\\bism\\b|\\bpmi\\b|chicago pmi|crude oil inventories|eia crude|oil inventories|gasoline inventories|pending home sales|existing home sales|new home sales|case-shiller|empire state|philly fed|consumer confidence|consumer sentiment|jolts|durable goods|ppi\\b|producer price|fomc|fed (rate )?decision|rate decision)",
+  "_ACTUAL_RE": "\\bactual\\s*[:=]?\\s*([-+]?\\d+(?:[.,]\\d+)?\\s*(?:%|k|m|b)?)",
+  "_FORECAST_RE": "\\b(?:forecast|est\\.?|consensus)\\s*[:=]?\\s*([-+]?\\d+(?:[.,]\\d+)?\\s*(?:%|k|m|b)?)",
+  "_PREVIOUS_RE": "\\b(?:previous|prior)\\s*[:=]?\\s*([-+]?\\d+(?:[.,]\\d+)?\\s*(?:%|k|m|b)?)",
+  "_MAJOR_WIRE": "^(reuters|bloomberg(?:\\.com)?|ap|ap news|associated press|financialjuice|dow jones(?: newswires)?|federal reserve)$",
+  "_LOW_QUALITY_SOURCE": "google news|biggo|trefis|opening bell daily|newsbreak|quantisnow|moomoo|富途|富途牛牛|brief[s]? finance|fxempire|kalkine|marketscreener|msn\\b|cryptobriefing|crypto briefing|newscord|howl\\.link|thestreet|benzinga|seeking alpha|24/7 wall st",
+  "FALLING_111": "(under pressure|\\bfall|\\bfell|\\bdrop|\\bslip|\\bdip|\\bslide|\\bsink|plunge|tumble|decline|lower|losses|sell-?off|selloff|slump|falter|weigh)",
+  "RISING_111": "(\\brise|\\brose|\\bgain|\\bjump|rally|rebound|higher|surge|soar|climb)",
+  "MEGA": "(nvidia|nvda|apple|aapl|microsoft|msft|alphabet|google|amazon|amzn|meta\\b|tesla|tsla)",
+  "AI_NAMES": "(openai|anthropic|claude|grok|\\bai\\b|artificial intelligence|chatgpt|gemini|deepseek|spacex|semiconductor|chips?\\b)",
+  "PREVIEW": "ahead of|await|before (the )?(fed|fomc|cpi|jobs|payroll)|look(s|ing)? (ahead|to)|eyes on|on tap|preview|\\bloom|set to be released|due (today|wednesday|thursday|this week)|what to (expect|watch)|brace|in focus|focus on|will be released|to be released|expected to|could (give|show|reveal|hurt)|may reveal|among key data|key data due|in run-up|run-up to",
+  "MARKET_COLOUR": "stock market today|markets wrap|wall street|stocks? (drift|churn|inch|tick|edge|open|rise|fall|slip)|futures (rise|fall|edge|steady|subdued|muted|inch|tick|little changed)|s&p 500 and nasdaq|dow jones futures|nasdaq (eyes|futures)|snapshot|follow live|stocks drift|equit(y|ies) futures",
+  "OPINION": "\\bsays\\b|\\bsaid\\b|warns|according to|analyst|strategist|goldman|jpmorgan|yardeni|krugman|musk|ceo|economist",
+  "OIL_DETAIL": "cushing|distillate|gasoline|natural gas storage|\\bapi\\b.{0,20}(stock|inventor)|heating oil",
+  "OIL_HEADLINE": "crude (oil )?inventor|eia crude|crude stocks|crude oil stocks",
+  "OIL_SETTLE": "crude futures settle|brent crude|wti crude",
+  "CHICAGO_ISM": "chicago pmi|\\bism\\b|pmi\\b|consumer confidence|consumer sentiment|michigan|jolts|dallas fed|philly fed|empire state|richmond fed|kansas city fed",
+  "CPI_PCE": "\\bcpi\\b|\\bpce\\b|consumer price|inflation (rate|data|report)",
+  "PPI": "\\bppi\\b|producer price",
+  "NFP": "nonfarm|non-farm|\\bnfp\\b|payrolls",
+  "FED_MINUTES": "(fomc|fed|federal reserve)(?:\\s+(?:january|february|march|april|may|june|july|august|september|october|november|december|meeting|policy|latest|its|releases?|released|publishes|published)){0,3}\\s+minutes|minutes (of|from) the (fomc|fed)",
+  "FED_DECISION": "(fed|fomc|federal reserve|powell)\\b.{0,60}(cuts?|raises?|hikes?|holds?|leaves?)\\b.{0,30}rates?|rate (cut|hike|decision)|fomc (statement|decision)|emergency (rate )?cut|basis points",
+  "FED_PRESSER": "(powell|fed chair|warsh)\\b.{0,40}(press conference|speaks|remarks)",
+  "FED_SPEECH": "(fed|fomc|powell|warsh|jefferson|williams|waller|bowman|barr|kashkari|goolsbee|daly|logan|musalem|collins|hammack|bostic|schmid)\\b.{0,50}\\b(says|said|speech|speaks|remarks|warns|signals|sees|expects|testimony|tells)\\b",
+  "TARIFF_SHOCK": "tariff (pause|truce|delay|relief)|pause[sd]? .{0,20}tariffs|suspends? .{0,20}tariffs|(impose|imposes|imposed|announces|slaps|hits) .{0,30}tariffs|new tariffs|tariff shock|retaliat\\w* .{0,20}tariffs|trade war (escalat|intensif)|raises? tariffs",
+  "TARIFF_ANY": "tariffs?",
+  "EXPORT_CURBS": "export (curbs|controls|restrictions|bans?)|chip (curbs|export)|restrict\\w* .{0,30}(chip|nvidia)|chip ban|ban .{0,20}(chip|nvidia)|chip bill|curb .{0,20}chip",
+  "WAR_MAJOR": "invasion|invades|declares war|outbreak of war|nuclear (strike|attack)|(launches|conducted|carries out|carried out) .{0,30}(strikes?|attack|military)|military strikes?|\\bstrikes? on\\b|\\bhits cuba|\\bhits iran|airstrikes?|missile (attack|strike)|attacks? .{0,20}(iran|israel|cuba|taiwan)",
+  "WAR_WORDS": "\\bstrikes?\\b|\\bwar\\b|military|attack|missile|drone|troops",
+  "GEO_PLACE": "cuba|iran|israel|russia|ukraine|china|taiwan|venezuela|north korea|gaza|houthi|middle east|putin",
+  "PEACE": "ceasefire|cease-fire|peace (deal|agreement)|truce|peace deal",
+  "PEACE_WEAK": "not a .{0,20}ceasefire|reject|denies|deny|no ceasefire|ruled out|talks|negotiat|hopes?|wants?|would|could",
+  "ELECTION_SHOCK": "election",
+  "EARNINGS": "earnings|results|quarterly|q[1-4] (revenue|profit)|beats estimates|misses estimates|guidance",
+  "YIELD_SPIKE": "(yields?|treasury)\\b.{0,40}(spike|soar|surge|jump|shoot|highest since|hit .{0,10}high)|(spike|soar|surge|jump) .{0,20}yields",
+  "SUDDEN_AI": "cut(s|ting)? .{0,30}off|cuts? access|covert|secret|breach|hack|ban(s|ned)?|probe|lawsuit|antitrust|halts?|suspend",
+  "OFFICIAL_COMMENT": "^(trump|president|white house|rubio|bessent|lutnick|musk|[A-Z][a-z]+'s [A-Z])|\\b(trump|rubio|bessent|lutnick|powell)\\s*:",
+  "STRUCTURED": "\\bstructured\\s+(?:notes?|products?)\\b|\\bnotes?\\s+(?:offer\\w*|paying|pay|linked)\\b.{0,80}\\b(?:return|yield|coupon|%)|\\b(?:autos?callable|autocallable)\\b|\\b(?:buy|sell)\\s+(?:the\\s+)?(?:new\\s+)?(?:certificate|certificates)\\b",
+  "HAWKISH_OLD": "\\b(?:fed|fomc|federal reserve)\\b.{0,100}(?:(?:lean\\w*|bias\\w*|inclin\\w*|open)\\s+(?:to|toward|towards)\\s+(?:more|further|additional)?\\s*(?:rate\\s+)?hikes?|(?:see|sees|expect\\w*|signal\\w*|support\\w*|favor\\w*|favour\\w*|back\\w*|consider\\w*)\\s+(?:more|further|additional|another|a|an)?\\s*(?:\\d+[- ]basis[- ]point\\s+)?(?:rate\\s+)?hikes?|hawkish)|\\bhawkish\\s+(?:fed|fomc)\\b|\\b(?:fed|fomc)\\b.{0,80}heightened inflation concern",
+  "FALLING_YIELDS": "^(?:(?:us|u\\.s\\.)\\s+)?(?:(?:\\d+-year)\\s+)?(?:treasury|bond|treasuries)\\s+(?:bond\\s+)?yields?\\s+(?:(?:inch|edge|tick|move|drift)\\s+)?(?:lower|fall\\w*|fell|drop\\w*|declin\\w*|eas\\w*|slip\\w*|dip\\w*|retreat\\w*)\\b",
+  "purpose": "(?:\\b(?:in order )?to|\\bso as to|\\baimed at|\\bin an effort to)\\s+(?:keep|bring|get|put|hold|curb|tame|control|contain|fight|combat|reduce|lower|cool)\\s+(?:\\w+\\s+){0,2}inflation(?:\\s+(?:under control|in check|to .{0,15}))?|(?:aby|żeby|w celu|by)\\s+(?:utrzymać|utrzymania|utrzymać|przywrócić|zbić|obniżyć|ograniczyć|opanować|zahamować|zwalczyć|kontrolować|okiełznać|powstrzymać|zwalczania|ograniczenia|obniżenia)[^,;.]{0,60}",
+  "us_context": "\\b(fed|fedu|fed-u|fedem|fomc|federal reserve|rezerwy federalnej|rezerwa federalna|us|usa|u\\.s\\.|united states|amerykańsk\\w*|powell\\w*|warsh\\w*)\\b",
+  "fed": "\\b(fed\\w*|fomc|federal reserve|rezerw\\w* federaln\\w*|powell\\w*|warsh\\w*)\\b",
+  "fed_minutes": "(?:\\b(?:fed|fomc|federal reserve|rezerwy federalnej)\\b.{0,90}\\b(?:minutes|mins|protok\\w*)\\b|\\b(?:minutes|protok\\w*)\\b.{0,70}\\b(?:fed|fomc|federal reserve|rezerwy federalnej)\\b)",
+  "hike_negated": "(?:\\b(?:no|not|never|unlikely|less likely|fewer|without|avoids?|avoided|rules? out|ruled out|rejects?|rejected|pauses?|paused|ends?|ended|stops?|stopped|delays?|delayed|won't|doesn't|don't|isn't)\\b[\\w\\s'-]{0,25}\\b(?:rate[- ]?hikes?|hikes?|hiking|raise rates|tighten\\w*)\\b|(?:\\b(?:rate[- ]?)?hikes?\\b|\\bhike bets\\b).{0,30}\\b(?:fall\\w*|fell|drop\\w*|declin\\w*|eas\\w*|reced\\w*|fad\\w*|wan\\w*|diminish\\w*|lower|unlikely|off the table)\\b|\\b(?:mniej jastrzębi\\w*|less hawkish|not hawkish|isn't hawkish)\\b|(?:\\bnie\\b|\\bbez\\b|rezygnuj\\w*|wstrzym\\w*|wyklucz\\w*|wyklucz\\w*|odkłada\\w*).{0,20}(?:podwyż\\w*\\s+stóp|podwyżs\\w*\\s+st\\w*))",
+  "cuts_negated": "(?:\\b(?:no|not|never|unlikely|fewer|without|rules? out|ruled out|delays?|delayed|delaying|ditch\\w*|scraps?|abandons?|won't|doesn't|don't|pushes? back|pushing back|rejects?|limits?|ends?)\\b[\\w\\s'-]{0,25}\\b(?:rate[- ]cuts?|cuts? (?:to )?(?:interest )?rates|cutting (?:interest )?rates|cut rates|easing|dovish)\\b|\\b(?:rate[- ]cuts?|cut bets|cut expectations)\\b.{0,30}\\b(?:fall\\w*|fell|drop\\w*|fad\\w*|reced\\w*|delay\\w*|unlikely|diminish\\w*|wan\\w*|off the table)\\b|\\b(?:less dovish|not dovish|mniej gołęb\\w*)\\b|(?:\\bnie\\b|\\bbez\\b|odkłada\\w*|odło\\w*|wyklucz\\w*|rezygnuj\\w*).{0,20}(?:obniż\\w*|obniżki\\w*|cię\\w*)\\s+stóp)",
+  "hawkish": "\\bhawk\\w*\\b|\\bjastrz\\w*|\\b(?:rate|rates)[- ](?:hikes?|increases?)\\b|\\b(?:hikes?|hiked|hiking)\\s+(?:(?:its|us|u\\.s\\.|the|benchmark|key|interest)\\s+)*rates?\\b|\\b(?:interest[- ]rate|borrowing[- ]cost)\\s+(?:hikes?|increases?)\\b|\\b(?:hikes?|increases?)\\s+(?:in|of)\\s+(?:interest\\s+)?rates\\b|\\b(?:fed|fomc|federal reserve|powell|warsh)\\b.{0,65}\\b(?:raises?|raised|raising|hikes?|hiked|hiking|increases?|increased|tightens?|tightening)\\b|\\b(?:monetary|policy)\\s+tightening\\b|\\bhigher[- ]for[- ]longer\\b|\\b(?:raise|raises|raised|raising)\\s+(?:interest\\s+)?rates\\b|podwyż\\w*\\s+(?:\\w+\\s+){0,2}stóp|podwyżs\\w*\\s+(?:\\w+\\s+){0,2}stop\\w*|podnos\\w*\\s+(?:\\w+\\s+){0,2}stop\\w*|podnies\\w*\\s+(?:\\w+\\s+){0,2}stop\\w*|zwiększ\\w*\\s+stóp|wzrost\\w*\\s+stóp|podwyż\\w*\\s+oprocentowania|zaostrz\\w*\\s+polityki pieniężnej|stopy\\s+(?:\\w+\\s+){0,3}(?:wyżej|w górę)",
+  "dovish": "\\bdov\\w*\\b|\\bgołęb\\w*|\\brate[- ]cuts?\\b|\\bcuts?\\s+(?:(?:its|us|u\\.s\\.|the|benchmark|key|interest)\\s+)*rates\\b|\\b(?:cuts?|cutting|lowers?|lowered|lowering|reduces?|reduced|slashes?|slashed)\\s+(?:interest\\s+)?rates\\b|\\b(?:fed|fomc|federal reserve|powell|warsh)\\b.{0,45}\\b(?:eases|easing|eased|loosens?|monetary easing)\\b|obniż\\w*\\s+(?:\\w+\\s+){0,2}stóp|obniż\\w*\\s+(?:\\w+\\s+){0,2}stop\\w*|cię\\w*\\s+stóp|luzow\\w*\\s+(?:\\w+\\s+){0,2}pieniężn\\w*",
+  "inflation_hot": "\\b(?:inflation|cpi|pce|consumer prices|producer prices)\\s+(?:(?:concerns?|fears?|worries|risks?|pressures?)\\b)|\\b(?:concerns?|fears?|worries|worried|concerned|fears?)\\b.{0,25}\\b(?:inflation|cpi|pce)\\b|\\b(?:inflation|cpi|pce|consumer prices|producer prices)\\s+(?:(?:data|rate|reading|report|measure|gauge)\\s+)?(?:(?:is|are|remains?|stays?|still|has|have|had|sharply|further|again|unexpectedly)\\s+)*(?:rise\\w*|rose|rising|climb\\w*|jump\\w*|surg\\w*|soar\\w*|accelerat\\w*|increas\\w*|higher|hot\\w*|persist\\w*|sticky|stubborn|elevated|rebound\\w*|above)\\b|\\b(?:hot\\w*|rising|higher|accelerating|soaring|persistent|sticky|stubborn|elevated|heightened|growing)\\s+(?:than expected\\s+)?(?:us\\s+)?(?:inflation|cpi|pce)\\b|\\binflation\\s+(?:fight|progress)\\s+(?:has\\s+|had\\s+)?stall\\w*|\\binflation\\s+(?:has\\s+|had\\s+)?stall\\w*|obaw\\w*.{0,20}inflac\\w*|inflac\\w*.{0,35}(?:rośn\\w*|wzros\\w*|przyspiesz\\w*|utrzymuj\\w*|wysok\\w*|wyższ\\w*|uporczyw\\w*)|(?:rosnąc\\w*|wyższ\\w*|wysok\\w*|uporczyw\\w*|utrzymując\\w*)\\s+(?:\\w+\\s+){0,2}inflac\\w*",
+  "inflation_cool": "\\b(?:inflation|cpi|pce|consumer prices)\\s+(?:(?:data|rate|reading|report)\\s+)?(?:(?:is|has|had|further|sharply|unexpectedly|continues to)\\s+)*(?:cool\\w*|eas\\w*|eased|fell|fall\\w*|drop\\w*|slow\\w*|declin\\w*|below|lower|retreat\\w*|moder\\w*)\\b|\\b(?:cooling|cooler|easing|falling|lower|softer|declining)\\s+(?:than expected\\s+)?(?:us\\s+)?(?:inflation|cpi|pce)\\b|inflac\\w*.{0,25}(?:spad\\w*|zwalnia\\w*|wyhamow\\w*|obniż\\w*|niższ\\w*)|(?:spad\\w*|niższ\\w*|malejąc\\w*)\\s+inflac\\w*",
+  "yields_up": "\\byields?\\b(?:\\s+(?:on|for)\\s+.{0,25}?)?\\s*(?:(?:continue to|keep|further|sharply|again|edge|edged|inch|inched|tick|ticks|move|drift|also|are|have|still|hit|hits)\\s+)*(?:rise\\w*|rose|rising|climb\\w*|jump\\w*|surg\\w*|soar\\w*|increas\\w*|higher|spik\\w*|shoot\\w*|highest|record|multi-year high)\\b|\\b(?:rising|higher|soaring|surging|jumping|spiking)\\s+(?:us\\s+|u\\.s\\.\\s+)?(?:treasury\\s+|bond\\s+)?(?:bond\\s+)?yields?\\b|rentowno\\w*.{0,55}(?:rosną|rośnie|wzros\\w*|skocz\\w*|skacz\\w*|w górę|wyżej)|(?:wzrost\\w*|rosnąc\\w*|wyższ\\w*)\\s+rentowno\\w*",
+  "yields_reverse": "\\byields?\\b.{0,45}\\b(?:then|before)\\s+(?:fall\\w*|fell|drop\\w*|eas\\w*|reced\\w*|retreat\\w*)\\b",
+  "foreign_yield": "\\b(japan\\w*|german\\w*|bund\\w*|uk|british|gilt\\w*|euro\\w*|china|chinese|india\\w*)\\b",
+  "pl_down": "(?:\\bakcje\\b|\\bkontrakty\\b|\\bnasdaq\\b|\\bwall street\\b|\\bwol strit\\b|\\bs&p(?: 500)?\\b|\\bdow\\b|\\bgiełd\\w*|\\bindeks\\w*|\\bnotowania\\b|\\bfutures\\b|\\brynki\\b).{0,35}?\\b(?:spad\\w*|trac\\w*|taniej\\w*|nurkuj\\w*|runę\\w*|zakończy\\w* (?:\\w+ )?niž\\w*|kończy\\w* (?:\\w+ )?niž\\w*|pod presją|niżej)",
+  "pl_up": "(?:\\bakcje\\b|\\bkontrakty\\b|\\bnasdaq\\b|\\bwall street\\b|\\bs&p(?: 500)?\\b|\\bdow\\b|\\bgiełd\\w*|\\bindeks\\w*|\\bnotowania\\b|\\bfutures\\b|\\brynki\\b).{0,35}?\\b(?:rosną|rośnie|wzros\\w*|zyskuj\\w*|zyska\\w*|drożej\\w*|odbi\\w*|odbij\\w*|rekord\\w*|wyżej)",
+  "pl_bear": "\\b(?:spad\\w*|straty|strat\\w*|wyprzedaż\\w*|obaw\\w*|lęk\\w*|atak\\w*|wojn\\w*|kryzys\\w*|recesj\\w*|sankcj\\w*)",
+  "pl_bull": "\\b(?:rajd\\w*|optymizm\\w*|zawieszeni\\w* broni|porozumieni\\w* pokojow\\w*|rekordow\\w* wzrost\\w*)",
+  "negation_before": "(?:\\b(?:not|no|never|without|fails? to|failed to|neither|nor)|n't|\\bnie|\\bbez)\\s+(?:\\w+\\s+){0,1}$",
+  "pressure": "(stocks|shares|futures|equities|markets)\\b.{0,30}under pressure",
+  "negative_rally": "\\b(?:santa(?: claus)? rally|rally|rebound)\\s+(?:vanishes|vanished|fades|faded|stalls|ends|ended|under threat|at risk)\\b",
+  "tariff_relief": "\\b(?:pause\\w*|suspend\\w*|lift\\w*|remov\\w*|delay\\w*|reduc\\w*|cut\\w*)\\b.{0,25}\\btariffs?\\b|\\btariffs?\\s+(?:pause\\w*|suspend\\w*|lift\\w*|relief|truce)\\b|zawiesz\\w*.{0,20}cł\\w*|znosi\\w*.{0,20}cł\\w*",
+  "tariff_negative": "\\b(?:imposes?|imposed|slaps?|slapped|announces?|announced|raises?|raised|new|higher)\\b.{0,30}\\b(?:tariffs?|export (?:curbs|controls|restrictions))\\b|\\bnowe cła\\b|\\bnakłada\\w*.{0,20}cła",
+  "earnings_good": "\\b(?:beats?|beating|tops?|topped|exceeds?|exceeded)\\s+(?:\\w+\\s+){0,2}(?:estimates|expectations|forecasts)\\b|\\braises? (?:its )?(?:full-year )?(?:guidance|forecast)\\b",
+  "earnings_bad": "\\b(?:misses|missed|miss)\\s+(?:\\w+\\s+){0,2}(?:estimates|expectations|forecasts)\\b|\\b(?:cuts?|lowers?|slashes)\\s+(?:its )?(?:full-year )?(?:guidance|forecast)\\b",
+  "uncertain": "\\b(?:mixed|uncertain\\w*|divided|split)\\b|\\bniejednoznacz\\w*|\\bmieszan\\w*",
+  "_NUM_UNIT_RE": "([-+]?\\d+(?:[.,]\\d+)?)\\s*(%|k|m|b)?",
+  "hypothetical": "^(?:if|should you|what if|why|how)\\b|\\?\\s*$|\\b(?:stocks? to buy|should you buy)\\b|^(?:jeśli|czy)\\b"
+ },
+ "macro_names": [
+  [
+   "chicago pmi",
+   "Chicago PMI"
+  ],
+  [
+   "crude oil inventories|eia crude",
+   "Zapasy ropy w USA (EIA)"
+  ],
+  [
+   "gasoline inventories",
+   "Zapasy benzyny w USA (EIA)"
+  ],
+  [
+   "initial jobless claims|jobless claims|unemployment claims",
+   "Wnioski o zasiłek dla bezrobotnych (USA)"
+  ],
+  [
+   "nonfarm payrolls|non-farm payrolls|\\bnfp\\b",
+   "Raport z rynku pracy USA (NFP)"
+  ],
+  [
+   "unemployment rate",
+   "Stopa bezrobocia w USA"
+  ],
+  [
+   "core cpi",
+   "Inflacja bazowa CPI w USA"
+  ],
+  [
+   "\\bcpi\\b|consumer price",
+   "Inflacja CPI w USA"
+  ],
+  [
+   "core pce",
+   "Inflacja bazowa PCE w USA"
+  ],
+  [
+   "\\bpce\\b",
+   "Inflacja PCE w USA"
+  ],
+  [
+   "core ppi",
+   "Inflacja bazowa PPI w USA"
+  ],
+  [
+   "\\bppi\\b|producer price",
+   "Inflacja PPI w USA"
+  ],
+  [
+   "ism manufacturing",
+   "ISM przemysł USA"
+  ],
+  [
+   "ism services|ism non-manufacturing",
+   "ISM usługi USA"
+  ],
+  [
+   "retail sales",
+   "Sprzedaż detaliczna w USA"
+  ],
+  [
+   "\\bgdp\\b",
+   "PKB USA"
+  ],
+  [
+   "pending home sales",
+   "Sprzedaż domów w toku (USA)"
+  ],
+  [
+   "existing home sales",
+   "Sprzedaż domów na rynku wtórnym (USA)"
+  ],
+  [
+   "new home sales",
+   "Sprzedaż nowych domów (USA)"
+  ],
+  [
+   "consumer confidence",
+   "Zaufanie konsumentów w USA"
+  ],
+  [
+   "consumer sentiment|michigan",
+   "Nastroje konsumentów w USA (UoM)"
+  ],
+  [
+   "jolts",
+   "Wolne miejsca pracy JOLTS (USA)"
+  ],
+  [
+   "durable goods",
+   "Zamówienia na dobra trwałe (USA)"
+  ],
+  [
+   "philly fed",
+   "Indeks Philly Fed (USA)"
+  ],
+  [
+   "empire state",
+   "Indeks NY Empire State (USA)"
+  ],
+  [
+   "\\bpmi\\b",
+   "PMI USA"
+  ]
+ ],
+ "rules_version": 2,
+ "direction_overrides": [
+  {
+   "name": "fed_minutes_uncertainty",
+   "direction": "NEUTRALNY",
+   "start": "^\\s*(?:financialjuice\\s*:\\s*|breaking\\s*:\\s*)*(?:(?:fed(?:eral reserve)?|fomc)(?:\\s+\\w+){0,2}\\s+minutes\\b|minutes (?:of|from) (?:the )?(?:fed|fomc|federal reserve)\\b|protok\\w*\\s+(?:z\\s+\\w+\\s+)?fed\\b)",
+   "require": [
+    "\\b(?:uncertain\\w*|unsure|unclear)\\b|\\bniepewno\\w*"
+   ],
+   "exclude": [
+    "\\b(?:hawkish|dovish|hikes?|hiking|cuts?|tighten\\w*|eas(?:e|es|ing))\\b|jastrzęb\\w*|gołęb\\w*|podwyż\\w*|obniż\\w*\\s+stóp"
+   ],
+   "exclude_patterns": [
+    "BROAD"
+   ]
+  }
+ ]
+}

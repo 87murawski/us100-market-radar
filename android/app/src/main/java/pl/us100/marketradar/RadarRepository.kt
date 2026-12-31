@@ -64,7 +64,50 @@ object RadarRepository {
     }
 
     /** Zawsze przelicza status otwarcia rynku CME na bieżącą godzinę z zegara telefonu. */
+    const val KEY_RULES_JSON = "cached_rules_json"
+    const val KEY_RULES_AT = "cached_rules_at"
+    private const val RULES_REFRESH_MS = 30L * 60_000L
+
+    private fun rulesUrls(context: Context): List<String> {
+        val u = getUrl(context)
+        val q = u.indexOf('?')
+        val base = if (q >= 0) u.substring(0, q) else u
+        val rules = if (base.endsWith("radar.json")) base.removeSuffix("radar.json") + "news_scoring_rules.json"
+        else base.substringBeforeLast('/') + "/news_scoring_rules.json"
+        val raw = "https://raw.githubusercontent.com/87murawski/us100-market-radar/main/docs/news_scoring_rules.json"
+        return if (u.trim() == DEFAULT_URL) listOf(raw, rules) else listOf(rules)
+    }
+
+    /** v1.19: wczytuje zapisane reguły oceny wiadomości z serwera; bez nich zostają reguły wbudowane w aplikację. */
+    fun loadCachedRules(context: Context) {
+        if (SharedNewsScore.usingRemoteRules()) return
+        val saved = prefs(context).getString(KEY_RULES_JSON, null) ?: return
+        SharedNewsScore.installRules(saved)
+    }
+
+    /** Pobiera reguły z serwera najwyżej raz na 30 minut. Błąd pobierania zostawia ostatnie poprawne reguły. */
+    fun refreshRules(context: Context, force: Boolean = false) {
+        loadCachedRules(context)
+        val last = prefs(context).getLong(KEY_RULES_AT, 0L)
+        if (!force && System.currentTimeMillis() - last < RULES_REFRESH_MS) return
+        for (url in rulesUrls(context)) {
+            try {
+                val body = fetchNoCache(url)
+                if (SharedNewsScore.installRules(body)) {
+                    prefs(context).edit()
+                        .putString(KEY_RULES_JSON, body)
+                        .putLong(KEY_RULES_AT, System.currentTimeMillis())
+                        .apply()
+                    return
+                }
+            } catch (_: Exception) {
+            }
+        }
+        prefs(context).edit().putLong(KEY_RULES_AT, System.currentTimeMillis() - RULES_REFRESH_MS + 5L * 60_000L).apply()
+    }
+
     fun cached(context: Context): RadarData? {
+        loadCachedRules(context)
         val now = Instant.now()
         val live = cachedLive(context)
         val directNews = cachedDirectNews(context)
@@ -170,6 +213,10 @@ object RadarRepository {
      * + bezpośrednie nagłówki RSS, gdy radar.json jest starszy niż 10 minut.
      */
     fun refresh(context: Context): Result<RadarData> {
+        try {
+            refreshRules(context)
+        } catch (_: Exception) {
+        }
         val liveRes = LiveMarketClient.fetch().map { keepPreviousMove(context, it) }
         liveRes.onSuccess { snap ->
             prefs(context).edit().putString(KEY_LIVE_MARKET_JSON, snap.toJson()).apply()

@@ -148,14 +148,33 @@ def political(t, direction):
     return direction
 
 
+def direction_override(title):
+    """Reguły kierunku z news_scoring_rules.json, wspólne z aplikacją."""
+    t = str(title or "").replace("’", "'")
+    for rule in DATA.get("direction_overrides") or []:
+        start = rule.get("start")
+        if start and not re.search(start, t, re.I):
+            continue
+        if not all(re.search(p, t, re.I) for p in rule.get("require") or []):
+            continue
+        if any(re.search(p, t, re.I) for p in rule.get("exclude") or []):
+            continue
+        if any(has(k, t) for k in rule.get("exclude_patterns") or [] if k in R):
+            continue
+        d = rule.get("direction")
+        if d in (UP, DOWN, NEUTRAL):
+            return d
+    return ""
+
+
 def direction(title):
     import news_filter as nf
     ma = nf.parse_macro_actual(title or "")
     if ma:
         return ma["direction"]
-    import news_events
-    if news_events.is_uncertain_fed_minutes(title or ""):
-        return NEUTRAL
+    override = direction_override(title or "")
+    if override:
+        return override
     t = normalize(title)
     if not t or has("STRUCTURED", t) or has("hypothetical", t):
         return NEUTRAL

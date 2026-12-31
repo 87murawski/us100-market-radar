@@ -199,5 +199,22 @@
    "\\bpmi\\b",
    "PMI USA"
   ]
+ ],
+ "rules_version": 2,
+ "direction_overrides": [
+  {
+   "name": "fed_minutes_uncertainty",
+   "direction": "NEUTRALNY",
+   "start": "^\\s*(?:financialjuice\\s*:\\s*|breaking\\s*:\\s*)*(?:(?:fed(?:eral reserve)?|fomc)(?:\\s+\\w+){0,2}\\s+minutes\\b|minutes (?:of|from) (?:the )?(?:fed|fomc|federal reserve)\\b|protok\\w*\\s+(?:z\\s+\\w+\\s+)?fed\\b)",
+   "require": [
+    "\\b(?:uncertain\\w*|unsure|unclear)\\b|\\bniepewno\\w*"
+   ],
+   "exclude": [
+    "\\b(?:hawkish|dovish|hikes?|hiking|cuts?|tighten\\w*|eas(?:e|es|ing))\\b|jastrzęb\\w*|gołęb\\w*|podwyż\\w*|obniż\\w*\\s+stóp"
+   ],
+   "exclude_patterns": [
+    "BROAD"
+   ]
+  }
  ]
 }
