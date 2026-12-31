@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-31T21:21:04+00:00",
+  "updated_at": "2026-12-31T21:25:52+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -540,7 +540,8 @@
     "99d33797fdc96315": "2026-12-31T20:21:00+00:00",
     "87f6964f1eeb77ee": "2026-12-31T20:25:50+00:00",
     "831edf0ed903dc6a": "2026-12-31T20:46:04+00:00",
-    "b5f66ec8a6cb4a61": "2026-12-31T21:21:04+00:00"
+    "b5f66ec8a6cb4a61": "2026-12-31T21:21:04+00:00",
+    "09482c86fd02d7bf": "2026-12-31T21:25:52+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -1060,7 +1061,9 @@
     "Qatari Emir and Trump discuss in phone call diplomatic efforts to de-escalate and prevent widening of regional conflict - Amiri Diwan": "Emir Kataru i Trump omawiają przez telefon wysiłki dyplomatyczne mające na celu deeskalację i zapobieganie rozszerzaniu się konfliktu regionalnego – Amiri Diwan",
     "Markets end 2026 on war fears and fresh tariffs": "Rynki kończą rok 2026 obawami wojennymi i nowymi cłami",
     "Copper Stocks Rally as Trump Imposes Tariffs on Refined Copper Imports": "Akcje miedzi rosną po tym, jak Trump nakłada cła na import miedzi rafinowanej",
-    "Dow, S&P 500 and Nasdaq close lower, as stocks end turbulent 2026 on a down note": "Dow, S&P 500 i Nasdaq zamykają się w dół, ponieważ giełdy kończą burzliwy rok 2026 notą spadkową"
+    "Dow, S&P 500 and Nasdaq close lower, as stocks end turbulent 2026 on a down note": "Dow, S&P 500 i Nasdaq zamykają się w dół, ponieważ giełdy kończą burzliwy rok 2026 notą spadkową",
+    "White House posts revised proclamation removing reference to 35% tariffs on Canadian passenger vehicles and core auto parts": "Biały Dom publikuje zmienioną proklamację, w której usuwa odniesienia do 35% ceł na kanadyjskie samochody osobowe i podstawowe części samochodowe",
+    "Trump does not specify effective date for higher Canada tariffs": "Trump nie określa daty wejścia w życie wyższych ceł w Kanadzie"
   },
   "notified_events": [
     {
@@ -1744,14 +1747,6 @@
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRlFLYWdUQk5JdUY4dHpQNFhkMlhPQ0dkcUhsTnpKaW1MbXlHUm1JcVQxVFc3TlpHVTNVX0VSLURMdk9nTFRjQkZDUVpDdXhpZWtkUkU3NmotZnpxMG5aekxDSFNPclZOUVI1N1o3LVFWdzM3WEl3T2h6bGd5aEhscU1DeXk1c2pqSEE?oc=5",
       "published_at": "2026-12-29T22:43+01:00",
       "impact": 1
-    },
-    {
-      "id": "0d6b903c228d0801",
-      "title_original": "American AI chips found inside Iranian attack drones despite an export ban",
-      "title_pl": "Amerykańskie chipy AI znalezione w irańskich dronach bojowych pomimo zakazu eksportu",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQZFhWNkR6cTBWcFJwOGhJcEh1OWpRV2NpcjUwRUVrTXhrYjdTMVR5WlJxdlI5Rjl4cndHeDFkWks3X011RVpBTjVEWnl5bHBRM3E2azRkaVdYNER0bDl5cElhT1BKUmxyYWNwN0dldHZWNmdsLXkxSXJfZ3FnUHlyekxUX3RrZi11cGdvamJzcHE4UkY0TnFheXZUb1BUS1FMODI0cWh3dEdkMzZITFJCQWJMdkZHOXMwM3UzR2ZQbWhJZmQ0NVktM3l2NGwxbWs?oc=5",
-      "published_at": "2026-12-29T22:25+01:00",
-      "impact": 2
     },
     {
       "id": "27ab1ab84ce0a951",
@@ -2843,6 +2838,14 @@
       "title_pl": "Biały Dom: Podniesienie cła na kanadyjskie samochody osobowe do 35%",
       "url": "https://www.financialjuice.com/News/9913305/White-House-on-Canada-Necessary-and-appropriate-to-increase-to-35-ad-valorem-tariffs-imposed-on-passenger-vehicles-that-are-products-of-Canada.aspx?xy=rss",
       "published_at": "2026-12-31T22:19+01:00",
+      "impact": 3
+    },
+    {
+      "id": "09482c86fd02d7bf",
+      "title_original": "White House posts revised proclamation removing reference to 35% tariffs on Canadian passenger vehicles and core auto parts",
+      "title_pl": "Biały Dom publikuje zmienioną proklamację, w której usuwa odniesienia do 35% ceł na kanadyjskie samochody osobowe i podstawowe części samochodowe",
+      "url": "https://www.financialjuice.com/News/9913308/White-House-posts-revised-proclamation-removing-reference-to-35-tariffs-on-Canadian-passenger-vehicles-and-core-auto-parts.aspx?xy=rss",
+      "published_at": "2026-12-31T22:25+01:00",
       "impact": 3
     }
   ],
