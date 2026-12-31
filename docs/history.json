@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-31T16:21:07+01:00",
-  "updated_label": "Historia zaktualizowana: 31.12.2026 16:21 (czas PL)",
+  "updated_at": "2026-12-31T16:51:01+01:00",
+  "updated_label": "Historia zaktualizowana: 31.12.2026 16:51 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2026-12-31T15:01:38+00:00",
   "last_headline_attempt_at": "2026-12-31T15:01:38+00:00",
@@ -190,9 +190,9 @@
     },
     {
       "id": "16f9090b7566cb78",
-      "title_pl": "Kontrakty terminowe na amerykańskie akcje spadają, gdy cła na miedź wywołują wzrost w segmencie",
+      "title_pl": "Kontrakty terminowe na akcje w USA spadają pod wpływem ceł na miedź",
       "title_original": "US Stock Futures Fall as Copper Tariffs Drive Pre-Market Surge in Copper Stocks",
-      "summary_pl": "Wyższe ceny miedzi po cłach obciążają sentyment wokół US100.",
+      "summary_pl": "Pogorszenie nastrojów przed otwarciem sesji przekłada się na przewagę strony podażowej na kontraktach.",
       "category": "MAKRO",
       "impact": 2,
       "direction": "SPADKOWY",
@@ -350,9 +350,9 @@
     },
     {
       "id": "d11075f7900d4dea",
-      "title_pl": "Minister spraw zagranicznych Iranu Araghchi: Droga do zakończenia wojny istnieje, jeśli USA są gotowe i poważnie podchodzą do rozmów",
+      "title_pl": "Szef MSZ Iranu Araghchi: Droga do zakończenia wojny istnieje, jeśli USA są gotowe i poważnie podchodzą do rozmów",
       "title_original": "Iran’s Foreign Minister Araghchi: Path to ending war is there if the US is willing and serious",
-      "summary_pl": "Perspektywa dyplomatycznego rozwiązania ogranicza napięcia w regionie, dając wytchnienie US100.",
+      "summary_pl": "Sygnały o potencjalnej gotowości do dyplomacji dają cień szansy na złagodzenie napięć w rejonie.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -4581,7 +4581,7 @@
       "date_pl": "czwartek, 31.12.2026",
       "headline_pl": "Rentowność 10-letnich obligacji USA rośnie powyżej 5; Nowe ograniczenia eksportu chipów i incydent z Gemini AI",
       "headline_source": "fallback",
-      "items_sig": "e5aeece78dc2",
+      "items_sig": "3df3645c58ab",
       "items": [
         {
           "id": "09d448b7484b54f9",
@@ -4766,9 +4766,9 @@
         },
         {
           "id": "16f9090b7566cb78",
-          "title_pl": "Kontrakty terminowe na amerykańskie akcje spadają, gdy cła na miedź wywołują wzrost w segmencie",
+          "title_pl": "Kontrakty terminowe na akcje w USA spadają pod wpływem ceł na miedź",
           "title_original": "US Stock Futures Fall as Copper Tariffs Drive Pre-Market Surge in Copper Stocks",
-          "summary_pl": "Wyższe ceny miedzi po cłach obciążają sentyment wokół US100.",
+          "summary_pl": "Pogorszenie nastrojów przed otwarciem sesji przekłada się na przewagę strony podażowej na kontraktach.",
           "category": "MAKRO",
           "impact": 2,
           "direction": "SPADKOWY",
@@ -4926,9 +4926,9 @@
         },
         {
           "id": "d11075f7900d4dea",
-          "title_pl": "Minister spraw zagranicznych Iranu Araghchi: Droga do zakończenia wojny istnieje, jeśli USA są gotowe i poważnie podchodzą do rozmów",
+          "title_pl": "Szef MSZ Iranu Araghchi: Droga do zakończenia wojny istnieje, jeśli USA są gotowe i poważnie podchodzą do rozmów",
           "title_original": "Iran’s Foreign Minister Araghchi: Path to ending war is there if the US is willing and serious",
-          "summary_pl": "Perspektywa dyplomatycznego rozwiązania ogranicza napięcia w regionie, dając wytchnienie US100.",
+          "summary_pl": "Sygnały o potencjalnej gotowości do dyplomacji dają cień szansy na złagodzenie napięć w rejonie.",
           "category": "RYNEK",
           "impact": 3,
           "direction": "NEUTRALNY",

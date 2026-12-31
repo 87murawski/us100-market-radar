@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-31T15:46:19+00:00",
+  "updated_at": "2026-12-31T15:51:01+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -1867,14 +1867,6 @@
       "impact": 3
     },
     {
-      "id": "0857220ab826af20",
-      "title_original": "NVIDIA Already Took a $4.5 Billion Hit From China Restrictions. Anyone Investing in the Stock Needs to Watch Jan. 1",
-      "title_pl": "Nvidia zanotowała 4,5 mld USD straty przez ograniczenia w Chinach",
-      "url": "https://247wallst.com/investing/2026/12/29/nvidia-already-took-a-4-5-billion-hit-from-china-restrictions-anyone-investing-in-the-stock-needs-to-watch-jan-1/?.tsrc=rss",
-      "published_at": "2026-12-29T16:51+01:00",
-      "impact": 3
-    },
-    {
       "id": "27ab1ab84ce0a951",
       "title_original": "EIA: US distillate stocks hit 10-mth high, PADD3 nears pre-war levels",
       "title_pl": "EIA: Zapasy olejów opałowych w USA osiągnęły najwyższy poziom od 10 miesięcy, PADD3 zbliża się do poziomów sprzed wojny",
@@ -2445,7 +2437,7 @@
     {
       "id": "d11075f7900d4dea",
       "title_original": "Iran’s Foreign Minister Araghchi: Path to ending war is there if the US is willing and serious",
-      "title_pl": "Minister spraw zagranicznych Iranu Araghchi: Droga do zakończenia wojny istnieje, jeśli USA są gotowe i poważnie podchodzą do rozmów",
+      "title_pl": "Szef MSZ Iranu Araghchi: Droga do zakończenia wojny istnieje, jeśli USA są gotowe i poważnie podchodzą do rozmów",
       "url": "https://www.financialjuice.com/News/9912757/Irans-Foreign-Minister-Araghchi-Path-to-ending-war-is-there-if-the-US-is-willing-and-serious.aspx?xy=rss",
       "published_at": "2026-12-31T10:38+01:00",
       "impact": 3
@@ -2565,8 +2557,8 @@
     {
       "id": "16f9090b7566cb78",
       "title_original": "US Stock Futures Fall as Copper Tariffs Drive Pre-Market Surge in Copper Stocks",
-      "title_pl": "Kontrakty terminowe na amerykańskie akcje spadają, gdy cła na miedź wywołują wzrost w segmencie",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQVnhUUUp1a1dTQ2pBV2hLWmhXQmRZekg3ZHpGRmMwRzFwa1FPaUc0Nk9OelQ3U19zRzBXdWhQQU5vbVZMMXZwRFBRMDZwMUo0Q1ppWW1DNWNvenFmN0RZVUlCbWRJLTJ0b2dRTUdsdmV3S1piWlBlOU1TNURZSlRGWDhKVHhSU280aXZKN0ExSGpnOWstZFpORV9SOXFUM2hURjJjZTVVZjZPd0ZWM0lHNW5QZGxDSXVpNnVIN0p5QVRSeXY4cG40WDlIU1N6VC11REZUdlpzdw?oc=5",
+      "title_pl": "Kontrakty terminowe na akcje w USA spadają pod wpływem ceł na miedź",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVVFIZVhiZVlEN3d1X09hQVdjc3lGSG5kdjdNcGNuVW9WeUNkSmdoQmU2c3dlQXBpR0VTYTg5T2N6emxCd1I1dk8waTNEejEwSjRQR3RQT0VBUUt3SDVPQmFrZk53VFlqR21qTThMTzhYSXI5dXEwbWdnNUU5TVJ0WWNjQXlPWHFIWnJIeDhQcC1yUmc2SlZxcjdnc2NVR3pvUlp6T0o1NFVHbVlTZkY1YW1aREh0TGloZGNBclVWSQ?oc=5",
       "published_at": "2026-12-31T12:52+01:00",
       "impact": 2
     },
@@ -2753,7 +2745,7 @@
     {
       "id": "c9ce55c778e0428c",
       "title_original": "Wall St headed for weakest year since 2022 as AI jitters, rate hikes dent appetite",
-      "title_pl": "Wall Street zmierza ku najsłabszemu rokowi od 2022 roku z powodu obaw o sztuczną inteligencję i podwyżki stóp",
+      "title_pl": "Wall Street zmierza ku najsłabszemu rokowi od 2022 roku z powodu obaw o AI i stopy",
       "url": "https://www.investing.com/news/economy-news/wall-st-set-for-weakest-year-since-2022-as-ai-jitters-rate-hikes-dent-appetite-5108661",
       "published_at": "2026-12-31T15:48+01:00",
       "impact": 3
