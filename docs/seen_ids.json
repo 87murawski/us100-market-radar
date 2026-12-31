@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-31T12:05:56+00:00",
+  "updated_at": "2026-12-31T12:11:09+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -492,7 +492,10 @@
     "3b9016c2f8ad8c39": "2026-12-31T11:21:02+00:00",
     "17b1a626ae5f54ac": "2026-12-31T11:25:54+00:00",
     "b6da8077e415e27d": "2026-12-31T11:31:28+00:00",
-    "16f9090b7566cb78": "2026-12-31T12:00:05+00:00"
+    "16f9090b7566cb78": "2026-12-31T12:00:05+00:00",
+    "9f68b0ad719ab74f": "2026-12-31T12:11:09+00:00",
+    "fcaef84bf607f6a2": "2026-12-31T12:11:09+00:00",
+    "793bdd2ae756bd68": "2026-12-31T12:11:09+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -662,7 +665,8 @@
     "7ced932ddeb54976": "2026-12-31T00:41:17+00:00",
     "a5e50b2c1e8b5f13": "2026-12-31T09:05:52+00:00",
     "4e55dfaafb4e0fb1": "2026-12-31T09:31:33+00:00",
-    "30db70211214e661": "2026-12-31T09:41:08+00:00"
+    "30db70211214e661": "2026-12-31T09:41:08+00:00",
+    "fcaef84bf607f6a2": "2026-12-31T12:11:09+00:00"
   },
   "translations": {
     "Stock Market Today, Dec. 28: Markets Weigh Cuba Strike and Trump’s Chip Bill Reversal as Final Trading Week Begins": "Giełda dzisiaj, 28 grudnia: Rynki grożą strajkiem Kuby i cofnięciem ustawy o chipach Trumpa wraz z rozpoczęciem ostatniego tygodnia handlowego",
@@ -958,7 +962,10 @@
     "US stocks fall following US strikes on Cuba, pullback in big tech stocks - ABC News": "Giełdy w USA spadają po atakach USA na Kubę i wyhamowaniu akcji dużych spółek technologicznych – ABC News",
     "U.S. stock futures slip as hawkish Fed minutes, AI worries cloud 26’ final session": "Kontrakty terminowe na amerykańskie akcje spadają po jastrzębich minutach Fed, sztuczna inteligencja martwi się zachmurzeniem ostatniej sesji 26",
     "Oil and copper jump as Trump imposes new tariffs and speculation grows over Iran - Euronext Markets: Real-time Stock Market Data | live": "Skoki ropy i miedzi w związku z wprowadzeniem przez Trumpa nowych ceł i wzrostem spekulacji na temat Iranu - Euronext Markets: Dane giełdowe w czasie rzeczywistym | na żywo",
-    "US Stock Futures Fall as Copper Tariffs Drive Pre-Market Surge in Copper Stocks": "Kontrakty terminowe na amerykańskie akcje spadają, ponieważ cła na miedź powodują gwałtowny wzrost zapasów miedzi przed otwarciem rynku"
+    "US Stock Futures Fall as Copper Tariffs Drive Pre-Market Surge in Copper Stocks": "Kontrakty terminowe na amerykańskie akcje spadają, ponieważ cła na miedź powodują gwałtowny wzrost zapasów miedzi przed otwarciem rynku",
+    "Wall St set for weakest year since 2022 as AI jitters, rate hikes dent appetite": "Wall St najsłabszy rok od 2022 r. ze względu na drgania sztucznej inteligencji i podwyżki stóp ograniczające apetyt",
+    "BMO Capital comments on Trump administration copper tariffs and price surge": "BMO Capital komentuje cła administracji Trumpa na miedź i wzrost cen",
+    "BOK faces rate hike dilemma as inflation stays near 3%, slowdown fears grow": "BOK stoi przed dylematem podwyżki stóp procentowych, inflacja utrzymuje się w pobliżu 3%, rosną obawy przed spowolnieniem"
   },
   "notified_events": [
     {
@@ -1190,6 +1197,16 @@
       "impact": 4,
       "title": "10-year Treasury yield jumps above 5.1% as oil rallies on Iran report",
       "at": "2026-12-31T09:05:52+00:00"
+    },
+    {
+      "id": "fcaef84bf607f6a2",
+      "title_original": "Wall St set for weakest year since 2022 as AI jitters, rate hikes dent appetite",
+      "title_pl": "Wall St najsłabszy rok od 2022 r. ze względu na drgania sztucznej inteligencji i podwyżki stóp ograniczające apetyt",
+      "url": "https://www.investing.com/news/economy-news/wall-st-set-for-weakest-year-since-2022-as-ai-jitters-rate-hikes-dent-appetite-5108661",
+      "published_at": "2026-12-31T13:00+01:00",
+      "impact": 4,
+      "title": "Wall St set for weakest year since 2022 as AI jitters, rate hikes dent appetite",
+      "at": "2026-12-31T12:11:09+00:00"
     }
   ],
   "sudden_move_alerts": [],
@@ -2397,7 +2414,7 @@
     {
       "id": "82071ae5ad9dd285",
       "title_original": "Iran Army: 7 tankers caught fire after hitting naval mines in the Strait of Hormuz since 23:30 on Wednesday - State media",
-      "title_pl": "Pożary tankowców w Cieśninie Ormuz po uderzeniach min",
+      "title_pl": "Armia Iranu: siedem tankowców zapaliło się po uderzeniu w miny morskie w Cieśninie Ormuz",
       "url": "https://www.financialjuice.com/News/9912599/Iran-Army-7-tankers-caught-fire-after-hitting-naval-mines-in-the-Strait-of-Hormuz-since-2330-on-Wednesday---State-media.aspx?xy=rss",
       "published_at": "2026-12-31T07:20+01:00",
       "impact": 3
@@ -2454,7 +2471,7 @@
       "id": "dd84228601cd4179",
       "title_original": "The Fed changes its inflation diagnosis",
       "title_pl": "Fed zmienia swoją diagnozę dotyczącą inflacji",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOLWM4ZGRVV2JsMklWbXl5Z1ZKdl9tY1IwZWMwVEpjcl9hR0MxUDJSaG12TkphXzR6cVdfRHc1eUdaOG1HMFE4aExiZ05MRkxES2ZsWklXMHZpLXpqdnNIa3NjRnpfRVprUjVHMmNraDliVV9UUkRaWUdtejNBOXVkYXFFUUJCTkd6UWM5cmMwNDVtV0thNmFiVm9BbTJreFVieVA5WUdSRVVWdWU4ekJKQ3VCb0FtN3JsWEVySEhXRkJpRTFMZ0NJLVV3QmprVGpCVlZVU2RYU0xNVnlZeVNuTHM2VG95c0k5czFWUEo1bDVvZm8yQ2hhc2tCM0xFZXJUNmc?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZmVEeXUzUTgyUDBHNHdTZXc1d2VYOVJScmZrV3RhaGUyZ2xMZHdZMmJ0SHc2eVRJb0tmdk5KNl9Ma29BUmxOcmVSb09zZnJoRjBsb3pkdS1vZ1N2TUJGeVJIZ3ZTQmIxWFNHQk5ERHlQU25ZaC1IalFnOVJ3Mm83T3JfUmpjWHhzUlBFbjhZNndudGh2bjBB?oc=5",
       "published_at": "2026-12-31T09:32+01:00",
       "impact": 1
     },
@@ -2525,7 +2542,7 @@
     {
       "id": "65ded1cf657f8ae6",
       "title_original": "Broadcom Climbs 15% as Nvidia and Chip ETF Slide",
-      "title_pl": "Broadcom rośnie o 15% po spadku ETF-u Nvidii i sektora chipów",
+      "title_pl": "Broadcom rośnie o 15%, podczas gdy Nvidia i ETF-y na chipy spadają",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQ0o4WWpvdGhmaHBRQUpISXBEWEVWXzRrdGg2d3UtWTJNZ1pYZllrN3I1cllhcHdhd0FNNDFuaUNPam1aZWtVbjhZR3B5UzJxUU5PNDViMTVGX1VDZXl3NEhyMjZsM2Y2V2VRdUNleFdmbkhYQTJZbjdPMUxZU0pyRllBQjBFY21qVkd0SEF5NA?oc=5",
       "published_at": "2026-12-31T10:29+01:00",
       "impact": 1
@@ -2589,7 +2606,7 @@
     {
       "id": "3b9016c2f8ad8c39",
       "title_original": "Wall Street futures slide as oil jumps over 5% on report of possible US strikes on Iran",
-      "title_pl": "Gwałtowny skok cen ropy o ponad 5% po doniesieniach o Iranie",
+      "title_pl": "Kontrakty na Wall Street spadają, a ropa drożeje o ponad 5% po doniesieniach o możliwych amerykańskich atakat na Iran",
       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPRGpfdE1DckJIMDEtYk9sb3hoMF9ZM0NTUDQ1NzVWQ2Q0TG5XSjNUcW5zLS1reWgwZUlobzlVaVg4clpfWVEzS2QwamE2Wm5Yc0pKN1NWRDBGRmN3QXBTcldKektKQTc0ZGNwZTZsdTZkM0ZjY2J6eUNmSW14d01qQkR0eU9WSWk1MG5hMVhPTUNMalYwNm1DSHlHZDVkS2UtOXhFN1BCaDQ3eUViWGhjaWx6UVhhMmlfTW5GNXNHU1pFUDZmMlZ0dGZYOGFiOC1IaXB1Z1NCdjVzeE00SXAzdVBfVQ?oc=5",
       "published_at": "2026-12-31T11:43+01:00",
       "impact": 3
@@ -2617,6 +2634,30 @@
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNLUhwTUpfSFF0eEJLRkVkRXV2SjBXdkM2bHM0Tjg1QTVWMHFOelRWSk1qbXhnb1ExQVNNdDl4cThvaXBrSmZ5UnFKaG93cnpDREw3M1FiMVVDekhCZUtLY0tXLUdzbUVGdm9zT2J3c0dKNWtibXY2RHNwOFJXZktKN2RKZVhfZmxpRjBfUGlTT1F6Vlg4X0VMbHA4aC1ZeEtheFZEM2QzUUVrNWl3Y01CV2ZvLWE4Z3ZndEJ6MDBQR2JfNHk5ZFpaaV95YlVuLU9rbHAzNG9XeHE?oc=5",
       "published_at": "2026-12-31T12:56+01:00",
       "impact": 2
+    },
+    {
+      "id": "9f68b0ad719ab74f",
+      "title_original": "BOK faces rate hike dilemma as inflation stays near 3%, slowdown fears grow",
+      "title_pl": "BOK stoi przed dylematem podwyżki stóp procentowych, inflacja utrzymuje się w pobliżu 3%, rosną obawy przed spowolnieniem",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPaVVQUjFaa21GaFlzWDI4QmpTZXliaUNDeVZQbVVjVjA5QUhkM1lZdEJ5ZzRiaHBPMWx2VnVhNWtfTWw4VFFqelRfNEFRVFc4eC1ISWVOWkhfT2hoT3pWTnhSQzItbWxMSG9oTHctSFd0a3FUWXNNNEQ5WEdKSENMYUg0RkY0QjRuZVhVVkliU3BfdlU0TGlLa3QyNXNISEpsTE5XMkRkd0drWDkySF9KMkR4b3FjdzVOTl9ucE9FY2VXdG1X?oc=5",
+      "published_at": "2026-12-31T13:02+01:00",
+      "impact": 3
+    },
+    {
+      "id": "fcaef84bf607f6a2",
+      "title_original": "Wall St set for weakest year since 2022 as AI jitters, rate hikes dent appetite",
+      "title_pl": "Wall St najsłabszy rok od 2022 r. ze względu na drgania sztucznej inteligencji i podwyżki stóp ograniczające apetyt",
+      "url": "https://www.investing.com/news/economy-news/wall-st-set-for-weakest-year-since-2022-as-ai-jitters-rate-hikes-dent-appetite-5108661",
+      "published_at": "2026-12-31T13:00+01:00",
+      "impact": 4
+    },
+    {
+      "id": "793bdd2ae756bd68",
+      "title_original": "Oil and copper jump as Trump imposes new tariffs and speculation grows over Iran",
+      "title_pl": "Ropa i miedź drożeją po wprowadzeniu nowych ceł przez Trumpa oraz narastających spekulacjach wokół Iranu",
+      "url": "https://www.investing.com/news/economy-news/stocks-dip-dollar-stands-tall-as-ai-worries-loom-over-2027-5108446",
+      "published_at": "2026-12-31T12:24+01:00",
+      "impact": 3
     }
   ],
   "push_retry": {}
