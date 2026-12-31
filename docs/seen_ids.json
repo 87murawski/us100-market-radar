@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-31T22:01:33+00:00",
+  "updated_at": "2026-12-31T22:05:51+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -1073,7 +1073,8 @@
     "Morgan Stanley sees three Fed rate hikes by April as inflation fears grow": "Morgan Stanley przewiduje trzy podwyżki stóp procentowych Fed do kwietnia w miarę wzrostu obaw inflacyjnych",
     "Factbox-Airlines suspend flights to Cuba following US military strikes": "Factbox-Airlines zawieszają loty na Kubę w związku z atakami wojskowymi USA",
     "White House: For Canadian passenger vehicles and core automobile parts that qualify for preferential treatment under USMCA, tariff will only apply to value of non-US content": "Biały Dom: W przypadku kanadyjskich pojazdów osobowych i podstawowych części samochodowych, które kwalifikują się do preferencyjnego traktowania w ramach USMCA, taryfa będzie miała zastosowanie wyłącznie do wartości treści spoza USA",
-    "White House: Tariffs on Canadian passenger vehicles will increase from 25% to 35% ad valorem": "Biały Dom: Cła na kanadyjskie pojazdy osobowe wzrosną z 25% do 35% ad valorem"
+    "White House: Tariffs on Canadian passenger vehicles will increase from 25% to 35% ad valorem": "Biały Dom: Cła na kanadyjskie pojazdy osobowe wzrosną z 25% do 35% ad valorem",
+    "Stock Market Today, Dec. 31: Dow, S&P 500, and Nasdaq Tumble as Oil Surges and Copper Tariffs Shake Wall Street on 2026's Final Trading Day": "Giełda dzisiaj, 31 grudnia: Dow, S&P 500 i Nasdaq spadają w obliczu gwałtownych wzrostów cen ropy i ceł na miedź wstrząsających Wall Street w ostatnim dniu handlu w 2026 r."
   },
   "notified_events": [
     {
@@ -1725,14 +1726,6 @@
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVWRDRExVTzBtSWRIWFBXaDF4eEEyVW44YnFSbWVmakFEMjdycTFtMHR3ekY4MXVnNnFQU1F6WWpzbnptTU9iNDJPX1E3Q285ODRnMVRwQllLUGZPcGhUNjBXZmpJNGlyNjl3bEJCUUgzeFZ5M1NyRUppa2ZRRzdxSmFhUXZHbWNCQnBoTndXTXVlZUV6MVl1Z1AxZEhReW9Idkd5NWdzem1ndw?oc=5",
       "published_at": "2026-12-29T23:16+01:00",
       "impact": 2
-    },
-    {
-      "id": "4db61de1a56284e7",
-      "title_original": "Yemen's Houthi-run humanitarian operations coordination centre: these ports will become a 'military operations zone' by Houthis",
-      "title_pl": "Houthi z Jemenu: te porty staną się strefą operacji wojskowych",
-      "url": "https://www.financialjuice.com/News/9910950/Yemens-Houthi-run-humanitarian-operations-coordination-centre-these-ports-will-become-a-military-operations-zone-by-Houthis.aspx?xy=rss",
-      "published_at": "2026-12-29T23:04+01:00",
-      "impact": 3
     },
     {
       "id": "27ab1ab84ce0a951",
