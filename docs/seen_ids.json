@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-31T22:41:13+00:00",
+  "updated_at": "2026-12-31T22:46:01+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -1078,7 +1078,8 @@
     "Stock Market Today, Dec. 31: Dow, S&P 500, and Nasdaq Tumble as Oil Surges and Copper Tariffs Shake Wall Street on 2026's Final Trading Day": "Giełda dzisiaj, 31 grudnia: Dow, S&P 500 i Nasdaq spadają w obliczu gwałtownych wzrostów cen ropy i ceł na miedź wstrząsających Wall Street w ostatnim dniu handlu w 2026 r.",
     "Copper Tariffs Just Changed The Case For Freeport McMoRan Stock": "Taryfy na miedź właśnie zmieniły sytuację w przypadku akcji Freeport McMoRan",
     "Nvidia's Open-Weight AI Model Could Upend the Industry—If Congress Lets It": "Otwarty model sztucznej inteligencji Nvidii może wywrócić branżę do góry nogami, jeśli Kongres na to pozwoli",
-    "Stocks Slide as Oil Surges on Fresh War Worries": "Giełdy spadają wraz ze wzrostem ropy naftowej w związku ze świeżymi obawami wojennymi"
+    "Stocks Slide as Oil Surges on Fresh War Worries": "Giełdy spadają wraz ze wzrostem ropy naftowej w związku ze świeżymi obawami wojennymi",
+    "Precious metals rally on final trading day of 2026 as copper tariffs and geopolitical tensions roil markets – Kitco PM Report": "Ceny metali szlachetnych rosną w ostatnim dniu notowań w 2026 r. w obliczu ceł na miedź i napięć geopolitycznych na rynkach – raport Kitco PM"
   },
   "notified_events": [
     {
@@ -1697,22 +1698,6 @@
       "title_pl": "Trump nazywa Rezerwę Federalną „największym i najbardziej niebezpiecznym wrogiem” USA",
       "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxOcGtnMXJvSTROTXg1N0w2TU9PUUlqNkJxWXdvSG96LXlQZnBjaVdBalRhUngxbnBaOE56Q2R6ajdLRW55bGUwUTJmakpNVHBfaEcwWFN4Nll1ODF3cmZFN19YRmVBNmJnb0N6YWJlUl9yY1dsSm8wbGhlbmpEU0RsdVRxOGptWEJReFVDOGJDbWxfejhpRDJrb0d0MmNVQ0NpRm9VNWYxQXZsY09TRFliOFVGeE1aOG1yTXJQSHlLWkxzamFUQ1ZKZ2dyNlFnb3EyNnR6SjhfcTdCQU1NRWVTQmMwTUpMRmp5Rk10UFJpS3V6NVpDMUZfYjM3RHNkd05hNXNtV0Y1eTZ2Zmg0RjA4d0FZSmVrNS1pWU5SMHh4TTIzZk5qNUVtWUhMbGs4R3Nfdnc1LWhPYXdwaWxaSUNZQzhBcHBoUi1aVEdLUTRibTlfR0U?oc=5",
       "published_at": "2026-12-30T00:32+01:00",
-      "impact": 1
-    },
-    {
-      "id": "788c27a28f53d87f",
-      "title_original": "S&P 500 and Nasdaq fall on AI worries and rising Treasury yields",
-      "title_pl": "S&P 500 i Nasdaq spadają z powodu obaw o sztuczną inteligencję i rosnących rentowności obligacji",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYTVmd1RReGpOa2pob25VNkYyZV9BWWlJcXRsTS15TFBRc1EyVmhJUUZQQ3NEWHlpY3pIdFJrbmVlWFJfRk9IY01xdVhmLUtiWWtJNTNVNlk5anBOcmpkUW85bXNvdUJWdGdJMXd4NjAxTjNiQV9jdlVyZXhQWF9DWHdqVHpmbnF3UUNtNU50MTZGQ2hSa0VhSm90VWk4X1E?oc=5",
-      "published_at": "2026-12-29T23:46+01:00",
-      "impact": 1
-    },
-    {
-      "id": "8b10862547c22686",
-      "title_original": "Wall Street's Three Major Indexes Fall for a Second Straight Day as Google Hack Weighs on Sentiment",
-      "title_pl": "Główne indeksy na Wall Street spadają drugi dzień z rzędu z powodu ataku na Google",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1tTmJCbGJtX1hvMWQ2WjZLYVctbG5YcXhPNFJuYWpfbEhBWmM0dm1rNjJmdE54amdwWWtPN2FUNHBuRFBXWWtSYXdBRnJJMzZicGxXRkRzTjY3eFRNVlkyV2FJaW1NVkN2N0VoaEd30gFmQVVfeXFMT1JjQUtkOGtlVjhBOEtRajZTWU9RVW9YQTgxS1lhbXNXbERUZmkxMXpfb3F5UkhOSE9kR2JKTEFWQUEzVXlWLVRVVGZYVTJqeE40dG9tUHJUYlFEbWRaQWRNbmxnWHVR?oc=5",
-      "published_at": "2026-12-29T23:45+01:00",
       "impact": 1
     },
     {
