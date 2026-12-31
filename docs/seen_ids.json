@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-31T15:16:03+00:00",
+  "updated_at": "2026-12-31T15:21:07+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -513,7 +513,8 @@
     "bd1e3eeaa701250e": "2026-12-31T14:35:56+00:00",
     "386ac4615cdd1b44": "2026-12-31T14:35:56+00:00",
     "sudden_spadkowy_20261231_15_1": "2026-12-31T14:41:06+00:00",
-    "cal_rem_73021ebd59b2": "2026-12-31T15:16:03+00:00"
+    "cal_rem_73021ebd59b2": "2026-12-31T15:16:03+00:00",
+    "c9ce55c778e0428c": "2026-12-31T15:21:07+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -2445,7 +2446,7 @@
     {
       "id": "d11075f7900d4dea",
       "title_original": "Iran’s Foreign Minister Araghchi: Path to ending war is there if the US is willing and serious",
-      "title_pl": "Deklaracja szefa MSZ Iranu w sprawie zakończenia wojny",
+      "title_pl": "Minister spraw zagranicznych Iranu Araghchi: Droga do zakończenia wojny istnieje, jeśli USA są gotowe i poważnie podchodzą do rozmów",
       "url": "https://www.financialjuice.com/News/9912757/Irans-Foreign-Minister-Araghchi-Path-to-ending-war-is-there-if-the-US-is-willing-and-serious.aspx?xy=rss",
       "published_at": "2026-12-31T10:38+01:00",
       "impact": 3
@@ -2565,7 +2566,7 @@
     {
       "id": "16f9090b7566cb78",
       "title_original": "US Stock Futures Fall as Copper Tariffs Drive Pre-Market Surge in Copper Stocks",
-      "title_pl": "Kontrakty terminowe na akcje w USA spadają przez cła na miedź",
+      "title_pl": "Kontrakty terminowe na amerykańskie akcje spadają, gdy cła na miedź wywołują wzrost w segmencie",
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQVnhUUUp1a1dTQ2pBV2hLWmhXQmRZekg3ZHpGRmMwRzFwa1FPaUc0Nk9OelQ3U19zRzBXdWhQQU5vbVZMMXZwRFBRMDZwMUo0Q1ppWW1DNWNvenFmN0RZVUlCbWRJLTJ0b2dRTUdsdmV3S1piWlBlOU1TNURZSlRGWDhKVHhSU280aXZKN0ExSGpnOWstZFpORV9SOXFUM2hURjJjZTVVZjZPd0ZWM0lHNW5QZGxDSXVpNnVIN0p5QVRSeXY4cG40WDlIU1N6VC11REZUdlpzdw?oc=5",
       "published_at": "2026-12-31T12:52+01:00",
       "impact": 2
@@ -2689,7 +2690,7 @@
     {
       "id": "38e539d2bfdded95",
       "title_original": "Fed Minutes Signal More Rate Hikes as Inflation Fight Stalls",
-      "title_pl": "Protokoły Fed sygnalizują dalsze podwyżki stóp, ponieważ walka z inflacją grzęźnie w martwym punkcie",
+      "title_pl": "Protokół Fed sygnalizuje kolejne podwyżki stóp, gdyż walka z inflacją utknęła w martwym punkcie",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSjlRYkViQW9ZdXEwS2g2N1c2WEFhTUFNRGY1MHhpZEZJQ054ZTIwUFVKOTZaWHlPQmdsdVBtN2RiV2Mxc2tZZ3JRZk5TN0hLWHlvMDh4Z1hwWXppb0h2ZnlUMGU5OVZSUnVRX2JlaHFhdno1TUlQbGoxV19nbmJUUHl1a3N5V0hLX2xQcA?oc=5",
       "published_at": "2026-12-31T14:41+01:00",
       "impact": 2
@@ -2698,7 +2699,7 @@
       "id": "6b3db1fefbdad244",
       "title_original": "S&P 500 Premarket Movers for December 31: Energy Gains, Airlines Decline",
       "title_pl": "Zmiany przed sesją S&P 500 na 31 grudnia: zyski energii, spadek linii lotniczych",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQb0NDSFB2cHpLTk5rczN3OEVlRC12a2hHNFd3T3FtUFgySS1JRjh1VzVCOTdGRGlDdDZQNXZnLVZlOGFoUUFlNUpQeWh3Qkc0ZVBBX2w4QXF6bjQwa3JibGVlM3g1ZloxYTdzQlNydGJXOGdPX2Z1OWtOTk55d1lYNDdUS2o0UDFzZ01aMGV4R1h4NVBfU19jYlVMbHUwa282MUZlREgxamF3VXg4eW52dnBZQ1FuYVRHbXNUTA?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQT1BxRkRPS2tCeGhOTlFLT21IODBDeDZhWjhRT0Rxb3lNVkMzaE9PRkN6TkxJNXFHbzVnaDZzaDg4dWRNMExCQ0JYV0dBb1ZMQ1kzaWpLSktmRHdoYmFMTGE5clNFSmloV1hTMHBkUGk5Z25zdFdKblpycVA2X1ZxaWkxWjdpckMxOW5QWWM0SktyR0ZTSjZIQzhxRlJtOFl0czdlVkV6YWZFdENMX1ZnYVZqUDc0Ulp5bGYxYw?oc=5",
       "published_at": "2026-12-31T14:35+01:00",
       "impact": 1
     },
@@ -2741,6 +2742,22 @@
       "url": "",
       "published_at": "2026-12-31T15:41+01:00",
       "impact": 4
+    },
+    {
+      "id": "cal_rem_73021ebd59b2",
+      "title_original": "Macro reminder Zapasy gazu w USA (EIA) at 16:30",
+      "title_pl": "Za 14 min (16:30): Zapasy gazu w USA (EIA) (prognoza -92B)",
+      "url": "",
+      "published_at": "2026-12-31T16:16+01:00",
+      "impact": 3
+    },
+    {
+      "id": "c9ce55c778e0428c",
+      "title_original": "Wall St headed for weakest year since 2022 as AI jitters, rate hikes dent appetite",
+      "title_pl": "Wall Street zmierza ku najsłabszemu rokowi od 2022 roku z powodu obaw o sztuczną inteligencję i podwyżki stóp",
+      "url": "https://www.investing.com/news/economy-news/wall-st-set-for-weakest-year-since-2022-as-ai-jitters-rate-hikes-dent-appetite-5108661",
+      "published_at": "2026-12-31T15:48+01:00",
+      "impact": 3
     }
   ],
   "push_retry": {}
