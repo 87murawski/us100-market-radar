@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-31T11:41:02+01:00",
-  "updated_label": "Historia zaktualizowana: 31.12.2026 11:41 (czas PL)",
+  "updated_at": "2026-12-31T12:01:47+01:00",
+  "updated_label": "Historia zaktualizowana: 31.12.2026 12:01 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2026-12-31T09:01:39+00:00",
-  "last_headline_attempt_at": "2026-12-31T10:01:39+00:00",
+  "last_headline_attempt_at": "2026-12-31T11:01:47+00:00",
   "last_history_translation_at": "2026-12-30T18:05:55+00:00",
   "items": [
     {
@@ -187,6 +187,26 @@
       "source": "CNBC Top News",
       "url": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html",
       "ai": "gemini"
+    },
+    {
+      "id": "2a41f797f065dca6",
+      "title_pl": "Chiny uchwalają prawo finansowe, aby zwiększyć ochronę inwestorów i ograniczyć nielegalną działalność",
+      "title_original": "China passes financial law to boost investor protections, curb illegal activity",
+      "summary_pl": "Wiadomość rynkowa (Investing.com Economy) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "category": "MAKRO",
+      "impact": 1,
+      "direction": "SPADKOWY",
+      "wplyw": 1,
+      "wplyw_pl": "minimalny",
+      "wplyw_powod": "pozostałe (spóźniona)",
+      "wplyw_spozniona": true,
+      "pierwsza_publikacja": "2026-12-31T11:01+00:00",
+      "sentiment_pl": "NIEKORZYSTNA",
+      "published_at": "2026-12-31T09:53+01:00",
+      "datetime_pl": "31.12.2026 09:53",
+      "source": "Investing.com Economy",
+      "url": "https://www.investing.com/news/economy-news/china-passes-financial-law-to-boost-investor-protections-curb-illegal-activity-5108529",
+      "ai": "fallback"
     },
     {
       "id": "b83954f03725b139",
@@ -4263,7 +4283,7 @@
       "date_pl": "czwartek, 31.12.2026",
       "headline_pl": "Rentowność 10-letnich obligacji USA przekracza 5,1% po skoku cen ropy; Amerykańskie linie lotnicze apelują do Trumpa",
       "headline_source": "fallback",
-      "items_sig": "30bed9849db1",
+      "items_sig": "9cbb76d5a08b",
       "items": [
         {
           "id": "85586466e308011e",
@@ -4445,6 +4465,26 @@
           "source": "CNBC Top News",
           "url": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html",
           "ai": "gemini"
+        },
+        {
+          "id": "2a41f797f065dca6",
+          "title_pl": "Chiny uchwalają prawo finansowe, aby zwiększyć ochronę inwestorów i ograniczyć nielegalną działalność",
+          "title_original": "China passes financial law to boost investor protections, curb illegal activity",
+          "summary_pl": "Wiadomość rynkowa (Investing.com Economy) dotycząca spółek lub nastrojów na giełdzie USA.",
+          "category": "MAKRO",
+          "impact": 1,
+          "direction": "SPADKOWY",
+          "wplyw": 1,
+          "wplyw_pl": "minimalny",
+          "wplyw_powod": "pozostałe (spóźniona)",
+          "wplyw_spozniona": true,
+          "pierwsza_publikacja": "2026-12-31T11:01+00:00",
+          "sentiment_pl": "NIEKORZYSTNA",
+          "published_at": "2026-12-31T09:53+01:00",
+          "datetime_pl": "31.12.2026 09:53",
+          "source": "Investing.com Economy",
+          "url": "https://www.investing.com/news/economy-news/china-passes-financial-law-to-boost-investor-protections-curb-illegal-activity-5108529",
+          "ai": "fallback"
         },
         {
           "id": "b83954f03725b139",
