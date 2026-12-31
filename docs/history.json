@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-31T09:11:07+01:00",
-  "updated_label": "Historia zaktualizowana: 31.12.2026 09:11 (czas PL)",
+  "updated_at": "2026-12-31T09:16:05+01:00",
+  "updated_label": "Historia zaktualizowana: 31.12.2026 09:16 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2026-12-31T08:01:37+00:00",
   "last_headline_attempt_at": "2026-12-31T08:01:37+00:00",
@@ -65,6 +65,27 @@
       "datetime_pl": "31.12.2026 08:51",
       "source": "Google News Geopolitics / MiGFlug",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSXY0SE91QW1TSzFIWUptX1lnUjZuN0x6djlQX1lBejYzZ0I5WTNBdzlGUXlrVmVhcWh2UzRuQU9LUnJQc1BwNUxYVFBIZTllNkNHNzB2VFpZblVSenU5eGdFSHk4aElDWklMX3hNWEtvMU4tMmJyMjVUYlgxRzFXbU5JbTFyLVF5dGMwanZHM1hXRGlGc2F3QktuRE1xVm51SFpuYXln?oc=5",
+      "ai": "fallback"
+    },
+    {
+      "market_contradiction": true,
+      "id": "4808c0a797b5921d",
+      "title_pl": "Wall Street kończy skrócony tydzień wzrostami, a akcje spółek z branży sztucznej inteligencji odrabiają straty pomimo negatywnego wpływu Nvidii",
+      "title_original": "Wall Street Rallies to Close Shortened Week as AI Stocks Rebound Despite Nvidia Drag",
+      "summary_pl": "Ogólny opis ruchu rynku z chwili publikacji; nie odpowiada obecnemu ruchowi indeksu.",
+      "category": "RYNEK",
+      "impact": 1,
+      "direction": "NEUTRALNY",
+      "wplyw": 1,
+      "wplyw_pl": "minimalny",
+      "wplyw_powod": "opis rynku (spóźniona, agregator)",
+      "wplyw_spozniona": true,
+      "pierwsza_publikacja": "2026-12-31T08:16+00:00",
+      "sentiment_pl": "NEUTRALNA",
+      "published_at": "2026-12-31T08:26+01:00",
+      "datetime_pl": "31.12.2026 08:26",
+      "source": "Google News Fed / Vocal",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORWw1UzJ5SURsRGNMTlVIQmFQMjA1RVh5YTVXOURSZElIWmo3YWpHRGozVTNtbm9RazJYUTRfeXhtakNoMHY3aE0ySVFWLWlVT21oUlU3V3UyNDZmVG8wVlRWQThZWmxITWNoX0wwYVJkMXBiWk54ajQ2emhwTDY4S1JYUHU0Yjc1SkxLSGd2eVhQNm5lX3lRR0xvOE1yVmdoS2ZRUmxRYlpsWWpULWV2OVJB?oc=5",
       "ai": "fallback"
     },
     {
@@ -4061,7 +4082,7 @@
       "date_pl": "czwartek, 31.12.2026",
       "headline_pl": "Amerykańskie linie lotnicze apelują do Trumpa; Gotówka, łapówki i objęte ograniczeniami chipy Nvidia",
       "headline_source": "fallback",
-      "items_sig": "3de167702803",
+      "items_sig": "dbe66f8d60e9",
       "items": [
         {
           "id": "d2ae41821d2a0fa8",
@@ -4121,6 +4142,27 @@
           "datetime_pl": "31.12.2026 08:51",
           "source": "Google News Geopolitics / MiGFlug",
           "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSXY0SE91QW1TSzFIWUptX1lnUjZuN0x6djlQX1lBejYzZ0I5WTNBdzlGUXlrVmVhcWh2UzRuQU9LUnJQc1BwNUxYVFBIZTllNkNHNzB2VFpZblVSenU5eGdFSHk4aElDWklMX3hNWEtvMU4tMmJyMjVUYlgxRzFXbU5JbTFyLVF5dGMwanZHM1hXRGlGc2F3QktuRE1xVm51SFpuYXln?oc=5",
+          "ai": "fallback"
+        },
+        {
+          "market_contradiction": true,
+          "id": "4808c0a797b5921d",
+          "title_pl": "Wall Street kończy skrócony tydzień wzrostami, a akcje spółek z branży sztucznej inteligencji odrabiają straty pomimo negatywnego wpływu Nvidii",
+          "title_original": "Wall Street Rallies to Close Shortened Week as AI Stocks Rebound Despite Nvidia Drag",
+          "summary_pl": "Ogólny opis ruchu rynku z chwili publikacji; nie odpowiada obecnemu ruchowi indeksu.",
+          "category": "RYNEK",
+          "impact": 1,
+          "direction": "NEUTRALNY",
+          "wplyw": 1,
+          "wplyw_pl": "minimalny",
+          "wplyw_powod": "opis rynku (spóźniona, agregator)",
+          "wplyw_spozniona": true,
+          "pierwsza_publikacja": "2026-12-31T08:16+00:00",
+          "sentiment_pl": "NEUTRALNA",
+          "published_at": "2026-12-31T08:26+01:00",
+          "datetime_pl": "31.12.2026 08:26",
+          "source": "Google News Fed / Vocal",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORWw1UzJ5SURsRGNMTlVIQmFQMjA1RVh5YTVXOURSZElIWmo3YWpHRGozVTNtbm9RazJYUTRfeXhtakNoMHY3aE0ySVFWLWlVT21oUlU3V3UyNDZmVG8wVlRWQThZWmxITWNoX0wwYVJkMXBiWk54ajQ2emhwTDY4S1JYUHU0Yjc1SkxLSGd2eVhQNm5lX3lRR0xvOE1yVmdoS2ZRUmxRYlpsWWpULWV2OVJB?oc=5",
           "ai": "fallback"
         },
         {

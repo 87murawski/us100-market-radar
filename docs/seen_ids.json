@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-31T08:11:07+00:00",
+  "updated_at": "2026-12-31T08:16:05+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -469,7 +469,8 @@
     "6f76d6388ba8580c": "2026-12-31T08:01:37+00:00",
     "bc834c1728ac77b9": "2026-12-31T08:01:37+00:00",
     "0d9d18f747ff44b2": "2026-12-31T08:05:57+00:00",
-    "d2ae41821d2a0fa8": "2026-12-31T08:11:07+00:00"
+    "d2ae41821d2a0fa8": "2026-12-31T08:11:07+00:00",
+    "4808c0a797b5921d": "2026-12-31T08:16:05+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -915,7 +916,8 @@
     "Cash, Bribes And Restricted Nvidia Chips: Super Micro Lawsuit Lifts Lid On Alleged $2.5 Billion China Smuggling Scheme": "Gotówka, łapówki i objęte ograniczeniami chipy Nvidia: pozew przeciwko Super Micro ujawnia rzekomy proceder przemytu do Chin o wartości 2,5 mld USD",
     "Iran Army: 7 tankers caught fire after hitting naval mines in the Strait of Hormuz since 23:30 on Wednesday - State media": "Armia irańska: Od środy od godz. 23:30 siedem tankowców stanęło w płomieniach po uderzeniu w miny morskie w Cieśninie Ormuz – media państwowe",
     "Secret RAND Study: US Missile Stocks Run Low": "Tajne badanie RAND: amerykańskie zapasy pocisków kurczą się",
-    "Trump Signs DEATH BETS Act: War, Assassination and Death Contracts Banned": "Trump podpisuje ustawę DEATH BETS Act: zakazane wojny, zamachy i umowy o śmierć"
+    "Trump Signs DEATH BETS Act: War, Assassination and Death Contracts Banned": "Trump podpisuje ustawę DEATH BETS Act: zakazane wojny, zamachy i umowy o śmierć",
+    "Wall Street Rallies to Close Shortened Week as AI Stocks Rebound Despite Nvidia Drag": "Wall Street kończy skrócony tydzień wzrostami, a akcje spółek z branży sztucznej inteligencji odrabiają straty pomimo negatywnego wpływu Nvidii"
   },
   "notified_events": [
     {
@@ -2438,6 +2440,14 @@
       "title_pl": "Trump podpisuje ustawę DEATH BETS Act: zakazane wojny, zamachy i umowy o śmierć",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE53TlJwRFlNVmpiMFh2VmZJSGY0QUZlS19MS2ZMQ1ZHVVUxcEJiemt4bkl1b1dJbVktaG4zUzNSRjFOSXVINEhWUUVLR0NJblNmZDdFS0UxOFJpd3hvVENiSDdzVUlfOE42MVpHemVrS1EzS3BqTkNkMDJPMGdROGc?oc=5",
       "published_at": "2026-12-31T09:07+01:00",
+      "impact": 1
+    },
+    {
+      "id": "4808c0a797b5921d",
+      "title_original": "Wall Street Rallies to Close Shortened Week as AI Stocks Rebound Despite Nvidia Drag",
+      "title_pl": "Wall Street kończy skrócony tydzień wzrostami, a akcje spółek z branży sztucznej inteligencji odrabiają straty pomimo negatywnego wpływu Nvidii",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORWw1UzJ5SURsRGNMTlVIQmFQMjA1RVh5YTVXOURSZElIWmo3YWpHRGozVTNtbm9RazJYUTRfeXhtakNoMHY3aE0ySVFWLWlVT21oUlU3V3UyNDZmVG8wVlRWQThZWmxITWNoX0wwYVJkMXBiWk54ajQ2emhwTDY4S1JYUHU0Yjc1SkxLSGd2eVhQNm5lX3lRR0xvOE1yVmdoS2ZRUmxRYlpsWWpULWV2OVJB?oc=5",
+      "published_at": "2026-12-31T08:26+01:00",
       "impact": 1
     }
   ],
