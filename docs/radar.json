@@ -1,25 +1,25 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-31T03:01:45+01:00",
-  "updated_time_pl": "03:01",
-  "updated_label": "Aktualizacja: 03:01 (czas PL)",
+  "updated_at": "2026-12-31T03:05:56+01:00",
+  "updated_time_pl": "03:05",
+  "updated_label": "Aktualizacja: 03:06 (czas PL)",
   "market": {
     "symbol": "NQ=F",
-    "label": "US100 (NQ=F · CNBC · notowanie z 03:00, sprzed 1 min · nie XTB)",
-    "price": 27785.0,
-    "price_pl": "27 785,0",
+    "label": "US100 (NQ=F · CNBC · notowanie z 03:04, sprzed 1 min · nie XTB)",
+    "price": 27790.25,
+    "price_pl": "27 790,2",
     "prev_close": 27795.5,
-    "change_pct": -0.038,
-    "change_pl": "-0,04% · vs NQ=F na zamknięciu sesji USA",
+    "change_pct": -0.019,
+    "change_pl": "-0,02% · vs NQ=F na zamknięciu sesji USA",
     "market_open": true,
     "data_stale": false,
     "status": "OTWARTY",
-    "last_trade_pl": "31.12.2026 03:00",
-    "last_trade_ts": 1798682400,
+    "last_trade_pl": "31.12.2026 03:04",
+    "last_trade_ts": 1798682640,
     "day_high": 27843.75,
     "day_low": 27764.5,
     "data_ok": true,
-    "note": "Cena kontraktu futures NQ=F z CNBC: notowanie z 03:00, sprzed 1 min; może różnić się od XTB. Tendencja i strzałka 'teraz' są liczone z NQ=F. Zmiana vs NQ=F na zamknięciu sesji USA: 27 795,50.",
+    "note": "Cena kontraktu futures NQ=F z CNBC: notowanie z 03:04, sprzed 1 min; może różnić się od XTB. Tendencja i strzałka 'teraz' są liczone z NQ=F. Zmiana vs NQ=F na zamknięciu sesji USA: 27 795,50.",
     "live_qqq": null,
     "change_reference": "vs NQ=F na zamknięciu sesji USA",
     "delay_minutes": 1,
@@ -28,11 +28,11 @@
     "day_range_provider": "CNBC",
     "change_basis": {
       "symbol": "NQ=F",
-      "price": 27785.0,
+      "price": 27790.25,
       "reference": 27795.5
     },
     "futures_feed": {
-      "problem": "cena NQ=F z Yahoo ma 56 min",
+      "problem": "cena NQ=F z Yahoo ma 61 min",
       "attempts": [
         "Yahoo 5m/2d: błąd ValueError",
         "Yahoo 15m/1d query2: błąd ValueError",
@@ -44,16 +44,16 @@
   },
   "trend": {
     "status": "BRAK PRZEWAGI",
-    "basis": "Trend: NQ=F (notowanie z 03:00, sprzed 1 min) · 15m",
-    "detail": "EMA20 < EMA50 · RSI 45",
-    "ema5": 27787.33,
-    "ema20": 27792.92,
-    "ema50": 27855.52,
-    "rsi14": 44.9,
-    "atr14": 40.37,
-    "ema_gap_atr": -1.551,
-    "ema20_slope_1h": -3.39,
-    "close_15m": 27785.0,
+    "basis": "Trend: NQ=F (notowanie z 03:04, sprzed 1 min) · 15m",
+    "detail": "EMA20 < EMA50 · RSI 46",
+    "ema5": 27789.08,
+    "ema20": 27793.42,
+    "ema50": 27855.73,
+    "rsi14": 46.1,
+    "atr14": 40.53,
+    "ema_gap_atr": -1.537,
+    "ema20_slope_1h": -2.89,
+    "close_15m": 27790.25,
     "strength": 50,
     "confirmed": false,
     "edge_strong": false,
@@ -63,7 +63,7 @@
       "status": "KONSOLIDACJA",
       "label": "teraz",
       "basis": "1m · ostatnie 25 min · NQ=F",
-      "bar_ts": 1798682400,
+      "bar_ts": 1798682640,
       "range_high": 27810.0,
       "range_low": 27772.0,
       "source": "NQ=F"
@@ -552,10 +552,10 @@
       "Yahoo Finance NVDA: 20",
       "Yahoo Finance AAPL: 20",
       "Yahoo Finance MSFT: 20",
-      "Google News Nasdaq: 100",
+      "Google News Nasdaq: BLAD HTTPError",
       "Google News Fed: 100",
       "Google News Big Tech: 100",
-      "Google News Geopolitics: 63",
+      "Google News Geopolitics: 60",
       "Federal Reserve: 20"
     ],
     "push_sent": [],
@@ -745,15 +745,20 @@
   },
   "health": {
     "status": "warning",
-    "checked_at": "2026-12-31T03:01:53+01:00",
-    "message_pl": "Radar działa z ograniczeniami: Problem z podstawowym kanałem kontraktów: cena NQ=F z Yahoo ma 56 min. Radar automatycznie używa zapasowych danych: CNBC @ND.1 1D. Analiza AI jest chwilowo niedostępna; radar używa analizy wyliczanej automatycznie.",
+    "checked_at": "2026-12-31T03:06:00+01:00",
+    "message_pl": "Radar działa z ograniczeniami: Problem z podstawowym kanałem kontraktów: cena NQ=F z Yahoo ma 61 min. Radar automatycznie używa zapasowych danych: CNBC @ND.1 1D. Niedostępne źródła wiadomości: 1 z 18. Analiza AI jest chwilowo niedostępna; radar używa analizy wyliczanej automatycznie.",
     "issues": [
       {
         "code": "futures_feed",
         "severity": "critical",
-        "message": "Problem z podstawowym kanałem kontraktów: cena NQ=F z Yahoo ma 56 min. Radar automatycznie używa zapasowych danych: CNBC @ND.1 1D.",
+        "message": "Problem z podstawowym kanałem kontraktów: cena NQ=F z Yahoo ma 61 min. Radar automatycznie używa zapasowych danych: CNBC @ND.1 1D.",
         "auto_fallback": true,
         "fallback_source": "CNBC @ND.1 1D"
+      },
+      {
+        "code": "feeds_partial",
+        "severity": "warning",
+        "message": "Niedostępne źródła wiadomości: 1 z 18."
       },
       {
         "code": "ai",
@@ -762,15 +767,13 @@
       }
     ],
     "auto_fixes": [
-      "automatyczne źródło zapasowe: CNBC @ND.1 1D",
-      "poprawiono język analizy",
-      "zastąpiono analizę tekstem wyliczonym z danych: brak oznaczenia nie XTB"
+      "automatyczne źródło zapasowe: CNBC @ND.1 1D"
     ],
     "price_checks": [
       {
         "source": "^NDX",
         "type": "cena kontraktu względem indeksu",
-        "difference_pct": 0.834,
+        "difference_pct": 0.853,
         "ok": true
       }
     ],
