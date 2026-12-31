@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-31T08:05:57+00:00",
+  "updated_at": "2026-12-31T08:11:07+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -468,7 +468,8 @@
     "82071ae5ad9dd285": "2026-12-31T07:43:24+00:00",
     "6f76d6388ba8580c": "2026-12-31T08:01:37+00:00",
     "bc834c1728ac77b9": "2026-12-31T08:01:37+00:00",
-    "0d9d18f747ff44b2": "2026-12-31T08:05:57+00:00"
+    "0d9d18f747ff44b2": "2026-12-31T08:05:57+00:00",
+    "d2ae41821d2a0fa8": "2026-12-31T08:11:07+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -913,7 +914,8 @@
     "Anthropic Fell 4.2% on Its First Day in the Nasdaq-100 After a 13% Jump": "Anthropic spadł o 4,2% pierwszego dnia notowania w indeksie Nasdaq-100 po wzroście o 13%",
     "Cash, Bribes And Restricted Nvidia Chips: Super Micro Lawsuit Lifts Lid On Alleged $2.5 Billion China Smuggling Scheme": "Gotówka, łapówki i objęte ograniczeniami chipy Nvidia: pozew przeciwko Super Micro ujawnia rzekomy proceder przemytu do Chin o wartości 2,5 mld USD",
     "Iran Army: 7 tankers caught fire after hitting naval mines in the Strait of Hormuz since 23:30 on Wednesday - State media": "Armia irańska: Od środy od godz. 23:30 siedem tankowców stanęło w płomieniach po uderzeniu w miny morskie w Cieśninie Ormuz – media państwowe",
-    "Secret RAND Study: US Missile Stocks Run Low": "Tajne badanie RAND: amerykańskie zapasy pocisków kurczą się"
+    "Secret RAND Study: US Missile Stocks Run Low": "Tajne badanie RAND: amerykańskie zapasy pocisków kurczą się",
+    "Trump Signs DEATH BETS Act: War, Assassination and Death Contracts Banned": "Trump podpisuje ustawę DEATH BETS Act: zakazane wojny, zamachy i umowy o śmierć"
   },
   "notified_events": [
     {
@@ -2266,9 +2268,9 @@
       "id": "11c9c4cc93bf0974",
       "title_original": "Google's Quiet AI Chip Surge Puts Nvidia Stock on Alert",
       "title_pl": "Cichy wzrost chipów AI od Google stawia akcje Nvidia w stan gotowości",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNaldQc0hncEtqVTAwTTdEbEFJbmh6Q1VDNVp1MFBJUzJSbVBtSmFnemtlZGZxem9yaXIwZ1VYVGpEYVFPc0w5WDJWa3E0R19pWUpGZk5oMERCbVFCMDMzQkNOYjIxaERIOFVDeURwWXgxcnZpMlZlM2U2anpUWG1xVVdTUjdUNG82OUZjWUhsSGdwaTVmUGc?oc=5",
+      "url": "https://finance.yahoo.com/technology/ai/articles/googles-quiet-ai-chip-surge-231016023.html?.tsrc=rss",
       "published_at": "2026-12-31T00:10+01:00",
-      "impact": 1
+      "impact": 2
     },
     {
       "id": "dc29bcbc085c0d1c",
@@ -2428,6 +2430,14 @@
       "title_pl": "Tajne badanie RAND: amerykańskie zapasy pocisków kurczą się",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSXY0SE91QW1TSzFIWUptX1lnUjZuN0x6djlQX1lBejYzZ0I5WTNBdzlGUXlrVmVhcWh2UzRuQU9LUnJQc1BwNUxYVFBIZTllNkNHNzB2VFpZblVSenU5eGdFSHk4aElDWklMX3hNWEtvMU4tMmJyMjVUYlgxRzFXbU5JbTFyLVF5dGMwanZHM1hXRGlGc2F3QktuRE1xVm51SFpuYXln?oc=5",
       "published_at": "2026-12-31T08:51+01:00",
+      "impact": 1
+    },
+    {
+      "id": "d2ae41821d2a0fa8",
+      "title_original": "Trump Signs DEATH BETS Act: War, Assassination and Death Contracts Banned",
+      "title_pl": "Trump podpisuje ustawę DEATH BETS Act: zakazane wojny, zamachy i umowy o śmierć",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE53TlJwRFlNVmpiMFh2VmZJSGY0QUZlS19MS2ZMQ1ZHVVUxcEJiemt4bkl1b1dJbVktaG4zUzNSRjFOSXVINEhWUUVLR0NJblNmZDdFS0UxOFJpd3hvVENiSDdzVUlfOE42MVpHemVrS1EzS3BqTkNkMDJPMGdROGc?oc=5",
+      "published_at": "2026-12-31T09:07+01:00",
       "impact": 1
     }
   ],
