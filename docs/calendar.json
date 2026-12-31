@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-31T14:54:02+01:00",
-  "updated_label": "Kalendarz zaktualizowany: 31.12.2026 14:54 (czas PL)",
+  "updated_at": "2026-12-31T15:01:34+01:00",
+  "updated_label": "Kalendarz zaktualizowany: 31.12.2026 15:01 (czas PL)",
   "timezone": "Europe/Warsaw",
   "note": "Godziny w czasie polskim. Przypomnienie ok. 15 minut przed wydarzeniami o wysokiej ważności.",
   "sources": [
@@ -12,20 +12,6 @@
     "Fed: ok"
   ],
   "events": [
-    {
-      "id": "9686f79bd12b",
-      "title_pl": "Ceny domów S&P/Case-Shiller",
-      "time_utc": "2026-12-29T14:00+00:00",
-      "time_pl": "2026-12-29T15:00+01:00",
-      "date": "2026-12-29",
-      "hour_pl": "15:00",
-      "date_pl": "wtorek, 29.12.2026",
-      "importance": "średnia",
-      "reminder": false,
-      "forecast": "2.4%",
-      "previous": "2.6%",
-      "source": "Forex Factory"
-    },
     {
       "id": "5b79e56fef42",
       "title_pl": "Chicago PMI",
