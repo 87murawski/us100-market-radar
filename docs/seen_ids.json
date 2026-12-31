@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-31T21:25:52+00:00",
+  "updated_at": "2026-12-31T21:31:18+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -541,7 +541,8 @@
     "87f6964f1eeb77ee": "2026-12-31T20:25:50+00:00",
     "831edf0ed903dc6a": "2026-12-31T20:46:04+00:00",
     "b5f66ec8a6cb4a61": "2026-12-31T21:21:04+00:00",
-    "09482c86fd02d7bf": "2026-12-31T21:25:52+00:00"
+    "09482c86fd02d7bf": "2026-12-31T21:25:52+00:00",
+    "40bae2edf12bf9a2": "2026-12-31T21:31:18+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -1063,7 +1064,8 @@
     "Copper Stocks Rally as Trump Imposes Tariffs on Refined Copper Imports": "Akcje miedzi rosną po tym, jak Trump nakłada cła na import miedzi rafinowanej",
     "Dow, S&P 500 and Nasdaq close lower, as stocks end turbulent 2026 on a down note": "Dow, S&P 500 i Nasdaq zamykają się w dół, ponieważ giełdy kończą burzliwy rok 2026 notą spadkową",
     "White House posts revised proclamation removing reference to 35% tariffs on Canadian passenger vehicles and core auto parts": "Biały Dom publikuje zmienioną proklamację, w której usuwa odniesienia do 35% ceł na kanadyjskie samochody osobowe i podstawowe części samochodowe",
-    "Trump does not specify effective date for higher Canada tariffs": "Trump nie określa daty wejścia w życie wyższych ceł w Kanadzie"
+    "Trump does not specify effective date for higher Canada tariffs": "Trump nie określa daty wejścia w życie wyższych ceł w Kanadzie",
+    "Morgan Stanley sees three Fed rate hikes by April as inflation fears grow": "Morgan Stanley przewiduje trzy podwyżki stóp procentowych Fed do kwietnia w miarę wzrostu obaw inflacyjnych"
   },
   "notified_events": [
     {
@@ -2846,6 +2848,14 @@
       "title_pl": "Biały Dom publikuje zmienioną proklamację, w której usuwa odniesienia do 35% ceł na kanadyjskie samochody osobowe i podstawowe części samochodowe",
       "url": "https://www.financialjuice.com/News/9913308/White-House-posts-revised-proclamation-removing-reference-to-35-tariffs-on-Canadian-passenger-vehicles-and-core-auto-parts.aspx?xy=rss",
       "published_at": "2026-12-31T22:25+01:00",
+      "impact": 3
+    },
+    {
+      "id": "40bae2edf12bf9a2",
+      "title_original": "Morgan Stanley sees three Fed rate hikes by April as inflation fears grow",
+      "title_pl": "Morgan Stanley przewiduje trzy podwyżki stóp procentowych Fed do kwietnia w miarę wzrostu obaw inflacyjnych",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdTFtNWV1TVkxa1dvdDdHUnR1VXpQYWtlWTRqOElPWTc0Z1NidWhWZVdSMHo4S3RIbmxkQzRFTVRCVG1zTVo5WXExMC1uYU96NFFCbmk0UjVUdDVIWERtTHFvb0E2NXloRVpJSXg3MFNCVTg4eFREMFVUeUVrZF9vQlNjUVpycmN1VG5vNGk5Q0dJR09vTllqWTlPOWJZUTRaWmo3RWZCLUZQWmczVDc5bVVn?oc=5",
+      "published_at": "2026-12-31T22:28+01:00",
       "impact": 3
     }
   ],
