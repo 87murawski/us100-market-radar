@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-31T19:35:54+00:00",
+  "updated_at": "2026-12-31T19:41:06+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -534,7 +534,8 @@
     "3b3ec40fbb930105": "2026-12-31T18:55:51+00:00",
     "d7eb908cd320b4d0": "2026-12-31T19:01:37+00:00",
     "385931bc7250101d": "2026-12-31T19:35:54+00:00",
-    "f2cf6cdbbe45e85c": "2026-12-31T19:35:54+00:00"
+    "f2cf6cdbbe45e85c": "2026-12-31T19:35:54+00:00",
+    "407755dc3aa5e362": "2026-12-31T19:41:06+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -1043,7 +1044,8 @@
     "Copper prices jump the most since July 2025 after Trump’s 15% tariff": "Ceny miedzi skaczą najbardziej od lipca 2025 r. po nałożeniu przez Trumpa 15% cła",
     "S&P 500 Slides 1% on Final Day of 2026 as Copper Soars, Oil Jumps: Stock Market Today": "S&P 500 spada o 1% w ostatnim dniu 2026 r. w miarę wzrostu miedzi i skoków ropy: dzisiejsza giełda",
     "US natural gas futures fall around 27% in 2026, its worst year since 2023": "W 2026 r. kontrakty terminowe na gaz ziemny w USA spadną o około 27%, co będzie najgorszym rokiem od 2023 r",
-    "Trump: Been briefed on Israeli intelligence that Cuban drones could target Mar-a-Lago estate - NBC News": "Trump: Został poinformowany przez izraelski wywiad, że kubańskie drony mogą atakować posiadłość Mar-a-Lago – NBC News"
+    "Trump: Been briefed on Israeli intelligence that Cuban drones could target Mar-a-Lago estate - NBC News": "Trump: Został poinformowany przez izraelski wywiad, że kubańskie drony mogą atakować posiadłość Mar-a-Lago – NBC News",
+    "US crude futures rise about 41% in 2026, the most since 2021": "Kontrakty terminowe na ropę naftową w USA wzrosną w 2026 r. o około 41%, najwięcej od 2021 r"
   },
   "notified_events": [
     {
@@ -1790,22 +1792,6 @@
       "url": "https://247wallst.com/investing/2026/12/29/nvidia-is-rigorous-about-consistent-pricing-says-elon-musk-pushing-back-on-talk-of-a-spacex-discount-nvda-stock-has-lost-25-this-year/?.tsrc=rss",
       "published_at": "2026-12-29T20:55+01:00",
       "impact": 2
-    },
-    {
-      "id": "2781a00dd5908995",
-      "title_original": "Brent crude futures settle at $89.37/bbl, down 78 cents, 0.87%",
-      "title_pl": "Ropa Brent spada na zamknięciu o 0,87% do 89,37 USD za baryłkę",
-      "url": "https://www.financialjuice.com/News/9910832/Brent-crude-futures-settle-at-8937bbl-down-78-cents-087.aspx?xy=rss",
-      "published_at": "2026-12-29T20:40+01:00",
-      "impact": 1
-    },
-    {
-      "id": "5f7bee0a0b6a2211",
-      "title_original": "Google, AMD Reportedly Gain Ground On Nvidia As Huang Faces Washington Fallout",
-      "title_pl": "Google i AMD zyskują kosztem Nvidii, podczas gdy Huang mierzy się z presją w Waszyngtonie",
-      "url": "https://stocktwits.com/news-articles/markets/equity/google-amd-reportedly-gain-ground-on-nvidia-as-huang-faces-washington-fallout/cNdDcoKRafJ?.tsrc=rss",
-      "published_at": "2026-12-29T20:38+01:00",
-      "impact": 3
     },
     {
       "id": "27ab1ab84ce0a951",
@@ -2849,6 +2835,14 @@
       "title_pl": "W 2026 r. kontrakty terminowe na gaz ziemny w USA spadną o około 27%, co będzie najgorszym rokiem od 2023 r",
       "url": "https://www.financialjuice.com/News/9913242/US-natural-gas-futures-fall-around-27-in-2026-its-worst-year-since-2023.aspx?xy=rss",
       "published_at": "2026-12-31T20:33+01:00",
+      "impact": 2
+    },
+    {
+      "id": "407755dc3aa5e362",
+      "title_original": "US crude futures rise about 41% in 2026, the most since 2021",
+      "title_pl": "Kontrakty terminowe na ropę naftową w USA wzrosną w 2026 r. o około 41%, najwięcej od 2021 r",
+      "url": "https://www.financialjuice.com/News/9913244/US-crude-futures-rise-about-41-in-2026-the-most-since-2021.aspx?xy=rss",
+      "published_at": "2026-12-31T20:36+01:00",
       "impact": 2
     }
   ],
