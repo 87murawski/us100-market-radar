@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2027-01-01T00:16:03+01:00",
-  "updated_label": "Historia zaktualizowana: 01.01.2027 00:16 (czas PL)",
+  "updated_at": "2027-01-01T00:21:02+01:00",
+  "updated_label": "Historia zaktualizowana: 01.01.2027 00:21 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2026-12-31T21:45:58+00:00",
   "last_headline_attempt_at": "2026-12-31T21:45:58+00:00",
@@ -9,9 +9,9 @@
   "items": [
     {
       "id": "d51fbb8902985a05",
-      "title_pl": "Trump nałoży 35% cło na import samochodów z Kanady",
+      "title_pl": "Prezydent Trump zapowiada 35-procentowe cło na kanadyjski import samochodowy",
       "title_original": "Trump to impose 35% tariff on Canadian auto imports",
-      "summary_pl": "Informacja makroekonomiczna (Investing.com Economy), która może wpłynąć na nastroje na Nasdaq 100.",
+      "summary_pl": "Eskalacja napięć handlowych z Kanadą zwiększa presję inflacyjną i ryzyko handlowe dla giełdy.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -25,7 +25,7 @@
       "datetime_pl": "01.01.2027 00:08",
       "source": "Investing.com Economy",
       "url": "https://www.investing.com/news/economy-news/trump-to-impose-35-tariff-on-canadian-auto-imports-5109511",
-      "ai": "fallback"
+      "ai": "gemini"
     },
     {
       "id": "bb8d544b8bd601d9",
@@ -49,9 +49,9 @@
     },
     {
       "id": "32abdf71a4d555e4",
-      "title_pl": "Akcje spadają, a ropa drożeje z powodu obaw o wojnę",
+      "title_pl": "Spadek akcji z powodu rosnących cen ropy naftowej i obaw wojennych",
       "title_original": "Stocks Slide as Oil Surges on Fresh War Worries",
-      "summary_pl": "Rosnące ceny ropy i napięcia geopolityczne negatywnie wpływają na wyceny spółek technologicznych.",
+      "summary_pl": "Drożejąca ropa i obawy przed podwyżkami stóp Fed wywierają silną presję na spadki w sektorze technologicznym.",
       "category": "RYNEK",
       "impact": 1,
       "direction": "SPADKOWY",
@@ -189,9 +189,9 @@
     },
     {
       "id": "87f6964f1eeb77ee",
-      "title_pl": "Emir Kataru i Trump rozmawiają o wysiłkach dyplomatycznych ws. deeskalacji",
+      "title_pl": "Emir Kataru i prezydent Trump rozmawiają o deeskalacji konfliktu regionalnego",
       "title_original": "Qatari Emir and Trump discuss in phone call diplomatic efforts to de-escalate and prevent widening of regional conflict - Amiri Diwan",
-      "summary_pl": "Wiadomość nie wskazuje obecnie jednoznacznego kierunku dla US100.",
+      "summary_pl": "Dyplomatyczne próby załagodzenia sytuacji na Bliskim Wschodzie mogą ograniczyć wzrosty cen ropy.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -4460,15 +4460,15 @@
     {
       "date": "2027-01-01",
       "date_pl": "piątek, 01.01.2027",
-      "headline_pl": "Trump nałoży 35% cło na import samochodów z Kanady",
+      "headline_pl": "Prezydent Trump zapowiada 35-procentowe cło na kanadyjski import samochodowy",
       "headline_source": "fallback",
-      "items_sig": "dc20e6d50631",
+      "items_sig": "85e34c30c353",
       "items": [
         {
           "id": "d51fbb8902985a05",
-          "title_pl": "Trump nałoży 35% cło na import samochodów z Kanady",
+          "title_pl": "Prezydent Trump zapowiada 35-procentowe cło na kanadyjski import samochodowy",
           "title_original": "Trump to impose 35% tariff on Canadian auto imports",
-          "summary_pl": "Informacja makroekonomiczna (Investing.com Economy), która może wpłynąć na nastroje na Nasdaq 100.",
+          "summary_pl": "Eskalacja napięć handlowych z Kanadą zwiększa presję inflacyjną i ryzyko handlowe dla giełdy.",
           "category": "RYNEK",
           "impact": 3,
           "direction": "SPADKOWY",
@@ -4482,7 +4482,7 @@
           "datetime_pl": "01.01.2027 00:08",
           "source": "Investing.com Economy",
           "url": "https://www.investing.com/news/economy-news/trump-to-impose-35-tariff-on-canadian-auto-imports-5109511",
-          "ai": "fallback"
+          "ai": "gemini"
         },
         {
           "id": "bb8d544b8bd601d9",
@@ -4511,13 +4511,13 @@
       "date_pl": "czwartek, 31.12.2026",
       "headline_pl": "Rentowność 10-letnich obligacji USA rośnie powyżej 5; Linie lotnicze zawieszają loty na Kubę po amerykańskich uderzeniach militarne",
       "headline_source": "fallback",
-      "items_sig": "1d1c61631b79",
+      "items_sig": "c4448dc20b51",
       "items": [
         {
           "id": "32abdf71a4d555e4",
-          "title_pl": "Akcje spadają, a ropa drożeje z powodu obaw o wojnę",
+          "title_pl": "Spadek akcji z powodu rosnących cen ropy naftowej i obaw wojennych",
           "title_original": "Stocks Slide as Oil Surges on Fresh War Worries",
-          "summary_pl": "Rosnące ceny ropy i napięcia geopolityczne negatywnie wpływają na wyceny spółek technologicznych.",
+          "summary_pl": "Drożejąca ropa i obawy przed podwyżkami stóp Fed wywierają silną presję na spadki w sektorze technologicznym.",
           "category": "RYNEK",
           "impact": 1,
           "direction": "SPADKOWY",
@@ -4655,9 +4655,9 @@
         },
         {
           "id": "87f6964f1eeb77ee",
-          "title_pl": "Emir Kataru i Trump rozmawiają o wysiłkach dyplomatycznych ws. deeskalacji",
+          "title_pl": "Emir Kataru i prezydent Trump rozmawiają o deeskalacji konfliktu regionalnego",
           "title_original": "Qatari Emir and Trump discuss in phone call diplomatic efforts to de-escalate and prevent widening of regional conflict - Amiri Diwan",
-          "summary_pl": "Wiadomość nie wskazuje obecnie jednoznacznego kierunku dla US100.",
+          "summary_pl": "Dyplomatyczne próby załagodzenia sytuacji na Bliskim Wschodzie mogą ograniczyć wzrosty cen ropy.",
           "category": "RYNEK",
           "impact": 3,
           "direction": "NEUTRALNY",
