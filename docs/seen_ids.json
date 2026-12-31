@@ -2668,12 +2668,12 @@
     {
       "id": "15e37a1063ba1cf7",
       "title_original": "US Continued Jobless Claims Actual 1.637M (Forecast 1.6545M, Previous 1.652M, Revised 1.638M)",
-      "title_pl": "Wnioski o zasiłek dla bezrobotnych (USA): 1,637 mln (prognoza 1,6545 mln, poprzednio 1,652 mln), poniżej prognozy",
+      "title_pl": "Osoby nadal pobierające zasiłek dla bezrobotnych (USA): 1,637 mln (prognoza 1,6545 mln, poprzednio 1,652 mln), poniżej prognozy",
       "url": "https://www.financialjuice.com/News/9912946/US-Continued-Jobless-Claims-Actual-1637M-Forecast-16545M-Previous-1652M-Revised-1638M.aspx?xy=rss",
       "published_at": "2026-12-31T14:30+01:00",
       "impact": 1,
       "macro_actual": {
-        "label_pl": "Wnioski o zasiłek dla bezrobotnych (USA)",
+        "label_pl": "Osoby nadal pobierające zasiłek dla bezrobotnych (USA)",
         "actual": "1.637M",
         "forecast": "1.6545M",
         "previous": "1.652M",
@@ -2682,7 +2682,7 @@
         "surprise_pl": "poniżej prognozy",
         "impact": 3,
         "direction": "NEUTRALNY",
-        "title_pl": "Wnioski o zasiłek dla bezrobotnych (USA): 1,637M (prognoza 1,6545M, poprzednio 1,652M) – poniżej prognozy"
+        "title_pl": "Osoby nadal pobierające zasiłek dla bezrobotnych (USA): 1,637M (prognoza 1,6545M, poprzednio 1,652M) – poniżej prognozy"
       }
     },
     {

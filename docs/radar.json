@@ -154,14 +154,14 @@
       "title_original": "US Continued Jobless Claims Actual 1.637M (Forecast 1.6545M, Previous 1.652M, Revised 1.638M)",
       "published_at": "2026-12-31T14:30+01:00",
       "time_pl": "14:30",
-      "title_pl": "Wnioski o zasiłek dla bezrobotnych (USA): 1,637 mln (prognoza 1,6545 mln, poprzednio 1,652 mln), poniżej prognozy",
-      "summary_pl": "Odczyt makro USA (FinancialJuice): Wnioski o zasiłek dla bezrobotnych (USA): 1,637 mln (prognoza 1,6545 mln, poprzednio 1,652 mln), poniżej prognozy.",
+      "title_pl": "Osoby nadal pobierające zasiłek dla bezrobotnych (USA): 1,637 mln (prognoza 1,6545 mln, poprzednio 1,652 mln), poniżej prognozy",
+      "summary_pl": "Odczyt makro USA (FinancialJuice): Osoby nadal pobierające zasiłek dla bezrobotnych (USA): 1,637 mln (prognoza 1,6545 mln, poprzednio 1,652 mln), poniżej prognozy.",
       "category": "MAKRO",
       "impact": 1,
       "direction": "NEUTRALNY",
       "ai": "macro",
       "macro_actual": {
-        "label_pl": "Wnioski o zasiłek dla bezrobotnych (USA)",
+        "label_pl": "Osoby nadal pobierające zasiłek dla bezrobotnych (USA)",
         "actual": "1.637M",
         "forecast": "1.6545M",
         "previous": "1.652M",
@@ -170,7 +170,7 @@
         "surprise_pl": "poniżej prognozy",
         "impact": 3,
         "direction": "NEUTRALNY",
-        "title_pl": "Wnioski o zasiłek dla bezrobotnych (USA): 1,637M (prognoza 1,6545M, poprzednio 1,652M) – poniżej prognozy"
+        "title_pl": "Osoby nadal pobierające zasiłek dla bezrobotnych (USA): 1,637M (prognoza 1,6545M, poprzednio 1,652M) – poniżej prognozy"
       },
       "pierwsza_publikacja": "2026-12-31T14:55+00:00",
       "wplyw_spozniona": true,
@@ -501,7 +501,7 @@
     }
   ],
   "analysis": {
-    "text_pl": "(15:56) ^NDX na żywo: 27 356,7 (-0,72% dziś), nie XTB; zakres dnia 27 321,8 (15:45) do 27 536,7 (15:30) według ^NDX. Najbliższe poziomy w skali ^NDX: wsparcie 27 321,8 (dołek dnia z 15:45), opór 27 374,6 (lokalny dołek 15m z 30.12 20:30). Tendencja 15m jest spadkowa, przewagę mają sprzedający (RSI 34). Ważny odczyt makro (14:30): Wnioski o zasiłek dla bezrobotnych (USA): 1,637 mln (prognoza 1,6545 mln, poprzednio 1,652 mln), poniżej prognozy; wiadomość (13:00): „Wall Street zmierza ku najsłabszemu roku od 2022 z powodu obaw o sztuczną inteligencję i podwyżki stóp”; w ciągu 60 min makro: Zapasy gazu w USA (EIA) o 16:30.",
+    "text_pl": "(15:56) ^NDX na żywo: 27 356,7 (-0,72% dziś), nie XTB; zakres dnia 27 321,8 (15:45) do 27 536,7 (15:30) według ^NDX. Najbliższe poziomy w skali ^NDX: wsparcie 27 321,8 (dołek dnia z 15:45), opór 27 374,6 (lokalny dołek 15m z 30.12 20:30). Tendencja 15m jest spadkowa, przewagę mają sprzedający (RSI 34). Ważny odczyt makro (14:30): Osoby nadal pobierające zasiłek dla bezrobotnych (USA): 1,637 mln (prognoza 1,6545 mln, poprzednio 1,652 mln), poniżej prognozy; wiadomość (13:00): „Wall Street zmierza ku najsłabszemu roku od 2022 z powodu obaw o sztuczną inteligencję i podwyżki stóp”; w ciągu 60 min makro: Zapasy gazu w USA (EIA) o 16:30.",
     "source": "fallback",
     "generated_at_pl": "15:56",
     "generated_at": "2026-12-31T14:56:02+00:00",
@@ -517,7 +517,7 @@
       ],
       "selected_news": [
         "fcaef84bf607f6a2",
-        "Wnioski o zasiłek dla bezrobotnych (USA): 1,637 mln (prognoza 1,6545 mln, poprzednio 1,652 mln), poniżej prognozy"
+        "Osoby nadal pobierające zasiłek dla bezrobotnych (USA): 1,637 mln (prognoza 1,6545 mln, poprzednio 1,652 mln), poniżej prognozy"
       ],
       "price_provider": "Yahoo Finance"
     },
