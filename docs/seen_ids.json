@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-31T17:01:32+00:00",
+  "updated_at": "2026-12-31T17:05:57+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -1016,11 +1016,6 @@
     "Ivanhoe Electric Stock Surges As Trump’s Copper Tariffs Spark Sector-Wide Rally": "Giełda akcji Ivanhoe Electric po wprowadzeniu przez Trumpa taryf na miedź wywołuje wzrost w całym sektorze"
   },
   "notified_events": [
-    {
-      "id": "56c616a0327d32bf",
-      "title": "Micron, SK Hynix slide as US removes major Chinese chipmaker from military companies list",
-      "at": "2026-12-28T17:01:41+00:00"
-    },
     {
       "id": "395995a7653ccda0",
       "title": "NVIDIA and SK hynix shares fall after Trump declines to sign chip export bill",
@@ -2546,7 +2541,7 @@
       "id": "16f9090b7566cb78",
       "title_original": "US Stock Futures Fall as Copper Tariffs Drive Pre-Market Surge in Copper Stocks",
       "title_pl": "Kontrakty terminowe na akcje w USA spadają pod wpływem ceł na miedź",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQVnhUUUp1a1dTQ2pBV2hLWmhXQmRZekg3ZHpGRmMwRzFwa1FPaUc0Nk9OelQ3U19zRzBXdWhQQU5vbVZMMXZwRFBRMDZwMUo0Q1ppWW1DNWNvenFmN0RZVUlCbWRJLTJ0b2dRTUdsdmV3S1piWlBlOU1TNURZSlRGWDhKVHhSU280aXZKN0ExSGpnOWstZFpORV9SOXFUM2hURjJjZTVVZjZPd0ZWM0lHNW5QZGxDSXVpNnVIN0p5QVRSeXY4cG40WDlIU1N6VC11REZUdlpzdw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNLUhwTUpfSFF0eEJLRkVkRXV2SjBXdkM2bHM0Tjg1QTVWMHFOelRWSk1qbXhnb1ExQVNNdDl4cThvaXBrSmZ5UnFKaG93cnpDREw3M1FiMVVDekhCZUtLY0tXLUdzbUVGdm9zT2J3c0dKNWtibXY2RHNwOFJXZktKN2RKZVhfZmxpRjBfUGlTT1F6Vlg4X0VMbHA4aC1ZeEtheFZEM2QzUUVrNWl3Y01CV2ZvLWE4Z3ZndEJ6MDBQR2JfNHk5ZFpaaV95YlVuLU9rbHAzNG9XeHE?oc=5",
       "published_at": "2026-12-31T12:52+01:00",
       "impact": 2
     },
