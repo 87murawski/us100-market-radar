@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-31T22:01:36+01:00",
-  "updated_label": "Kalendarz zaktualizowany: 31.12.2026 22:01 (czas PL)",
+  "updated_at": "2026-12-31T22:05:51+01:00",
+  "updated_label": "Kalendarz zaktualizowany: 31.12.2026 22:05 (czas PL)",
   "timezone": "Europe/Warsaw",
   "note": "Godziny w czasie polskim. Przypomnienie ok. 15 minut przed wydarzeniami o wysokiej ważności.",
   "sources": [

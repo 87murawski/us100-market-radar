@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-31T21:01:36+00:00",
+  "updated_at": "2026-12-31T21:05:51+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -1058,19 +1058,10 @@
     "Metal Stocks Rally: Hindustan Copper Surges on US Copper Tariffs": "Wzrost cen metali: miedź w Hindustanie gwałtownie rośnie w związku z amerykańskimi taryfami na miedź",
     "Qatari Emir and Trump discuss in phone call diplomatic efforts to de-escalate and prevent widening of regional conflict - Amiri Diwan": "Emir Kataru i Trump omawiają przez telefon wysiłki dyplomatyczne mające na celu deeskalację i zapobieganie rozszerzaniu się konfliktu regionalnego – Amiri Diwan",
     "Markets end 2026 on war fears and fresh tariffs": "Rynki kończą rok 2026 obawami wojennymi i nowymi cłami",
-    "Copper Stocks Rally as Trump Imposes Tariffs on Refined Copper Imports": "Akcje miedzi rosną po tym, jak Trump nakłada cła na import miedzi rafinowanej"
+    "Copper Stocks Rally as Trump Imposes Tariffs on Refined Copper Imports": "Akcje miedzi rosną po tym, jak Trump nakłada cła na import miedzi rafinowanej",
+    "Dow, S&P 500 and Nasdaq close lower, as stocks end turbulent 2026 on a down note": "Dow, S&P 500 i Nasdaq zamykają się w dół, ponieważ giełdy kończą burzliwy rok 2026 notą spadkową"
   },
   "notified_events": [
-    {
-      "id": "ab7d20d50ec23f87",
-      "title": "Dow, S&P 500 and Nasdaq end lower as bill to curb chip exports hurts tech stocks",
-      "at": "2026-12-28T21:05:50+00:00"
-    },
-    {
-      "id": "96527d7d201eeb7e",
-      "title": "Trump on Cuba: Can't be confident we got every last drone.",
-      "at": "2026-12-28T21:05:50+00:00"
-    },
     {
       "id": "dc494afb392a2074",
       "title": "US markets wrap: Stocks fall after Cuba strike and China chip curb",
