@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-31T12:25:47+00:00",
+  "updated_at": "2026-12-31T12:31:34+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -1917,14 +1917,6 @@
       "url": "https://finance.yahoo.com/markets/articles/stock-futures-fall-investors-assess-123722585.html?.tsrc=rss",
       "published_at": "2026-12-29T13:37+01:00",
       "impact": 2
-    },
-    {
-      "id": "91a84c408ee1c8be",
-      "title_original": "S&P 500 Futures Fall in Premarket Trading; Lincoln National, IonQ Lead",
-      "title_pl": "Spadek kontraktów terminowych na S&P 500; największe spadki notują Lincoln National i IonQ",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNXpTLTRZcmt5cVU5UDcySmxJdXp5dnVtVkpVd0JwNTVqTTFNOElMY3JySUhVbEpXdlRqTkZQbzYwLWMtUldtQ3lXRlU1UGRXY0ZwX3ZsOWJVRTdEUkxqSUxNNzBjTTE2QXNkaV9MXzZSeEVfR2dOdWlEcUZGNXJuNE9OVU9wc1FVVm85SFRZNmxhVERaSW9XTF9LZWhuZloyNXU2X2JDVHN6anRnUjFJ?oc=5",
-      "published_at": "2026-12-29T13:30+01:00",
-      "impact": 1
     },
     {
       "id": "27ab1ab84ce0a951",
