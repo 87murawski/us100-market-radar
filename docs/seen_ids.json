@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-31T15:41:11+00:00",
+  "updated_at": "2026-12-31T15:46:19+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -2757,6 +2757,14 @@
       "url": "https://www.investing.com/news/economy-news/wall-st-set-for-weakest-year-since-2022-as-ai-jitters-rate-hikes-dent-appetite-5108661",
       "published_at": "2026-12-31T15:48+01:00",
       "impact": 3
+    },
+    {
+      "id": "sudden_spadkowy_20261231_16_1",
+      "title_original": "Sudden move ^NDX -0.74% in 30m",
+      "title_pl": "NAGŁY RUCH: US100 (^NDX) spadł o 0,74% w 30 min",
+      "url": "",
+      "published_at": "2026-12-31T16:41+01:00",
+      "impact": 4
     }
   ],
   "push_retry": {}

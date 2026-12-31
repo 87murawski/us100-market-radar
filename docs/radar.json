@@ -1,21 +1,21 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-31T16:41:11+01:00",
-  "updated_time_pl": "16:41",
-  "updated_label": "Aktualizacja: 16:41 (czas PL)",
+  "updated_at": "2026-12-31T16:46:19+01:00",
+  "updated_time_pl": "16:46",
+  "updated_label": "Aktualizacja: 16:46 (czas PL)",
   "market": {
     "symbol": "^NDX",
     "label": "US100 (^NDX · na żywo · nie XTB)",
-    "price": 27209.38,
-    "price_pl": "27 209,4",
+    "price": 27233.54,
+    "price_pl": "27 233,5",
     "prev_close": 27555.18,
-    "change_pct": -1.255,
-    "change_pl": "-1,25% · vs zamknięcie ^NDX",
+    "change_pct": -1.167,
+    "change_pl": "-1,17% · vs zamknięcie ^NDX",
     "market_open": true,
     "data_stale": false,
     "status": "NA ŻYWO",
-    "last_trade_pl": "31.12.2026 16:41",
-    "last_trade_ts": 1798731668,
+    "last_trade_pl": "31.12.2026 16:46",
+    "last_trade_ts": 1798731977,
     "day_high": 27536.717,
     "day_low": 27208.354,
     "data_ok": true,
@@ -27,7 +27,7 @@
     "day_range_source": "^NDX",
     "day_range_provider": "Yahoo Finance",
     "futures_feed": {
-      "problem": "cena NQ=F z Yahoo ma 36 min",
+      "problem": "cena NQ=F z Yahoo ma 41 min",
       "attempts": [],
       "resolved_by": "^NDX na żywo"
     },
@@ -76,54 +76,34 @@
   },
   "trend": {
     "status": "SPADKOWY",
-    "basis": "Trend na żywo: ^NDX 16:41",
-    "detail": "EMA20 < EMA50 · RSI 30",
-    "ema5": 27292.15,
-    "ema20": 27436.6,
-    "ema50": 27581.44,
-    "rsi14": 29.8,
-    "atr14": 71.69,
-    "ema_gap_atr": -2.02,
-    "ema20_slope_1h": -80.02,
-    "close_15m": 27209.38,
+    "basis": "Trend na żywo: ^NDX 16:46",
+    "detail": "EMA20 < EMA50 · RSI 31",
+    "ema5": 27281.27,
+    "ema20": 27421.25,
+    "ema50": 27569.61,
+    "rsi14": 31.1,
+    "atr14": 68.06,
+    "ema_gap_atr": -2.18,
+    "ema20_slope_1h": -83.53,
+    "close_15m": 27233.54,
     "strength": 0,
     "confirmed": true,
     "edge_strong": true,
     "interval": "15m",
     "source": "^NDX",
-    "source_time_pl": "16:41",
-    "source_change_pct": -1.255,
+    "source_time_pl": "16:46",
+    "source_change_pct": -1.167,
     "move_now": {
       "status": "SPADKOWY",
       "label": "teraz",
       "basis": "1m · ostatnie 25 min · QQQ",
-      "bar_ts": 1798731672,
-      "range_high": 666.1,
-      "range_low": 661.41,
+      "bar_ts": 1798731978,
+      "range_high": 664.9,
+      "range_low": 661.35,
       "source": "QQQ"
     }
   },
   "news": [
-    {
-      "id": "sudden_spadkowy_20261231_16_1",
-      "source": "Alert ruchu (^NDX · nie XTB)",
-      "url": "",
-      "title_original": "Sudden move ^NDX -0.74% in 30m",
-      "published_at": "2026-12-31T16:41+01:00",
-      "time_pl": "16:41",
-      "title_pl": "NAGŁY RUCH: US100 (^NDX) spadł o 0,74% w 30 min",
-      "summary_pl": "bez jednoznacznej przyczyny",
-      "category": "WAŻNE",
-      "impact": 4,
-      "direction": "SPADKOWY",
-      "sentiment_pl": "NIEKORZYSTNA",
-      "ai": "alert",
-      "synthetic": true,
-      "wplyw": 4,
-      "wplyw_pl": "wysoki",
-      "wplyw_powod": "alert rynkowy",
-      "server_verified": true
-    },
     {
       "id": "c9ce55c778e0428c",
       "source": "Investing.com Economy",
@@ -512,14 +492,14 @@
     }
   ],
   "analysis": {
-    "text_pl": "(16:41) ^NDX na żywo: 27 209,4 (-1,25% dziś), nie XTB. W przedziale od 16:11 do 16:41 cena 27 209,4 spadła o 200 pkt (-0,74%), a dołek dnia 27 208,3 odnotowano o 16:41 według ^NDX (szczyt o 15:30 na 27 536,7). Tendencja 15m jest spadkowa, przewagę mają sprzedający przy RSI 30, a najbliższe wsparcie w skali ^NDX to dołek dnia 27 208,3, natomiast opór to 27 374,6. O godzinie 15:48 podano informację o tym, że Wall Street zmierza ku najsłabszemu rokowi od 2022 roku z powodu obaw o sztuczną inteligencję i podwyżki stóp, a dalej warto obserwować utrzymanie poziomu 27 208,3 lub próbę wybicia 27 374,6.",
-    "source": "gemini",
-    "generated_at_pl": "16:41",
-    "generated_at": "2026-12-31T15:41:11+00:00",
+    "text_pl": "(16:46) ^NDX na żywo: 27 233,5 (-1,17% dziś), nie XTB; ostatnio -162 pkt w 30 min, -159 pkt w 60 min; zakres dnia 27 208,3 (16:41) do 27 536,7 (15:30) według ^NDX. Najbliższe poziomy w skali ^NDX: wsparcie 27 208,3 (lokalny dołek 15m z 16:30 / dołek dnia z 16:41), opór 27 374,6 (lokalny dołek 15m z 30.12 20:30). Tendencja 15m jest spadkowa, przewagę mają sprzedający (RSI 31). Ostatnia ważna wiadomość (15:48): „Wall Street zmierza ku najsłabszemu rokowi od 2022 roku z powodu obaw o sztuczną inteligencję i podwyżki stóp”; dalej liczy się utrzymanie 27 208,3 lub wybicie 27 374,6.",
+    "source": "fallback",
+    "generated_at_pl": "16:46",
+    "generated_at": "2026-12-31T15:46:23+00:00",
     "concrete": true,
     "analysis_version": 8,
     "facts_sig": {
-      "price": 27209.38,
+      "price": 27233.54,
       "trend": "SPADKOWY",
       "move_now": "SPADKOWY",
       "price_symbol": "^NDX",
@@ -530,28 +510,28 @@
       ],
       "price_provider": "Yahoo Finance"
     },
-    "refresh_reason": "ruch ceny",
+    "refresh_reason": "dane publikowanej aktualizacji",
     "verified_levels": [
-      27209.38,
+      27233.54,
       27555.18,
       27536.72,
       27208.35,
-      27436.6,
-      27581.4,
+      27421.2,
+      27569.6,
       27374.6,
-      27436.6
+      27421.2,
+      27208.3
     ],
-    "gemini_quote_pl": "^NDX na żywo: 27 209,4 (-1,25% dziś), nie XTB",
     "snapshot": {
-      "updated_at": "2026-12-31T16:41:11+01:00",
-      "quote_pl": "^NDX na żywo: 27 209,4 (-1,25% dziś), nie XTB",
+      "updated_at": "2026-12-31T16:46:19+01:00",
+      "quote_pl": "^NDX na żywo: 27 233,5 (-1,17% dziś), nie XTB",
       "trend_strong": true
     }
   },
   "meta": {
     "ai": "gemini",
     "ai_note": "bez nowych zapytań do Gemini (oszczędzanie limitu)",
-    "news_count": 19,
+    "news_count": 18,
     "feeds": [
       "FinancialJuice: 100",
       "Investing.com Economy: 10",
@@ -563,18 +543,16 @@
       "MarketWatch Bulletins: 10",
       "Yahoo Finance NDX: 20",
       "Yahoo Finance QQQ: 16",
-      "Yahoo Finance NVDA: 20",
+      "Yahoo Finance NVDA: 19",
       "Yahoo Finance AAPL: 20",
       "Yahoo Finance MSFT: 20",
       "Google News Nasdaq: 100",
       "Google News Fed: 100",
-      "Google News Big Tech: BLAD HTTPError",
-      "Google News Geopolitics: 84",
+      "Google News Big Tech: 100",
+      "Google News Geopolitics: 82",
       "Federal Reserve: 20"
     ],
-    "push_sent": [
-      "NAGŁY RUCH: US100 (^NDX) spadł o 0,74% w 30 min"
-    ],
+    "push_sent": [],
     "generator": "us100-market-radar backend",
     "ai_state": {
       "last_attempt_at": "2026-12-31T15:21:07+00:00",
@@ -932,36 +910,33 @@
       "Canada stocks flat on New Year’s Eve, on course to log 11.4% annual gain": "2026-12-31T14:57:54.364641+00:00",
       "Canada stocks flat on New Year's Eve, on course to log 11.4% annual gain": "2026-12-31T14:54:30+00:00",
       "Trump Jolts Metal Markets With 15% Tariff on Refined Copper": "2026-12-31T13:45:47+00:00",
-      "Trump's Cuba strikes raise stakes for Rubio in 2028": "2026-12-30T13:48:53+00:00"
+      "Trump's Cuba strikes raise stakes for Rubio in 2028": "2026-12-30T13:48:53+00:00",
+      "Is Nvidia Stock a Buy Below $145?": "2026-12-31T15:30:02+00:00"
     }
   },
   "health": {
     "status": "warning",
-    "checked_at": "2026-12-31T16:41:22+01:00",
-    "message_pl": "Radar działa z ograniczeniami: Problem z podstawowym kanałem kontraktów: cena NQ=F z Yahoo ma 36 min. Radar automatycznie używa zapasowych danych: ^NDX na żywo. Niedostępne źródła wiadomości: 1 z 18.",
+    "checked_at": "2026-12-31T16:46:23+01:00",
+    "message_pl": "Radar działa z ograniczeniami: Problem z podstawowym kanałem kontraktów: cena NQ=F z Yahoo ma 41 min. Radar automatycznie używa zapasowych danych: ^NDX na żywo.",
     "issues": [
       {
         "code": "futures_feed",
         "severity": "critical",
-        "message": "Problem z podstawowym kanałem kontraktów: cena NQ=F z Yahoo ma 36 min. Radar automatycznie używa zapasowych danych: ^NDX na żywo.",
+        "message": "Problem z podstawowym kanałem kontraktów: cena NQ=F z Yahoo ma 41 min. Radar automatycznie używa zapasowych danych: ^NDX na żywo.",
         "auto_fallback": true,
         "fallback_source": "^NDX na żywo"
-      },
-      {
-        "code": "feeds_partial",
-        "severity": "warning",
-        "message": "Niedostępne źródła wiadomości: 1 z 18."
       }
     ],
     "auto_fixes": [
       "automatyczne źródło zapasowe: ^NDX na żywo",
-      "uzgodniono kierunek lub opis wiadomości"
+      "uzgodniono kierunek lub opis wiadomości",
+      "uzgodniono analizę z ceną publikowanej aktualizacji"
     ],
     "price_checks": [
       {
         "source": "QQQ",
         "type": "zmiana dzienna",
-        "difference_pp": 0.084,
+        "difference_pp": 0.041,
         "ok": true
       }
     ],
@@ -996,7 +971,7 @@
       "cnbc_mismatch": false
     },
     "alerts": {},
-    "prepublish_at": "2026-12-31T16:41:22+01:00"
+    "prepublish_at": "2026-12-31T16:46:23+01:00"
   },
   "suppressed_phone_news": [
     "White House: tariff terms, applicable percentage thresholds to Haiti under section 213a of CBERA effective through Dec. 31, 2028",
@@ -1071,6 +1046,7 @@
     "Canada stocks flat on New Year’s Eve, on course to log 11.4% annual gain",
     "Canada stocks flat on New Year's Eve, on course to log 11.4% annual gain",
     "Trump Jolts Metal Markets With 15% Tariff on Refined Copper",
-    "Trump's Cuba strikes raise stakes for Rubio in 2028"
+    "Trump's Cuba strikes raise stakes for Rubio in 2028",
+    "Is Nvidia Stock a Buy Below $145?"
   ]
 }
