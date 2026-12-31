@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-31T09:01:37+01:00",
-  "updated_label": "Historia zaktualizowana: 31.12.2026 09:01 (czas PL)",
+  "updated_at": "2026-12-31T09:05:57+01:00",
+  "updated_label": "Historia zaktualizowana: 31.12.2026 09:05 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2026-12-31T08:01:37+00:00",
   "last_headline_attempt_at": "2026-12-31T08:01:37+00:00",
@@ -9,9 +9,9 @@
   "items": [
     {
       "id": "6f76d6388ba8580c",
-      "title_pl": "Minister spraw zagranicznych Iranu: Iran jest bardziej niż kiedykolwiek wcześniej gotowy do wojny",
+      "title_pl": "Minister spraw zagranicznych Iranu: Iran jest gotowy na wojnę bardziej niż kiedykolwiek",
       "title_original": "Iran's Foreign Minister: Iran is ready for war more than anytime before",
-      "summary_pl": "Istotna wiadomość rynkowa (FinancialJuice) – warto obserwować reakcję US100.",
+      "summary_pl": "Groźby eskalacji militarnej na Bliskim Wschodzie wywołują ucieczkę inwestorów od aktywów ryzykownych.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -25,13 +25,33 @@
       "datetime_pl": "31.12.2026 08:52",
       "source": "FinancialJuice",
       "url": "https://www.financialjuice.com/News/9912668/Irans-Foreign-Minister-Iran-is-ready-for-war-more-than-anytime-before.aspx?xy=rss",
+      "ai": "gemini"
+    },
+    {
+      "id": "0d9d18f747ff44b2",
+      "title_pl": "Tajne badanie RAND: amerykańskie zapasy pocisków kurczą się",
+      "title_original": "Secret RAND Study: US Missile Stocks Run Low",
+      "summary_pl": "Wiadomość rynkowa (Google News Geopolitics / MiGFlug) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "category": "RYNEK",
+      "impact": 1,
+      "direction": "NEUTRALNY",
+      "wplyw": 1,
+      "wplyw_pl": "minimalny",
+      "wplyw_powod": "pozostałe (agregator)",
+      "wplyw_spozniona": false,
+      "pierwsza_publikacja": "2026-12-31T08:05+00:00",
+      "sentiment_pl": "NEUTRALNA",
+      "published_at": "2026-12-31T08:51+01:00",
+      "datetime_pl": "31.12.2026 08:51",
+      "source": "Google News Geopolitics / MiGFlug",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSXY0SE91QW1TSzFIWUptX1lnUjZuN0x6djlQX1lBejYzZ0I5WTNBdzlGUXlrVmVhcWh2UzRuQU9LUnJQc1BwNUxYVFBIZTllNkNHNzB2VFpZblVSenU5eGdFSHk4aElDWklMX3hNWEtvMU4tMmJyMjVUYlgxRzFXbU5JbTFyLVF5dGMwanZHM1hXRGlGc2F3QktuRE1xVm51SFpuYXln?oc=5",
       "ai": "fallback"
     },
     {
       "id": "bc834c1728ac77b9",
-      "title_pl": "‘Good news’ coming: China teases chip gains at Z.ai amid tightening US curbs",
+      "title_pl": "Chiny zapowiadają postępy w dziedzinie chipów w obliczu zaostrzających się amerykańskich ograniczeń",
       "title_original": "‘Good news’ coming: China teases chip gains at Z.ai amid tightening US curbs",
-      "summary_pl": "Wiadomość rynkowa (Google News Big Tech / South China Morning Post) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "summary_pl": "Rozwój chińskich półprzewodników pomimo sankcji USA rzuca wyzwanie globalnej dominacji amerykańskiego sektora chipów.",
       "category": "RYNEK",
       "impact": 1,
       "direction": "NEUTRALNY",
@@ -45,7 +65,7 @@
       "datetime_pl": "31.12.2026 08:00",
       "source": "Google News Big Tech / South China Morning Post",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWF9ScFZlUURoS2ZRa18xOGVlY2V4ZjZ5ZWIzRWZIdjZfeHJZaE9QS28tZzNWc1RLRG14VW5YQjl4M1I5YWpmNEVZTUI4YkpqREZkRlVMYTZTNEduOXNtMUlZT2ZFSWRfbmpyempKZTRmcDM3cFJXSVVabTZZa0NUd2RlSXBsUVJtY2RQWUNkbGpRWGRWOHZuenowMkpDTHp0UExtVy1QQmh1bGlGWWpJQlowckhTdmxSQTF0ctIBvAFBVV95cUxQLVNhd2VweEVmcW5pSzE2REFsTUpkQ2xPS1VFTG1QcnpQMU1vU0hKQWJlMUFtaV9XMDU0Vzl2UC1iejAxYkdkdFpLXy1RNmh3U04yZVY5V200V1RMMjZ3bm1QUmZyMENrZnJSRjBUaEgwYU53cF9IMFFWNVN2T0RxU0RISTI1TC10QS16RC1OYmgtaWRqYXJYY2NIbkpSUEc4YmhEOVl0MmV1eURuUXhlOVVOOTRPY3o2MzNfOA?oc=5",
-      "ai": "fallback"
+      "ai": "gemini"
     },
     {
       "id": "988a30a5a103371a",
@@ -70,7 +90,7 @@
     },
     {
       "id": "82071ae5ad9dd285",
-      "title_pl": "Armia irańska: Od środy od godz. 23:30 siedem tankowców stanęło w płomieniach po uderzeniu w miny morskie w Cieśninie Ormuz – media państwowe",
+      "title_pl": "Armia Iranu: 7 tankowców zapaliło się po uderzeniu min w Cieśninie Ormuz",
       "title_original": "Iran Army: 7 tankers caught fire after hitting naval mines in the Strait of Hormuz since 23:30 on Wednesday - State media",
       "summary_pl": "Według doniesień doszło do incydentu zagrażającego żegludze w rejonie Cieśniny Ormuz. Ryzyko zakłóceń dostaw i droższej ropy jest niekorzystne dla US100.",
       "category": "RYNEK",
@@ -86,7 +106,7 @@
       "datetime_pl": "31.12.2026 07:20",
       "source": "FinancialJuice",
       "url": "https://www.financialjuice.com/News/9912599/Iran-Army-7-tankers-caught-fire-after-hitting-naval-mines-in-the-Strait-of-Hormuz-since-2330-on-Wednesday---State-media.aspx?xy=rss",
-      "ai": "fallback"
+      "ai": "gemini"
     },
     {
       "id": "a65fd6475b338eb5",
@@ -110,9 +130,9 @@
     },
     {
       "id": "4ea6516433e2c6d3",
-      "title_pl": "Trump nakłada 15% cło na import rafinowanej miedzi od 1 stycznia",
+      "title_pl": "Trump nakłada 15% cło na import miedzi rafinowanej od 1 stycznia",
       "title_original": "Trump imposes 15% tariff on refined copper imports from January 1",
-      "summary_pl": "Nowe cła handlowe mogą napędzić presję kosztową i wpłynąć na nastroje w szerokim sektorze przemysłowo-technologicznym.",
+      "summary_pl": "Nowe cła handlowe potęgują obawy inflacyjne i wpływają na nastroje w globalnym handlu.",
       "category": "RYNEK",
       "impact": 2,
       "direction": "SPADKOWY",
@@ -190,9 +210,9 @@
     },
     {
       "id": "1fd9ece26a499feb",
-      "title_pl": "Koalicja pod wodzą Saudyjczyków: Przechwycono pocisk balistyczny wystrzelony w stronę Rijadu",
+      "title_pl": "Koalicja pod wodzą Saudyjczyków przechwyciła pocisk balistyczny Houthi w kierunku Rijadu",
       "title_original": "Saudi-led coalition: intercepted ballistic missile launched by Yemen's Houthis toward Riyadh",
-      "summary_pl": "Przechwycono pocisk. Napięcie regionalne trwa, ale na razie nie ma bezpośredniego wpływu na US100.",
+      "summary_pl": "Ataki w regionie Zatoki Perskiej zwiększają napięcia geopolityczne i niepewność na rynkach surowcowych.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -210,9 +230,9 @@
     },
     {
       "id": "11c9c4cc93bf0974",
-      "title_pl": "Cichy wzrost popularności chipów AI firmy Google niepokoi inwestorów akcji Nvidii",
+      "title_pl": "Cichy wzrost chipów AI od Google stawia akcje Nvidia w stan gotowości",
       "title_original": "Google's Quiet AI Chip Surge Puts Nvidia Stock on Alert",
-      "summary_pl": "Istotna wiadomość rynkowa (Yahoo Finance NVDA) – warto obserwować reakcję US100.",
+      "summary_pl": "Wiadomość jest korzystna dla US100.",
       "category": "RYNEK",
       "impact": 2,
       "direction": "WZROSTOWY",
@@ -226,12 +246,12 @@
       "datetime_pl": "31.12.2026 00:10",
       "source": "Yahoo Finance NVDA",
       "url": "https://finance.yahoo.com/technology/ai/articles/googles-quiet-ai-chip-surge-231016023.html?.tsrc=rss",
-      "ai": "fallback"
+      "ai": "gemini"
     },
     {
       "market_contradiction": true,
       "id": "e894565624cccc62",
-      "title_pl": "Akcje spółek cyberbezpieczeństwa rosną po kradzieży kodu w Google AI",
+      "title_pl": "Akcje cyberbezpieczeństwa rosną po tym, jak kradzież kodu AI w Google ukazała ryzyko ataku",
       "title_original": "Cybersecurity Stocks Climb After Google AI Code Theft Highlights Attack Risks",
       "summary_pl": "Informacja o ryzyku w dużej spółce technologicznej jest niekorzystna dla US100, mimo wzrostu wąskiego sektora.",
       "category": "RYNEK",
@@ -251,9 +271,9 @@
     },
     {
       "id": "57d9c1163f6f51c1",
-      "title_pl": "Jemeńscy Houthi żądają ewakuacji wieżowca komercyjnego w Rijadzie, uznając go za cel wojskowy",
+      "title_pl": "Jemeńscy Houthi żądają ewakuacji wieżowca komercyjnego w Rijadzie jako celu wojskowego",
       "title_original": "Yemen's Houthis demand evacuation of commercial tower in Riyadh: military spokesperson says it is a military target",
-      "summary_pl": "Houthi żądają ewakuacji. Napięcie regionalne trwa, ale na razie nie ma bezpośredniego wpływu na US100.",
+      "summary_pl": "Groźby ataków na infrastrukturę w Arabii Saudyjskiej nasilają obawy o stabilność regionu i dostawy energii.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -4019,15 +4039,15 @@
     {
       "date": "2026-12-31",
       "date_pl": "czwartek, 31.12.2026",
-      "headline_pl": "Napięcia geopolityczne na Bliskim Wschodzie i obawy o restrykcje handlowe wpływają na rynki technologiczne",
-      "headline_source": "gemini",
-      "items_sig": "1260ed017bc2",
+      "headline_pl": "Amerykańskie linie lotnicze apelują do Trumpa; Gotówka, łapówki i objęte ograniczeniami chipy Nvidia",
+      "headline_source": "fallback",
+      "items_sig": "41cef7e8141a",
       "items": [
         {
           "id": "6f76d6388ba8580c",
-          "title_pl": "Minister spraw zagranicznych Iranu: Iran jest bardziej niż kiedykolwiek wcześniej gotowy do wojny",
+          "title_pl": "Minister spraw zagranicznych Iranu: Iran jest gotowy na wojnę bardziej niż kiedykolwiek",
           "title_original": "Iran's Foreign Minister: Iran is ready for war more than anytime before",
-          "summary_pl": "Istotna wiadomość rynkowa (FinancialJuice) – warto obserwować reakcję US100.",
+          "summary_pl": "Groźby eskalacji militarnej na Bliskim Wschodzie wywołują ucieczkę inwestorów od aktywów ryzykownych.",
           "category": "RYNEK",
           "impact": 3,
           "direction": "NEUTRALNY",
@@ -4041,13 +4061,33 @@
           "datetime_pl": "31.12.2026 08:52",
           "source": "FinancialJuice",
           "url": "https://www.financialjuice.com/News/9912668/Irans-Foreign-Minister-Iran-is-ready-for-war-more-than-anytime-before.aspx?xy=rss",
+          "ai": "gemini"
+        },
+        {
+          "id": "0d9d18f747ff44b2",
+          "title_pl": "Tajne badanie RAND: amerykańskie zapasy pocisków kurczą się",
+          "title_original": "Secret RAND Study: US Missile Stocks Run Low",
+          "summary_pl": "Wiadomość rynkowa (Google News Geopolitics / MiGFlug) dotycząca spółek lub nastrojów na giełdzie USA.",
+          "category": "RYNEK",
+          "impact": 1,
+          "direction": "NEUTRALNY",
+          "wplyw": 1,
+          "wplyw_pl": "minimalny",
+          "wplyw_powod": "pozostałe (agregator)",
+          "wplyw_spozniona": false,
+          "pierwsza_publikacja": "2026-12-31T08:05+00:00",
+          "sentiment_pl": "NEUTRALNA",
+          "published_at": "2026-12-31T08:51+01:00",
+          "datetime_pl": "31.12.2026 08:51",
+          "source": "Google News Geopolitics / MiGFlug",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQSXY0SE91QW1TSzFIWUptX1lnUjZuN0x6djlQX1lBejYzZ0I5WTNBdzlGUXlrVmVhcWh2UzRuQU9LUnJQc1BwNUxYVFBIZTllNkNHNzB2VFpZblVSenU5eGdFSHk4aElDWklMX3hNWEtvMU4tMmJyMjVUYlgxRzFXbU5JbTFyLVF5dGMwanZHM1hXRGlGc2F3QktuRE1xVm51SFpuYXln?oc=5",
           "ai": "fallback"
         },
         {
           "id": "bc834c1728ac77b9",
-          "title_pl": "‘Good news’ coming: China teases chip gains at Z.ai amid tightening US curbs",
+          "title_pl": "Chiny zapowiadają postępy w dziedzinie chipów w obliczu zaostrzających się amerykańskich ograniczeń",
           "title_original": "‘Good news’ coming: China teases chip gains at Z.ai amid tightening US curbs",
-          "summary_pl": "Wiadomość rynkowa (Google News Big Tech / South China Morning Post) dotycząca spółek lub nastrojów na giełdzie USA.",
+          "summary_pl": "Rozwój chińskich półprzewodników pomimo sankcji USA rzuca wyzwanie globalnej dominacji amerykańskiego sektora chipów.",
           "category": "RYNEK",
           "impact": 1,
           "direction": "NEUTRALNY",
@@ -4061,7 +4101,7 @@
           "datetime_pl": "31.12.2026 08:00",
           "source": "Google News Big Tech / South China Morning Post",
           "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWF9ScFZlUURoS2ZRa18xOGVlY2V4ZjZ5ZWIzRWZIdjZfeHJZaE9QS28tZzNWc1RLRG14VW5YQjl4M1I5YWpmNEVZTUI4YkpqREZkRlVMYTZTNEduOXNtMUlZT2ZFSWRfbmpyempKZTRmcDM3cFJXSVVabTZZa0NUd2RlSXBsUVJtY2RQWUNkbGpRWGRWOHZuenowMkpDTHp0UExtVy1QQmh1bGlGWWpJQlowckhTdmxSQTF0ctIBvAFBVV95cUxQLVNhd2VweEVmcW5pSzE2REFsTUpkQ2xPS1VFTG1QcnpQMU1vU0hKQWJlMUFtaV9XMDU0Vzl2UC1iejAxYkdkdFpLXy1RNmh3U04yZVY5V200V1RMMjZ3bm1QUmZyMENrZnJSRjBUaEgwYU53cF9IMFFWNVN2T0RxU0RISTI1TC10QS16RC1OYmgtaWRqYXJYY2NIbkpSUEc4YmhEOVl0MmV1eURuUXhlOVVOOTRPY3o2MzNfOA?oc=5",
-          "ai": "fallback"
+          "ai": "gemini"
         },
         {
           "id": "988a30a5a103371a",
@@ -4086,7 +4126,7 @@
         },
         {
           "id": "82071ae5ad9dd285",
-          "title_pl": "Armia irańska: Od środy od godz. 23:30 siedem tankowców stanęło w płomieniach po uderzeniu w miny morskie w Cieśninie Ormuz – media państwowe",
+          "title_pl": "Armia Iranu: 7 tankowców zapaliło się po uderzeniu min w Cieśninie Ormuz",
           "title_original": "Iran Army: 7 tankers caught fire after hitting naval mines in the Strait of Hormuz since 23:30 on Wednesday - State media",
           "summary_pl": "Według doniesień doszło do incydentu zagrażającego żegludze w rejonie Cieśniny Ormuz. Ryzyko zakłóceń dostaw i droższej ropy jest niekorzystne dla US100.",
           "category": "RYNEK",
@@ -4102,7 +4142,7 @@
           "datetime_pl": "31.12.2026 07:20",
           "source": "FinancialJuice",
           "url": "https://www.financialjuice.com/News/9912599/Iran-Army-7-tankers-caught-fire-after-hitting-naval-mines-in-the-Strait-of-Hormuz-since-2330-on-Wednesday---State-media.aspx?xy=rss",
-          "ai": "fallback"
+          "ai": "gemini"
         },
         {
           "id": "a65fd6475b338eb5",
@@ -4126,9 +4166,9 @@
         },
         {
           "id": "4ea6516433e2c6d3",
-          "title_pl": "Trump nakłada 15% cło na import rafinowanej miedzi od 1 stycznia",
+          "title_pl": "Trump nakłada 15% cło na import miedzi rafinowanej od 1 stycznia",
           "title_original": "Trump imposes 15% tariff on refined copper imports from January 1",
-          "summary_pl": "Nowe cła handlowe mogą napędzić presję kosztową i wpłynąć na nastroje w szerokim sektorze przemysłowo-technologicznym.",
+          "summary_pl": "Nowe cła handlowe potęgują obawy inflacyjne i wpływają na nastroje w globalnym handlu.",
           "category": "RYNEK",
           "impact": 2,
           "direction": "SPADKOWY",
@@ -4206,9 +4246,9 @@
         },
         {
           "id": "1fd9ece26a499feb",
-          "title_pl": "Koalicja pod wodzą Saudyjczyków: Przechwycono pocisk balistyczny wystrzelony w stronę Rijadu",
+          "title_pl": "Koalicja pod wodzą Saudyjczyków przechwyciła pocisk balistyczny Houthi w kierunku Rijadu",
           "title_original": "Saudi-led coalition: intercepted ballistic missile launched by Yemen's Houthis toward Riyadh",
-          "summary_pl": "Przechwycono pocisk. Napięcie regionalne trwa, ale na razie nie ma bezpośredniego wpływu na US100.",
+          "summary_pl": "Ataki w regionie Zatoki Perskiej zwiększają napięcia geopolityczne i niepewność na rynkach surowcowych.",
           "category": "RYNEK",
           "impact": 3,
           "direction": "NEUTRALNY",
@@ -4226,9 +4266,9 @@
         },
         {
           "id": "11c9c4cc93bf0974",
-          "title_pl": "Cichy wzrost popularności chipów AI firmy Google niepokoi inwestorów akcji Nvidii",
+          "title_pl": "Cichy wzrost chipów AI od Google stawia akcje Nvidia w stan gotowości",
           "title_original": "Google's Quiet AI Chip Surge Puts Nvidia Stock on Alert",
-          "summary_pl": "Istotna wiadomość rynkowa (Yahoo Finance NVDA) – warto obserwować reakcję US100.",
+          "summary_pl": "Wiadomość jest korzystna dla US100.",
           "category": "RYNEK",
           "impact": 2,
           "direction": "WZROSTOWY",
@@ -4242,12 +4282,12 @@
           "datetime_pl": "31.12.2026 00:10",
           "source": "Yahoo Finance NVDA",
           "url": "https://finance.yahoo.com/technology/ai/articles/googles-quiet-ai-chip-surge-231016023.html?.tsrc=rss",
-          "ai": "fallback"
+          "ai": "gemini"
         },
         {
           "market_contradiction": true,
           "id": "e894565624cccc62",
-          "title_pl": "Akcje spółek cyberbezpieczeństwa rosną po kradzieży kodu w Google AI",
+          "title_pl": "Akcje cyberbezpieczeństwa rosną po tym, jak kradzież kodu AI w Google ukazała ryzyko ataku",
           "title_original": "Cybersecurity Stocks Climb After Google AI Code Theft Highlights Attack Risks",
           "summary_pl": "Informacja o ryzyku w dużej spółce technologicznej jest niekorzystna dla US100, mimo wzrostu wąskiego sektora.",
           "category": "RYNEK",
@@ -4270,15 +4310,15 @@
     {
       "date": "2026-12-30",
       "date_pl": "środa, 30.12.2026",
-      "headline_pl": "Protokoły Fed sygnalizują możliwe podwyżki stóp procentowych, a Wall Street reaguje na doniesienia z sektora AI",
-      "headline_source": "gemini",
-      "items_sig": "fbd69bcb8aef",
+      "headline_pl": "Wall Street szuka wskazówek co do kolejnej podwyżki stóp; PKB Finlandii w listopadzie wzrasta o 0,4% rok do roku: Statistics Finland",
+      "headline_source": "fallback",
+      "items_sig": "863bf8df0966",
       "items": [
         {
           "id": "57d9c1163f6f51c1",
-          "title_pl": "Jemeńscy Houthi żądają ewakuacji wieżowca komercyjnego w Rijadzie, uznając go za cel wojskowy",
+          "title_pl": "Jemeńscy Houthi żądają ewakuacji wieżowca komercyjnego w Rijadzie jako celu wojskowego",
           "title_original": "Yemen's Houthis demand evacuation of commercial tower in Riyadh: military spokesperson says it is a military target",
-          "summary_pl": "Houthi żądają ewakuacji. Napięcie regionalne trwa, ale na razie nie ma bezpośredniego wpływu na US100.",
+          "summary_pl": "Groźby ataków na infrastrukturę w Arabii Saudyjskiej nasilają obawy o stabilność regionu i dostawy energii.",
           "category": "RYNEK",
           "impact": 3,
           "direction": "NEUTRALNY",
