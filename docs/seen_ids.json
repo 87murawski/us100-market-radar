@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-31T22:55:43+00:00",
+  "updated_at": "2026-12-31T23:01:35+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -549,7 +549,9 @@
     "38dcb3e03b205903": "2026-12-31T21:45:58+00:00",
     "6864141cd69cb39d": "2026-12-31T22:18:21+00:00",
     "e581983947adbcf0": "2026-12-31T22:51:09+00:00",
-    "32abdf71a4d555e4": "2026-12-31T22:51:09+00:00"
+    "32abdf71a4d555e4": "2026-12-31T22:51:09+00:00",
+    "bb8d544b8bd601d9": "2026-12-31T23:01:35+00:00",
+    "1d6782668c86dbb4": "2026-12-31T23:01:35+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -1082,7 +1084,10 @@
     "Nvidia's Open-Weight AI Model Could Upend the Industry—If Congress Lets It": "Otwarty model sztucznej inteligencji Nvidii może wywrócić branżę do góry nogami, jeśli Kongres na to pozwoli",
     "Stocks Slide as Oil Surges on Fresh War Worries": "Giełdy spadają wraz ze wzrostem ropy naftowej w związku ze świeżymi obawami wojennymi",
     "Precious metals rally on final trading day of 2026 as copper tariffs and geopolitical tensions roil markets – Kitco PM Report": "Ceny metali szlachetnych rosną w ostatnim dniu notowań w 2026 r. w obliczu ceł na miedź i napięć geopolitycznych na rynkach – raport Kitco PM",
-    "Stocks Fall as Oil, Treasury Yields Jump on Prospect of Attack on Iran": "Giełdy spadają wraz z ropą naftową, rentowności obligacji skarbowych skaczą w związku z perspektywą ataku na Iran"
+    "Stocks Fall as Oil, Treasury Yields Jump on Prospect of Attack on Iran": "Giełdy spadają wraz z ropą naftową, rentowności obligacji skarbowych skaczą w związku z perspektywą ataku na Iran",
+    "Canada’s PM Carney: Canada is closely examining new U.S. tariffs and will act to protect Canadian workers and businesses if imposed": "Premier Kanady Carney: Kanada dokładnie analizuje nowe amerykańskie cła i podejmie działania, aby chronić kanadyjskich pracowników i przedsiębiorstwa, jeśli zostaną wprowadzone",
+    "Canada's PM Carney: tariff measures are completely unjustified and breach U.S. commitments under Canada-US-Mexico pact": "Premier Kanady Carney: środki taryfowe są całkowicie nieuzasadnione i naruszają zobowiązania USA wynikające z paktu Kanada-USA-Meksyk",
+    "Wall Street closes 2026 with weakest gains in four years as S&P 500 logs rare losing streak": "Wall Street zamyka rok 2026 najsłabszymi wzrostami od czterech lat, podczas gdy S&P 500 odnotowuje rzadką passę spadków"
   },
   "notified_events": [
     {
@@ -2865,6 +2870,22 @@
       "title_pl": "Akcje spadają, a ropa drożeje z powodu obaw o wojnę",
       "url": "https://finance.yahoo.com/video/stocks-slide-oil-surges-fresh-214525292.html?.tsrc=rss",
       "published_at": "2026-12-31T22:45+01:00",
+      "impact": 1
+    },
+    {
+      "id": "bb8d544b8bd601d9",
+      "title_original": "Canada's PM Carney: tariff measures are completely unjustified and breach U.S. commitments under Canada-US-Mexico pact",
+      "title_pl": "Premier Kanady Carney: środki taryfowe są całkowicie nieuzasadnione i naruszają zobowiązania USA wynikające z paktu Kanada-USA-Meksyk",
+      "url": "https://www.financialjuice.com/News/9913379/Canadas-PM-Carney-tariff-measures-are-completely-unjustified-and-breach-US-commitments-under-Canada-US-Mexico-pact.aspx?xy=rss",
+      "published_at": "2027-01-01T00:00+01:00",
+      "impact": 3
+    },
+    {
+      "id": "1d6782668c86dbb4",
+      "title_original": "Wall Street closes 2026 with weakest gains in four years as S&P 500 logs rare losing streak",
+      "title_pl": "Wall Street zamyka rok 2026 najsłabszymi wzrostami od czterech lat, podczas gdy S&P 500 odnotowuje rzadką passę spadków",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeDc3SUxRZFVJaWFPa3UwUkQ1UlQzRkJieHRvQlNtQWwwR0MwbmFkLTRnekFGdTh1TElPT1dwR2FIV1lZbWNGS2xRRDRIUnFvRjBhZTJIZ0VJRnRvRmdSM1Q3Q28wMm9Yd0w1RTdTZUFDU0Y3b2JOOGsyWXhaNF8tbWlEZjZsQjFXSzB6NEtrTG9QRkszVk5STks0d2JtVGNXd2ZV?oc=5",
+      "published_at": "2026-12-31T23:34+01:00",
       "impact": 1
     }
   ],

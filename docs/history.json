@@ -1,12 +1,32 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-31T23:51:09+01:00",
-  "updated_label": "Historia zaktualizowana: 31.12.2026 23:51 (czas PL)",
+  "updated_at": "2027-01-01T00:01:35+01:00",
+  "updated_label": "Historia zaktualizowana: 01.01.2027 00:01 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2026-12-31T21:45:58+00:00",
   "last_headline_attempt_at": "2026-12-31T21:45:58+00:00",
   "last_history_translation_at": "2026-12-30T18:05:55+00:00",
   "items": [
+    {
+      "id": "bb8d544b8bd601d9",
+      "title_pl": "Premier Kanady Carney: środki taryfowe są całkowicie nieuzasadnione i naruszają zobowiązania USA wynikające z paktu Kanada-USA-Meksyk",
+      "title_original": "Canada's PM Carney: tariff measures are completely unjustified and breach U.S. commitments under Canada-US-Mexico pact",
+      "summary_pl": "Informacja makroekonomiczna (FinancialJuice), która może wpłynąć na nastroje na Nasdaq 100.",
+      "category": "MAKRO",
+      "impact": 3,
+      "direction": "SPADKOWY",
+      "wplyw": 3,
+      "wplyw_pl": "średni",
+      "wplyw_powod": "cła",
+      "wplyw_spozniona": false,
+      "pierwsza_publikacja": "2026-12-31T23:01+00:00",
+      "sentiment_pl": "NIEKORZYSTNA",
+      "published_at": "2027-01-01T00:00+01:00",
+      "datetime_pl": "01.01.2027 00:00",
+      "source": "FinancialJuice",
+      "url": "https://www.financialjuice.com/News/9913379/Canadas-PM-Carney-tariff-measures-are-completely-unjustified-and-breach-US-commitments-under-Canada-US-Mexico-pact.aspx?xy=rss",
+      "ai": "fallback"
+    },
     {
       "id": "32abdf71a4d555e4",
       "title_pl": "Akcje spadają, a ropa drożeje z powodu obaw o wojnę",
@@ -408,26 +428,6 @@
       "datetime_pl": "31.12.2026 18:04",
       "source": "Google News Nasdaq / TradingNEWS",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOd0lMWko1T043YXdiSlA5R25BWWxleUZzeDEwUmRma0hmR1JtN25XVFpQNm11TjdrVjJoWGZMaXV5cGU4a3ktRnBBb01Za1BYS1I4UHBRTjJLajB2b1BHNXQ5YkVMTklFVExQLWhVajJiWUZyR041MnVjclg2LUFSdGFPaGdUU2Z5bEZkNXkyd0FJbTRpMTcxNmhZd3ZaODRUSVJnRzlzc1N1WXlmZ0dQbmtwUQ?oc=5",
-      "ai": "gemini"
-    },
-    {
-      "id": "38e539d2bfdded95",
-      "title_pl": "Protokół Fed sygnalizuje kolejne podwyżki stóp, gdyż walka z inflacją utknęła w martwym punkcie",
-      "title_original": "Fed Minutes Signal More Rate Hikes as Inflation Fight Stalls",
-      "summary_pl": "Jastrzębie nastawienie banku centralnego bezpośrednio obciąża indeks US100.",
-      "category": "MAKRO",
-      "impact": 2,
-      "direction": "SPADKOWY",
-      "wplyw": 2,
-      "wplyw_pl": "niski",
-      "wplyw_powod": "protokół Fed (agregator)",
-      "wplyw_spozniona": false,
-      "pierwsza_publikacja": "2026-12-31T13:46+00:00",
-      "sentiment_pl": "NIEKORZYSTNA",
-      "published_at": "2026-12-31T14:41+01:00",
-      "datetime_pl": "31.12.2026 14:41",
-      "source": "Google News Fed / Ag Bull Trading",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSjlRYkViQW9ZdXEwS2g2N1c2WEFhTUFNRGY1MHhpZEZJQ054ZTIwUFVKOTZaWHlPQmdsdVBtN2RiV2Mxc2tZZ3JRZk5TN0hLWHlvMDh4Z1hwWXppb0h2ZnlUMGU5OVZSUnVRX2JlaHFhdno1TUlQbGoxV19nbmJUUHl1a3N5V0hLX2xQcA?oc=5",
       "ai": "gemini"
     },
     {
@@ -4438,11 +4438,40 @@
   ],
   "days": [
     {
+      "date": "2027-01-01",
+      "date_pl": "piątek, 01.01.2027",
+      "headline_pl": "Premier Kanady Carney: środki taryfowe są całkowicie nieuzasadnione i naruszają zobowiązania",
+      "headline_source": "fallback",
+      "items_sig": "830e62e3196b",
+      "items": [
+        {
+          "id": "bb8d544b8bd601d9",
+          "title_pl": "Premier Kanady Carney: środki taryfowe są całkowicie nieuzasadnione i naruszają zobowiązania USA wynikające z paktu Kanada-USA-Meksyk",
+          "title_original": "Canada's PM Carney: tariff measures are completely unjustified and breach U.S. commitments under Canada-US-Mexico pact",
+          "summary_pl": "Informacja makroekonomiczna (FinancialJuice), która może wpłynąć na nastroje na Nasdaq 100.",
+          "category": "MAKRO",
+          "impact": 3,
+          "direction": "SPADKOWY",
+          "wplyw": 3,
+          "wplyw_pl": "średni",
+          "wplyw_powod": "cła",
+          "wplyw_spozniona": false,
+          "pierwsza_publikacja": "2026-12-31T23:01+00:00",
+          "sentiment_pl": "NIEKORZYSTNA",
+          "published_at": "2027-01-01T00:00+01:00",
+          "datetime_pl": "01.01.2027 00:00",
+          "source": "FinancialJuice",
+          "url": "https://www.financialjuice.com/News/9913379/Canadas-PM-Carney-tariff-measures-are-completely-unjustified-and-breach-US-commitments-under-Canada-US-Mexico-pact.aspx?xy=rss",
+          "ai": "fallback"
+        }
+      ]
+    },
+    {
       "date": "2026-12-31",
       "date_pl": "czwartek, 31.12.2026",
       "headline_pl": "Rentowność 10-letnich obligacji USA rośnie powyżej 5; Linie lotnicze zawieszają loty na Kubę po amerykańskich uderzeniach militarne",
       "headline_source": "fallback",
-      "items_sig": "8c43d8045624",
+      "items_sig": "1d1c61631b79",
       "items": [
         {
           "id": "32abdf71a4d555e4",
@@ -4845,26 +4874,6 @@
           "datetime_pl": "31.12.2026 18:04",
           "source": "Google News Nasdaq / TradingNEWS",
           "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOd0lMWko1T043YXdiSlA5R25BWWxleUZzeDEwUmRma0hmR1JtN25XVFpQNm11TjdrVjJoWGZMaXV5cGU4a3ktRnBBb01Za1BYS1I4UHBRTjJLajB2b1BHNXQ5YkVMTklFVExQLWhVajJiWUZyR041MnVjclg2LUFSdGFPaGdUU2Z5bEZkNXkyd0FJbTRpMTcxNmhZd3ZaODRUSVJnRzlzc1N1WXlmZ0dQbmtwUQ?oc=5",
-          "ai": "gemini"
-        },
-        {
-          "id": "38e539d2bfdded95",
-          "title_pl": "Protokół Fed sygnalizuje kolejne podwyżki stóp, gdyż walka z inflacją utknęła w martwym punkcie",
-          "title_original": "Fed Minutes Signal More Rate Hikes as Inflation Fight Stalls",
-          "summary_pl": "Jastrzębie nastawienie banku centralnego bezpośrednio obciąża indeks US100.",
-          "category": "MAKRO",
-          "impact": 2,
-          "direction": "SPADKOWY",
-          "wplyw": 2,
-          "wplyw_pl": "niski",
-          "wplyw_powod": "protokół Fed (agregator)",
-          "wplyw_spozniona": false,
-          "pierwsza_publikacja": "2026-12-31T13:46+00:00",
-          "sentiment_pl": "NIEKORZYSTNA",
-          "published_at": "2026-12-31T14:41+01:00",
-          "datetime_pl": "31.12.2026 14:41",
-          "source": "Google News Fed / Ag Bull Trading",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSjlRYkViQW9ZdXEwS2g2N1c2WEFhTUFNRGY1MHhpZEZJQ054ZTIwUFVKOTZaWHlPQmdsdVBtN2RiV2Mxc2tZZ3JRZk5TN0hLWHlvMDh4Z1hwWXppb0h2ZnlUMGU5OVZSUnVRX2JlaHFhdno1TUlQbGoxV19nbmJUUHl1a3N5V0hLX2xQcA?oc=5",
           "ai": "gemini"
         },
         {
