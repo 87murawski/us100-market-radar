@@ -1,23 +1,23 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-31T16:31:28+01:00",
-  "updated_time_pl": "16:31",
-  "updated_label": "Aktualizacja: 16:31 (czas PL)",
+  "updated_at": "2026-12-31T16:33:58+01:00",
+  "updated_time_pl": "16:33",
+  "updated_label": "Aktualizacja: 16:34 (czas PL)",
   "market": {
     "symbol": "^NDX",
     "label": "US100 (^NDX · na żywo · nie XTB)",
-    "price": 27308.35,
-    "price_pl": "27 308,3",
+    "price": 27279.22,
+    "price_pl": "27 279,2",
     "prev_close": 27555.18,
-    "change_pct": -0.896,
-    "change_pl": "-0,90% · vs zamknięcie ^NDX",
+    "change_pct": -1.001,
+    "change_pl": "-1,00% · vs zamknięcie ^NDX",
     "market_open": true,
     "data_stale": false,
     "status": "NA ŻYWO",
-    "last_trade_pl": "31.12.2026 16:31",
-    "last_trade_ts": 1798731086,
+    "last_trade_pl": "31.12.2026 16:33",
+    "last_trade_ts": 1798731238,
     "day_high": 27536.717,
-    "day_low": 27288.021,
+    "day_low": 27272.756,
     "data_ok": true,
     "note": "Cena indeksu Nasdaq 100 (^NDX) z Yahoo Finance na żywo – może różnić się od ceny US100 na XTB.",
     "live_qqq": null,
@@ -27,7 +27,7 @@
     "day_range_source": "^NDX",
     "day_range_provider": "Yahoo Finance",
     "futures_feed": {
-      "problem": "cena NQ=F z Yahoo ma 26 min",
+      "problem": "cena NQ=F z Yahoo ma 28 min",
       "attempts": [],
       "resolved_by": "^NDX na żywo"
     },
@@ -76,30 +76,30 @@
   },
   "trend": {
     "status": "SPADKOWY",
-    "basis": "Trend na żywo: ^NDX 16:31",
-    "detail": "EMA20 < EMA50 · RSI 35",
-    "ema5": 27344.57,
-    "ema20": 27453.56,
-    "ema50": 27588.62,
-    "rsi14": 34.6,
-    "atr14": 66.15,
-    "ema_gap_atr": -2.042,
-    "ema20_slope_1h": -63.06,
-    "close_15m": 27308.35,
+    "basis": "Trend na żywo: ^NDX 16:33",
+    "detail": "EMA20 < EMA50 · RSI 33",
+    "ema5": 27330.54,
+    "ema20": 27449.11,
+    "ema50": 27586.74,
+    "rsi14": 32.8,
+    "atr14": 67.01,
+    "ema_gap_atr": -2.054,
+    "ema20_slope_1h": -67.52,
+    "close_15m": 27279.22,
     "strength": 0,
     "confirmed": true,
     "edge_strong": true,
     "interval": "15m",
     "source": "^NDX",
-    "source_time_pl": "16:31",
-    "source_change_pct": -0.896,
+    "source_time_pl": "16:33",
+    "source_change_pct": -1.001,
     "move_now": {
       "status": "SPADKOWY",
       "label": "teraz",
       "basis": "1m · ostatnie 25 min · QQQ",
-      "bar_ts": 1798731088,
+      "bar_ts": 1798731238,
       "range_high": 666.68,
-      "range_low": 663.35,
+      "range_low": 663.02,
       "source": "QQQ"
     }
   },
@@ -492,14 +492,14 @@
     }
   ],
   "analysis": {
-    "text_pl": "(16:31) ^NDX na żywo: 27 308,3 (-0,90% dziś), nie XTB; ostatnio -110 pkt w 30 min, -181 pkt w 60 min; zakres dnia 27 288,0 (16:26) do 27 536,7 (15:30) według ^NDX. Najbliższe poziomy w skali ^NDX: wsparcie 27 288,0 (lokalny dołek 15m z 16:15 / dołek dnia z 16:26), opór 27 374,6 (lokalny dołek 15m z 30.12 20:30). Tendencja 15m jest spadkowa, przewagę mają sprzedający (RSI 35). Ostatnia ważna wiadomość (15:48): „Wall Street zmierza ku najsłabszemu rokowi od 2022 roku z powodu obaw o sztuczną inteligencję i podwyżki stóp”; dalej liczy się utrzymanie 27 288,0 lub wybicie 27 374,6.",
+    "text_pl": "(16:34) ^NDX na żywo: 27 279,2 (-1,00% dziś), nie XTB; ostatnio -148 pkt w 30 min, -173 pkt w 60 min; zakres dnia 27 272,8 (16:33) do 27 536,7 (15:30) według ^NDX. Najbliższe poziomy w skali ^NDX: wsparcie 27 272,8 (dołek dnia z 16:33), opór 27 374,6 (lokalny dołek 15m z 30.12 20:30). Tendencja 15m jest spadkowa, przewagę mają sprzedający (RSI 33). Ostatnia ważna wiadomość (15:48): „Wall Street zmierza ku najsłabszemu rokowi od 2022 roku z powodu obaw o sztuczną inteligencję i podwyżki stóp”; dalej liczy się utrzymanie 27 272,8 lub wybicie 27 374,6.",
     "source": "fallback",
-    "generated_at_pl": "16:31",
-    "generated_at": "2026-12-31T15:31:34+00:00",
+    "generated_at_pl": "16:34",
+    "generated_at": "2026-12-31T15:34:03+00:00",
     "concrete": true,
     "analysis_version": 8,
     "facts_sig": {
-      "price": 27308.35,
+      "price": 27279.22,
       "trend": "SPADKOWY",
       "move_now": "SPADKOWY",
       "price_symbol": "^NDX",
@@ -512,19 +512,19 @@
     },
     "refresh_reason": "dane publikowanej aktualizacji",
     "verified_levels": [
-      27308.35,
+      27279.22,
       27555.18,
       27536.72,
-      27288.02,
-      27453.6,
-      27588.6,
+      27272.76,
+      27449.1,
+      27586.7,
       27374.6,
-      27453.6,
-      27288.0
+      27449.1,
+      27272.8
     ],
     "snapshot": {
-      "updated_at": "2026-12-31T16:31:28+01:00",
-      "quote_pl": "^NDX na żywo: 27 308,3 (-0,90% dziś), nie XTB",
+      "updated_at": "2026-12-31T16:33:58+01:00",
+      "quote_pl": "^NDX na żywo: 27 279,2 (-1,00% dziś), nie XTB",
       "trend_strong": true
     }
   },
@@ -548,8 +548,8 @@
       "Yahoo Finance MSFT: 20",
       "Google News Nasdaq: 100",
       "Google News Fed: 100",
-      "Google News Big Tech: BLAD HTTPError",
-      "Google News Geopolitics: 85",
+      "Google News Big Tech: 100",
+      "Google News Geopolitics: 84",
       "Federal Reserve: 20"
     ],
     "push_sent": [],
@@ -914,20 +914,15 @@
   },
   "health": {
     "status": "warning",
-    "checked_at": "2026-12-31T16:31:34+01:00",
-    "message_pl": "Radar działa z ograniczeniami: Problem z podstawowym kanałem kontraktów: cena NQ=F z Yahoo ma 26 min. Radar automatycznie używa zapasowych danych: ^NDX na żywo. Niedostępne źródła wiadomości: 1 z 18.",
+    "checked_at": "2026-12-31T16:34:03+01:00",
+    "message_pl": "Radar działa z ograniczeniami: Problem z podstawowym kanałem kontraktów: cena NQ=F z Yahoo ma 28 min. Radar automatycznie używa zapasowych danych: ^NDX na żywo.",
     "issues": [
       {
         "code": "futures_feed",
         "severity": "critical",
-        "message": "Problem z podstawowym kanałem kontraktów: cena NQ=F z Yahoo ma 26 min. Radar automatycznie używa zapasowych danych: ^NDX na żywo.",
+        "message": "Problem z podstawowym kanałem kontraktów: cena NQ=F z Yahoo ma 28 min. Radar automatycznie używa zapasowych danych: ^NDX na żywo.",
         "auto_fallback": true,
         "fallback_source": "^NDX na żywo"
-      },
-      {
-        "code": "feeds_partial",
-        "severity": "warning",
-        "message": "Niedostępne źródła wiadomości: 1 z 18."
       }
     ],
     "auto_fixes": [
@@ -973,7 +968,7 @@
       "cnbc_mismatch": false
     },
     "alerts": {},
-    "prepublish_at": "2026-12-31T16:31:34+01:00"
+    "prepublish_at": "2026-12-31T16:34:03+01:00"
   },
   "suppressed_phone_news": [
     "White House: tariff terms, applicable percentage thresholds to Haiti under section 213a of CBERA effective through Dec. 31, 2028",
