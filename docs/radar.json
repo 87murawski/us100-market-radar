@@ -1,34 +1,34 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-31T14:35:52+01:00",
-  "updated_time_pl": "14:35",
-  "updated_label": "Aktualizacja: 14:35 (czas PL)",
+  "updated_at": "2026-12-31T14:41:03+01:00",
+  "updated_time_pl": "14:41",
+  "updated_label": "Aktualizacja: 14:41 (czas PL)",
   "market": {
     "symbol": "NQ=F",
-    "label": "US100 (NQ=F · CNBC · notowanie z 14:33, sprzed 2 min · nie XTB)",
-    "price": 27646.25,
-    "price_pl": "27 646,2",
-    "prev_close": 27782.38,
-    "change_pct": -0.49,
-    "change_pl": "-0,49% · zmiana QQQ vs zamknięcie QQQ",
+    "label": "US100 (NQ=F · CNBC · notowanie z 14:39, sprzed 2 min · nie XTB)",
+    "price": 27636.0,
+    "price_pl": "27 636,0",
+    "prev_close": 27784.93,
+    "change_pct": -0.536,
+    "change_pl": "-0,54% · zmiana QQQ vs zamknięcie QQQ",
     "market_open": true,
     "data_stale": false,
     "status": "OTWARTY",
-    "last_trade_pl": "31.12.2026 14:33",
-    "last_trade_ts": 1798723980,
+    "last_trade_pl": "31.12.2026 14:39",
+    "last_trade_ts": 1798724340,
     "day_high": 27884.0,
     "day_low": 27584.25,
     "data_ok": true,
-    "note": "Cena kontraktu futures NQ=F z CNBC: notowanie z 14:33, sprzed 2 min; może różnić się od XTB. Tendencja i strzałka 'teraz' są liczone na żywo z QQQ. Podana zmiana procentowa dotyczy QQQ względem jego poprzedniego zamknięcia (669,63), a nie NQ=F.",
+    "note": "Cena kontraktu futures NQ=F z CNBC: notowanie z 14:39, sprzed 2 min; może różnić się od XTB. Tendencja i strzałka 'teraz' są liczone na żywo z QQQ. Podana zmiana procentowa dotyczy QQQ względem jego poprzedniego zamknięcia (669,63), a nie NQ=F.",
     "live_qqq": {
       "symbol": "QQQ",
-      "price": 666.35,
+      "price": 666.04,
       "prev_close": 669.63,
-      "change_pct": -0.49,
-      "time_pl": "14:35",
-      "time_ts": 1798724145,
-      "label": "QQQ na żywo: -0,49% (14:35) · nie XTB",
-      "change_15m_pct": 0.122,
+      "change_pct": -0.536,
+      "time_pl": "14:40",
+      "time_ts": 1798724459,
+      "label": "QQQ na żywo: -0,54% (14:40) · nie XTB",
+      "change_15m_pct": 0.119,
       "change_15m_label": "15 min: +0,12%"
     },
     "change_reference": "zmiana QQQ vs zamknięcie QQQ",
@@ -39,12 +39,12 @@
     "change_from": "QQQ",
     "change_basis": {
       "symbol": "QQQ",
-      "price": 666.35,
+      "price": 666.04,
       "reference": 669.63,
       "reference_date": "2026-12-30"
     },
     "futures_feed": {
-      "problem": "cena NQ=F z Yahoo ma 30 min",
+      "problem": "cena NQ=F z Yahoo ma 36 min",
       "attempts": [
         "Yahoo 5m/2d: błąd ValueError",
         "Yahoo 15m/1d query2: błąd ValueError",
@@ -89,30 +89,30 @@
   },
   "trend": {
     "status": "SPADKOWY",
-    "basis": "Trend na żywo: QQQ 14:35",
-    "detail": "EMA20 < EMA50 · RSI 42 · QQQ -0,49% (przed sesją)",
-    "ema5": 666.04,
-    "ema20": 666.86,
-    "ema50": 668.57,
-    "rsi14": 41.6,
-    "atr14": 0.8,
-    "ema_gap_atr": -2.147,
-    "ema20_slope_1h": -0.46,
-    "close_15m": 666.35,
+    "basis": "Trend na żywo: QQQ 14:40",
+    "detail": "EMA20 < EMA50 · RSI 38 · QQQ -0,54% (przed sesją)",
+    "ema5": 665.89,
+    "ema20": 666.81,
+    "ema50": 668.55,
+    "rsi14": 38.5,
+    "atr14": 1.02,
+    "ema_gap_atr": -1.71,
+    "ema20_slope_1h": -0.5,
+    "close_15m": 666.04,
     "strength": 0,
     "confirmed": true,
     "edge_strong": true,
     "interval": "15m",
     "source": "QQQ",
-    "source_time_pl": "14:35",
-    "source_change_pct": -0.49,
+    "source_time_pl": "14:40",
+    "source_change_pct": -0.536,
     "move_now": {
-      "status": "WZROSTOWY",
+      "status": "KONSOLIDACJA",
       "label": "teraz",
       "basis": "1m · ostatnie 25 min · QQQ",
-      "bar_ts": 1798724145,
-      "range_high": 666.35,
-      "range_low": 665.0,
+      "bar_ts": 1798724459,
+      "range_high": 669.63,
+      "range_low": 665.22,
       "source": "QQQ"
     }
   },
@@ -256,28 +256,6 @@
       "wplyw_pl": "średni",
       "wplyw_powod": "decyzja Fed (agregator)",
       "sentiment_pl": "NIEKORZYSTNA",
-      "server_verified": true
-    },
-    {
-      "id": "894fc9c68d3ff425",
-      "source": "Google News Nasdaq / CNBC",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZlplaEFsT1cxc0I1MDJCYlBJQVlVejBSY1F2TUlueGY1LVBFNklaOWswbzdSQ29NbWRwamUwSEZZQVNaRDc1cHJjZmZBQ0IwQU9RaFU4UVNnckJBTncwM1pzaTBTUjVWUFFiaEctS0dvSThTZWMyMUtja0NpbUx5VV90bmw5ak94YnpGYjFZdGVpc0FHdFhJZ1h3X1hwdW9kbHkzQ19aSDJDMjEw?oc=5",
-      "title_original": "Stock futures fall as traders limp into final trading day of 2026",
-      "published_at": "2026-12-31T13:01+01:00",
-      "time_pl": "13:01",
-      "title_pl": "Kontrakty terminowe na akcje spadają, gdy inwestorzy zbliżają się do ostatniego dnia notowań w 2026 r",
-      "summary_pl": "Informacja makroekonomiczna (Google News Nasdaq / CNBC), która może wpłynąć na nastroje na Nasdaq 100.",
-      "category": "RYNEK",
-      "impact": 1,
-      "direction": "SPADKOWY",
-      "ai": "fallback",
-      "pierwsza_publikacja": "2026-12-31T12:41+00:00",
-      "wplyw_spozniona": true,
-      "wplyw": 1,
-      "wplyw_pl": "minimalny",
-      "wplyw_powod": "opis rynku (spóźniona, agregator)",
-      "sentiment_pl": "NIEKORZYSTNA",
-      "translated_by": "mt",
       "server_verified": true
     },
     {
@@ -473,16 +451,16 @@
     }
   ],
   "analysis": {
-    "text_pl": "(14:35) NQ=F: 27 646,2 (-0,49% wg QQQ), CNBC, notowanie z 14:33, sprzed 2 min, nie XTB; ostatnio +54 pkt w 30 min, -8 pkt w 60 min; zakres dnia 27 584,2 (14:00) do 27 884,0 (03:45) według NQ=F. Najbliższe poziomy w skali NQ=F: wsparcie 27 607,7 (lokalny dołek 15m z 30.12 20:30), opór 27 656,0 (lokalny dołek 15m z 10:15). Tendencja 15m jest spadkowa, przewagę mają sprzedający (RSI 42). Ważny odczyt makro (14:30): Wnioski o zasiłek dla bezrobotnych (USA): 1,637 mln (prognoza 1,6545 mln, poprzednio 1,652 mln), poniżej prognozy; wiadomość (13:00): „Wall Street zmierza ku najsłabszemu roku od 2022 z powodu obaw o sztuczną inteligencję i podwyżki stóp”; kolejne wydarzenie: Zapasy gazu w USA (EIA) o 16:30.",
+    "text_pl": "(14:41) NQ=F: 27 636,0 (-0,54% wg QQQ), CNBC, notowanie z 14:39, sprzed 2 min, nie XTB; ostatnio +40 pkt w 30 min, -3 pkt w 60 min; zakres dnia 27 584,2 (14:00) do 27 884,0 (03:45) według NQ=F. Najbliższe poziomy w skali NQ=F: wsparcie 27 610,3 (lokalny dołek 15m z 30.12 20:30), opór 27 658,6 (lokalny dołek 15m z 10:15 / EMA20). Tendencja 15m jest spadkowa, przewagę mają sprzedający (RSI 38). Ważny odczyt makro (14:30): Wnioski o zasiłek dla bezrobotnych (USA): 1,637 mln (prognoza 1,6545 mln, poprzednio 1,652 mln), poniżej prognozy; wiadomość (13:00): „Wall Street zmierza ku najsłabszemu roku od 2022 z powodu obaw o sztuczną inteligencję i podwyżki stóp”; kolejne wydarzenie: Zapasy gazu w USA (EIA) o 16:30.",
     "source": "fallback",
-    "generated_at_pl": "14:35",
-    "generated_at": "2026-12-31T13:35:56+00:00",
+    "generated_at_pl": "14:41",
+    "generated_at": "2026-12-31T13:41:11+00:00",
     "concrete": true,
     "analysis_version": 8,
     "facts_sig": {
-      "price": 27646.25,
+      "price": 27636.0,
       "trend": "SPADKOWY",
-      "move_now": "WZROSTOWY",
+      "move_now": "KONSOLIDACJA",
       "price_symbol": "NQ=F",
       "headline_ids": [
         "fcaef84bf607f6a2"
@@ -495,27 +473,27 @@
     },
     "refresh_reason": "dane publikowanej aktualizacji",
     "verified_levels": [
-      27646.25,
-      27782.38,
+      27636.0,
+      27784.93,
       27884.0,
       27584.25,
-      27667.4,
-      27738.4,
-      27656.0,
-      27667.4,
-      27607.7,
+      27667.9,
+      27740.1,
+      27658.6,
+      27677.9,
+      27610.3,
       27584.2
     ],
     "snapshot": {
-      "updated_at": "2026-12-31T14:35:52+01:00",
-      "quote_pl": "NQ=F: 27 646,2 (-0,49% wg QQQ), CNBC, notowanie z 14:33, sprzed 2 min, nie XTB",
+      "updated_at": "2026-12-31T14:41:03+01:00",
+      "quote_pl": "NQ=F: 27 636,0 (-0,54% wg QQQ), CNBC, notowanie z 14:39, sprzed 2 min, nie XTB",
       "trend_strong": true
     }
   },
   "meta": {
     "ai": "gemini",
     "ai_note": "bez nowych zapytań do Gemini (oszczędzanie limitu)",
-    "news_count": 16,
+    "news_count": 15,
     "feeds": [
       "FinancialJuice: 100",
       "Investing.com Economy: 10",
@@ -527,13 +505,13 @@
       "MarketWatch Bulletins: 10",
       "Yahoo Finance NDX: 20",
       "Yahoo Finance QQQ: 17",
-      "Yahoo Finance NVDA: 19",
+      "Yahoo Finance NVDA: 20",
       "Yahoo Finance AAPL: 20",
       "Yahoo Finance MSFT: 19",
       "Google News Nasdaq: 100",
       "Google News Fed: 100",
-      "Google News Big Tech: 100",
-      "Google News Geopolitics: 78",
+      "Google News Big Tech: BLAD HTTPError",
+      "Google News Geopolitics: 79",
       "Federal Reserve: 20"
     ],
     "push_sent": [],
@@ -542,7 +520,7 @@
       "last_attempt_at": "2026-12-31T13:31:27+00:00",
       "last_ok": true,
       "last_success_at": "2026-12-31T13:31:27+00:00",
-      "analysis_ai_attempt_at": "2026-12-31T13:31:27+00:00",
+      "analysis_ai_attempt_at": "2026-12-31T13:41:03+00:00",
       "limited_models": {},
       "rate_limited": false,
       "submitted_news": [
@@ -865,20 +843,27 @@
       "2 Dirt-Cheap AI Chip Stocks to Buy Hand Over Fist in 2027": "2026-12-30T15:15:02+00:00",
       "SpaceX or Nvidia? Here's Which Stock Analysts Expect to Perform Better in 2027.": "2026-12-31T02:13:00+00:00",
       "I Asked AI to Pick 7 Stocks for 2027. Surprisingly, the Results Weren't Half Bad": "2026-12-31T10:11:02+00:00",
-      "Warren Buffett's Successor, Greg Abel, Enters 2027 With 61% of Berkshire Hathaway's $352 Billion Portfolio in 5 Unstoppable Stocks": "2026-12-31T10:06:02+00:00"
+      "Warren Buffett's Successor, Greg Abel, Enters 2027 With 61% of Berkshire Hathaway's $352 Billion Portfolio in 5 Unstoppable Stocks": "2026-12-31T10:06:02+00:00",
+      "Video: Trump jolts markets with copper tariffs, Iran discussions | Reuters World News": "2026-12-31T13:13:19+00:00",
+      "The S&P 500 Isn't as Passive as Most Investors Think. Here's What Happens Behind the Scenes.": "2026-12-31T13:35:02+00:00"
     }
   },
   "health": {
     "status": "warning",
-    "checked_at": "2026-12-31T14:35:56+01:00",
-    "message_pl": "Radar działa z ograniczeniami: Problem z podstawowym kanałem kontraktów: cena NQ=F z Yahoo ma 30 min. Radar automatycznie używa zapasowych danych: CNBC @ND.1 1D.",
+    "checked_at": "2026-12-31T14:41:11+01:00",
+    "message_pl": "Radar działa z ograniczeniami: Problem z podstawowym kanałem kontraktów: cena NQ=F z Yahoo ma 36 min. Radar automatycznie używa zapasowych danych: CNBC @ND.1 1D. Niedostępne źródła wiadomości: 1 z 18.",
     "issues": [
       {
         "code": "futures_feed",
         "severity": "critical",
-        "message": "Problem z podstawowym kanałem kontraktów: cena NQ=F z Yahoo ma 30 min. Radar automatycznie używa zapasowych danych: CNBC @ND.1 1D.",
+        "message": "Problem z podstawowym kanałem kontraktów: cena NQ=F z Yahoo ma 36 min. Radar automatycznie używa zapasowych danych: CNBC @ND.1 1D.",
         "auto_fallback": true,
         "fallback_source": "CNBC @ND.1 1D"
+      },
+      {
+        "code": "feeds_partial",
+        "severity": "warning",
+        "message": "Niedostępne źródła wiadomości: 1 z 18."
       }
     ],
     "auto_fixes": [
@@ -888,7 +873,7 @@
       {
         "source": "^NDX",
         "type": "cena kontraktu względem indeksu",
-        "difference_pct": 0.33,
+        "difference_pct": 0.293,
         "ok": true
       }
     ],
@@ -923,7 +908,7 @@
       "cnbc_mismatch": false
     },
     "alerts": {},
-    "prepublish_at": "2026-12-31T14:35:56+01:00"
+    "prepublish_at": "2026-12-31T14:41:11+01:00"
   },
   "suppressed_phone_news": [
     "White House: tariff terms, applicable percentage thresholds to Haiti under section 213a of CBERA effective through Dec. 31, 2028",
@@ -991,6 +976,8 @@
     "2 Dirt-Cheap AI Chip Stocks to Buy Hand Over Fist in 2027",
     "SpaceX or Nvidia? Here's Which Stock Analysts Expect to Perform Better in 2027.",
     "I Asked AI to Pick 7 Stocks for 2027. Surprisingly, the Results Weren't Half Bad",
-    "Warren Buffett's Successor, Greg Abel, Enters 2027 With 61% of Berkshire Hathaway's $352 Billion Portfolio in 5 Unstoppable Stocks"
+    "Warren Buffett's Successor, Greg Abel, Enters 2027 With 61% of Berkshire Hathaway's $352 Billion Portfolio in 5 Unstoppable Stocks",
+    "Video: Trump jolts markets with copper tariffs, Iran discussions | Reuters World News",
+    "The S&P 500 Isn't as Passive as Most Investors Think. Here's What Happens Behind the Scenes."
   ]
 }
