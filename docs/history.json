@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-31T21:46:04+01:00",
-  "updated_label": "Historia zaktualizowana: 31.12.2026 21:46 (czas PL)",
+  "updated_at": "2026-12-31T21:51:05+01:00",
+  "updated_label": "Historia zaktualizowana: 31.12.2026 21:51 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2026-12-31T20:46:04+00:00",
   "last_headline_attempt_at": "2026-12-31T20:46:04+00:00",
@@ -9,9 +9,9 @@
   "items": [
     {
       "id": "87f6964f1eeb77ee",
-      "title_pl": "Emir Kataru i Trump omawiają przez telefon wysiłki dyplomatyczne mające na celu deeskalację i zapobieganie rozszerzaniu się konfliktu regionalnego – Amiri Diwan",
+      "title_pl": "Emir Kataru i Trump rozmawiają telefonicznie o wysiłkach dyplomatycznych na rzecz deeskalacji",
       "title_original": "Qatari Emir and Trump discuss in phone call diplomatic efforts to de-escalate and prevent widening of regional conflict - Amiri Diwan",
-      "summary_pl": "Wiadomość rynkowa (FinancialJuice) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "summary_pl": "Wiadomość nie wskazuje obecnie jednoznacznego kierunku dla US100.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -25,7 +25,7 @@
       "datetime_pl": "31.12.2026 21:24",
       "source": "FinancialJuice",
       "url": "https://www.financialjuice.com/News/9913269/Qatari-Emir-and-Trump-discuss-in-phone-call-diplomatic-efforts-to-de-escalate-and-prevent-widening-of-regional-conflict---Amiri-Diwan.aspx?xy=rss",
-      "ai": "fallback"
+      "ai": "gemini"
     },
     {
       "market_contradiction": true,
@@ -172,9 +172,9 @@
     },
     {
       "id": "e834c76604666588",
-      "title_pl": "Handlowcy spodziewają się trzech podwyżek stóp przez Fed do czerwca w obliczu ryzyka inflacyjnego",
+      "title_pl": "Triderzy oczekują trzech podwyżek stóp przez Fed do czerwca w obliczu rosnących ryzykiem inflacyjnych",
       "title_original": "Traders expect three Fed rate hikes by June as inflation risks rise",
-      "summary_pl": "Jastrzębie oczekiwania wobec polityki monetarnej mocno szkodzą spółkom wzrostowym z sektora tech.",
+      "summary_pl": "Rosnące oczekiwania na podwyżki stóp procentowych przez Fed obniżają wyceny spółek technicznych.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "SPADKOWY",
@@ -4340,15 +4340,15 @@
     {
       "date": "2026-12-31",
       "date_pl": "czwartek, 31.12.2026",
-      "headline_pl": "Obawy przed podwyżkami stóp przez Fed i skok cen ropy ciągną Wall Street w dół pod koniec roku",
-      "headline_source": "gemini",
-      "items_sig": "67e74b3f39e2",
+      "headline_pl": "Rentowność 10-letnich obligacji USA rośnie powyżej 5; Nowe ograniczenia eksportu chipów i incydent z Gemini AI",
+      "headline_source": "fallback",
+      "items_sig": "027721212a53",
       "items": [
         {
           "id": "87f6964f1eeb77ee",
-          "title_pl": "Emir Kataru i Trump omawiają przez telefon wysiłki dyplomatyczne mające na celu deeskalację i zapobieganie rozszerzaniu się konfliktu regionalnego – Amiri Diwan",
+          "title_pl": "Emir Kataru i Trump rozmawiają telefonicznie o wysiłkach dyplomatycznych na rzecz deeskalacji",
           "title_original": "Qatari Emir and Trump discuss in phone call diplomatic efforts to de-escalate and prevent widening of regional conflict - Amiri Diwan",
-          "summary_pl": "Wiadomość rynkowa (FinancialJuice) dotycząca spółek lub nastrojów na giełdzie USA.",
+          "summary_pl": "Wiadomość nie wskazuje obecnie jednoznacznego kierunku dla US100.",
           "category": "RYNEK",
           "impact": 3,
           "direction": "NEUTRALNY",
@@ -4362,7 +4362,7 @@
           "datetime_pl": "31.12.2026 21:24",
           "source": "FinancialJuice",
           "url": "https://www.financialjuice.com/News/9913269/Qatari-Emir-and-Trump-discuss-in-phone-call-diplomatic-efforts-to-de-escalate-and-prevent-widening-of-regional-conflict---Amiri-Diwan.aspx?xy=rss",
-          "ai": "fallback"
+          "ai": "gemini"
         },
         {
           "market_contradiction": true,
@@ -4509,9 +4509,9 @@
         },
         {
           "id": "e834c76604666588",
-          "title_pl": "Handlowcy spodziewają się trzech podwyżek stóp przez Fed do czerwca w obliczu ryzyka inflacyjnego",
+          "title_pl": "Triderzy oczekują trzech podwyżek stóp przez Fed do czerwca w obliczu rosnących ryzykiem inflacyjnych",
           "title_original": "Traders expect three Fed rate hikes by June as inflation risks rise",
-          "summary_pl": "Jastrzębie oczekiwania wobec polityki monetarnej mocno szkodzą spółkom wzrostowym z sektora tech.",
+          "summary_pl": "Rosnące oczekiwania na podwyżki stóp procentowych przez Fed obniżają wyceny spółek technicznych.",
           "category": "WAŻNE",
           "impact": 4,
           "direction": "SPADKOWY",
