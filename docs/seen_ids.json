@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-31T20:14:31+00:00",
+  "updated_at": "2026-12-31T20:21:00+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -536,7 +536,8 @@
     "385931bc7250101d": "2026-12-31T19:35:54+00:00",
     "f2cf6cdbbe45e85c": "2026-12-31T19:35:54+00:00",
     "407755dc3aa5e362": "2026-12-31T19:41:06+00:00",
-    "7f590f8aa2661e74": "2026-12-31T19:46:04+00:00"
+    "7f590f8aa2661e74": "2026-12-31T19:46:04+00:00",
+    "99d33797fdc96315": "2026-12-31T20:21:00+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -2759,7 +2760,7 @@
     {
       "id": "e834c76604666588",
       "title_original": "Traders expect three Fed rate hikes by June as inflation risks rise",
-      "title_pl": "Tracerzy oczekują trzech podwyżek stóp przez Fed do czerwca z powodu wzrostu ryzyka inflacyjnego",
+      "title_pl": "Handlowcy spodziewają się trzech podwyżek stóp przez Fed do czerwca w obliczu ryzyka inflacyjnego",
       "url": "https://www.investing.com/news/economy-news/traders-expect-three-fed-rate-hikes-by-june-as-inflation-risks-rise-5109006",
       "published_at": "2026-12-31T19:23+01:00",
       "impact": 4
@@ -2835,6 +2836,14 @@
       "url": "https://www.financialjuice.com/News/9913246/Brent-crude-futures-rise-about-48-in-2026-the-largest-gains-since-2021.aspx?xy=rss",
       "published_at": "2026-12-31T20:42+01:00",
       "impact": 1
+    },
+    {
+      "id": "99d33797fdc96315",
+      "title_original": "Stocks Fall as Oil, Treasury Yields Jump on Prospect of Attack on Iran",
+      "title_pl": "Akcje spadają, a ropy i rentowności rosną w obliczu perspektywy ataku na Iran",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRXFzWmVwRVotTUdaVDM0S1lveWVjZ1VWT1JsMmI3RWJxNDNnck85OG5ETWFjSHhFWGJOWTdvazd3eUQ5cVQyTG1mTEZHM3JqU0FlWnBGbEZmVnoxN1Utd1g1Q2hoQ1FPamNycndfb1ppV1p1RDhHeVpXeTBtb2o2eDNIOFhfYWRGUjV3S0JES1ZmNjlzZFprbi11RmtSNUZDVHBlaHZ4SlA4TFRkRENmVURFY3Nfb2JaQnNjOXBqczdYWXFNR1A1Q1Nlbw?oc=5",
+      "published_at": "2026-12-31T21:09+01:00",
+      "impact": 2
     }
   ],
   "push_retry": {}

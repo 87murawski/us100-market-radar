@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-31T20:51:01+01:00",
-  "updated_label": "Historia zaktualizowana: 31.12.2026 20:51 (czas PL)",
+  "updated_at": "2026-12-31T21:21:00+01:00",
+  "updated_label": "Historia zaktualizowana: 31.12.2026 21:21 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2026-12-31T18:55:51+00:00",
   "last_headline_attempt_at": "2026-12-31T19:51:01+00:00",
@@ -132,9 +132,9 @@
     },
     {
       "id": "e834c76604666588",
-      "title_pl": "Tracerzy oczekują trzech podwyżek stóp przez Fed do czerwca z powodu wzrostu ryzyka inflacyjnego",
+      "title_pl": "Handlowcy spodziewają się trzech podwyżek stóp przez Fed do czerwca w obliczu ryzyka inflacyjnego",
       "title_original": "Traders expect three Fed rate hikes by June as inflation risks rise",
-      "summary_pl": "Wiadomość jest niekorzystna dla US100.",
+      "summary_pl": "Jastrzębie oczekiwania wobec polityki monetarnej mocno szkodzą spółkom wzrostowym z sektora tech.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "SPADKOWY",
@@ -4302,7 +4302,7 @@
       "date_pl": "czwartek, 31.12.2026",
       "headline_pl": "Rentowność 10-letnich obligacji USA rośnie powyżej 5; Nowe ograniczenia eksportu chipów i incydent z Gemini AI",
       "headline_source": "fallback",
-      "items_sig": "fe162d775836",
+      "items_sig": "0ecac657b952",
       "items": [
         {
           "market_contradiction": true,
@@ -4429,9 +4429,9 @@
         },
         {
           "id": "e834c76604666588",
-          "title_pl": "Tracerzy oczekują trzech podwyżek stóp przez Fed do czerwca z powodu wzrostu ryzyka inflacyjnego",
+          "title_pl": "Handlowcy spodziewają się trzech podwyżek stóp przez Fed do czerwca w obliczu ryzyka inflacyjnego",
           "title_original": "Traders expect three Fed rate hikes by June as inflation risks rise",
-          "summary_pl": "Wiadomość jest niekorzystna dla US100.",
+          "summary_pl": "Jastrzębie oczekiwania wobec polityki monetarnej mocno szkodzą spółkom wzrostowym z sektora tech.",
           "category": "WAŻNE",
           "impact": 4,
           "direction": "SPADKOWY",
