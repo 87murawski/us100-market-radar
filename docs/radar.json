@@ -1,25 +1,25 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-31T04:16:05+01:00",
-  "updated_time_pl": "04:16",
-  "updated_label": "Aktualizacja: 04:16 (czas PL)",
+  "updated_at": "2026-12-31T04:21:00+01:00",
+  "updated_time_pl": "04:21",
+  "updated_label": "Aktualizacja: 04:21 (czas PL)",
   "market": {
     "symbol": "NQ=F",
-    "label": "US100 (NQ=F · CNBC · notowanie z 04:14, sprzed 2 min · nie XTB)",
-    "price": 27840.0,
-    "price_pl": "27 840,0",
+    "label": "US100 (NQ=F · CNBC · notowanie z 04:19, sprzed 2 min · nie XTB)",
+    "price": 27834.0,
+    "price_pl": "27 834,0",
     "prev_close": 27795.5,
-    "change_pct": 0.16,
-    "change_pl": "+0,16% · vs NQ=F na zamknięciu sesji USA",
+    "change_pct": 0.139,
+    "change_pl": "+0,14% · vs NQ=F na zamknięciu sesji USA",
     "market_open": true,
     "data_stale": false,
     "status": "OTWARTY",
-    "last_trade_pl": "31.12.2026 04:14",
-    "last_trade_ts": 1798686840,
+    "last_trade_pl": "31.12.2026 04:19",
+    "last_trade_ts": 1798687140,
     "day_high": 27884.0,
     "day_low": 27764.5,
     "data_ok": true,
-    "note": "Cena kontraktu futures NQ=F z CNBC: notowanie z 04:14, sprzed 2 min; może różnić się od XTB. Tendencja i strzałka 'teraz' są liczone z NQ=F. Zmiana vs NQ=F na zamknięciu sesji USA: 27 795,50.",
+    "note": "Cena kontraktu futures NQ=F z CNBC: notowanie z 04:19, sprzed 2 min; może różnić się od XTB. Tendencja i strzałka 'teraz' są liczone z NQ=F. Zmiana vs NQ=F na zamknięciu sesji USA: 27 795,50.",
     "live_qqq": null,
     "change_reference": "vs NQ=F na zamknięciu sesji USA",
     "delay_minutes": 2,
@@ -28,27 +28,27 @@
     "day_range_provider": "CNBC",
     "change_basis": {
       "symbol": "NQ=F",
-      "price": 27840.0,
+      "price": 27834.0,
       "reference": 27795.5
     },
     "futures_selection": {
       "Yahoo Finance": "2026-12-31T04:04:58+01:00",
-      "CNBC": "2026-12-31T04:14:00+01:00",
+      "CNBC": "2026-12-31T04:19:00+01:00",
       "selected": "CNBC"
     }
   },
   "trend": {
     "status": "BRAK PRZEWAGI",
-    "basis": "Trend: NQ=F (notowanie z 04:14, sprzed 2 min) · 15m",
-    "detail": "EMA20 < EMA50 · RSI 56",
-    "ema5": 27832.83,
-    "ema20": 27809.07,
-    "ema50": 27853.48,
-    "rsi14": 55.8,
-    "atr14": 40.63,
-    "ema_gap_atr": -1.093,
-    "ema20_slope_1h": 14.6,
-    "close_15m": 27840.0,
+    "basis": "Trend: NQ=F (notowanie z 04:19, sprzed 2 min) · 15m",
+    "detail": "EMA20 < EMA50 · RSI 54",
+    "ema5": 27833.22,
+    "ema20": 27811.44,
+    "ema50": 27852.71,
+    "rsi14": 54.3,
+    "atr14": 38.92,
+    "ema_gap_atr": -1.06,
+    "ema20_slope_1h": 16.28,
+    "close_15m": 27834.0,
     "strength": 50,
     "confirmed": false,
     "edge_strong": false,
@@ -58,9 +58,9 @@
       "status": "KONSOLIDACJA",
       "label": "teraz",
       "basis": "1m · ostatnie 25 min · NQ=F",
-      "bar_ts": 1798686840,
+      "bar_ts": 1798687140,
       "range_high": 27884.0,
-      "range_low": 27840.0,
+      "range_low": 27829.25,
       "source": "NQ=F"
     }
   },
@@ -549,9 +549,9 @@
       "Yahoo Finance AAPL: 20",
       "Yahoo Finance MSFT: 20",
       "Google News Nasdaq: 100",
-      "Google News Fed: 100",
+      "Google News Fed: BLAD HTTPError",
       "Google News Big Tech: 100",
-      "Google News Geopolitics: 66",
+      "Google News Geopolitics: 67",
       "Federal Reserve: 20"
     ],
     "push_sent": [],
@@ -744,9 +744,14 @@
   },
   "health": {
     "status": "warning",
-    "checked_at": "2026-12-31T04:16:16+01:00",
-    "message_pl": "Radar działa z ograniczeniami: Analiza AI jest chwilowo niedostępna; radar używa analizy wyliczanej automatycznie.",
+    "checked_at": "2026-12-31T04:21:05+01:00",
+    "message_pl": "Radar działa z ograniczeniami: Niedostępne źródła wiadomości: 1 z 18. Analiza AI jest chwilowo niedostępna; radar używa analizy wyliczanej automatycznie.",
     "issues": [
+      {
+        "code": "feeds_partial",
+        "severity": "warning",
+        "message": "Niedostępne źródła wiadomości: 1 z 18."
+      },
       {
         "code": "ai",
         "severity": "warning",
@@ -758,7 +763,7 @@
       {
         "source": "^NDX",
         "type": "cena kontraktu względem indeksu",
-        "difference_pct": 1.034,
+        "difference_pct": 1.012,
         "ok": true
       }
     ],
