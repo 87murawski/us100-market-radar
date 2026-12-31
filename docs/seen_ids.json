@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-31T07:05:52+00:00",
+  "updated_at": "2026-12-31T07:11:09+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -900,7 +900,8 @@
     "Trump's Tariff Jolt: MCX Copper Price Futures Jump 6% As Trump Sets 15% Tariff On Refined Imports": "Wstrząs celny Trumpa: Ceny kontraktów futures na miedź MCX skaczą o 6%, gdy Trump ustala 15% stawkę celną na import rafinowany",
     "Copper Surges 8.1% After US Announces 15% Import Tariff": "Miedź rośnie o 8,1% po ogłoszeniu przez USA 15% ceł importowych",
     "Anthropic Jumped 13% Before Joining the Nasdaq-100, Then Fell 4.2% on Day One": "Akcje Anthropic wzrosły o 13% przed dołączeniem do indeksu Nasdaq-100, a następnie spadły o 4,2% pierwszego dnia",
-    "Chinese copper stocks surge as U.S. tariff decision lifts metal prices": "Chińskie zapasy miedzi rosną wraz ze wzrostem cen metali w wyniku decyzji USA w sprawie ceł"
+    "Chinese copper stocks surge as U.S. tariff decision lifts metal prices": "Chińskie zapasy miedzi rosną wraz ze wzrostem cen metali w wyniku decyzji USA w sprawie ceł",
+    "Trump’s surprise copper tariffs send mining stocks soaring": "Niespodziewane cła Trumpa na miedź powodują gwałtowny wzrost cen akcji spółek górniczych"
   },
   "notified_events": [
     {
@@ -2349,17 +2350,17 @@
       "id": "988a30a5a103371a",
       "title_original": "Anthropic Jumped 13% Before Joining the Nasdaq-100, Then Fell 4.2% on Day One",
       "title_pl": "Akcje Anthropic wzrosły o 13% przed dołączeniem do indeksu Nasdaq-100, a następnie spadły o 4,2% pierwszego dnia",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMXpUTnpPQ1dVaE1FdFZ5NU5wbjBrS2tkUUpCSUxRQy16XzNBY0ZjMk1fNVpnMldrZjIzQk9YMW5nYTRJZ0NERFhoa25FUkhXQ0NqVjYzOFpBeWI4TUhoYVNlNmx2ejVMYk12ZEZfaFg1emRuNjU5YmVOMVBxRG9IMjhYSC1IR055ak1YbDJCSFVRdUswYjNoREpiZzVEeGJPZWo2TV9xR3Z1UFB5UVAwZWREejd6VEJN?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcXFwSlVWNG5ScFVsclAzMGcxZHJpb3pGajk0YTNOTjNUQlZuNjFGbWtXdEx6TkJXYll6N09pMnpGUmtjV3lWd25XTXNmRjNTS3lJUWMxaEJhX2dvWnpTUHh1MHBXb2NQNW9zVFJ3c0JFUzRvc0g4QTRueFNodnptSEl6U2YxYjZYNkVjaEQ3UlRoT1puWlE?oc=5",
       "published_at": "2026-12-31T07:30+01:00",
-      "impact": 2
+      "impact": 1
     },
     {
       "id": "4ea6516433e2c6d3",
       "title_original": "Trump imposes 15% tariff on refined copper imports from January 1",
       "title_pl": "Trump nakłada 15% cło na import rafinowanej miedzi od 1 stycznia",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS0wzbFFhYTlBOFFPcDlDb1FlWVZuYXR4WDBmQnFINEJzOVNreFJUODl5dGNDWng3S0lYUEt3cHBqc2h5MXZuZ3N5MTNNc1V6V1hFdGd4eURBRFB3RzBZaHdUdkprbTRWY0lSUnVMeGRnekhieDljNGZibVA3Z1NHeTRzQWdkb1ZsblRnX1NvOGxHS2g5aVRfc3hSaWUwTGhlX29NYUtiVzJiVGdhRVJpQjNpck1QSzFmNVE?oc=5",
-      "published_at": "2026-12-31T07:10+01:00",
-      "impact": 2
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSkp3dUg2NkpMbjFiY1JtbUhpUEh6SWpYMG10TTd1N0R4bTQtQ19iVmdILXZ0dDF0b2xjYi1nd1hKR002eGMyMC1SNVRNSFBtbkpwMFV2bXU0TjBVS1VCcEdnZmRpU25mLVQydHNnbUN4MkdoWE5DSkI2Q182cTVPaTNQNHIwVzd2UzVnYjJQM3hYd3JBaUszaW04OUxaaGZFMk1R?oc=5",
+      "published_at": "2026-12-31T07:09+01:00",
+      "impact": 1
     }
   ],
   "push_retry": {}
