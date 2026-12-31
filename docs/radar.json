@@ -1,23 +1,23 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-31T18:41:05+01:00",
-  "updated_time_pl": "18:41",
-  "updated_label": "Aktualizacja: 18:41 (czas PL)",
+  "updated_at": "2026-12-31T18:46:18+01:00",
+  "updated_time_pl": "18:46",
+  "updated_label": "Aktualizacja: 18:46 (czas PL)",
   "market": {
     "symbol": "^NDX",
     "label": "US100 (^NDX · na żywo · nie XTB)",
-    "price": 27056.53,
-    "price_pl": "27 056,5",
+    "price": 27053.0,
+    "price_pl": "27 053,0",
     "prev_close": 27555.18,
-    "change_pct": -1.81,
-    "change_pl": "-1,81% · vs zamknięcie ^NDX",
+    "change_pct": -1.822,
+    "change_pl": "-1,82% · vs zamknięcie ^NDX",
     "market_open": true,
     "data_stale": false,
     "status": "NA ŻYWO",
-    "last_trade_pl": "31.12.2026 18:41",
-    "last_trade_ts": 1798738863,
+    "last_trade_pl": "31.12.2026 18:46",
+    "last_trade_ts": 1798739178,
     "day_high": 27536.717,
-    "day_low": 27056.227,
+    "day_low": 27027.938,
     "data_ok": true,
     "note": "Cena indeksu Nasdaq 100 (^NDX) z Yahoo Finance na żywo – może różnić się od ceny US100 na XTB.",
     "live_qqq": null,
@@ -27,7 +27,7 @@
     "day_range_source": "^NDX",
     "day_range_provider": "Yahoo Finance",
     "futures_feed": {
-      "problem": "cena NQ=F z Yahoo ma 36 min",
+      "problem": "cena NQ=F z Yahoo ma 41 min",
       "attempts": [],
       "resolved_by": "^NDX na żywo"
     },
@@ -76,30 +76,30 @@
   },
   "trend": {
     "status": "SPADKOWY",
-    "basis": "Trend na żywo: ^NDX 18:41",
-    "detail": "EMA20 < EMA50 · RSI 26",
-    "ema5": 27093.66,
-    "ema20": 27255.51,
-    "ema50": 27453.29,
-    "rsi14": 26.1,
-    "atr14": 62.69,
-    "ema_gap_atr": -3.155,
-    "ema20_slope_1h": -84.68,
-    "close_15m": 27056.53,
+    "basis": "Trend na żywo: ^NDX 18:46",
+    "detail": "EMA20 < EMA50 · RSI 28",
+    "ema5": 27074.23,
+    "ema20": 27233.48,
+    "ema50": 27436.34,
+    "rsi14": 27.5,
+    "atr14": 61.73,
+    "ema_gap_atr": -3.286,
+    "ema20_slope_1h": -84.38,
+    "close_15m": 27053.0,
     "strength": 0,
     "confirmed": true,
     "edge_strong": true,
     "interval": "15m",
     "source": "^NDX",
-    "source_time_pl": "18:41",
-    "source_change_pct": -1.81,
+    "source_time_pl": "18:46",
+    "source_change_pct": -1.822,
     "move_now": {
       "status": "SPADKOWY",
       "label": "teraz",
       "basis": "1m · ostatnie 25 min · QQQ",
-      "bar_ts": 1798738858,
+      "bar_ts": 1798739178,
       "range_high": 659.83,
-      "range_low": 657.74,
+      "range_low": 656.97,
       "source": "QQQ"
     }
   },
@@ -299,28 +299,6 @@
       "server_verified": true
     },
     {
-      "id": "9f68b0ad719ab74f",
-      "source": "Google News Fed / Korea JoongAng Daily",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPaVVQUjFaa21GaFlzWDI4QmpTZXliaUNDeVZQbVVjVjA5QUhkM1lZdEJ5ZzRiaHBPMWx2VnVhNWtfTWw4VFFqelRfNEFRVFc4eC1ISWVOWkhfT2hoT3pWTnhSQzItbWxMSG9oTHctSFd0a3FUWXNNNEQ5WEdKSENMYUg0RkY0QjRuZVhVVkliU3BfdlU0TGlLa3QyNXNISEpsTE5XMkRkd0drWDkySF9KMkR4b3FjdzVOTl9ucE9FY2VXdG1X?oc=5",
-      "title_original": "BOK faces rate hike dilemma as inflation stays near 3%, slowdown fears grow",
-      "published_at": "2026-12-31T13:02+01:00",
-      "time_pl": "13:02",
-      "title_pl": "Bank Korei (BOK) stoi przed dylematem podwyżki stóp procentowych, inflacja utrzymuje się w pobliżu 3%, rosną obawy przed spowolnieniem",
-      "summary_pl": "Informacja makroekonomiczna (Google News Fed / Korea JoongAng Daily), która może wpłynąć na nastroje na Nasdaq 100.",
-      "category": "MAKRO",
-      "impact": 3,
-      "direction": "SPADKOWY",
-      "ai": "fallback",
-      "translated_by": "mt",
-      "pierwsza_publikacja": "2026-12-31T12:11+00:00",
-      "wplyw_spozniona": false,
-      "wplyw": 3,
-      "wplyw_pl": "średni",
-      "wplyw_powod": "decyzja Fed (agregator)",
-      "sentiment_pl": "NIEKORZYSTNA",
-      "server_verified": true
-    },
-    {
       "id": "16f9090b7566cb78",
       "source": "Google News Geopolitics / TradingKey",
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNLUhwTUpfSFF0eEJLRkVkRXV2SjBXdkM2bHM0Tjg1QTVWMHFOelRWSk1qbXhnb1ExQVNNdDl4cThvaXBrSmZ5UnFKaG93cnpDREw3M1FiMVVDekhCZUtLY0tXLUdzbUVGdm9zT2J3c0dKNWtibXY2RHNwOFJXZktKN2RKZVhfZmxpRjBfUGlTT1F6Vlg4X0VMbHA4aC1ZeEtheFZEM2QzUUVrNWl3Y01CV2ZvLWE4Z3ZndEJ6MDBQR2JfNHk5ZFpaaV95YlVuLU9rbHAzNG9XeHE?oc=5",
@@ -406,27 +384,6 @@
       "server_verified": true
     },
     {
-      "id": "d11075f7900d4dea",
-      "source": "FinancialJuice",
-      "url": "https://www.financialjuice.com/News/9912757/Irans-Foreign-Minister-Araghchi-Path-to-ending-war-is-there-if-the-US-is-willing-and-serious.aspx?xy=rss",
-      "title_original": "Iran’s Foreign Minister Araghchi: Path to ending war is there if the US is willing and serious",
-      "published_at": "2026-12-31T10:38+01:00",
-      "time_pl": "10:38",
-      "title_pl": "Minister spraw zagranicznych Iranu Araghchi: Droga do zakończenia wojny istnieje, jeśli USA są gotowe i poważnie podchodzą do rozmów",
-      "summary_pl": "Wiadomość wskazuje na napięcie regionalne, które na razie nie ma bezpośredniego wpływu na US100.",
-      "category": "RYNEK",
-      "impact": 3,
-      "direction": "NEUTRALNY",
-      "ai": "gemini",
-      "pierwsza_publikacja": "2026-12-31T09:41+00:00",
-      "wplyw_spozniona": false,
-      "wplyw": 3,
-      "wplyw_pl": "średni",
-      "wplyw_powod": "geopolityka bez eskalacji",
-      "sentiment_pl": "NEUTRALNA",
-      "server_verified": true
-    },
-    {
       "id": "d031d9e985b7e588",
       "source": "Investing.com Stocks",
       "url": "https://www.investing.com/news/stock-market-news/cybersecurity-stocks-extend-rally-as-google-anthropic-incidents-spark-alarm-5108540",
@@ -491,14 +448,14 @@
     }
   ],
   "analysis": {
-    "text_pl": "(18:41) ^NDX na żywo: 27 056,5 (-1,81% dziś), nie XTB; ostatnio -60 pkt w 30 min, -66 pkt w 60 min; zakres dnia 27 056,2 (18:41) do 27 536,7 (15:30) według ^NDX. Najbliższe poziomy w skali ^NDX: opór 27 158,4 (lokalny szczyt 15m z 18:00). Tendencja 15m jest spadkowa, przewagę mają sprzedający (RSI 26). Ostatnia ważna wiadomość (17:00): „Wall Street notuje najsłabszy rok od 2022 z powodu obaw o AI i stopy”; dalej liczy się wybicie 27 158,4.",
+    "text_pl": "(18:46) ^NDX na żywo: 27 053,0 (-1,82% dziś), nie XTB; ostatnio -49 pkt w 30 min, -94 pkt w 60 min; zakres dnia 27 027,9 (18:43) do 27 536,7 (15:30) według ^NDX. Najbliższe poziomy w skali ^NDX: wsparcie 27 027,9 (lokalny dołek 15m z 18:30 / dołek dnia z 18:43), opór 27 158,4 (lokalny szczyt 15m z 18:00). Tendencja 15m jest spadkowa, przewagę mają sprzedający (RSI 28). Ostatnia ważna wiadomość (17:00): „Wall Street notuje najsłabszy rok od 2022 z powodu obaw o AI i stopy”; dalej liczy się utrzymanie 27 027,9 lub wybicie 27 158,4.",
     "source": "fallback",
-    "generated_at_pl": "18:41",
-    "generated_at": "2026-12-31T17:41:17+00:00",
+    "generated_at_pl": "18:46",
+    "generated_at": "2026-12-31T17:46:35+00:00",
     "concrete": true,
     "analysis_version": 8,
     "facts_sig": {
-      "price": 27056.53,
+      "price": 27053.0,
       "trend": "SPADKOWY",
       "move_now": "SPADKOWY",
       "price_symbol": "^NDX",
@@ -511,25 +468,26 @@
     },
     "refresh_reason": "dane publikowanej aktualizacji",
     "verified_levels": [
-      27056.53,
+      27053.0,
       27555.18,
       27536.72,
-      27056.23,
-      27255.5,
-      27453.3,
+      27027.94,
+      27233.5,
+      27436.3,
       27158.4,
-      27255.5
+      27233.5,
+      27027.9
     ],
     "snapshot": {
-      "updated_at": "2026-12-31T18:41:05+01:00",
-      "quote_pl": "^NDX na żywo: 27 056,5 (-1,81% dziś), nie XTB",
+      "updated_at": "2026-12-31T18:46:18+01:00",
+      "quote_pl": "^NDX na żywo: 27 053,0 (-1,82% dziś), nie XTB",
       "trend_strong": true
     }
   },
   "meta": {
     "ai": "gemini",
     "ai_note": "bez nowych zapytań do Gemini (oszczędzanie limitu)",
-    "news_count": 18,
+    "news_count": 16,
     "feeds": [
       "FinancialJuice: 100",
       "Investing.com Economy: 10",
@@ -547,7 +505,7 @@
       "Google News Nasdaq: 100",
       "Google News Fed: 100",
       "Google News Big Tech: 100",
-      "Google News Geopolitics: 83",
+      "Google News Geopolitics: 85",
       "Federal Reserve: 20"
     ],
     "push_sent": [],
@@ -928,13 +886,13 @@
   },
   "health": {
     "status": "warning",
-    "checked_at": "2026-12-31T18:41:17+01:00",
-    "message_pl": "Radar działa z ograniczeniami: Problem z podstawowym kanałem kontraktów: cena NQ=F z Yahoo ma 36 min. Radar automatycznie używa zapasowych danych: ^NDX na żywo.",
+    "checked_at": "2026-12-31T18:46:35+01:00",
+    "message_pl": "Radar działa z ograniczeniami: Problem z podstawowym kanałem kontraktów: cena NQ=F z Yahoo ma 41 min. Radar automatycznie używa zapasowych danych: ^NDX na żywo.",
     "issues": [
       {
         "code": "futures_feed",
         "severity": "critical",
-        "message": "Problem z podstawowym kanałem kontraktów: cena NQ=F z Yahoo ma 36 min. Radar automatycznie używa zapasowych danych: ^NDX na żywo.",
+        "message": "Problem z podstawowym kanałem kontraktów: cena NQ=F z Yahoo ma 41 min. Radar automatycznie używa zapasowych danych: ^NDX na żywo.",
         "auto_fallback": true,
         "fallback_source": "^NDX na żywo"
       }
@@ -946,7 +904,7 @@
       {
         "source": "QQQ",
         "type": "zmiana dzienna",
-        "difference_pp": 0.034,
+        "difference_pp": 0.029,
         "ok": true
       }
     ],
@@ -981,7 +939,7 @@
       "cnbc_mismatch": false
     },
     "alerts": {},
-    "prepublish_at": "2026-12-31T18:41:17+01:00"
+    "prepublish_at": "2026-12-31T18:46:35+01:00"
   },
   "suppressed_phone_news": [
     "White House: tariff terms, applicable percentage thresholds to Haiti under section 213a of CBERA effective through Dec. 31, 2028",
