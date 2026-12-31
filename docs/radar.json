@@ -1,23 +1,23 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-31T17:25:54+01:00",
-  "updated_time_pl": "17:25",
-  "updated_label": "Aktualizacja: 17:26 (czas PL)",
+  "updated_at": "2026-12-31T17:31:36+01:00",
+  "updated_time_pl": "17:31",
+  "updated_label": "Aktualizacja: 17:31 (czas PL)",
   "market": {
     "symbol": "^NDX",
     "label": "US100 (^NDX · na żywo · nie XTB)",
-    "price": 27158.34,
-    "price_pl": "27 158,3",
+    "price": 27144.25,
+    "price_pl": "27 144,2",
     "prev_close": 27555.18,
-    "change_pct": -1.44,
-    "change_pl": "-1,44% · vs zamknięcie ^NDX",
+    "change_pct": -1.491,
+    "change_pl": "-1,49% · vs zamknięcie ^NDX",
     "market_open": true,
     "data_stale": false,
     "status": "NA ŻYWO",
-    "last_trade_pl": "31.12.2026 17:25",
-    "last_trade_ts": 1798734352,
+    "last_trade_pl": "31.12.2026 17:31",
+    "last_trade_ts": 1798734693,
     "day_high": 27536.717,
-    "day_low": 27146.535,
+    "day_low": 27112.996,
     "data_ok": true,
     "note": "Cena indeksu Nasdaq 100 (^NDX) z Yahoo Finance na żywo – może różnić się od ceny US100 na XTB.",
     "live_qqq": null,
@@ -26,6 +26,11 @@
     "price_provider": "Yahoo Finance",
     "day_range_source": "^NDX",
     "day_range_provider": "Yahoo Finance",
+    "futures_feed": {
+      "problem": "cena NQ=F z Yahoo ma 26 min",
+      "attempts": [],
+      "resolved_by": "^NDX na żywo"
+    },
     "reference_check": {
       "status": "ok",
       "symbol": "^NDX",
@@ -71,34 +76,56 @@
   },
   "trend": {
     "status": "SPADKOWY",
-    "basis": "Trend na żywo: ^NDX 17:25",
-    "detail": "EMA20 < EMA50 · RSI 28",
-    "ema5": 27201.51,
-    "ema20": 27367.81,
-    "ema50": 27535.34,
-    "rsi14": 28.1,
-    "atr14": 66.27,
-    "ema_gap_atr": -2.528,
-    "ema20_slope_1h": -95.66,
-    "close_15m": 27158.34,
+    "basis": "Trend na żywo: ^NDX 17:31",
+    "detail": "EMA20 < EMA50 · RSI 29",
+    "ema5": 27172.77,
+    "ema20": 27342.05,
+    "ema50": 27517.97,
+    "rsi14": 29.1,
+    "atr14": 65.14,
+    "ema_gap_atr": -2.701,
+    "ema20_slope_1h": -99.26,
+    "close_15m": 27144.25,
     "strength": 0,
     "confirmed": true,
     "edge_strong": true,
     "interval": "15m",
     "source": "^NDX",
-    "source_time_pl": "17:25",
-    "source_change_pct": -1.44,
+    "source_time_pl": "17:31",
+    "source_change_pct": -1.491,
     "move_now": {
       "status": "SPADKOWY",
       "label": "teraz",
       "basis": "1m · ostatnie 25 min · QQQ",
-      "bar_ts": 1798734353,
-      "range_high": 661.94,
-      "range_low": 659.95,
+      "bar_ts": 1798734697,
+      "range_high": 661.28,
+      "range_low": 659.05,
       "source": "QQQ"
     }
   },
   "news": [
+    {
+      "id": "67e045a184b13a88",
+      "source": "Yahoo Finance MSFT",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/montaka-exited-taiwan-semiconductor-manufacturing-162231937.html?.tsrc=rss",
+      "title_original": "Montaka Exited Taiwan Semiconductor Manufacturing Company Limited (TSM) Following Strong Gain",
+      "published_at": "2026-12-31T17:22+01:00",
+      "time_pl": "17:22",
+      "title_pl": "Montaka odszedł z firmy Taiwan Semiconductor Manufacturing Company Limited (TSM) w następstwie znacznych zysków",
+      "summary_pl": "Wiadomość rynkowa (Yahoo Finance MSFT) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "category": "RYNEK",
+      "impact": 3,
+      "direction": "WZROSTOWY",
+      "ai": "fallback",
+      "pierwsza_publikacja": "2026-12-31T16:31+00:00",
+      "wplyw_spozniona": false,
+      "wplyw": 3,
+      "wplyw_pl": "średni",
+      "wplyw_powod": "megaspółka / AI",
+      "sentiment_pl": "KORZYSTNA",
+      "translated_by": "mt",
+      "server_verified": true
+    },
     {
       "id": "16384e4f25a14bab",
       "source": "Yahoo Finance NVDA",
@@ -183,28 +210,6 @@
       "wplyw_pl": "niski",
       "wplyw_powod": "protokół Fed (agregator)",
       "sentiment_pl": "NIEKORZYSTNA",
-      "server_verified": true
-    },
-    {
-      "id": "274a29c4b9821a25",
-      "source": "Google News Nasdaq / Benzinga",
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPZTFjYTMtckx2cUNiWTFMQTBoZTdmTDdSUm5jWm0yT3hseE1VSUV4VlM0YlRkcnRwU0dqTUpMRWhPeXZocUpoOXNsaHluNmFsMlp1TWJnd3dxY205RFdpWDF1ZGlPa0V3YmdsUXRsN2VDajB4NHRTWVF2MEZYNzUtNjdNbXJ4UVo4OEV4anNLYTg4VzhILTk2N2R3NU90YUZtQlpzbkN3TUE5bHcyeFo2aGZ2cDJkRjgxb0lGcFg0bjQ1UHRJTUlMTUhLM2RUenhTX0N0Mlpvekl4eUtoSDNlVGlNVTNUVjNtYUJWME1yT2ZEMmktaGhpVDRWcHpScHM5?oc=5",
-      "title_original": "Stock Market Today: Dow Jones, S&P 500, Nasdaq 100 Futures Fall After Fed Minutes Hint at Further Rate Hi",
-      "published_at": "2026-12-31T14:39+01:00",
-      "time_pl": "14:39",
-      "title_pl": "Dzisiejsza giełda: Dow Jones, S&P 500, Nasdaq 100 spadają po minutach Fed wskazujących na dalsze stopy procentowe",
-      "summary_pl": "Informacja makroekonomiczna (Google News Nasdaq / Benzinga), która może wpłynąć na nastroje na Nasdaq 100.",
-      "category": "RYNEK",
-      "impact": 1,
-      "direction": "SPADKOWY",
-      "ai": "fallback",
-      "sentiment_pl": "NIEKORZYSTNA",
-      "pierwsza_publikacja": "2026-12-31T16:01+00:00",
-      "wplyw_spozniona": true,
-      "wplyw": 1,
-      "wplyw_pl": "minimalny",
-      "wplyw_powod": "zapowiedź protokołu Fed (spóźniona, agregator)",
-      "translated_by": "mt",
       "server_verified": true
     },
     {
@@ -508,14 +513,14 @@
     }
   ],
   "analysis": {
-    "text_pl": "(17:26) ^NDX na żywo: 27 158,3 (-1,44% dziś), nie XTB; ostatnio -74 pkt w 30 min, -134 pkt w 60 min; zakres dnia 27 146,5 (17:18) do 27 536,7 (15:30) według ^NDX. Najbliższe poziomy w skali ^NDX: wsparcie 27 146,5 (dołek dnia z 17:18), opór 27 367,8 (EMA20 / lokalny dołek 15m z 30.12 20:30). Tendencja 15m jest spadkowa, przewagę mają sprzedający (RSI 28). Ostatnia ważna wiadomość (15:48): „Wall Street zmierza ku najsłabszemu rokowi od 2022 roku z powodu obaw o AI i stopy”; dalej liczy się utrzymanie 27 146,5 lub wybicie 27 367,8.",
+    "text_pl": "(17:31) ^NDX na żywo: 27 144,2 (-1,49% dziś), nie XTB; ostatnio -62 pkt w 30 min, -152 pkt w 60 min; zakres dnia 27 113,0 (17:30) do 27 536,7 (15:30) według ^NDX. Najbliższe poziomy w skali ^NDX: wsparcie 27 113,0 (dołek dnia z 17:30), opór 27 342,0 (EMA20). Tendencja 15m jest spadkowa, przewagę mają sprzedający (RSI 29). Ostatnia ważna wiadomość (15:48): „Wall Street zmierza ku najsłabszemu rokowi od 2022 roku z powodu obaw o AI i stopy”; dalej liczy się utrzymanie 27 113,0 lub wybicie 27 342,0.",
     "source": "fallback",
-    "generated_at_pl": "17:26",
-    "generated_at": "2026-12-31T16:26:00+00:00",
+    "generated_at_pl": "17:31",
+    "generated_at": "2026-12-31T16:31:42+00:00",
     "concrete": true,
     "analysis_version": 8,
     "facts_sig": {
-      "price": 27158.34,
+      "price": 27144.25,
       "trend": "SPADKOWY",
       "move_now": "SPADKOWY",
       "price_symbol": "^NDX",
@@ -528,19 +533,19 @@
     },
     "refresh_reason": "dane publikowanej aktualizacji",
     "verified_levels": [
-      27158.34,
+      27144.25,
       27555.18,
       27536.72,
-      27146.53,
-      27367.8,
-      27535.3,
-      27367.8,
-      27536.7,
-      27146.5
+      27113.0,
+      27342.0,
+      27518.0,
+      27342.0,
+      27374.6,
+      27113.0
     ],
     "snapshot": {
-      "updated_at": "2026-12-31T17:25:54+01:00",
-      "quote_pl": "^NDX na żywo: 27 158,3 (-1,44% dziś), nie XTB",
+      "updated_at": "2026-12-31T17:31:36+01:00",
+      "quote_pl": "^NDX na żywo: 27 144,2 (-1,49% dziś), nie XTB",
       "trend_strong": true
     }
   },
@@ -565,7 +570,7 @@
       "Google News Nasdaq: 100",
       "Google News Fed: 100",
       "Google News Big Tech: 100",
-      "Google News Geopolitics: 87",
+      "Google News Geopolitics: 90",
       "Federal Reserve: 20"
     ],
     "push_sent": [],
@@ -934,19 +939,27 @@
     }
   },
   "health": {
-    "status": "ok",
-    "checked_at": "2026-12-31T17:26:00+01:00",
-    "message_pl": "Automatyczna kontrola danych: wszystko w porządku.",
-    "issues": [],
+    "status": "warning",
+    "checked_at": "2026-12-31T17:31:42+01:00",
+    "message_pl": "Radar działa z ograniczeniami: Problem z podstawowym kanałem kontraktów: cena NQ=F z Yahoo ma 26 min. Radar automatycznie używa zapasowych danych: ^NDX na żywo.",
+    "issues": [
+      {
+        "code": "futures_feed",
+        "severity": "critical",
+        "message": "Problem z podstawowym kanałem kontraktów: cena NQ=F z Yahoo ma 26 min. Radar automatycznie używa zapasowych danych: ^NDX na żywo.",
+        "auto_fallback": true,
+        "fallback_source": "^NDX na żywo"
+      }
+    ],
     "auto_fixes": [
-      "uzgodniono kierunek lub opis wiadomości",
-      "uzgodniono analizę z ceną publikowanej aktualizacji"
+      "automatyczne źródło zapasowe: ^NDX na żywo",
+      "uzgodniono kierunek lub opis wiadomości"
     ],
     "price_checks": [
       {
         "source": "QQQ",
         "type": "zmiana dzienna",
-        "difference_pp": 0.032,
+        "difference_pp": 0.019,
         "ok": true
       }
     ],
@@ -981,7 +994,7 @@
       "cnbc_mismatch": false
     },
     "alerts": {},
-    "prepublish_at": "2026-12-31T17:26:00+01:00"
+    "prepublish_at": "2026-12-31T17:31:42+01:00"
   },
   "suppressed_phone_news": [
     "White House: tariff terms, applicable percentage thresholds to Haiti under section 213a of CBERA effective through Dec. 31, 2028",

@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-31T16:25:54+00:00",
+  "updated_at": "2026-12-31T16:31:36+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -517,7 +517,8 @@
     "c9ce55c778e0428c": "2026-12-31T15:21:07+00:00",
     "sudden_spadkowy_20261231_16_1": "2026-12-31T15:41:11+00:00",
     "16384e4f25a14bab": "2026-12-31T16:01:32+00:00",
-    "274a29c4b9821a25": "2026-12-31T16:01:32+00:00"
+    "274a29c4b9821a25": "2026-12-31T16:01:32+00:00",
+    "67e045a184b13a88": "2026-12-31T16:31:36+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -1005,7 +1006,8 @@
     "Oil prices surge on Iran worries, stocks struggle at year-end": "Ceny ropy rosną w odpowiedzi na obawy w sprawie Iranu, a akcje mają trudności pod koniec roku",
     "Trump Jolts Metal Markets With 15% Tariff on Refined Copper": "Trump wstrząsa rynkami metali, wprowadzając 15% taryfę na miedź rafinowaną",
     "Your 'Safe' NRG Stock Now Falls With Nvidia": "Twoje „bezpieczne” zapasy NRG są teraz dostępne w ofercie Nvidii",
-    "Stock Market Today: Dow Jones, S&P 500, Nasdaq 100 Futures Fall After Fed Minutes Hint at Further Rate Hi": "Dzisiejsza giełda: Dow Jones, S&P 500, Nasdaq 100 spadają po minutach Fed wskazujących na dalsze stopy procentowe"
+    "Stock Market Today: Dow Jones, S&P 500, Nasdaq 100 Futures Fall After Fed Minutes Hint at Further Rate Hi": "Dzisiejsza giełda: Dow Jones, S&P 500, Nasdaq 100 spadają po minutach Fed wskazujących na dalsze stopy procentowe",
+    "Montaka Exited Taiwan Semiconductor Manufacturing Company Limited (TSM) Following Strong Gain": "Montaka odszedł z firmy Taiwan Semiconductor Manufacturing Company Limited (TSM) w następstwie znacznych zysków"
   },
   "notified_events": [
     {
@@ -2753,6 +2755,14 @@
       "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPZTFjYTMtckx2cUNiWTFMQTBoZTdmTDdSUm5jWm0yT3hseE1VSUV4VlM0YlRkcnRwU0dqTUpMRWhPeXZocUpoOXNsaHluNmFsMlp1TWJnd3dxY205RFdpWDF1ZGlPa0V3YmdsUXRsN2VDajB4NHRTWVF2MEZYNzUtNjdNbXJ4UVo4OEV4anNLYTg4VzhILTk2N2R3NU90YUZtQlpzbkN3TUE5bHcyeFo2aGZ2cDJkRjgxb0lGcFg0bjQ1UHRJTUlMTUhLM2RUenhTX0N0Mlpvekl4eUtoSDNlVGlNVTNUVjNtYUJWME1yT2ZEMmktaGhpVDRWcHpScHM5?oc=5",
       "published_at": "2026-12-31T14:39+01:00",
       "impact": 1
+    },
+    {
+      "id": "67e045a184b13a88",
+      "title_original": "Montaka Exited Taiwan Semiconductor Manufacturing Company Limited (TSM) Following Strong Gain",
+      "title_pl": "Montaka odszedł z firmy Taiwan Semiconductor Manufacturing Company Limited (TSM) w następstwie znacznych zysków",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/montaka-exited-taiwan-semiconductor-manufacturing-162231937.html?.tsrc=rss",
+      "published_at": "2026-12-31T17:22+01:00",
+      "impact": 3
     }
   ],
   "push_retry": {}
