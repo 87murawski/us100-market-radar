@@ -1,21 +1,21 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-31T18:21:22+01:00",
-  "updated_time_pl": "18:21",
-  "updated_label": "Aktualizacja: 18:21 (czas PL)",
+  "updated_at": "2026-12-31T18:25:50+01:00",
+  "updated_time_pl": "18:25",
+  "updated_label": "Aktualizacja: 18:25 (czas PL)",
   "market": {
     "symbol": "^NDX",
     "label": "US100 (^NDX · na żywo · nie XTB)",
-    "price": 27106.9,
-    "price_pl": "27 106,9",
+    "price": 27132.1,
+    "price_pl": "27 132,1",
     "prev_close": 27555.18,
-    "change_pct": -1.627,
-    "change_pl": "-1,63% · vs zamknięcie ^NDX",
+    "change_pct": -1.535,
+    "change_pl": "-1,53% · vs zamknięcie ^NDX",
     "market_open": true,
     "data_stale": false,
     "status": "NA ŻYWO",
-    "last_trade_pl": "31.12.2026 18:21",
-    "last_trade_ts": 1798737682,
+    "last_trade_pl": "31.12.2026 18:25",
+    "last_trade_ts": 1798737950,
     "day_high": 27536.717,
     "day_low": 27090.834,
     "data_ok": true,
@@ -71,28 +71,28 @@
   },
   "trend": {
     "status": "SPADKOWY",
-    "basis": "Trend na żywo: ^NDX 18:21",
-    "detail": "EMA20 < EMA50 · RSI 27",
-    "ema5": 27125.07,
-    "ema20": 27279.75,
-    "ema50": 27470.81,
-    "rsi14": 27.3,
-    "atr14": 60.7,
-    "ema_gap_atr": -3.148,
-    "ema20_slope_1h": -81.77,
-    "close_15m": 27106.9,
+    "basis": "Trend na żywo: ^NDX 18:25",
+    "detail": "EMA20 < EMA50 · RSI 31",
+    "ema5": 27140.54,
+    "ema20": 27284.89,
+    "ema50": 27472.99,
+    "rsi14": 30.7,
+    "atr14": 63.21,
+    "ema_gap_atr": -2.976,
+    "ema20_slope_1h": -76.63,
+    "close_15m": 27132.1,
     "strength": 0,
     "confirmed": true,
     "edge_strong": true,
     "interval": "15m",
     "source": "^NDX",
-    "source_time_pl": "18:21",
-    "source_change_pct": -1.627,
+    "source_time_pl": "18:25",
+    "source_change_pct": -1.535,
     "move_now": {
       "status": "KONSOLIDACJA",
       "label": "teraz",
       "basis": "1m · ostatnie 25 min · QQQ",
-      "bar_ts": 1798737683,
+      "bar_ts": 1798737950,
       "range_high": 660.27,
       "range_low": 658.47,
       "source": "QQQ"
@@ -488,14 +488,14 @@
     }
   ],
   "analysis": {
-    "text_pl": "(18:21) ^NDX na żywo: 27 106,9 (-1,63% dziś), nie XTB; ostatnio -2 pkt w 30 min, -61 pkt w 60 min; zakres dnia 27 090,8 (18:19) do 27 536,7 (15:30) według ^NDX. Najbliższe poziomy w skali ^NDX: wsparcie 27 090,8 (dołek dnia z 18:19), opór 27 158,4 (lokalny szczyt 15m z 18:00). Tendencja 15m jest spadkowa, przewagę mają sprzedający (RSI 27). Ostatnia ważna wiadomość (17:00): „Wall Street notuje najsłabszy rok od 2022 z powodu obaw o AI i stopy”; dalej liczy się utrzymanie 27 090,8 lub wybicie 27 158,4.",
+    "text_pl": "(18:25) ^NDX na żywo: 27 132,1 (-1,53% dziś), nie XTB; ostatnio +28 pkt w 30 min, -26 pkt w 60 min; zakres dnia 27 090,8 (18:19) do 27 536,7 (15:30) według ^NDX. Najbliższe poziomy w skali ^NDX: wsparcie 27 090,8 (dołek dnia z 18:19), opór 27 158,4 (lokalny szczyt 15m z 18:00). Tendencja 15m jest spadkowa, przewagę mają sprzedający (RSI 31). Ostatnia ważna wiadomość (17:00): „Wall Street notuje najsłabszy rok od 2022 z powodu obaw o AI i stopy”; dalej liczy się utrzymanie 27 090,8 lub wybicie 27 158,4.",
     "source": "fallback",
-    "generated_at_pl": "18:21",
-    "generated_at": "2026-12-31T17:21:27+00:00",
+    "generated_at_pl": "18:25",
+    "generated_at": "2026-12-31T17:25:59+00:00",
     "concrete": true,
     "analysis_version": 8,
     "facts_sig": {
-      "price": 27106.9,
+      "price": 27132.1,
       "trend": "SPADKOWY",
       "move_now": "KONSOLIDACJA",
       "price_symbol": "^NDX",
@@ -508,19 +508,19 @@
     },
     "refresh_reason": "dane publikowanej aktualizacji",
     "verified_levels": [
-      27106.9,
+      27132.1,
       27555.18,
       27536.72,
       27090.83,
-      27279.8,
-      27470.8,
+      27284.9,
+      27473.0,
       27158.4,
-      27279.8,
+      27284.9,
       27090.8
     ],
     "snapshot": {
-      "updated_at": "2026-12-31T18:21:22+01:00",
-      "quote_pl": "^NDX na żywo: 27 106,9 (-1,63% dziś), nie XTB",
+      "updated_at": "2026-12-31T18:25:50+01:00",
+      "quote_pl": "^NDX na żywo: 27 132,1 (-1,53% dziś), nie XTB",
       "trend_strong": true
     }
   },
@@ -545,7 +545,7 @@
       "Google News Nasdaq: 100",
       "Google News Fed: 100",
       "Google News Big Tech: 100",
-      "Google News Geopolitics: BLAD HTTPError",
+      "Google News Geopolitics: 89",
       "Federal Reserve: 20"
     ],
     "push_sent": [],
@@ -554,7 +554,7 @@
       "last_attempt_at": "2026-12-31T17:16:03+00:00",
       "last_ok": true,
       "last_success_at": "2026-12-31T17:16:03+00:00",
-      "analysis_ai_attempt_at": "2026-12-31T17:16:03+00:00",
+      "analysis_ai_attempt_at": "2026-12-31T17:25:50+00:00",
       "limited_models": {},
       "rate_limited": false,
       "submitted_news": [
@@ -839,7 +839,7 @@
         "fd82da072fc7ea8e:09b196a7",
         "afb69f03caf58467:dfb4cc28"
       ],
-      "analysis_ai_failed": true
+      "analysis_ai_failed": false
     },
     "push_blocked": 2,
     "push_retry": {},
@@ -922,22 +922,18 @@
     }
   },
   "health": {
-    "status": "warning",
-    "checked_at": "2026-12-31T18:21:27+01:00",
-    "message_pl": "Radar działa z ograniczeniami: Niedostępne źródła wiadomości: 1 z 18.",
-    "issues": [
-      {
-        "code": "feeds_partial",
-        "severity": "warning",
-        "message": "Niedostępne źródła wiadomości: 1 z 18."
-      }
+    "status": "ok",
+    "checked_at": "2026-12-31T18:25:59+01:00",
+    "message_pl": "Automatyczna kontrola danych: wszystko w porządku.",
+    "issues": [],
+    "auto_fixes": [
+      "poprawiono zapis zmiany dziennej"
     ],
-    "auto_fixes": [],
     "price_checks": [
       {
         "source": "QQQ",
         "type": "zmiana dzienna",
-        "difference_pp": 0.044,
+        "difference_pp": 0.037,
         "ok": true
       }
     ],
@@ -972,7 +968,7 @@
       "cnbc_mismatch": false
     },
     "alerts": {},
-    "prepublish_at": "2026-12-31T18:21:27+01:00"
+    "prepublish_at": "2026-12-31T18:25:59+01:00"
   },
   "suppressed_phone_news": [
     "White House: tariff terms, applicable percentage thresholds to Haiti under section 213a of CBERA effective through Dec. 31, 2028",
