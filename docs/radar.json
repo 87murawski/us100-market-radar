@@ -1,33 +1,33 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-31T10:01:39+01:00",
-  "updated_time_pl": "10:01",
-  "updated_label": "Aktualizacja: 10:04 (czas PL)",
+  "updated_at": "2026-12-31T10:05:52+01:00",
+  "updated_time_pl": "10:05",
+  "updated_label": "Aktualizacja: 10:06 (czas PL)",
   "market": {
     "symbol": "NQ=F",
-    "label": "US100 (NQ=F · CNBC · notowanie z 10:00, sprzed 1 min · nie XTB)",
-    "price": 27686.5,
-    "price_pl": "27 686,5",
-    "prev_close": 28003.5,
-    "change_pct": -1.132,
-    "change_pl": "-1,13% · zmiana QQQ vs zamknięcie QQQ",
+    "label": "US100 (NQ=F · CNBC · notowanie z 10:04, sprzed 1 min · nie XTB)",
+    "price": 27676.5,
+    "price_pl": "27 676,5",
+    "prev_close": 28006.42,
+    "change_pct": -1.178,
+    "change_pl": "-1,18% · zmiana QQQ vs zamknięcie QQQ",
     "market_open": true,
     "data_stale": false,
     "status": "OTWARTY",
-    "last_trade_pl": "31.12.2026 10:00",
-    "last_trade_ts": 1798707600,
+    "last_trade_pl": "31.12.2026 10:04",
+    "last_trade_ts": 1798707840,
     "day_high": 27884.0,
     "day_low": 27665.0,
     "data_ok": true,
-    "note": "Cena kontraktu futures NQ=F z CNBC: notowanie z 10:00, sprzed 1 min; może różnić się od XTB. Tendencja i strzałka 'teraz' są liczone na żywo z QQQ. Podana zmiana procentowa dotyczy QQQ względem jego poprzedniego zamknięcia (674,72), a nie NQ=F.",
+    "note": "Cena kontraktu futures NQ=F z CNBC: notowanie z 10:04, sprzed 1 min; może różnić się od XTB. Tendencja i strzałka 'teraz' są liczone na żywo z QQQ. Podana zmiana procentowa dotyczy QQQ względem jego poprzedniego zamknięcia (674,72), a nie NQ=F.",
     "live_qqq": {
       "symbol": "QQQ",
-      "price": 667.08,
+      "price": 666.77,
       "prev_close": 674.72,
-      "change_pct": -1.132,
-      "time_pl": "10:01",
-      "time_ts": 1798707664,
-      "label": "QQQ na żywo: -1,13% (10:01) · nie XTB"
+      "change_pct": -1.178,
+      "time_pl": "10:05",
+      "time_ts": 1798707943,
+      "label": "QQQ na żywo: -1,18% (10:05) · nie XTB"
     },
     "change_reference": "zmiana QQQ vs zamknięcie QQQ",
     "delay_minutes": 1,
@@ -37,11 +37,11 @@
     "change_from": "QQQ",
     "change_basis": {
       "symbol": "QQQ",
-      "price": 667.08,
+      "price": 666.77,
       "reference": 674.72
     },
     "futures_feed": {
-      "problem": "cena NQ=F z Yahoo ma 56 min",
+      "problem": "cena NQ=F z Yahoo ma 60 min",
       "attempts": [
         "Yahoo 5m/2d: błąd ValueError",
         "Yahoo 15m/1d query2: błąd ValueError",
@@ -53,34 +53,55 @@
   },
   "trend": {
     "status": "SPADKOWY",
-    "basis": "Trend na żywo: QQQ 10:01",
-    "detail": "EMA20 < EMA50 · RSI 32 · QQQ -1,13% (przed sesją)",
-    "ema5": 668.12,
-    "ema20": 669.05,
-    "ema50": 670.62,
-    "rsi14": 32.4,
-    "atr14": 0.94,
-    "ema_gap_atr": -1.671,
-    "ema20_slope_1h": -0.43,
-    "close_15m": 667.08,
+    "basis": "Trend na żywo: QQQ 10:05",
+    "detail": "EMA20 < EMA50 · RSI 31 · QQQ -1,18% (przed sesją)",
+    "ema5": 668.01,
+    "ema20": 669.02,
+    "ema50": 670.6,
+    "rsi14": 30.8,
+    "atr14": 0.95,
+    "ema_gap_atr": -1.672,
+    "ema20_slope_1h": -0.46,
+    "close_15m": 666.77,
     "strength": 0,
     "confirmed": true,
     "edge_strong": true,
     "interval": "15m",
     "source": "QQQ",
-    "source_time_pl": "10:01",
-    "source_change_pct": -1.132,
+    "source_time_pl": "10:05",
+    "source_change_pct": -1.178,
     "move_now": {
       "status": "KONSOLIDACJA",
       "label": "teraz",
       "basis": "1m · ostatnie 25 min · NQ=F",
-      "bar_ts": 1798707600,
-      "range_high": 27700.0,
+      "bar_ts": 1798707840,
+      "range_high": 27701.5,
       "range_low": 27665.0,
       "source": "NQ=F"
     }
   },
   "news": [
+    {
+      "id": "a5e50b2c1e8b5f13",
+      "source": "CNBC Top News",
+      "url": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html",
+      "title_original": "10-year Treasury yield jumps above 5.1% as oil rallies on Iran report",
+      "published_at": "2026-12-31T09:59+01:00",
+      "time_pl": "09:59",
+      "title_pl": "Rentowność 10-letnich obligacji USA rośnie powyżej 5,1% w reakcji na skok cen ropy po doniesieniach z Iranu",
+      "summary_pl": "Wyższe rentowności obligacji podnoszą koszt kapitału, co mocno uderza w wyceny spółek wzrostowych w US100.",
+      "category": "WAŻNE",
+      "impact": 4,
+      "direction": "SPADKOWY",
+      "ai": "gemini",
+      "pierwsza_publikacja": "2026-12-31T09:05+00:00",
+      "wplyw_spozniona": false,
+      "wplyw": 4,
+      "wplyw_pl": "wysoki",
+      "wplyw_powod": "skok rentowności",
+      "sentiment_pl": "NIEKORZYSTNA",
+      "server_verified": true
+    },
     {
       "id": "dd84228601cd4179",
       "source": "Google News Fed / marketscreener.com",
@@ -126,35 +147,13 @@
       "server_verified": true
     },
     {
-      "id": "0eb8d33a8115606b",
-      "source": "Google News Big Tech / Invezz",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOY21lYklmUS1idG1kYThrdDE5UE54RDVyRFFuSmtKQVIwRHVlY2l3SzZpNWlTYWdWS2cycWVoOFQ1QzRZVGVZY3dPOWxsTWkyc2hoRjJPZGJCb0FMcVFJb0RVUVUxVFRwWEhYWEVubDhJZlkyLW4tY3BleTNlUmlJMjZWSkhFREMwMlpmU3AyZVBaOXFMNTRHd0dyYW9ldzcwbE1CVjdtMGk?oc=5",
-      "title_original": "Nvidia stock faces an uncomfortable reality buried in the Fed minutes",
-      "published_at": "2026-12-31T09:15+01:00",
-      "time_pl": "09:15",
-      "title_pl": "Akcje Nvidii stają w obliczu niewygodnej rzeczywistości ukrytej w protokołach Fed",
-      "summary_pl": "Informacja makroekonomiczna (Google News Big Tech / Invezz), która może wpłynąć na nastroje na Nasdaq 100.",
-      "category": "MAKRO",
-      "impact": 1,
-      "direction": "NEUTRALNY",
-      "ai": "fallback",
-      "translated_by": "mt",
-      "pierwsza_publikacja": "2026-12-31T08:41+00:00",
-      "wplyw_spozniona": true,
-      "wplyw": 1,
-      "wplyw_pl": "minimalny",
-      "wplyw_powod": "protokół Fed (spóźniona, agregator)",
-      "sentiment_pl": "NEUTRALNA",
-      "server_verified": true
-    },
-    {
       "id": "6f76d6388ba8580c",
       "source": "FinancialJuice",
       "url": "https://www.financialjuice.com/News/9912668/Irans-Foreign-Minister-Iran-is-ready-for-war-more-than-anytime-before.aspx?xy=rss",
       "title_original": "Iran's Foreign Minister: Iran is ready for war more than anytime before",
       "published_at": "2026-12-31T08:52+01:00",
       "time_pl": "08:52",
-      "title_pl": "Minister spraw zagranicznych Iranu: Iran jest gotowy na wojnę bardziej niż kiedykolwiek",
+      "title_pl": "Minister spraw zagranicznych Iranu: Iran jest gotowy do wojny bardziej niż kiedykolwiek",
       "summary_pl": "Wiadomość wskazuje na napięcie regionalne, które na razie nie ma bezpośredniego wpływu na US100.",
       "category": "RYNEK",
       "impact": 3,
@@ -220,8 +219,8 @@
       "title_original": "‘Good news’ coming: China teases chip gains at Z.ai amid tightening US curbs",
       "published_at": "2026-12-31T08:00+01:00",
       "time_pl": "08:00",
-      "title_pl": "Chiny zapowiadają postępy w dziedzinie chipów pomimo amerykańskich sankcji",
-      "summary_pl": "Ograniczenia eksportowe i rywalizacja technologiczna USA-Chiny zwiększają ryzyko regulacyjne dla półprzewodników.",
+      "title_pl": "Chiny zapowiadają postępy w dziedzinie chipów w Z.ai pomimo zaostrzających się amerykańskich restrykcji",
+      "summary_pl": "Postępy technologiczne Chin w obliczu amerykańskich sankcji stwarzają długoterminowe ryzyko dla liderów z USA.",
       "category": "RYNEK",
       "impact": 1,
       "direction": "NEUTRALNY",
@@ -264,7 +263,7 @@
       "title_original": "Iran Army: 7 tankers caught fire after hitting naval mines in the Strait of Hormuz since 23:30 on Wednesday - State media",
       "published_at": "2026-12-31T07:20+01:00",
       "time_pl": "07:20",
-      "title_pl": "Armia Iranu: 7 tankowców w płomieniach po uderzeniu w miny w Cieśninie Ormuz",
+      "title_pl": "Armia Iranu: 7 tankerów zapaliło się po uderzeniu min morskich w Cieśninie Ormuz od środy",
       "summary_pl": "Według doniesień doszło do incydentu zagrażającego żegludze w rejonie Cieśniny Ormuz. Ryzyko zakłóceń dostaw i droższej ropy jest niekorzystne dla US100.",
       "category": "RYNEK",
       "impact": 3,
@@ -349,8 +348,8 @@
       "title_original": "Saudi-led coalition: intercepted ballistic missile launched by Yemen's Houthis toward Riyadh",
       "published_at": "2026-12-31T01:29+01:00",
       "time_pl": "01:29",
-      "title_pl": "Koalicja pod wodzą Saudyjczyków przechwyciła pocisk balistyczny Houthi",
-      "summary_pl": "Ataki w regionie Zatoki Perskiej podsycają obawy o bezpieczeństwo dostaw i stabilność rynków.",
+      "title_pl": "Koalicja pod wodzą Saudyjczyków przechwyciła pocisk balistyczny wystrzelony przez jemeńskich Houthich w stronę Rijadu",
+      "summary_pl": "Kolejne incydenty militarne w regionie utrzymują wysokie ryzyko geopolityczne dla globalnych rynków.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -408,18 +407,20 @@
     }
   ],
   "analysis": {
-    "text_pl": "(10:04) NQ=F: 27 686,5 (-1,13% wg QQQ), CNBC, notowanie z 10:00, sprzed 4 min, nie XTB; zakres dnia 27 665,0 (10:00) do 27 884,0 (03:45) według NQ=F. Najbliższe poziomy w skali NQ=F: wsparcie 27 665,0 (dołek dnia z 10:00), opór 27 755,6 (lokalny dołek 15m z 00:15). Tendencja 15m jest spadkowa, przewagę mają sprzedający (RSI 32). Ostatnia ważna wiadomość (09:25): „Globalne zapasy miedzi rosną po decyzji celnej USA podnoszącej ceny metali”; dalej uwaga na Wnioski o zasiłek dla bezrobotnych o 14:30.",
+    "text_pl": "(10:06) NQ=F: 27 676,5 (-1,18% wg QQQ), CNBC, notowanie z 10:04, sprzed 2 min, nie XTB; zakres dnia 27 665,0 (10:00) do 27 884,0 (03:45) według NQ=F. Najbliższe poziomy w skali NQ=F: wsparcie 27 665,0 (dołek dnia z 10:00), opór 27 758,5 (lokalny dołek 15m z 00:15). Tendencja 15m jest spadkowa, przewagę mają sprzedający (RSI 31). Ostatnia ważna wiadomość (09:25): „Globalne zapasy miedzi rosną po decyzji celnej USA podnoszącej ceny metali”; dalej uwaga na Wnioski o zasiłek dla bezrobotnych o 14:30.",
     "source": "fallback",
-    "generated_at_pl": "10:04",
-    "generated_at": "2026-12-31T09:04:54+00:00",
+    "generated_at_pl": "10:06",
+    "generated_at": "2026-12-31T09:06:08+00:00",
     "concrete": true,
     "analysis_version": 8,
     "facts_sig": {
-      "price": 27686.5,
+      "price": 27676.5,
       "trend": "SPADKOWY",
       "move_now": "KONSOLIDACJA",
       "price_symbol": "NQ=F",
-      "headline_ids": [],
+      "headline_ids": [
+        "a5e50b2c1e8b5f13"
+      ],
       "selected_news": [
         "c56b5700269f406b",
         ""
@@ -428,26 +429,26 @@
     },
     "refresh_reason": "dane publikowanej aktualizacji",
     "verified_levels": [
-      27686.5,
-      28003.5,
+      27676.5,
+      28006.42,
       27884.0,
       27665.0,
-      27768.3,
-      27833.4,
-      27755.6,
-      27768.3,
+      27769.9,
+      27835.5,
+      27758.5,
+      27769.9,
       27665.0,
-      27617.6
+      27620.5
     ],
     "snapshot": {
-      "updated_at": "2026-12-31T10:01:39+01:00",
-      "quote_pl": "NQ=F: 27 686,5 (-1,13% wg QQQ), CNBC, notowanie z 10:00, sprzed 4 min, nie XTB",
+      "updated_at": "2026-12-31T10:05:52+01:00",
+      "quote_pl": "NQ=F: 27 676,5 (-1,18% wg QQQ), CNBC, notowanie z 10:04, sprzed 2 min, nie XTB",
       "trend_strong": true
     }
   },
   "meta": {
     "ai": "gemini",
-    "ai_note": "bez nowych zapytań do Gemini (oszczędzanie limitu)",
+    "ai_note": "gemini-3.5-flash-lite",
     "news_count": 15,
     "feeds": [
       "FinancialJuice: 100",
@@ -464,17 +465,19 @@
       "Yahoo Finance AAPL: 20",
       "Yahoo Finance MSFT: 19",
       "Google News Nasdaq: 100",
-      "Google News Fed: BLAD HTTPError",
-      "Google News Big Tech: BLAD HTTPError",
-      "Google News Geopolitics: BLAD HTTPError",
+      "Google News Fed: 100",
+      "Google News Big Tech: 100",
+      "Google News Geopolitics: 77",
       "Federal Reserve: 20"
     ],
-    "push_sent": [],
+    "push_sent": [
+      "Rentowność 10-letnich obligacji USA rośnie powyżej 5,1% w reakcji na skok cen ropy po doniesieniach z Iranu"
+    ],
     "generator": "us100-market-radar backend",
     "ai_state": {
-      "last_attempt_at": "2026-12-31T08:35:56+00:00",
+      "last_attempt_at": "2026-12-31T09:05:52+00:00",
       "last_ok": true,
-      "last_success_at": "2026-12-31T08:35:56+00:00",
+      "last_success_at": "2026-12-31T09:05:52+00:00",
       "analysis_ai_attempt_at": "2026-12-31T09:01:39+00:00",
       "limited_models": {},
       "rate_limited": false,
@@ -630,7 +633,6 @@
         "3fba13e6c764ff27:e227bf87",
         "4ccb6c26f24105d3:1f382898",
         "a683c9ab2bb056e2:112904a0",
-        "9996bc68d6d8283c:8a69cf63",
         "a818cfb706088778:a05af8b2",
         "7f1383a302158a6d:897da71b",
         "11c9c4cc93bf0974:438df8a6",
@@ -640,9 +642,14 @@
         "bb4bc9e7a65bc1ea:e5376961",
         "7af4700e620fc6ef:6ef6d46b",
         "1b1fe5c5cdfb681a:d4525470",
+        "3052b80cffc54201:f9d4f8eb",
+        "3eb2ba12ffbdc058:57f154c6",
+        "e894565624cccc62:2568526a",
+        "4ea6516433e2c6d3:758cc31f",
         "24cc84b260aaad8a:19a27afa",
         "7d8ee7c64e79b84c:e954414c",
         "a322db9b6064a159:0253f88c",
+        "a5e50b2c1e8b5f13:9322750e",
         "9fd4230f1942a7f4:9ced9f6f",
         "3bd4d0b4ad3df8e7:1f99f67d",
         "05570c1612f4a957:fce79a9b",
@@ -657,11 +664,12 @@
         "84d8a00f26ceb4b4:70a566d3",
         "fd1a926d54864257:4966a72b",
         "d57cfa08d92e7de8:0ddc874a",
-        "3052b80cffc54201:f9d4f8eb",
         "f9da540d5399863a:d9e97d71",
         "988a30a5a103371a:ad1ff025",
         "8ddade8197ad410f:95d1a61c",
+        "16b2fe7fab30545a:48e8326a",
         "c56b5700269f406b:38685e13",
+        "9996bc68d6d8283c:8a69cf63",
         "308b050aec0201ff:32a60660",
         "dd84228601cd4179:30dbc36a",
         "e09ac352d901f89f:8645b311",
@@ -673,12 +681,9 @@
         "be838b7366795153:51df4d02",
         "9c368ced8dc51468:fb97c409",
         "1fd9ece26a499feb:dc2f7e25",
-        "3eb2ba12ffbdc058:57f154c6",
-        "e894565624cccc62:2568526a",
         "d2ae41821d2a0fa8:a67fe6d3",
         "0d9d18f747ff44b2:14ef8860",
-        "bc834c1728ac77b9:02a813b5",
-        "4ea6516433e2c6d3:758cc31f"
+        "bc834c1728ac77b9:02a813b5"
       ],
       "analysis_ai_failed": true
     },
@@ -724,25 +729,22 @@
       "AMD Stock Has Beaten Nvidia Stock This Year. Can It Crush Its Rival Once Again in 2027?": "2026-12-30T19:22:00+00:00",
       "Should You Forget Anthropic and Buy Nvidia Instead?": "2026-12-30T20:14:02+00:00",
       "Trump imposes 15% tariff on refined copper imports from January 1": "2026-12-31T06:09:00+00:00",
-      "Should You Buy Microsoft Stock Before Jan. 27?": "2026-12-30T11:46:01+00:00"
+      "Should You Buy Microsoft Stock Before Jan. 27?": "2026-12-30T11:46:01+00:00",
+      "Oil Jumps on Iran Report, Copper Surges on Tariffs: Markets Wrap": "2026-12-31T08:57:11+00:00",
+      "Copper Futures, Mining Stocks Surge On New Trump Tariff": "2026-12-31T03:58:00+00:00"
     }
   },
   "health": {
     "status": "warning",
-    "checked_at": "2026-12-31T10:04:54+01:00",
-    "message_pl": "Radar działa z ograniczeniami: Problem z podstawowym kanałem kontraktów: cena NQ=F z Yahoo ma 56 min. Radar automatycznie używa zapasowych danych: CNBC @ND.1 1D. Niedostępne źródła wiadomości: 3 z 18.",
+    "checked_at": "2026-12-31T10:06:08+01:00",
+    "message_pl": "Radar działa z ograniczeniami: Problem z podstawowym kanałem kontraktów: cena NQ=F z Yahoo ma 60 min. Radar automatycznie używa zapasowych danych: CNBC @ND.1 1D.",
     "issues": [
       {
         "code": "futures_feed",
         "severity": "critical",
-        "message": "Problem z podstawowym kanałem kontraktów: cena NQ=F z Yahoo ma 56 min. Radar automatycznie używa zapasowych danych: CNBC @ND.1 1D.",
+        "message": "Problem z podstawowym kanałem kontraktów: cena NQ=F z Yahoo ma 60 min. Radar automatycznie używa zapasowych danych: CNBC @ND.1 1D.",
         "auto_fallback": true,
         "fallback_source": "CNBC @ND.1 1D"
-      },
-      {
-        "code": "feeds_partial",
-        "severity": "warning",
-        "message": "Niedostępne źródła wiadomości: 3 z 18."
       }
     ],
     "auto_fixes": [
@@ -753,7 +755,7 @@
       {
         "source": "^NDX",
         "type": "cena kontraktu względem indeksu",
-        "difference_pct": 0.477,
+        "difference_pct": 0.44,
         "ok": true
       }
     ],
@@ -788,7 +790,7 @@
       "cnbc_mismatch": false
     },
     "alerts": {},
-    "prepublish_at": "2026-12-31T10:04:54+01:00"
+    "prepublish_at": "2026-12-31T10:06:08+01:00"
   },
   "suppressed_phone_news": [
     "White House: tariff terms, applicable percentage thresholds to Haiti under section 213a of CBERA effective through Dec. 31, 2028",
@@ -830,6 +832,8 @@
     "AMD Stock Has Beaten Nvidia Stock This Year. Can It Crush Its Rival Once Again in 2027?",
     "Should You Forget Anthropic and Buy Nvidia Instead?",
     "Trump imposes 15% tariff on refined copper imports from January 1",
-    "Should You Buy Microsoft Stock Before Jan. 27?"
+    "Should You Buy Microsoft Stock Before Jan. 27?",
+    "Oil Jumps on Iran Report, Copper Surges on Tariffs: Markets Wrap",
+    "Copper Futures, Mining Stocks Surge On New Trump Tariff"
   ]
 }
