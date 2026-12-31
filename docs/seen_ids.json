@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-31T03:51:09+00:00",
+  "updated_at": "2026-12-31T03:56:04+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -448,7 +448,8 @@
     "d57cfa08d92e7de8": "2026-12-31T03:01:40+00:00",
     "5d4b687d6fb9a513": "2026-12-31T03:25:51+00:00",
     "cd35844b9ac2da80": "2026-12-31T03:46:01+00:00",
-    "11c9c4cc93bf0974": "2026-12-31T03:46:01+00:00"
+    "11c9c4cc93bf0974": "2026-12-31T03:46:01+00:00",
+    "dc29bcbc085c0d1c": "2026-12-31T03:56:04+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -876,7 +877,8 @@
     "China commerce ministry: will continue waiving extra tariffs on select Canadian imports under anti-discrimination rules": "Chińskie Ministerstwo Handlu: zgodnie z zasadami przeciwdziałania dyskryminacji nadal będziemy znosić dodatkowe cła na wybrane towary importowane z Kanady",
     "Vance and Rubio Are Navigating a 2028 Tightrope After U.S. Strike on Cuba": "Vance i Rubio balansują na linie wyborów w 2028 roku po ataku USA na Kubę",
     "White House: tariff terms, applicable percentage thresholds to Haiti under section 213a of CBERA effective through Dec. 31, 2028": "Biały Dom: warunki taryfowe, obowiązujące progi procentowe wobec Haiti na podstawie sekcji 213a CBERA obowiązujące do 31 grudnia 2028 r.",
-    "Google's Quiet AI Chip Surge Puts Nvidia Stock on Alert": "Cichy wzrost popularności chipów AI firmy Google niepokoi inwestorów akcji Nvidii"
+    "Google's Quiet AI Chip Surge Puts Nvidia Stock on Alert": "Cichy wzrost popularności chipów AI firmy Google niepokoi inwestorów akcji Nvidii",
+    "ETF Movement Alert | CSOP 2x Long NVIDIA (07788) Drops Over 4% as Fed Minutes Turn Hawkish, Potentially Heightening Risk of Market Share Erosion for NVIDIA's Custom AI Chips": "Alert dotyczący zmian w ETF-ach | CSOP 2x Long NVIDIA (07788) spada o ponad 4%, ponieważ protokół z posiedzenia Fed wskazuje na bardziej restrykcyjne podejście, co potencjalnie zwiększa ryzyko utraty udziału w rynku przez niestandardowe chipy AI firmy NVIDIA"
   },
   "notified_events": [
     {
@@ -2256,6 +2258,14 @@
       "url": "https://finance.yahoo.com/technology/ai/articles/googles-quiet-ai-chip-surge-231016023.html?.tsrc=rss",
       "published_at": "2026-12-31T00:10+01:00",
       "impact": 2
+    },
+    {
+      "id": "dc29bcbc085c0d1c",
+      "title_original": "ETF Movement Alert | CSOP 2x Long NVIDIA (07788) Drops Over 4% as Fed Minutes Turn Hawkish, Potentially Heightening Risk of Market Share Erosion for NVIDIA's Custom AI Chips",
+      "title_pl": "Alert dotyczący zmian w ETF-ach | CSOP 2x Long NVIDIA (07788) spada o ponad 4%, ponieważ protokół z posiedzenia Fed wskazuje na bardziej restrykcyjne podejście, co potencjalnie zwiększa ryzyko utraty",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNb19qdWJta0JJdWgwRmFXckthaWRoUi1sV3dVRGhfVmJqUEYweWx1R3N3eWR5SXl5RDVNNVRUOXJTZUFiTEJRNzBuQ0pHT2ZFb2pkUUZJV3BqMXNUVVdsWGY0NGt0M19GdHM5SU94WG1jZEotX1oteUdaeVVrMEVHNHpSLU91a0lKSjBZNDlramx1X1RxREVDSW05STNDdkUy?oc=5",
+      "published_at": "2026-12-31T04:16+01:00",
+      "impact": 1
     }
   ],
   "push_retry": {}
