@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-31T11:16:04+00:00",
+  "updated_at": "2026-12-31T11:21:02+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -488,7 +488,8 @@
     "2a41f797f065dca6": "2026-12-31T11:01:47+00:00",
     "773b83909171d748": "2026-12-31T11:05:50+00:00",
     "6268fedf864e9cfd": "2026-12-31T11:05:50+00:00",
-    "5ce4edeb26129a6a": "2026-12-31T11:11:03+00:00"
+    "5ce4edeb26129a6a": "2026-12-31T11:11:03+00:00",
+    "3b9016c2f8ad8c39": "2026-12-31T11:21:02+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -954,11 +955,6 @@
     "Turkey expects US to start lifting sanctions, restrictions as Russian-made S-400s removed": "Turcja oczekuje, że Stany Zjednoczone zaczną znosić sankcje i ograniczenia w związku z usunięciem rosyjskich S-400"
   },
   "notified_events": [
-    {
-      "id": "ca6057db2986aa49",
-      "title": "Dollar Gains, Equity Futures Fall as US Hits Cuba: Markets Wrap",
-      "at": "2026-12-28T11:20:57+00:00"
-    },
     {
       "id": "15489c9d92a9725f",
       "title": "Singapore charges tech firm at the heart of Nvidia chip export case",
@@ -2378,7 +2374,7 @@
     {
       "id": "988a30a5a103371a",
       "title_original": "Anthropic Jumped 13% Before Joining the Nasdaq-100, Then Fell 4.2% on Day One",
-      "title_pl": "Anthropic wzrosło o 13% przed dołączeniem do Nasdaq-100, po czym spadło o 4,2% w pierwszym dniu",
+      "title_pl": "Anthropic zyskuje przed dołączeniem do Nasdaq-100, po czym traci na debiucie",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcXFwSlVWNG5ScFVsclAzMGcxZHJpb3pGajk0YTNOTjNUQlZuNjFGbWtXdEx6TkJXYll6N09pMnpGUmtjV3lWd25XTXNmRjNTS3lJUWMxaEJhX2dvWnpTUHh1MHBXb2NQNW9zVFJ3c0JFUzRvc0g4QTRueFNodnptSEl6U2YxYjZYNkVjaEQ3UlRoT1puWlE?oc=5",
       "published_at": "2026-12-31T07:30+01:00",
       "impact": 1
@@ -2418,7 +2414,7 @@
     {
       "id": "82071ae5ad9dd285",
       "title_original": "Iran Army: 7 tankers caught fire after hitting naval mines in the Strait of Hormuz since 23:30 on Wednesday - State media",
-      "title_pl": "Armia Iranu: 7 tankerów zapaliło się po uderzeniu w miny morskie w Cieśninie Ormuz",
+      "title_pl": "Armia Iranu: Siedem tankerów zapaliło się po uderzeniu w miny morskie w Cieśninie Ormuz",
       "url": "https://www.financialjuice.com/News/9912599/Iran-Army-7-tankers-caught-fire-after-hitting-naval-mines-in-the-Strait-of-Hormuz-since-2330-on-Wednesday---State-media.aspx?xy=rss",
       "published_at": "2026-12-31T07:20+01:00",
       "impact": 3
@@ -2506,7 +2502,7 @@
     {
       "id": "4e55dfaafb4e0fb1",
       "title_original": "New Chip Curbs And Gemini AI Hack Keep Tech Investors On Alert As 2026 Closes",
-      "title_pl": "Nowe ograniczenia na chipy i wyciek Gemini AI trzymają inwestorów technologicznych w napięciu pod koniec 2026 roku",
+      "title_pl": "Nowe ograniczenia dotyczące chipów i włamanie do Gemini AI utrzymują inwestorów technologicznych w czujności",
       "url": "https://stocktwits.com/news-articles/markets/equity/new-chip-curbs-and-gemini-ai-hack-keep-tech-investors-on-alert-as-2026-closes/cN3bRhLRaXv?.tsrc=rss",
       "published_at": "2026-12-31T10:17+01:00",
       "impact": 4
@@ -2586,7 +2582,7 @@
     {
       "id": "773b83909171d748",
       "title_original": "Stocks: R.I.P. Santa Rally, killed by drama from Washington via copper tariffs, war, and the Fed",
-      "title_pl": "Giełda: Koniec rajdu Świętego Mikołaja z powodu cła na miedź, wojny i Fed",
+      "title_pl": "Rajd Świętego Mikołaja zatrzymany przez cła na miedź, wojnę i działania Fed",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQYWtsM3g2OTJSYklYZmdjRV9pZm1NQWJrbHNGLVExYXRiSWtJR25jdGlTdTRSY24xSUx5dzBURVNTTllSb1RQZTRnZHFRWHpZNTF1cmE5N2dHSmo3MjBEb08yY0JSNXE5ZS1vLThvQzdBY2Q1V045dmV4Q3B2eG5hcHdSekNSY3o2U2ZJeVBpZFhnVEw3a1RmSGpRNEloXzB2ZEJvNA?oc=5",
       "published_at": "2026-12-31T11:57+01:00",
       "impact": 2
@@ -2606,6 +2602,14 @@
       "url": "https://www.investing.com/news/stock-market-news/turkey-says-us-must-lift-sanctions-restrictions-after-removal-of-s400-systems-5108538",
       "published_at": "2026-12-31T11:48+01:00",
       "impact": 1
+    },
+    {
+      "id": "3b9016c2f8ad8c39",
+      "title_original": "Wall Street futures slide as oil jumps over 5% on report of possible US strikes on Iran",
+      "title_pl": "Kontrakty na Wall Street spadają, gdy ropy drożeje o ponad 5% po doniesieniach o możliwych uderzeniach USA na Iran",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPRGpfdE1DckJIMDEtYk9sb3hoMF9ZM0NTUDQ1NzVWQ2Q0TG5XSjNUcW5zLS1reWgwZUlobzlVaVg4clpfWVEzS2QwamE2Wm5Yc0pKN1NWRDBGRmN3QXBTcldKektKQTc0ZGNwZTZsdTZkM0ZjY2J6eUNmSW14d01qQkR0eU9WSWk1MG5hMVhPTUNMalYwNm1DSHlHZDVkS2UtOXhFN1BCaDQ3eUViWGhjaWx6UVhhMmlfTW5GNXNHU1pFUDZmMlZ0dGZYOGFiOC1IaXB1Z1NCdjVzeE00SXAzdVBfVQ?oc=5",
+      "published_at": "2026-12-31T11:43+01:00",
+      "impact": 3
     }
   ],
   "push_retry": {}
