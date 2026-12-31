@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-31T11:05:50+00:00",
+  "updated_at": "2026-12-31T11:11:03+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -487,7 +487,8 @@
     "427d18971f03586b": "2026-12-31T10:35:54+00:00",
     "2a41f797f065dca6": "2026-12-31T11:01:47+00:00",
     "773b83909171d748": "2026-12-31T11:05:50+00:00",
-    "6268fedf864e9cfd": "2026-12-31T11:05:50+00:00"
+    "6268fedf864e9cfd": "2026-12-31T11:05:50+00:00",
+    "5ce4edeb26129a6a": "2026-12-31T11:11:03+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -949,7 +950,8 @@
     "Nvidia Open Weight Model Can Rival Frontier Labs, Says Daniel Newman - NVIDIA (NASDAQ:NVDA)": "Model Nvidia z otwartą wagą może konkurować z Frontier Labs, mówi Daniel Newman – NVIDIA (NASDAQ:NVDA)",
     "$SPDR S&P 500 ETF (SPY.US)$$NVIDIA (NVDA.US)$$Micron Technology (MU.US)$ Please. Why do you just drop without ever rebounding. Seriously bro.": "$SPDR S&P 500 ETF (SPY.US)$$NVIDIA (NVDA.US)$$Micron Technology (MU.US)$ Proszę. Dlaczego po prostu upadasz, nie odbijając się. Poważnie, bracie.",
     "Copper Jumps After U.S. Imposes New Tariff": "Miedź skacze po nałożeniu przez USA nowej taryfy",
-    "China passes financial law to boost investor protections, curb illegal activity": "Chiny uchwalają prawo finansowe, aby zwiększyć ochronę inwestorów i ograniczyć nielegalną działalność"
+    "China passes financial law to boost investor protections, curb illegal activity": "Chiny uchwalają prawo finansowe, aby zwiększyć ochronę inwestorów i ograniczyć nielegalną działalność",
+    "Turkey expects US to start lifting sanctions, restrictions as Russian-made S-400s removed": "Turcja oczekuje, że Stany Zjednoczone zaczną znosić sankcje i ograniczenia w związku z usunięciem rosyjskich S-400"
   },
   "notified_events": [
     {
@@ -2596,6 +2598,14 @@
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZkplOWpfT2M3N21HNmxkMEJPT0FreXJqaHNMb1I3bzQzMkZMLVFUeTdHZWEyU0pFaERkQUplM0poRklBU3VuQWZXU2ZFa2QtaFRJZVR6elBVYTJoZzRkaks3X0FKZ01oUkxvWFpTbWFyNFpJZlhGT3hRTEpTV3pIZUZmc3dsRi1SdUFYalZCSWVCM2NiTGhFV2Q4eGZ3Ym9CMThpbWNvTUNvNlZTbDI0?oc=5",
       "published_at": "2026-12-31T07:33+01:00",
       "impact": 3
+    },
+    {
+      "id": "5ce4edeb26129a6a",
+      "title_original": "Turkey expects US to start lifting sanctions, restrictions as Russian-made S-400s removed",
+      "title_pl": "Turcja oczekuje, że Stany Zjednoczone zaczną znosić sankcje i ograniczenia w związku z usunięciem rosyjskich S-400",
+      "url": "https://www.investing.com/news/stock-market-news/turkey-says-us-must-lift-sanctions-restrictions-after-removal-of-s400-systems-5108538",
+      "published_at": "2026-12-31T11:48+01:00",
+      "impact": 1
     }
   ],
   "push_retry": {}
