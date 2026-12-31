@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-31T05:45:59+00:00",
+  "updated_at": "2026-12-31T05:50:59+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -456,7 +456,8 @@
     "17c1f46eed9984d0": "2026-12-31T04:41:02+00:00",
     "6007bf0e4694aa21": "2026-12-31T04:41:02+00:00",
     "308b050aec0201ff": "2026-12-31T04:51:05+00:00",
-    "05570c1612f4a957": "2026-12-31T05:45:59+00:00"
+    "05570c1612f4a957": "2026-12-31T05:45:59+00:00",
+    "a818cfb706088778": "2026-12-31T05:50:59+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -2155,7 +2156,7 @@
     {
       "id": "57d9c1163f6f51c1",
       "title_original": "Yemen's Houthis demand evacuation of commercial tower in Riyadh: military spokesperson says it is a military target",
-      "title_pl": "Huti w Jemenie żądają ewakuacji wieżowca w Rijadzie jako celu wojskowego",
+      "title_pl": "Huti w Jemenie żądają ewakuacji wieżowca komercyjnego w Riadzie",
       "url": "https://www.financialjuice.com/News/9912222/Yemens-Houthis-demand-evacuation-of-commercial-tower-in-Riyadh-military-spokesperson-says-it-is-a-military-target.aspx?xy=rss",
       "published_at": "2026-12-30T23:53+01:00",
       "impact": 3
@@ -2163,7 +2164,7 @@
     {
       "id": "e894565624cccc62",
       "title_original": "Cybersecurity Stocks Climb After Google AI Code Theft Highlights Attack Risks",
-      "title_pl": "Akcje spółek cyberbezpieczeństwa rosną po kradzieży kodu AI w Google",
+      "title_pl": "Akcje spółek cyberbezpieczeństwa rosną po kradzieży kodu w Google AI",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdEFFRXM0TGt6NDNLaFJCNWhfdk10WFJoVFRkM1B1QXBtQzlXalF6QlhsOEEzS1lZSVZISS1tRExMYjZEZURDaFVWTmpaWk96NnhRUXM1MG94V3I2V05lWlUwWmRXR3BXUzBWdFNMYjc4NHNhcjBJd2VYVXprTHQyZkVxNzdMb1dZS29HQ1p0anVFU2dIb0tkQ0liWmQ2bHRrdmNsSFBLTTd2UGhENUtJ?oc=5",
       "published_at": "2026-12-31T00:04+01:00",
       "impact": 2
@@ -2179,7 +2180,7 @@
     {
       "id": "1fd9ece26a499feb",
       "title_original": "Saudi-led coalition: intercepted ballistic missile launched by Yemen's Houthis toward Riyadh",
-      "title_pl": "Koalicja pod wodzą Arabii Saudyjskiej przechwyciła pocisk balistyczny Houthi wymierzony w Rijad",
+      "title_pl": "Koalicja pod wodzą Arabii Saudyjskiej przechwyciła pocisk balistyczny Houthi",
       "url": "https://www.financialjuice.com/News/9912307/Saudi-led-coalition-intercepted-ballistic-missile-launched-by-Yemens-Houthis-toward-Riyadh.aspx?xy=rss",
       "published_at": "2026-12-31T01:29+01:00",
       "impact": 3
@@ -2267,7 +2268,7 @@
     {
       "id": "dc29bcbc085c0d1c",
       "title_original": "ETF Movement Alert | CSOP 2x Long NVIDIA (07788) Drops Over 4% as Fed Minutes Turn Hawkish, Potentially Heightening Risk of Market Share Erosion for NVIDIA's Custom AI Chips",
-      "title_pl": "ETF na Nvidię spada o ponad 4% po jastrzębich zapowiedziach Fed",
+      "title_pl": "Spadek ETF na Nvidie po jastrzębich zapowiedziach Fed",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNb19qdWJta0JJdWgwRmFXckthaWRoUi1sV3dVRGhfVmJqUEYweWx1R3N3eWR5SXl5RDVNNVRUOXJTZUFiTEJRNzBuQ0pHT2ZFb2pkUUZJV3BqMXNUVVdsWGY0NGt0M19GdHM5SU94WG1jZEotX1oteUdaeVVrMEVHNHpSLU91a0lKSjBZNDlramx1X1RxREVDSW05STNDdkUy?oc=5",
       "published_at": "2026-12-31T04:16+01:00",
       "impact": 1
@@ -2275,7 +2276,7 @@
     {
       "id": "a683c9ab2bb056e2",
       "title_original": "U.S. to impose 15% tariff on refined copper imports; prices spike",
-      "title_pl": "USA nałożą 15% cło na import rafinowanej miedzi, ceny rosną",
+      "title_pl": "USA nałożą 15% cło na import rafinowanej miedzi",
       "url": "https://www.investing.com/news/economy-news/us-to-impose-15-tariff-on-refined-copper-imports-prices-spike-5108453",
       "published_at": "2026-12-31T04:59+01:00",
       "impact": 2
@@ -2327,6 +2328,14 @@
       "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNZFh2bFFnenN3ZVJOUXdfUEV3T2dLb1FlYjluTXVTdWVycDZYVHRvUEU3OWRVUHpZNnE3WTloTW1POTMwUXJCV3UtTkhURC0ya2MzVXJ0eVoyNXZvU1Qxb3U2SjhNM3pBc1ZQUEtfeUpURHpNTnhaczJud3MzTFJrRGlieGhtSU1LbDY4QmpPUmhJRnBhemZjYUE2cVFMVUJ6VklzV29SS3UtWlpHMVVIWHk0YTdlM3Awam1vbGxteEpsZ2dBNGQ1aFFjdjVGanJLVWw0dEtFZFNwRGJwQTRxWlVXbksyUVFzMU40eDlrQkkwSHFKQ1VtQWNWblY3UzhJS3VJMnVJY9IBjAJBVV95cUxPSWVLZ1dyc2JuZ1kyUUlZQk9hY3I1VFFXb1cxT3VhUVAxbHRKY3llTFRCdnZWdld4Q0x1a2ZmYi15dkI5a3JUUnhNTXdDZVVIOTJJUlhtTWZQajJVZVA0OUtWYng1QmxoS0dWdXBaSVhJYk51UWZYQ0RoMVdQZ092WUhHX2hfd1NXaVFfWjJfamlJZktkUktpVnFXVDRBSXk1N1h0QXY1VWs4U2VFbW9jbDBYSHpHR1ZkQ1ZPY2JyWU5VWnZYM0ZackczVF95ajVyeXdIOUR2SmRvSHE1TTdLc1dLcWNDdExPWVB1NzlrZ0VFYVFTZ1lBWGF0UldBRzd6U3lxX3Q2RmpHTDJF?oc=5",
       "published_at": "2026-12-31T04:24+01:00",
       "impact": 1
+    },
+    {
+      "id": "a818cfb706088778",
+      "title_original": "Chinese copper stocks surge as U.S. tariff decision lifts metal prices",
+      "title_pl": "Chińskie spółki miedziowe rosną po decyzji USA o cłach",
+      "url": "https://www.investing.com/news/stock-market-news/chinese-copper-stocks-surge-as-us-tariff-decision-lifts-metal-prices-5108460",
+      "published_at": "2026-12-31T06:32+01:00",
+      "impact": 2
     }
   ],
   "push_retry": {}
