@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-31T18:21:00+00:00",
+  "updated_at": "2026-12-31T18:25:50+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -525,7 +525,8 @@
     "95c05fc2d66202a2": "2026-12-31T17:35:53+00:00",
     "c11aa84bb22bcae6": "2026-12-31T17:51:02+00:00",
     "d92cdc50ceaa1945": "2026-12-31T17:51:02+00:00",
-    "12f9cd2d8d4ae86f": "2026-12-31T18:05:48+00:00"
+    "12f9cd2d8d4ae86f": "2026-12-31T18:05:48+00:00",
+    "abb794e672b4d358": "2026-12-31T18:25:50+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -1021,7 +1022,8 @@
     "Oil and copper jump as Trump imposes tariffs, US stocks pull back": "Ceny ropy naftowej i miedzi rosną w związku z nałożeniem ceł przez Trumpa, a amerykańskie akcje tracą na wartości",
     "Wall Street Ends 2026 Lower as Iran Risk Sends Oil Higher": "Wall Street kończy 2026 r. na minusie, ponieważ ryzyko związane z Iranem podnosi cenę ropy naftowej",
     "R.I.P. Santa Rally, killed by drama from Washington in the form of copper tariffs, war, and hawks at the Fed": "Spoczywaj w pokoju, rajdzie Świętego Mikołaja, zabity przez dramatyczne wydarzenia z Waszyngtonu w postaci ceł na miedź, wojny i jastrzębi w Fedzie.",
-    "Stock Market Today: S&P 500 SPX Eyes 7,520, Nasdaq IXIC, Dow DJI Slip on 5.14% Yields; FCX Jumps 11%": "Dzisiejsza giełda: S&P 500 SPX Eyes 7,520, Nasdaq IXIC, Dow DJI Spadek rentowności 5,14%; FCX skacze 11%"
+    "Stock Market Today: S&P 500 SPX Eyes 7,520, Nasdaq IXIC, Dow DJI Slip on 5.14% Yields; FCX Jumps 11%": "Dzisiejsza giełda: S&P 500 SPX Eyes 7,520, Nasdaq IXIC, Dow DJI Spadek rentowności 5,14%; FCX skacze 11%",
+    "2026's economic takeaways: sticky inflation, Fed hikes, declining egg prices": "Wnioski gospodarcze na rok 2026: utrzymująca się inflacja, podwyżki Fed, spadające ceny jaj"
   },
   "notified_events": [
     {
@@ -2804,6 +2806,14 @@
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOd0lMWko1T043YXdiSlA5R25BWWxleUZzeDEwUmRma0hmR1JtN25XVFpQNm11TjdrVjJoWGZMaXV5cGU4a3ktRnBBb01Za1BYS1I4UHBRTjJLajB2b1BHNXQ5YkVMTklFVExQLWhVajJiWUZyR041MnVjclg2LUFSdGFPaGdUU2Z5bEZkNXkyd0FJbTRpMTcxNmhZd3ZaODRUSVJnRzlzc1N1WXlmZ0dQbmtwUQ?oc=5",
       "published_at": "2026-12-31T18:04+01:00",
       "impact": 2
+    },
+    {
+      "id": "abb794e672b4d358",
+      "title_original": "2026's economic takeaways: sticky inflation, Fed hikes, declining egg prices",
+      "title_pl": "Wnioski gospodarcze na rok 2026: utrzymująca się inflacja, podwyżki Fed, spadające ceny jaj",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSXBRWUxwZ1JycFF5TW5KS3ZJWU9BQ2JqR3RuUVRWbGNuN0ZRSWc2U3l5Y21hcDgzbXk5M0lvTjE5YU5NQWZiaU0zMzZueUJQZkN4Wmt1YUs2NHNpaXlGYlZNN19sRHRpV1dTMS13ZDlYdkRtRHEwUWVZOUNidkhqcVh6MkV1OGlzN1N3TmhfY1NZS3ZlTDVVYlc5STVwWGFBWGZRaHVTeGxRa2xMMmYw?oc=5",
+      "published_at": "2026-12-31T19:19+01:00",
+      "impact": 1
     }
   ],
   "push_retry": {}
