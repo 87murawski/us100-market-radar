@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-31T07:25:55+00:00",
+  "updated_at": "2026-12-31T07:31:26+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -463,7 +463,8 @@
     "988a30a5a103371a": "2026-12-31T06:35:56+00:00",
     "4ea6516433e2c6d3": "2026-12-31T06:56:07+00:00",
     "3052b80cffc54201": "2026-12-31T07:16:04+00:00",
-    "f9da540d5399863a": "2026-12-31T07:25:55+00:00"
+    "f9da540d5399863a": "2026-12-31T07:25:55+00:00",
+    "a65fd6475b338eb5": "2026-12-31T07:31:26+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -905,7 +906,8 @@
     "Chinese copper stocks surge as U.S. tariff decision lifts metal prices": "Chińskie zapasy miedzi rosną wraz ze wzrostem cen metali w wyniku decyzji USA w sprawie ceł",
     "Trump’s surprise copper tariffs send mining stocks soaring": "Niespodziewane cła Trumpa na miedź powodują gwałtowny wzrost cen akcji spółek górniczych",
     "Wall Street falls for third day as Fed minutes signal hawkish stance": "Wall Street spada trzeci dzień po protokołach Fed sygnalizujących jastrzębie stanowisko",
-    "Anthropic Fell 4.2% on Its First Day in the Nasdaq-100 After a 13% Jump": "Anthropic spadł o 4,2% pierwszego dnia notowania w indeksie Nasdaq-100 po wzroście o 13%"
+    "Anthropic Fell 4.2% on Its First Day in the Nasdaq-100 After a 13% Jump": "Anthropic spadł o 4,2% pierwszego dnia notowania w indeksie Nasdaq-100 po wzroście o 13%",
+    "Cash, Bribes And Restricted Nvidia Chips: Super Micro Lawsuit Lifts Lid On Alleged $2.5 Billion China Smuggling Scheme": "Gotówka, łapówki i objęte ograniczeniami chipy Nvidia: pozew przeciwko Super Micro ujawnia rzekomy proceder przemytu do Chin o wartości 2,5 mld USD"
   },
   "notified_events": [
     {
@@ -2381,6 +2383,14 @@
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVW90dzJYMDY0Y0VWMDRCNVVLYVEydktPRkpMcWhKV0N3UzlvR2gzNGl0SmIyX3NScUI1bGExSFg0OHJRNDEwVVRJSVI0NUU3SWpqVFlXeDd1UVpBS29CTGh3bmJ5VnJEMTE3QUtXWnJacjJUNVlJTEFpNzFZcXBqQjRCQXNadS1jZ3lUWm5ZaHE1dVM3N0k3d245Yw?oc=5",
       "published_at": "2026-12-31T08:03+01:00",
       "impact": 1
+    },
+    {
+      "id": "a65fd6475b338eb5",
+      "title_original": "Cash, Bribes And Restricted Nvidia Chips: Super Micro Lawsuit Lifts Lid On Alleged $2.5 Billion China Smuggling Scheme",
+      "title_pl": "Gotówka, łapówki i objęte ograniczeniami chipy Nvidia: pozew przeciwko Super Micro ujawnia rzekomy proceder przemytu do Chin o wartości 2,5 mld USD",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/cash-bribes-restricted-nvidia-chips-061321451.html?.tsrc=rss",
+      "published_at": "2026-12-31T07:13+01:00",
+      "impact": 3
     }
   ],
   "push_retry": {}
