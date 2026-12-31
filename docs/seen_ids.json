@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-31T18:48:26+00:00",
+  "updated_at": "2026-12-31T18:51:20+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -528,7 +528,9 @@
     "12f9cd2d8d4ae86f": "2026-12-31T18:05:48+00:00",
     "abb794e672b4d358": "2026-12-31T18:25:50+00:00",
     "e834c76604666588": "2026-12-31T18:31:18+00:00",
-    "60a705179f8587ae": "2026-12-31T18:46:02+00:00"
+    "60a705179f8587ae": "2026-12-31T18:46:02+00:00",
+    "6be4dd4064776389": "2026-12-31T18:51:20+00:00",
+    "2b9675c2b1ecef22": "2026-12-31T18:51:20+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -1033,11 +1035,6 @@
     "Trump: Cuban drones aren't dangerous if known to us - NBC": "Trump: Kubańskie drony nie są niebezpieczne, jeśli są nam znane – NBC"
   },
   "notified_events": [
-    {
-      "id": "eb9c315c119e5457",
-      "title": "US Tech Stocks and China Concept Stocks Fall in Tandem; Nvidia Drops Over 2%, Bilibili Plunges More Than 6%",
-      "at": "2026-12-28T18:51:08+00:00"
-    },
     {
       "id": "ab7d20d50ec23f87",
       "title": "Dow, S&P 500 and Nasdaq end lower as bill to curb chip exports hurts tech stocks",
@@ -2306,7 +2303,7 @@
     {
       "id": "82071ae5ad9dd285",
       "title_original": "Iran Army: 7 tankers caught fire after hitting naval mines in the Strait of Hormuz since 23:30 on Wednesday - State media",
-      "title_pl": "Armia Iranu: 7 tankerów zapaliło się po uderzeniu w miny morskie w Cieśninie Ormuz",
+      "title_pl": "Armia Iranu: 7 tankowców zapaliło się po uderzeniu w miny morskie w Cieśninie Ormuz",
       "url": "https://www.financialjuice.com/News/9912599/Iran-Army-7-tankers-caught-fire-after-hitting-naval-mines-in-the-Strait-of-Hormuz-since-2330-on-Wednesday---State-media.aspx?xy=rss",
       "published_at": "2026-12-31T07:20+01:00",
       "impact": 3
@@ -2402,7 +2399,7 @@
     {
       "id": "d11075f7900d4dea",
       "title_original": "Iran’s Foreign Minister Araghchi: Path to ending war is there if the US is willing and serious",
-      "title_pl": "Szef MSZ Iranu: Istnieje droga do końca wojny, jeśli USA są gotowe i poważnie podchodzą do rozmów",
+      "title_pl": "Minister spraw zagranicznych Iranu Araghchi: Droga do końca wojny istnieje, jeśli USA są gotowe i poważnie podchodzą do rozmów",
       "url": "https://www.financialjuice.com/News/9912757/Irans-Foreign-Minister-Araghchi-Path-to-ending-war-is-there-if-the-US-is-willing-and-serious.aspx?xy=rss",
       "published_at": "2026-12-31T10:38+01:00",
       "impact": 3
@@ -2586,7 +2583,7 @@
     {
       "id": "325b3e731ba6f6b0",
       "title_original": "Copper prices surge as Trump puts 15% tariff on refined product",
-      "title_pl": "Ceny miedzi rosną po nałożeniu 15% cła przez Trumpa",
+      "title_pl": "Ceny miedzi rosną, gdyż Trump wprowadza 15% cło na rafinowaną miedź",
       "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
       "published_at": "2026-12-31T13:52+01:00",
       "impact": 2
@@ -2782,7 +2779,7 @@
     {
       "id": "c11aa84bb22bcae6",
       "title_original": "The Fed Now Lists an AI Spending Pullback as a Risk to the Economy, and Nvidia Stock Is Down 27%",
-      "title_pl": "Fed wymienia ograniczenie wydatków na AI jako ryzyko, akcje Nvidii w dół",
+      "title_pl": "Fed wymienia spadek wydatków na AI jako ryzyko dla gospodarki, akcje Nvidia w dół o 27%",
       "url": "https://247wallst.com/investing/2026/12/31/the-fed-now-lists-an-ai-spending-pullback-as-a-risk-to-the-economy-and-nvidia-stock-is-down-27/?.tsrc=rss",
       "published_at": "2026-12-31T18:32+01:00",
       "impact": 2
@@ -2814,7 +2811,7 @@
     {
       "id": "e834c76604666588",
       "title_original": "Traders expect three Fed rate hikes by June as inflation risks rise",
-      "title_pl": "Traderzy spodziewają się trzech podwyżek stóp procentowych Fed do czerwca w związku ze wzrostem ryzyka inflacji",
+      "title_pl": "Handlowcy oczekują trzech podwyżek stóp przez Fed do czerwca w obliczu rosnących ryzyk inflacyjnych",
       "url": "https://www.investing.com/news/economy-news/traders-expect-three-fed-rate-hikes-by-june-as-inflation-risks-rise-5109006",
       "published_at": "2026-12-31T19:23+01:00",
       "impact": 4
@@ -2826,6 +2823,22 @@
       "url": "https://www.financialjuice.com/News/9913213/Trump-Cuban-drones-arent-dangerous-if-known-to-us---NBC.aspx?xy=rss",
       "published_at": "2026-12-31T19:45+01:00",
       "impact": 3
+    },
+    {
+      "id": "6be4dd4064776389",
+      "title_original": "Fed injects $20.5B in repo facility ahead of year-end",
+      "title_pl": "Fed wstrzykuje 20,5 mld USD w operacjach repo przed końcem roku",
+      "url": "https://www.investing.com/news/economy-news/fed-injects-205b-in-repo-facility-ahead-of-yearend-5108922",
+      "published_at": "2026-12-31T19:06+01:00",
+      "impact": 1
+    },
+    {
+      "id": "2b9675c2b1ecef22",
+      "title_original": "Broadcom’s Reported $15.7B Oracle Deal Locks Out Nvidia—Buy the Custom Silicon Breakout",
+      "title_pl": "Umowa Broadcom z Oracle na kwotę 15,7 mld USD pomija Nvidia",
+      "url": "https://247wallst.com/investing/2026/12/31/broadcoms-reported-15-7b-oracle-deal-locks-out-nvidia-buy-the-custom-silicon-breakout/?.tsrc=rss",
+      "published_at": "2026-12-31T18:55+01:00",
+      "impact": 2
     }
   ],
   "push_retry": {}
