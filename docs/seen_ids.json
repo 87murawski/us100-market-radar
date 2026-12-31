@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-31T15:33:58+00:00",
+  "updated_at": "2026-12-31T15:41:11+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -514,7 +514,8 @@
     "386ac4615cdd1b44": "2026-12-31T14:35:56+00:00",
     "sudden_spadkowy_20261231_15_1": "2026-12-31T14:41:06+00:00",
     "cal_rem_73021ebd59b2": "2026-12-31T15:16:03+00:00",
-    "c9ce55c778e0428c": "2026-12-31T15:21:07+00:00"
+    "c9ce55c778e0428c": "2026-12-31T15:21:07+00:00",
+    "sudden_spadkowy_20261231_16_1": "2026-12-31T15:41:11+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -999,7 +1000,8 @@
     "Stock Futures Stumble as Oil Adds to Investor Unease": "Kontrakty terminowe na akcje tracą, ponieważ ropa naftowa zwiększa niepokój inwestorów",
     "Oil and copper jump as Trump imposes tariffs and Iran speculation grows": "Ropa naftowa i miedź gwałtownie rosną wraz z nałożeniem ceł przez Trumpa i wzrostem spekulacji z Iranu",
     "Indian copper stocks surge after Trump announces import tariffs": "Akcje indyjskich spółek miedziowych rosną po ogłoszeniu przez Trumpa ceł importowych",
-    "Oil prices surge on Iran worries, stocks struggle at year-end": "Ceny ropy rosną w odpowiedzi na obawy w sprawie Iranu, a akcje mają trudności pod koniec roku"
+    "Oil prices surge on Iran worries, stocks struggle at year-end": "Ceny ropy rosną w odpowiedzi na obawy w sprawie Iranu, a akcje mają trudności pod koniec roku",
+    "Trump Jolts Metal Markets With 15% Tariff on Refined Copper": "Trump wstrząsa rynkami metali, wprowadzając 15% taryfę na miedź rafinowaną"
   },
   "notified_events": [
     {
@@ -1208,6 +1210,11 @@
       "id": "sudden_spadkowy_20261231_15_1",
       "direction": "SPADKOWY",
       "at": "2026-12-31T14:41:06+00:00"
+    },
+    {
+      "id": "sudden_spadkowy_20261231_16_1",
+      "direction": "SPADKOWY",
+      "at": "2026-12-31T15:41:11+00:00"
     }
   ],
   "seen_news": [
@@ -1865,14 +1872,6 @@
       "title_pl": "Nvidia zanotowała 4,5 mld USD straty przez ograniczenia w Chinach",
       "url": "https://247wallst.com/investing/2026/12/29/nvidia-already-took-a-4-5-billion-hit-from-china-restrictions-anyone-investing-in-the-stock-needs-to-watch-jan-1/?.tsrc=rss",
       "published_at": "2026-12-29T16:51+01:00",
-      "impact": 3
-    },
-    {
-      "id": "8a07b153fd16039e",
-      "title_original": "S&P 500 falls on Google breach as bond yields rise",
-      "title_pl": "S&P 500 spada po naruszeniu bezpieczeństwa Google i wzroście rentowności obligacji",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9JMS1TV0FqeEc3MURmbHNOeXVsSlRRTUJJSGpsNXlZWlBVdjA2cGhTN0QwenE2ekc2VWJEQk1lSXN2VDdrNERmVDY5SEhrWE9PU3JHOVFHXzNVRVRKYVhVS25YZERKU1ZrZTJwSkczd2hNZGR3SG5PdUxtT1FNLWc?oc=5",
-      "published_at": "2026-12-29T16:39+01:00",
       "impact": 3
     },
     {
