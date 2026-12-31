@@ -73,6 +73,13 @@ def normalize_text(text: str) -> str:
             return out
 
         s = pat.sub(rep, s)
+        # Podwojone przedrostki czasowników opisujących ruch ceny.
+        s = re.sub(r"\bz{2,}(ysk\w*)", r"z\1", s, flags=re.I)
+        s = re.sub(r"\bZ{2,}(ysk\w*)", r"Z\1", s)
+        s = re.sub(r"\bw{2,}(zr[oó]s\w*)", r"w\1", s, flags=re.I)
+        s = re.sub(r"\bs{2,}(pad\w*)", r"s\1", s, flags=re.I)
+        s = re.sub(r"\bss+(traci\w*|trac[ąi]\w*)", r"s\1", s, flags=re.I)
+        s = re.sub(r"\b((?:cena|indeks|rynek|się|o|na|w|z|do|i|oraz))\s+\1\b", r"\1", s, flags=re.I)
         s = re.sub(r"\b(wzros\w*|zysk\w*)\s+o\s+\+(\d)", r"\1 o \2", s, flags=re.I)
         s = re.sub(r"\bwg\.\s+", "według ", s)
         s = re.sub(r"\bwedług\s+(\d{2}[ \u00a0\u202f]\d{3}(?:[,.]\d+)?\s*\([^()]*nie XTB\))", r"przy cenie \1", s)

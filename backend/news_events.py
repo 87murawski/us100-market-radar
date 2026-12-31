@@ -106,6 +106,9 @@ def special(n):
 def is_noise(n):
     if not isinstance(n, dict) or special(n):
         return False
+    import news_cleanup_midday
+    if news_cleanup_midday.is_forum(n):
+        return True
     t = title(n)
     if NOISE.search(t):
         # Zachowaj opis szerokiego rynku, jeśli zawiera wyraźny ruch.
@@ -247,8 +250,9 @@ def fix_known_polish(original, polish):
     """Poprawia znane błędy tłumaczenia, także gdy tytuł przyszedł z Gemini."""
     if not isinstance(polish, str):
         return polish
-    text = polish
     orig = str(original or "")
+    import news_cleanup_midday
+    text = news_cleanup_midday.polish(orig, polish)
     if re.search(r"\btrump\b", orig, re.I) and re.search(r"\bimpos\w*\b", orig, re.I):
         text = re.sub(r"^USA nakłada\b", "Trump nakłada", text)
     if re.search(r"\bcoalition\b", orig, re.I):
@@ -374,6 +378,8 @@ def correct(n):
         n["direction"] = "NEUTRALNY"
         n["sentiment_pl"] = "NEUTRALNA"
         n["summary_pl"] = "Podsumowanie wcześniejszych, przeciwnych ruchów jednej spółki; nie wskazuje obecnego kierunku US100."
+    import news_cleanup_midday
+    news_cleanup_midday.apply_direction(n)
     return n
 
 def _priority(n):
@@ -638,4 +644,34 @@ def cleanup(items, window_h=24.0):
         if i != best:
             remove.add(i)
             _remember(result[i])
+    return [n for i, n in enumerate(result) if i not in remove]
+
+
+_cleanup_before_sanctions = cleanup
+
+def cleanup(items, window_h=24.0):
+    result = _cleanup_before_sanctions(items, window_h=window_h)
+    import news_cleanup_midday
+    groups = []
+    remove = set()
+    for i, n in enumerate(result):
+        if not isinstance(n, dict) or special(n) or n.get("macro_actual"):
+            continue
+        k = news_cleanup_midday.sanction_group(title(n))
+        if not k:
+            continue
+        tm = _time(n)
+        for g in groups:
+            if g[0] == k and (tm is None or g[1] is None or abs((tm - g[1]).total_seconds()) <= window_h * 3600):
+                # Zachowaj pierwszą wiadomość o tym samym wydarzeniu.
+                remove.add(i) if (tm is None or g[1] is None or tm >= g[1]) else None
+                if i not in remove:
+                    previous = g[2]
+                    remove.add(previous)
+                    g[1], g[2] = tm, i
+                break
+        else:
+            groups.append([k, tm, i])
+    for i in remove:
+        _remember(result[i])
     return [n for i, n in enumerate(result) if i not in remove]

@@ -1264,7 +1264,7 @@ def fix_market_translation(original: str, polish: str) -> str:
     if (original or "").strip() == "CrowdStrike, Cyber Stocks Rally as Hacks Spread, Nvidia Slips: Stock Market Today":
         return "CrowdStrike i firmy z branży cyberbezpieczeństwa zyskują wraz z nasileniem ataków hakerskich, Nvidia traci: dzisiejsza giełda"
     import news_events
-    return news_events.fix_tariff_grammar(_fix_market_translation_1910(original, polish))
+    return news_events.fix_known_polish(original, news_events.fix_tariff_grammar(_fix_market_translation_1910(original, polish)))
 
 
 _classify_before_promotional = classify
@@ -1299,6 +1299,10 @@ _correct_before_shared = correct_market_direction
 
 def correct_market_direction(title: str, direction: str) -> str:
     import shared_news_score
+    import news_cleanup_midday
+    stable = news_cleanup_midday.matched(title or "")
+    if stable and stable.get("name") in news_cleanup_midday.SUMMARIES:
+        return stable["direction"]
     import news_consistency
     if news_consistency._oil_escalation(title or ""):
         return "SPADKOWY"
@@ -1322,4 +1326,19 @@ def classify(title: str, desc: str = "") -> dict:
                         "direction": "SPADKOWY", "topic": "geopolityka",
                         "reason": "zagrożenie dla żeglugi i dostaw energii",
                         "shipping_location": loc})
+    return res
+
+
+_classify_before_forum = classify
+
+def classify(title: str, desc: str = "") -> dict:
+    import news_cleanup_midday
+    if news_cleanup_midday.is_forum({"title_original": title or ""}):
+        return {"keep": False, "impact": 1, "direction": "NEUTRALNY", "topic": "",
+                "reason": "wpis z forum lub komentarz użytkownika"}
+    res = _classify_before_forum(title, desc)
+    rule = news_cleanup_midday.matched(title or "")
+    if rule and rule.get("name") in news_cleanup_midday.SUMMARIES and not res.get("macro_actual"):
+        res = dict(res)
+        res["direction"] = rule["direction"]
     return res

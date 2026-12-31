@@ -94,6 +94,8 @@ def clean_artifacts(text: str, original: str = "") -> str:
     if not isinstance(text, str) or not text:
         return text
     s = text.replace("\u200b", "").replace("\ufeff", "")
+    import news_cleanup_midday
+    s = news_cleanup_midday.polish(original, s)
     fixes = {
         r"\bIncyle\b": "Incydenty",
         r"\bincyle\b": "incydenty",
@@ -141,6 +143,14 @@ def reconcile(n: dict) -> bool:
         d = "NEUTRALNY"
 
     import shared_news_score
+    import news_cleanup_midday
+    import copy
+    probe = n
+    if news_cleanup_midday.apply_direction(probe):
+        return before != (n.get("direction"), n.get("sentiment_pl"), n.get("summary_pl"), n.get("title_pl"))
+    d = str(n.get("direction") or "").upper()
+    if d not in ("WZROSTOWY", "SPADKOWY", "NEUTRALNY"):
+        d = "NEUTRALNY"
     geopolitical_oil = (
         not n.get("synthetic")
         and bool(original)

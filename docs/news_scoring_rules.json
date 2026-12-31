@@ -200,7 +200,7 @@
       "PMI USA"
     ]
   ],
-  "rules_version": 5,
+  "rules_version": 6,
   "direction_overrides": [
     {
       "name": "advice_evergreen",
@@ -214,6 +214,116 @@
       "direction": "NEUTRALNY",
       "require": [
         "stands firmly behind|rare earth stocks jump after escalation|gold.?s worst drop|why are .{0,80} explained"
+      ]
+    },
+    {
+      "name": "cyber_sector_after_incident",
+      "direction": "SPADKOWY",
+      "require": [
+        "\\b(?:cybersecurity|cyber[ -]security|cyber)\\b.{0,45}\\b(?:(?:extend\\w*|continu\\w*|extend(?:ed)?)\\s+)?(?:climb\\w*|ris(?:e|es|ing)|rose|rall(?:y|ies|ied|ying)|surg\\w*|jump\\w*|gain\\w*|soar\\w*|advanc\\w*|up|higher|benefi\\w*)\\b|\\b(?:cybersecurity|cyber[ -]security)\\b.{0,20}\\b(?:stocks?|shares?|names?)\\b.{0,25}\\b(?:(?:extend\\w*|continu\\w*|extend(?:ed)?)\\s+)?(?:climb\\w*|ris(?:e|es|ing)|rose|rall(?:y|ies|ied|ying)|surg\\w*|jump\\w*|gain\\w*|soar\\w*|advanc\\w*|up|higher|benefi\\w*)\\b|\\bcrowdstrike\\b.{0,45}\\b(?:(?:extend\\w*|continu\\w*|extend(?:ed)?)\\s+)?(?:climb\\w*|ris(?:e|es|ing)|rose|rall(?:y|ies|ied|ying)|surg\\w*|jump\\w*|gain\\w*|soar\\w*|advanc\\w*|up|higher|benefi\\w*)\\b|\\b(?:akcje|akcji|spółki|spółek|firmy|firm)\\b.{0,45}\\b(?:cyberbezpieczeństw\\w*|cybernetyczn\\w*|crowdstrike)\\b",
+        "\\b(?:incidents?|theft|stolen|hack\\w*|breach\\w*|cyberattacks?|attacks?|ransomware|leaks?|alarms?|risks?|fears?)\\b|\\b(?:incydent\\w*|włamani\\w*|włama\\w*|kradzież\\w*|atak\\w*|wyciek\\w*|naruszeni\\w*|alarm\\w*)\\b"
+      ],
+      "exclude": [
+        "^(?:(?:financialjuice|breaking|update|snapshot)\\s*:\\s*)*(?:(?:us|u\\.s\\.|american|stock)\\s+)?(?:ai\\s+stocks|wall street|nasdaq|s&p(?: 500)?|dow(?: jones)?|stocks|stock futures|futures|equities|markets|akcje ai| amerykańskie akcje|amerykańskie giełdy|giełdy)\\b.{0,45}\\b(?:ris\\w*|rose|rall\\w*|gain\\w*|higher|climb\\w*|surg\\w*|jump\\w*|rebound\\w*|rosn\\w*|wzros\\w*|zysk\\w*)\\b",
+        "\\b(?:prevent\\w*|avert\\w*|no breach|without incident)\\b"
+      ]
+    },
+    {
+      "name": "requested_sanctions_relief",
+      "direction": "NEUTRALNY",
+      "start": "^\\s*(?:(?:financialjuice|breaking|update)\\s*:\\s*)*(?!(?:wall street|nasdaq|s&p|dow|stocks|stock futures|us stocks|futures)\\b)",
+      "require": [
+        "\\b(?:sanctions?|sankcj\\w*)\\b",
+        "\\b(?:lift\\w*|remov\\w*|eas\\w*|end\\w*|drop\\w*|repeal\\w*|reliev\\w*)\\b.{0,45}\\bsanctions?\\b|\\bsanctions?\\b.{0,35}\\b(?:lifted|removed|eased)\\b|\\b(?:znieś\\w*|znieść|znos\\w*|zniesi\\w*|zniesie\\w*|znies\\w*|uchyl\\w*|złagodz\\w*)\\b.{0,45}\\bsankcj\\w*",
+        "\\b(?:expects?|expected|says|said|must|should|urges?|asks?|calls?|hopes?|wants?|seeks?|requests?|demands?|may|might|could|would|oczekuj\\w*|twierdzi|apeluj\\w*|domaga\\w*|chce|liczy|musi|muszą)\\b"
+      ],
+      "exclude": [
+        "\\b(?:refuse\\w*|rejects?|will not|won't|denies|odmawia\\w*|odrzuc\\w*)\\b",
+        "\\b(?:wall street|nasdaq|s&p 500|us stocks|u\\.s\\. stocks|stock futures|stocks|futures)\\b.{0,30}\\b(?:fall\\w*|fell|drop\\w*|slid\\w*|ris\\w*|rose|rall\\w*|gain\\w*|surg\\w*)\\b"
+      ]
+    },
+    {
+      "name": "broad_market_slip_weaken",
+      "direction": "SPADKOWY",
+      "start": "^\\s*(?:(?:financialjuice|breaking|update|snapshot)\\s*:\\s*)*(?:(?:us|u\\.s\\.|american)\\s+)?(?:wall street(?: futures)?|nasdaq(?:[ -]100)?(?: futures)?|s&p(?: 500)?(?: futures)?|dow(?: jones)?(?: futures)?|stocks|stock futures|us stocks|futures)\\b(?:\\s+(?:and|&)\\s+(?:treasurys|treasuries|bonds|stocks|futures))?\\s+(?:slip|slips|slipped|weaken|weakens|weakened|slide|slides|slid|fall|falls|fell|drop|drops|dropped|decline|declines|declined|retreat|retreats)\\b",
+      "require": [],
+      "exclude": [
+        "\\b(?:but|then|later|before|after rebound)\\b.{0,35}\\b(?:rebound\\w*|recover\\w*|ris\\w*|rose|gain\\w*)\\b"
+      ]
+    },
+    {
+      "name": "failed_santa_rally",
+      "direction": "SPADKOWY",
+      "require": [
+        "\\b(?:r\\.?i\\.?p\\.?\\s+(?:the\\s+)?santa(?: claus)? rally|santa(?: claus)? rally\\s+(?:is\\s+)?(?:dead|fails|failed|killed|collapses))\\b|\\brajd świętego mikołaja zatrzymany\\b"
+      ]
+    },
+    {
+      "name": "foreign_market_beats_wall_street",
+      "direction": "NEUTRALNY",
+      "start": "^\\s*(?:ftse(?: 100)?|stoxx(?: 600)?|dax|nikkei|kospi|hang seng|london|european stocks|asian stocks|chinese stocks)\\b",
+      "require": [
+        "\\b(?:beats?|outperform\\w*|tops?)\\s+(?:wall street|us stocks|u\\.s\\. stocks|the s&p|nasdaq)\\b"
+      ]
+    },
+    {
+      "name": "unconfirmed_market_rebound_attempt",
+      "direction": "NEUTRALNY",
+      "require": [
+        "\\b(?:strive|strives|struggling|try|tries|trying|attempt\\w*|seek\\w*)\\s+to\\s+(?:rebound|recover|rally)\\b"
+      ],
+      "exclude": [
+        "\\b(?:but|then)\\b.{0,40}\\b(?:fall\\w*|fell|drop\\w*|slid\\w*)\\b"
+      ]
+    },
+    {
+      "name": "oil_rebound_geopolitical_risk",
+      "direction": "SPADKOWY",
+      "start": "^\\s*(?:(?:financialjuice|breaking|update)\\s*:\\s*)*(?:oil(?: futures| prices)?|crude(?: oil)?(?: futures| prices)?|brent(?: crude)?|wti)\\s*[:\\-]?\\s*(?:(?:crude(?: oil)?|oil|prices?|futures)\\s+)?(?:rebound\\w*|recover\\w*|climb\\w*|ris\\w*|rose|jump\\w*|surg\\w*|gain\\w*|soar\\w*)\\b",
+      "require": [
+        "\\b(?:iran\\w*|hormuz|houth\\w*|middle east|russia\\w*|ukraine|israel\\w*)\\b",
+        "\\b(?:strik\\w*|attack\\w*|war|missiles?|escalat\\w*|airstrik\\w*|blockad\\w*)\\b"
+      ],
+      "exclude": [
+        "\\b(?:fall\\w*|fell|drop\\w*|retreat\\w*|ceasefire|de-?escalat\\w*|denies|denied|cancels?)\\b",
+        "\\b(?:nasdaq|s&p|wall street|stocks|equities)\\b.{0,25}\\b(?:ris\\w*|rose|rall\\w*|gain\\w*|surg\\w*)\\b"
+      ]
+    },
+    {
+      "name": "commodity_tariff_local_gains",
+      "direction": "SPADKOWY",
+      "start": "^\\s*(?:trump['’]s\\s+)?(?:(?:surprise|new|us|u\\.s\\.)\\s+)*(?:copper|steel|aluminum|aluminium)\\b|^\\s*(?:trump['’]s\\s+)?(?:(?:surprise|new)\\s+)?copper tariffs\\b",
+      "require": [
+        "\\btariffs?\\b",
+        "\\b(?:rise|rises|rising|surges?|surging|soars?|soaring|jumps?|jumping|rall(?:y|ies)|gains?)\\b"
+      ],
+      "exclude": [
+        "\\b(?:suspend\\w*|remov\\w*|lift\\w*|paus\\w*|no|not)\\b"
+      ]
+    },
+    {
+      "name": "product_opinion_neutral",
+      "direction": "NEUTRALNY",
+      "require": [
+        "\\b(?:can|could|may|might)\\s+(?:rival|compete with)\\b.{0,120}\\b(?:says|said)\\b"
+      ]
+    },
+    {
+      "name": "tariff_request_neutral",
+      "direction": "NEUTRALNY",
+      "start": "^\\s*(?:(?:financialjuice|breaking|update)\\s*:\\s*)*(?!(?:wall street|nasdaq|s&p|dow|stocks|stock futures|us stocks|futures)\\b)",
+      "require": [
+        "\\b(?:urge\\w*|ask\\w*|call\\w* on|calls? for|plead\\w*|seek\\w*|lobby\\w*|petition\\w*)\\b.{0,80}\\b(?:tariffs?|duties)\\b"
+      ],
+      "exclude": [
+        "\\b(?:wall street|nasdaq|s&p 500|stocks|stock futures)\\b.{0,30}\\b(?:fall\\w*|fell|drop\\w*|slid\\w*|ris\\w*|rose|rall\\w*|gain\\w*)\\b"
+      ]
+    },
+    {
+      "name": "single_stock_reversal_then",
+      "direction": "NEUTRALNY",
+      "require": [
+        "\\b(?:jumped|rose|gained|surged|rallied)\\b.{0,100}\\bthen\\b.{0,30}\\b(?:fell|dropped|declined|lost)\\b"
       ]
     },
     {

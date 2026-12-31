@@ -2206,6 +2206,12 @@ def apply_news_quality(items: list, now: datetime, state: dict | None = None, ev
                 n["macro_actual"] = dict(n["macro_actual"])
                 n["macro_actual"]["impact"] = min(int(n["macro_actual"].get("impact") or 3), 3)
 
+        import news_cleanup_midday
+        stable_rule = news_cleanup_midday.matched(title)
+        if stable_rule and stable_rule.get("name") in news_cleanup_midday.STABLE:
+            news_cleanup_midday.apply_direction(n)
+            colour = ""
+
         contradiction = False
         if colour and state:
             day, m30 = state.get("day_pct"), state.get("move30_pct")
@@ -3366,6 +3372,10 @@ def _main() -> int:
         seen_doc = {}
     seen: dict = seen_doc.get("seen", {}) or {}
     _TRANSLATE_CACHE.update({k: v for k, v in (seen_doc.get("translations") or {}).items() if isinstance(v, str)})
+    import news_cleanup_midday as _nc_cache
+    for _ck, _cv in list(_TRANSLATE_CACHE.items()):
+        if isinstance(_cv, str):
+            _TRANSLATE_CACHE[_ck] = _nc_cache.polish(_ck, _cv)
     notified: dict = seen_doc.get("notified", {}) or {}
     notified_events: list = [e for e in (seen_doc.get("notified_events") or []) if isinstance(e, dict)]
     first_run = not bool(seen_doc.get("initialized"))
@@ -4331,8 +4341,20 @@ def _main() -> int:
         _candidate = {
             "title_original": _raw.get("title_original") or _raw.get("title") or "",
             "source": _raw.get("source") or "",
+            "url": _raw.get("url") or _raw.get("link") or "",
             "_published": _raw.get("_published") or _raw.get("published"),
         }
+        import news_cleanup_midday as _nc_sup
+        _sg = _nc_sup.sanction_group(news_events.title(_candidate))
+        if _sg and news_events.title(_candidate) not in {news_events.title(n) for n in radar["news"]}:
+            _rt = news_events._time(_candidate)
+            for _shown in radar["news"]:
+                _st = news_events._time(_shown)
+                if (_sg == _nc_sup.sanction_group(news_events.title(_shown))
+                        and _rt is not None and _st is not None
+                        and abs((_rt - _st).total_seconds()) <= 24 * 3600):
+                    _suppressed[news_events.title(_candidate)] = _rt.isoformat()
+                    break
         if news_events.is_noise(_candidate):
             _tm = news_events._time(_candidate)
             _suppressed[news_events.title(_candidate)] = _tm.isoformat() if _tm else ""
@@ -4367,7 +4389,9 @@ def _main() -> int:
         ai_state["limited_models"] = dict(_GEMINI_LIMITS)
         save_json(RADAR_PATH, radar)
     if not dry:
-        tr = dict(list(_TRANSLATE_CACHE.items())[-600:])
+        import news_cleanup_midday as _nc_cache
+        tr = {k: _nc_cache.polish(k, v) if isinstance(v, str) else v
+              for k, v in list(_TRANSLATE_CACHE.items())[-600:]}
         ev_keep = []
         for e in notified_events:
             try:
@@ -4901,6 +4925,19 @@ def update_history(radar: dict, prev_radar: dict, now: datetime) -> dict:
     apply_news_quality(today_items, now, hist_state, ctx.get("evidence"), historical=True)
     apply_news_quality(older_items, now, None, ctx.get("evidence"), historical=True)
     import news_events
+    _current_final = {n.get("id"): n for n in (radar.get("news") or []) if isinstance(n, dict)}
+    import news_cleanup_midday as _nc_hist
+    for _rec in today_items + older_items:
+        _cur = _current_final.get(_rec.get("id"))
+        if not _cur:
+            continue
+        _rule = _nc_hist.matched(str(_rec.get("title_original") or _rec.get("title_pl") or ""))
+        if _rule and _rule.get("name") in _nc_hist.SUMMARIES:
+            for _k in ("direction", "sentiment_pl", "summary_pl", "title_pl"):
+                if _cur.get(_k) is not None:
+                    _rec[_k] = _cur[_k]
+            if not _cur.get("market_contradiction"):
+                _rec.pop("market_contradiction", None)
     today_items = news_events.cleanup(today_items)
     older_items = news_events.cleanup(older_items)
     cleaned_ids = {id(rec) for rec in today_items + older_items}
@@ -4927,7 +4964,12 @@ def update_history(radar: dict, prev_radar: dict, now: datetime) -> dict:
         lst = by_day[date]
         sig = signature(lst)
         pd = prev_days.get(date)
-        if (pd and pd.get("items_sig") == sig and pd.get("headline_source") == "gemini"
+        _same_after_cleanup = bool(pd and pd.get("items_sig") == sig)
+        if pd and not _same_after_cleanup and pd.get("headline_source") == "gemini":
+            _previous_day = copy.deepcopy(pd.get("items") or [])
+            _previous_cleaned = news_events.cleanup(_previous_day)
+            _same_after_cleanup = signature(_previous_cleaned) == sig
+        if (pd and _same_after_cleanup and pd.get("headline_source") == "gemini"
                 and headline_is_good(pd.get("headline_pl", ""))):
             headline, source = pd["headline_pl"], pd.get("headline_source", "fallback")
             if source != "gemini":

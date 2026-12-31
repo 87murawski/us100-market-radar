@@ -692,7 +692,7 @@ def build_analysis_prompt(f: dict, prev_text: str | None) -> str:
         "Nie przedstawiaj zapasów ropy jako głównej przyczyny ruchu US100.\n"
         "- Bez ogólników typu „kierunek warto potwierdzić na wykresie”, „inwestorzy oceniają sytuację”. Bez rekomendacji kupna/sprzedaży.\n"
         "- Nie powtarzaj poprzedniej analizy; jeśli coś się zmieniło (cena, poziomy, nowa wiadomość), napisz co.\n"
-        "- Nie używaj długich myślników.\n"
+        "- Nie używaj długich myślników. Pisz poprawną polszczyzną, np. „cena zyskała 16 pkt” lub „cena straciła 16 pkt”. Nie powtarzaj tej samej ceny ani opisu jej źródła.\n"
         "- Źródło ceny podawaj w nawiasie, np. „27 745,7 (^NDX na żywo, nie XTB)”, a nie jako podmiot zdania.\n"
         "- Podaj też szczyt i dołek dnia z godzinami, jeśli są w danych, i nazwij ich źródło z pola zrodlo_szczytu_i_dolka w tym samym zdaniu. Przy wsparciu i oporze podaj skalę ceny (NQ=F albo ^NDX). Nigdy nie podawaj szczytu NQ=F jako poziomu ^NDX. Jeśli zrodlo_ceny zawiera dostawcę (Yahoo Finance, CNBC, Stooq), podaj nazwę tego dostawcy. Nie przypisuj cenie standardowego opóźnienia ok. 10 min, jeśli zrodlo_ceny podaje inny wiek. Jeśli cena to zamknięcie ^NDX, napisz godzinę zamknięcia i podaj qqq_na_zywo, jeśli istnieje. NIE opisuj strzałki „teraz” ani krótkoterminowego ruchu „teraz” (nie pisz o strzałce, o ruchu w bok/w górę/w dół „teraz”): strzałka zmienia się co kilka minut, a analiza jest zapisywana na dłużej. Opisz tylko tendencję 15m.\n"
         "- Trzecie zdanie musi zawierać godzinę najnowszej ważnej wiadomości oraz co obserwować dalej (poziom albo wydarzenie makro).\n\n"
@@ -1019,6 +1019,8 @@ _TYPOS = {"wzrosł": "wzrósł", "Wzrosł": "Wzrósł", "wzrosła ": "wzrosła "
 
 
 def fix_typos(text: str) -> str:
+    import health_check
+    text = health_check.normalize_text(text)
     for a, b in _TYPOS.items():
         text = re.sub(r"\b" + a.strip() + r"\b", b.strip(), text)
     return text

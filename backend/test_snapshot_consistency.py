@@ -64,7 +64,9 @@ class SnapshotConsistencyTest(unittest.TestCase):
         a.pop("verified_levels", None)
         out = self.finish()
         self.assertEqual(out["analysis"]["source"], "gemini", out["analysis"]["text_pl"])
-        self.assertIn(text, out["analysis"]["text_pl"])
+        expected = text.replace(" (NQ=F (CNBC, notowanie z 07:45), nie XTB)", "")
+        self.assertIn(expected, out["analysis"]["text_pl"])
+        self.assertEqual(out["analysis"]["text_pl"].count("nie XTB"), 1)
         self.assertTrue(out["analysis"]["text_pl"].startswith("(07:46) NQ=F: 27 751,0 (-0,16% dziś)"))
         self.assertEqual(self.finish(out), out)
 

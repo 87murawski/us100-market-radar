@@ -198,11 +198,35 @@ def polish_analysis_text(text):
     if not isinstance(text, str) or not text:
         return text
     text = hc.normalize_text(text)
-    parts = re.split(r"(?<=\.)\s+", text, maxsplit=1)
-    if len(parts) == 2:
-        rest = re.sub(r"\s*\((?:NQ=F|\^NDX|QQQ)[^)]*nie XTB\)", "", parts[1])
-        text = parts[0] + " " + rest
-    return text
+    # Pierwszy opis ceny już zawiera źródło. Dalsze identyczne opisy są zbędne,
+    # także gdy Gemini umieściło w nich dodatkowe nawiasy.
+    first = re.search(r"(?:NQ=F|\^NDX|QQQ).*?nie XTB", text)
+    if not first:
+        return text
+    # Zachowaj część początkową do końca pierwszego oznaczenia ceny.
+    start = first.end()
+    closing = re.match(r"\)", text[start:])
+    if closing:
+        start += 1
+
+    pattern = re.compile(
+        r"\s*\((NQ=F|\^NDX|QQQ)(?:[^()]|\([^()]*\))*?nie XTB(?:[^()]|\([^()]*\))*\)")
+
+    def clean(m):
+        symbol = m.group(1)
+        group = m.group(0)
+        # Pozostaw oznaczenie innego instrumentu; jego usunięcie zmieniłoby znaczenie poziomu.
+        initial = re.match(r"(?:NQ=F|\^NDX|QQQ)", first.group(0))
+        if initial and symbol != initial.group(0):
+            inner = group.strip()[1:-1]
+            return " (" + inner.replace("(", "").replace(")", "") + ")"
+        return ""
+
+    def outside_quotes(s):
+        parts = re.split(r"(„[^”]*”)", s)
+        return "".join(p if p.startswith("„") and p.endswith("”") else pattern.sub(clean, p) for p in parts)
+
+    return text[:start] + outside_quotes(text[start:])
 
 
 def finalize(u, radar: dict, now: datetime, *, facts=None, inputs=None, calendar=None) -> dict:
@@ -226,7 +250,8 @@ def finalize(u, radar: dict, now: datetime, *, facts=None, inputs=None, calendar
                 continue
         if not hc.countdown(n) and u.title_needs_translation(n):
             continue
-        news_events.correct_wording(n)
+        if not hc.countdown(n):
+            news_events.correct(n)
         d = n.get("direction")
         if d not in SENTIMENT:
             d = "NEUTRALNY"
@@ -432,6 +457,7 @@ def finalize(u, radar: dict, now: datetime, *, facts=None, inputs=None, calendar
         problems = check(radar, u)
         if problems and keep:
             replacement = deterministic()
+            replacement["text_pl"] = polish_analysis_text(replacement["text_pl"])
             replacement["snapshot"] = analysis["snapshot"]
             if warning:
                 replacement["text_pl"] += " " + warning
