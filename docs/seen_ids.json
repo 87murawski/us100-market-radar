@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-31T14:05:58+00:00",
+  "updated_at": "2026-12-31T14:11:07+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -2686,19 +2686,7 @@
       "title_pl": "Wnioski o zasiłek dla bezrobotnych (USA): 188k (prognoza 190k, poprzednio 181k), poniżej prognozy",
       "url": "https://www.financialjuice.com/News/9912945/US-Initial-Jobless-Claims-Actual-188k-Forecast-190k-Previous-181k-Revised-182k.aspx?xy=rss",
       "published_at": "2026-12-31T14:30+01:00",
-      "impact": 2,
-      "macro_actual": {
-        "label_pl": "Wnioski o zasiłek dla bezrobotnych (USA)",
-        "actual": "188k",
-        "forecast": "190k",
-        "previous": "181k",
-        "diff": -2.0,
-        "big_surprise": false,
-        "surprise_pl": "poniżej prognozy",
-        "impact": 3,
-        "direction": "NEUTRALNY",
-        "title_pl": "Wnioski o zasiłek dla bezrobotnych (USA): 188k (prognoza 190k, poprzednio 181k) – poniżej prognozy"
-      }
+      "impact": 2
     },
     {
       "id": "15e37a1063ba1cf7",
