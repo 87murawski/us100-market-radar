@@ -388,3 +388,77 @@ def cleanup(items, window_h=24.0):
         for i in removed_group:
             _remember(kept[i])
     return [n for i, n in enumerate(kept) if i not in remove]
+
+def fed_minutes_group(t):
+    if not shared_fed_minutes(t):
+        return ""
+    # Łącz tylko depesze o samymprotokole, nie osobne opisy ruchów rynku.
+    if not re.match(
+        r"\s*(?:financialjuice:\s*|breaking:\s*)?"
+        r"(?:(?:the\s+)?(?:fed(?:eral reserve)?|fomc|minutes|protok\w*)\b)", t, re.I):
+        return ""
+    if BROAD.search(t):
+        return ""
+    if re.search(r"\b(?:ahead of|await\w*|before|preview|eyes on|looking ahead|look ahead|look for clues)\b", t, re.I):
+        return "fed-minutes-preview"
+    return "fed-minutes"
+
+
+def shared_fed_minutes(t):
+    import shared_news_score
+    return shared_news_score.has("fed_minutes", shared_news_score.normalize(t))
+
+
+_cleanup_tariffs = cleanup
+
+def cleanup(items, window_h=24.0):
+    filtered = []
+    for n in items or []:
+        if isinstance(n, dict) and not special(n):
+            t = title(n)
+            # Komentarze w formie pytania nie są nową depeszą.
+            question = "?" in t and not n.get("macro_actual") and int(n.get("impact") or 0) <= 2
+            if question:
+                _remember(n)
+                continue
+        filtered.append(n)
+    result = _cleanup_tariffs(filtered, window_h=window_h)
+    groups = []
+    for i, n in enumerate(result):
+        if not isinstance(n, dict) or special(n) or n.get("macro_actual"):
+            continue
+        k = fed_minutes_group(title(n))
+        if not k:
+            continue
+        tm = _time(n)
+        for g in groups:
+            if g[0] == k and (tm is None or g[1] is None or abs((tm-g[1]).total_seconds()) <= window_h*3600):
+                g[2].append(i)
+                break
+        else:
+            groups.append((k, tm, [i]))
+
+    import news_filter
+    remove = set()
+    for _, _, idx in groups:
+        if len(idx) < 2:
+            continue
+        def priority(i):
+            n = result[i]
+            t = title(n)
+            policy = bool(re.search(r"\b(?:rate hikes?|rate cuts?|hikes?|cuts? rates|hawkish|dovish)\b", t, re.I))
+            directional = n.get("direction") in ("SPADKOWY", "WZROSTOWY")
+            tm = _time(n)
+            return (
+                int(n.get("impact") or 0),
+                int(policy),
+                int(directional),
+                int(not news_filter.is_aggregator(n)),
+                -(tm.timestamp() if tm else 0),
+            )
+        best = max(idx, key=priority)
+        for i in idx:
+            if i != best:
+                remove.add(i)
+                _remember(result[i])
+    return [n for i, n in enumerate(result) if i not in remove]
