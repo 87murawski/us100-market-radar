@@ -107,7 +107,7 @@ def is_noise(n):
     if not isinstance(n, dict) or special(n):
         return False
     import news_cleanup_midday
-    if news_cleanup_midday.is_forum(n):
+    if news_cleanup_midday.is_forum(n) or news_cleanup_midday.is_foreign_year_recap(n):
         return True
     t = title(n)
     if NOISE.search(t):

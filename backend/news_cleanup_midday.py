@@ -75,6 +75,8 @@ def matched(t: str):
 
 
 SUMMARIES = {
+ "global_or_secondary_equity_decline": "Spadek lub osłabienie szerokiego rynku akcji jest niekorzystne dla US100.",
+ "foreign_year_end_recap": "Podsumowanie rocznego wyniku zagranicznej giełdy nie wskazuje kierunku dla US100.",
  "cyber_sector_after_incident": "Incydenty dotyczące bezpieczeństwa są niekorzystne dla US100, nawet jeśli rosną akcje wąskiego sektora cyberbezpieczeństwa.",
  "requested_sanctions_relief": "To oczekiwanie lub apel o zniesienie sankcji, a nie decyzja; wiadomość nie wskazuje jednoznacznego kierunku dla US100.",
  "broad_market_slip_weaken": "Spadek szerokiego rynku akcji lub kontraktów jest niekorzystny dla US100.",
@@ -88,7 +90,7 @@ SUMMARIES = {
  "commodity_tariff_local_gains": "Nowe cła na surowce są niekorzystne dla US100, nawet jeśli rosną ceny surowca lub niektórych spółek.",
 }
 
-STABLE = {"cyber_sector_after_incident", "requested_sanctions_relief", "product_opinion_neutral"}
+STABLE = {"global_or_secondary_equity_decline", "foreign_year_end_recap", "cyber_sector_after_incident", "requested_sanctions_relief", "product_opinion_neutral"}
 
 
 def apply_direction(n: dict, *, quality: bool = False) -> bool:
@@ -161,10 +163,152 @@ def polish(original: str, text: str) -> str:
     s = re.sub(r"\bETF-u Nvidii i Chipa\b", "ETF-u Nvidii i sektora chipów", s)
     if re.search(r"willing and serious", o, re.I):
         s = re.sub(r"jeśli USA będą poważne", "jeśli USA są gotowe i poważnie podchodzą do rozmów", s)
+    s = fix_stock_translation(o, s)
     # Końcówki „FCX, N” i podobne to ucięte listy instrumentów dodane przez agregator.
     if re.search(r"\s[—–-]\s+[A-Z]{1,5}(?:,\s*[A-Z]{0,5})+\s*$", o):
         s = re.sub(r"\s+[—–-]\s+[A-Z]{1,5}(?:,\s*[A-Z]{0,5})+\s*$", "", s)
     return s
+
+
+# Rozróżnienie akcji spółek od fizycznych zapasów surowców.
+_EQUITY_MOVE = (
+    r"(?:surg(?:e|es|ed|ing)|soar(?:s|ed|ing)?|rall(?:y|ies|ied|ying)|jump(?:s|ed|ing)?|"
+    r"fall(?:s|ing)?|fell|drop(?:s|ped|ping)?|slump(?:s|ed|ing)?|plung(?:e|es|ed|ing)|"
+    r"tumbl(?:e|es|ed|ing)|rebound(?:s|ed|ing)?|struggl(?:e|es|ed|ing)|slid(?:e|es|ing)|"
+    r"clos(?:e|es|ed|ing)|end(?:s|ed|ing)?|r(?:ise|ises|ose|ising)|gain(?:s|ed|ing)?|"
+    r"lower|higher|lowered|sell[- ]?off|climb(?:s|ed|ing)?)"
+)
+_SECTORS = [
+    (r"copper", r"miedzi", "spółek miedziowych"),
+    (r"(?:chip|semiconductor)", r"(?:chipów|półprzewodników)", "producentów chipów"),
+    (r"rare[ -]earth", r"metali ziem rzadkich", "spółek z sektora metali ziem rzadkich"),
+    (r"(?:tech|technology)", r"technologiczn\w*", "spółek technologicznych"),
+]
+_PL_SECTOR_ADJ = {
+    "indyjskie": "indyjskich", "indyjskich": "indyjskich",
+    "chińskie": "chińskich", "chińskich": "chińskich",
+    "amerykańskie": "amerykańskich", "amerykańskich": "amerykańskich",
+    "kanadyjskie": "kanadyjskich", "kanadyjskich": "kanadyjskich",
+    "europejskie": "europejskich", "europejskich": "europejskich",
+    "azjatyckie": "azjatyckich", "azjatyckich": "azjatyckich",
+    "japońskie": "japońskich", "japońskich": "japońskich",
+    "australijskie": "australijskich", "australijskich": "australijskich",
+    "globalne": "globalnych", "globalnych": "globalnych",
+}
+_SHARE_CASES = {
+    "zapasy": "akcje", "zapasów": "akcji", "zapasom": "akcjom",
+    "zapasami": "akcjami", "zapasach": "akcjach", "zapas": "akcje",
+}
+_INVENTORY = re.compile(
+    r"\b(?:inventor\w*|warehous\w*|lme|shfe|comex|eia|barrels?|tonnes?|tons?|"
+    r"stockpil\w*|reserves?|storage|supplies|supply|missiles?|ammunition|weapons?)\b", re.I)
+
+
+def _case(src, dst):
+    return dst[:1].upper() + dst[1:] if src[:1].isupper() else dst
+
+
+def fix_stock_translation(o, s):
+    if not o or not s:
+        return s
+    o = str(o).replace("’", "'")
+    for en, pl, company in (
+        ("iran", "Iranu", "Iranu"),
+        ("cuba", "Kuby", "Kuby"),
+        ("china", "Chin", "Chin"),
+        ("russia", "Rosji", "Rosji"),
+    ):
+        if re.search(r"\b" + en + r"\s+(?:worries|fears|concerns)\b", o, re.I) and not re.search(
+                r"\b" + en + r"(?:'s)?\s+(?:says|said|has|express\w*)\b", o, re.I):
+            prep = "w sprawie " + pl
+            forms = {
+                "obawy": "obawy " + prep, "obaw": "obaw " + prep,
+                "obawom": "obaw " + prep, "obawami": "obawami " + prep,
+                "obawa": "obawa " + prep,
+            }
+            def repl(m):
+                word = m.group(1).lower()
+                out = forms[word]
+                return _case(m.group(1), out)
+            s = re.sub(r"\b(obawy|obaw|obawami|obawa)[\s\u00a0]+" + pl + r"\b", repl, s, flags=re.I)
+
+    if re.search(r"\bBOK\b", o) and re.search(r"\b(?:rates?|inflation|hike|cut|policy|monetary|won)\b", o, re.I):
+        s = re.sub(r"^BOK\b", "Bank Korei (BOK)", s) if "Bank Korei" not in s and "Banku Korei" not in s else s
+
+    if not re.search(r"(?:s)?zapas", s, re.I) and not re.search(r"\bzapas", s, re.I):
+        return s
+    if _INVENTORY.search(o):
+        return s
+
+    for en, pl, company in _SECTORS:
+        if not re.search(r"\b" + en + r"\s+stocks\b", o, re.I):
+            continue
+        equity = re.search(
+            r"\b" + en + r"\s+stocks\s+(?:(?:continue|continued|also|mostly|sharply)\s+)?"
+            r"(?:surg\w*|soar\w*|rall\w*|jump\w*|fell|fall\w*|plung\w*|tumbl\w*|"
+            r"rebound\w*|struggl\w*|slump\w*|rally|sell\s+off|slid\w*|ris(?:e|es|ing)|rose|"
+            r"gain\w*|drop\w*|lower|higher|climb\w*)\b|"
+            r"\b(?:surge|rally|sell[- ]?off|gains?|losses|drop|fall)\s+in\s+(?:\w+\s+)?" + en + r"\s+stocks\b|"
+            r"\b" + en + r"\s+stocks\b", o, re.I)
+        if not equity:
+            continue
+        # Unikaj fizycznych zapasów miedzi, jeśli nagłówek dotyczy samego metalu.
+        if en == "copper" and re.search(r"\bcopper\s+prices?\b", o, re.I) and not re.search(
+                r"\b(?:shares|stock futures|pre[- ]?market|investors|wall street)\b", o, re.I):
+            continue
+        if en == "copper" and re.search(r"\blifts?\s+(?:metal|copper)\s+prices\b", o, re.I):
+            continue
+
+        adj = "|".join(sorted(_PL_SECTOR_ADJ, key=len, reverse=True))
+        pattern = re.compile(
+            r"\b(?:(?P<adj>" + adj + r")[\s\u00a0]+)?(?P<stock>zapasy|zapasów|zapasom|zapasami|zapasach)"
+            r"[\s\u00a0]+(?:" + pl + r")\b", re.I)
+        def replace_sector(m):
+            word = _SHARE_CASES[m.group("stock").lower()]
+            a = m.group("adj")
+            if a:
+                # "spółek miedziowych" -> "indyjskich spółek miedziowych"
+                return _case(m.group(0), word + " " + _PL_SECTOR_ADJ[a.lower()] + " " + company)
+            return _case(m.group(0), word + " " + company)
+        s = pattern.sub(replace_sector, s)
+
+    if re.search(r"(?:^|[,;:]\s*|\b(?:as|and|while|but|after|amid)\s+)(?:(?:us|u\.s\.|american|global|world|european|asian)\s+)?stocks\s+"
+                 + _EQUITY_MOVE + r"\b", o, re.I):
+        def bare(m):
+            return _case(m.group(0), "akcje")
+        commodity = re.search(r"\b(?:oil|crude|gas|gasoline|fuel|distillate|copper|wheat|corn|food)\s+stocks\b", o, re.I)
+        if not commodity:
+          s = re.sub(
+            r"(?<![\w])zapasy(?=[\s\u00a0]+(?:borykają|zmagają|spadają|rosną|tracą|zyskują|obniżają|odbijają|"
+            r"słabną|kończą|zamykają|spadły|wzrosły|straciły|zyskały|mają\s+trudności)\b)",
+            bare, s, flags=re.I)
+        s = re.sub(r"\bakcje\s+borykają\s+się\s+z\s+trudnościami\b", "akcje mają trudności", s, flags=re.I)
+    return s
+
+
+FOREIGN_YEAR_RECAP = re.compile(
+    r"^\s*(?:(?:financialjuice|breaking|update)\s*:\s*)*"
+    r"(?:canada|canadian|india|indian|japan|japanese|korea|korean|australia|australian|"
+    r"brazil|brazilian|mexico|mexican|britain|british|ftse(?:\s+100)?|nikkei(?:\s+225)?|"
+    r"kospi|tsx|sensex|nifty|hang\s+seng|dax|stoxx(?:\s+600)?)"
+    r"\s+(?:(?:stock|equity|share)\s+)?(?:futures|stocks|shares|equities|markets?)\s+"
+    r"(?:(?:end|ended|close|closed|are|is|remain|remains|open|opens)\s+)?"
+    r"(?:flat|unchanged|steady|little changed)\b.*\bannual\s+(?:gain|gains|loss|losses|rise|return)\b"
+    r"|^\s*kontrakty\s+futures\s+na\s+kanadyjskie\s+akcje\s+bez\s+zmian\b.*\bzamykają\s+rok\b",
+    re.I)
+
+
+def is_foreign_year_recap(n):
+    if not isinstance(n, dict):
+        return False
+    t = str(n.get("title_original") or n.get("title") or n.get("title_pl") or "").replace("’", "'")
+    if not FOREIGN_YEAR_RECAP.search(t):
+        return False
+    # Zachowaj wiadomość, która opisuje również ważne zdarzenie dla rynku USA.
+    return not re.search(
+        r"\b(?:wall\s+street|nasdaq|s&p(?:\s*500)?|fed|federal\s+reserve|us|u\.s\.|usa|"
+        r"american|trump|tariffs?|war|crash\w*|plung\w*|nvidia|amerykańsk\w*|cła|ceł)\b", t, re.I)
+
 
 
 def sanction_group(t: str) -> str:
@@ -219,7 +363,7 @@ def stored_phone_suppressions(stored, current, now):
         age = (now - tm).total_seconds()
         if age > 24 * 3600:
             continue
-        hide = is_forum(n)
+        hide = is_forum(n) or is_foreign_year_recap(n)
         group = sanction_group(t)
         if group and not hide:
             for shown in visible:

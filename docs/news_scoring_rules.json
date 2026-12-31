@@ -200,7 +200,7 @@
       "PMI USA"
     ]
   ],
-  "rules_version": 7,
+  "rules_version": 8,
   "direction_overrides": [
     {
       "name": "advice_evergreen",
@@ -214,6 +214,30 @@
       "direction": "NEUTRALNY",
       "require": [
         "stands firmly behind|rare earth stocks jump after escalation|gold.?s worst drop|why are .{0,80} explained"
+      ]
+    },
+    {
+      "name": "foreign_year_end_recap",
+      "direction": "NEUTRALNY",
+      "start": "^\\s*(?:(?:financialjuice|breaking|update|snapshot)\\s*:\\s*)*(?:canada|canadian|india|indian|japan|japanese|korea|korean|australia|australian|brazil|brazilian|mexico|mexican|britain|british|ftse(?: 100)?|nikkei(?: 225)?|kospi|tsx|sensex|nifty|hang seng|dax|stoxx(?: 600)?)\\b",
+      "require": [
+        "\\b(?:annual (?:gain|gains|loss|losses|rise|return|performance))\\b"
+      ],
+      "exclude": [
+        "\\b(?:wall street|nasdaq|s&p(?: 500)?|fed|federal reserve|us|u\\.s\\.|usa|american|trump|tariffs?|war|crash\\w*|plung\\w*|nvidia)\\b"
+      ]
+    },
+    {
+      "name": "global_or_secondary_equity_decline",
+      "direction": "SPADKOWY",
+      "require": [
+        "^\\s*(?:(?:financialjuice|breaking|update|snapshot)\\s*:\\s*)*(?:world|global|worldwide)\\s+(?:stocks|stock markets|equities|markets|shares)\\s+(?:fall|falls|fell|falling|drop|drops|dropped|slide|slides|slid|slip|slips|slipped|decline|declines|declined|sink|sank|tumble|tumbled|plunge|plunged|slump|slumped|lower|lose|lost|sell off)\\b|(?:[,;:]\\s*|\\b(?:as|while|and|but)\\s+)(?:(?:us|u\\.s\\.|american|global|world|tech)\\s+)?(?:stocks|equities|wall street|nasdaq|stock futures)\\s+(?:struggle|struggles|struggled|struggling|falter|falters|faltered|weaken|weakens|weakened|fall|fell|slide|slid|slip|slipped|decline|declined|drop|dropped|sink|sank|tumble|tumbled|slump|slumped)\\b|^\\s*(?:(?:financialjuice|breaking|update|snapshot)\\s*:\\s*)*(?:światowe|globalne)\\s+(?:giełdy|akcje|rynki)\\s+(?:spadają|spadły|tracą|straciły|słabną)\\b|(?:,\\s*|\\ba\\s+|\\bi\\s+)(?:akcje|zapasy)\\s+(?:borykają się z trudnościami|mają trudności|spadają|tracą)\\b"
+      ],
+      "exclude": [
+        "^\\s*(?:(?:financialjuice|breaking|update|snapshot)\\s*:\\s*)*(?:(?:us|u\\.s\\.|american|global|world)\\s+)?(?:wall street|nasdaq(?:[ -]100)?|s&p(?: 500)?|dow(?: jones)?|stocks|stock futures|equities|futures|akcje|giełdy)\\s+(?:rise|rises|rose|rally|rallies|rallied|gain|gains|gained|climb|climbs|surge|surges|rebound|rebounds|higher|rosną|zyskują)\\b",
+        "\\b(?:could|might|may|will|would|if|unless|not|never|no longer|unlikely)\\b|\\?",
+        "\\b(?:mixed|rebound\\w*\\s+later|later rebound\\w*|then rebound\\w*|after .* rebound|recover\\w*)\\b",
+        "\\b(?:stocks|equities|wall street|nasdaq)\\b.{0,20}\\b(?:rise|rises|rose|rally|rallies|gain|gains)\\b"
       ]
     },
     {
