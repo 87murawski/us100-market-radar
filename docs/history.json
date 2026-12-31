@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-31T05:41:02+01:00",
-  "updated_label": "Historia zaktualizowana: 31.12.2026 05:41 (czas PL)",
+  "updated_at": "2026-12-31T06:05:52+01:00",
+  "updated_label": "Historia zaktualizowana: 31.12.2026 06:05 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2026-12-31T03:51:09+00:00",
   "last_headline_attempt_at": "2026-12-31T03:51:09+00:00",
@@ -69,9 +69,9 @@
     },
     {
       "id": "a683c9ab2bb056e2",
-      "title_pl": "USA nałożą 15% cła na import rafinowanej miedzi; ceny rosną",
+      "title_pl": "USA nałożą 15% cło na import rafinowanej miedzi, ceny rosną",
       "title_original": "U.S. to impose 15% tariff on refined copper imports; prices spike",
-      "summary_pl": "Nowe cła handlowe podbijają koszty surowców przemysłowych.",
+      "summary_pl": "Nowe amerykańskie cła podbijają koszty surowców i potęgują obawy inflacyjne.",
       "category": "RYNEK",
       "impact": 2,
       "direction": "SPADKOWY",
@@ -269,9 +269,9 @@
     },
     {
       "id": "1fd9ece26a499feb",
-      "title_pl": "Koalicja pod wodzą Saudyjczyków przechwyciła pocisk balistyczny nad Rijadem",
+      "title_pl": "Koalicja pod wodzą Arabii Saudyjskiej przechwyciła pocisk balistyczny Houthi wymierzony w Rijad",
       "title_original": "Saudi-led coalition: intercepted ballistic missile launched by Yemen's Houthis toward Riyadh",
-      "summary_pl": "Eskalacja konfliktów na Bliskim Wschodzie podnosi awersję do ryzyka na rynkach.",
+      "summary_pl": "Napięcia na Bliskim Wschodzie zwiększają awersję do ryzyka na globalnych rynkach.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -4380,7 +4380,7 @@
       "date_pl": "czwartek, 31.12.2026",
       "headline_pl": "Amerykańskie linie lotnicze proszą Trumpa o brak cł na brazylijskie samoloty",
       "headline_source": "fallback",
-      "items_sig": "da849871afde",
+      "items_sig": "ca7890a51e70",
       "items": [
         {
           "id": "17c1f46eed9984d0",
@@ -4444,9 +4444,9 @@
         },
         {
           "id": "a683c9ab2bb056e2",
-          "title_pl": "USA nałożą 15% cła na import rafinowanej miedzi; ceny rosną",
+          "title_pl": "USA nałożą 15% cło na import rafinowanej miedzi, ceny rosną",
           "title_original": "U.S. to impose 15% tariff on refined copper imports; prices spike",
-          "summary_pl": "Nowe cła handlowe podbijają koszty surowców przemysłowych.",
+          "summary_pl": "Nowe amerykańskie cła podbijają koszty surowców i potęgują obawy inflacyjne.",
           "category": "RYNEK",
           "impact": 2,
           "direction": "SPADKOWY",
@@ -4644,9 +4644,9 @@
         },
         {
           "id": "1fd9ece26a499feb",
-          "title_pl": "Koalicja pod wodzą Saudyjczyków przechwyciła pocisk balistyczny nad Rijadem",
+          "title_pl": "Koalicja pod wodzą Arabii Saudyjskiej przechwyciła pocisk balistyczny Houthi wymierzony w Rijad",
           "title_original": "Saudi-led coalition: intercepted ballistic missile launched by Yemen's Houthis toward Riyadh",
-          "summary_pl": "Eskalacja konfliktów na Bliskim Wschodzie podnosi awersję do ryzyka na rynkach.",
+          "summary_pl": "Napięcia na Bliskim Wschodzie zwiększają awersję do ryzyka na globalnych rynkach.",
           "category": "RYNEK",
           "impact": 3,
           "direction": "NEUTRALNY",

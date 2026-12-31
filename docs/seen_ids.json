@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-31T05:01:40+00:00",
+  "updated_at": "2026-12-31T05:05:52+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -2177,7 +2177,7 @@
     {
       "id": "1fd9ece26a499feb",
       "title_original": "Saudi-led coalition: intercepted ballistic missile launched by Yemen's Houthis toward Riyadh",
-      "title_pl": "Koalicja pod wodzą Saudyjczyków przechwyciła pocisk balistyczny nad Rijadem",
+      "title_pl": "Koalicja pod wodzą Arabii Saudyjskiej przechwyciła pocisk balistyczny Houthi wymierzony w Rijad",
       "url": "https://www.financialjuice.com/News/9912307/Saudi-led-coalition-intercepted-ballistic-missile-launched-by-Yemens-Houthis-toward-Riyadh.aspx?xy=rss",
       "published_at": "2026-12-31T01:29+01:00",
       "impact": 3
@@ -2273,7 +2273,7 @@
     {
       "id": "a683c9ab2bb056e2",
       "title_original": "U.S. to impose 15% tariff on refined copper imports; prices spike",
-      "title_pl": "USA nałożą 15% cła na import rafinowanej miedzi; ceny rosną",
+      "title_pl": "USA nałożą 15% cło na import rafinowanej miedzi, ceny rosną",
       "url": "https://www.investing.com/news/economy-news/us-to-impose-15-tariff-on-refined-copper-imports-prices-spike-5108453",
       "published_at": "2026-12-31T04:59+01:00",
       "impact": 2
