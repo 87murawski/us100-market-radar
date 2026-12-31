@@ -4358,6 +4358,13 @@ def _main() -> int:
         if news_events.is_noise(_candidate):
             _tm = news_events._time(_candidate)
             _suppressed[news_events.title(_candidate)] = _tm.isoformat() if _tm else ""
+    import news_cleanup_midday as _nc_stored
+    _stored_items = (
+        list(seen_doc.get("seen_news") or [])
+        + list(initial_history.get("items") or [])
+        + list(prev.get("news") or [])
+    )
+    _suppressed.update(_nc_stored.stored_phone_suppressions(_stored_items, radar["news"], _final_now))
     _suppressed = dict(list(_suppressed.items())[-200:])
     radar["meta"]["suppressed_phone_news_state"] = _suppressed
     radar["suppressed_phone_news"] = list(_suppressed)
@@ -4391,7 +4398,8 @@ def _main() -> int:
     if not dry:
         import news_cleanup_midday as _nc_cache
         tr = {k: _nc_cache.polish(k, v) if isinstance(v, str) else v
-              for k, v in list(_TRANSLATE_CACHE.items())[-600:]}
+              for k, v in list(_TRANSLATE_CACHE.items())[-600:]
+              if not _nc_cache.is_forum({"title_original": k})}
         ev_keep = []
         for e in notified_events:
             try:
@@ -4938,10 +4946,28 @@ def update_history(radar: dict, prev_radar: dict, now: datetime) -> dict:
                     _rec[_k] = _cur[_k]
             if not _cur.get("market_contradiction"):
                 _rec.pop("market_contradiction", None)
+    for _group in (today_items, older_items):
+        for _i, _rec in enumerate(_group):
+            _key = _nc_hist.sanction_group(news_events.title(_rec))
+            if not _key or _rec.get("id") in _current_final:
+                continue
+            for _cur in _current_final.values():
+                _a, _b = news_events._time(_rec), news_events._time(_cur)
+                if (_key == _nc_hist.sanction_group(news_events.title(_cur))
+                        and _a is not None and _b is not None
+                        and _a.astimezone(WARSAW).date() == _b.astimezone(WARSAW).date()
+                        and abs((_a - _b).total_seconds()) <= 24 * 3600):
+                    _replacement = _history_record(_cur)
+                    if _replacement:
+                        news_events._remember(_rec)
+                        _group[_i] = _replacement
+                        items.append(_replacement)
+                    break
     today_items = news_events.cleanup(today_items)
     older_items = news_events.cleanup(older_items)
     cleaned_ids = {id(rec) for rec in today_items + older_items}
     items = [rec for rec in items if id(rec) in cleaned_ids and not title_needs_translation(rec)]
+    items.sort(key=lambda n: n.get("published_at", ""), reverse=True)
 
     by_day: dict = {}
     for rec in items:

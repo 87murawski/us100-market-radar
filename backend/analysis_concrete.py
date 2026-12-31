@@ -942,7 +942,7 @@ def fallback_concrete(f: dict) -> str:
         s3 += "; w ciągu 60 min makro: " + ev_txt
     elif f.get("next_event"):
         e = f["next_event"]
-        s3 += "; dalej uwaga na " + str(e["title_pl"]) + " o " + e["time_pl"]
+        s3 += "; kolejne wydarzenie: " + str(e["title_pl"]) + " o " + e["time_pl"]
     else:
         lv = []
         if f.get("support"):

@@ -131,5 +131,22 @@ class MiddayCleanupTest(unittest.TestCase):
         self.assertEqual((ROOT / "docs/news_scoring_rules.json").read_text(),
                          (ROOT / "android/app/src/main/resources/news_scoring_rules.json").read_text())
 
+    def test_stored_forum_and_duplicates_hidden_from_phone(self):
+        from datetime import datetime
+        import news_cleanup_midday as cleanup
+        forum = item(1, FORUM, "10:18")
+        older = item(2, "Turkey says US must lift sanctions, restrictions after removal of S-400 systems", "10:24")
+        newer = item(3, "Turkey expects US to start lifting sanctions, restrictions as Russian-made S-400s removed", "11:48")
+        iran = item(4, "Iran says US must lift sanctions", "11:00")
+        now = datetime.fromisoformat("2026-12-31T12:40:00+01:00")
+        out = cleanup.stored_phone_suppressions([forum, older, newer, iran], [newer], now)
+        self.assertEqual(set(out), {FORUM, older["title_original"]})
+        later = datetime.fromisoformat("2027-01-02T12:40:00+01:00")
+        self.assertEqual(cleanup.stored_phone_suppressions([forum, older], [newer], later), {})
+        self.assertEqual(ss.direction("Cybersecurity Stocks Run Following Google Cyber Attack"), "SPADKOWY")
+        self.assertEqual(ss.direction("Can Cybersecurity Stocks Repeat Their Scare Rally in 2027?"), "NEUTRALNY")
+        self.assertEqual(ss.direction("Hindustan Copper share price jumps nearly 10% after Trump imposes tariffs on copper imports; MCX copper futures surge 9%"), "SPADKOWY")
+        self.assertEqual(ss.direction("Google says attacker stole code of Gemini AI models in cyber breach"), "SPADKOWY")
+
 if __name__ == "__main__":
     unittest.main()

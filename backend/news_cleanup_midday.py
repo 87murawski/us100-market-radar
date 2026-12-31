@@ -201,3 +201,32 @@ def sanction_group(t: str) -> str:
     if len(found) != 1:
         return ""
     return "sanctions-relief|" + found[0] + "|" + stage
+
+
+def stored_phone_suppressions(stored, current, now):
+    """Ukryj na telefonie także wcześniej zapisane wpisy, których nie ma już w kanałach RSS."""
+    import news_events as ne
+    out = {}
+    visible = [n for n in current or [] if isinstance(n, dict)]
+    titles = {ne.title(n) for n in visible}
+    for n in stored or []:
+        if not isinstance(n, dict) or ne.special(n):
+            continue
+        t = ne.title(n)
+        tm = ne._time(n)
+        if not t or t in titles or tm is None:
+            continue
+        age = (now - tm).total_seconds()
+        if age > 24 * 3600:
+            continue
+        hide = is_forum(n)
+        group = sanction_group(t)
+        if group and not hide:
+            for shown in visible:
+                st = ne._time(shown)
+                if group == sanction_group(ne.title(shown)) and st is not None and abs((tm-st).total_seconds()) <= 24*3600:
+                    hide = True
+                    break
+        if hide:
+            out[t] = tm.isoformat()
+    return out

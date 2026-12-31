@@ -44,6 +44,10 @@ class MiddayCleanupTest {
             "FTSE 100 beats Wall Street as London’s blue chips head for sixth successive annual gain" to "NEUTRALNY",
             "Copper Futures, Mining Stocks Surge On New Trump Tariff" to "SPADKOWY",
             "Wall Street Rallies to Close Shortened Week as AI Stocks Rebound Despite Nvidia Drag" to "WZROSTOWY",
+            "Cybersecurity Stocks Run Following Google Cyber Attack" to "SPADKOWY",
+            "Can Cybersecurity Stocks Repeat Their Scare Rally in 2027?" to "NEUTRALNY",
+            "Hindustan Copper share price jumps nearly 10% after Trump imposes tariffs on copper imports; MCX copper futures surge 9%" to "SPADKOWY",
+            "Google says attacker stole code of Gemini AI models in cyber breach" to "SPADKOWY",
         )
         cases.forEachIndexed { i, (title, expected) ->
             val n = NewsEvents.cleanup(listOf(phone(i, title))).single()
