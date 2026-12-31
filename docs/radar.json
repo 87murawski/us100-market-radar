@@ -1,23 +1,23 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-31T18:19:10+01:00",
-  "updated_time_pl": "18:19",
-  "updated_label": "Aktualizacja: 18:19 (czas PL)",
+  "updated_at": "2026-12-31T18:21:22+01:00",
+  "updated_time_pl": "18:21",
+  "updated_label": "Aktualizacja: 18:21 (czas PL)",
   "market": {
     "symbol": "^NDX",
     "label": "US100 (^NDX · na żywo · nie XTB)",
-    "price": 27100.51,
-    "price_pl": "27 100,5",
+    "price": 27106.9,
+    "price_pl": "27 106,9",
     "prev_close": 27555.18,
-    "change_pct": -1.65,
-    "change_pl": "-1,65% · vs zamknięcie ^NDX",
+    "change_pct": -1.627,
+    "change_pl": "-1,63% · vs zamknięcie ^NDX",
     "market_open": true,
     "data_stale": false,
     "status": "NA ŻYWO",
-    "last_trade_pl": "31.12.2026 18:19",
-    "last_trade_ts": 1798737549,
+    "last_trade_pl": "31.12.2026 18:21",
+    "last_trade_ts": 1798737682,
     "day_high": 27536.717,
-    "day_low": 27095.658,
+    "day_low": 27090.834,
     "data_ok": true,
     "note": "Cena indeksu Nasdaq 100 (^NDX) z Yahoo Finance na żywo – może różnić się od ceny US100 na XTB.",
     "live_qqq": null,
@@ -71,30 +71,30 @@
   },
   "trend": {
     "status": "SPADKOWY",
-    "basis": "Trend na żywo: ^NDX 18:19",
+    "basis": "Trend na żywo: ^NDX 18:21",
     "detail": "EMA20 < EMA50 · RSI 27",
-    "ema5": 27121.59,
-    "ema20": 27278.62,
-    "ema50": 27470.32,
-    "rsi14": 26.7,
-    "atr14": 60.24,
-    "ema_gap_atr": -3.182,
-    "ema20_slope_1h": -82.9,
-    "close_15m": 27100.51,
+    "ema5": 27125.07,
+    "ema20": 27279.75,
+    "ema50": 27470.81,
+    "rsi14": 27.3,
+    "atr14": 60.7,
+    "ema_gap_atr": -3.148,
+    "ema20_slope_1h": -81.77,
+    "close_15m": 27106.9,
     "strength": 0,
     "confirmed": true,
     "edge_strong": true,
     "interval": "15m",
     "source": "^NDX",
-    "source_time_pl": "18:19",
-    "source_change_pct": -1.65,
+    "source_time_pl": "18:21",
+    "source_change_pct": -1.627,
     "move_now": {
       "status": "KONSOLIDACJA",
       "label": "teraz",
       "basis": "1m · ostatnie 25 min · QQQ",
-      "bar_ts": 1798737548,
+      "bar_ts": 1798737683,
       "range_high": 660.27,
-      "range_low": 658.67,
+      "range_low": 658.47,
       "source": "QQQ"
     }
   },
@@ -221,6 +221,7 @@
       "impact": 1,
       "direction": "NEUTRALNY",
       "ai": "fallback",
+      "translated_by": "mt",
       "pierwsza_publikacja": "2026-12-31T14:05+00:00",
       "wplyw_spozniona": true,
       "sentiment_pl": "NEUTRALNA",
@@ -228,7 +229,6 @@
       "wplyw": 1,
       "wplyw_pl": "minimalny",
       "wplyw_powod": "pozostałe (spóźniona, agregator)",
-      "translated_by": "mt",
       "server_verified": true
     },
     {
@@ -488,14 +488,14 @@
     }
   ],
   "analysis": {
-    "text_pl": "(18:19) ^NDX na żywo: 27 100,5 (-1,65% dziś), nie XTB; ostatnio -24 pkt w 30 min, -65 pkt w 60 min; zakres dnia 27 095,7 (18:16) do 27 536,7 (15:30) według ^NDX. Najbliższe poziomy w skali ^NDX: opór 27 158,4 (lokalny szczyt 15m z 18:00). Tendencja 15m jest spadkowa, przewagę mają sprzedający (RSI 27). Ostatnia ważna wiadomość (17:00): „Wall Street notuje najsłabszy rok od 2022 z powodu obaw o AI i stopy”; dalej liczy się wybicie 27 158,4.",
+    "text_pl": "(18:21) ^NDX na żywo: 27 106,9 (-1,63% dziś), nie XTB; ostatnio -2 pkt w 30 min, -61 pkt w 60 min; zakres dnia 27 090,8 (18:19) do 27 536,7 (15:30) według ^NDX. Najbliższe poziomy w skali ^NDX: wsparcie 27 090,8 (dołek dnia z 18:19), opór 27 158,4 (lokalny szczyt 15m z 18:00). Tendencja 15m jest spadkowa, przewagę mają sprzedający (RSI 27). Ostatnia ważna wiadomość (17:00): „Wall Street notuje najsłabszy rok od 2022 z powodu obaw o AI i stopy”; dalej liczy się utrzymanie 27 090,8 lub wybicie 27 158,4.",
     "source": "fallback",
-    "generated_at_pl": "18:19",
-    "generated_at": "2026-12-31T17:19:14+00:00",
+    "generated_at_pl": "18:21",
+    "generated_at": "2026-12-31T17:21:27+00:00",
     "concrete": true,
     "analysis_version": 8,
     "facts_sig": {
-      "price": 27100.51,
+      "price": 27106.9,
       "trend": "SPADKOWY",
       "move_now": "KONSOLIDACJA",
       "price_symbol": "^NDX",
@@ -508,18 +508,19 @@
     },
     "refresh_reason": "dane publikowanej aktualizacji",
     "verified_levels": [
-      27100.51,
+      27106.9,
       27555.18,
       27536.72,
-      27095.66,
-      27278.6,
-      27470.3,
+      27090.83,
+      27279.8,
+      27470.8,
       27158.4,
-      27278.6
+      27279.8,
+      27090.8
     ],
     "snapshot": {
-      "updated_at": "2026-12-31T18:19:10+01:00",
-      "quote_pl": "^NDX na żywo: 27 100,5 (-1,65% dziś), nie XTB",
+      "updated_at": "2026-12-31T18:21:22+01:00",
+      "quote_pl": "^NDX na żywo: 27 106,9 (-1,63% dziś), nie XTB",
       "trend_strong": true
     }
   },
@@ -544,7 +545,7 @@
       "Google News Nasdaq: 100",
       "Google News Fed: 100",
       "Google News Big Tech: 100",
-      "Google News Geopolitics: 89",
+      "Google News Geopolitics: BLAD HTTPError",
       "Federal Reserve: 20"
     ],
     "push_sent": [],
@@ -921,16 +922,22 @@
     }
   },
   "health": {
-    "status": "ok",
-    "checked_at": "2026-12-31T18:19:14+01:00",
-    "message_pl": "Automatyczna kontrola danych: wszystko w porządku.",
-    "issues": [],
+    "status": "warning",
+    "checked_at": "2026-12-31T18:21:27+01:00",
+    "message_pl": "Radar działa z ograniczeniami: Niedostępne źródła wiadomości: 1 z 18.",
+    "issues": [
+      {
+        "code": "feeds_partial",
+        "severity": "warning",
+        "message": "Niedostępne źródła wiadomości: 1 z 18."
+      }
+    ],
     "auto_fixes": [],
     "price_checks": [
       {
         "source": "QQQ",
         "type": "zmiana dzienna",
-        "difference_pp": 0.03,
+        "difference_pp": 0.044,
         "ok": true
       }
     ],
@@ -965,7 +972,7 @@
       "cnbc_mismatch": false
     },
     "alerts": {},
-    "prepublish_at": "2026-12-31T18:19:14+01:00"
+    "prepublish_at": "2026-12-31T18:21:27+01:00"
   },
   "suppressed_phone_news": [
     "White House: tariff terms, applicable percentage thresholds to Haiti under section 213a of CBERA effective through Dec. 31, 2028",
