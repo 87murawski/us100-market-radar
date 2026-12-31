@@ -1,25 +1,25 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-31T08:31:26+01:00",
-  "updated_time_pl": "08:31",
-  "updated_label": "Aktualizacja: 08:31 (czas PL)",
+  "updated_at": "2026-12-31T08:35:49+01:00",
+  "updated_time_pl": "08:35",
+  "updated_label": "Aktualizacja: 08:35 (czas PL)",
   "market": {
     "symbol": "NQ=F",
-    "label": "US100 (NQ=F · CNBC · notowanie z 08:30, sprzed 1 min · nie XTB)",
-    "price": 27710.25,
-    "price_pl": "27 710,2",
+    "label": "US100 (NQ=F · CNBC · notowanie z 08:34, sprzed 1 min · nie XTB)",
+    "price": 27708.75,
+    "price_pl": "27 708,8",
     "prev_close": 27795.5,
-    "change_pct": -0.307,
+    "change_pct": -0.312,
     "change_pl": "-0,31% · vs NQ=F na zamknięciu sesji USA",
     "market_open": true,
     "data_stale": false,
     "status": "OTWARTY",
-    "last_trade_pl": "31.12.2026 08:30",
-    "last_trade_ts": 1798702200,
+    "last_trade_pl": "31.12.2026 08:34",
+    "last_trade_ts": 1798702440,
     "day_high": 27884.0,
     "day_low": 27697.0,
     "data_ok": true,
-    "note": "Cena kontraktu futures NQ=F z CNBC: notowanie z 08:30, sprzed 1 min; może różnić się od XTB. Tendencja i strzałka 'teraz' są liczone z NQ=F. Zmiana vs NQ=F na zamknięciu sesji USA: 27 795,50.",
+    "note": "Cena kontraktu futures NQ=F z CNBC: notowanie z 08:34, sprzed 1 min; może różnić się od XTB. Tendencja i strzałka 'teraz' są liczone z NQ=F. Zmiana vs NQ=F na zamknięciu sesji USA: 27 795,50.",
     "live_qqq": null,
     "change_reference": "vs NQ=F na zamknięciu sesji USA",
     "delay_minutes": 1,
@@ -28,11 +28,11 @@
     "day_range_provider": "CNBC",
     "change_basis": {
       "symbol": "NQ=F",
-      "price": 27710.25,
+      "price": 27708.75,
       "reference": 27795.5
     },
     "futures_feed": {
-      "problem": "cena NQ=F z Yahoo ma 26 min",
+      "problem": "cena NQ=F z Yahoo ma 30 min",
       "attempts": [
         "Yahoo 5m/2d: błąd ValueError",
         "Yahoo 15m/1d query2: błąd ValueError",
@@ -44,16 +44,16 @@
   },
   "trend": {
     "status": "SPADKOWY",
-    "basis": "Trend: NQ=F (notowanie z 08:30, sprzed 1 min) · 15m",
+    "basis": "Trend: NQ=F (notowanie z 08:34, sprzed 1 min) · 15m",
     "detail": "EMA20 < EMA50 · RSI 31",
-    "ema5": 27723.09,
-    "ema20": 27765.5,
-    "ema50": 27809.7,
-    "rsi14": 31.4,
-    "atr14": 30.53,
-    "ema_gap_atr": -1.447,
-    "ema20_slope_1h": -24.21,
-    "close_15m": 27710.25,
+    "ema5": 27722.59,
+    "ema20": 27765.36,
+    "ema50": 27809.64,
+    "rsi14": 30.8,
+    "atr14": 31.32,
+    "ema_gap_atr": -1.414,
+    "ema20_slope_1h": -24.35,
+    "close_15m": 27708.75,
     "strength": 0,
     "confirmed": true,
     "edge_strong": true,
@@ -63,8 +63,8 @@
       "status": "KONSOLIDACJA",
       "label": "teraz",
       "basis": "1m · ostatnie 25 min · NQ=F",
-      "bar_ts": 1798702200,
-      "range_high": 27738.25,
+      "bar_ts": 1798702440,
+      "range_high": 27737.5,
       "range_low": 27697.0,
       "source": "NQ=F"
     }
@@ -144,8 +144,8 @@
       "title_original": "Trump imposes 15% tariff on refined copper imports from January 1",
       "published_at": "2026-12-31T07:09+01:00",
       "time_pl": "07:09",
-      "title_pl": "Trump nakłada 15% cło na import rafinowanej miedzi od 1 stycznia",
-      "summary_pl": "Nowe cła handlowe mogą napędzić presję kosztową i obawy inflacyjne.",
+      "title_pl": "USA nakłada 15% cło na import rafinowanej miedzi od 1 stycznia",
+      "summary_pl": "Nowe cła handlowe mogą napędzić presję kosztową i wpłynąć na nastroje w szerokim sektorze przemysłowo-technologicznym.",
       "category": "RYNEK",
       "impact": 1,
       "direction": "SPADKOWY",
@@ -207,8 +207,8 @@
       "title_original": "Saudi-led coalition: intercepted ballistic missile launched by Yemen's Houthis toward Riyadh",
       "published_at": "2026-12-31T01:29+01:00",
       "time_pl": "01:29",
-      "title_pl": "Koalicja pod wodzą Saudyjczyków: przechwycono pocisk balistyczny wystrzelony przez Houthi w kierunku Rijadu",
-      "summary_pl": "Eskalacja konfliktu na Bliskim Wschodzie zwiększa globalną niepewność rynkową.",
+      "title_pl": "Koalica pod wodzą Saudyjczyków: Przechwycono pocisk balistyczny wystrzelony w stronę Rijadu",
+      "summary_pl": "Eskalacja konfliktu na Bliskim Wschodzie podnosi geopolityczną awersję do ryzyka i uderza w kontrakty na US100.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -237,11 +237,11 @@
       "pierwsza_publikacja": "2026-12-30T23:08+00:00",
       "wplyw_spozniona": false,
       "sentiment_pl": "NIEKORZYSTNA",
+      "market_contradiction": true,
       "wplyw": 2,
       "wplyw_pl": "niski",
       "wplyw_powod": "megaspółka / AI (agregator)",
-      "server_verified": true,
-      "market_contradiction": true
+      "server_verified": true
     },
     {
       "id": "57d9c1163f6f51c1",
@@ -262,28 +262,6 @@
       "wplyw_pl": "średni",
       "wplyw_powod": "geopolityka bez eskalacji",
       "sentiment_pl": "NEUTRALNA",
-      "server_verified": true
-    },
-    {
-      "id": "3052b80cffc54201",
-      "source": "Google News Nasdaq / China Labour Bulletin",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOalRBYWYwNnlLUExiVEVNWk5jc21iVDdDMG1nbVU0YnczRmlEdTlDT1R3bG1DT2Y4NW81bmRhTEYzMEVXSTZrQW80cGUzUUFnLWtiQWVJZ2JSbjU5QTF0UmdxRTVSc2tSMHVJOUxpTnJQYUtsdGM1VG53U1ZtNDdiZjdESEd1andxUjM1QUU3bEc5dm5VLV9MVE51a2dBVDg?oc=5",
-      "title_original": "Wall Street falls for third day as Fed minutes signal hawkish stance",
-      "published_at": "2026-12-30T22:55+01:00",
-      "time_pl": "30.12 22:55",
-      "title_pl": "Wall Street spada trzeci dzień po protokołach Fed sygnalizujących jastrzębie stanowisko",
-      "summary_pl": "Informacja makroekonomiczna (Google News Nasdaq / China Labour Bulletin), która może wpłynąć na nastroje na Nasdaq 100.",
-      "category": "RYNEK",
-      "impact": 1,
-      "direction": "SPADKOWY",
-      "ai": "fallback",
-      "sentiment_pl": "NIEKORZYSTNA",
-      "pierwsza_publikacja": "2026-12-31T07:16+00:00",
-      "wplyw_spozniona": true,
-      "wplyw": 1,
-      "wplyw_pl": "minimalny",
-      "wplyw_powod": "zapowiedź protokołu Fed (spóźniona, agregator)",
-      "translated_by": "mt",
       "server_verified": true
     },
     {
@@ -315,8 +293,8 @@
       "title_original": "Hackers unsuccessfully tried to compromise Anthropic at the same time as Google's breach - Source $GOOGL $ANT",
       "published_at": "2026-12-30T19:32+01:00",
       "time_pl": "30.12 19:32",
-      "title_pl": "Hakerzy próbowali skompromitować Anthropic",
-      "summary_pl": "Incydenty cyberbezpieczeństwa u czołowych graczy AI podnoszą ryzyko regulacyjne i operacyjne.",
+      "title_pl": "Hakerzy bezskutecznie próbowali skompromitować Anthropic w tym samym czasie co wyciek Google",
+      "summary_pl": "Incydenty bezpieczeństwa w sektorze AI zwiększają obawy regulacyjne i szkodzą nastrojom wokół spółek technologicznych.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "NEUTRALNY",
@@ -331,14 +309,14 @@
     }
   ],
   "analysis": {
-    "text_pl": "(08:31) NQ=F: 27 710,2 (-0,31% dziś), CNBC, notowanie z 08:30, sprzed 1 min, nie XTB; ostatnio -24 pkt w 30 min, -54 pkt w 60 min; zakres dnia 27 697,0 (08:15) do 27 884,0 (03:45) według NQ=F. Najbliższe poziomy w skali NQ=F: wsparcie 27 697,0 (dołek dnia z 08:15), opór 27 764,5 (lokalny dołek 15m z 00:15 / EMA20). Tendencja 15m jest spadkowa, przewagę mają sprzedający (RSI 31). Ostatnia ważna wiadomość (07:13): „Gotówka, łapówki i objęte ograniczeniami chipy Nvidia: pozew przeciwko Super Micro ujawnia rzekomy proceder przemytu do Chin o wartości 2,5 mld USD”; dalej uwaga na Wnioski o zasiłek dla bezrobotnych o 14:30.",
+    "text_pl": "(08:35) NQ=F: 27 708,8 (-0,31% dziś), CNBC, notowanie z 08:34, sprzed 1 min, nie XTB; ostatnio -12 pkt w 30 min, -51 pkt w 60 min; zakres dnia 27 697,0 (08:15) do 27 884,0 (03:45) według NQ=F. Najbliższe poziomy w skali NQ=F: wsparcie 27 697,0 (dołek dnia z 08:15), opór 27 764,5 (lokalny dołek 15m z 00:15 / EMA20). Tendencja 15m jest spadkowa, przewagę mają sprzedający (RSI 31). Ostatnia ważna wiadomość (07:13): „Gotówka, łapówki i objęte ograniczeniami chipy Nvidia: pozew przeciwko Super Micro ujawnia rzekomy proceder przemytu do Chin o wartości 2,5 mld USD”; dalej uwaga na Wnioski o zasiłek dla bezrobotnych o 14:30.",
     "source": "fallback",
-    "generated_at_pl": "08:31",
-    "generated_at": "2026-12-31T07:31:32+00:00",
+    "generated_at_pl": "08:35",
+    "generated_at": "2026-12-31T07:35:57+00:00",
     "concrete": true,
     "analysis_version": 8,
     "facts_sig": {
-      "price": 27710.25,
+      "price": 27708.75,
       "trend": "SPADKOWY",
       "move_now": "KONSOLIDACJA",
       "price_symbol": "NQ=F",
@@ -351,27 +329,27 @@
     },
     "refresh_reason": "dane publikowanej aktualizacji",
     "verified_levels": [
-      27710.25,
+      27708.75,
       27795.5,
       27884.0,
       27697.0,
-      27765.5,
-      27809.7,
+      27765.4,
+      27809.6,
       27764.5,
       27795.5,
       27697.0,
       27631.0
     ],
     "snapshot": {
-      "updated_at": "2026-12-31T08:31:26+01:00",
-      "quote_pl": "NQ=F: 27 710,2 (-0,31% dziś), CNBC, notowanie z 08:30, sprzed 1 min, nie XTB",
+      "updated_at": "2026-12-31T08:35:49+01:00",
+      "quote_pl": "NQ=F: 27 708,8 (-0,31% dziś), CNBC, notowanie z 08:34, sprzed 1 min, nie XTB",
       "trend_strong": true
     }
   },
   "meta": {
-    "ai": "fallback",
-    "ai_note": "Gemini: ostatnie zapytanie nie powiodło się, użyto zapisanych tłumaczeń",
-    "news_count": 12,
+    "ai": "gemini",
+    "ai_note": "gemini-3.5-flash-lite",
+    "news_count": 11,
     "feeds": [
       "FinancialJuice: 100",
       "Investing.com Economy: 10",
@@ -387,17 +365,17 @@
       "Yahoo Finance AAPL: 20",
       "Yahoo Finance MSFT: 19",
       "Google News Nasdaq: 100",
-      "Google News Fed: BLAD HTTPError",
+      "Google News Fed: 100",
       "Google News Big Tech: 100",
-      "Google News Geopolitics: BLAD HTTPError",
+      "Google News Geopolitics: 70",
       "Federal Reserve: 20"
     ],
     "push_sent": [],
     "generator": "us100-market-radar backend",
     "ai_state": {
-      "last_attempt_at": "2026-12-31T07:25:55+00:00",
-      "last_ok": false,
-      "last_success_at": "2026-12-31T06:51:03+00:00",
+      "last_attempt_at": "2026-12-31T07:35:49+00:00",
+      "last_ok": true,
+      "last_success_at": "2026-12-31T07:35:49+00:00",
       "analysis_ai_attempt_at": "2026-12-31T07:05:52+00:00",
       "limited_models": {},
       "rate_limited": false,
@@ -533,7 +511,6 @@
         "979164f421edceb2:572a3d85",
         "d2c5d27c4718d976:b9277e00",
         "2ac9dc6186c67cb4:7abe44ad",
-        "3052b80cffc54201:f9d4f8eb",
         "fd03d91648810734:468e2e6a",
         "22314c6777f3cb28:dca834a6",
         "1b810900bb431e81:a0c778a8",
@@ -546,7 +523,6 @@
         "5d4b687d6fb9a513:6f14928a",
         "b3f4e5c034372781:e50f4ce7",
         "603d67c327295464:02119045",
-        "9996bc68d6d8283c:8a69cf63",
         "420dbe75a85bcf96:00c7a4ef",
         "a698ef394ac85972:e0875006",
         "4d17a537aa7eaf54:f9cb9d40",
@@ -554,6 +530,10 @@
         "7af4700e620fc6ef:6ef6d46b",
         "1b1fe5c5cdfb681a:d4525470",
         "d2d4bacb38eda2f8:7e3977be",
+        "3fba13e6c764ff27:e227bf87",
+        "4ccb6c26f24105d3:1f382898",
+        "bb4bc9e7a65bc1ea:e5376961",
+        "a683c9ab2bb056e2:112904a0",
         "24cc84b260aaad8a:19a27afa",
         "7d8ee7c64e79b84c:e954414c",
         "a322db9b6064a159:0253f88c",
@@ -563,7 +543,6 @@
         "dc29bcbc085c0d1c:28b0876f",
         "a818cfb706088778:a05af8b2",
         "6f9321947b39d6f6:e2718e3c",
-        "3fba13e6c764ff27:e227bf87",
         "2a55d59910379f5f:066b1655",
         "5b56f45714f6944b:ad104dc4",
         "b92ae5c695795a98:4ff7a4d9",
@@ -574,9 +553,11 @@
         "fd1a926d54864257:4966a72b",
         "d57cfa08d92e7de8:0ddc874a",
         "7f1383a302158a6d:897da71b",
+        "3052b80cffc54201:f9d4f8eb",
+        "f9da540d5399863a:d9e97d71",
         "988a30a5a103371a:ad1ff025",
         "8ddade8197ad410f:95d1a61c",
-        "4ccb6c26f24105d3:1f382898",
+        "9996bc68d6d8283c:8a69cf63",
         "308b050aec0201ff:32a60660",
         "864be976fc43d956:bd067a9f",
         "e99b5305fc401364:ec16cf1c",
@@ -588,9 +569,7 @@
         "57d9c1163f6f51c1:574d7125",
         "3fab9b17c9e4af90:3c8e8e6b",
         "e848ad1d6df73dba:23ea5df2",
-        "bb4bc9e7a65bc1ea:e5376961",
-        "4ea6516433e2c6d3:758cc31f",
-        "a683c9ab2bb056e2:112904a0"
+        "4ea6516433e2c6d3:758cc31f"
       ],
       "analysis_ai_failed": false
     },
@@ -629,30 +608,21 @@
       "Fed Minutes: participants noted 'considerable uncertainty' about the extent to which lower energy prices, moderation in AI investment could help reduce inflation": "2026-12-30T19:01:03+00:00",
       "Fed Minutes: Many participants observed financial conditions had tightened somewhat, but on balance were not restraining aggregate demand": "2026-12-30T19:02:03+00:00",
       "History Suggests the S&P 500 Could Rise 17% in 2027. Here's What Investors Should Know.": "2026-12-31T07:00:02+00:00",
-      "Trump's surprise copper tariffs send mining stocks soaring": "2026-12-31T06:32:14+00:00"
+      "Trump's surprise copper tariffs send mining stocks soaring": "2026-12-31T06:32:14+00:00",
+      "The S&P 500 and Dow Are Flirting With a Correction. 3 Blue Chip Stocks Built for Times Like These.": "2026-12-30T20:00:02+00:00"
     }
   },
   "health": {
     "status": "warning",
-    "checked_at": "2026-12-31T08:31:32+01:00",
-    "message_pl": "Radar działa z ograniczeniami: Problem z podstawowym kanałem kontraktów: cena NQ=F z Yahoo ma 26 min. Radar automatycznie używa zapasowych danych: CNBC @ND.1 1D. Niedostępne źródła wiadomości: 2 z 18. Analiza AI jest chwilowo niedostępna; radar używa analizy wyliczanej automatycznie.",
+    "checked_at": "2026-12-31T08:35:57+01:00",
+    "message_pl": "Radar działa z ograniczeniami: Problem z podstawowym kanałem kontraktów: cena NQ=F z Yahoo ma 30 min. Radar automatycznie używa zapasowych danych: CNBC @ND.1 1D.",
     "issues": [
       {
         "code": "futures_feed",
         "severity": "critical",
-        "message": "Problem z podstawowym kanałem kontraktów: cena NQ=F z Yahoo ma 26 min. Radar automatycznie używa zapasowych danych: CNBC @ND.1 1D.",
+        "message": "Problem z podstawowym kanałem kontraktów: cena NQ=F z Yahoo ma 30 min. Radar automatycznie używa zapasowych danych: CNBC @ND.1 1D.",
         "auto_fallback": true,
         "fallback_source": "CNBC @ND.1 1D"
-      },
-      {
-        "code": "feeds_partial",
-        "severity": "warning",
-        "message": "Niedostępne źródła wiadomości: 2 z 18."
-      },
-      {
-        "code": "ai",
-        "severity": "warning",
-        "message": "Analiza AI jest chwilowo niedostępna; radar używa analizy wyliczanej automatycznie."
       }
     ],
     "auto_fixes": [
@@ -663,14 +633,7 @@
       {
         "source": "^NDX",
         "type": "cena kontraktu względem indeksu",
-        "difference_pct": 0.563,
-        "ok": true
-      },
-      {
-        "source": "CNBC",
-        "type": "ta sama cena",
-        "price": 27716.0,
-        "difference_pct": 0.021,
+        "difference_pct": 0.557,
         "ok": true
       }
     ],
@@ -705,7 +668,7 @@
       "cnbc_mismatch": false
     },
     "alerts": {},
-    "prepublish_at": "2026-12-31T08:31:32+01:00"
+    "prepublish_at": "2026-12-31T08:35:57+01:00"
   },
   "suppressed_phone_news": [
     "White House: tariff terms, applicable percentage thresholds to Haiti under section 213a of CBERA effective through Dec. 31, 2028",
@@ -740,6 +703,7 @@
     "Fed Minutes: participants noted 'considerable uncertainty' about the extent to which lower energy prices, moderation in AI investment could help reduce inflation",
     "Fed Minutes: Many participants observed financial conditions had tightened somewhat, but on balance were not restraining aggregate demand",
     "History Suggests the S&P 500 Could Rise 17% in 2027. Here's What Investors Should Know.",
-    "Trump's surprise copper tariffs send mining stocks soaring"
+    "Trump's surprise copper tariffs send mining stocks soaring",
+    "The S&P 500 and Dow Are Flirting With a Correction. 3 Blue Chip Stocks Built for Times Like These."
   ]
 }

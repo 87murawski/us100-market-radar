@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-31T08:31:26+01:00",
-  "updated_label": "Historia zaktualizowana: 31.12.2026 08:31 (czas PL)",
+  "updated_at": "2026-12-31T08:35:49+01:00",
+  "updated_label": "Historia zaktualizowana: 31.12.2026 08:35 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2026-12-31T07:00:47+00:00",
   "last_headline_attempt_at": "2026-12-31T07:00:47+00:00",
@@ -70,9 +70,9 @@
     },
     {
       "id": "4ea6516433e2c6d3",
-      "title_pl": "Trump nakłada 15% cło na import rafinowanej miedzi od 1 stycznia",
+      "title_pl": "USA nakłada 15% cło na import rafinowanej miedzi od 1 stycznia",
       "title_original": "Trump imposes 15% tariff on refined copper imports from January 1",
-      "summary_pl": "Nowe cła handlowe mogą napędzić presję kosztową i obawy inflacyjne.",
+      "summary_pl": "Nowe cła handlowe mogą napędzić presję kosztową i wpłynąć na nastroje w szerokim sektorze przemysłowo-technologicznym.",
       "category": "RYNEK",
       "impact": 2,
       "direction": "SPADKOWY",
@@ -150,9 +150,9 @@
     },
     {
       "id": "1fd9ece26a499feb",
-      "title_pl": "Koalicja pod wodzą Saudyjczyków: przechwycono pocisk balistyczny wystrzelony przez Houthi w kierunku Rijadu",
+      "title_pl": "Koalica pod wodzą Saudyjczyków: Przechwycono pocisk balistyczny wystrzelony w stronę Rijadu",
       "title_original": "Saudi-led coalition: intercepted ballistic missile launched by Yemen's Houthis toward Riyadh",
-      "summary_pl": "Eskalacja konfliktu na Bliskim Wschodzie zwiększa globalną niepewność rynkową.",
+      "summary_pl": "Eskalacja konfliktu na Bliskim Wschodzie podnosi geopolityczną awersję do ryzyka i uderza w kontrakty na US100.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -431,9 +431,9 @@
     },
     {
       "id": "864be976fc43d956",
-      "title_pl": "Hakerzy próbowali skompromitować Anthropic",
+      "title_pl": "Hakerzy bezskutecznie próbowali skompromitować Anthropic w tym samym czasie co wyciek Google",
       "title_original": "Hackers unsuccessfully tried to compromise Anthropic at the same time as Google's breach - Source $GOOGL $ANT",
-      "summary_pl": "Incydenty cyberbezpieczeństwa u czołowych graczy AI podnoszą ryzyko regulacyjne i operacyjne.",
+      "summary_pl": "Incydenty bezpieczeństwa w sektorze AI zwiększają obawy regulacyjne i szkodzą nastrojom wokół spółek technologicznych.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "NEUTRALNY",
@@ -3981,7 +3981,7 @@
       "date_pl": "czwartek, 31.12.2026",
       "headline_pl": "Amerykańskie linie lotnicze apelują do Trumpa; Gotówka, łapówki i objęte ograniczeniami chipy Nvidia",
       "headline_source": "fallback",
-      "items_sig": "c0e7a32bf4a2",
+      "items_sig": "401012bbf3e1",
       "items": [
         {
           "id": "f9da540d5399863a",
@@ -4046,9 +4046,9 @@
         },
         {
           "id": "4ea6516433e2c6d3",
-          "title_pl": "Trump nakłada 15% cło na import rafinowanej miedzi od 1 stycznia",
+          "title_pl": "USA nakłada 15% cło na import rafinowanej miedzi od 1 stycznia",
           "title_original": "Trump imposes 15% tariff on refined copper imports from January 1",
-          "summary_pl": "Nowe cła handlowe mogą napędzić presję kosztową i obawy inflacyjne.",
+          "summary_pl": "Nowe cła handlowe mogą napędzić presję kosztową i wpłynąć na nastroje w szerokim sektorze przemysłowo-technologicznym.",
           "category": "RYNEK",
           "impact": 2,
           "direction": "SPADKOWY",
@@ -4126,9 +4126,9 @@
         },
         {
           "id": "1fd9ece26a499feb",
-          "title_pl": "Koalicja pod wodzą Saudyjczyków: przechwycono pocisk balistyczny wystrzelony przez Houthi w kierunku Rijadu",
+          "title_pl": "Koalica pod wodzą Saudyjczyków: Przechwycono pocisk balistyczny wystrzelony w stronę Rijadu",
           "title_original": "Saudi-led coalition: intercepted ballistic missile launched by Yemen's Houthis toward Riyadh",
-          "summary_pl": "Eskalacja konfliktu na Bliskim Wschodzie zwiększa globalną niepewność rynkową.",
+          "summary_pl": "Eskalacja konfliktu na Bliskim Wschodzie podnosi geopolityczną awersję do ryzyka i uderza w kontrakty na US100.",
           "category": "RYNEK",
           "impact": 3,
           "direction": "NEUTRALNY",
@@ -4192,7 +4192,7 @@
       "date_pl": "środa, 30.12.2026",
       "headline_pl": "Wall Street szuka wskazówek co do kolejnej podwyżki stóp; PKB Finlandii w listopadzie wzrasta o 0,4% rok do roku: Statistics Finland",
       "headline_source": "fallback",
-      "items_sig": "c4ee67eeb243",
+      "items_sig": "fbd69bcb8aef",
       "items": [
         {
           "id": "57d9c1163f6f51c1",
@@ -4416,9 +4416,9 @@
         },
         {
           "id": "864be976fc43d956",
-          "title_pl": "Hakerzy próbowali skompromitować Anthropic",
+          "title_pl": "Hakerzy bezskutecznie próbowali skompromitować Anthropic w tym samym czasie co wyciek Google",
           "title_original": "Hackers unsuccessfully tried to compromise Anthropic at the same time as Google's breach - Source $GOOGL $ANT",
-          "summary_pl": "Incydenty cyberbezpieczeństwa u czołowych graczy AI podnoszą ryzyko regulacyjne i operacyjne.",
+          "summary_pl": "Incydenty bezpieczeństwa w sektorze AI zwiększają obawy regulacyjne i szkodzą nastrojom wokół spółek technologicznych.",
           "category": "WAŻNE",
           "impact": 4,
           "direction": "NEUTRALNY",
