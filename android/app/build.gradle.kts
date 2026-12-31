@@ -12,8 +12,8 @@ android {
         applicationId = "pl.us100.marketradar"
         minSdk = 26
         targetSdk = 35
-        versionCode = 21
-        versionName = "1.19"
+        versionCode = 22
+        versionName = "1.20"
     }
 
     // Stały klucz podpisu: plik keystore poza repozytorium (zmienne środowiskowe RADAR_KEYSTORE_*).

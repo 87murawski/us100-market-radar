@@ -36,12 +36,29 @@ class Version113Test {
         val t = now.epochSecond
         LiveMarketClient.testTransport = { url ->
             val decoded = URLDecoder.decode(url, "UTF-8")
+            if (decoded.contains("interval=1d")) {
+                val sym = listOf("QQQ", "^NDX", "NQ=F").firstOrNull { decoded.contains("/chart/$it?") }
+                    ?: throw IllegalStateException("Unexpected URL")
+                val prev = when (sym) { "QQQ" -> 680.0; "^NDX" -> 28003.51; else -> 28184.75 }
+                val day = now.atZone(MarketSchedule.NEW_YORK).toLocalDate()
+                val times = JSONArray()
+                val closes = JSONArray()
+                for (i in 0..14) {
+                    times.put(day.minusDays(i.toLong()).atStartOfDay(MarketSchedule.NEW_YORK).toEpochSecond())
+                    closes.put(prev)
+                }
+                val q = JSONObject().put("close", closes)
+                val result = JSONObject().put("meta", JSONObject().put("symbol", sym))
+                    .put("timestamp", times).put("indicators", JSONObject().put("quote", JSONArray().put(q)))
+                JSONObject().put("chart", JSONObject().put("result", JSONArray().put(result))).toString()
+            } else {
             val interval = if (decoded.contains("interval=1m")) "1m" else "15m"
             when {
                 decoded.contains("/chart/NQ=F?") -> chart("NQ=F", t - nqAge, 28161.0, 28184.75, interval)
                 decoded.contains("/chart/QQQ?") -> chart("QQQ", t - if (qqqFresh) 30 else 3600, 678.0, 680.0, interval)
                 decoded.contains("/chart/^NDX?") -> chart("^NDX", t - 10, 27924.63, 28003.51, interval)
                 else -> throw IllegalStateException("Unexpected URL")
+            }
             }
         }
         return LiveMarketClient.fetch(now.toEpochMilli()).getOrThrow()

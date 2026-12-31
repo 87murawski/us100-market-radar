@@ -297,12 +297,120 @@ object LiveMarketClient {
      * - w nocy, gdy QQQ nie handluje: NQ=F.
      * W przerwie, weekend i święta: ostatnie notowanie NQ=F.
      */
+    private val referenceCache = java.util.concurrent.ConcurrentHashMap<String, Pair<Long, Double>>()
+
+    private fun referenceDay(symbol: String, nowMillis: Long): java.time.LocalDate {
+        val ny = java.time.Instant.ofEpochMilli(nowMillis).atZone(java.time.ZoneId.of("America/New_York"))
+        var d = ny.toLocalDate()
+        val futures = symbol == "NQ=F"
+        if (!futures || ny.hour < 18) d = d.minusDays(1)
+        val holidays = if (futures) CME_REFERENCE_HOLIDAYS else US_CASH_HOLIDAYS
+        while (d.dayOfWeek == java.time.DayOfWeek.SATURDAY || d.dayOfWeek == java.time.DayOfWeek.SUNDAY ||
+            d.toString() in holidays) {
+            d = d.minusDays(1)
+        }
+        return d
+    }
+
+    private val CME_REFERENCE_HOLIDAYS = setOf(
+        "2026-01-01", "2026-04-03", "2026-12-25",
+        "2027-01-01", "2027-03-26", "2027-12-24",
+    )
+
+    /** Zamknięcie z dokładnej sesji; metadane previousClose Yahoo mogą być opóźnione o jedną sesję. */
+    fun dailyReference(json: String, symbol: String, nowMillis: Long, cnbc: Boolean = false): Double? {
+        return try {
+            val root = JSONObject(json)
+            val expected = referenceDay(symbol, nowMillis)
+            var found: Double? = null
+            if (cnbc) {
+                val bars = root.optJSONObject("barData")?.optJSONArray("priceBars") ?: return null
+                val key = expected.toString().replace("-", "")
+                for (i in 0 until bars.length()) {
+                    val b = bars.optJSONObject(i) ?: continue
+                    if (b.optString("tradeTime", "").take(8) == key) {
+                        val c = b.optString("close", "").replace(",", "").toDoubleOrNull()
+                        if (c != null && c.isFinite() && c > 0.0) found = c
+                    }
+                }
+            } else {
+                val result = root.getJSONObject("chart").getJSONArray("result").getJSONObject(0)
+                val meta = result.optJSONObject("meta")
+                val got = meta?.optString("symbol", symbol) ?: symbol
+                if (got != symbol) return null
+                val ts = result.optJSONArray("timestamp") ?: return null
+                val closes = result.getJSONObject("indicators").getJSONArray("quote").getJSONObject(0).getJSONArray("close")
+                for (i in 0 until minOf(ts.length(), closes.length())) {
+                    if (closes.isNull(i)) continue
+                    val d = java.time.Instant.ofEpochSecond(ts.getLong(i))
+                        .atZone(java.time.ZoneId.of("America/New_York")).toLocalDate()
+                    val c = closes.optDouble(i, Double.NaN)
+                    if (d == expected && c.isFinite() && c > 0.0) found = c
+                }
+            }
+            found
+        } catch (_: Exception) {
+            null
+        }
+    }
+
+    fun withDailyReference(json: String, reference: Double): String {
+        val root = JSONObject(json)
+        val meta = root.getJSONObject("chart").getJSONArray("result").getJSONObject(0).getJSONObject("meta")
+        meta.put("previousClose", reference)
+        meta.put("chartPreviousClose", reference)
+        return root.toString()
+    }
+
+    private fun fetchDailyReference(symbol: String, nowMillis: Long): Double {
+        val day = referenceDay(symbol, nowMillis)
+        val key = symbol + "|" + day
+        val testing = testTransport != null
+        if (!testing) {
+            val cached = referenceCache[key]
+            if (cached != null && nowMillis - cached.first in 0L..300_000L) return cached.second
+        }
+        var yahoo: Double? = null
+        try {
+            val daily = getAny(chartUrl(symbol, "1d", "1mo"), nowMillis)
+            yahoo = dailyReference(daily, symbol, nowMillis)
+        } catch (_: Exception) {}
+        var cnbc: Double? = null
+        val cs = when (symbol) { "^NDX" -> ".NDX"; "NQ=F" -> "@ND.1"; else -> symbol }
+        // Potwierdź niezależnie, również gdy Yahoo nie zwróciło potrzebnej świecy.
+        if (!testing || yahoo == null || testCnbcReference) {
+            try {
+                val url = "https://ts-api.cnbc.com/harmony/app/charts/1M.json?symbol=" +
+                    java.net.URLEncoder.encode(cs, "UTF-8") + "&_t=" + nowMillis
+                cnbc = dailyReference(get(url), symbol, nowMillis, cnbc = true)
+            } catch (_: Exception) {}
+        }
+        val y = yahoo
+        val c = cnbc
+        if (y != null && c != null) {
+            val tolerance = if (symbol == "NQ=F") 0.0005 else 0.0001
+            if (kotlin.math.abs(y - c) > maxOf(0.011, c * tolerance)) {
+                throw IllegalStateException("Niezgodne poprzednie zamknięcie " + symbol)
+            }
+        }
+        val value = y ?: c ?: throw IllegalStateException("Brak potwierdzonego poprzedniego zamknięcia " + symbol)
+        if (!testing) referenceCache[key] = Pair(nowMillis, value)
+        return value
+    }
+
+    internal var testCnbcReference: Boolean = false
+
     fun fetch(nowMillis: Long = System.currentTimeMillis()): Result<LiveMarketSnapshot> {
         var lastError: Exception? = null
         var nq: LiveMarketSnapshot? = null
+        val references = mutableMapOf<String, Result<Double>>()
+        fun corrected(symbol: String, json: String): String {
+            val ref = references.getOrPut(symbol) { runCatching { fetchDailyReference(symbol, nowMillis) } }.getOrThrow()
+            return withDailyReference(json, ref)
+        }
         for (baseUrl in ENDPOINTS) {
             try {
-                nq = parseYahooChart(get(baseUrl + "&_t=" + nowMillis), nowMillis)
+                nq = parseYahooChart(corrected("NQ=F", get(baseUrl + "&_t=" + nowMillis)), nowMillis)
                 break
             } catch (e: Exception) {
                 lastError = e
@@ -323,8 +431,8 @@ object LiveMarketClient {
         var ndx1: String? = null
         try { qqq1 = getAny(chartUrl("QQQ", "1m", "1d"), nowMillis) } catch (_: Exception) {}
         try { ndx1 = getAny(chartUrl("^NDX", "1m", "1d"), nowMillis) } catch (_: Exception) {}
-        val qqqMeta = qqq1?.let { chartMeta(it) }
-        val ndxMeta = ndx1?.let { chartMeta(it) }
+        val qqqMeta = qqq1?.let { json -> runCatching { chartMeta(corrected("QQQ", json)) }.getOrNull() }
+        val ndxMeta = ndx1?.let { json -> runCatching { chartMeta(corrected("^NDX", json)) }.getOrNull() }
         val qqqLast = qqq1?.let { runCatching { lastBar(it) }.getOrNull() }
         val ndxLast = ndx1?.let { runCatching { lastBar(it) }.getOrNull() }
         val qqqLive = qqqLast != null && nowSec - qqqLast.lastBarSec <= 8 * 60
@@ -335,7 +443,7 @@ object LiveMarketClient {
         var moveBars: List<CurrentMove.Bar5m>? = null
         try {
             if (phase == "regular" && ndxLive && ndxMeta != null) {
-                val ndx15 = getAny(chartUrl("^NDX", "15m", "5d"), nowMillis)
+                val ndx15 = corrected("^NDX", getAny(chartUrl("^NDX", "15m", "5d"), nowMillis))
                 val trendSnap = parseYahooChart(ndx15, nowMillis)
                 val bars = if (qqqLive && qqq1 != null) parseBars1m(qqq1) else parseBars1m(ndx1!!)
                 moveBars = bars
@@ -350,7 +458,7 @@ object LiveMarketClient {
                     changeReference = MarketSchedule.NDX_CHANGE_REF,
                 )
             } else if ((phase == "pre" || phase == "post" || phase == "regular") && qqqLive && qqq1 != null && qqqLast != null) {
-                val qqq15 = getAny(chartUrl("QQQ", "15m", "5d"), nowMillis)
+                val qqq15 = corrected("QQQ", getAny(chartUrl("QQQ", "15m", "5d"), nowMillis))
                 val trendSnap = parseYahooChart(qqq15, nowMillis)
                 moveBars = parseBars1m(qqq1)
                 val prev = qqqMeta?.prevClose ?: 0.0
