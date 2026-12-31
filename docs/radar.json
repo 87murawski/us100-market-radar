@@ -1,25 +1,25 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-31T02:01:51+01:00",
-  "updated_time_pl": "02:01",
-  "updated_label": "Aktualizacja: 02:01 (czas PL)",
+  "updated_at": "2026-12-31T02:05:53+01:00",
+  "updated_time_pl": "02:05",
+  "updated_label": "Aktualizacja: 02:05 (czas PL)",
   "market": {
     "symbol": "NQ=F",
-    "label": "US100 (NQ=F · CNBC · notowanie z 02:00, sprzed 1 min · nie XTB)",
-    "price": 27816.75,
-    "price_pl": "27 816,8",
-    "prev_close": 28037.12,
+    "label": "US100 (NQ=F · CNBC · notowanie z 02:04, sprzed 1 min · nie XTB)",
+    "price": 27825.5,
+    "price_pl": "27 825,5",
+    "prev_close": 28045.94,
     "change_pct": -0.786,
     "change_pl": "-0,79% · zmiana QQQ vs zamknięcie QQQ",
     "market_open": true,
     "data_stale": false,
     "status": "OTWARTY",
-    "last_trade_pl": "31.12.2026 02:00",
-    "last_trade_ts": 1798678800,
+    "last_trade_pl": "31.12.2026 02:04",
+    "last_trade_ts": 1798679040,
     "day_high": 27843.75,
     "day_low": 27764.5,
     "data_ok": true,
-    "note": "Cena kontraktu futures NQ=F z CNBC: notowanie z 02:00, sprzed 1 min; może różnić się od XTB. Tendencja i strzałka 'teraz' są liczone z NQ=F. Podana zmiana procentowa dotyczy QQQ względem jego poprzedniego zamknięcia (674,72), a nie NQ=F.",
+    "note": "Cena kontraktu futures NQ=F z CNBC: notowanie z 02:04, sprzed 1 min; może różnić się od XTB. Tendencja i strzałka 'teraz' są liczone z NQ=F. Podana zmiana procentowa dotyczy QQQ względem jego poprzedniego zamknięcia (674,72), a nie NQ=F.",
     "live_qqq": {
       "symbol": "QQQ",
       "price": 669.42,
@@ -43,7 +43,7 @@
       "reference": 674.72
     },
     "futures_feed": {
-      "problem": "cena NQ=F z Yahoo ma 56 min",
+      "problem": "cena NQ=F z Yahoo ma 60 min",
       "attempts": [
         "Yahoo 5m/2d: błąd ValueError",
         "Yahoo 15m/1d query2: błąd ValueError",
@@ -55,16 +55,16 @@
   },
   "trend": {
     "status": "BRAK PRZEWAGI",
-    "basis": "Trend: NQ=F (notowanie z 02:00, sprzed 1 min) · 15m",
-    "detail": "EMA20 < EMA50 · RSI 51",
-    "ema5": 27802.02,
-    "ema20": 27799.5,
-    "ema50": 27868.91,
-    "rsi14": 50.7,
-    "atr14": 42.44,
-    "ema_gap_atr": -1.636,
-    "ema20_slope_1h": 1.48,
-    "close_15m": 27816.75,
+    "basis": "Trend: NQ=F (notowanie z 02:04, sprzed 1 min) · 15m",
+    "detail": "EMA20 < EMA50 · RSI 52",
+    "ema5": 27804.94,
+    "ema20": 27800.33,
+    "ema50": 27869.25,
+    "rsi14": 52.4,
+    "atr14": 43.4,
+    "ema_gap_atr": -1.588,
+    "ema20_slope_1h": 2.32,
+    "close_15m": 27825.5,
     "strength": 50,
     "confirmed": false,
     "edge_strong": false,
@@ -74,8 +74,8 @@
       "status": "KONSOLIDACJA",
       "label": "teraz",
       "basis": "1m · ostatnie 25 min · NQ=F",
-      "bar_ts": 1798678800,
-      "range_high": 27818.5,
+      "bar_ts": 1798679040,
+      "range_high": 27832.0,
       "range_low": 27791.0,
       "source": "NQ=F"
     }
@@ -564,9 +564,9 @@
       "Yahoo Finance NVDA: 19",
       "Yahoo Finance AAPL: 20",
       "Yahoo Finance MSFT: 20",
-      "Google News Nasdaq: BLAD HTTPError",
+      "Google News Nasdaq: 100",
       "Google News Fed: 100",
-      "Google News Big Tech: 100",
+      "Google News Big Tech: BLAD HTTPError",
       "Google News Geopolitics: 57",
       "Federal Reserve: 20"
     ],
@@ -757,13 +757,13 @@
   },
   "health": {
     "status": "warning",
-    "checked_at": "2026-12-31T02:01:54+01:00",
-    "message_pl": "Radar działa z ograniczeniami: Problem z podstawowym kanałem kontraktów: cena NQ=F z Yahoo ma 56 min. Radar automatycznie używa zapasowych danych: CNBC @ND.1 1D. Niedostępne źródła wiadomości: 1 z 18.",
+    "checked_at": "2026-12-31T02:05:57+01:00",
+    "message_pl": "Radar działa z ograniczeniami: Problem z podstawowym kanałem kontraktów: cena NQ=F z Yahoo ma 60 min. Radar automatycznie używa zapasowych danych: CNBC @ND.1 1D. Niedostępne źródła wiadomości: 1 z 18.",
     "issues": [
       {
         "code": "futures_feed",
         "severity": "critical",
-        "message": "Problem z podstawowym kanałem kontraktów: cena NQ=F z Yahoo ma 56 min. Radar automatycznie używa zapasowych danych: CNBC @ND.1 1D.",
+        "message": "Problem z podstawowym kanałem kontraktów: cena NQ=F z Yahoo ma 60 min. Radar automatycznie używa zapasowych danych: CNBC @ND.1 1D.",
         "auto_fallback": true,
         "fallback_source": "CNBC @ND.1 1D"
       },
@@ -780,7 +780,7 @@
       {
         "source": "^NDX",
         "type": "cena kontraktu względem indeksu",
-        "difference_pct": 0.949,
+        "difference_pct": 0.981,
         "ok": true
       }
     ],
