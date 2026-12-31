@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-31T17:31:21+00:00",
+  "updated_at": "2026-12-31T17:35:53+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -521,7 +521,8 @@
     "67e045a184b13a88": "2026-12-31T16:31:36+00:00",
     "6f278ff04bcf9829": "2026-12-31T16:35:54+00:00",
     "7a7ddb5fc4142fc0": "2026-12-31T16:46:21+00:00",
-    "f42854fc10a79fc5": "2026-12-31T16:46:21+00:00"
+    "f42854fc10a79fc5": "2026-12-31T16:46:21+00:00",
+    "95c05fc2d66202a2": "2026-12-31T17:35:53+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -2588,7 +2589,7 @@
     {
       "id": "325b3e731ba6f6b0",
       "title_original": "Copper prices surge as Trump puts 15% tariff on refined product",
-      "title_pl": "Ceny miedzi rosną po tym, jak Trump nałożył 15% cło na produkt rafinowany",
+      "title_pl": "Ceny miedzi rosną po nałożeniu przez Trumpa 15% cła na produkty rafinowane",
       "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
       "published_at": "2026-12-31T13:52+01:00",
       "impact": 2
@@ -2657,7 +2658,7 @@
       "id": "6b3db1fefbdad244",
       "title_original": "S&P 500 Premarket Movers for December 31: Energy Gains, Airlines Decline",
       "title_pl": "Zmiany przed sesją S&P 500 na 31 grudnia: zyski energii, spadek linii lotniczych",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQT1BxRkRPS2tCeGhOTlFLT21IODBDeDZhWjhRT0Rxb3lNVkMzaE9PRkN6TkxJNXFHbzVnaDZzaDg4dWRNMExCQ0JYV0dBb1ZMQ1kzaWpLSktmRHdoYmFMTGE5clNFSmloV1hTMHBkUGk5Z25zdFdKblpycVA2X1ZxaWkxWjdpckMxOW5QWWM0SktyR0ZTSjZIQzhxRlJtOFl0czdlVkV6YWZFdENMX1ZnYVZqUDc0Ulp5bGYxYw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQb0NDSFB2cHpLTk5rczN3OEVlRC12a2hHNFd3T3FtUFgySS1JRjh1VzVCOTdGRGlDdDZQNXZnLVZlOGFoUUFlNUpQeWh3Qkc0ZVBBX2w4QXF6bjQwa3JibGVlM3g1ZloxYTdzQlNydGJXOGdPX2Z1OWtOTk55d1lYNDdUS2o0UDFzZ01aMGV4R1h4NVBfU19jYlVMbHUwa282MUZlREgxamF3VXg4eW52dnBZQ1FuYVRHbXNUTA?oc=5",
       "published_at": "2026-12-31T14:35+01:00",
       "impact": 1
     },
@@ -2772,6 +2773,14 @@
       "url": "https://www.investing.com/news/economy-news/stocks-dip-dollar-stands-tall-as-ai-worries-loom-over-2027-5108446",
       "published_at": "2026-12-31T15:18+01:00",
       "impact": 3
+    },
+    {
+      "id": "95c05fc2d66202a2",
+      "title_original": "Wall Street Ends 2026 Lower as Iran Risk Sends Oil Higher",
+      "title_pl": "Wall Street kończy 2026 rok na minusie, gdyż ryzyko związane z Iranem winduje cenę ropy",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNbG1YMk5zRTZBTkFXeUljNVUwdlBIWGxNeU85dWdhS1hDQmh0UDZHOUYzRElSV0JMMDRueXNtYUtabUczeVJybW1FOHkzMmFiTkgzWkR3Wmg5Zkp1NW9BUmM1SEd5ZGVJQVJvTkRyMlpYaE9aQl95alBFYWlYV3lrQVNxbFZvNU90cnlZY1U1RlYtRDNXd0ZWUjlqMjlFMHBOOFpFN2FFUGdhRVJacWY2dzBwT3Zoak9zUEd5M1R0b0NlN1J0YWtyNHhFbVhQa1VSSHc?oc=5",
+      "published_at": "2026-12-31T18:32+01:00",
+      "impact": 1
     }
   ],
   "push_retry": {}
