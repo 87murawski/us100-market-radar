@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2026-12-31T08:25:52+00:00",
+  "updated_at": "2026-12-31T08:31:21+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -470,7 +470,8 @@
     "bc834c1728ac77b9": "2026-12-31T08:01:37+00:00",
     "0d9d18f747ff44b2": "2026-12-31T08:05:57+00:00",
     "d2ae41821d2a0fa8": "2026-12-31T08:11:07+00:00",
-    "4808c0a797b5921d": "2026-12-31T08:16:05+00:00"
+    "4808c0a797b5921d": "2026-12-31T08:16:05+00:00",
+    "c56b5700269f406b": "2026-12-31T08:31:21+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -917,7 +918,8 @@
     "Iran Army: 7 tankers caught fire after hitting naval mines in the Strait of Hormuz since 23:30 on Wednesday - State media": "Armia irańska: Od środy od godz. 23:30 siedem tankowców stanęło w płomieniach po uderzeniu w miny morskie w Cieśninie Ormuz – media państwowe",
     "Secret RAND Study: US Missile Stocks Run Low": "Tajne badanie RAND: amerykańskie zapasy pocisków kurczą się",
     "Trump Signs DEATH BETS Act: War, Assassination and Death Contracts Banned": "Trump podpisuje ustawę DEATH BETS Act: zakazane wojny, zamachy i umowy o śmierć",
-    "Wall Street Rallies to Close Shortened Week as AI Stocks Rebound Despite Nvidia Drag": "Wall Street kończy skrócony tydzień wzrostami, a akcje spółek z branży sztucznej inteligencji odrabiają straty pomimo negatywnego wpływu Nvidii"
+    "Wall Street Rallies to Close Shortened Week as AI Stocks Rebound Despite Nvidia Drag": "Wall Street kończy skrócony tydzień wzrostami, a akcje spółek z branży sztucznej inteligencji odrabiają straty pomimo negatywnego wpływu Nvidii",
+    "Global copper stocks soar as U.S. tariff decision lifts metal prices": "Globalne zapasy miedzi rosną po decyzji celnej USA podnoszącej ceny metali"
   },
   "notified_events": [
     {
@@ -2374,9 +2376,9 @@
       "id": "4ea6516433e2c6d3",
       "title_original": "Trump imposes 15% tariff on refined copper imports from January 1",
       "title_pl": "Trump nakłada 15% cło na import miedzi rafinowanej od 1 stycznia",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSkp3dUg2NkpMbjFiY1JtbUhpUEh6SWpYMG10TTd1N0R4bTQtQ19iVmdILXZ0dDF0b2xjYi1nd1hKR002eGMyMC1SNVRNSFBtbkpwMFV2bXU0TjBVS1VCcEdnZmRpU25mLVQydHNnbUN4MkdoWE5DSkI2Q182cTVPaTNQNHIwVzd2UzVnYjJQM3hYd3JBaUszaW04OUxaaGZFMk1R?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS0wzbFFhYTlBOFFPcDlDb1FlWVZuYXR4WDBmQnFINEJzOVNreFJUODl5dGNDWng3S0lYUEt3cHBqc2h5MXZuZ3N5MTNNc1V6V1hFdGd4eURBRFB3RzBZaHdUdkprbTRWY0lSUnVMeGRnekhieDljNGZibVA3Z1NHeTRzQWdkb1ZsblRnX1NvOGxHS2g5aVRfc3hSaWUwTGhlX29NYUtiVzJiVGdhRVJpQjNpck1QSzFmNVE?oc=5",
       "published_at": "2026-12-31T07:09+01:00",
-      "impact": 1
+      "impact": 2
     },
     {
       "id": "3052b80cffc54201",
@@ -2449,6 +2451,14 @@
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORWw1UzJ5SURsRGNMTlVIQmFQMjA1RVh5YTVXOURSZElIWmo3YWpHRGozVTNtbm9RazJYUTRfeXhtakNoMHY3aE0ySVFWLWlVT21oUlU3V3UyNDZmVG8wVlRWQThZWmxITWNoX0wwYVJkMXBiWk54ajQ2emhwTDY4S1JYUHU0Yjc1SkxLSGd2eVhQNm5lX3lRR0xvOE1yVmdoS2ZRUmxRYlpsWWpULWV2OVJB?oc=5",
       "published_at": "2026-12-31T08:26+01:00",
       "impact": 1
+    },
+    {
+      "id": "c56b5700269f406b",
+      "title_original": "Global copper stocks soar as U.S. tariff decision lifts metal prices",
+      "title_pl": "Globalne zapasy miedzi rosną po decyzji celnej USA podnoszącej ceny metali",
+      "url": "https://www.investing.com/news/stock-market-news/chinese-copper-stocks-surge-as-us-tariff-decision-lifts-metal-prices-5108460",
+      "published_at": "2026-12-31T09:25+01:00",
+      "impact": 3
     }
   ],
   "push_retry": {}

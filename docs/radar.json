@@ -1,70 +1,97 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-31T09:25:52+01:00",
-  "updated_time_pl": "09:25",
-  "updated_label": "Aktualizacja: 09:25 (czas PL)",
+  "updated_at": "2026-12-31T09:31:21+01:00",
+  "updated_time_pl": "09:31",
+  "updated_label": "Aktualizacja: 09:31 (czas PL)",
   "market": {
     "symbol": "NQ=F",
-    "label": "US100 (NQ=F · CNBC · notowanie z 09:24, sprzed 1 min · nie XTB)",
-    "price": 27711.0,
-    "price_pl": "27 711,0",
+    "label": "US100 (NQ=F · CNBC · notowanie z 09:29, sprzed 2 min · nie XTB)",
+    "price": 27731.0,
+    "price_pl": "27 731,0",
     "prev_close": 27795.5,
-    "change_pct": -0.304,
-    "change_pl": "-0,30% · vs NQ=F na zamknięciu sesji USA",
+    "change_pct": -0.232,
+    "change_pl": "-0,23% · vs NQ=F na zamknięciu sesji USA",
     "market_open": true,
     "data_stale": false,
     "status": "OTWARTY",
-    "last_trade_pl": "31.12.2026 09:24",
-    "last_trade_ts": 1798705440,
+    "last_trade_pl": "31.12.2026 09:29",
+    "last_trade_ts": 1798705740,
     "day_high": 27884.0,
     "day_low": 27678.5,
     "data_ok": true,
-    "note": "Cena kontraktu futures NQ=F z CNBC: notowanie z 09:24, sprzed 1 min; może różnić się od XTB. Tendencja i strzałka 'teraz' są liczone z NQ=F. Zmiana vs NQ=F na zamknięciu sesji USA: 27 795,50.",
+    "note": "Cena kontraktu futures NQ=F z CNBC: notowanie z 09:29, sprzed 2 min; może różnić się od XTB. Tendencja i strzałka 'teraz' są liczone z NQ=F. Zmiana vs NQ=F na zamknięciu sesji USA: 27 795,50.",
     "live_qqq": null,
     "change_reference": "vs NQ=F na zamknięciu sesji USA",
-    "delay_minutes": 1,
+    "delay_minutes": 2,
     "price_provider": "CNBC",
     "day_range_source": "NQ=F",
     "day_range_provider": "CNBC",
     "change_basis": {
       "symbol": "NQ=F",
-      "price": 27711.0,
+      "price": 27731.0,
       "reference": 27795.5
     },
-    "futures_selection": {
-      "Yahoo Finance": "2026-12-31T09:04:56+01:00",
-      "CNBC": "2026-12-31T09:24:00+01:00",
-      "selected": "CNBC"
+    "futures_feed": {
+      "problem": "cena NQ=F z Yahoo ma 26 min",
+      "attempts": [
+        "Yahoo 5m/2d: błąd ValueError",
+        "Yahoo 15m/1d query2: błąd ValueError",
+        "CNBC 1m: aktualne",
+        "CNBC notowanie: aktualne"
+      ],
+      "resolved_by": "CNBC @ND.1 1D"
     }
   },
   "trend": {
     "status": "SPADKOWY",
-    "basis": "Trend: NQ=F (notowanie z 09:24, sprzed 1 min) · 15m",
-    "detail": "EMA20 < EMA50 · RSI 37",
-    "ema5": 27708.06,
-    "ema20": 27748.39,
-    "ema50": 27797.18,
-    "rsi14": 37.3,
-    "atr14": 33.1,
-    "ema_gap_atr": -1.474,
-    "ema20_slope_1h": -22.93,
-    "close_15m": 27711.0,
-    "strength": 0,
+    "basis": "Trend: NQ=F (notowanie z 09:29, sprzed 2 min) · 15m",
+    "detail": "EMA20 < EMA50 · RSI 43",
+    "ema5": 27714.72,
+    "ema20": 27750.3,
+    "ema50": 27797.97,
+    "rsi14": 42.8,
+    "atr14": 34.55,
+    "ema_gap_atr": -1.38,
+    "ema20_slope_1h": -21.02,
+    "close_15m": 27731.0,
+    "strength": 8,
     "confirmed": true,
-    "edge_strong": true,
+    "edge_strong": false,
     "interval": "15m",
     "source": "NQ=F",
     "move_now": {
       "status": "KONSOLIDACJA",
       "label": "teraz",
       "basis": "1m · ostatnie 25 min · NQ=F",
-      "bar_ts": 1798705440,
-      "range_high": 27732.75,
+      "bar_ts": 1798705740,
+      "range_high": 27738.0,
       "range_low": 27678.5,
       "source": "NQ=F"
     }
   },
   "news": [
+    {
+      "id": "c56b5700269f406b",
+      "source": "Investing.com Stocks",
+      "url": "https://www.investing.com/news/stock-market-news/chinese-copper-stocks-surge-as-us-tariff-decision-lifts-metal-prices-5108460",
+      "title_original": "Global copper stocks soar as U.S. tariff decision lifts metal prices",
+      "published_at": "2026-12-31T09:25+01:00",
+      "time_pl": "09:25",
+      "title_pl": "Globalne zapasy miedzi rosną po decyzji celnej USA podnoszącej ceny metali",
+      "summary_pl": "Nowe cła na surowce podnoszą koszty produkcji, co jest niekorzystne dla US100. Wzrost cen surowca lub lokalnych spółek nie oznacza korzyści dla indeksu.",
+      "category": "MAKRO",
+      "impact": 3,
+      "direction": "SPADKOWY",
+      "ai": "fallback",
+      "pierwsza_publikacja": "2026-12-31T08:31+00:00",
+      "wplyw_spozniona": false,
+      "wplyw": 3,
+      "wplyw_pl": "średni",
+      "wplyw_powod": "cła",
+      "sentiment_pl": "NIEKORZYSTNA",
+      "translated_by": "mt",
+      "server_verified": true
+    },
     {
       "id": "d2ae41821d2a0fa8",
       "source": "Google News Geopolitics / Cryptonews",
@@ -141,13 +168,12 @@
       "summary_pl": "Ogólny opis ruchu rynku z chwili publikacji; nie odpowiada obecnemu ruchowi indeksu.",
       "category": "RYNEK",
       "impact": 1,
-      "direction": "NEUTRALNY",
+      "direction": "WZROSTOWY",
       "ai": "fallback",
       "translated_by": "mt",
       "pierwsza_publikacja": "2026-12-31T08:16+00:00",
       "wplyw_spozniona": true,
-      "sentiment_pl": "NEUTRALNA",
-      "market_contradiction": true,
+      "sentiment_pl": "KORZYSTNA",
       "wplyw": 1,
       "wplyw_pl": "minimalny",
       "wplyw_powod": "opis rynku (spóźniona, agregator)",
@@ -191,7 +217,6 @@
       "pierwsza_publikacja": "2026-12-31T07:11+00:00",
       "wplyw_spozniona": true,
       "sentiment_pl": "NEUTRALNA",
-      "market_contradiction": true,
       "wplyw": 1,
       "wplyw_pl": "minimalny",
       "wplyw_powod": "megaspółka / AI (spóźniona, agregator)",
@@ -238,27 +263,6 @@
       "wplyw_powod": "ograniczenia eksportu chipów (spóźniona)",
       "sentiment_pl": "NEUTRALNA",
       "translated_by": "mt",
-      "server_verified": true
-    },
-    {
-      "id": "4ea6516433e2c6d3",
-      "source": "Google News Geopolitics / Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSkp3dUg2NkpMbjFiY1JtbUhpUEh6SWpYMG10TTd1N0R4bTQtQ19iVmdILXZ0dDF0b2xjYi1nd1hKR002eGMyMC1SNVRNSFBtbkpwMFV2bXU0TjBVS1VCcEdnZmRpU25mLVQydHNnbUN4MkdoWE5DSkI2Q182cTVPaTNQNHIwVzd2UzVnYjJQM3hYd3JBaUszaW04OUxaaGZFMk1R?oc=5",
-      "title_original": "Trump imposes 15% tariff on refined copper imports from January 1",
-      "published_at": "2026-12-31T07:09+01:00",
-      "time_pl": "07:09",
-      "title_pl": "Trump nakłada 15% cło na import miedzi rafinowanej od 1 stycznia",
-      "summary_pl": "Nowe cła handlowe potęgują obawy inflacyjne i wpływają na nastroje w globalnym handlu.",
-      "category": "RYNEK",
-      "impact": 1,
-      "direction": "SPADKOWY",
-      "ai": "gemini",
-      "pierwsza_publikacja": "2026-12-31T06:51+00:00",
-      "wplyw_spozniona": true,
-      "wplyw": 1,
-      "wplyw_pl": "minimalny",
-      "wplyw_powod": "cła (spóźniona, agregator)",
-      "sentiment_pl": "NIEKORZYSTNA",
       "server_verified": true
     },
     {
@@ -340,7 +344,6 @@
       "pierwsza_publikacja": "2026-12-30T23:08+00:00",
       "wplyw_spozniona": false,
       "sentiment_pl": "NIEKORZYSTNA",
-      "market_contradiction": true,
       "wplyw": 2,
       "wplyw_pl": "niski",
       "wplyw_powod": "megaspółka / AI (agregator)",
@@ -369,42 +372,41 @@
     }
   ],
   "analysis": {
-    "text_pl": "(09:25) NQ=F: 27 711,0 (-0,30% dziś), CNBC, notowanie z 09:24, sprzed 1 min, nie XTB. W ostatnich 60 minutach od 08:24 indeks spadek o 12 pkt (-0,05%), a od 08:54 zyskał 8 pkt (+0,03%) do poziomu 27 711,0. Szczyt dnia wyniósł 27 884,0 o 03:45, a dołek 27 678,5 o 09:15 według NQ=F. Najbliższe wsparcie w skali NQ=F to 27 678,5, a opór 27 748,4 (EMA20), przy czym tendencja 15m jest spadkowa i przewagę mają sprzedający. O godzinie 07:20 podano wiadomość: „Armia Iranu: 7 tankowców zapaliło się po uderzeniu min w Cieśninie Ormuz”, a dalej o 14:30 zaplanowano Wnioski o zasiłek dla bezrobotnych i należy uważać na test poziomu wsparcia.",
-    "source": "gemini",
-    "generated_at_pl": "09:25",
-    "generated_at": "2026-12-31T08:25:52+00:00",
+    "text_pl": "(09:31) NQ=F: 27 731,0 (-0,23% dziś), CNBC, notowanie z 09:29, sprzed 2 min, nie XTB; ostatnio +20 pkt w 30 min, +27 pkt w 60 min; zakres dnia 27 678,5 (09:15) do 27 884,0 (03:45) według NQ=F. Najbliższe poziomy w skali NQ=F: wsparcie 27 678,5 (dołek dnia z 09:15), opór 27 750,3 (EMA20). Tendencja 15m jest umiarkowanie spadkowa, ale bez wyraźnej przewagi sprzedających (RSI 43). Ostatnia ważna wiadomość (09:25): „Globalne zapasy miedzi rosną po decyzji celnej USA podnoszącej ceny metali”; dalej uwaga na Wnioski o zasiłek dla bezrobotnych o 14:30.",
+    "source": "fallback",
+    "generated_at_pl": "09:31",
+    "generated_at": "2026-12-31T08:31:27+00:00",
     "concrete": true,
     "analysis_version": 8,
     "facts_sig": {
-      "price": 27711.0,
+      "price": 27731.0,
       "trend": "SPADKOWY",
       "move_now": "KONSOLIDACJA",
       "price_symbol": "NQ=F",
       "headline_ids": [],
       "selected_news": [
-        "82071ae5ad9dd285",
+        "c56b5700269f406b",
         ""
       ],
       "price_provider": "CNBC"
     },
-    "refresh_reason": "ruch ceny",
+    "refresh_reason": "dane publikowanej aktualizacji",
     "verified_levels": [
-      27711.0,
+      27731.0,
       27795.5,
       27884.0,
       27678.5,
-      27748.4,
-      27797.2,
-      27748.4,
+      27750.3,
+      27798.0,
+      27750.3,
       27764.5,
       27678.5,
       27631.0
     ],
-    "gemini_quote_pl": "NQ=F: 27 711,0 (-0,30% dziś), CNBC, notowanie z 09:24, sprzed 1 min, nie XTB",
     "snapshot": {
-      "updated_at": "2026-12-31T09:25:52+01:00",
-      "quote_pl": "NQ=F: 27 711,0 (-0,30% dziś), CNBC, notowanie z 09:24, sprzed 1 min, nie XTB",
-      "trend_strong": true
+      "updated_at": "2026-12-31T09:31:21+01:00",
+      "quote_pl": "NQ=F: 27 731,0 (-0,23% dziś), CNBC, notowanie z 09:29, sprzed 2 min, nie XTB",
+      "trend_strong": false
     }
   },
   "meta": {
@@ -428,7 +430,7 @@
       "Google News Nasdaq: 100",
       "Google News Fed: 100",
       "Google News Big Tech: 100",
-      "Google News Geopolitics: 77",
+      "Google News Geopolitics: 72",
       "Federal Reserve: 20"
     ],
     "push_sent": [],
@@ -680,35 +682,51 @@
       "Nvidia vs. SpaceX: My Prediction Is That a $10,000 Investment in This Stock Will Be Worth More by Year-End 2027": "2026-12-30T20:00:02+00:00",
       "Prediction: Here's What a $12,000 Investment in Nvidia Stock Could Be Worth by the End of 2027": "2026-12-30T21:38:01+00:00",
       "AMD Stock Has Beaten Nvidia Stock This Year. Can It Crush Its Rival Once Again in 2027?": "2026-12-30T19:22:00+00:00",
-      "Should You Forget Anthropic and Buy Nvidia Instead?": "2026-12-30T20:14:02+00:00"
+      "Should You Forget Anthropic and Buy Nvidia Instead?": "2026-12-30T20:14:02+00:00",
+      "Trump imposes 15% tariff on refined copper imports from January 1": "2026-12-31T06:09:00+00:00"
     }
   },
   "health": {
-    "status": "ok",
-    "checked_at": "2026-12-31T09:25:57+01:00",
-    "message_pl": "Automatyczna kontrola danych: wszystko w porządku.",
-    "issues": [],
+    "status": "warning",
+    "checked_at": "2026-12-31T09:31:27+01:00",
+    "message_pl": "Radar działa z ograniczeniami: Problem z podstawowym kanałem kontraktów: cena NQ=F z Yahoo ma 26 min. Radar automatycznie używa zapasowych danych: CNBC @ND.1 1D.",
+    "issues": [
+      {
+        "code": "futures_feed",
+        "severity": "critical",
+        "message": "Problem z podstawowym kanałem kontraktów: cena NQ=F z Yahoo ma 26 min. Radar automatycznie używa zapasowych danych: CNBC @ND.1 1D.",
+        "auto_fallback": true,
+        "fallback_source": "CNBC @ND.1 1D"
+      }
+    ],
     "auto_fixes": [
-      "uzgodniono kierunek lub opis wiadomości"
+      "automatyczne źródło zapasowe: CNBC @ND.1 1D"
     ],
     "price_checks": [
       {
         "source": "^NDX",
         "type": "cena kontraktu względem indeksu",
-        "difference_pct": 0.565,
+        "difference_pct": 0.638,
+        "ok": true
+      },
+      {
+        "source": "CNBC",
+        "type": "ta sama cena",
+        "price": 27696.75,
+        "difference_pct": 0.124,
         "ok": true
       }
     ],
     "periodic": {
-      "checked_at": "2026-12-31T07:31:32+00:00",
+      "checked_at": "2026-12-31T08:31:27+00:00",
       "cnbc": {
         "source": "CNBC",
         "symbol": "NQ=F",
-        "price": 27716.0,
-        "time": "2026-12-31T02:21:26-05:00",
+        "price": 27696.75,
+        "time": "2026-12-31T03:21:18-05:00",
         "previous_close": 27819.25
       },
-      "pages_updated_at": "2026-12-31T08:25:55+01:00",
+      "pages_updated_at": "2026-12-31T09:25:52+01:00",
       "official_calendar": {
         "checked_at": "2026-12-31T02:41:21+00:00",
         "events": [
@@ -730,7 +748,7 @@
       "cnbc_mismatch": false
     },
     "alerts": {},
-    "prepublish_at": "2026-12-31T09:25:57+01:00"
+    "prepublish_at": "2026-12-31T09:31:27+01:00"
   },
   "suppressed_phone_news": [
     "White House: tariff terms, applicable percentage thresholds to Haiti under section 213a of CBERA effective through Dec. 31, 2028",
@@ -771,6 +789,7 @@
     "Nvidia vs. SpaceX: My Prediction Is That a $10,000 Investment in This Stock Will Be Worth More by Year-End 2027",
     "Prediction: Here's What a $12,000 Investment in Nvidia Stock Could Be Worth by the End of 2027",
     "AMD Stock Has Beaten Nvidia Stock This Year. Can It Crush Its Rival Once Again in 2027?",
-    "Should You Forget Anthropic and Buy Nvidia Instead?"
+    "Should You Forget Anthropic and Buy Nvidia Instead?",
+    "Trump imposes 15% tariff on refined copper imports from January 1"
   ]
 }
