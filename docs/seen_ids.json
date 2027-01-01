@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-01T15:16:24+00:00",
+  "updated_at": "2027-01-01T15:21:00+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -592,7 +592,8 @@
     "e0331058f101fb10": "2027-01-01T14:46:00+00:00",
     "fe9ed46c19085f2e": "2027-01-01T14:46:00+00:00",
     "2e4ff0887eab8e82": "2027-01-01T14:46:00+00:00",
-    "3230e7efbd29f3bf": "2027-01-01T14:51:01+00:00"
+    "3230e7efbd29f3bf": "2027-01-01T14:51:01+00:00",
+    "97e14db9aee6f692": "2027-01-01T15:21:00+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -1171,7 +1172,8 @@
     "British Authority: Tanker Reports Explosion off Sohar, Oman": "Brytyjskie władze: Z tankowca nadeszły doniesienia o wybuchu u wybrzeży Sohar w Omanie",
     "Ukmto: Report of incident 9 nm north of Sohar, Oman": "Ukmto: Zgłoszenie incydentu 9 mil morskich na północ od Soharu w Omanie",
     "Stocks slump, dollar jumps as inflation boosts US rate hike bets": "Spadek cen akcji, skok kursu dolara w związku ze wzrostem inflacji i zwiększeniem zakładów na podwyżkę stóp procentowych w USA",
-    "Microsoft Stock: The AI Payoff Is Starting To Show (Rating Upgrade) (NASDAQ:MSFT)": "akcje Microsoftu: zaczynają być widoczne korzyści płynące ze sztucznej inteligencji (podwyższenie ratingu) (NASDAQ:MSFT)"
+    "Microsoft Stock: The AI Payoff Is Starting To Show (Rating Upgrade) (NASDAQ:MSFT)": "akcje Microsoftu: zaczynają być widoczne korzyści płynące ze sztucznej inteligencji (podwyższenie ratingu) (NASDAQ:MSFT)",
+    "Magnificent Seven Lose Their Luster in 2026, Posting Just 0.1% Gain for the Year and Trailing the Broader Market, with Nvidia Plunging More Than 27% at the Bottom": "Siedmiu wspaniałych traci swój blask w 2026 r., odnotowując zaledwie 0,1% zysku w skali roku i pozostając w tyle za szerszym rynkiem, przy czym Nvidia spada na dno o ponad 27%"
   },
   "notified_events": [
     {
