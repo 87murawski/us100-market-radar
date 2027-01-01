@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-01T19:01:30+00:00",
+  "updated_at": "2027-01-01T19:05:47+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -1391,30 +1391,6 @@
     }
   ],
   "seen_news": [
-    {
-      "id": "8af5d47b4da1a66c",
-      "title_original": "Treasury yields inch lower as investors assess Fed minutes",
-      "title_pl": "Rentowności obligacji skarbowych nieco niższe, w miarę jak inwestorzy oceniają protokoły Fed",
-      "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
-      "published_at": "2026-12-30T20:04+01:00",
-      "impact": 3
-    },
-    {
-      "id": "2a55d59910379f5f",
-      "title_original": "Fed Minutes: Many participants observed financial conditions had tightened somewhat, but on balance were not restraining aggregate demand",
-      "title_pl": "Protokół Fed: Wielu uczestników zaobserwowało, że warunki finansowe nieco się zaostrzyły, ale w sumie nie ograniczały one zagregowanego popytu",
-      "url": "https://www.financialjuice.com/News/9912017/Fed-Minutes-Many-participants-observed-financial-conditions-had-tightened-somewhat-but-on-balance-were-not-restraining-aggregate-demand.aspx?xy=rss",
-      "published_at": "2026-12-30T20:02+01:00",
-      "impact": 3
-    },
-    {
-      "id": "6dfe2e60419f6453",
-      "title_original": "Fed Officials See More Rate Hikes As Inflation Progress Stalls",
-      "title_pl": "Urzędnicy Fed widzą więcej podwyżek stóp procentowych, ponieważ postępy w walce z inflacją wyhamowały",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNX1YyOUpXMGVpeFY4MUMxMmdPMHZYa1lzUXI5UmlDM3ZMWEpaZU5HY2FkOUZYckY5cThIRlhicUQ4bGE5ZlhoaElCVFhLRGJJdmVPcS12VWNSUjZYR2M3dG1MVmV2UnN4d0hFQ0l5Z0d5QU9vVi1LNnVjSHIzc3pQb0EtZVpQU1FrdGwzRmJNYVM4ZkFMaktwOGlfYkR4TkZqcExUcUxqYlQwWHFxTVU2N1R3aDR6cFIzRnc?oc=5",
-      "published_at": "2026-12-30T20:04+01:00",
-      "impact": 1
-    },
     {
       "id": "603d67c327295464",
       "title_original": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern",
