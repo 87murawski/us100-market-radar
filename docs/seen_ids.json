@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-01T11:55:47+00:00",
+  "updated_at": "2027-01-01T11:59:03+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -1388,14 +1388,6 @@
       "url": "https://finance.yahoo.com/technology/ai/articles/cybersecurity-stocks-rise-alphabet-discloses-150744207.html?.tsrc=rss",
       "published_at": "2026-12-30T16:07+01:00",
       "impact": 2
-    },
-    {
-      "id": "1993e16281b0cacb",
-      "title_original": "Wall Street Sees 81% Upside for Micron Despite 17% Slide",
-      "title_pl": "Wall Street widzi 81% wzrost dla Microna pomimo 17% spadku",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPazFzd2UxWG5oMjFONl9mX0RwS0FHYTBtbXN2bmZEUkd3R0k5aTNaWk9BUWdvckNLci1IVHMyRVBmX29UVUpUX3hUUmtfTHRHN2V3MVlmdW8tN1ZrOW94VzlZQThJXzZKcC04QlNJZm04WWJxWnRjUHprRHVYMVllSXVYVmtIVzBmaFgxaGx1ZE41dzRrdkwzOG1BMGQ2cE1rWVVHU3A0VDZYVlhTV2ZjZHFKa0s?oc=5",
-      "published_at": "2026-12-30T12:57+01:00",
-      "impact": 1
     },
     {
       "id": "30be73650dd18f3b",
