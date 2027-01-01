@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-01T13:35:44+00:00",
+  "updated_at": "2027-01-01T13:40:56+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -1491,14 +1491,6 @@
       "title_pl": "Ataki Trumpa na Kubie podnoszą stawkę Rubio w 2028 r",
       "url": "https://www.cnbc.com/2026/12/30/trump-cuba-rubio-vance-2028-republican-megadonors.html",
       "published_at": "2026-12-30T14:48+01:00",
-      "impact": 3
-    },
-    {
-      "id": "420dbe75a85bcf96",
-      "title_original": "Russian strike temporarily halts gas flows via Ukraine - Operator",
-      "title_pl": "Rosyjski atak tymczasowo wstrzymuje przepływ gazu przez Ukrainę - operator",
-      "url": "https://www.financialjuice.com/News/9911723/Russian-strike-temporarily-halts-gas-flows-via-Ukraine---Operator.aspx?xy=rss",
-      "published_at": "2026-12-30T14:39+01:00",
       "impact": 3
     },
     {
