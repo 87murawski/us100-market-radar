@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-01T19:11:04+00:00",
+  "updated_at": "2027-01-01T19:16:02+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -611,7 +611,8 @@
     "0be2b462f01563d6": "2027-01-01T18:11:03+00:00",
     "689d1d79aefe4232": "2027-01-01T18:28:32+00:00",
     "50cd09780a0d29c5": "2027-01-01T18:41:04+00:00",
-    "3cd9fbc54727a7a9": "2027-01-01T18:41:04+00:00"
+    "3cd9fbc54727a7a9": "2027-01-01T18:41:04+00:00",
+    "ae7a7db20314fdd0": "2027-01-01T19:16:02+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -1209,7 +1210,8 @@
     "UKMTO: unidentified projectile reaches sea near tanker": "UKMTO: niezidentyfikowany pocisk dotarł do morza w pobliżu tankowca",
     "UKMTO: report of incident 10 nm north of Sohar, Oman received": "UKMTO: otrzymano raport o incydencie 10 mil morskich na północ od Sohar w Omanie",
     "Brent Crude Oil Price Jumps After Attack on Iran’s South Pars Field": "Cena ropy Brent gwałtownie rośnie po ataku na irańskie pole South Pars",
-    "Unidentified projectile lands near tanker off coast of Oman: UKMTO": "Niezidentyfikowany pocisk spada w pobliżu tankowca u wybrzeży Omanu: UKMTO"
+    "Unidentified projectile lands near tanker off coast of Oman: UKMTO": "Niezidentyfikowany pocisk spada w pobliżu tankowca u wybrzeży Omanu: UKMTO",
+    "Manufacturing PMI and Fed’s Barr among economic events due Monday": "Wskaźnik PMI dla przemysłu wytwórczego i przemówienie Barr z Fedu wśród wydarzeń gospodarczych zaplanowanych na poniedziałek"
   },
   "notified_events": [
     {
