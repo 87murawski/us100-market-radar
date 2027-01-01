@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-01T11:41:01+00:00",
+  "updated_at": "2027-01-01T11:45:59+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -1550,14 +1550,6 @@
       "impact": 1
     },
     {
-      "id": "d3816c1344dfdec7",
-      "title_original": "Wall Street looks for clues on next rate hike",
-      "title_pl": "Wall Street szuka wskazówek co do kolejnej podwyżki stóp",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSDRVTlNhNHBoS190X0M2cGVKa3hkZWNQUks0anVmeERubG5Ca1VqdEtlTm1FTEdRUnl2RlhFR01sZzRfMWcycC1wVXJBSzB6TFJhbGxuUVdxN2otYjJBbG1IZEplRE55Y3RMRDdhMEdVRXFRQ09IVGUyM3g0VndZT3pR0gGHAUFVX3lxTE9DNTZJTHZtUHczcXB4NnN1VWRoTUtWSEtSQng0aEZxVkRZX252eE9xX3Rnd1V5OWFUQmRjVGcwRUdlZFFCWGhkSC1aNFpOMkU5alF0RmVrckZybnBjT29CdTlncmVyS0xrVXJqSEpJSXBkbFR0dmIybzFNUW40MmZVbFdQcGZzRQ?oc=5",
-      "published_at": "2026-12-30T12:43+01:00",
-      "impact": 1
-    },
-    {
       "id": "27ab1ab84ce0a951",
       "title_original": "EIA: US distillate stocks hit 10-mth high, PADD3 nears pre-war levels",
       "title_pl": "EIA: Zapasy olejów opałowych w USA osiągnęły najwyższy poziom od 10 miesięcy, PADD3 zbliża się do poziomów sprzed wojny",
@@ -2509,9 +2501,9 @@
       "id": "c11aa84bb22bcae6",
       "title_original": "The Fed Now Lists an AI Spending Pullback as a Risk to the Economy, and Nvidia Stock Is Down 27%",
       "title_pl": "Fed wymienia spadek wydatków na AI jako ryzyko, akcje Nvidii w dół",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZmc2LU5zYkg5b3pWTkRCQ1FlQWxFUWE3SVFhVEdtU1FwSlBNczNtdUw0a2N0NU1uNk9Lb0JiX2ZGRDZ1RTdCM0Zzd2VndjdBVVVzNDR1QzkydDQzUFpCT2tORWtFd0tvZENnRXJOOTV6aDBaeWVYVHpCUjRtempQOV9wQWRlWkQwOWJEcW84YmRKWGhS?oc=5",
+      "url": "https://247wallst.com/investing/2026/12/31/the-fed-now-lists-an-ai-spending-pullback-as-a-risk-to-the-economy-and-nvidia-stock-is-down-27/?.tsrc=rss",
       "published_at": "2026-12-31T18:32+01:00",
-      "impact": 1
+      "impact": 2
     },
     {
       "id": "d92cdc50ceaa1945",
