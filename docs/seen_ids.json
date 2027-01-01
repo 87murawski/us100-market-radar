@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-01T06:26:06+00:00",
+  "updated_at": "2027-01-01T06:31:21+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -560,7 +560,8 @@
     "fbcaf84f47d1c4ce": "2027-01-01T05:35:43+00:00",
     "309790592a46db01": "2027-01-01T05:46:01+00:00",
     "ba654c31c73cfea5": "2027-01-01T05:51:05+00:00",
-    "d303e19a84f98214": "2027-01-01T06:23:01+00:00"
+    "d303e19a84f98214": "2027-01-01T06:23:01+00:00",
+    "fd1b895d6f710845": "2027-01-01T06:31:21+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -1108,7 +1109,8 @@
     "Nasdaq, Dow Jones, S&P 500 Fall for Fourth Session as Wall Street Ends 2026 Lower; 3 Factors Behind the Sell-Off": "Nasdaq, Dow Jones, S&P 500 spadają na czwartą sesję wraz ze spadkiem na Wall Street w 2026 r.; 3 czynniki stojące za wyprzedażą",
     "Broadcom, Marvell or Google? Michael Burry Picks a Winner on Nvidia’s Fall": "Broadcom, Marvell czy Google? Michael Burry wybiera zwycięzcę po upadku Nvidii",
     "Nvidia (NVDA) Registers a Bigger Fall Than the Market: Important Facts to Note": "Nvidia (NVDA) odnotowuje spadek większy niż rynek: ważne fakty, na które warto zwrócić uwagę",
-    "NVIDIA shares fall 28% in one year; Wall Street bets on a rebound": "Akcje NVIDIA spadają o 28% w ciągu jednego roku; Wall Street stawia na odbicie"
+    "NVIDIA shares fall 28% in one year; Wall Street bets on a rebound": "Akcje NVIDIA spadają o 28% w ciągu jednego roku; Wall Street stawia na odbicie",
+    "Stocks end tumultuous year on a low note, oil surges on Iran war fears": "Giełdy kończą burzliwy rok na niskim poziomie, wzrosty cen ropy wynikają z obaw związanych z wojną w Iranie"
   },
   "notified_events": [
     {
@@ -2871,6 +2873,14 @@
       "title_pl": "Akcje NVIDIA spadają o 28% w ciągu jednego roku; Wall Street stawia na odbicie",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1fLTBKeU82bENpNWdsTUZHaUN5WmZ1R1VDckpzQ3lQYVByV01FUFNjZklLLWVRWFh5MkNiNkNaLU1UYnU5X3E3cVlGbEhCOXFvWFdMTWk5d1VaY25JREduUFl3?oc=5",
       "published_at": "2027-01-01T06:50+01:00",
+      "impact": 1
+    },
+    {
+      "id": "fd1b895d6f710845",
+      "title_original": "Stocks end tumultuous year on a low note, oil surges on Iran war fears",
+      "title_pl": "Giełdy kończą burzliwy rok na niskim poziomie, wzrosty cen ropy wynikają z obaw związanych z wojną w Iranie",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPdFdSNUdneExxTHBPMVlJbWhwdnF4cURfd3hnaHh6V3B6T0JUc0RJN0JSSE5YWDBEY3NyN0tfMWMzd2VnLVNKa3A4ZHphV0F0eUQwZHcwUjRaR0poNEZNVGI5aFJLcmYyME1kZFF2LWZEcUpSSENhSUtpTzE2ZG5zTGhlVXk5cE1vUERJdlZiMk1oM0p0bUxFOTk2NEg2M1Z4bWpxMHhsTUowdmc1QXJZWEFkMTFacnpSa1JtcW5mWWlkMzFLVUJGZjFjcjJjQQ?oc=5",
+      "published_at": "2026-12-31T23:46+01:00",
       "impact": 1
     }
   ],
