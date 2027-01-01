@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2027-01-01T19:41:04+01:00",
-  "updated_label": "Historia zaktualizowana: 01.01.2027 19:41 (czas PL)",
+  "updated_at": "2027-01-01T20:20:57+01:00",
+  "updated_label": "Historia zaktualizowana: 01.01.2027 20:20 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2027-01-01T18:41:04+00:00",
   "last_headline_attempt_at": "2027-01-01T18:41:04+00:00",
@@ -46,6 +46,26 @@
       "source": "FinancialJuice",
       "url": "https://www.financialjuice.com/News/9913767/UK-foreign-office-UK-personnel-in-Iran-temporarily-pulled-amid-security-concerns.aspx?xy=rss",
       "ai": "gemini"
+    },
+    {
+      "id": "694434225fd70ac5",
+      "title_pl": "Ta 1 akcja z sektora energetycznego od 2021 roku przewyższa wynikami akcje Nvidii i właśnie odnotowała 8. rok z kolei wzrostu wartości.",
+      "title_original": "This 1 Power Stock Has Beaten Nvidia Since 2021 and Just Had Its 8th Straight Up Year",
+      "summary_pl": "Wiadomość rynkowa (Yahoo Finance NVDA) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "category": "RYNEK",
+      "impact": 2,
+      "direction": "NEUTRALNY",
+      "wplyw": 2,
+      "wplyw_pl": "niski",
+      "wplyw_powod": "megaspółka / AI (spóźniona)",
+      "wplyw_spozniona": true,
+      "pierwsza_publikacja": "2027-01-01T19:20+00:00",
+      "sentiment_pl": "NEUTRALNA",
+      "published_at": "2027-01-01T16:57+01:00",
+      "datetime_pl": "01.01.2027 16:57",
+      "source": "Yahoo Finance NVDA",
+      "url": "https://247wallst.com/investing/2027/01/01/this-1-power-stock-has-beaten-nvidia-since-2021-and-just-had-its-8th-straight-up-year/?.tsrc=rss",
+      "ai": "fallback"
     },
     {
       "id": "1cfe5afd80ecc29e",
@@ -4176,9 +4196,9 @@
     {
       "date": "2027-01-01",
       "date_pl": "piątek, 01.01.2027",
-      "headline_pl": "Trump zapowiada cła na kanadyjskie samochody, a na Bliskim Wschodzie rosną napięcia wokół tankowców",
-      "headline_source": "gemini",
-      "items_sig": "7f7f67bf92a2",
+      "headline_pl": "Prezydent Trump zapowiada 35-procentowe cło na kanadyjski import samochodowy; UKMTO: niezidentyfikowany pocisk dotarł do morza w pobliżu tankowca",
+      "headline_source": "fallback",
+      "items_sig": "629a9338023e",
       "items": [
         {
           "id": "50cd09780a0d29c5",
@@ -4219,6 +4239,26 @@
           "source": "FinancialJuice",
           "url": "https://www.financialjuice.com/News/9913767/UK-foreign-office-UK-personnel-in-Iran-temporarily-pulled-amid-security-concerns.aspx?xy=rss",
           "ai": "gemini"
+        },
+        {
+          "id": "694434225fd70ac5",
+          "title_pl": "Ta 1 akcja z sektora energetycznego od 2021 roku przewyższa wynikami akcje Nvidii i właśnie odnotowała 8. rok z kolei wzrostu wartości.",
+          "title_original": "This 1 Power Stock Has Beaten Nvidia Since 2021 and Just Had Its 8th Straight Up Year",
+          "summary_pl": "Wiadomość rynkowa (Yahoo Finance NVDA) dotycząca spółek lub nastrojów na giełdzie USA.",
+          "category": "RYNEK",
+          "impact": 2,
+          "direction": "NEUTRALNY",
+          "wplyw": 2,
+          "wplyw_pl": "niski",
+          "wplyw_powod": "megaspółka / AI (spóźniona)",
+          "wplyw_spozniona": true,
+          "pierwsza_publikacja": "2027-01-01T19:20+00:00",
+          "sentiment_pl": "NEUTRALNA",
+          "published_at": "2027-01-01T16:57+01:00",
+          "datetime_pl": "01.01.2027 16:57",
+          "source": "Yahoo Finance NVDA",
+          "url": "https://247wallst.com/investing/2027/01/01/this-1-power-stock-has-beaten-nvidia-since-2021-and-just-had-its-8th-straight-up-year/?.tsrc=rss",
+          "ai": "fallback"
         },
         {
           "id": "1cfe5afd80ecc29e",
