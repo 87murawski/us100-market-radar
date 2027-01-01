@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-01T17:55:51+00:00",
+  "updated_at": "2027-01-01T18:01:33+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -606,7 +606,8 @@
     "5d5b6f7dbf591a33": "2027-01-01T17:13:32+00:00",
     "642a2fe784e2a0c4": "2027-01-01T17:13:32+00:00",
     "e9b137b3d6a4ca1b": "2027-01-01T17:41:21+00:00",
-    "67de4cf87cec2453": "2027-01-01T17:55:51+00:00"
+    "67de4cf87cec2453": "2027-01-01T17:55:51+00:00",
+    "966d97c1befcbe8d": "2027-01-01T18:01:33+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -1369,14 +1370,6 @@
     }
   ],
   "seen_news": [
-    {
-      "id": "c1e319a9bcabd092",
-      "title_original": "Wall Street falls, putting Santa rally under threat; eyes on upcoming Fed minutes",
-      "title_pl": "Wall Street spada, stawiając pod znakiem zapytania rajd św. Mikołaja; uwaga na protokół Fed",
-      "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-muted-after-wall-st-ends-lower-fed-mins-awaited-5106941",
-      "published_at": "2026-12-30T19:01+01:00",
-      "impact": 2
-    },
     {
       "id": "864be976fc43d956",
       "title_original": "Hackers unsuccessfully tried to compromise Anthropic at the same time as Google's breach - Source $GOOGL $ANT",
@@ -2824,7 +2817,7 @@
     {
       "id": "04c77f206bcc2e56",
       "title_original": "Declassified US intelligence assessment on drones: Cuba and Nicaragua developing uncrewed systems, rely heavily on China and possibly Russia for components and training",
-      "title_pl": "Wywiad USA: Kuba i Nikaragua rozwijają drony",
+      "title_pl": "Ocena wywiadu USA: Kuba i Nikikaragua rozwijają systemy bezzałogowe",
       "url": "https://www.financialjuice.com/News/9913730/Declassified-US-intelligence-assessment-on-drones-Cuba-and-Nicaragua-developing-uncrewed-systems-rely-heavily-on-China-and-possibly-Russia-for-components-and-training.aspx?xy=rss",
       "published_at": "2027-01-01T16:30+01:00",
       "impact": 3
@@ -2832,7 +2825,7 @@
     {
       "id": "fae8be59fdd81d0f",
       "title_original": "US intelligence assessment: North Korea has commissioned the upgrade of its drones, likely reacting to the precision and lethality of drones in Ukraine and Middle East",
-      "title_pl": "Wywiad USA: Korea Północna modernizuje drony po lekcjach z Ukrainy i Bliskiego Wschodu",
+      "title_pl": "Ocena wywiadu USA: Kore Północna modernizuje swoje drony",
       "url": "https://www.financialjuice.com/News/9913732/US-intelligence-assessment-North-Korea-has-commissioned-the-upgrade-of-its-drones-likely-reacting-to-the-precision-and-lethality-of-drones-in-Ukraine-and-Middle-East.aspx?xy=rss",
       "published_at": "2027-01-01T16:30+01:00",
       "impact": 3
