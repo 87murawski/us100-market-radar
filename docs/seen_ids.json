@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-01T06:11:01+00:00",
+  "updated_at": "2027-01-01T06:16:01+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -1620,14 +1620,6 @@
       "impact": 2
     },
     {
-      "id": "4a3dbc4f19ea40fa",
-      "title_original": "At 3 a.m. tonight, the Federal Reserve's final meeting minutes of the year may reveal the pace of interest-rate hikes, with markets pricing in roughly an 85% probability of a rate increase in January.",
-      "title_pl": "Rynki wyceniają 85% szans na podwyżkę stóp przez Fed w styczniu",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOd2FXbjlseFZETkZBQ1VPZ0RJalhCY3BhQUtIeVhfVHRvTXpnd1ZNcWtieVFsX3lfMUczZmMxQXVZYVFnRC1zcEtaeDVDUFozSERKNDVJRHpTbGljY1Z1cnh6NEN6d2lvVktjWWxCRkd1TUR6eDFPR3NrbkFvUXczcUduRVJNVEJRcHBKVVdNbDZJWERENWpKYmVn?oc=5",
-      "published_at": "2026-12-30T07:16+01:00",
-      "impact": 1
-    },
-    {
       "id": "27ab1ab84ce0a951",
       "title_original": "EIA: US distillate stocks hit 10-mth high, PADD3 nears pre-war levels",
       "title_pl": "EIA: Zapasy olejów opałowych w USA osiągnęły najwyższy poziom od 10 miesięcy, PADD3 zbliża się do poziomów sprzed wojny",
@@ -2738,7 +2730,7 @@
     {
       "id": "8721c780db9e6304",
       "title_original": "Factbox-Airlines suspend flights to Cuba following US military strikes",
-      "title_pl": "Linie lotnicze zawieszają loty na Kubę po amerykańskich uderzeniach militarne",
+      "title_pl": "Linie lotnicze zawieszają loty na Kubę po amerykańskich uderzeniach militarnych",
       "url": "https://www.investing.com/news/stock-market-news/factboxairlines-suspend-flights-to-cuba-following-us-military-strikes-5109185",
       "published_at": "2026-12-31T22:24+01:00",
       "impact": 5
