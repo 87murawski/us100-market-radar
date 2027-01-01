@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-01T23:01:36+00:00",
+  "updated_at": "2027-01-01T23:06:12+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -1417,14 +1417,6 @@
     }
   ],
   "seen_news": [
-    {
-      "id": "e894565624cccc62",
-      "title_original": "Cybersecurity Stocks Climb After Google AI Code Theft Highlights Attack Risks",
-      "title_pl": "Akcje cyberbezpieczeństwa rosną po tym, jak kradzież kodu AI w Google ukazała ryzyko ataku",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdEFFRXM0TGt6NDNLaFJCNWhfdk10WFJoVFRkM1B1QXBtQzlXalF6QlhsOEEzS1lZSVZISS1tRExMYjZEZURDaFVWTmpaWk96NnhRUXM1MG94V3I2V05lWlUwWmRXR3BXUzBWdFNMYjc4NHNhcjBJd2VYVXprTHQyZkVxNzdMb1dZS29HQ1p0anVFU2dIb0tkQ0liWmQ2bHRrdmNsSFBLTTd2UGhENUtJ?oc=5",
-      "published_at": "2026-12-31T00:04+01:00",
-      "impact": 1
-    },
     {
       "id": "5f2b3c96c57d905d",
       "title_original": "Wednesday’s Charts – The S&P 500 Slides Further Below Its Key Averages as the 30-Year Yield and Dollar Climb",

@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2027-01-02T00:01:36+01:00",
-  "updated_label": "Kalendarz zaktualizowany: 02.01.2027 00:01 (czas PL)",
+  "updated_at": "2027-01-02T00:06:12+01:00",
+  "updated_label": "Kalendarz zaktualizowany: 02.01.2027 00:06 (czas PL)",
   "timezone": "Europe/Warsaw",
   "note": "Godziny w czasie polskim. Przypomnienie ok. 15 minut przed wydarzeniami o wysokiej ważności.",
   "sources": [
