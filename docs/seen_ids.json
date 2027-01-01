@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-01T17:46:18+00:00",
+  "updated_at": "2027-01-01T17:51:12+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -1198,11 +1198,6 @@
     "Dollar Rallies on Crude Oil Strength and Soaring T-Note Yields": "Dolar zyskuje na sile ropy naftowej i rosnących rentownościach obligacji T"
   },
   "notified_events": [
-    {
-      "id": "f920a4b992f2bcb6",
-      "title": "CNA938 Rewind - Stock take today: Trump tariffs loom, markets resilience hangs in the air",
-      "at": "2026-12-29T17:51:01+00:00"
-    },
     {
       "id": "df2e3d9b70d5c10a",
       "title": "U.S. attack on Cuba doesn’t move muni markets, for now",
