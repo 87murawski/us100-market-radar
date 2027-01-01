@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-01T22:25:46+00:00",
+  "updated_at": "2027-01-01T22:31:16+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -630,7 +630,8 @@
     "3225586af13d629f": "2027-01-01T21:31:17+00:00",
     "645f686367654bd9": "2027-01-01T21:59:38+00:00",
     "cbccdf1e9a0c1355": "2027-01-01T21:59:38+00:00",
-    "40af9f1ae3c82afc": "2027-01-01T22:20:58+00:00"
+    "40af9f1ae3c82afc": "2027-01-01T22:20:58+00:00",
+    "7ea4dda499f2539d": "2027-01-01T22:31:16+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -2768,7 +2769,7 @@
     {
       "id": "4a8b1ed938e197e9",
       "title_original": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
-      "title_pl": "Wielka Brytania wycofuje personel z Iranu, gdy USA rozważają uderzenia",
+      "title_pl": "Wielka Brytania wycofuje personel z Iranu, podczas gdy Trump rozważa uderzenia militarne",
       "url": "https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html",
       "published_at": "2027-01-01T21:58+01:00",
       "impact": 2
