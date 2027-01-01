@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-01T03:31:15+00:00",
+  "updated_at": "2027-01-01T03:35:53+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -1099,7 +1099,8 @@
     "US raises tariff on Canadian autos, intensifying trade war": "Stany Zjednoczone podnoszą cła na kanadyjskie samochody, zaostrzając wojnę handlową",
     "Trump imposes tariff on refined copper imports; prices surge on metal markets": "Trump nakłada cła na import rafinowanej miedzi; ceny na rynkach metali gwałtownie rosną",
     "S&P 500 Snapshot: Index Posts 6.1% Annual Gain": "Migawka S&P 500: wpisy w indeksie 6,1% roczny zysk",
-    "Trump: likely to strike a deal with Canada": "Trump: prawdopodobnie podpisze porozumienie z Kanadą"
+    "Trump: likely to strike a deal with Canada": "Trump: prawdopodobnie podpisze porozumienie z Kanadą",
+    "3 U.S. Manufacturing Stocks With Pricing Power as Copper Tariffs Raise Costs": "3 Amerykańskie akcje produkcyjne mają siłę cenową, ponieważ cła na miedź podnoszą koszty"
   },
   "notified_events": [
     {
@@ -2648,7 +2649,7 @@
     {
       "id": "e834c76604666588",
       "title_original": "Traders expect three Fed rate hikes by June as inflation risks rise",
-      "title_pl": "Traderi oczekują trzech podwyżek stóp przez Fed do czerwca ze względu na ryzyko inflacji",
+      "title_pl": "Trzy podwyżki stóp Fed wyceniane do czerwca",
       "url": "https://www.investing.com/news/economy-news/traders-expect-three-fed-rate-hikes-by-june-as-inflation-risks-rise-5109006",
       "published_at": "2026-12-31T19:23+01:00",
       "impact": 4
@@ -2680,7 +2681,7 @@
     {
       "id": "3b3ec40fbb930105",
       "title_original": "S&P 500 posts weakest year since 2022 with just 5.8% gain as Nvidia drops to $3.2 trillion and Fed hikes rates twice",
-      "title_pl": "S&P 500notuje najsłabszy rok od 2022 w obliczu podwyżek stóp Fed",
+      "title_pl": "S&P 500 notuje najsłabszy rok od 2022",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPaDFCQXMwdEhBOTZlU2lOQTdkZGFzX1VKLWhObDV0RVdxNTJ1YmEtai1IQ0s3MnJiTVJnMVJTOExJVUJlUzk0LW9yZDhVZ1NrX20xVG1oSkttT3d2MmRVSEstbmR4YzNraWtTbXBmT1RVaWtWOWUtWU93bmhDcUVqdWRXT29KY085SV9OWFJneTV1Vmc?oc=5",
       "published_at": "2026-12-31T19:48+01:00",
       "impact": 3
@@ -2824,7 +2825,7 @@
     {
       "id": "32abdf71a4d555e4",
       "title_original": "Stocks Slide as Oil Surges on Fresh War Worries",
-      "title_pl": "Spadek akcji z powodu wzrostu cen ropy naftowej i obaw wojennych",
+      "title_pl": "Akcje spadają, a ropę windowane przez obawy przed wojną",
       "url": "https://finance.yahoo.com/video/stocks-slide-oil-surges-fresh-214525292.html?.tsrc=rss",
       "published_at": "2026-12-31T22:45+01:00",
       "impact": 1
