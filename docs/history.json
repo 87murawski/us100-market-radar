@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2027-01-01T17:16:15+01:00",
-  "updated_label": "Historia zaktualizowana: 01.01.2027 17:16 (czas PL)",
+  "updated_at": "2027-01-01T17:21:01+01:00",
+  "updated_label": "Historia zaktualizowana: 01.01.2027 17:21 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2027-01-01T15:41:15+00:00",
   "last_headline_attempt_at": "2027-01-01T15:41:15+00:00",
@@ -433,11 +433,11 @@
       "title_original": "Trump imposes 15% tariff on refined copper imports, jolting metals and stock markets",
       "summary_pl": "Nowe cła na surowce zwiększają presję kosztową w przemyśle i potęgują niepewność rynkową.",
       "category": "RYNEK",
-      "impact": 2,
+      "impact": 1,
       "direction": "SPADKOWY",
-      "wplyw": 2,
-      "wplyw_pl": "niski",
-      "wplyw_powod": "cła na wąski sektor (spóźniona)",
+      "wplyw": 1,
+      "wplyw_pl": "minimalny",
+      "wplyw_powod": "cła na wąski sektor (spóźniona, agregator)",
       "wplyw_spozniona": true,
       "pierwsza_publikacja": "2027-01-01T15:05+00:00",
       "sentiment_pl": "NIEKORZYSTNA",
@@ -445,8 +445,7 @@
       "datetime_pl": "31.12.2026 17:25",
       "source": "Google News Geopolitics / CEO Economy",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWnd0Vm9Mc3FiQ2VyRTBzTGpXTkJsLUhRTFdXMUdfQXo1bTdRemQxRzMzZndEVFp5aEs3b3QybmZHbUNGY1lVakxvTktKTmxZcmJOV1k1YXczNUpVQmdybXVydFdyQi1INGdMbUhIQjhOa2R6Z2xJQmpEQVRSbXRzNXVGMlhhN0N5cENnZXVMSDBjSko4M1VDR1hiUkVOclhJb3BR?oc=5",
-      "ai": "gemini",
-      "corroborated_by": "Reuters"
+      "ai": "gemini"
     },
     {
       "id": "8a0d1e37dded2f77",
@@ -4676,11 +4675,11 @@
           "title_original": "Trump imposes 15% tariff on refined copper imports, jolting metals and stock markets",
           "summary_pl": "Nowe cła na surowce zwiększają presję kosztową w przemyśle i potęgują niepewność rynkową.",
           "category": "RYNEK",
-          "impact": 2,
+          "impact": 1,
           "direction": "SPADKOWY",
-          "wplyw": 2,
-          "wplyw_pl": "niski",
-          "wplyw_powod": "cła na wąski sektor (spóźniona)",
+          "wplyw": 1,
+          "wplyw_pl": "minimalny",
+          "wplyw_powod": "cła na wąski sektor (spóźniona, agregator)",
           "wplyw_spozniona": true,
           "pierwsza_publikacja": "2027-01-01T15:05+00:00",
           "sentiment_pl": "NIEKORZYSTNA",
@@ -4688,8 +4687,7 @@
           "datetime_pl": "31.12.2026 17:25",
           "source": "Google News Geopolitics / CEO Economy",
           "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWnd0Vm9Mc3FiQ2VyRTBzTGpXTkJsLUhRTFdXMUdfQXo1bTdRemQxRzMzZndEVFp5aEs3b3QybmZHbUNGY1lVakxvTktKTmxZcmJOV1k1YXczNUpVQmdybXVydFdyQi1INGdMbUhIQjhOa2R6Z2xJQmpEQVRSbXRzNXVGMlhhN0N5cENnZXVMSDBjSko4M1VDR1hiUkVOclhJb3BR?oc=5",
-          "ai": "gemini",
-          "corroborated_by": "Reuters"
+          "ai": "gemini"
         },
         {
           "id": "8a0d1e37dded2f77",
