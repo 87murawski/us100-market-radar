@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-01T05:40:59+00:00",
+  "updated_at": "2027-01-01T05:46:01+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -557,7 +557,8 @@
     "96ff559bd62380b5": "2027-01-01T01:01:31+00:00",
     "0e890bafab9b45d1": "2027-01-01T02:01:32+00:00",
     "c23e539ff9c729ad": "2027-01-01T02:21:02+00:00",
-    "fbcaf84f47d1c4ce": "2027-01-01T05:35:43+00:00"
+    "fbcaf84f47d1c4ce": "2027-01-01T05:35:43+00:00",
+    "309790592a46db01": "2027-01-01T05:46:01+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -2865,6 +2866,14 @@
       "title_pl": "Nasdaq, Dow Jones, S&P 500 spadają na czwartą sesję wraz ze spadkiem na Wall Street w 2026 r.; 3 czynniki stojące za wyprzedażą",
       "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOMFlGTjdjV0t2TDFQc3hfc3J3Z1pZbHV5NFhaWXo0eEVQb1dKYWk0eWMzTl8yNE5acjVfX0R4d213aHNaQ29TNXNTbDJwaGVmNU5OMTZrMGNvNlJZZVd3SDdqYlZheUpLRFpwTWNGS1h2d1kyVFItcDRPd19XbUx4ZVVuaFRad0RpZmg3MTA2MDUwTE1lYWJtTzFacS1lcFRGNGx6SzFBcFByZFBGN1JRYU9kemVUTDVEdldHMkRoNFRJcjRTeVY0aEFUMDIwZVUyYTlSdWJSNVIxd0d0VlhoQ1Yybmh1ZHZwSHc?oc=5",
       "published_at": "2027-01-01T06:17+01:00",
+      "impact": 1
+    },
+    {
+      "id": "309790592a46db01",
+      "title_original": "Precious metals rally on final trading day of 2026 as copper tariffs and geopolitical tensions roil markets – Kitco PM Report",
+      "title_pl": "Ceny metali szlachetnych rosną w ostatnim dniu notowań w 2026 r. w obliczu ceł na miedź i napięć geopolitycznych na rynkach – raport Kitco PM",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMURCbVFRNGlYanYya01aWkdTZm9ZcTFPLWNWSE9XQzlEN0ZqMTVfbXVOZnI0ajFxalV6ei1hei1TZ2FFeFpUMDVneWUtNVpRb1h6YldDOU10SEp6Q1V0a2cyVEFIZTFGelhGdHpRT2huanZVNHRCSlBULXhnWXVWcE5OeFZmLU12U3d5NngwRTRGWFNRZGo3bDVZLU1oMlZLQVc3YmtKeVAzT082Qmc?oc=5",
+      "published_at": "2026-12-31T23:31+01:00",
       "impact": 1
     }
   ],
