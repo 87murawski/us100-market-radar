@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-01T11:21:00+00:00",
+  "updated_at": "2027-01-01T11:25:49+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -1145,11 +1145,6 @@
     "Thursday, December 31, 2026: Nvidia Stock Falls 27% in 2026 as Megaspeed Probe Lingers": "Czwartek, 31 grudnia 2026 r.: udziały Nvidii spadają o 27% w 2026 r., gdy Megaspeed Probe Lingers"
   },
   "notified_events": [
-    {
-      "id": "a871689e2e18cace",
-      "title": "Tusk: Poland prepared to host US military base at any time",
-      "at": "2026-12-29T11:21:11+00:00"
-    },
     {
       "id": "6b6dcc648b04e94a",
       "title": "S&P 500 slips at the open as China chip curbs and Treasury yields weigh on Wall Street",
