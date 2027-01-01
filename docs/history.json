@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2027-01-01T11:01:37+01:00",
-  "updated_label": "Historia zaktualizowana: 01.01.2027 11:01 (czas PL)",
+  "updated_at": "2027-01-01T11:41:12+01:00",
+  "updated_label": "Historia zaktualizowana: 01.01.2027 11:41 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2027-01-01T09:55:48+00:00",
   "last_headline_attempt_at": "2027-01-01T09:55:48+00:00",
@@ -189,9 +189,9 @@
     },
     {
       "id": "0e890bafab9b45d1",
-      "title_pl": "Trump: Prawdopodobne zawarcie umowy z Kanadą",
+      "title_pl": "Trump: prawdopodobne zawarcie umowy z Kanadą",
       "title_original": "Trump: likely to strike a deal with Canada",
-      "summary_pl": "Sygnały o możliwym porozumieniu handlowym pomagają ograniczyć obawy o długotrwały konflikt.",
+      "summary_pl": "Potencjalne łagodzenie konfliktów handlowych może ograniczyć presję na rynki akcji.",
       "category": "RYNEK",
       "impact": 2,
       "direction": "WZROSTOWY",
@@ -4519,7 +4519,7 @@
       "date_pl": "piątek, 01.01.2027",
       "headline_pl": "Prezydent Trump zapowiada 35-procentowe cło na kanadyjski import samochodowy",
       "headline_source": "fallback",
-      "items_sig": "7613908bff2a",
+      "items_sig": "d36547ec695f",
       "items": [
         {
           "id": "2750c0b324c13d77",
@@ -4703,9 +4703,9 @@
         },
         {
           "id": "0e890bafab9b45d1",
-          "title_pl": "Trump: Prawdopodobne zawarcie umowy z Kanadą",
+          "title_pl": "Trump: prawdopodobne zawarcie umowy z Kanadą",
           "title_original": "Trump: likely to strike a deal with Canada",
-          "summary_pl": "Sygnały o możliwym porozumieniu handlowym pomagają ograniczyć obawy o długotrwały konflikt.",
+          "summary_pl": "Potencjalne łagodzenie konfliktów handlowych może ograniczyć presję na rynki akcji.",
           "category": "RYNEK",
           "impact": 2,
           "direction": "WZROSTOWY",

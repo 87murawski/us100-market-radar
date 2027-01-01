@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-01T10:35:48+00:00",
+  "updated_at": "2027-01-01T10:41:12+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -2734,7 +2734,7 @@
     {
       "id": "e581983947adbcf0",
       "title_original": "Stock Market Today, Dec. 31: Nvidia Ends 2026 Down Amid AI Chip Probe Fallout",
-      "title_pl": "Nvidia kończy rok spadkami w obliczu dochodzenia ws. eksportu chipów AI",
+      "title_pl": "Nvidia kończy rok na minusie w obliczu dochodzenia ws. chipów AI",
       "url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-nvidia-ends-2026-down-amid-ai-chip-probe-fallout/?.tsrc=rss",
       "published_at": "2026-12-31T23:39+01:00",
       "impact": 2
@@ -2790,7 +2790,7 @@
     {
       "id": "0e890bafab9b45d1",
       "title_original": "Trump: likely to strike a deal with Canada",
-      "title_pl": "Trump: Prawdopodobne zawarcie umowy z Kanadą",
+      "title_pl": "Trump: prawdopodobne zawarcie umowy z Kanadą",
       "url": "https://www.financialjuice.com/News/9913472/Trump-likely-to-strike-a-deal-with-Canada.aspx?xy=rss",
       "published_at": "2027-01-01T02:55+01:00",
       "impact": 2
