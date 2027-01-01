@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-01T14:55:45+00:00",
+  "updated_at": "2027-01-01T15:01:28+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -769,7 +769,8 @@
     "8721c780db9e6304": "2026-12-31T21:35:45+00:00",
     "b5f66ec8a6cb4a61": "2027-01-01T09:21:01+00:00",
     "054b5ae0ce029a3c": "2027-01-01T09:21:01+00:00",
-    "b10bba682445ab28": "2027-01-01T09:21:01+00:00"
+    "b10bba682445ab28": "2027-01-01T09:21:01+00:00",
+    "e0331058f101fb10": "2027-01-01T15:01:28+00:00"
   },
   "translations": {
     "Stock Market Today, Dec. 28: Markets Weigh Cuba Strike and Trump’s Chip Bill Reversal as Final Trading Week Begins": "Giełda dzisiaj, 28 grudnia: Rynki grożą strajkiem Kuby i cofnięciem ustawy o chipach Trumpa wraz z rozpoczęciem ostatniego tygodnia handlowego",
@@ -2893,9 +2894,9 @@
       "id": "e0331058f101fb10",
       "title_original": "Nvidia Is at 9.3 Times Forward Earnings, and Wall Street Is Losing Interest",
       "title_pl": "Nvidia jest wyceniana na 9,3-krotność prognozowanych zysków, a Wall Street traci zainteresowanie",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcS04X0UwX1dSVTRQb1R4UzBHeDg3QWg1RUpNd0RxWXB2UjZoRGlCRWJ2WFZHQlhaUndId2xkTjBlNzRHZ09xNUZ4cVo4MFRhWV9kem90RVJBWUdLZEJzbWIzUHBCUy1yVnVDaldrSGZaejB5djN1ZGlRT0pSTEtjXzJYUG9ZLVFiaUs1YThONmJBeEp5ZU5rYWY1SHNuZC1kelRQTkVSMVA1UUc2bFB1SVI0TEFmWHdpX0E?oc=5",
+      "url": "https://247wallst.com/investing/2027/01/01/nvidia-is-at-9-3-times-forward-earnings-and-wall-street-is-losing-interest/?.tsrc=rss",
       "published_at": "2027-01-01T15:37+01:00",
-      "impact": 3
+      "impact": 4
     }
   ],
   "push_retry": {}
