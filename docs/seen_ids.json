@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-01T10:10:57+00:00",
+  "updated_at": "2027-01-01T10:16:02+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -1134,7 +1134,8 @@
     "Russian army strictly observing ceasefire in Ukraine: Interfax cites Russian defence ministry": "Armia rosyjska ściśle przestrzega zawieszenia broni na Ukrainie: Interfax cytuje rosyjskie Ministerstwo Obrony",
     "S&P 500 runs losing streak to four as oil jumps 4.5%...": "Indeks S&P 500 odnotowuje czwartą z kolei sesję strat, a cena ropa rośnie o 4,5%...",
     "U.S. Attack Threatens the Fragile Lifeline From America to Cuba": "Atak USA zagraża kruchej linii życia od Ameryki po Kubę",
-    "SPX: S&P 500 Ends 2026 With 6% Gain as US Equities Deliver Weakest Year Since 2022": "SPX: S&P 500 kończy rok 2026 z 6% wzrostem, ponieważ amerykańskie akcje notują najsłabszy rok od 2022 r."
+    "SPX: S&P 500 Ends 2026 With 6% Gain as US Equities Deliver Weakest Year Since 2022": "SPX: S&P 500 kończy rok 2026 z 6% wzrostem, ponieważ amerykańskie akcje notują najsłabszy rok od 2022 r.",
+    "US Stocks End 2026 With Four Straight Losses as S&P 500 and Nasdaq Fall": "Akcje amerykańskie kończą rok 2026 czterema prostymi stratami w wyniku spadku S&P 500 i Nasdaq"
   },
   "notified_events": [
     {
@@ -2680,7 +2681,7 @@
       "title_pl": "Biały Dom: Podniesienie cła na kanadyjskie samochody osobowe do 35%",
       "url": "https://www.financialjuice.com/News/9913305/White-House-on-Canada-Necessary-and-appropriate-to-increase-to-35-ad-valorem-tariffs-imposed-on-passenger-vehicles-that-are-products-of-Canada.aspx?xy=rss",
       "published_at": "2026-12-31T22:19+01:00",
-      "impact": 3
+      "impact": 5
     },
     {
       "id": "09482c86fd02d7bf",
