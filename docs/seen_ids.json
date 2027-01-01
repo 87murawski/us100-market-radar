@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-01T11:16:03+00:00",
+  "updated_at": "2027-01-01T11:18:21+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -574,7 +574,8 @@
     "cb8a476f558faec3": "2027-01-01T10:46:00+00:00",
     "aa64da162c5356e1": "2027-01-01T10:51:22+00:00",
     "137fb0cc382321b3": "2027-01-01T11:11:01+00:00",
-    "adbe7dcb66f3783a": "2027-01-01T11:11:01+00:00"
+    "adbe7dcb66f3783a": "2027-01-01T11:11:01+00:00",
+    "3d7564394db00216": "2027-01-01T11:18:21+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -1556,14 +1557,6 @@
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSDRVTlNhNHBoS190X0M2cGVKa3hkZWNQUks0anVmeERubG5Ca1VqdEtlTm1FTEdRUnl2RlhFR01sZzRfMWcycC1wVXJBSzB6TFJhbGxuUVdxN2otYjJBbG1IZEplRE55Y3RMRDdhMEdVRXFRQ09IVGUyM3g0VndZT3pR0gGHAUFVX3lxTE9DNTZJTHZtUHczcXB4NnN1VWRoTUtWSEtSQng0aEZxVkRZX252eE9xX3Rnd1V5OWFUQmRjVGcwRUdlZFFCWGhkSC1aNFpOMkU5alF0RmVrckZybnBjT29CdTlncmVyS0xrVXJqSEpJSXBkbFR0dmIybzFNUW40MmZVbFdQcGZzRQ?oc=5",
       "published_at": "2026-12-30T12:43+01:00",
       "impact": 1
-    },
-    {
-      "id": "0f8ca4d812ed4b9a",
-      "title_original": "Wall St futures subdued as AI jitters persist; Fed minutes on tap",
-      "title_pl": "Kontrakty na Wall Street osłabione przez obawy o AI",
-      "url": "https://www.investing.com/news/economy-news/wall-st-futures-subdued-as-ai-jitters-persist-fed-minutes-on-tap-5107219",
-      "published_at": "2026-12-30T12:18+01:00",
-      "impact": 2
     },
     {
       "id": "27ab1ab84ce0a951",
@@ -2928,6 +2921,14 @@
       "url": "https://www.financialjuice.com/News/9913224/NYMEX-WTI-crude-futures-settle-at-8087-a-barrel-up-451-591.aspx?xy=rss",
       "published_at": "2026-12-31T20:30+01:00",
       "impact": 1
+    },
+    {
+      "id": "3d7564394db00216",
+      "title_original": "Trump imposes 15% tariff on refined copper imports, jolting metals and stock markets",
+      "title_pl": "Trump nakłada 15% cło na import rafinowanej miedzi, wstrząsające metale i giełdy",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWnd0Vm9Mc3FiQ2VyRTBzTGpXTkJsLUhRTFdXMUdfQXo1bTdRemQxRzMzZndEVFp5aEs3b3QybmZHbUNGY1lVakxvTktKTmxZcmJOV1k1YXczNUpVQmdybXVydFdyQi1INGdMbUhIQjhOa2R6Z2xJQmpEQVRSbXRzNXVGMlhhN0N5cENnZXVMSDBjSko4M1VDR1hiUkVOclhJb3BR?oc=5",
+      "published_at": "2026-12-31T17:25+01:00",
+      "impact": 2
     }
   ],
   "push_retry": {}
