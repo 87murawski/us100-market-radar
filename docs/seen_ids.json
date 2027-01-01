@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-01T09:55:48+00:00",
+  "updated_at": "2027-01-01T10:01:37+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -569,7 +569,8 @@
     "15f3c8dd0576e0e8": "2027-01-01T09:16:05+00:00",
     "054b5ae0ce029a3c": "2027-01-01T09:21:01+00:00",
     "b10bba682445ab28": "2027-01-01T09:21:01+00:00",
-    "fcdc26aa3610a0b9": "2027-01-01T09:50:59+00:00"
+    "fcdc26aa3610a0b9": "2027-01-01T09:50:59+00:00",
+    "2750c0b324c13d77": "2027-01-01T10:01:37+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -1132,7 +1133,8 @@
     "Ukraine breached ceasefire 4,007 times, Interfax cites Russian defense ministry:": "Ukraina naruszyła zawieszenie broni 4007 razy – informuje agencja Interfax, powołując się na rosyjskie Ministerstwo Obrony:",
     "Russian army strictly observing ceasefire in Ukraine: Interfax cites Russian defence ministry": "Armia rosyjska ściśle przestrzega zawieszenia broni na Ukrainie: Interfax cytuje rosyjskie Ministerstwo Obrony",
     "S&P 500 runs losing streak to four as oil jumps 4.5%...": "Indeks S&P 500 odnotowuje czwartą z kolei sesję strat, a cena ropa rośnie o 4,5%...",
-    "U.S. Attack Threatens the Fragile Lifeline From America to Cuba": "Atak USA zagraża kruchej linii życia od Ameryki po Kubę"
+    "U.S. Attack Threatens the Fragile Lifeline From America to Cuba": "Atak USA zagraża kruchej linii życia od Ameryki po Kubę",
+    "SPX: S&P 500 Ends 2026 With 6% Gain as US Equities Deliver Weakest Year Since 2022": "SPX: S&P 500 kończy rok 2026 z 6% wzrostem, ponieważ amerykańskie akcje notują najsłabszy rok od 2022 r."
   },
   "notified_events": [
     {
@@ -2678,7 +2680,7 @@
       "title_pl": "Biały Dom: Podniesienie cła na kanadyjskie samochody osobowe do 35%",
       "url": "https://www.financialjuice.com/News/9913305/White-House-on-Canada-Necessary-and-appropriate-to-increase-to-35-ad-valorem-tariffs-imposed-on-passenger-vehicles-that-are-products-of-Canada.aspx?xy=rss",
       "published_at": "2026-12-31T22:19+01:00",
-      "impact": 5
+      "impact": 3
     },
     {
       "id": "09482c86fd02d7bf",
@@ -2910,6 +2912,14 @@
       "title_pl": "Atak USA zagraża kruchej linii życia od Ameryki po Kubę",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNDdweXhzbVlnelpxbE5OSkIyMmhfNVZManFkSThaRkpveEdadEdSS05qajJnOHFWeUR3VmRwd3VfT0lRM0RjZFNHMFc1ZEVDWGNNSGxId2x3ZXplazZ1c3F4U2IxODctaTBDdDRDMWl3Tk1JUkhzdGZPeFZtMnVoUnFWMW1EdEF1Qm44V2JjV0dtTGdnWldQM3dnVGZuNjZXTXE4eDFSd2hOQQ?oc=5",
       "published_at": "2027-01-01T10:24+01:00",
+      "impact": 1
+    },
+    {
+      "id": "2750c0b324c13d77",
+      "title_original": "SPX: S&P 500 Ends 2026 With 6% Gain as US Equities Deliver Weakest Year Since 2022",
+      "title_pl": "SPX: S&P 500 kończy rok 2026 z 6% wzrostem, ponieważ amerykańskie akcje notują najsłabszy rok od 2022 r.",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOWmZleGl0UTRjMmlwUDNYTF9UcWpVQVV1R24yOGlyN0I2b0NnaU1XcEVuQnFQWHBFU0VsUkhHd0V3bE4yZFRaRHdQd0JhSzZXMHBoN3FYM0trd3hHWjBGSW16bS1UaDBhR0w2dEJJVXU2SlBDUm1URzZwMkR3c0NWcDZfTHJoSHFOUTZNd3dJblRJa0JkclgxR0dhZGhXbGdEY3VvSVlfU2FjMnktWDJRLWVsSXhwb0pVQUhjY3NlNkpXVkhzSmN4bDdsQkdNdkRiQTRyNk5fNzhrUQ?oc=5",
+      "published_at": "2027-01-01T10:47+01:00",
       "impact": 1
     }
   ],
