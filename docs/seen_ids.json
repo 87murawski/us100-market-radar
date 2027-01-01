@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-01T22:51:00+00:00",
+  "updated_at": "2027-01-01T22:55:44+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -1416,14 +1416,6 @@
     }
   ],
   "seen_news": [
-    {
-      "id": "57d9c1163f6f51c1",
-      "title_original": "Yemen's Houthis demand evacuation of commercial tower in Riyadh: military spokesperson says it is a military target",
-      "title_pl": "Jemeńscy Houthi żądają ewakuacji wieżowca komercyjnego w Rijadzie jako celu wojskowego",
-      "url": "https://www.financialjuice.com/News/9912222/Yemens-Houthis-demand-evacuation-of-commercial-tower-in-Riyadh-military-spokesperson-says-it-is-a-military-target.aspx?xy=rss",
-      "published_at": "2026-12-30T23:53+01:00",
-      "impact": 3
-    },
     {
       "id": "e894565624cccc62",
       "title_original": "Cybersecurity Stocks Climb After Google AI Code Theft Highlights Attack Risks",
