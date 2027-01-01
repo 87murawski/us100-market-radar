@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2027-01-01T07:40:57+01:00",
-  "updated_label": "Historia zaktualizowana: 01.01.2027 07:40 (czas PL)",
+  "updated_at": "2027-01-01T07:55:50+01:00",
+  "updated_label": "Historia zaktualizowana: 01.01.2027 07:55 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2027-01-01T05:46:01+00:00",
   "last_headline_attempt_at": "2027-01-01T05:46:01+00:00",
@@ -45,6 +45,26 @@
       "datetime_pl": "01.01.2027 06:17",
       "source": "Google News Nasdaq / Kotak Neo",
       "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOMFlGTjdjV0t2TDFQc3hfc3J3Z1pZbHV5NFhaWXo0eEVQb1dKYWk0eWMzTl8yNE5acjVfX0R4d213aHNaQ29TNXNTbDJwaGVmNU5OMTZrMGNvNlJZZVd3SDdqYlZheUpLRFpwTWNGS1h2d1kyVFItcDRPd19XbUx4ZVVuaFRad0RpZmg3MTA2MDUwTE1lYWJtTzFacS1lcFRGNGx6SzFBcFByZFBGN1JRYU9kemVUTDVEdldHMkRoNFRJcjRTeVY0aEFUMDIwZVUyYTlSdWJSNVIxd0d0VlhoQ1Yybmh1ZHZwSHc?oc=5",
+      "ai": "fallback"
+    },
+    {
+      "id": "1ce07e7502ba65b8",
+      "title_pl": "Niższe ceny energii nie wystarczą, aby schłodzić inflację, zwiększając presję na Fed",
+      "title_original": "Lower energy prices aren’t enough to cool inflation, raising pressure on Fed",
+      "summary_pl": "Informacja makroekonomiczna (Google News Fed / WBFF), która może wpłynąć na nastroje na Nasdaq 100.",
+      "category": "MAKRO",
+      "impact": 1,
+      "direction": "NEUTRALNY",
+      "wplyw": 1,
+      "wplyw_pl": "minimalny",
+      "wplyw_powod": "pozostałe (spóźniona, agregator)",
+      "wplyw_spozniona": true,
+      "pierwsza_publikacja": "2027-01-01T06:55+00:00",
+      "sentiment_pl": "NEUTRALNA",
+      "published_at": "2027-01-01T06:16+01:00",
+      "datetime_pl": "01.01.2027 06:16",
+      "source": "Google News Fed / WBFF",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQdzFyMkJJc1JyaV8xRkliVVVHeHVPV25uYnlEdkxVbEttU05QMjVXTHBIdWFPYmYwRXhiOXlKdWZRbE94aDVnTHU3VGlOd2thV2EwQmdWbVluRElBVHdLb3VsMi11SXM1ei0tbTFDSlV2aS1IVUgtbzZaUHRyVW5QYm1EbXlSdkpSd0Rvd2gtcko4SWk1bElKYXd4eThTOWtISWZjeWRFX3FUZzNsczlOOWdybU9xczJIODVVRVpobWRSZzE1cUNWaGdtVmUtdlNTc3B3WVRDNDhsY3N4VUh3NVZNMTY4SW1qcTcySE9MVjl5Z1Z5MUQ5MGhoOWp4MGhVYWJKTTNn?oc=5",
       "ai": "fallback"
     },
     {
@@ -4460,7 +4480,7 @@
       "date_pl": "piątek, 01.01.2027",
       "headline_pl": "Prezydent Trump zapowiada 35-procentowe cło na kanadyjski import samochodowy",
       "headline_source": "fallback",
-      "items_sig": "b70459d3bd4c",
+      "items_sig": "58ada524792d",
       "items": [
         {
           "id": "d303e19a84f98214",
@@ -4500,6 +4520,26 @@
           "datetime_pl": "01.01.2027 06:17",
           "source": "Google News Nasdaq / Kotak Neo",
           "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOMFlGTjdjV0t2TDFQc3hfc3J3Z1pZbHV5NFhaWXo0eEVQb1dKYWk0eWMzTl8yNE5acjVfX0R4d213aHNaQ29TNXNTbDJwaGVmNU5OMTZrMGNvNlJZZVd3SDdqYlZheUpLRFpwTWNGS1h2d1kyVFItcDRPd19XbUx4ZVVuaFRad0RpZmg3MTA2MDUwTE1lYWJtTzFacS1lcFRGNGx6SzFBcFByZFBGN1JRYU9kemVUTDVEdldHMkRoNFRJcjRTeVY0aEFUMDIwZVUyYTlSdWJSNVIxd0d0VlhoQ1Yybmh1ZHZwSHc?oc=5",
+          "ai": "fallback"
+        },
+        {
+          "id": "1ce07e7502ba65b8",
+          "title_pl": "Niższe ceny energii nie wystarczą, aby schłodzić inflację, zwiększając presję na Fed",
+          "title_original": "Lower energy prices aren’t enough to cool inflation, raising pressure on Fed",
+          "summary_pl": "Informacja makroekonomiczna (Google News Fed / WBFF), która może wpłynąć na nastroje na Nasdaq 100.",
+          "category": "MAKRO",
+          "impact": 1,
+          "direction": "NEUTRALNY",
+          "wplyw": 1,
+          "wplyw_pl": "minimalny",
+          "wplyw_powod": "pozostałe (spóźniona, agregator)",
+          "wplyw_spozniona": true,
+          "pierwsza_publikacja": "2027-01-01T06:55+00:00",
+          "sentiment_pl": "NEUTRALNA",
+          "published_at": "2027-01-01T06:16+01:00",
+          "datetime_pl": "01.01.2027 06:16",
+          "source": "Google News Fed / WBFF",
+          "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQdzFyMkJJc1JyaV8xRkliVVVHeHVPV25uYnlEdkxVbEttU05QMjVXTHBIdWFPYmYwRXhiOXlKdWZRbE94aDVnTHU3VGlOd2thV2EwQmdWbVluRElBVHdLb3VsMi11SXM1ei0tbTFDSlV2aS1IVUgtbzZaUHRyVW5QYm1EbXlSdkpSd0Rvd2gtcko4SWk1bElKYXd4eThTOWtISWZjeWRFX3FUZzNsczlOOWdybU9xczJIODVVRVpobWRSZzE1cUNWaGdtVmUtdlNTc3B3WVRDNDhsY3N4VUh3NVZNMTY4SW1qcTcySE9MVjl5Z1Z5MUQ5MGhoOWp4MGhVYWJKTTNn?oc=5",
           "ai": "fallback"
         },
         {

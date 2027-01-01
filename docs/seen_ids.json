@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-01T06:51:05+00:00",
+  "updated_at": "2027-01-01T06:55:50+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -561,7 +561,8 @@
     "309790592a46db01": "2027-01-01T05:46:01+00:00",
     "ba654c31c73cfea5": "2027-01-01T05:51:05+00:00",
     "d303e19a84f98214": "2027-01-01T06:23:01+00:00",
-    "fd1b895d6f710845": "2027-01-01T06:31:21+00:00"
+    "fd1b895d6f710845": "2027-01-01T06:31:21+00:00",
+    "1ce07e7502ba65b8": "2027-01-01T06:55:50+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -1110,7 +1111,8 @@
     "Broadcom, Marvell or Google? Michael Burry Picks a Winner on Nvidia’s Fall": "Broadcom, Marvell czy Google? Michael Burry wybiera zwycięzcę po upadku Nvidii",
     "Nvidia (NVDA) Registers a Bigger Fall Than the Market: Important Facts to Note": "Nvidia (NVDA) odnotowuje spadek większy niż rynek: ważne fakty, na które warto zwrócić uwagę",
     "NVIDIA shares fall 28% in one year; Wall Street bets on a rebound": "Akcje NVIDIA spadają o 28% w ciągu jednego roku; Wall Street stawia na odbicie",
-    "Stocks end tumultuous year on a low note, oil surges on Iran war fears": "Giełdy kończą burzliwy rok na niskim poziomie, wzrosty cen ropy wynikają z obaw związanych z wojną w Iranie"
+    "Stocks end tumultuous year on a low note, oil surges on Iran war fears": "Giełdy kończą burzliwy rok na niskim poziomie, wzrosty cen ropy wynikają z obaw związanych z wojną w Iranie",
+    "Lower energy prices aren’t enough to cool inflation, raising pressure on Fed": "Niższe ceny energii nie wystarczą, aby schłodzić inflację, zwiększając presję na Fed"
   },
   "notified_events": [
     {
@@ -2876,6 +2878,14 @@
       "title_pl": "Giełdy kończą burzliwy rok na niskim poziomie, wzrosty cen ropy wynikają z obaw związanych z wojną w Iranie",
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPdFdSNUdneExxTHBPMVlJbWhwdnF4cURfd3hnaHh6V3B6T0JUc0RJN0JSSE5YWDBEY3NyN0tfMWMzd2VnLVNKa3A4ZHphV0F0eUQwZHcwUjRaR0poNEZNVGI5aFJLcmYyME1kZFF2LWZEcUpSSENhSUtpTzE2ZG5zTGhlVXk5cE1vUERJdlZiMk1oM0p0bUxFOTk2NEg2M1Z4bWpxMHhsTUowdmc1QXJZWEFkMTFacnpSa1JtcW5mWWlkMzFLVUJGZjFjcjJjQQ?oc=5",
       "published_at": "2026-12-31T23:46+01:00",
+      "impact": 1
+    },
+    {
+      "id": "1ce07e7502ba65b8",
+      "title_original": "Lower energy prices aren’t enough to cool inflation, raising pressure on Fed",
+      "title_pl": "Niższe ceny energii nie wystarczą, aby schłodzić inflację, zwiększając presję na Fed",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQdzFyMkJJc1JyaV8xRkliVVVHeHVPV25uYnlEdkxVbEttU05QMjVXTHBIdWFPYmYwRXhiOXlKdWZRbE94aDVnTHU3VGlOd2thV2EwQmdWbVluRElBVHdLb3VsMi11SXM1ei0tbTFDSlV2aS1IVUgtbzZaUHRyVW5QYm1EbXlSdkpSd0Rvd2gtcko4SWk1bElKYXd4eThTOWtISWZjeWRFX3FUZzNsczlOOWdybU9xczJIODVVRVpobWRSZzE1cUNWaGdtVmUtdlNTc3B3WVRDNDhsY3N4VUh3NVZNMTY4SW1qcTcySE9MVjl5Z1Z5MUQ5MGhoOWp4MGhVYWJKTTNn?oc=5",
+      "published_at": "2027-01-01T06:16+01:00",
       "impact": 1
     }
   ],
