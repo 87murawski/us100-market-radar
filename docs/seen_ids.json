@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-01T00:55:50+00:00",
+  "updated_at": "2027-01-01T01:01:31+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -553,7 +553,8 @@
     "bb8d544b8bd601d9": "2026-12-31T23:01:35+00:00",
     "1d6782668c86dbb4": "2026-12-31T23:01:35+00:00",
     "d51fbb8902985a05": "2026-12-31T23:16:03+00:00",
-    "9c0f84b3daefa755": "2026-12-31T23:25:51+00:00"
+    "9c0f84b3daefa755": "2026-12-31T23:25:51+00:00",
+    "96ff559bd62380b5": "2027-01-01T01:01:31+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -1094,7 +1095,8 @@
     "Stocks Settle Lower as Crude Oil Surges on Iran War Fears": "Giełdy spadają w związku ze wzrostem cen ropy naftowej w związku ze strachem przed wojną w Iranie",
     "S&P 500 drops 0.90% in final 2026 session, still closes year up 6.14%": "S&P 500 spada o 0,90% w ostatniej sesji 2026 r., nadal zamyka rok wzrostem o 6,14%",
     "US raises tariff on Canadian autos, intensifying trade war": "Stany Zjednoczone podnoszą cła na kanadyjskie samochody, zaostrzając wojnę handlową",
-    "Trump imposes tariff on refined copper imports; prices surge on metal markets": "Trump nakłada cła na import rafinowanej miedzi; ceny na rynkach metali gwałtownie rosną"
+    "Trump imposes tariff on refined copper imports; prices surge on metal markets": "Trump nakłada cła na import rafinowanej miedzi; ceny na rynkach metali gwałtownie rosną",
+    "S&P 500 Snapshot: Index Posts 6.1% Annual Gain": "Migawka S&P 500: wpisy w indeksie 6,1% roczny zysk"
   },
   "notified_events": [
     {
@@ -2880,6 +2882,14 @@
       "title_pl": "Giełdy spadają w związku ze wzrostem cen ropy naftowej w związku ze strachem przed wojną w Iranie",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUnk1YklweERtaWo1WDI1MS1ycE1DWkRhamJwRFBDTmtKaFAwU0ZEbkVMWWlETXd0MkpSU0k5ZEpDLWJ5dWxhZDdqV0ZvWEpOX2RpWnNrTkstN3BlUzRrSU1DRm5HZVktb2dVVm9WZDZwVm1CUEt3NTM3YVd0dS1adVRIWFdkamhYckpB?oc=5",
       "published_at": "2027-01-01T00:04+01:00",
+      "impact": 1
+    },
+    {
+      "id": "96ff559bd62380b5",
+      "title_original": "S&P 500 Snapshot: Index Posts 6.1% Annual Gain",
+      "title_pl": "Migawka S&P 500: wpisy w indeksie 6,1% roczny zysk",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNHRVbDdBVDJYcFpQaXAwZ1hqd2JUcWE5OW9neVpOLS12Wk4zdmJpWjhZeTZCSVUyZTlrWUxtX2lIam1PMElvTDVYV0tnc1E4QmotcWFZM2xYZlRhY3RxSS1sd1BNNGZHZDBMZGdPWEIxLVAzVWlwbVVsYUFnTk5vMjczTlZCVHIzMF92dEpiTThYZVczOFlSb3JCcXlFckF3a1gySVcwREdIQQ?oc=5",
+      "published_at": "2027-01-01T01:54+01:00",
       "impact": 1
     }
   ],
