@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-01T13:01:28+00:00",
+  "updated_at": "2027-01-01T13:05:47+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -1504,14 +1504,6 @@
       "url": "https://www.investing.com/news/economy-news/dollar-perched-near-22month-high-ahead-of-fed-minutes-5107008",
       "published_at": "2026-12-30T14:06+01:00",
       "impact": 2
-    },
-    {
-      "id": "9d9f5e8035e5fb05",
-      "title_original": "The Federal Reserve's meeting minutes are set to be released tonight, as the yield on the 10-year U.S. Treasury note approaches the 5.1% threshold, with the probability of a rate hike in January nearing 90%.",
-      "title_pl": "Protokół Fed i rentowności 10-latek blisko 5,1% przy rosnących szansach na podwyżkę",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNXZRRjR3LWZaVzRvT2xuS0VYampELXVkWTVGUnRGWFd1RzhzUHlZeFlHOEttaklVck1yV0V6UUhFM0NMMEdDbUtJT3RQYzlqSG9XR3RoT1NFemNZQW1DZnBMbEk5WlZwOEZyR1JxeXBoblRGV2Jyd1RzVVc4cjE0YkpuWFk1UzZjMUgxTGVNb1BINkc3clNZWllR?oc=5",
-      "published_at": "2026-12-30T14:04+01:00",
-      "impact": 1
     },
     {
       "id": "27ab1ab84ce0a951",
