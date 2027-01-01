@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-01T21:41:00+00:00",
+  "updated_at": "2027-01-01T21:46:00+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -1403,14 +1403,6 @@
     }
   ],
   "seen_news": [
-    {
-      "id": "3fab9b17c9e4af90",
-      "title_original": "Gold and silver extend losses as hawkish Fed minutes sink Wall Street, crude oil tumbles – Kitco PM Report",
-      "title_pl": "Złoto i srebro dalej tracą, a jastrzębi protokół Fed obniża notowania na Wall Street; ropa spada",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSC1XNFFvZ29FZE15a3FsUWpQeTI0VTBGTDZuaXRjUWpEOEx4NTV2S0QteXpNMGt3UzlGUmE2T1Blcms5ZWhGSjVrdzJWS25FbU5mY0dxMWR0REZlRF9TWmlrQ3BIaEJrN080U0Q5c2VVZTJ4UkpGQkFYZFlsRmRucmlZd1N5T3BYYVNrNkJYeG1wMEp0OEhLcmNudmZ3YThhc09OYmN5WUhCUUE2VTREbmJTZjFod24xTFE?oc=5",
-      "published_at": "2026-12-30T22:43+01:00",
-      "impact": 1
-    },
     {
       "id": "22314c6777f3cb28",
       "title_original": "Canadian yields drop as hawkish Fed minutes, equity losses spur move to bonds",
