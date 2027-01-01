@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2027-01-01T02:10:58+01:00",
-  "updated_label": "Historia zaktualizowana: 01.01.2027 02:10 (czas PL)",
+  "updated_at": "2027-01-01T02:21:06+01:00",
+  "updated_label": "Historia zaktualizowana: 01.01.2027 02:21 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2026-12-31T23:46:06+00:00",
   "last_headline_attempt_at": "2026-12-31T23:46:06+00:00",
@@ -90,9 +90,9 @@
     },
     {
       "id": "32abdf71a4d555e4",
-      "title_pl": "Spadek akcji z powodu rosnących cen ropy naftowej i obaw wojennych",
+      "title_pl": "Spadek akcji z powodu wzrostu cen ropy i obaw wojennych",
       "title_original": "Stocks Slide as Oil Surges on Fresh War Worries",
-      "summary_pl": "Wzrost cen ropy oraz obawy przed konfliktami i stopami Fed negatywnie obciążają wyceny spółek technologicznych.",
+      "summary_pl": "Drożejąca ropa i obawy przed konfliktami oraz stópami Fed obciążają wyceny US100.",
       "category": "RYNEK",
       "impact": 1,
       "direction": "SPADKOWY",
@@ -353,7 +353,7 @@
     {
       "market_contradiction": true,
       "id": "3b3ec40fbb930105",
-      "title_pl": "S&P 500notuje najsłabszy rok od 2022, Nvidia spada, a Fed podnosi stopy",
+      "title_pl": "S&P 500notuje najsłabszy rok od 2022 w obliczu podwyżek stóp Fed",
       "title_original": "S&P 500 posts weakest year since 2022 with just 5.8% gain as Nvidia drops to $3.2 trillion and Fed hikes rates twice",
       "summary_pl": "Wiadomość nie wskazuje obecnie jednoznacznego kierunku dla US100.",
       "category": "RYNEK",
@@ -4593,13 +4593,13 @@
       "date_pl": "czwartek, 31.12.2026",
       "headline_pl": "Rentowność 10-letnich obligacji USA rośnie powyżej 5; Linie lotnicze zawieszają loty na Kubę po amerykańskich uderzeniach militarne",
       "headline_source": "fallback",
-      "items_sig": "fa04a6dd3d51",
+      "items_sig": "9fbd99ea93ce",
       "items": [
         {
           "id": "32abdf71a4d555e4",
-          "title_pl": "Spadek akcji z powodu rosnących cen ropy naftowej i obaw wojennych",
+          "title_pl": "Spadek akcji z powodu wzrostu cen ropy i obaw wojennych",
           "title_original": "Stocks Slide as Oil Surges on Fresh War Worries",
-          "summary_pl": "Wzrost cen ropy oraz obawy przed konfliktami i stopami Fed negatywnie obciążają wyceny spółek technologicznych.",
+          "summary_pl": "Drożejąca ropa i obawy przed konfliktami oraz stópami Fed obciążają wyceny US100.",
           "category": "RYNEK",
           "impact": 1,
           "direction": "SPADKOWY",
@@ -4860,7 +4860,7 @@
         {
           "market_contradiction": true,
           "id": "3b3ec40fbb930105",
-          "title_pl": "S&P 500notuje najsłabszy rok od 2022, Nvidia spada, a Fed podnosi stopy",
+          "title_pl": "S&P 500notuje najsłabszy rok od 2022 w obliczu podwyżek stóp Fed",
           "title_original": "S&P 500 posts weakest year since 2022 with just 5.8% gain as Nvidia drops to $3.2 trillion and Fed hikes rates twice",
           "summary_pl": "Wiadomość nie wskazuje obecnie jednoznacznego kierunku dla US100.",
           "category": "RYNEK",

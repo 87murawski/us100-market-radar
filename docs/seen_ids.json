@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-01T01:16:02+00:00",
+  "updated_at": "2027-01-01T01:21:06+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -2703,7 +2703,7 @@
     {
       "id": "3b3ec40fbb930105",
       "title_original": "S&P 500 posts weakest year since 2022 with just 5.8% gain as Nvidia drops to $3.2 trillion and Fed hikes rates twice",
-      "title_pl": "S&P 500notuje najsłabszy rok od 2022, Nvidia spada, a Fed podnosi stopy",
+      "title_pl": "S&P 500notuje najsłabszy rok od 2022 w obliczu podwyżek stóp Fed",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPaDFCQXMwdEhBOTZlU2lOQTdkZGFzX1VKLWhObDV0RVdxNTJ1YmEtai1IQ0s3MnJiTVJnMVJTOExJVUJlUzk0LW9yZDhVZ1NrX20xVG1oSkttT3d2MmRVSEstbmR4YzNraWtTbXBmT1RVaWtWOWUtWU93bmhDcUVqdWRXT29KY085SV9OWFJneTV1Vmc?oc=5",
       "published_at": "2026-12-31T19:48+01:00",
       "impact": 3
@@ -2847,7 +2847,7 @@
     {
       "id": "32abdf71a4d555e4",
       "title_original": "Stocks Slide as Oil Surges on Fresh War Worries",
-      "title_pl": "Spadek akcji z powodu rosnących cen ropy naftowej i obaw wojennych",
+      "title_pl": "Spadek akcji z powodu wzrostu cen ropy i obaw wojennych",
       "url": "https://finance.yahoo.com/video/stocks-slide-oil-surges-fresh-214525292.html?.tsrc=rss",
       "published_at": "2026-12-31T22:45+01:00",
       "impact": 1
