@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "updated_at": "2027-01-01T13:20:58+01:00",
-  "updated_label": "Historia zaktualizowana: 01.01.2027 13:20 (czas PL)",
+  "updated_at": "2027-01-01T13:51:05+01:00",
+  "updated_label": "Historia zaktualizowana: 01.01.2027 13:51 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2027-01-01T11:51:03+00:00",
-  "last_headline_attempt_at": "2027-01-01T11:51:03+00:00",
+  "last_headline_ai_at": "2027-01-01T12:51:05+00:00",
+  "last_headline_attempt_at": "2027-01-01T12:51:05+00:00",
   "last_history_translation_at": "2026-12-30T18:05:55+00:00",
   "items": [
     {
@@ -4477,8 +4477,8 @@
     {
       "date": "2027-01-01",
       "date_pl": "piątek, 01.01.2027",
-      "headline_pl": "Prezydent Trump zapowiada 35-procentowe cło na kanadyjski import samochodowy",
-      "headline_source": "fallback",
+      "headline_pl": "Zapowiedź ceł na import samochodów i ostrzeżenia wokół Nvidii ciągną rynki w dół",
+      "headline_source": "gemini",
       "items_sig": "8944949296e1",
       "items": [
         {
