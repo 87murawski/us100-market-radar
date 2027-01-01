@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2027-01-01T06:46:01+01:00",
-  "updated_label": "Historia zaktualizowana: 01.01.2027 06:46 (czas PL)",
+  "updated_at": "2027-01-01T06:51:05+01:00",
+  "updated_label": "Historia zaktualizowana: 01.01.2027 06:51 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2027-01-01T05:46:01+00:00",
   "last_headline_attempt_at": "2027-01-01T05:46:01+00:00",
@@ -147,6 +147,26 @@
       "source": "Yahoo Finance NDX",
       "url": "https://finance.yahoo.com/video/stocks-slide-oil-surges-fresh-214525292.html?.tsrc=rss",
       "ai": "gemini"
+    },
+    {
+      "id": "ba654c31c73cfea5",
+      "title_pl": "Nvidia (NVDA) odnotowuje spadek większy niż rynek: ważne fakty, na które warto zwrócić uwagę",
+      "title_original": "Nvidia (NVDA) Registers a Bigger Fall Than the Market: Important Facts to Note",
+      "summary_pl": "Wiadomość rynkowa (Yahoo Finance NVDA) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "category": "RYNEK",
+      "impact": 2,
+      "direction": "SPADKOWY",
+      "wplyw": 2,
+      "wplyw_pl": "niski",
+      "wplyw_powod": "megaspółka / AI (spóźniona)",
+      "wplyw_spozniona": true,
+      "pierwsza_publikacja": "2027-01-01T05:51+00:00",
+      "sentiment_pl": "NIEKORZYSTNA",
+      "published_at": "2026-12-31T22:45+01:00",
+      "datetime_pl": "31.12.2026 22:45",
+      "source": "Yahoo Finance NVDA",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-nvda-registers-bigger-fall-214503628.html?.tsrc=rss",
+      "ai": "fallback"
     },
     {
       "id": "4109bf5cecef1618",
@@ -4671,9 +4691,9 @@
     {
       "date": "2026-12-31",
       "date_pl": "czwartek, 31.12.2026",
-      "headline_pl": "Wall Street notuje najsłabszy rok od 2022 pod presją obaw o sztuczną inteligencję i stopy Fed",
-      "headline_source": "gemini",
-      "items_sig": "b5cfdf1dde3b",
+      "headline_pl": "Rentowność 10-letnich obligacji USA rośnie powyżej 5; Linie lotnicze zawieszają loty na Kubę po amerykańskich uderzeniach militarne",
+      "headline_source": "fallback",
+      "items_sig": "c17409aa6202",
       "items": [
         {
           "id": "32abdf71a4d555e4",
@@ -4694,6 +4714,26 @@
           "source": "Yahoo Finance NDX",
           "url": "https://finance.yahoo.com/video/stocks-slide-oil-surges-fresh-214525292.html?.tsrc=rss",
           "ai": "gemini"
+        },
+        {
+          "id": "ba654c31c73cfea5",
+          "title_pl": "Nvidia (NVDA) odnotowuje spadek większy niż rynek: ważne fakty, na które warto zwrócić uwagę",
+          "title_original": "Nvidia (NVDA) Registers a Bigger Fall Than the Market: Important Facts to Note",
+          "summary_pl": "Wiadomość rynkowa (Yahoo Finance NVDA) dotycząca spółek lub nastrojów na giełdzie USA.",
+          "category": "RYNEK",
+          "impact": 2,
+          "direction": "SPADKOWY",
+          "wplyw": 2,
+          "wplyw_pl": "niski",
+          "wplyw_powod": "megaspółka / AI (spóźniona)",
+          "wplyw_spozniona": true,
+          "pierwsza_publikacja": "2027-01-01T05:51+00:00",
+          "sentiment_pl": "NIEKORZYSTNA",
+          "published_at": "2026-12-31T22:45+01:00",
+          "datetime_pl": "31.12.2026 22:45",
+          "source": "Yahoo Finance NVDA",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-nvda-registers-bigger-fall-214503628.html?.tsrc=rss",
+          "ai": "fallback"
         },
         {
           "id": "4109bf5cecef1618",

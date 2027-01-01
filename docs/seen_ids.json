@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-01T05:46:01+00:00",
+  "updated_at": "2027-01-01T05:51:05+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -558,7 +558,8 @@
     "0e890bafab9b45d1": "2027-01-01T02:01:32+00:00",
     "c23e539ff9c729ad": "2027-01-01T02:21:02+00:00",
     "fbcaf84f47d1c4ce": "2027-01-01T05:35:43+00:00",
-    "309790592a46db01": "2027-01-01T05:46:01+00:00"
+    "309790592a46db01": "2027-01-01T05:46:01+00:00",
+    "ba654c31c73cfea5": "2027-01-01T05:51:05+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -1103,7 +1104,9 @@
     "S&P 500 Snapshot: Index Posts 6.1% Annual Gain": "Migawka S&P 500: wpisy w indeksie 6,1% roczny zysk",
     "Trump: likely to strike a deal with Canada": "Trump: prawdopodobnie podpisze porozumienie z Kanadą",
     "3 U.S. Manufacturing Stocks With Pricing Power as Copper Tariffs Raise Costs": "3 Amerykańskie akcje produkcyjne mają siłę cenową, ponieważ cła na miedź podnoszą koszty",
-    "Nasdaq, Dow Jones, S&P 500 Fall for Fourth Session as Wall Street Ends 2026 Lower; 3 Factors Behind the Sell-Off": "Nasdaq, Dow Jones, S&P 500 spadają na czwartą sesję wraz ze spadkiem na Wall Street w 2026 r.; 3 czynniki stojące za wyprzedażą"
+    "Nasdaq, Dow Jones, S&P 500 Fall for Fourth Session as Wall Street Ends 2026 Lower; 3 Factors Behind the Sell-Off": "Nasdaq, Dow Jones, S&P 500 spadają na czwartą sesję wraz ze spadkiem na Wall Street w 2026 r.; 3 czynniki stojące za wyprzedażą",
+    "Broadcom, Marvell or Google? Michael Burry Picks a Winner on Nvidia’s Fall": "Broadcom, Marvell czy Google? Michael Burry wybiera zwycięzcę po upadku Nvidii",
+    "Nvidia (NVDA) Registers a Bigger Fall Than the Market: Important Facts to Note": "Nvidia (NVDA) odnotowuje spadek większy niż rynek: ważne fakty, na które warto zwrócić uwagę"
   },
   "notified_events": [
     {
@@ -2875,6 +2878,14 @@
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMURCbVFRNGlYanYya01aWkdTZm9ZcTFPLWNWSE9XQzlEN0ZqMTVfbXVOZnI0ajFxalV6ei1hei1TZ2FFeFpUMDVneWUtNVpRb1h6YldDOU10SEp6Q1V0a2cyVEFIZTFGelhGdHpRT2huanZVNHRCSlBULXhnWXVWcE5OeFZmLU12U3d5NngwRTRGWFNRZGo3bDVZLU1oMlZLQVc3YmtKeVAzT082Qmc?oc=5",
       "published_at": "2026-12-31T23:31+01:00",
       "impact": 1
+    },
+    {
+      "id": "ba654c31c73cfea5",
+      "title_original": "Nvidia (NVDA) Registers a Bigger Fall Than the Market: Important Facts to Note",
+      "title_pl": "Nvidia (NVDA) odnotowuje spadek większy niż rynek: ważne fakty, na które warto zwrócić uwagę",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-nvda-registers-bigger-fall-214503628.html?.tsrc=rss",
+      "published_at": "2026-12-31T22:45+01:00",
+      "impact": 2
     }
   ],
   "push_retry": {}
