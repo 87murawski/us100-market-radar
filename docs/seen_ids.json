@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-01T02:41:04+00:00",
+  "updated_at": "2027-01-01T02:46:09+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -1102,11 +1102,6 @@
     "Trump: likely to strike a deal with Canada": "Trump: prawdopodobnie podpisze porozumienie z Kanadą"
   },
   "notified_events": [
-    {
-      "id": "712bfffb8d089d38",
-      "title": "US markets today: USA Rare Earth, MP Materials and other rare earth stocks jump after escalation in US-China trade war",
-      "at": "2026-12-29T02:46:05+00:00"
-    },
     {
       "id": "37f238256503655c",
       "title": "U.S. Central Command: destroyed iranian sea drone suspected of planting mines in Strait of Hormuz",
