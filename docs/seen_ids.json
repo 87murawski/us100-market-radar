@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-01T13:05:47+00:00",
+  "updated_at": "2027-01-01T13:10:59+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -1496,14 +1496,6 @@
       "url": "https://www.financialjuice.com/News/9911723/Russian-strike-temporarily-halts-gas-flows-via-Ukraine---Operator.aspx?xy=rss",
       "published_at": "2026-12-30T14:39+01:00",
       "impact": 3
-    },
-    {
-      "id": "ac60f3349c23f5e5",
-      "title_original": "Stronger dollar hovers near 22-month high ahead of Fed minutes while yen firms",
-      "title_pl": "Silny dolar blisko 22-miesięcznego maksimum",
-      "url": "https://www.investing.com/news/economy-news/dollar-perched-near-22month-high-ahead-of-fed-minutes-5107008",
-      "published_at": "2026-12-30T14:06+01:00",
-      "impact": 2
     },
     {
       "id": "27ab1ab84ce0a951",
