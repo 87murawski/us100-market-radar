@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-01T21:50:55+00:00",
+  "updated_at": "2027-01-01T21:55:48+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -1404,14 +1404,6 @@
   ],
   "seen_news": [
     {
-      "id": "22314c6777f3cb28",
-      "title_original": "Canadian yields drop as hawkish Fed minutes, equity losses spur move to bonds",
-      "title_pl": "Rentowności w Kanadzie spadają po jastrzębich protokołach Fed, straty na akcjach zachęcają do przejścia na obligacje",
-      "url": "https://www.investing.com/news/stock-market-news/canadian-yields-drop-as-hawkish-fed-minutes-equity-losses-spur-move-to-bonds-5108047",
-      "published_at": "2026-12-30T22:54+01:00",
-      "impact": 2
-    },
-    {
       "id": "fd03d91648810734",
       "title_original": "Trump Signs Law Banning War and Death Bets on Regulated Markets",
       "title_pl": "Trump podpisuje ustawę zakazującą zakładów wojennych i śmierci na rynkach regulowanych",
@@ -1634,14 +1626,6 @@
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS0wzbFFhYTlBOFFPcDlDb1FlWVZuYXR4WDBmQnFINEJzOVNreFJUODl5dGNDWng3S0lYUEt3cHBqc2h5MXZuZ3N5MTNNc1V6V1hFdGd4eURBRFB3RzBZaHdUdkprbTRWY0lSUnVMeGRnekhieDljNGZibVA3Z1NHeTRzQWdkb1ZsblRnX1NvOGxHS2g5aVRfc3hSaWUwTGhlX29NYUtiVzJiVGdhRVJpQjNpck1QSzFmNVE?oc=5",
       "published_at": "2026-12-31T07:09+01:00",
       "impact": 2
-    },
-    {
-      "id": "3052b80cffc54201",
-      "title_original": "Wall Street falls for third day as Fed minutes signal hawkish stance",
-      "title_pl": "Wall Street spada trzeci dzień po protokołach Fed sygnalizujących jastrzębie stanowisko",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOalRBYWYwNnlLUExiVEVNWk5jc21iVDdDMG1nbVU0YnczRmlEdTlDT1R3bG1DT2Y4NW81bmRhTEYzMEVXSTZrQW80cGUzUUFnLWtiQWVJZ2JSbjU5QTF0UmdxRTVSc2tSMHVJOUxpTnJQYUtsdGM1VG53U1ZtNDdiZjdESEd1andxUjM1QUU3bEc5dm5VLV9MVE51a2dBVDg?oc=5",
-      "published_at": "2026-12-30T22:55+01:00",
-      "impact": 1
     },
     {
       "id": "f9da540d5399863a",
