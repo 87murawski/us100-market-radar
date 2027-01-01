@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-01T13:31:23+00:00",
+  "updated_at": "2027-01-01T13:35:44+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -581,7 +581,8 @@
     "d338687b4c3e5611": "2027-01-01T12:20:58+00:00",
     "b830251f041e829f": "2027-01-01T12:20:58+00:00",
     "30231a1f0a846dfc": "2027-01-01T13:15:57+00:00",
-    "00b2e60156b75983": "2027-01-01T13:15:57+00:00"
+    "00b2e60156b75983": "2027-01-01T13:15:57+00:00",
+    "2b147e9e6484ecc9": "2027-01-01T13:35:44+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -2919,6 +2920,14 @@
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5NcFBKN2lvMkVUbFlYNWtJdENsdVRGTWlYMF9NU0kwRG9ZZHQ0eDJ4a1JTWWtlTTRhVGlmYmY0MmFJWEVkUC1iaUxhdw?oc=5",
       "published_at": "2027-01-01T05:27+01:00",
       "impact": 1
+    },
+    {
+      "id": "2b147e9e6484ecc9",
+      "title_original": "Trump imposes tariff on refined copper imports; prices surge on metal markets",
+      "title_pl": "Trump nakłada cła na import rafinowanej miedzi; ceny na rynkach metali gwałtownie rosną",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYVpzZ280c1dfOFRER3FNbjM1b29hQ1NwREZTM3RhdVh4c2V4ejVSbnhTM291YUVXbTRESUhLemZwQkdQM2JWNXNNbFRzODctX2pzb0lrRE1pcklEQXQ2NmxWNTJzWS1icVAzZGRKejBSQ1o1TUY4YjF6REN0X0YzLW8za0s4cWsxVUNvcUxMalppeXBzbEhGVjZaZExCV1FCcGQ1NlZmR1ZWR3BLa2pmVEh5YnpDU2ho?oc=5",
+      "published_at": "2026-12-31T23:30+01:00",
+      "impact": 2
     }
   ],
   "push_retry": {}
