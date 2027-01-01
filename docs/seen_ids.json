@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-01T09:46:20+00:00",
+  "updated_at": "2027-01-01T09:50:59+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -568,7 +568,8 @@
     "7bfb862ca4fd5939": "2027-01-01T09:05:52+00:00",
     "15f3c8dd0576e0e8": "2027-01-01T09:16:05+00:00",
     "054b5ae0ce029a3c": "2027-01-01T09:21:01+00:00",
-    "b10bba682445ab28": "2027-01-01T09:21:01+00:00"
+    "b10bba682445ab28": "2027-01-01T09:21:01+00:00",
+    "fcdc26aa3610a0b9": "2027-01-01T09:50:59+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -1130,7 +1131,8 @@
     "Pakistan December CPI rises 10.0% y/y: Statistics bureau": "W grudniu wskaźnik CPI w Pakistanie wzrósł o 10,0% r/r: Urząd Statystyczny",
     "Ukraine breached ceasefire 4,007 times, Interfax cites Russian defense ministry:": "Ukraina naruszyła zawieszenie broni 4007 razy – informuje agencja Interfax, powołując się na rosyjskie Ministerstwo Obrony:",
     "Russian army strictly observing ceasefire in Ukraine: Interfax cites Russian defence ministry": "Armia rosyjska ściśle przestrzega zawieszenia broni na Ukrainie: Interfax cytuje rosyjskie Ministerstwo Obrony",
-    "S&P 500 runs losing streak to four as oil jumps 4.5%...": "Indeks S&P 500 odnotowuje czwartą z kolei sesję strat, a cena ropa rośnie o 4,5%..."
+    "S&P 500 runs losing streak to four as oil jumps 4.5%...": "Indeks S&P 500 odnotowuje czwartą z kolei sesję strat, a cena ropa rośnie o 4,5%...",
+    "U.S. Attack Threatens the Fragile Lifeline From America to Cuba": "Atak USA zagraża kruchej linii życia od Ameryki po Kubę"
   },
   "notified_events": [
     {
@@ -1585,14 +1587,6 @@
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTEhrNWZPcVU2VkNFTW5kZzRHMkcxd084cjRPRUlxREFEdXRTdTVkam02d0E1eFVieDVRX0RGbDBTQkRUeGJBcDZFSUNNT0pqc1g3VTJ1YzNyNHVyRERlbTVYcTRfY1d1VFhLVjJjNW5iSUxEeFhlSXZISkJtU3BLSV9JYUZsZVpLcU44VFlIY1c2NlNI?oc=5",
       "published_at": "2026-12-30T11:33+01:00",
       "impact": 2
-    },
-    {
-      "id": "741e11d5a11328d6",
-      "title_original": "S&P 500 Death Cross Lands Under 7,430 Hours Before the Fed Minutes",
-      "title_pl": "S&P 500 Death Cross znajduje się poniżej 7430 godzin przed protokołem Fed",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNYmR3NmdScVlodkE5UEptUVB5TzcxcWRRZ0JKbkdvRWd3bnZJUjdJcXpYbzYwUFpwRjhaMVFUM2lqMllJXzVlNVpLY1ZVbkg0T3BVTTgwTEF1ZmVCZllvNmxEU3FBR2xmVDlBakVfZk9nVWJtQ0xRUUxCd0liYTF4N0RfV21kRjhpMlRYOXl1NWtXU2FoR0dJcXJXRVBpemtaVnJRWGtpdWxKLXVfMDl4blBYU0NOMWdwVFR6RWpndjVkbUlYQlE?oc=5",
-      "published_at": "2026-12-30T10:49+01:00",
-      "impact": 1
     },
     {
       "id": "27ab1ab84ce0a951",
@@ -2909,6 +2903,14 @@
       "url": "https://www.financialjuice.com/News/9913638/Russian-army-strictly-observing-ceasefire-in-Ukraine-Interfax-cites-Russian-defence-ministry.aspx?xy=rss",
       "published_at": "2027-01-01T10:17+01:00",
       "impact": 4
+    },
+    {
+      "id": "fcdc26aa3610a0b9",
+      "title_original": "U.S. Attack Threatens the Fragile Lifeline From America to Cuba",
+      "title_pl": "Atak USA zagraża kruchej linii życia od Ameryki po Kubę",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNDdweXhzbVlnelpxbE5OSkIyMmhfNVZManFkSThaRkpveEdadEdSS05qajJnOHFWeUR3VmRwd3VfT0lRM0RjZFNHMFc1ZEVDWGNNSGxId2x3ZXplazZ1c3F4U2IxODctaTBDdDRDMWl3Tk1JUkhzdGZPeFZtMnVoUnFWMW1EdEF1Qm44V2JjV0dtTGdnWldQM3dnVGZuNjZXTXE4eDFSd2hOQQ?oc=5",
+      "published_at": "2027-01-01T10:24+01:00",
+      "impact": 1
     }
   ],
   "push_retry": {}
