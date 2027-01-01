@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-01T09:11:01+00:00",
+  "updated_at": "2027-01-01T09:16:05+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -565,7 +565,8 @@
     "1ce07e7502ba65b8": "2027-01-01T06:55:50+00:00",
     "c3790c5d9c04d117": "2027-01-01T07:31:19+00:00",
     "0f6bc7443f35c183": "2027-01-01T07:40:59+00:00",
-    "7bfb862ca4fd5939": "2027-01-01T09:05:52+00:00"
+    "7bfb862ca4fd5939": "2027-01-01T09:05:52+00:00",
+    "15f3c8dd0576e0e8": "2027-01-01T09:16:05+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -1120,7 +1121,8 @@
     "Nvidia stock drops 42% from all-time high, leads US selloff": "akcje Nvidii spadają o 42% z najwyższego poziomu w historii, co prowadzi do wyprzedaży w USA",
     "Trump hikes Canada auto tariffs to 35%": "Trump podwyższa kanadyjskie cła samochodowe do 35%",
     "Trump: I haven't made a decision on Iran strikes - Axios, citing brief phone call with Trump on Thursday": "Trump: Nie podjąłem decyzji w sprawie ataków na Iran – Axios, powołując się na krótką rozmowę telefoniczną z Trumpem w czwartek",
-    "Copper producers, cable stocks surge on fresh US tariff move": "Producenci miedzi, akcje producentów kabli rosną w związku z nowymi działaniami taryfowymi w USA"
+    "Copper producers, cable stocks surge on fresh US tariff move": "Producenci miedzi, akcje producentów kabli rosną w związku z nowymi działaniami taryfowymi w USA",
+    "Pakistan December CPI rises 10.0% y/y: Statistics bureau": "W grudniu wskaźnik CPI w Pakistanie wzrósł o 10,0% r/r: Urząd Statystyczny"
   },
   "notified_events": [
     {
@@ -2887,6 +2889,14 @@
       "url": "https://www.financialjuice.com/News/9913186/Trump-I-havent-made-a-decision-on-Iran-strikes---Axios-citing-brief-phone-call-with-Trump-on-Thursday.aspx?xy=rss",
       "published_at": "2026-12-31T18:57+01:00",
       "impact": 2
+    },
+    {
+      "id": "15f3c8dd0576e0e8",
+      "title_original": "Pakistan December CPI rises 10.0% y/y: Statistics bureau",
+      "title_pl": "W grudniu wskaźnik CPI w Pakistanie wzrósł o 10,0% r/r: Urząd Statystyczny",
+      "url": "https://www.financialjuice.com/News/9913634/Pakistan-December-CPI-rises-100-yy-Statistics-bureau.aspx?xy=rss",
+      "published_at": "2027-01-01T10:12+01:00",
+      "impact": 3
     }
   ],
   "push_retry": {}
