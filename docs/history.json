@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2027-01-01T16:46:03+01:00",
-  "updated_label": "Historia zaktualizowana: 01.01.2027 16:46 (czas PL)",
+  "updated_at": "2027-01-01T16:55:51+01:00",
+  "updated_label": "Historia zaktualizowana: 01.01.2027 16:55 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2027-01-01T15:41:15+00:00",
   "last_headline_attempt_at": "2027-01-01T15:41:15+00:00",
@@ -49,9 +49,9 @@
     },
     {
       "id": "7f939d7fc0b4ee27",
-      "title_pl": "Pod koniec 2026 r. spółka ARK Cathie Wood w dalszym ciągu zwiększała liczbę akcji tajwańskich półprzewodników. Akcje TSM wzrosły o 13% w ciągu roku, a następnie w grudniu spadły o 7%",
+      "title_pl": "Fundusz ARK Cathie Wood dokupował akcje TSMC pod koniec 2026 roku",
       "title_original": "Cathie Wood’s ARK Kept Adding Taiwan Semiconductor Shares in Late 2026. TSM Stock Jumped 13% for the Year, Then Slid 7% in December",
-      "summary_pl": "Istotna wiadomość rynkowa (Yahoo Finance NVDA) – warto obserwować reakcję US100.",
+      "summary_pl": "Duże zakupy kluczowego producenta chipów wskazują na selektywne wsparcie dla segmentu półprzewodników.",
       "category": "RYNEK",
       "impact": 2,
       "direction": "NEUTRALNY",
@@ -65,7 +65,7 @@
       "datetime_pl": "01.01.2027 16:05",
       "source": "Yahoo Finance NVDA",
       "url": "https://247wallst.com/investing/2027/01/01/cathie-woods-ark-kept-adding-taiwan-semiconductor-shares-in-late-2026-tsm-stock-jumped-13-for-the-year-then-slid-7-in-december/?.tsrc=rss",
-      "ai": "fallback"
+      "ai": "gemini"
     },
     {
       "id": "e0331058f101fb10",
@@ -145,13 +145,13 @@
       "datetime_pl": "01.01.2027 09:47",
       "source": "Google News Shipping / WANA News Agency",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdW5DXzlaVFBVcEF3TFVyc01RLUgxNlhLV056bWJtZ2lpV0dhM3BRRzJ2RzVIQThmY0pMU213ZWtTY3NqdU5HU2M1MngyQmNKdjdtc0cxS0E0TkNNY1dtd2x2M2RqelNaTE5UR2Y1Ym55UDNRbEU4YURnUmFiTEhXSUpVeEZjb0dT?oc=5",
-      "ai": "fallback"
+      "ai": "gemini"
     },
     {
       "id": "0e890bafab9b45d1",
-      "title_pl": "Trump: prawdopodobne zawarcie umowy z Kanadą",
+      "title_pl": "Trump: Prawdopodobne zawarcie umowy z Kanadą",
       "title_original": "Trump: likely to strike a deal with Canada",
-      "summary_pl": "Perspektywa porozumienia handlowego łagodzi obawy o eskalację konfliktów celnych.",
+      "summary_pl": "Perspektywa kompromisu handlowego łagodzi obawy inwestorów związane z niedawnymi cłami.",
       "category": "RYNEK",
       "impact": 2,
       "direction": "WZROSTOWY",
@@ -269,9 +269,9 @@
     },
     {
       "id": "87f6964f1eeb77ee",
-      "title_pl": "Emir Kataru i Trump omawiają w rozmowie telefonicznej wysiłki dyplomatyczne na rzecz deeskalacji",
+      "title_pl": "Emir Kataru i Trump rozmawiali o wysiłkach dyplomatycznych na rzecz deeskalacji",
       "title_original": "Qatari Emir and Trump discuss in phone call diplomatic efforts to de-escalate and prevent widening of regional conflict - Amiri Diwan",
-      "summary_pl": "Działania dyplomatyczne na rzecz załagodzenia konfliktu regionalnego wspierają stabilizację.",
+      "summary_pl": "Rozmowy dyplomatyczne na rzecz ograniczenia konfliktu regionalnego lekko stabilizują nastroje.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -429,9 +429,9 @@
     },
     {
       "id": "3d7564394db00216",
-      "title_pl": "USA nakładają 15% cło na import rafinowanej miedzi",
+      "title_pl": "Trump nakłada 15% cło na import rafinowanej miedzi",
       "title_original": "Trump imposes 15% tariff on refined copper imports, jolting metals and stock markets",
-      "summary_pl": "Nowe cła wywołują skok cen surowców i presję inflacyjną w gospodarce.",
+      "summary_pl": "Nowe cła na surowce zwiększają presję kosztową w przemyśle i potęgują niepewność rynkową.",
       "category": "RYNEK",
       "impact": 1,
       "direction": "SPADKOWY",
@@ -4236,9 +4236,9 @@
     {
       "date": "2027-01-01",
       "date_pl": "piątek, 01.01.2027",
-      "headline_pl": "Nowe cła handlowe wywołują presję na rynkach akcji motoryzacyjnych i technologicznych",
-      "headline_source": "gemini",
-      "items_sig": "56de1ca28010",
+      "headline_pl": "Prezydent Trump zapowiada 35-procentowe cło na kanadyjski import samochodowy; Nvidia jest wyceniana na 9,3-krotność prognozowanych zysków",
+      "headline_source": "fallback",
+      "items_sig": "040f62a22caa",
       "items": [
         {
           "id": "04c77f206bcc2e56",
@@ -4282,9 +4282,9 @@
         },
         {
           "id": "7f939d7fc0b4ee27",
-          "title_pl": "Pod koniec 2026 r. spółka ARK Cathie Wood w dalszym ciągu zwiększała liczbę akcji tajwańskich półprzewodników. Akcje TSM wzrosły o 13% w ciągu roku, a następnie w grudniu spadły o 7%",
+          "title_pl": "Fundusz ARK Cathie Wood dokupował akcje TSMC pod koniec 2026 roku",
           "title_original": "Cathie Wood’s ARK Kept Adding Taiwan Semiconductor Shares in Late 2026. TSM Stock Jumped 13% for the Year, Then Slid 7% in December",
-          "summary_pl": "Istotna wiadomość rynkowa (Yahoo Finance NVDA) – warto obserwować reakcję US100.",
+          "summary_pl": "Duże zakupy kluczowego producenta chipów wskazują na selektywne wsparcie dla segmentu półprzewodników.",
           "category": "RYNEK",
           "impact": 2,
           "direction": "NEUTRALNY",
@@ -4298,7 +4298,7 @@
           "datetime_pl": "01.01.2027 16:05",
           "source": "Yahoo Finance NVDA",
           "url": "https://247wallst.com/investing/2027/01/01/cathie-woods-ark-kept-adding-taiwan-semiconductor-shares-in-late-2026-tsm-stock-jumped-13-for-the-year-then-slid-7-in-december/?.tsrc=rss",
-          "ai": "fallback"
+          "ai": "gemini"
         },
         {
           "id": "e0331058f101fb10",
@@ -4378,13 +4378,13 @@
           "datetime_pl": "01.01.2027 09:47",
           "source": "Google News Shipping / WANA News Agency",
           "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdW5DXzlaVFBVcEF3TFVyc01RLUgxNlhLV056bWJtZ2lpV0dhM3BRRzJ2RzVIQThmY0pMU213ZWtTY3NqdU5HU2M1MngyQmNKdjdtc0cxS0E0TkNNY1dtd2x2M2RqelNaTE5UR2Y1Ym55UDNRbEU4YURnUmFiTEhXSUpVeEZjb0dT?oc=5",
-          "ai": "fallback"
+          "ai": "gemini"
         },
         {
           "id": "0e890bafab9b45d1",
-          "title_pl": "Trump: prawdopodobne zawarcie umowy z Kanadą",
+          "title_pl": "Trump: Prawdopodobne zawarcie umowy z Kanadą",
           "title_original": "Trump: likely to strike a deal with Canada",
-          "summary_pl": "Perspektywa porozumienia handlowego łagodzi obawy o eskalację konfliktów celnych.",
+          "summary_pl": "Perspektywa kompromisu handlowego łagodzi obawy inwestorów związane z niedawnymi cłami.",
           "category": "RYNEK",
           "impact": 2,
           "direction": "WZROSTOWY",
@@ -4465,9 +4465,9 @@
     {
       "date": "2026-12-31",
       "date_pl": "czwartek, 31.12.2026",
-      "headline_pl": "Spadki na giełdach technologicznych przez obawy o stopy procentowe, restrykcje na chipy i sytuację w Zatoce",
-      "headline_source": "gemini",
-      "items_sig": "8cb2d2ac30f3",
+      "headline_pl": "Biały Dom: Podniesienie cła na kanadyjskie samochody osobowe do 35%; Rentowność 10-letnich obligacji USA rośnie powyżej 5",
+      "headline_source": "fallback",
+      "items_sig": "afc8a66cb32b",
       "items": [
         {
           "id": "32abdf71a4d555e4",
@@ -4511,9 +4511,9 @@
         },
         {
           "id": "87f6964f1eeb77ee",
-          "title_pl": "Emir Kataru i Trump omawiają w rozmowie telefonicznej wysiłki dyplomatyczne na rzecz deeskalacji",
+          "title_pl": "Emir Kataru i Trump rozmawiali o wysiłkach dyplomatycznych na rzecz deeskalacji",
           "title_original": "Qatari Emir and Trump discuss in phone call diplomatic efforts to de-escalate and prevent widening of regional conflict - Amiri Diwan",
-          "summary_pl": "Działania dyplomatyczne na rzecz załagodzenia konfliktu regionalnego wspierają stabilizację.",
+          "summary_pl": "Rozmowy dyplomatyczne na rzecz ograniczenia konfliktu regionalnego lekko stabilizują nastroje.",
           "category": "RYNEK",
           "impact": 3,
           "direction": "NEUTRALNY",
@@ -4671,9 +4671,9 @@
         },
         {
           "id": "3d7564394db00216",
-          "title_pl": "USA nakładają 15% cło na import rafinowanej miedzi",
+          "title_pl": "Trump nakłada 15% cło na import rafinowanej miedzi",
           "title_original": "Trump imposes 15% tariff on refined copper imports, jolting metals and stock markets",
-          "summary_pl": "Nowe cła wywołują skok cen surowców i presję inflacyjną w gospodarce.",
+          "summary_pl": "Nowe cła na surowce zwiększają presję kosztową w przemyśle i potęgują niepewność rynkową.",
           "category": "RYNEK",
           "impact": 1,
           "direction": "SPADKOWY",
