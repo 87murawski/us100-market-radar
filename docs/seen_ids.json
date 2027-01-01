@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-01T20:04:46+00:00",
+  "updated_at": "2027-01-01T20:11:12+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -1235,11 +1235,6 @@
     "EXCLUSIVE: ‘It’s Been All Nvidia’ — but AI Customers Are Starting to Ask for Alternatives, Cloud CEO Says": "EKSKLUZYWNIE: „To już wszystko przez Nvidię” – ale klienci AI zaczynają pytać o alternatywy, mówi dyrektor generalny Cloud"
   },
   "notified_events": [
-    {
-      "id": "f8ea91e1410b7fd7",
-      "title": "Critical Metals Jumps 17% as Trump Lets a China Chip Ban Become Law and Rare-Earth Fears Rise. The Stock Is Still Down 41% This Year",
-      "at": "2026-12-29T20:05:50+00:00"
-    },
     {
       "id": "e8710d753502a103",
       "title": "IonQ's S&P 500 demotion lands as a 10% rally instead of a selloff",
