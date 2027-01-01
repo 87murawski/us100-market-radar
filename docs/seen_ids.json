@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-01T07:25:48+00:00",
+  "updated_at": "2027-01-01T07:31:19+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -562,7 +562,8 @@
     "ba654c31c73cfea5": "2027-01-01T05:51:05+00:00",
     "d303e19a84f98214": "2027-01-01T06:23:01+00:00",
     "fd1b895d6f710845": "2027-01-01T06:31:21+00:00",
-    "1ce07e7502ba65b8": "2027-01-01T06:55:50+00:00"
+    "1ce07e7502ba65b8": "2027-01-01T06:55:50+00:00",
+    "c3790c5d9c04d117": "2027-01-01T07:31:19+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -2879,6 +2880,14 @@
       "title_pl": "Niższe ceny energii nie wystarczą, aby schłodzić inflację, zwiększając presję na Fed",
       "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQdzFyMkJJc1JyaV8xRkliVVVHeHVPV25uYnlEdkxVbEttU05QMjVXTHBIdWFPYmYwRXhiOXlKdWZRbE94aDVnTHU3VGlOd2thV2EwQmdWbVluRElBVHdLb3VsMi11SXM1ei0tbTFDSlV2aS1IVUgtbzZaUHRyVW5QYm1EbXlSdkpSd0Rvd2gtcko4SWk1bElKYXd4eThTOWtISWZjeWRFX3FUZzNsczlOOWdybU9xczJIODVVRVpobWRSZzE1cUNWaGdtVmUtdlNTc3B3WVRDNDhsY3N4VUh3NVZNMTY4SW1qcTcySE9MVjl5Z1Z5MUQ5MGhoOWp4MGhVYWJKTTNn?oc=5",
       "published_at": "2027-01-01T06:16+01:00",
+      "impact": 1
+    },
+    {
+      "id": "c3790c5d9c04d117",
+      "title_original": "3 U.S. Manufacturing Stocks With Pricing Power as Copper Tariffs Raise Costs",
+      "title_pl": "3 Amerykańskie akcje produkcyjne mają siłę cenową, ponieważ cła na miedź podnoszą koszty",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOOEtMNkJ1MWxYaldXNDdNTWtheWFUbHVhM3ppWlpKTnlnUi1RTS1NQUJjWF9keVQyb1hId0xJXzh2aGl6cE5uMXBxb2dpTlEwOExxR0o2OWVNTjJ6VDFCOV96WjNlOER6WVVlWmRxcXJtNVE2WUtWQ2htRFZabW9zYW5hX1BpNWVMcThuY3Bxd0I0UGpwcWdmSlRiMnZ2QQ?oc=5",
+      "published_at": "2027-01-01T03:32+01:00",
       "impact": 1
     }
   ],
