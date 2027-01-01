@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-01T08:55:51+00:00",
+  "updated_at": "2027-01-01T09:01:36+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -1535,7 +1535,7 @@
       "title_pl": "Wall Street szuka wskazówek co do kolejnej podwyżki stóp",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQSDRVTlNhNHBoS190X0M2cGVKa3hkZWNQUks0anVmeERubG5Ca1VqdEtlTm1FTEdRUnl2RlhFR01sZzRfMWcycC1wVXJBSzB6TFJhbGxuUVdxN2otYjJBbG1IZEplRE55Y3RMRDdhMEdVRXFRQ09IVGUyM3g0VndZT3pR0gGHAUFVX3lxTE9DNTZJTHZtUHczcXB4NnN1VWRoTUtWSEtSQng0aEZxVkRZX252eE9xX3Rnd1V5OWFUQmRjVGcwRUdlZFFCWGhkSC1aNFpOMkU5alF0RmVrckZybnBjT29CdTlncmVyS0xrVXJqSEpJSXBkbFR0dmIybzFNUW40MmZVbFdQcGZzRQ?oc=5",
       "published_at": "2026-12-30T12:43+01:00",
-      "impact": 3
+      "impact": 1
     },
     {
       "id": "0f8ca4d812ed4b9a",
@@ -1743,7 +1743,7 @@
       "title_pl": "Urzędnicy Fed widzą więcej podwyżek stóp procentowych, ponieważ postępy w walce z inflacją wyhamowały",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNX1YyOUpXMGVpeFY4MUMxMmdPMHZYa1lzUXI5UmlDM3ZMWEpaZU5HY2FkOUZYckY5cThIRlhicUQ4bGE5ZlhoaElCVFhLRGJJdmVPcS12VWNSUjZYR2M3dG1MVmV2UnN4d0hFQ0l5Z0d5QU9vVi1LNnVjSHIzc3pQb0EtZVpQU1FrdGwzRmJNYVM4ZkFMaktwOGlfYkR4TkZqcExUcUxqYlQwWHFxTVU2N1R3aDR6cFIzRnc?oc=5",
       "published_at": "2026-12-30T20:04+01:00",
-      "impact": 3
+      "impact": 1
     },
     {
       "id": "603d67c327295464",
@@ -1767,7 +1767,7 @@
       "title_pl": "Z protokołu wynika, że urzędnicy Fed poparli grudniową podwyżkę stóp procentowych i zasygnalizowali poparcie dla przyszłych podwyżek po „zatrzymaniu się” inflacji.",
       "url": "https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories",
       "published_at": "2026-12-30T20:10+01:00",
-      "impact": 3
+      "impact": 2
     },
     {
       "id": "7af4700e620fc6ef",
@@ -1847,7 +1847,7 @@
       "title_pl": "Akcje cyberbezpieczeństwa rosną po tym, jak kradzież kodu AI w Google ukazała ryzyko ataku",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOdEFFRXM0TGt6NDNLaFJCNWhfdk10WFJoVFRkM1B1QXBtQzlXalF6QlhsOEEzS1lZSVZISS1tRExMYjZEZURDaFVWTmpaWk96NnhRUXM1MG94V3I2V05lWlUwWmRXR3BXUzBWdFNMYjc4NHNhcjBJd2VYVXprTHQyZkVxNzdMb1dZS29HQ1p0anVFU2dIb0tkQ0liWmQ2bHRrdmNsSFBLTTd2UGhENUtJ?oc=5",
       "published_at": "2026-12-31T00:04+01:00",
-      "impact": 2
+      "impact": 1
     },
     {
       "id": "5f2b3c96c57d905d",
@@ -2311,7 +2311,7 @@
       "title_pl": "Wall Street zmierza ku najsłabszemu roku od 2022 z powodu obaw o sztuczną inteligencję i podwyżki stóp",
       "url": "https://www.investing.com/news/economy-news/wall-st-set-for-weakest-year-since-2022-as-ai-jitters-rate-hikes-dent-appetite-5108661",
       "published_at": "2026-12-31T13:00+01:00",
-      "impact": 4
+      "impact": 2
     },
     {
       "id": "793bdd2ae756bd68",
@@ -2585,9 +2585,9 @@
       "id": "e834c76604666588",
       "title_original": "Traders expect three Fed rate hikes by June as inflation risks rise",
       "title_pl": "Traderzy oczekują trzech podwyżek stóp przez Fed do czerwca",
-      "url": "https://www.investing.com/news/economy-news/traders-expect-three-fed-rate-hikes-by-june-as-inflation-risks-rise-5109006",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTFRvOTJDZmJIemJfN0M3OHNkaWNsZmExUklvWUxuRGN2RmNnNmpTVzVjQUVORE54UnNkN0tsZHRoejhkYjdGWnJjT2ZvRFlJZDJ3Z1Y1S1lNS3F1OElTX3Qzc0pmcmttMmF5NHhkand4MHFlR1UxOWwwcXdtbzRqV0ljMVctYlRES2Q2ZEttMnVpdmVWTXBqd2JwalFtN2RuY1JnbXd4cUhZWGpYVFE?oc=5",
       "published_at": "2026-12-31T19:23+01:00",
-      "impact": 4
+      "impact": 2
     },
     {
       "id": "60a705179f8587ae",
@@ -2619,7 +2619,7 @@
       "title_pl": "S&P 500 notuje najsłabszy rok od 2022",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPaDFCQXMwdEhBOTZlU2lOQTdkZGFzX1VKLWhObDV0RVdxNTJ1YmEtai1IQ0s3MnJiTVJnMVJTOExJVUJlUzk0LW9yZDhVZ1NrX20xVG1oSkttT3d2MmRVSEstbmR4YzNraWtTbXBmT1RVaWtWOWUtWU93bmhDcUVqdWRXT29KY085SV9OWFJneTV1Vmc?oc=5",
       "published_at": "2026-12-31T19:48+01:00",
-      "impact": 3
+      "impact": 1
     },
     {
       "id": "d7eb908cd320b4d0",
@@ -2627,7 +2627,7 @@
       "title_pl": "Urzędnicy Fed sygnalizują poparcie dla przyszłych podwyżek stóp procentowych celem stłumienia inflacji",
       "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNWlJoM3pHcElEamJVUVh0RGtnQjNSTWRsdVJPT2dwMmxYTTlPdTZOUTVZNHlOUmtOa1NvSlV4LVVnWGdpcms3c3J2UExqR2pGUjl5cVdTOGsxUUFfSTF1ME1SRGE0d0tmUUg1ckZQT18zYWc0NTNfZF9zdGZoVWRBS2dwTU4tWWdUaEpoS1o4ei1pMFVXbDJzdDFSNi0yUzAwUGpTVGR0bnlDTGh1R1ZKYzFJU3pZVDJLeGpHRlMtcEUzRDM2WUIycXBNaEZNekR1c1l0WDNwSUVJMmFOdGNPUlRneUMtMlBzQUk0Ug?oc=5",
       "published_at": "2026-12-31T19:55+01:00",
-      "impact": 3
+      "impact": 1
     },
     {
       "id": "385931bc7250101d",
@@ -2715,7 +2715,7 @@
       "title_pl": "Linie lotnicze zawieszają loty na Kubę po amerykańskich uderzeniach militarnych",
       "url": "https://www.investing.com/news/stock-market-news/factboxairlines-suspend-flights-to-cuba-following-us-military-strikes-5109185",
       "published_at": "2026-12-31T22:24+01:00",
-      "impact": 5
+      "impact": 2
     },
     {
       "id": "11a3d27e62dcd92d",
@@ -2787,7 +2787,7 @@
       "title_pl": "Prezydent Trump zapowiada 35-procentowe cło na kanadyjski import samochodowy",
       "url": "https://www.investing.com/news/economy-news/trump-to-impose-35-tariff-on-canadian-auto-imports-5109511",
       "published_at": "2027-01-01T00:08+01:00",
-      "impact": 3
+      "impact": 5
     },
     {
       "id": "9c0f84b3daefa755",
