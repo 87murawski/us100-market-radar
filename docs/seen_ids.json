@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-01T14:39:54+00:00",
+  "updated_at": "2027-01-01T14:46:00+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -588,7 +588,10 @@
     "3b5c9e30a2596208": "2027-01-01T14:21:03+00:00",
     "1cfe5afd80ecc29e": "2027-01-01T14:35:46+00:00",
     "29aeceae1735115a": "2027-01-01T14:35:46+00:00",
-    "bbad88f44d69bee0": "2027-01-01T14:35:46+00:00"
+    "bbad88f44d69bee0": "2027-01-01T14:35:46+00:00",
+    "e0331058f101fb10": "2027-01-01T14:46:00+00:00",
+    "fe9ed46c19085f2e": "2027-01-01T14:46:00+00:00",
+    "2e4ff0887eab8e82": "2027-01-01T14:46:00+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -1416,28 +1419,12 @@
       "impact": 1
     },
     {
-      "id": "a2324a51631fd3c8",
-      "title_original": "Canada stocks inch up ahead of Fed minutes; set for 12% annual rally",
-      "title_pl": "Giełdy w Kanadzie lekko w górę przed protokołami Fed; ustawiony na 12% roczny wzrost",
-      "url": "https://www.investing.com/news/stock-market-news/canada-futures-flat-ahead-of-fed-minutes-tests-tsxs-12-annual-rally-5107307",
-      "published_at": "2026-12-30T15:44+01:00",
-      "impact": 2
-    },
-    {
       "id": "ad3daf0b5d55ff72",
       "title_original": "Investors brace for Fed minutes that could give insight on inflation battle",
       "title_pl": "Inwestorzy przygotowują się na protokół Fed, który rzuci światło na walkę z inflacją",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNnplakhraVl2b2dfSXliS2xiQUd0Y1NEV0YyaE54NTRDN3lvZ2V6Nl91UXZKWnFKVkFUSG5udlB0OHNmUXFGMkQtdmE2a1YzaFlNOThxLS16aW9YVkVlaFJ3MTFIMEUyTERZZTJCTGJNa2FwWkhPV28xNm0xX1J1UEViNFJudHY5UG1pcUhMMEMzc0RLQXVWeFlETHRyYUktSUZhWU42NTREQQ?oc=5",
       "published_at": "2026-12-30T16:30+01:00",
       "impact": 1
-    },
-    {
-      "id": "7f1383a302158a6d",
-      "title_original": "US Chicago PMI Actual 53.9 (Forecast 56, Previous 57.4)",
-      "title_pl": "Wskaźnik PMI dla przemysłu w Chicago wyniósł 53,9 pkt",
-      "url": "https://www.financialjuice.com/News/9911775/US-Chicago-PMI-Actual-539-Forecast-56-Previous-574.aspx?xy=rss",
-      "published_at": "2026-12-30T15:45+01:00",
-      "impact": 2
     },
     {
       "id": "27ab1ab84ce0a951",
@@ -2510,7 +2497,7 @@
     {
       "id": "87f6964f1eeb77ee",
       "title_original": "Qatari Emir and Trump discuss in phone call diplomatic efforts to de-escalate and prevent widening of regional conflict - Amiri Diwan",
-      "title_pl": "Emir Kataru i Trump rozmawiają o deeskalacji konfliktu",
+      "title_pl": "Emir Kataru i Trump omawiają w rozmowie telefonicznej wysiłki dyplomatyczne na rzecz deeskalacji",
       "url": "https://www.financialjuice.com/News/9913269/Qatari-Emir-and-Trump-discuss-in-phone-call-diplomatic-efforts-to-de-escalate-and-prevent-widening-of-regional-conflict---Amiri-Diwan.aspx?xy=rss",
       "published_at": "2026-12-31T21:24+01:00",
       "impact": 3
@@ -2912,8 +2899,16 @@
       "title_original": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks",
       "title_pl": "Trump: atak USA na Iran nie nastąpi w najbliższym czasie; Teheran zabiega o rozmowy regionalne",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5",
-      "published_at": "2027-01-01T13:22+01:00",
+      "published_at": "2027-01-01T12:58+01:00",
       "impact": 2
+    },
+    {
+      "id": "e0331058f101fb10",
+      "title_original": "Nvidia Is at 9.3 Times Forward Earnings, and Wall Street Is Losing Interest",
+      "title_pl": "Nvidia jest wyceniana na 9,3-krotność prognozowanych zysków, a Wall Street traci zainteresowanie",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcS04X0UwX1dSVTRQb1R4UzBHeDg3QWg1RUpNd0RxWXB2UjZoRGlCRWJ2WFZHQlhaUndId2xkTjBlNzRHZ09xNUZ4cVo4MFRhWV9kem90RVJBWUdLZEJzbWIzUHBCUy1yVnVDaldrSGZaejB5djN1ZGlRT0pSTEtjXzJYUG9ZLVFiaUs1YThONmJBeEp5ZU5rYWY1SHNuZC1kelRQTkVSMVA1UUc2bFB1SVI0TEFmWHdpX0E?oc=5",
+      "published_at": "2027-01-01T15:37+01:00",
+      "impact": 3
     }
   ],
   "push_retry": {}
