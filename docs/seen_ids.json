@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-01T07:46:01+00:00",
+  "updated_at": "2027-01-01T07:51:03+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -1116,7 +1116,8 @@
     "Stocks end tumultuous year on a low note, oil surges on Iran war fears": "Giełdy kończą burzliwy rok na niskim poziomie, wzrosty cen ropy wynikają z obaw związanych z wojną w Iranie",
     "Lower energy prices aren’t enough to cool inflation, raising pressure on Fed": "Niższe ceny energii nie wystarczą, aby schłodzić inflację, zwiększając presję na Fed",
     "Wall Street posts its weakest year since 2022 as Nvidia falls 28% and Apple gains 24%": "Wall Street odnotowuje najsłabszy rok od 2022 r., gdy Nvidia spada o 28%, a Apple zyskuje 24%",
-    "Nvidia stock drops 42% from all-time high, leads US selloff": "akcje Nvidii spadają o 42% z najwyższego poziomu w historii, co prowadzi do wyprzedaży w USA"
+    "Nvidia stock drops 42% from all-time high, leads US selloff": "akcje Nvidii spadają o 42% z najwyższego poziomu w historii, co prowadzi do wyprzedaży w USA",
+    "Trump hikes Canada auto tariffs to 35%": "Trump podwyższa kanadyjskie cła samochodowe do 35%"
   },
   "notified_events": [
     {
@@ -1606,14 +1607,6 @@
       "title_pl": "Jensen Huang przekazuje akcje Nvidii na cele charytatywne",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNWlLTEZoeWJLWHJsUGUzY3lBaXZqVzBIV2NXWkY5R25CejQxemF0THpnWXZtNWFHbGp5eXlfRzRhWFZyNzRuWlNNN3BvWUNVYlBlNEU0WU5sSG5TTHpCYnBCeXc4THk0emFWeXNpcExaQnlpVW9rdW1FWnIwSlFuWk5IeHdIek9IWWVLVzNCUUxjVm5aY0w1TWtVbw?oc=5",
       "published_at": "2026-12-30T09:40+01:00",
-      "impact": 2
-    },
-    {
-      "id": "61b4ce9ad02f825f",
-      "title_original": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
-      "title_pl": "Rentowności obligacji rosną przed protokołem Fed, a traderzy rozważają podwyżkę w styczniu",
-      "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
-      "published_at": "2026-12-30T08:49+01:00",
       "impact": 2
     },
     {
