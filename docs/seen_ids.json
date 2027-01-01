@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-01T09:16:05+00:00",
+  "updated_at": "2027-01-01T09:21:01+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -566,7 +566,9 @@
     "c3790c5d9c04d117": "2027-01-01T07:31:19+00:00",
     "0f6bc7443f35c183": "2027-01-01T07:40:59+00:00",
     "7bfb862ca4fd5939": "2027-01-01T09:05:52+00:00",
-    "15f3c8dd0576e0e8": "2027-01-01T09:16:05+00:00"
+    "15f3c8dd0576e0e8": "2027-01-01T09:16:05+00:00",
+    "054b5ae0ce029a3c": "2027-01-01T09:21:01+00:00",
+    "b10bba682445ab28": "2027-01-01T09:21:01+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -740,7 +742,10 @@
     "fcaef84bf607f6a2": "2026-12-31T12:11:09+00:00",
     "e834c76604666588": "2026-12-31T18:31:18+00:00",
     "d92cdc50ceaa1945": "2026-12-31T19:46:04+00:00",
-    "8721c780db9e6304": "2026-12-31T21:35:45+00:00"
+    "8721c780db9e6304": "2026-12-31T21:35:45+00:00",
+    "b5f66ec8a6cb4a61": "2027-01-01T09:21:01+00:00",
+    "054b5ae0ce029a3c": "2027-01-01T09:21:01+00:00",
+    "b10bba682445ab28": "2027-01-01T09:21:01+00:00"
   },
   "translations": {
     "Stock Market Today, Dec. 28: Markets Weigh Cuba Strike and Trump’s Chip Bill Reversal as Final Trading Week Begins": "Giełda dzisiaj, 28 grudnia: Rynki grożą strajkiem Kuby i cofnięciem ustawy o chipach Trumpa wraz z rozpoczęciem ostatniego tygodnia handlowego",
@@ -1122,7 +1127,10 @@
     "Trump hikes Canada auto tariffs to 35%": "Trump podwyższa kanadyjskie cła samochodowe do 35%",
     "Trump: I haven't made a decision on Iran strikes - Axios, citing brief phone call with Trump on Thursday": "Trump: Nie podjąłem decyzji w sprawie ataków na Iran – Axios, powołując się na krótką rozmowę telefoniczną z Trumpem w czwartek",
     "Copper producers, cable stocks surge on fresh US tariff move": "Producenci miedzi, akcje producentów kabli rosną w związku z nowymi działaniami taryfowymi w USA",
-    "Pakistan December CPI rises 10.0% y/y: Statistics bureau": "W grudniu wskaźnik CPI w Pakistanie wzrósł o 10,0% r/r: Urząd Statystyczny"
+    "Pakistan December CPI rises 10.0% y/y: Statistics bureau": "W grudniu wskaźnik CPI w Pakistanie wzrósł o 10,0% r/r: Urząd Statystyczny",
+    "Ukraine breached ceasefire 4,007 times, Interfax cites Russian defense ministry:": "Ukraina naruszyła zawieszenie broni 4007 razy – informuje agencja Interfax, powołując się na rosyjskie Ministerstwo Obrony:",
+    "Russian army strictly observing ceasefire in Ukraine: Interfax cites Russian defence ministry": "Armia rosyjska ściśle przestrzega zawieszenia broni na Ukrainie: Interfax cytuje rosyjskie Ministerstwo Obrony",
+    "S&P 500 runs losing streak to four as oil jumps 4.5%...": "Indeks S&P 500 odnotowuje czwartą z kolei sesję strat, a cena ropa rośnie o 4,5%..."
   },
   "notified_events": [
     {
@@ -1279,6 +1287,26 @@
       "impact": 4,
       "title": "Traders expect three Fed rate hikes by June as inflation risks rise",
       "at": "2026-12-31T18:31:18+00:00"
+    },
+    {
+      "id": "054b5ae0ce029a3c",
+      "title_original": "Ukraine breached ceasefire 4,007 times, Interfax cites Russian defense ministry:",
+      "title_pl": "Ukraina naruszyła zawieszenie broni 4007 razy – informuje agencja Interfax, powołując się na rosyjskie Ministerstwo Obrony:",
+      "url": "https://www.financialjuice.com/News/9913639/Ukraine-breached-ceasefire-4007-times-Interfax-cites-Russian-defense-ministry.aspx?xy=rss",
+      "published_at": "2027-01-01T10:17+01:00",
+      "impact": 4,
+      "title": "Ukraine breached ceasefire 4,007 times, Interfax cites Russian defense ministry:",
+      "at": "2027-01-01T09:21:01+00:00"
+    },
+    {
+      "id": "b10bba682445ab28",
+      "title_original": "Russian army strictly observing ceasefire in Ukraine: Interfax cites Russian defence ministry",
+      "title_pl": "Armia rosyjska ściśle przestrzega zawieszenia broni na Ukrainie: Interfax cytuje rosyjskie Ministerstwo Obrony",
+      "url": "https://www.financialjuice.com/News/9913638/Russian-army-strictly-observing-ceasefire-in-Ukraine-Interfax-cites-Russian-defence-ministry.aspx?xy=rss",
+      "published_at": "2027-01-01T10:17+01:00",
+      "impact": 4,
+      "title": "Russian army strictly observing ceasefire in Ukraine: Interfax cites Russian defence ministry",
+      "at": "2027-01-01T09:21:01+00:00"
     }
   ],
   "sudden_move_alerts": [
@@ -2688,7 +2716,7 @@
       "title_pl": "Biały Dom: Podniesienie cła na kanadyjskie samochody osobowe do 35%",
       "url": "https://www.financialjuice.com/News/9913305/White-House-on-Canada-Necessary-and-appropriate-to-increase-to-35-ad-valorem-tariffs-imposed-on-passenger-vehicles-that-are-products-of-Canada.aspx?xy=rss",
       "published_at": "2026-12-31T22:19+01:00",
-      "impact": 3
+      "impact": 5
     },
     {
       "id": "09482c86fd02d7bf",
@@ -2897,6 +2925,22 @@
       "url": "https://www.financialjuice.com/News/9913634/Pakistan-December-CPI-rises-100-yy-Statistics-bureau.aspx?xy=rss",
       "published_at": "2027-01-01T10:12+01:00",
       "impact": 3
+    },
+    {
+      "id": "054b5ae0ce029a3c",
+      "title_original": "Ukraine breached ceasefire 4,007 times, Interfax cites Russian defense ministry:",
+      "title_pl": "Ukraina naruszyła zawieszenie broni 4007 razy – informuje agencja Interfax, powołując się na rosyjskie Ministerstwo Obrony:",
+      "url": "https://www.financialjuice.com/News/9913639/Ukraine-breached-ceasefire-4007-times-Interfax-cites-Russian-defense-ministry.aspx?xy=rss",
+      "published_at": "2027-01-01T10:17+01:00",
+      "impact": 4
+    },
+    {
+      "id": "b10bba682445ab28",
+      "title_original": "Russian army strictly observing ceasefire in Ukraine: Interfax cites Russian defence ministry",
+      "title_pl": "Armia rosyjska ściśle przestrzega zawieszenia broni na Ukrainie: Interfax cytuje rosyjskie Ministerstwo Obrony",
+      "url": "https://www.financialjuice.com/News/9913638/Russian-army-strictly-observing-ceasefire-in-Ukraine-Interfax-cites-Russian-defence-ministry.aspx?xy=rss",
+      "published_at": "2027-01-01T10:17+01:00",
+      "impact": 4
     }
   ],
   "push_retry": {}
