@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-01T21:20:59+00:00",
+  "updated_at": "2027-01-01T21:25:49+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -625,7 +625,8 @@
     "e8ab8f63bea68264": "2027-01-01T20:01:31+00:00",
     "66ca1ff2ecb52707": "2027-01-01T20:01:31+00:00",
     "4a8b1ed938e197e9": "2027-01-01T21:01:33+00:00",
-    "3ac69f3af49b6a44": "2027-01-01T21:05:53+00:00"
+    "3ac69f3af49b6a44": "2027-01-01T21:05:53+00:00",
+    "688339017a64d204": "2027-01-01T21:25:49+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -1237,7 +1238,8 @@
     "EXCLUSIVE: ‘It’s Been All Nvidia’ — but AI Customers Are Starting to Ask for Alternatives, Cloud CEO Says": "EKSKLUZYWNIE: „To już wszystko przez Nvidię” – ale klienci AI zaczynają pytać o alternatywy, mówi dyrektor generalny Cloud",
     "Iran War Raises Demand for US Fuel, Boosting Gulf Coast Refining Margins": "Wojna w Iranie zwiększa popyt na amerykańskie paliwo, zwiększając marże rafineryjne na wybrzeżu Zatoki Meksykańskiej",
     "Shafaq News..Unidentified projectile falls near tanker off Oman coast": "Shafaq News. Niezidentyfikowany pocisk spada w pobliżu tankowca u wybrzeży Omanu",
-    "SpaceX Stock $154: Musk Says No Special Nvidia Chip Price": "Akcje SpaceX za 154 USD: Musk nie podaje specjalnej ceny chipów Nvidia"
+    "SpaceX Stock $154: Musk Says No Special Nvidia Chip Price": "Akcje SpaceX za 154 USD: Musk nie podaje specjalnej ceny chipów Nvidia",
+    "Exclusive | U.S. Prepares for Possible Second Round of Cuba Strikes, Renews Sweeping Demands": "Ekskluzywne | Stany Zjednoczone przygotowują się na możliwą drugą rundę ataków na Kubę i ponawiają szeroko zakrojone żądania"
   },
   "notified_events": [
     {
