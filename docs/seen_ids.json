@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-01T17:35:47+00:00",
+  "updated_at": "2027-01-01T17:41:21+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -604,7 +604,8 @@
     "938d0def57c0b785": "2027-01-01T17:01:36+00:00",
     "0a76fae7a956ef0b": "2027-01-01T17:05:52+00:00",
     "5d5b6f7dbf591a33": "2027-01-01T17:13:32+00:00",
-    "642a2fe784e2a0c4": "2027-01-01T17:13:32+00:00"
+    "642a2fe784e2a0c4": "2027-01-01T17:13:32+00:00",
+    "e9b137b3d6a4ca1b": "2027-01-01T17:41:21+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -1193,7 +1194,8 @@
     "Elon Musk Just Delivered Fantastic News for Nvidia Stock Investors": "Elon Musk właśnie przekazał fantastyczne wiadomości dla inwestorów w akcje Nvidii",
     "World Absorbs Historic Iran War Oil Supply Loss, But Depleted Stocks Bring Risks": "Świat radzi sobie z historyczną utratą dostaw ropy naftowej z Iranu w związku z wojną, ale wyczerpane zapasy niosą ze sobą ryzyko",
     "Interest Rates, the Dollar, and Fear Drive Gold Prices – Even Pros Can’t Forecast Them": "Stopy procentowe, dolar i strach napędzają ceny złota – nawet profesjonaliści nie są w stanie ich przewidzieć",
-    "Stock Market Today, Dec. 31: JetBlue Falls 13% as Oil Spike Squeezes Airline Margins": "Giełda dzisiaj, 31 grudnia: JetBlue spada o 13% w związku z gwałtownym wzrostem cen ropy naftowej obniżającym marże linii lotniczych"
+    "Stock Market Today, Dec. 31: JetBlue Falls 13% as Oil Spike Squeezes Airline Margins": "Giełda dzisiaj, 31 grudnia: JetBlue spada o 13% w związku z gwałtownym wzrostem cen ropy naftowej obniżającym marże linii lotniczych",
+    "Dollar Rallies on Crude Oil Strength and Soaring T-Note Yields": "Dolar zyskuje na sile ropy naftowej i rosnących rentownościach obligacji T"
   },
   "notified_events": [
     {
@@ -2410,7 +2412,7 @@
       "id": "87f6964f1eeb77ee",
       "title_original": "Qatari Emir and Trump discuss in phone call diplomatic efforts to de-escalate and prevent widening of regional conflict - Amiri Diwan",
       "title_pl": "Emir Kataru i Trump rozmawiali o dyplomatycznych wysiłkach deeskalacji",
-      "url": "https://www.financialjuice.com/News/9913269/Qatari-Emir-and-Trump-discuss-in-phone-call-diplomatic-efforts-to-de-escalate-and-prevent-widening-of-regional-conflict---Amiri-Diwan.aspx",
+      "url": "https://www.financialjuice.com/News/9913269/Qatari-Emir-and-Trump-discuss-in-phone-call-diplomatic-efforts-to-de-escalate-and-prevent-widening-of-regional-conflict---Amiri-Diwan.aspx?xy=rss",
       "published_at": "2026-12-31T21:24+01:00",
       "impact": 3
     },
@@ -2426,7 +2428,7 @@
       "id": "b5f66ec8a6cb4a61",
       "title_original": "White House on Canada: Necessary and appropriate to increase to 35% ad valorem tariffs imposed on passenger vehicles that are products of Canada",
       "title_pl": "Biały Dom: Podniesienie cła na kanadyjskie samochody osobowe do 35%",
-      "url": "https://www.financialjuice.com/News/9913305/White-House-on-Canada-Necessary-and-appropriate-to-increase-to-35-ad-valorem-tariffs-imposed-on-passenger-vehicles-that-are-products-of-Canada.aspx",
+      "url": "https://www.financialjuice.com/News/9913305/White-House-on-Canada-Necessary-and-appropriate-to-increase-to-35-ad-valorem-tariffs-imposed-on-passenger-vehicles-that-are-products-of-Canada.aspx?xy=rss",
       "published_at": "2026-12-31T22:19+01:00",
       "impact": 5
     },
@@ -2546,7 +2548,7 @@
       "id": "0e890bafab9b45d1",
       "title_original": "Trump: likely to strike a deal with Canada",
       "title_pl": "Trump: prawdopodobne zawarcie umowy z Kanadą",
-      "url": "https://www.financialjuice.com/News/9913472/Trump-likely-to-strike-a-deal-with-Canada.aspx",
+      "url": "https://www.financialjuice.com/News/9913472/Trump-likely-to-strike-a-deal-with-Canada.aspx?xy=rss",
       "published_at": "2027-01-01T02:55+01:00",
       "impact": 2
     },
@@ -2802,7 +2804,7 @@
       "id": "bbad88f44d69bee0",
       "title_original": "Ukmto: tanker reports explosion from unidentified projectile on port side",
       "title_pl": "UKMTO: załoga tankowca zgłasza eksplozję nieznanego pocisku przy lewej burcie",
-      "url": "https://www.financialjuice.com/News/9913437/Ukmto-tanker-reports-explosion-from-unidentified-projectile-on-port-side.aspx",
+      "url": "https://www.financialjuice.com/News/9913437/Ukmto-tanker-reports-explosion-from-unidentified-projectile-on-port-side.aspx?xy=rss",
       "published_at": "2027-01-01T01:11+01:00",
       "impact": 3
     },
@@ -2834,7 +2836,7 @@
       "id": "04c77f206bcc2e56",
       "title_original": "Declassified US intelligence assessment on drones: Cuba and Nicaragua developing uncrewed systems, rely heavily on China and possibly Russia for components and training",
       "title_pl": "Wywiad USA: Kuba i Nikaragua rozwijają drony",
-      "url": "https://www.financialjuice.com/News/9913730/Declassified-US-intelligence-assessment-on-drones-Cuba-and-Nicaragua-developing-uncrewed-systems-rely-heavily-on-China-and-possibly-Russia-for-components-and-training.aspx",
+      "url": "https://www.financialjuice.com/News/9913730/Declassified-US-intelligence-assessment-on-drones-Cuba-and-Nicaragua-developing-uncrewed-systems-rely-heavily-on-China-and-possibly-Russia-for-components-and-training.aspx?xy=rss",
       "published_at": "2027-01-01T16:30+01:00",
       "impact": 3
     },
@@ -2842,7 +2844,7 @@
       "id": "fae8be59fdd81d0f",
       "title_original": "US intelligence assessment: North Korea has commissioned the upgrade of its drones, likely reacting to the precision and lethality of drones in Ukraine and Middle East",
       "title_pl": "Wywiad USA: Korea Północna modernizuje drony po lekcjach z Ukrainy i Bliskiego Wschodu",
-      "url": "https://www.financialjuice.com/News/9913732/US-intelligence-assessment-North-Korea-has-commissioned-the-upgrade-of-its-drones-likely-reacting-to-the-precision-and-lethality-of-drones-in-Ukraine-and-Middle-East.aspx",
+      "url": "https://www.financialjuice.com/News/9913732/US-intelligence-assessment-North-Korea-has-commissioned-the-upgrade-of-its-drones-likely-reacting-to-the-precision-and-lethality-of-drones-in-Ukraine-and-Middle-East.aspx?xy=rss",
       "published_at": "2027-01-01T16:30+01:00",
       "impact": 3
     },

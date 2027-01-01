@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "updated_at": "2027-01-01T18:31:22+01:00",
-  "updated_label": "Historia zaktualizowana: 01.01.2027 18:31 (czas PL)",
+  "updated_at": "2027-01-01T18:41:21+01:00",
+  "updated_label": "Historia zaktualizowana: 01.01.2027 18:41 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2027-01-01T16:41:01+00:00",
-  "last_headline_attempt_at": "2027-01-01T16:41:01+00:00",
+  "last_headline_ai_at": "2027-01-01T17:41:21+00:00",
+  "last_headline_attempt_at": "2027-01-01T17:41:21+00:00",
   "last_history_translation_at": "2026-12-30T18:05:55+00:00",
   "items": [
     {
@@ -4216,8 +4216,8 @@
     {
       "date": "2027-01-01",
       "date_pl": "piątek, 01.01.2027",
-      "headline_pl": "Prezydent Trump zapowiada 35-procentowe cło na kanadyjski import samochodowy; Wywiad USA: Kuba i Nikaragua rozwijają drony",
-      "headline_source": "fallback",
+      "headline_pl": "Zapowiedź 35-procentowego cła na kanadyjski import samochodowy i cła na miedź",
+      "headline_source": "gemini",
       "items_sig": "50367fcac2e5",
       "items": [
         {
@@ -4445,8 +4445,8 @@
     {
       "date": "2026-12-31",
       "date_pl": "czwartek, 31.12.2026",
-      "headline_pl": "Biały Dom: Podniesienie cła na kanadyjskie samochody osobowe do 35%; Rentowność 10-letnich obligacji USA rośnie powyżej 5",
-      "headline_source": "fallback",
+      "headline_pl": "Wzrost rentowności obligacji USA, obawy o stopy procentowe Fed oraz sytuacja wokół sektora technologicznego",
+      "headline_source": "gemini",
       "items_sig": "5a1d2a02cd3a",
       "items": [
         {
