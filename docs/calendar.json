@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2027-01-01T19:55:48+01:00",
-  "updated_label": "Kalendarz zaktualizowany: 01.01.2027 19:55 (czas PL)",
+  "updated_at": "2027-01-01T20:01:30+01:00",
+  "updated_label": "Kalendarz zaktualizowany: 01.01.2027 20:01 (czas PL)",
   "timezone": "Europe/Warsaw",
   "note": "Godziny w czasie polskim. Przypomnienie ok. 15 minut przed wydarzeniami o wysokiej ważności.",
   "sources": [
@@ -12,20 +12,6 @@
     "Fed: ok"
   ],
   "events": [
-    {
-      "id": "e2072f8c7582",
-      "title_pl": "Protokół z posiedzenia Fed (FOMC)",
-      "time_utc": "2026-12-30T19:00+00:00",
-      "time_pl": "2026-12-30T20:00+01:00",
-      "date": "2026-12-30",
-      "hour_pl": "20:00",
-      "date_pl": "środa, 30.12.2026",
-      "importance": "wysoka",
-      "reminder": true,
-      "forecast": "",
-      "previous": "",
-      "source": "Forex Factory"
-    },
     {
       "id": "ccaf9187ee04",
       "title_pl": "Wnioski o zasiłek dla bezrobotnych",

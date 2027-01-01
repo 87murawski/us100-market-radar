@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-01T18:55:48+00:00",
+  "updated_at": "2027-01-01T19:01:30+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -1392,46 +1392,6 @@
   ],
   "seen_news": [
     {
-      "id": "b92ae5c695795a98",
-      "title_original": "Fed Minutes: A number of participants noted cybersecurity incidents could exacerbate downside risks",
-      "title_pl": "Protokoły Fed: Wielu uczestników zauważyło, że incydenty związane z cyberbezpieczeństwem mogą zaostrzyć ryzyko pogorszenia sytuacji",
-      "url": "https://www.financialjuice.com/News/9912014/Fed-Minutes-A-number-of-participants-noted-cybersecurity-incidents-could-exacerbate-downside-risks.aspx?xy=rss",
-      "published_at": "2026-12-30T20:01+01:00",
-      "impact": 3
-    },
-    {
-      "id": "7d8ee7c64e79b84c",
-      "title_original": "Fed Minutes: A few participants noted that a policy stance sufficiently restrictive to achieve the 2% inflation goal may be associated with softening labor market conditions",
-      "title_pl": "Protokoły Fed: restrykcyjna polityka może osłabić rynek pracy",
-      "url": "https://www.financialjuice.com/News/9912013/Fed-Minutes-A-few-participants-noted-that-a-policy-stance-sufficiently-restrictive-to-achieve-the-2-inflation-goal-may-be-associated-with-softening-labor-market-conditions.aspx?xy=rss",
-      "published_at": "2026-12-30T20:01+01:00",
-      "impact": 3
-    },
-    {
-      "id": "a322db9b6064a159",
-      "title_original": "Fed minutes: Participants also noted downside risks from a reassessment of tech-sector prospects, financial market volatility, and geopolitical developments",
-      "title_pl": "Protokoły Fed: ryzyko spadkowe związane z przeszacowaniem perspektyw sektora technologicznego",
-      "url": "https://www.financialjuice.com/News/9912012/Fed-minutes-Participants-also-noted-downside-risks-from-a-reassessment-of-tech-sector-prospects-financial-market-volatility-and-geopolitical-developments.aspx?xy=rss",
-      "published_at": "2026-12-30T20:01+01:00",
-      "impact": 3
-    },
-    {
-      "id": "24cc84b260aaad8a",
-      "title_original": "Fed Minutes: participants noted 'considerable uncertainty' about the extent to which lower energy prices, moderation in AI investment could help reduce inflation",
-      "title_pl": "Protokoły Fed: uczestnicy zauważyli dużą niepewność co do wpływu cen energii i AI na inflację",
-      "url": "https://www.financialjuice.com/News/9912011/Fed-Minutes-participants-noted-considerable-uncertainty-about-the-extent-to-which-lower-energy-prices-moderation-in-AI-investment-could-help-reduce-inflation.aspx?xy=rss",
-      "published_at": "2026-12-30T20:01+01:00",
-      "impact": 3
-    },
-    {
-      "id": "3bd4d0b4ad3df8e7",
-      "title_original": "Fed Minutes: A couple of participants judged that rate hikes greater than 25 basis points might become appropriate if inflation failed to show convincing progress to 2%",
-      "title_pl": "Protokoły Fed: Dwóch uczestników uznało, że podwyżki stóp o ponad 25 pb mogą być konieczne",
-      "url": "https://www.financialjuice.com/News/9912009/Fed-Minutes-A-couple-of-participants-judged-that-rate-hikes-greater-than-25-basis-points-might-become-appropriate-if-inflation-failed-to-show-convincing-progress-to-2.aspx?xy=rss",
-      "published_at": "2026-12-30T20:00+01:00",
-      "impact": 3
-    },
-    {
       "id": "8af5d47b4da1a66c",
       "title_original": "Treasury yields inch lower as investors assess Fed minutes",
       "title_pl": "Rentowności obligacji skarbowych nieco niższe, w miarę jak inwestorzy oceniają protokoły Fed",
@@ -1445,22 +1405,6 @@
       "title_pl": "Protokół Fed: Wielu uczestników zaobserwowało, że warunki finansowe nieco się zaostrzyły, ale w sumie nie ograniczały one zagregowanego popytu",
       "url": "https://www.financialjuice.com/News/9912017/Fed-Minutes-Many-participants-observed-financial-conditions-had-tightened-somewhat-but-on-balance-were-not-restraining-aggregate-demand.aspx?xy=rss",
       "published_at": "2026-12-30T20:02+01:00",
-      "impact": 3
-    },
-    {
-      "id": "5b56f45714f6944b",
-      "title_original": "Fed Minutes: Several participants noted that recent price pressures had become more widespread across sectors",
-      "title_pl": "Protokoły Fed: Kilku uczestników zauważyło, że niedawna presja cenowa stała się bardziej powszechna we wszystkich sektorach",
-      "url": "https://www.financialjuice.com/News/9912016/Fed-Minutes-Several-participants-noted-that-recent-price-pressures-had-become-more-widespread-across-sectors.aspx?xy=rss",
-      "published_at": "2026-12-30T20:01+01:00",
-      "impact": 3
-    },
-    {
-      "id": "9fd4230f1942a7f4",
-      "title_original": "Fed Minutes: Most participants assessed progress toward the 2% inflation goal had stalled",
-      "title_pl": "Protokoły Fed: większość uczestników oceniła, że postęp w walce z inflacją utknął",
-      "url": "https://www.financialjuice.com/News/9912015/Fed-Minutes-Most-participants-assessed-progress-toward-the-2-inflation-goal-had-stalled.aspx?xy=rss",
-      "published_at": "2026-12-30T20:01+01:00",
       "impact": 3
     },
     {
@@ -1478,14 +1422,6 @@
       "url": "https://www.investing.com/news/economy-news/fed-minutes-to-detail-debate-over-inflation-longerterm-economic-changes-5107207",
       "published_at": "2026-12-30T20:06+01:00",
       "impact": 3
-    },
-    {
-      "id": "fb505fae394f431c",
-      "title_original": "Fed Minutes: All participants supported a 25-basis-point rate hike",
-      "title_pl": "Protokół z posiedzenia Fed: wszyscy uczestnicy poparli podwyżkę stóp procentowych o 25 punktów bazowych",
-      "url": "https://www.financialjuice.com/News/9912007/Fed-Minutes-All-participants-supported-a-25-basis-point-rate-hike.aspx?xy=rss",
-      "published_at": "2026-12-30T20:00+01:00",
-      "impact": 2
     },
     {
       "id": "05a9c4c6d6112491",
