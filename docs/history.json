@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "updated_at": "2027-01-01T17:35:43+01:00",
-  "updated_label": "Historia zaktualizowana: 01.01.2027 17:35 (czas PL)",
+  "updated_at": "2027-01-01T17:41:01+01:00",
+  "updated_label": "Historia zaktualizowana: 01.01.2027 17:41 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2027-01-01T15:41:15+00:00",
-  "last_headline_attempt_at": "2027-01-01T15:41:15+00:00",
+  "last_headline_ai_at": "2027-01-01T16:41:01+00:00",
+  "last_headline_attempt_at": "2027-01-01T16:41:01+00:00",
   "last_history_translation_at": "2026-12-30T18:05:55+00:00",
   "items": [
     {
@@ -4236,8 +4236,8 @@
     {
       "date": "2027-01-01",
       "date_pl": "piątek, 01.01.2027",
-      "headline_pl": "Prezydent Trump zapowiada 35-procentowe cło na kanadyjski import samochodowy; Wywiad USA: Kuba i Nikaragua rozwijają systemy bezzałogowe",
-      "headline_source": "fallback",
+      "headline_pl": "Zapowiedź 35-procentowego cła na kanadyjski import samochodowy i napięcia wokół tankowców",
+      "headline_source": "gemini",
       "items_sig": "39ffd9749fd8",
       "items": [
         {
@@ -4465,8 +4465,8 @@
     {
       "date": "2026-12-31",
       "date_pl": "czwartek, 31.12.2026",
-      "headline_pl": "Biały Dom: Podniesienie cła na kanadyjskie samochody osobowe do 35%; Rentowność 10-letnich obligacji USA rośnie powyżej 5",
-      "headline_source": "fallback",
+      "headline_pl": "Wzrost rentowności obligacji, obawy o stopy procentowe Fed i napięcia geopolityczne w rejonie Zatoki Perskiej",
+      "headline_source": "gemini",
       "items_sig": "8113063f008f",
       "items": [
         {
