@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-01T13:40:56+00:00",
+  "updated_at": "2027-01-01T13:45:59+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -582,7 +582,8 @@
     "b830251f041e829f": "2027-01-01T12:20:58+00:00",
     "30231a1f0a846dfc": "2027-01-01T13:15:57+00:00",
     "00b2e60156b75983": "2027-01-01T13:15:57+00:00",
-    "2b147e9e6484ecc9": "2027-01-01T13:35:44+00:00"
+    "2b147e9e6484ecc9": "2027-01-01T13:35:44+00:00",
+    "d01c44bbcae342ac": "2027-01-01T13:45:59+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -1154,7 +1155,8 @@
     "Microsoft (MSFT) Declines More Than Market: Some Information for Investors": "Microsoft (MSFT) traci więcej niż rynek: kilka informacji dla inwestorów",
     "Copper Tariff Announced Unexpectedly Boosts Precious Metals Market, Hycroft Mining Rides the Rally": "Nieoczekiwane ogłoszenie cła na miedź napędza rynek metali szlachetnych, a Hycroft Mining korzysta na wzroście cen",
     "Honda Stock And Global Carmakers Facing A 35% Tariff Shock": "Akcje Hondy i globalni producenci samochodów w obliczu szokującej podwyżki ceł o 35%",
-    "NVIDIA Has Lost Nearly 26% This Year. Anyone Investing in the Stock Should Circle Jan. 15": "W tym roku NVIDIA straciła prawie 26%. Każdy, kto inwestuje w akcje, powinien zaznaczyć w kalendarzu 15 stycznia"
+    "NVIDIA Has Lost Nearly 26% This Year. Anyone Investing in the Stock Should Circle Jan. 15": "W tym roku NVIDIA straciła prawie 26%. Każdy, kto inwestuje w akcje, powinien zaznaczyć w kalendarzu 15 stycznia",
+    "Wall St Set for Weakest Year Since 2022 as AI Jitters, Rate Hikes Weigh": "Wall Street szykuje się na najsłabszy rok od 2022 r. z powodu obaw związanych ze sztuczną inteligencją i podwyżek stóp procentowych"
   },
   "notified_events": [
     {
@@ -2920,6 +2922,14 @@
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYVpzZ280c1dfOFRER3FNbjM1b29hQ1NwREZTM3RhdVh4c2V4ejVSbnhTM291YUVXbTRESUhLemZwQkdQM2JWNXNNbFRzODctX2pzb0lrRE1pcklEQXQ2NmxWNTJzWS1icVAzZGRKejBSQ1o1TUY4YjF6REN0X0YzLW8za0s4cWsxVUNvcUxMalppeXBzbEhGVjZaZExCV1FCcGQ1NlZmR1ZWR3BLa2pmVEh5YnpDU2ho?oc=5",
       "published_at": "2026-12-31T23:30+01:00",
       "impact": 2
+    },
+    {
+      "id": "d01c44bbcae342ac",
+      "title_original": "Wall St Set for Weakest Year Since 2022 as AI Jitters, Rate Hikes Weigh",
+      "title_pl": "Wall Street szykuje się na najsłabszy rok od 2022 r. z powodu obaw związanych ze sztuczną inteligencją i podwyżek stóp procentowych",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOd3ptUXJQLUhxTndhNHBTdUMxZ24wTl93MUcweWVMSjdydndCalB6b09SOTNJaXRSb2gwYXF0TDFlSWdOaGpiNmcydnNmc2h3OFdaVzJfeE9Bd0ptOFVOdnprcjdSVTdMaWdHZjAzLVRtNnJlQ19GTEV3ZDlxaU1ja1kwRi1jd0FBbGdQMUZvZmxzNkdpWlhPWVNEQ0p6aTRCMUpB?oc=5",
+      "published_at": "2027-01-01T14:31+01:00",
+      "impact": 1
     }
   ],
   "push_retry": {}
