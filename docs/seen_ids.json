@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-01T20:31:31+00:00",
+  "updated_at": "2027-01-01T20:35:54+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -1233,14 +1233,10 @@
     "Chinese-Owned Oil Tanker Hit Near Hormuz as US Pauses Ship-Protection Plan, Report Says": "Z raportu wynika, że ​​chiński tankowiec uderzył w pobliżu Ormuz, gdy Stany Zjednoczone wstrzymują plan ochrony statków",
     "Oil Holds Near $90 as Gulf Tanker Attacks Offset Fading Cuba Strike Spike": "Ropa naftowa kosztuje prawie 90 dolarów, ponieważ ataki tankowców z Zatoki Perskiej zrównoważyły ​​słabnący szczyt ataku na Kubę",
     "EXCLUSIVE: ‘It’s Been All Nvidia’ — but AI Customers Are Starting to Ask for Alternatives, Cloud CEO Says": "EKSKLUZYWNIE: „To już wszystko przez Nvidię” – ale klienci AI zaczynają pytać o alternatywy, mówi dyrektor generalny Cloud",
-    "Iran War Raises Demand for US Fuel, Boosting Gulf Coast Refining Margins": "Wojna w Iranie zwiększa popyt na amerykańskie paliwo, zwiększając marże rafineryjne na wybrzeżu Zatoki Meksykańskiej"
+    "Iran War Raises Demand for US Fuel, Boosting Gulf Coast Refining Margins": "Wojna w Iranie zwiększa popyt na amerykańskie paliwo, zwiększając marże rafineryjne na wybrzeżu Zatoki Meksykańskiej",
+    "Shafaq News..Unidentified projectile falls near tanker off Oman coast": "Shafaq News. Niezidentyfikowany pocisk spada w pobliżu tankowca u wybrzeży Omanu"
   },
   "notified_events": [
-    {
-      "id": "e8710d753502a103",
-      "title": "IonQ's S&P 500 demotion lands as a 10% rally instead of a selloff",
-      "at": "2026-12-29T20:31:37+00:00"
-    },
     {
       "id": "10d01aee912c579a",
       "title": "Bank Of Montreal (BMO): Notes offer up to 62% return if S&P 500 rises through 2032",
