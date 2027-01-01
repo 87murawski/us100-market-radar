@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2027-01-01T12:21:00+01:00",
-  "updated_label": "Historia zaktualizowana: 01.01.2027 12:21 (czas PL)",
+  "updated_at": "2027-01-01T12:36:06+01:00",
+  "updated_label": "Historia zaktualizowana: 01.01.2027 12:36 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2027-01-01T10:51:22+00:00",
   "last_headline_attempt_at": "2027-01-01T10:51:22+00:00",
@@ -108,6 +108,26 @@
       "ai": "gemini"
     },
     {
+      "id": "c991900437a651f6",
+      "title_pl": "Michael Burry uważa, że największy boom sztucznej inteligencji już się skończył – Nvidia jest w centrum jego ostrzeżenia",
+      "title_original": "Michael Burry Thinks AI’s Biggest Boom Is Already Over — Nvidia Is at the Center of His Warning",
+      "summary_pl": "Wiadomość rynkowa (Yahoo Finance NVDA) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "category": "RYNEK",
+      "impact": 2,
+      "direction": "NEUTRALNY",
+      "wplyw": 2,
+      "wplyw_pl": "niski",
+      "wplyw_powod": "megaspółka / AI (spóźniona)",
+      "wplyw_spozniona": true,
+      "pierwsza_publikacja": "2027-01-01T11:36+00:00",
+      "sentiment_pl": "NEUTRALNA",
+      "published_at": "2027-01-01T02:30+01:00",
+      "datetime_pl": "01.01.2027 02:30",
+      "source": "Yahoo Finance NVDA",
+      "url": "https://finance.yahoo.com/technology/ai/articles/michael-burry-thinks-ai-biggest-013004675.html?.tsrc=rss",
+      "ai": "fallback"
+    },
+    {
       "id": "c23e539ff9c729ad",
       "title_pl": "Ropa drożeje o 7% w obliczu możliwych uderzeń USA na Iran",
       "title_original": "Oil jumps 7% as Trump weighs new Iran strikes and Tehran says it is \"ready for war\"",
@@ -168,6 +188,26 @@
       "ai": "gemini"
     },
     {
+      "id": "2cd9ad97e027a371",
+      "title_pl": "Microsoft (MSFT) traci więcej niż rynek: kilka informacji dla inwestorów",
+      "title_original": "Microsoft (MSFT) Declines More Than Market: Some Information for Investors",
+      "summary_pl": "Wiadomość rynkowa (Yahoo Finance MSFT) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "category": "RYNEK",
+      "impact": 2,
+      "direction": "SPADKOWY",
+      "wplyw": 2,
+      "wplyw_pl": "niski",
+      "wplyw_powod": "megaspółka / AI (spóźniona)",
+      "wplyw_spozniona": true,
+      "pierwsza_publikacja": "2027-01-01T11:36+00:00",
+      "sentiment_pl": "NIEKORZYSTNA",
+      "published_at": "2026-12-31T22:45+01:00",
+      "datetime_pl": "31.12.2026 22:45",
+      "source": "Yahoo Finance MSFT",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-msft-declines-more-market-214503765.html?.tsrc=rss",
+      "ai": "fallback"
+    },
+    {
       "id": "8721c780db9e6304",
       "title_pl": "Linie lotnicze zawieszają loty na Kubę po amerykańskich uderzeniach militarnych",
       "title_original": "Factbox-Airlines suspend flights to Cuba following US military strikes",
@@ -191,7 +231,7 @@
       "id": "b5f66ec8a6cb4a61",
       "title_pl": "Biały Dom: Podniesienie cła na kanadyjskie samochody osobowe do 35%",
       "title_original": "White House on Canada: Necessary and appropriate to increase to 35% ad valorem tariffs imposed on passenger vehicles that are products of Canada",
-      "summary_pl": "Kolejne restrykcje handlowe USA zwiększają niepewność rynkową i szkodzą wycenom spółek. Wyjaśnienia: Biały Dom publikuje zmienioną proklamację, w której usuwa odniesienia do 35% ceł na kanadyjskie samochody osobowe i podstawowe części samochodowe. Biały Dom: W przypadku kanadyjskich pojazdów osobowych i podstawowych części samochodowych, które kwalifikują się do preferencyjnego traktowania w ramach USMCA, cło będzie miało zastosowanie wyłącznie do wartości komponentów spoza USA.",
+      "summary_pl": "Kolejne restrykcje handlowe USA zwiększają niepewność rynkową i szkodzą wycenom spółek. Wyjaśnienia: Biały Dom publikuje zmienioną proklamację, w której usuwa odniesienia do 35% ceł na kanadyjskie samochody osobowe i podstawowe części samochodowe.",
       "category": "WAŻNE",
       "impact": 5,
       "direction": "SPADKOWY",
@@ -4399,7 +4439,7 @@
       "date_pl": "piątek, 01.01.2027",
       "headline_pl": "Prezydent Trump zapowiada 35-procentowe cło na kanadyjski import samochodowy; Oczekuje się, że wzrost zatrudnienia w USA odbije",
       "headline_source": "fallback",
-      "items_sig": "a149b8f80738",
+      "items_sig": "6249534f3f99",
       "items": [
         {
           "id": "cb8a476f558faec3",
@@ -4502,6 +4542,26 @@
           "ai": "gemini"
         },
         {
+          "id": "c991900437a651f6",
+          "title_pl": "Michael Burry uważa, że największy boom sztucznej inteligencji już się skończył – Nvidia jest w centrum jego ostrzeżenia",
+          "title_original": "Michael Burry Thinks AI’s Biggest Boom Is Already Over — Nvidia Is at the Center of His Warning",
+          "summary_pl": "Wiadomość rynkowa (Yahoo Finance NVDA) dotycząca spółek lub nastrojów na giełdzie USA.",
+          "category": "RYNEK",
+          "impact": 2,
+          "direction": "NEUTRALNY",
+          "wplyw": 2,
+          "wplyw_pl": "niski",
+          "wplyw_powod": "megaspółka / AI (spóźniona)",
+          "wplyw_spozniona": true,
+          "pierwsza_publikacja": "2027-01-01T11:36+00:00",
+          "sentiment_pl": "NEUTRALNA",
+          "published_at": "2027-01-01T02:30+01:00",
+          "datetime_pl": "01.01.2027 02:30",
+          "source": "Yahoo Finance NVDA",
+          "url": "https://finance.yahoo.com/technology/ai/articles/michael-burry-thinks-ai-biggest-013004675.html?.tsrc=rss",
+          "ai": "fallback"
+        },
+        {
           "id": "c23e539ff9c729ad",
           "title_pl": "Ropa drożeje o 7% w obliczu możliwych uderzeń USA na Iran",
           "title_original": "Oil jumps 7% as Trump weighs new Iran strikes and Tehran says it is \"ready for war\"",
@@ -4548,7 +4608,7 @@
       "date_pl": "czwartek, 31.12.2026",
       "headline_pl": "Biały Dom: Podniesienie cła na kanadyjskie samochody osobowe do 35%; Rentowność 10-letnich obligacji USA rośnie powyżej 5",
       "headline_source": "fallback",
-      "items_sig": "c2d06cefdc00",
+      "items_sig": "185292cdb0bc",
       "items": [
         {
           "id": "32abdf71a4d555e4",
@@ -4569,6 +4629,26 @@
           "source": "Yahoo Finance NDX",
           "url": "https://finance.yahoo.com/video/stocks-slide-oil-surges-fresh-214525292.html?.tsrc=rss",
           "ai": "gemini"
+        },
+        {
+          "id": "2cd9ad97e027a371",
+          "title_pl": "Microsoft (MSFT) traci więcej niż rynek: kilka informacji dla inwestorów",
+          "title_original": "Microsoft (MSFT) Declines More Than Market: Some Information for Investors",
+          "summary_pl": "Wiadomość rynkowa (Yahoo Finance MSFT) dotycząca spółek lub nastrojów na giełdzie USA.",
+          "category": "RYNEK",
+          "impact": 2,
+          "direction": "SPADKOWY",
+          "wplyw": 2,
+          "wplyw_pl": "niski",
+          "wplyw_powod": "megaspółka / AI (spóźniona)",
+          "wplyw_spozniona": true,
+          "pierwsza_publikacja": "2027-01-01T11:36+00:00",
+          "sentiment_pl": "NIEKORZYSTNA",
+          "published_at": "2026-12-31T22:45+01:00",
+          "datetime_pl": "31.12.2026 22:45",
+          "source": "Yahoo Finance MSFT",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-msft-declines-more-market-214503765.html?.tsrc=rss",
+          "ai": "fallback"
         },
         {
           "id": "8721c780db9e6304",
@@ -4594,7 +4674,7 @@
           "id": "b5f66ec8a6cb4a61",
           "title_pl": "Biały Dom: Podniesienie cła na kanadyjskie samochody osobowe do 35%",
           "title_original": "White House on Canada: Necessary and appropriate to increase to 35% ad valorem tariffs imposed on passenger vehicles that are products of Canada",
-          "summary_pl": "Kolejne restrykcje handlowe USA zwiększają niepewność rynkową i szkodzą wycenom spółek. Wyjaśnienia: Biały Dom publikuje zmienioną proklamację, w której usuwa odniesienia do 35% ceł na kanadyjskie samochody osobowe i podstawowe części samochodowe. Biały Dom: W przypadku kanadyjskich pojazdów osobowych i podstawowych części samochodowych, które kwalifikują się do preferencyjnego traktowania w ramach USMCA, cło będzie miało zastosowanie wyłącznie do wartości komponentów spoza USA.",
+          "summary_pl": "Kolejne restrykcje handlowe USA zwiększają niepewność rynkową i szkodzą wycenom spółek. Wyjaśnienia: Biały Dom publikuje zmienioną proklamację, w której usuwa odniesienia do 35% ceł na kanadyjskie samochody osobowe i podstawowe części samochodowe.",
           "category": "WAŻNE",
           "impact": 5,
           "direction": "SPADKOWY",

@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-01T11:31:14+00:00",
+  "updated_at": "2027-01-01T11:36:06+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -575,7 +575,9 @@
     "aa64da162c5356e1": "2027-01-01T10:51:22+00:00",
     "137fb0cc382321b3": "2027-01-01T11:11:01+00:00",
     "adbe7dcb66f3783a": "2027-01-01T11:11:01+00:00",
-    "3d7564394db00216": "2027-01-01T11:18:21+00:00"
+    "3d7564394db00216": "2027-01-01T11:18:21+00:00",
+    "c991900437a651f6": "2027-01-01T11:36:06+00:00",
+    "2cd9ad97e027a371": "2027-01-01T11:36:06+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -1142,7 +1144,9 @@
     "SPX: S&P 500 Ends 2026 With 6% Gain as US Equities Deliver Weakest Year Since 2022": "SPX: S&P 500 kończy rok 2026 z 6% wzrostem, ponieważ amerykańskie akcje notują najsłabszy rok od 2022 r.",
     "US Stocks End 2026 With Four Straight Losses as S&P 500 and Nasdaq Fall": "Akcje amerykańskie kończą rok 2026 czterema prostymi stratami w wyniku spadku S&P 500 i Nasdaq",
     "US Job Growth Expected to Rebound as Wage Cooling Reinforces Fed’s Inflation Fight": "Oczekuje się, że wzrost zatrudnienia w USA odbije, ponieważ ochłodzenie płac wzmacnia walkę inflacyjną Fed",
-    "Thursday, December 31, 2026: Nvidia Stock Falls 27% in 2026 as Megaspeed Probe Lingers": "Czwartek, 31 grudnia 2026 r.: udziały Nvidii spadają o 27% w 2026 r., gdy Megaspeed Probe Lingers"
+    "Thursday, December 31, 2026: Nvidia Stock Falls 27% in 2026 as Megaspeed Probe Lingers": "Czwartek, 31 grudnia 2026 r.: udziały Nvidii spadają o 27% w 2026 r., gdy Megaspeed Probe Lingers",
+    "Michael Burry Thinks AI’s Biggest Boom Is Already Over — Nvidia Is at the Center of His Warning": "Michael Burry uważa, że ​​największy boom sztucznej inteligencji już się skończył – Nvidia jest w centrum jego ostrzeżenia",
+    "Microsoft (MSFT) Declines More Than Market: Some Information for Investors": "Microsoft (MSFT) traci więcej niż rynek: kilka informacji dla inwestorów"
   },
   "notified_events": [
     {
@@ -2505,9 +2509,9 @@
       "id": "c11aa84bb22bcae6",
       "title_original": "The Fed Now Lists an AI Spending Pullback as a Risk to the Economy, and Nvidia Stock Is Down 27%",
       "title_pl": "Fed wymienia spadek wydatków na AI jako ryzyko, akcje Nvidii w dół",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZmc2LU5zYkg5b3pWTkRCQ1FlQWxFUWE3SVFhVEdtU1FwSlBNczNtdUw0a2N0NU1uNk9Lb0JiX2ZGRDZ1RTdCM0Zzd2VndjdBVVVzNDR1QzkydDQzUFpCT2tORWtFd0tvZENnRXJOOTV6aDBaeWVYVHpCUjRtempQOV9wQWRlWkQwOWJEcW84YmRKWGhS?oc=5",
+      "url": "https://247wallst.com/investing/2026/12/31/the-fed-now-lists-an-ai-spending-pullback-as-a-risk-to-the-economy-and-nvidia-stock-is-down-27/?.tsrc=rss",
       "published_at": "2026-12-31T18:32+01:00",
-      "impact": 1
+      "impact": 2
     },
     {
       "id": "d92cdc50ceaa1945",
@@ -2923,6 +2927,22 @@
       "title_pl": "Trump nakłada 15% cło na import rafinowanej miedzi, wstrząsające metale i giełdy",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWnd0Vm9Mc3FiQ2VyRTBzTGpXTkJsLUhRTFdXMUdfQXo1bTdRemQxRzMzZndEVFp5aEs3b3QybmZHbUNGY1lVakxvTktKTmxZcmJOV1k1YXczNUpVQmdybXVydFdyQi1INGdMbUhIQjhOa2R6Z2xJQmpEQVRSbXRzNXVGMlhhN0N5cENnZXVMSDBjSko4M1VDR1hiUkVOclhJb3BR?oc=5",
       "published_at": "2026-12-31T17:25+01:00",
+      "impact": 2
+    },
+    {
+      "id": "c991900437a651f6",
+      "title_original": "Michael Burry Thinks AI’s Biggest Boom Is Already Over — Nvidia Is at the Center of His Warning",
+      "title_pl": "Michael Burry uważa, że największy boom sztucznej inteligencji już się skończył – Nvidia jest w centrum jego ostrzeżenia",
+      "url": "https://finance.yahoo.com/technology/ai/articles/michael-burry-thinks-ai-biggest-013004675.html?.tsrc=rss",
+      "published_at": "2027-01-01T02:30+01:00",
+      "impact": 2
+    },
+    {
+      "id": "2cd9ad97e027a371",
+      "title_original": "Microsoft (MSFT) Declines More Than Market: Some Information for Investors",
+      "title_pl": "Microsoft (MSFT) traci więcej niż rynek: kilka informacji dla inwestorów",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-msft-declines-more-market-214503765.html?.tsrc=rss",
+      "published_at": "2026-12-31T22:45+01:00",
       "impact": 2
     }
   ],
