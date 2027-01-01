@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-01T14:16:10+00:00",
+  "updated_at": "2027-01-01T14:21:03+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -584,7 +584,8 @@
     "00b2e60156b75983": "2027-01-01T13:15:57+00:00",
     "2b147e9e6484ecc9": "2027-01-01T13:35:44+00:00",
     "d01c44bbcae342ac": "2027-01-01T13:45:59+00:00",
-    "8a04a33d0aaac9bc": "2027-01-01T14:16:10+00:00"
+    "8a04a33d0aaac9bc": "2027-01-01T14:16:10+00:00",
+    "3b5c9e30a2596208": "2027-01-01T14:21:03+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -1157,7 +1158,8 @@
     "Copper Tariff Announced Unexpectedly Boosts Precious Metals Market, Hycroft Mining Rides the Rally": "Nieoczekiwane ogłoszenie cła na miedź napędza rynek metali szlachetnych, a Hycroft Mining korzysta na wzroście cen",
     "Honda Stock And Global Carmakers Facing A 35% Tariff Shock": "Akcje Hondy i globalni producenci samochodów w obliczu szokującej podwyżki ceł o 35%",
     "NVIDIA Has Lost Nearly 26% This Year. Anyone Investing in the Stock Should Circle Jan. 15": "W tym roku NVIDIA straciła prawie 26%. Każdy, kto inwestuje w akcje, powinien zaznaczyć w kalendarzu 15 stycznia",
-    "Wall St Set for Weakest Year Since 2022 as AI Jitters, Rate Hikes Weigh": "Wall Street szykuje się na najsłabszy rok od 2022 r. z powodu obaw związanych ze sztuczną inteligencją i podwyżek stóp procentowych"
+    "Wall St Set for Weakest Year Since 2022 as AI Jitters, Rate Hikes Weigh": "Wall Street szykuje się na najsłabszy rok od 2022 r. z powodu obaw związanych ze sztuczną inteligencją i podwyżek stóp procentowych",
+    "Amazon Was the Only Hyperscaler Stock to Beat the Nasdaq-100 in 2026": "Amazon był jedyną spółką hiperskalową, która w 2026 roku pokonała indeks Nasdaq-100"
   },
   "notified_events": [
     {
@@ -2899,6 +2901,14 @@
       "url": "https://www.tikr.com/blog/the-compute-gap-is-still-hugely-under-appreciated-says-microsofts-ai-ceo-thats-great-news-for-nvidia?ref=yahoofinance&tlnk=yf-270101-3mpfp6ww&.tsrc=rss",
       "published_at": "2027-01-01T12:10+01:00",
       "impact": 1
+    },
+    {
+      "id": "3b5c9e30a2596208",
+      "title_original": "Amazon Was the Only Hyperscaler Stock to Beat the Nasdaq-100 in 2026",
+      "title_pl": "Amazon był jedyną spółką hiperskalową, która w 2026 roku pokonała indeks Nasdaq-100",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOanRuUERQRFpwaks1NzAwQ0ZrNnVpd0lLdWVHZmdpZTdqWHo4WUU5MmEwZkFMb2NQZ2V5eFJIcldQX2x2aUNJeWtZbFJmNUM5alJXbG8tQzBRMlBvZGJ6NjBrbzl0X09Vcl85MmFyN3BxblEtZ3RqUHdMT202YmRjVlBmV0pNZkZ5cmJGUkxCVGtYR3BiWFYzRE4zOHpPQko3SExTSWZsY0tjSDZZQmtaTURB?oc=5",
+      "published_at": "2027-01-01T15:12+01:00",
+      "impact": 2
     }
   ],
   "push_retry": {}
