@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "updated_at": "2027-01-01T04:05:47+01:00",
-  "updated_time_pl": "04:05",
-  "updated_label": "Aktualizacja: 04:05 (czas PL)",
+  "updated_at": "2027-01-01T04:11:18+01:00",
+  "updated_time_pl": "04:11",
+  "updated_label": "Aktualizacja: 04:11 (czas PL)",
   "market": {
     "symbol": "NQ=F",
     "label": "US100 (NQ=F · ostatnie notowanie · nie XTB)",
@@ -22,7 +22,7 @@
     "note": "Ostatnie notowanie kontraktu futures NQ=F z CNBC; kontrakty CME są teraz nieczynne. Cena może różnić się od XTB. Tendencja i strzałka 'teraz' są liczone z NQ=F. Zmiana vs NQ=F na zamknięciu sesji USA: 27 476,75.",
     "live_qqq": null,
     "change_reference": "vs NQ=F na zamknięciu sesji USA",
-    "delay_minutes": 47,
+    "delay_minutes": 53,
     "price_provider": "CNBC",
     "day_range_source": "NQ=F",
     "day_range_provider": "CNBC",
@@ -53,7 +53,7 @@
           "date": "2026-12-31",
           "published": 27476.75,
           "kind": "zamknięcie sesji USA",
-          "cnbc": 27496.25,
+          "cnbc": 27499.0,
           "sources": [
             "CNBC 5D"
           ],
@@ -464,10 +464,10 @@
     }
   ],
   "analysis": {
-    "text_pl": "(04:05) NQ=F: 27 471,0 (-0,02% dziś), CNBC, ostatnie notowanie, nie XTB; zakres dnia 27 471,0 (00:00) do 27 471,0 (00:00) według NQ=F. Najbliższe poziomy w skali NQ=F: wsparcie 27 460,1 (EMA20 / lokalny dołek 15m z 31.12 22:30), opór 27 476,8 (poprzednie zamknięcie). Tendencja 15m: brak wyraźnej przewagi żadnej ze stron (RSI 51). Brak nowych ważnych wiadomości; dalej liczy się utrzymanie 27 460,1 lub wybicie 27 476,8.",
+    "text_pl": "(04:11) NQ=F: 27 471,0 (-0,02% dziś), CNBC, ostatnie notowanie, nie XTB; zakres dnia 27 471,0 (00:00) do 27 471,0 (00:00) według NQ=F. Najbliższe poziomy w skali NQ=F: wsparcie 27 460,1 (EMA20 / lokalny dołek 15m z 31.12 22:30), opór 27 476,8 (poprzednie zamknięcie). Tendencja 15m: brak wyraźnej przewagi żadnej ze stron (RSI 51). Brak nowych ważnych wiadomości; dalej liczy się utrzymanie 27 460,1 lub wybicie 27 476,8.",
     "source": "fallback",
-    "generated_at_pl": "04:05",
-    "generated_at": "2027-01-01T03:05:53+00:00",
+    "generated_at_pl": "04:11",
+    "generated_at": "2027-01-01T03:11:23+00:00",
     "concrete": true,
     "analysis_version": 8,
     "facts_sig": {
@@ -495,7 +495,7 @@
       27417.0
     ],
     "snapshot": {
-      "updated_at": "2027-01-01T04:05:47+01:00",
+      "updated_at": "2027-01-01T04:11:18+01:00",
       "quote_pl": "NQ=F: 27 471,0 (-0,02% dziś), CNBC, ostatnie notowanie, nie XTB",
       "trend_strong": false
     }
@@ -521,8 +521,8 @@
       "Google News Nasdaq: 100",
       "Google News Fed: 100",
       "Google News Big Tech: 100",
-      "Google News Geopolitics: 93",
-      "Federal Reserve: BLAD HTTPError"
+      "Google News Geopolitics: 91",
+      "Federal Reserve: 20"
     ],
     "push_sent": [],
     "generator": "us100-market-radar backend",
@@ -1012,7 +1012,6 @@
       "Is a Reckoning Coming for the Second-Priciest Stock Market in 2027? History Couldn't Be Any Clearer.": "2026-12-31T09:22:00+00:00",
       "Hong Kong overnight CNH Hibor rises to 3.86273%, highest since Feb. 10, 2025": "2026-12-31T03:21:56+00:00",
       "Federal Reserve worries interest rates have stalled": "2026-12-31T13:05:00+00:00",
-      "Copper Spikes After US Announces Tariffs on Imports of the Metal": "2026-12-31T03:10:00+00:00",
       "Trump taps EPA boss Lee Zeldin for acting UN ambassador": "2026-12-31T21:18:51+00:00",
       "What We Need to Know: Black Wall Street Named a National Monument as Mississippi Makes Senate History": "2026-12-31T15:55:18+00:00",
       "S&P 500 in 2026: two months carried the year": "2026-12-31T10:53:06+00:00",
@@ -1143,7 +1142,6 @@
       "AM Markets Need to Know: Fed minutes, copper tariffs, and more": "2026-12-31T11:10:44+00:00",
       "Rally or Roller Coaster? What Could Make or Break Markets in 2027.": "2026-12-31T23:05:37+00:00",
       "Fed Officials Said Progress on Taming Inflation Had ‘Stalled'": "2026-12-31T03:30:48+00:00",
-      "Factbox-S&P 500 advances for 2026 despite losses in final four months By Reuters": "2026-12-31T23:49:58+00:00",
       "AI doubts and 5% yields drag the S&P 500 to a fourth straight monthly loss": "2026-12-31T22:37:10+00:00",
       "Wall Street's 21 ‘favorite' stocks for 2027 include one down 47% this year. Plus, a Warren Buffett moment we'll cherish.": "2026-12-31T12:31:00+00:00",
       "The Company Behind Your Credit Score Is 2026's Worst S&P 500 Stock. It Still Turned $1,000 Into More Than $4,500 in a Decade": "2026-12-31T18:38:00+00:00",
@@ -1215,7 +1213,6 @@
       "Investors Weigh Nvidia Against Five Tech Stocks for 2027": "2027-01-01T01:49:33+00:00",
       "Wall Street Fears The Memory Cycle, But Micron Just Locked In $172 Billion (NASDAQ:MU)": "2026-12-31T18:10:15+00:00",
       "Copper miners rise as Trump announces tariffs on refined copper imports": "2026-12-31T10:33:55+00:00",
-      "5 Inflation Trends That Defined 2026: From Energy and Groceries to Wage Growth": "2026-12-31T16:40:13+00:00",
       "How Chinese Carmakers Are Avoiding Europe's Tariffs: Building EVs in Spain": "2027-01-01T02:01:39+00:00",
       "Dan Ives Says MSFT Could Be A $700 Stock Despite A Rough 2026 — Calls It ‘Probably The Most Underestimated' Large Cap": "2026-12-31T04:09:00+00:00",
       "Chile vows to raise concerns with US over Trump's copper tariffs": "2026-12-31T15:52:30+00:00",
@@ -1226,6 +1223,10 @@
       "Wall Street ends 2026 with four-day losing streak": "2026-12-31T23:27:17+00:00",
       "Nvidia CEO Huang said he did not know or could not recall more than 200 times in private interview": "2026-12-31T08:21:20+00:00",
       "S&P/TSX composite index U.S. markets finish lower on last trading day of 2026": "2026-12-31T16:26:33+00:00",
+      "US markets point to more losses with the S&P 500 on track for its longest losing streak since 2011": "2026-12-31T13:33:55+00:00",
+      "Stock Market Oil Prices Treasury Yields | December 31 Barron's Daily": "2026-12-31T15:34:00+00:00",
+      "Trump Considers Another Large-Scale Strike on Iran, Will Global Oil Prices See a New Rally?": "2026-12-31T15:55:51+00:00",
+      "Bank of America sees $1.6 trillion in S&P 500 passive fund outflows by 2030 — and names sectors to buy instead": "2026-12-31T14:30:00+00:00",
       "Trump's Cuba strikes raise stakes for Rubio in 2028": "2026-12-30T13:48:53+00:00",
       "Premarket movers: Cybersecurity stocks jump; Northrop Grumman, Roper slide": "2026-12-30T12:52:23+00:00",
       "2026 was a pivotal year for prediction markets. What awaits them in 2027": "2026-12-29T14:51:07+00:00",
@@ -1233,8 +1234,6 @@
       "AI Stocks Rally at US Market Open; Cybersecurity Names Lead Gains as CrowdStrike Jumps 3.67%": "2026-12-30T16:35:00+01:00",
       "Anthropic cut SpaceX, Tesla off from models last month - NYT $SPCX $ANT $TSLA": "2026-12-30T16:34:00+01:00",
       "SpaceX covertly used Claude to train Grok. SpaceX and Tesla relied on Claude to help with work and coding - NYT. $SPCX $ANT $TSLA": "2026-12-30T16:32:00+01:00",
-      "Kremlin: Russia's aim is not a short-term ceasefire, but a comprehensive settlement.": "2026-12-30T16:08:00+01:00",
-      "Cybersecurity Stocks Rise After Alphabet Discloses Google Gemini Breach": "2026-12-30T16:07:00+01:00",
       "Wall Street turns lower amid small moves as investors look ahead to Fed minutes": "2026-12-30T16:49:00+01:00",
       "Investors brace for Fed minutes that could give insight on inflation battle": "2026-12-30T16:30:00+01:00",
       "EIA: US distillate stocks hit 10-mth high, PADD3 nears pre-war levels": "2026-12-30T18:35:00+01:00",
@@ -1328,7 +1327,7 @@
       "Oil and copper jump as Trump imposes new tariffs and speculation grows over Iran": "2026-12-31T12:24:00+01:00",
       "Oil Jumps on Iran Report, Copper Surges on Tariffs: Markets Wrap": "2026-12-31T09:57:00+01:00",
       "Oil Prices Surge 6% As Fresh Iran Strike Fears Rattle Global Markets": "2026-12-31T12:18:09+00:00",
-      "Stock futures fall as traders limp into final trading day of 2026": "2026-12-31T13:01:00+01:00",
+      "Stock futures fall as traders limp into final trading day of 2026": "2026-12-31T12:01:14+00:00",
       "Wall Street Futures Slip As Oil Prices Rise": "2026-12-31T12:22:00+01:00",
       "Copper prices surge as Trump puts 15% tariff on refined product": "2026-12-31T13:52:00+01:00",
       "Canada futures flat on New Year's Eve, caps 11.4% annual gain": "2026-12-31T13:58:00+01:00",
@@ -1424,7 +1423,6 @@
       "2026 Market Recap: How the Iran War Moved Oil, Gold, Stocks and Bitcoin": "2026-12-31T16:01:05+00:00",
       "Trump Signs Law Banning Death and War Contracts on Prediction Markets": "2026-12-31T15:22:32+00:00",
       "Federal Reserve Minutes Signal Further Interest Rate Hikes in 2027 as Inflation Progress Stalls": "2026-12-31T13:51:12+00:00",
-      "US markets point to more losses with the S&P 500 on track for its longest losing streak since 2011": "2026-12-31T13:33:55+00:00",
       "Video: Trump jolts markets with copper tariffs, Iran discussions | Reuters World News": "2026-12-31T13:13:19+00:00",
       "Report: Goldman Sees AI's Inflation Boost Reversing in 2028": "2026-12-31T21:18:47+00:00",
       "2027 Market Outlook: War, cyberattacks and AI rivalry top investors' risk radar": "2026-12-31T08:05:07+00:00",
@@ -1437,6 +1435,7 @@
       "Acuity (AYI) Reports Next Week: Wall Street Expects Earnings Growth": "2026-12-31T14:00:00+00:00",
       "Seeking Clues to Constellation Brands (STZ) Q3 Earnings? A Peek Into Wall Street Projections for Key Metrics": "2026-12-31T13:15:00+00:00",
       "Smuggling operation sets fire to data center as part of ploy to move Nvidia AI chips into China — chips allegedly sold at a 50% markup, fire erases paper trail": "2026-12-31T12:44:28+00:00",
+      "Factbox-S&P 500 advances for 2026 despite losses in final four months By Reuters": "2026-12-31T23:49:58+00:00",
       "S&P 500 advances for 2026 despite losses in final four months": "2026-12-31T23:47:38+00:00",
       "Evercore Sees S&P 500 Surging 18% to 8,800 in 2027 -- Nvidia Could Lead the Rally": "2026-12-31T11:07:37+00:00",
       "Stocks slide to end a bumpy 2026 — as S&P 500 marks worst return in three years": "2026-12-31T21:54:00+00:00",
@@ -1467,7 +1466,6 @@
       "Tucker Carlson Says Pete Hegseth Is ‘Leading America to War' as Trump Weighs Iran Strikes — Crypto Bettor": "2026-12-31T05:03:17+00:00",
       "Sen. Blumenthal presses Polymarket CEO over suspicious bets placed before US strike on Cuba": "2026-12-31T15:45:47+00:00",
       "COMMENTARY: Oil Markets Survived the Iran War Sprint. Now Comes the Marathon: Bousso": "2026-12-31T15:40:16+00:00",
-      "Stock Market Oil Prices Treasury Yields | December 31 Barron's Daily": "2026-12-31T15:34:00+00:00",
       "Stocks Retreat as Crude Prices and Bond Yields Jump": "2026-12-31T15:04:25+00:00",
       "Suspicious Polymarket bets hit big just before the US strike on Cuba": "2026-12-31T14:42:16+00:00",
       "Global Markets: Middle East war poised to resume": "2026-12-31T14:35:45+00:00",
@@ -1492,6 +1490,7 @@
       "DeepSeek trains AI model using Huawei, Nvidia chips": "2026-12-31T18:00:00+00:00",
       "Diversity Jurisdiction Inflation Act Doubles Federal Threshold": "2026-12-31T17:15:32+00:00",
       "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says": "2026-12-31T17:03:21+00:00",
+      "5 Inflation Trends That Defined 2026: From Energy and Groceries to Wage Growth": "2026-12-31T16:40:13+00:00",
       "Police recover an estimated $200M in stolen Nvidia chips after chase near LA": "2026-12-31T15:46:29+00:00",
       "China's factory activity contracts for a third straight month": "2026-12-31T02:42:53+00:00",
       "Trump signs bill to make Tulsa's Black Wall Street a national monument": "2027-01-01T01:59:11+00:00",
@@ -1635,13 +1634,13 @@
       "Wall Street Bets on a Strong 2027 Despite Cracks in the AI Boom": "2026-12-31T16:24:47+00:00",
       "Stocks Turn Lower Amid Chipmaker Weakness": "2026-12-30T16:18:02+00:00",
       "America's Fight With Canada Has a Surprise Winner: China": "2026-12-31T15:57:45+00:00",
-      "Trump Considers Another Large-Scale Strike on Iran, Will Global Oil Prices See a New Rally?": "2026-12-31T15:55:51+00:00",
       "Wall Street sees S&P 500 rising in 2027 — but it's split on how high it can go": "2026-12-31T15:45:27+00:00",
       "We End The Year With A Death Cross For The S&P 500": "2026-12-31T15:33:45+00:00",
       "Watch S&P 500 Heads for 4th Quarter with No Winning Month": "2026-12-31T14:47:11+00:00",
+      "Anthropic's Patil: boosting hiring and infrastructure investments in this area": "2027-01-01T02:36:43+00:00",
+      "Anthropic's Patil: auditing own data collection methods, eliminating unnecessary information": "2027-01-01T02:36:08+00:00",
       "Anthropic's Patil: to release guidelines on company approach to user privacy": "2027-01-01T02:35:31+00:00",
       "Anthropic's Patil: Company reviewing all vendor relationships, will disclose findings": "2027-01-01T02:34:16+00:00",
-      "Bank of America sees $1.6 trillion in S&P 500 passive fund outflows by 2030 — and names sectors to buy instead": "2026-12-31T14:30:00+00:00",
       "Oil's Long View Darkens as Iran War Refuses to End: Bousso": "2026-12-31T14:22:48+00:00",
       "How the Global Economy Powered Right Through a Historic Oil Shock": "2027-01-01T02:00:00+00:00",
       "Wall Street's losses mount in final stretch of 2026 as US stocks fall for third straight day": "2026-12-31T12:56:20+00:00",
@@ -1711,7 +1710,6 @@
       "House Democrats won't reauthorize China panel in rule pkg: Punchbowl": "2026-12-31T16:26:32+00:00",
       "New Medicaid work requirements are about to go into effect. Many states are not ready": "2026-12-31T16:20:58+00:00",
       "Where investors see opportunity in commercial real estate in 2027": "2026-12-30T16:02:34+00:00",
-      "How could the strike on Cuba affect markets?": "2026-12-31T03:07:19+00:00",
       "US 4-Week Bill High Yield Actual 4.18% (Forecast -, Previous 4.165%)": "2026-12-31T15:01:46+00:00",
       "Armed military vehicles seen at Havana's Plaza de la Revolucion, western suburbs of Havana - witness": "2026-12-31T14:52:28+00:00",
       "The Biggest U.S. Public Companies Have Become Job Destroyers": "2027-01-01T02:00:00+00:00",
@@ -1737,6 +1735,7 @@
       "2 Silver ETFs to Watch for Outsized Volume in Trading": "2026-12-31T11:31:00+00:00",
       "U.S. stocks lower at close of trade; Dow Jones Industrial Average down 0.88%": "2026-12-31T21:30:59+00:00",
       "FAA strikes deal for potential stake in AI firm Air Space Intelligence": "2026-12-31T21:18:13+00:00",
+      "Minutes of the Federal Open Market Committee, December 8-9, 2026": "2026-12-30T19:00:00+00:00",
       "Restaurant bankruptcies hit record high in 2026": "2026-12-30T17:39:28+00:00",
       "Amazon Is the Only Hyperscaler Beating the Nasdaq-100 in 2026. Here's Why.": "2026-12-31T17:16:48+00:00",
       "Exchange-Traded Funds Drop as US Equities Fall After Midday": "2026-12-31T17:01:59+00:00",
@@ -1841,16 +1840,10 @@
     }
   },
   "health": {
-    "status": "warning",
-    "checked_at": "2027-01-01T04:05:53+01:00",
-    "message_pl": "Radar działa z ograniczeniami: Niedostępne źródła wiadomości: 1 z 18.",
-    "issues": [
-      {
-        "code": "feeds_partial",
-        "severity": "warning",
-        "message": "Niedostępne źródła wiadomości: 1 z 18."
-      }
-    ],
+    "status": "ok",
+    "checked_at": "2027-01-01T04:11:22+01:00",
+    "message_pl": "Automatyczna kontrola danych: wszystko w porządku.",
+    "issues": [],
     "auto_fixes": [],
     "price_checks": [
       {
@@ -1861,7 +1854,7 @@
       }
     ],
     "periodic": {
-      "checked_at": "2027-01-01T02:11:10+00:00",
+      "checked_at": "2027-01-01T03:11:22+00:00",
       "cnbc": {
         "source": "CNBC",
         "symbol": "NQ=F",
@@ -1869,7 +1862,7 @@
         "time": "2026-12-31T19:16:08-05:00",
         "previous_close": 27819.25
       },
-      "pages_updated_at": "2027-01-01T03:05:51+01:00",
+      "pages_updated_at": "2027-01-01T04:05:47+01:00",
       "official_calendar": {
         "checked_at": "2026-12-31T23:11:25+00:00",
         "events": [
@@ -1887,11 +1880,10 @@
           "BEA: ok",
           "Census: ok"
         ]
-      },
-      "cnbc_mismatch": false
+      }
     },
     "alerts": {},
-    "prepublish_at": "2027-01-01T04:05:53+01:00"
+    "prepublish_at": "2027-01-01T04:11:23+01:00"
   },
   "suppressed_phone_news": [
     "China extends tariff suspensions on Canadian farm, seafood goods through 2028",
@@ -2066,7 +2058,6 @@
     "Is a Reckoning Coming for the Second-Priciest Stock Market in 2027? History Couldn't Be Any Clearer.",
     "Hong Kong overnight CNH Hibor rises to 3.86273%, highest since Feb. 10, 2025",
     "Federal Reserve worries interest rates have stalled",
-    "Copper Spikes After US Announces Tariffs on Imports of the Metal",
     "Trump taps EPA boss Lee Zeldin for acting UN ambassador",
     "What We Need to Know: Black Wall Street Named a National Monument as Mississippi Makes Senate History",
     "S&P 500 in 2026: two months carried the year",
@@ -2197,7 +2188,6 @@
     "AM Markets Need to Know: Fed minutes, copper tariffs, and more",
     "Rally or Roller Coaster? What Could Make or Break Markets in 2027.",
     "Fed Officials Said Progress on Taming Inflation Had ‘Stalled'",
-    "Factbox-S&P 500 advances for 2026 despite losses in final four months By Reuters",
     "AI doubts and 5% yields drag the S&P 500 to a fourth straight monthly loss",
     "Wall Street's 21 ‘favorite' stocks for 2027 include one down 47% this year. Plus, a Warren Buffett moment we'll cherish.",
     "The Company Behind Your Credit Score Is 2026's Worst S&P 500 Stock. It Still Turned $1,000 Into More Than $4,500 in a Decade",
@@ -2269,7 +2259,6 @@
     "Investors Weigh Nvidia Against Five Tech Stocks for 2027",
     "Wall Street Fears The Memory Cycle, But Micron Just Locked In $172 Billion (NASDAQ:MU)",
     "Copper miners rise as Trump announces tariffs on refined copper imports",
-    "5 Inflation Trends That Defined 2026: From Energy and Groceries to Wage Growth",
     "How Chinese Carmakers Are Avoiding Europe's Tariffs: Building EVs in Spain",
     "Dan Ives Says MSFT Could Be A $700 Stock Despite A Rough 2026 — Calls It ‘Probably The Most Underestimated' Large Cap",
     "Chile vows to raise concerns with US over Trump's copper tariffs",
@@ -2280,6 +2269,10 @@
     "Wall Street ends 2026 with four-day losing streak",
     "Nvidia CEO Huang said he did not know or could not recall more than 200 times in private interview",
     "S&P/TSX composite index U.S. markets finish lower on last trading day of 2026",
+    "US markets point to more losses with the S&P 500 on track for its longest losing streak since 2011",
+    "Stock Market Oil Prices Treasury Yields | December 31 Barron's Daily",
+    "Trump Considers Another Large-Scale Strike on Iran, Will Global Oil Prices See a New Rally?",
+    "Bank of America sees $1.6 trillion in S&P 500 passive fund outflows by 2030 — and names sectors to buy instead",
     "Trump's Cuba strikes raise stakes for Rubio in 2028",
     "Premarket movers: Cybersecurity stocks jump; Northrop Grumman, Roper slide",
     "2026 was a pivotal year for prediction markets. What awaits them in 2027",
@@ -2287,8 +2280,6 @@
     "AI Stocks Rally at US Market Open; Cybersecurity Names Lead Gains as CrowdStrike Jumps 3.67%",
     "Anthropic cut SpaceX, Tesla off from models last month - NYT $SPCX $ANT $TSLA",
     "SpaceX covertly used Claude to train Grok. SpaceX and Tesla relied on Claude to help with work and coding - NYT. $SPCX $ANT $TSLA",
-    "Kremlin: Russia's aim is not a short-term ceasefire, but a comprehensive settlement.",
-    "Cybersecurity Stocks Rise After Alphabet Discloses Google Gemini Breach",
     "Wall Street turns lower amid small moves as investors look ahead to Fed minutes",
     "Investors brace for Fed minutes that could give insight on inflation battle",
     "EIA: US distillate stocks hit 10-mth high, PADD3 nears pre-war levels",
@@ -2478,7 +2469,6 @@
     "2026 Market Recap: How the Iran War Moved Oil, Gold, Stocks and Bitcoin",
     "Trump Signs Law Banning Death and War Contracts on Prediction Markets",
     "Federal Reserve Minutes Signal Further Interest Rate Hikes in 2027 as Inflation Progress Stalls",
-    "US markets point to more losses with the S&P 500 on track for its longest losing streak since 2011",
     "Video: Trump jolts markets with copper tariffs, Iran discussions | Reuters World News",
     "Report: Goldman Sees AI's Inflation Boost Reversing in 2028",
     "2027 Market Outlook: War, cyberattacks and AI rivalry top investors' risk radar",
@@ -2491,6 +2481,7 @@
     "Acuity (AYI) Reports Next Week: Wall Street Expects Earnings Growth",
     "Seeking Clues to Constellation Brands (STZ) Q3 Earnings? A Peek Into Wall Street Projections for Key Metrics",
     "Smuggling operation sets fire to data center as part of ploy to move Nvidia AI chips into China — chips allegedly sold at a 50% markup, fire erases paper trail",
+    "Factbox-S&P 500 advances for 2026 despite losses in final four months By Reuters",
     "S&P 500 advances for 2026 despite losses in final four months",
     "Evercore Sees S&P 500 Surging 18% to 8,800 in 2027 -- Nvidia Could Lead the Rally",
     "Stocks slide to end a bumpy 2026 — as S&P 500 marks worst return in three years",
@@ -2521,7 +2512,6 @@
     "Tucker Carlson Says Pete Hegseth Is ‘Leading America to War' as Trump Weighs Iran Strikes — Crypto Bettor",
     "Sen. Blumenthal presses Polymarket CEO over suspicious bets placed before US strike on Cuba",
     "COMMENTARY: Oil Markets Survived the Iran War Sprint. Now Comes the Marathon: Bousso",
-    "Stock Market Oil Prices Treasury Yields | December 31 Barron's Daily",
     "Stocks Retreat as Crude Prices and Bond Yields Jump",
     "Suspicious Polymarket bets hit big just before the US strike on Cuba",
     "Global Markets: Middle East war poised to resume",
@@ -2546,6 +2536,7 @@
     "DeepSeek trains AI model using Huawei, Nvidia chips",
     "Diversity Jurisdiction Inflation Act Doubles Federal Threshold",
     "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
+    "5 Inflation Trends That Defined 2026: From Energy and Groceries to Wage Growth",
     "Police recover an estimated $200M in stolen Nvidia chips after chase near LA",
     "China's factory activity contracts for a third straight month",
     "Trump signs bill to make Tulsa's Black Wall Street a national monument",
@@ -2689,13 +2680,13 @@
     "Wall Street Bets on a Strong 2027 Despite Cracks in the AI Boom",
     "Stocks Turn Lower Amid Chipmaker Weakness",
     "America's Fight With Canada Has a Surprise Winner: China",
-    "Trump Considers Another Large-Scale Strike on Iran, Will Global Oil Prices See a New Rally?",
     "Wall Street sees S&P 500 rising in 2027 — but it's split on how high it can go",
     "We End The Year With A Death Cross For The S&P 500",
     "Watch S&P 500 Heads for 4th Quarter with No Winning Month",
+    "Anthropic's Patil: boosting hiring and infrastructure investments in this area",
+    "Anthropic's Patil: auditing own data collection methods, eliminating unnecessary information",
     "Anthropic's Patil: to release guidelines on company approach to user privacy",
     "Anthropic's Patil: Company reviewing all vendor relationships, will disclose findings",
-    "Bank of America sees $1.6 trillion in S&P 500 passive fund outflows by 2030 — and names sectors to buy instead",
     "Oil's Long View Darkens as Iran War Refuses to End: Bousso",
     "How the Global Economy Powered Right Through a Historic Oil Shock",
     "Wall Street's losses mount in final stretch of 2026 as US stocks fall for third straight day",
@@ -2765,7 +2756,6 @@
     "House Democrats won't reauthorize China panel in rule pkg: Punchbowl",
     "New Medicaid work requirements are about to go into effect. Many states are not ready",
     "Where investors see opportunity in commercial real estate in 2027",
-    "How could the strike on Cuba affect markets?",
     "US 4-Week Bill High Yield Actual 4.18% (Forecast -, Previous 4.165%)",
     "Armed military vehicles seen at Havana's Plaza de la Revolucion, western suburbs of Havana - witness",
     "The Biggest U.S. Public Companies Have Become Job Destroyers",
@@ -2791,6 +2781,7 @@
     "2 Silver ETFs to Watch for Outsized Volume in Trading",
     "U.S. stocks lower at close of trade; Dow Jones Industrial Average down 0.88%",
     "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
+    "Minutes of the Federal Open Market Committee, December 8-9, 2026",
     "Restaurant bankruptcies hit record high in 2026",
     "Amazon Is the Only Hyperscaler Beating the Nasdaq-100 in 2026. Here's Why.",
     "Exchange-Traded Funds Drop as US Equities Fall After Midday",
