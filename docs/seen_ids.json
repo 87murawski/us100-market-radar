@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-01T15:35:50+00:00",
+  "updated_at": "2027-01-01T15:41:15+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -1408,14 +1408,6 @@
       "impact": 2
     },
     {
-      "id": "8995b7c2fdeb1d80",
-      "title_original": "Paul Krugman Says Markets See Trump as an 'Impotent Clown' Over His Federal Reserve Attacks",
-      "title_pl": "Paul Krugman mówi, że rynki postrzegają Trumpa jako „bezsilnego klauna” w związku z jego atakami na Rezerwę Federalną",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPX2JSeGw4aGFpdW01Q0hfMUpWUUJjTWpteGYtVndnbjVfamdZbU8zY1d6YVJsSFZaTXg4NVdrY2pYVHV3RDVnVGk3ZTRGUDBKLWJSUzFRQ2UwV21fUUdzN1BIYUxwMHh3d0lkVEtVdVZHNFJNQTlja1pKZzQteUpQcGFHYw?oc=5",
-      "published_at": "2026-12-30T16:36+01:00",
-      "impact": 1
-    },
-    {
       "id": "34ca29a12f3803d2",
       "title_original": "Stock Market Today, December 30, 2026: Wall Street Slips Ahead of Fed Minutes as Santa Rally Fades",
       "title_pl": "Giełda dzisiaj, 30 grudnia 2026 r.: spadki na Wall Street przed protokołem Fed w miarę wygasania rajdu Świętego Mikołaja",
@@ -2465,7 +2457,7 @@
       "title_pl": "Biały Dom: Podniesienie cła na kanadyjskie samochody osobowe do 35%",
       "url": "https://www.financialjuice.com/News/9913305/White-House-on-Canada-Necessary-and-appropriate-to-increase-to-35-ad-valorem-tariffs-imposed-on-passenger-vehicles-that-are-products-of-Canada.aspx?xy=rss",
       "published_at": "2026-12-31T22:19+01:00",
-      "impact": 3
+      "impact": 5
     },
     {
       "id": "09482c86fd02d7bf",
