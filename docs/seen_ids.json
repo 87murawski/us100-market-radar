@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-01T19:41:00+00:00",
+  "updated_at": "2027-01-01T19:46:18+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -1228,11 +1228,6 @@
   },
   "notified_events": [
     {
-      "id": "df2e3d9b70d5c10a",
-      "title": "U.S. attack on Cuba doesn’t move muni markets, for now",
-      "at": "2026-12-29T19:41:05+00:00"
-    },
-    {
       "id": "209e5f2463448c5e",
       "title": "SK Hynix Slides 4% Alongside Micron as China's CXMT Comes Off a Pentagon Blacklist, Despite Starting HBM4E Production Ahead of Schedule",
       "at": "2026-12-29T19:55:55+00:00"
@@ -1413,14 +1408,6 @@
       "url": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
       "published_at": "2026-12-30T21:12+01:00",
       "impact": 3
-    },
-    {
-      "id": "6b759f6bf83b77f7",
-      "title_original": "Wall Street Sinks 1%, Santa Rally Vanishes as Fed Minutes Strike Hawkish Tone",
-      "title_pl": "Wall Street traci 1%, mikołajkowy rajd znika po jastrzębich protokołach Fed",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNQWRETUV0WVRTUG03TVFKRm1HbWJTcnVGLXUwSjAxdjRieDR5Q29GeU5kUXVKLXh5QmN6ckVCajNhUG4xNkNXaW1ZVmdYNVFoWnYwUlk2aEVIekJOb0VNWHJfd29NN3dsRjg2Y0tBU3c4ZVpHazFJRlpPaDR4TzdsTGJVeXJVTVNTOEt5eDIwOUN6UUpJZVNnTDhGdlpKRldIV0lqM0ZRRTZaWVRzSVpzYlozUGdsMFlpUlF0T2xkS3BCSUxTbHkyZGsxdm1aLTg?oc=5",
-      "published_at": "2026-12-30T20:42+01:00",
-      "impact": 1
     },
     {
       "id": "bb4bc9e7a65bc1ea",
