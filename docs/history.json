@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2027-01-01T17:21:01+01:00",
-  "updated_label": "Historia zaktualizowana: 01.01.2027 17:21 (czas PL)",
+  "updated_at": "2027-01-01T17:25:40+01:00",
+  "updated_label": "Historia zaktualizowana: 01.01.2027 17:25 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2027-01-01T15:41:15+00:00",
   "last_headline_attempt_at": "2027-01-01T15:41:15+00:00",
@@ -9,9 +9,9 @@
   "items": [
     {
       "id": "04c77f206bcc2e56",
-      "title_pl": "Odtajniona ocena wywiadu USA na temat dronów: Kuba i Nikaragua opracowują systemy bez załogi i w dużym stopniu polegają na Chinach i prawdopodobnie Rosji w zakresie komponentów i szkoleń",
+      "title_pl": "Wywiad USA: Kuba i Nikaragua rozwijają systemy bezzałogowe",
       "title_original": "Declassified US intelligence assessment on drones: Cuba and Nicaragua developing uncrewed systems, rely heavily on China and possibly Russia for components and training",
-      "summary_pl": "Wiadomość rynkowa (FinancialJuice) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "summary_pl": "Doniesienia o rozwoju dronów i powiązaniach z Chinami oraz Rosją zwiększają napięcia geopolityczne w regionie.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -25,7 +25,7 @@
       "datetime_pl": "01.01.2027 16:30",
       "source": "FinancialJuice",
       "url": "https://www.financialjuice.com/News/9913730/Declassified-US-intelligence-assessment-on-drones-Cuba-and-Nicaragua-developing-uncrewed-systems-rely-heavily-on-China-and-possibly-Russia-for-components-and-training.aspx?xy=rss",
-      "ai": "fallback"
+      "ai": "gemini"
     },
     {
       "id": "fae8be59fdd81d0f",
@@ -49,9 +49,9 @@
     },
     {
       "id": "7f939d7fc0b4ee27",
-      "title_pl": "Fundusz ARK Cathie Wood dokupował akcje TSMC pod koniec 2026 roku",
+      "title_pl": "ARK Investment dokupywało akcje TSMC pod koniec 2026 roku",
       "title_original": "Cathie Wood’s ARK Kept Adding Taiwan Semiconductor Shares in Late 2026. TSM Stock Jumped 13% for the Year, Then Slid 7% in December",
-      "summary_pl": "Duże zakupy kluczowego producenta chipów wskazują na selektywne wsparcie dla segmentu półprzewodników.",
+      "summary_pl": "Wiadomość nie wskazuje obecnie jednoznacznego kierunku dla US100.",
       "category": "RYNEK",
       "impact": 2,
       "direction": "NEUTRALNY",
@@ -69,9 +69,9 @@
     },
     {
       "id": "e0331058f101fb10",
-      "title_pl": "Nvidia jest wyceniana na 9,3-krotność prognozowanych zysków, a Wall Street traci zainteresowanie",
+      "title_pl": "Nvidia przy wycenie 9,3-krotności prognozowanych zysków traci zainteresowanie Wall Street",
       "title_original": "Nvidia Is at 9.3 Times Forward Earnings, and Wall Street Is Losing Interest",
-      "summary_pl": "Wiadomość nie wskazuje obecnie jednoznacznego kierunku dla US100.",
+      "summary_pl": "Mniejszy entuzjazm analityków wobec Nvidii pomimo mocnych wyników może ograniczać potencjał wzrostowy całego sektora AI.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -149,9 +149,9 @@
     },
     {
       "id": "0e890bafab9b45d1",
-      "title_pl": "Trump: Prawdopodobne zawarcie umowy z Kanadą",
+      "title_pl": "Trump: prawdopodobne zawarcie umowy z Kanadą",
       "title_original": "Trump: likely to strike a deal with Canada",
-      "summary_pl": "Perspektywa kompromisu handlowego łagodzi obawy inwestorów związane z niedawnymi cłami.",
+      "summary_pl": "Możliwość osiągnięcia porozumienia handlowego łagodzi obawy o pełnoskalową wojnę celną z kluczowym partnerem.",
       "category": "RYNEK",
       "impact": 2,
       "direction": "WZROSTOWY",
@@ -269,9 +269,9 @@
     },
     {
       "id": "87f6964f1eeb77ee",
-      "title_pl": "Emir Kataru i Trump rozmawiali o wysiłkach dyplomatycznych na rzecz deeskalacji",
+      "title_pl": "Emir Kataru i Trump rozmawiają telefonicznie o deeskalacji konfliktu",
       "title_original": "Qatari Emir and Trump discuss in phone call diplomatic efforts to de-escalate and prevent widening of regional conflict - Amiri Diwan",
-      "summary_pl": "Rozmowy dyplomatyczne na rzecz ograniczenia konfliktu regionalnego lekko stabilizują nastroje.",
+      "summary_pl": "Dyplomatyczne wysiłki na rzecz ograniczenia konfliktu mogą chwilowo uspokoić obawy rynków o stabilność dostaw energii.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -4236,15 +4236,15 @@
     {
       "date": "2027-01-01",
       "date_pl": "piątek, 01.01.2027",
-      "headline_pl": "Prezydent Trump zapowiada 35-procentowe cło na kanadyjski import samochodowy; Nvidia jest wyceniana na 9,3-krotność prognozowanych zysków",
+      "headline_pl": "Prezydent Trump zapowiada 35-procentowe cło na kanadyjski import samochodowy; Wywiad USA: Kuba i Nikaragua rozwijają systemy bezzałogowe",
       "headline_source": "fallback",
-      "items_sig": "040f62a22caa",
+      "items_sig": "aba68a1e912f",
       "items": [
         {
           "id": "04c77f206bcc2e56",
-          "title_pl": "Odtajniona ocena wywiadu USA na temat dronów: Kuba i Nikaragua opracowują systemy bez załogi i w dużym stopniu polegają na Chinach i prawdopodobnie Rosji w zakresie komponentów i szkoleń",
+          "title_pl": "Wywiad USA: Kuba i Nikaragua rozwijają systemy bezzałogowe",
           "title_original": "Declassified US intelligence assessment on drones: Cuba and Nicaragua developing uncrewed systems, rely heavily on China and possibly Russia for components and training",
-          "summary_pl": "Wiadomość rynkowa (FinancialJuice) dotycząca spółek lub nastrojów na giełdzie USA.",
+          "summary_pl": "Doniesienia o rozwoju dronów i powiązaniach z Chinami oraz Rosją zwiększają napięcia geopolityczne w regionie.",
           "category": "RYNEK",
           "impact": 3,
           "direction": "NEUTRALNY",
@@ -4258,7 +4258,7 @@
           "datetime_pl": "01.01.2027 16:30",
           "source": "FinancialJuice",
           "url": "https://www.financialjuice.com/News/9913730/Declassified-US-intelligence-assessment-on-drones-Cuba-and-Nicaragua-developing-uncrewed-systems-rely-heavily-on-China-and-possibly-Russia-for-components-and-training.aspx?xy=rss",
-          "ai": "fallback"
+          "ai": "gemini"
         },
         {
           "id": "fae8be59fdd81d0f",
@@ -4282,9 +4282,9 @@
         },
         {
           "id": "7f939d7fc0b4ee27",
-          "title_pl": "Fundusz ARK Cathie Wood dokupował akcje TSMC pod koniec 2026 roku",
+          "title_pl": "ARK Investment dokupywało akcje TSMC pod koniec 2026 roku",
           "title_original": "Cathie Wood’s ARK Kept Adding Taiwan Semiconductor Shares in Late 2026. TSM Stock Jumped 13% for the Year, Then Slid 7% in December",
-          "summary_pl": "Duże zakupy kluczowego producenta chipów wskazują na selektywne wsparcie dla segmentu półprzewodników.",
+          "summary_pl": "Wiadomość nie wskazuje obecnie jednoznacznego kierunku dla US100.",
           "category": "RYNEK",
           "impact": 2,
           "direction": "NEUTRALNY",
@@ -4302,9 +4302,9 @@
         },
         {
           "id": "e0331058f101fb10",
-          "title_pl": "Nvidia jest wyceniana na 9,3-krotność prognozowanych zysków, a Wall Street traci zainteresowanie",
+          "title_pl": "Nvidia przy wycenie 9,3-krotności prognozowanych zysków traci zainteresowanie Wall Street",
           "title_original": "Nvidia Is at 9.3 Times Forward Earnings, and Wall Street Is Losing Interest",
-          "summary_pl": "Wiadomość nie wskazuje obecnie jednoznacznego kierunku dla US100.",
+          "summary_pl": "Mniejszy entuzjazm analityków wobec Nvidii pomimo mocnych wyników może ograniczać potencjał wzrostowy całego sektora AI.",
           "category": "RYNEK",
           "impact": 3,
           "direction": "NEUTRALNY",
@@ -4382,9 +4382,9 @@
         },
         {
           "id": "0e890bafab9b45d1",
-          "title_pl": "Trump: Prawdopodobne zawarcie umowy z Kanadą",
+          "title_pl": "Trump: prawdopodobne zawarcie umowy z Kanadą",
           "title_original": "Trump: likely to strike a deal with Canada",
-          "summary_pl": "Perspektywa kompromisu handlowego łagodzi obawy inwestorów związane z niedawnymi cłami.",
+          "summary_pl": "Możliwość osiągnięcia porozumienia handlowego łagodzi obawy o pełnoskalową wojnę celną z kluczowym partnerem.",
           "category": "RYNEK",
           "impact": 2,
           "direction": "WZROSTOWY",
@@ -4467,7 +4467,7 @@
       "date_pl": "czwartek, 31.12.2026",
       "headline_pl": "Biały Dom: Podniesienie cła na kanadyjskie samochody osobowe do 35%; Rentowność 10-letnich obligacji USA rośnie powyżej 5",
       "headline_source": "fallback",
-      "items_sig": "afc8a66cb32b",
+      "items_sig": "8113063f008f",
       "items": [
         {
           "id": "32abdf71a4d555e4",
@@ -4511,9 +4511,9 @@
         },
         {
           "id": "87f6964f1eeb77ee",
-          "title_pl": "Emir Kataru i Trump rozmawiali o wysiłkach dyplomatycznych na rzecz deeskalacji",
+          "title_pl": "Emir Kataru i Trump rozmawiają telefonicznie o deeskalacji konfliktu",
           "title_original": "Qatari Emir and Trump discuss in phone call diplomatic efforts to de-escalate and prevent widening of regional conflict - Amiri Diwan",
-          "summary_pl": "Rozmowy dyplomatyczne na rzecz ograniczenia konfliktu regionalnego lekko stabilizują nastroje.",
+          "summary_pl": "Dyplomatyczne wysiłki na rzecz ograniczenia konfliktu mogą chwilowo uspokoić obawy rynków o stabilność dostaw energii.",
           "category": "RYNEK",
           "impact": 3,
           "direction": "NEUTRALNY",
