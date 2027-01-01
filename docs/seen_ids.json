@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-01T16:51:08+00:00",
+  "updated_at": "2027-01-01T16:56:10+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -599,7 +599,8 @@
     "fae8be59fdd81d0f": "2027-01-01T15:31:18+00:00",
     "84ea492bdd9a7dd0": "2027-01-01T15:55:51+00:00",
     "90b3a82046ef63d4": "2027-01-01T16:21:01+00:00",
-    "64d9f4bc0677a465": "2027-01-01T16:35:43+00:00"
+    "64d9f4bc0677a465": "2027-01-01T16:35:43+00:00",
+    "11b0f1b84f96083d": "2027-01-01T16:56:10+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -2426,7 +2427,7 @@
     {
       "id": "87f6964f1eeb77ee",
       "title_original": "Qatari Emir and Trump discuss in phone call diplomatic efforts to de-escalate and prevent widening of regional conflict - Amiri Diwan",
-      "title_pl": "Emir Kataru i Trump rozmawiają telefonicznie o deeskalacji konfliktu",
+      "title_pl": "Emir Kataru i Trump rozmawiali o dyplomatycznych wysiłkach deeskalacji",
       "url": "https://www.financialjuice.com/News/9913269/Qatari-Emir-and-Trump-discuss-in-phone-call-diplomatic-efforts-to-de-escalate-and-prevent-widening-of-regional-conflict---Amiri-Diwan.aspx?xy=rss",
       "published_at": "2026-12-31T21:24+01:00",
       "impact": 3
@@ -2850,7 +2851,7 @@
     {
       "id": "04c77f206bcc2e56",
       "title_original": "Declassified US intelligence assessment on drones: Cuba and Nicaragua developing uncrewed systems, rely heavily on China and possibly Russia for components and training",
-      "title_pl": "Wywiad USA: Kuba i Nikaragua rozwijają systemy bezzałogowe",
+      "title_pl": "Ocena wywiadu USA ws. dronów: Kuba i Nikaragua rozwijają systemy bezzałogowe",
       "url": "https://www.financialjuice.com/News/9913730/Declassified-US-intelligence-assessment-on-drones-Cuba-and-Nicaragua-developing-uncrewed-systems-rely-heavily-on-China-and-possibly-Russia-for-components-and-training.aspx?xy=rss",
       "published_at": "2027-01-01T16:30+01:00",
       "impact": 3
@@ -2858,7 +2859,7 @@
     {
       "id": "fae8be59fdd81d0f",
       "title_original": "US intelligence assessment: North Korea has commissioned the upgrade of its drones, likely reacting to the precision and lethality of drones in Ukraine and Middle East",
-      "title_pl": "Ocena wywiadu USA: Korea Północna zleciła modernizację swoich dronów, prawdopodobnie w reakcji na precyzję i śmiercionośność dronów na Ukrainie i na Bliskim Wschodzie",
+      "title_pl": "Wywiad USA: Korea Północna modernizuje drony po lekcjach z Ukrainy i Bliskiego Wschodu",
       "url": "https://www.financialjuice.com/News/9913732/US-intelligence-assessment-North-Korea-has-commissioned-the-upgrade-of-its-drones-likely-reacting-to-the-precision-and-lethality-of-drones-in-Ukraine-and-Middle-East.aspx?xy=rss",
       "published_at": "2027-01-01T16:30+01:00",
       "impact": 3
@@ -2885,6 +2886,14 @@
       "title_pl": "Stany Zjednoczone nakładają cła na import miedzi; ceny miedzi rosną o 5–13%",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4yb0lTNzBDQzhTdk1GX2cyTDJIaDViS1Z6SHgyQjRUZ01KNktJaWJiYkhTWDNXNllScDl4Vy0xUVNGRGk0bzdlSTdwWm44V3g0UXc?oc=5",
       "published_at": "2027-01-01T00:24+01:00",
+      "impact": 1
+    },
+    {
+      "id": "11b0f1b84f96083d",
+      "title_original": "Oil and copper jump as Trump imposes tariffs, US stocks pull back",
+      "title_pl": "Ropa i miedź w górę po nałożeniu ceł przez Trumpa, amerykańskie akcje w dół",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWlWNlRCQmtCM2ZVcUh1UXFremZKQUFPVk5DUHBBOTVWVnp6QkR3TEpsdmFmc1JNR3N1UEZWV0hPcnRYQlhKVTYyTUI1ZXNFVEVETXdrZnhXcEpONWJtUVJrSnlnZ3FsaVB1eVR4YVJrUmNPSEhVU3BValJTOVB4ZlQ4bw?oc=5",
+      "published_at": "2026-12-31T18:38+01:00",
       "impact": 1
     }
   ],
