@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-01T17:51:12+00:00",
+  "updated_at": "2027-01-01T17:55:51+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -605,7 +605,8 @@
     "0a76fae7a956ef0b": "2027-01-01T17:05:52+00:00",
     "5d5b6f7dbf591a33": "2027-01-01T17:13:32+00:00",
     "642a2fe784e2a0c4": "2027-01-01T17:13:32+00:00",
-    "e9b137b3d6a4ca1b": "2027-01-01T17:41:21+00:00"
+    "e9b137b3d6a4ca1b": "2027-01-01T17:41:21+00:00",
+    "67de4cf87cec2453": "2027-01-01T17:55:51+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -1195,7 +1196,8 @@
     "World Absorbs Historic Iran War Oil Supply Loss, But Depleted Stocks Bring Risks": "Świat radzi sobie z historyczną utratą dostaw ropy naftowej z Iranu w związku z wojną, ale wyczerpane zapasy niosą ze sobą ryzyko",
     "Interest Rates, the Dollar, and Fear Drive Gold Prices – Even Pros Can’t Forecast Them": "Stopy procentowe, dolar i strach napędzają ceny złota – nawet profesjonaliści nie są w stanie ich przewidzieć",
     "Stock Market Today, Dec. 31: JetBlue Falls 13% as Oil Spike Squeezes Airline Margins": "Giełda dzisiaj, 31 grudnia: JetBlue spada o 13% w związku z gwałtownym wzrostem cen ropy naftowej obniżającym marże linii lotniczych",
-    "Dollar Rallies on Crude Oil Strength and Soaring T-Note Yields": "Dolar zyskuje na sile ropy naftowej i rosnących rentownościach obligacji T"
+    "Dollar Rallies on Crude Oil Strength and Soaring T-Note Yields": "Dolar zyskuje na sile ropy naftowej i rosnących rentownościach obligacji T",
+    "NVIDIA Corporation (NVDA) stock price, news, quote and history": "Ceny akcji NVIDIA Corporation (NVDA), aktualności, notowania i historia"
   },
   "notified_events": [
     {
@@ -1367,14 +1369,6 @@
     }
   ],
   "seen_news": [
-    {
-      "id": "35c51af2bbea7460",
-      "title_original": "CrowdStrike, Cyber Stocks Rally as Hacks Spread, Nvidia Slips: Stock Market Today",
-      "title_pl": "CrowdStrike i firmy z branży cyberbezpieczeństwa zyskują wraz z nasileniem ataków hakerskich, Nvidia traci: dzisiejsza giełda",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcVh3T1diTFVXcWhUMXYxb0hTTHlvblhna0puV3hXczdYdmNOQkRTejAwcGJ0R05VWHFfR0dYMERYRlBubE1BeTludkhCQlBKajRoajA4eno1bTJ5WjBoT2NDem5tU1NwMHZNbW5qSEZmNDdOaWFtV01xdGJNUU1vTTdxclRVSzJjdVU1VHJLb1I1WDNmMWRTYnlUN2FxOFlZMTQ4cWgtZ3Zha293eWI2ODdsbw?oc=5",
-      "published_at": "2026-12-30T18:54+01:00",
-      "impact": 1
-    },
     {
       "id": "c1e319a9bcabd092",
       "title_original": "Wall Street falls, putting Santa rally under threat; eyes on upcoming Fed minutes",
