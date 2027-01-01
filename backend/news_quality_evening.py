@@ -218,6 +218,54 @@ def noise_reason(title):
     if re.search(r"\bactual\s*[:=]?\s*[+\-]?\d", t, re.I):
         return ""
 
+    if re.search(
+        r"\b(?:important|key|top|\d+)\s+(?:facts|things|points)\s+(?:to\s+(?:note|know)|you\s+(?:need|should)\s+to\s*know|you\s+(?:need|should)\s+know)\b|"
+        r"\b(?:ważne|kluczowe)\s+fakty,?\s+(?:na\s+które\s+warto|które\s+warto)\b", t, re.I):
+        return "porada inwestycyjna, reklama lub komentarz techniczny"
+
+    if re.match(r"^(?:precious metals|gold|silver|copper)(?:\s+(?:and|&)\s+(?:gold|silver|copper))?\s+(?:prices\s+)?"
+                r"(?:rally|rallies|rise|rises|jump|jumps|surge|surges|climb|climbs|fall|falls|drop|drops|slide|slides)\b", t, re.I):
+        decision = re.search(
+            r"\b(?:trump|white house|us|u\.s\.|united states|china|fed)(?:\b|(?<=\.))\s*.{0,80}"
+            r"\b(?:impos\w*|announc\w*|slapp?\w*|signs?|signed|tariffs?|sanctions?|cuts?|raises?|ban\w*|export\w*)\b", t, re.I)
+        if not decision and not re.search(r"\b(?:wall street|nasdaq|s&p(?: 500)?|us stocks|u\.s\. stocks|strikes?|struck|attacks?|attacked|invades?|invasion|ceasefire)\b", t, re.I):
+            return "informacja poboczna bez wyraźnego wpływu na US100"
+
+    if re.search(r"\bcould\s+(?:upend|revolutionize)\s+(?:the\s+)?(?:industry|market|world)\b", t, re.I):
+        return "porada inwestycyjna, reklama lub komentarz techniczny"
+
+    # Podsumowania całego roku bez nowego wydarzenia.
+    annual_commodity = re.match(
+        r"^(?:(?:us|u\.s\.|american|global|spot|international)\s+)?"
+        r"(?:natural gas|oil|crude(?: oil)?|brent(?: crude)?|wti(?: crude)?|gas|dollar|"
+        r"gold|silver|copper|bitcoin|precious metals|commodities)"
+        r"(?:\s+(?:prices|futures(?: prices)?))?\s+"
+        r"(?:(?:is|are)\s+set\s+to\s+)?"
+        r"(?:rise|rises|rising|rose|rall(?:y|ies|ied)|jump\w*|surg\w*|soar\w*|climb\w*|"
+        r"gain\w*|fall\w*|fell|drop\w*|slid\w*|slump\w*|plung\w*|declin\w*)"
+        r"\b[^;]{0,65}?\b(?:in|throughout|during)\s+(20\d\d)\b", t, re.I)
+    if annual_commodity:
+        from datetime import datetime
+        year = int(annual_commodity.group(1))
+        now = datetime.now(ZoneInfo("Europe/Warsaw"))
+        if year <= now.year and not re.search(
+            r"\b(?:today|daily|this week|session|will|could|forecast\w*|expect\w*|predict\w*)\b", t, re.I):
+            if year < now.year or re.search(
+                r"\b(?:best|worst|biggest|largest)\s+(?:year|annual)\b|\b(?:full[- ]year|trading year)\b|\b(?:most|biggest|largest|best|worst)\b.{0,20}\bsince\s+20\d\d\b",
+                t, re.I):
+                if not re.search(r"\b(?:stocks|wall street|nasdaq|s&p(?: 500)?)\s+(?:fall\w*|fell|plung\w*|drop\w*|ris\w*|rose|rall\w*)\b", t, re.I):
+                    return "podsumowanie wcześniejszych danych gospodarczych"
+    # Podsumowania całego roku bez nowego wydarzenia.
+    import news_cleanup_midday
+    annual_rule = news_cleanup_midday.matched(str(title or ""))
+    if annual_rule and annual_rule.get("name") == "oil_annual_recap":
+        return "podsumowanie wcześniejszych danych gospodarczych"
+    if re.match(r"^(?:s&p(?: 500)?|nasdaq(?: 100)?|dow(?: jones)?|wall street|us stocks)\b", t, re.I):
+        if re.search(r"\b(?:posts?|posted|records?|recorded|logs?|logged|ends?|ended)\b.{0,35}"
+                     r"(?:\bannual\s+(?:gain|gains|loss|losses|return)\b|\b(?:full[- ]year)\b)", t, re.I):
+            if not re.search(r"\b(?:today|daily|session|this week)\b", t, re.I):
+                return "podsumowanie wcześniejszych danych gospodarczych"
+
     starts_market = bool(re.match(
         r"^(?:(?:us|u\.s\.|world|global)\s+)?(?:wall street|wall st\.?|nasdaq|s&p|dow|stocks|stock futures|futures|markets)\b", t, re.I))
     broad_move = market_move(t) in (UP, DOWN)
@@ -534,6 +582,14 @@ def polish(original,text):
  o=norm(original)
  s=text
 
+ if re.search(r"\bmilitary strikes?\b",o,re.I):
+  for prep,wrong,right in [
+    ("uderzeniach", "militarne|militarną|militarny", "militarnych"),
+    ("uderzeniami","militarne|militarny","militarnymi"),
+    ("uderzenia","militarnymi|militarnych","militarne"),
+  ]:
+   s=re.sub(r"\b"+prep+r"\s+(?:"+wrong+r")\b",prep+" "+right,s,flags=re.I)
+
  if CONTINUED.search(o) and not re.search(r"\binitial\b",o,re.I):
   label="Osoby nadal pobierające zasiłek dla bezrobotnych"
   if not re.search(r"nadal pobierając",s,re.I):
@@ -629,6 +685,12 @@ def direction_info(title):
  t=norm(title)
  if not t or re.search(r"\bactual\s*[:=]?\s*[+\-]?\d",t,re.I):
   return "",""
+ import news_cleanup_midday as nc
+ specific=nc.matched(str(title or ""))
+ if specific and specific.get("name") in {
+  "strike_deal_failed","strike_deal_positive","oil_annual_recap",
+  "oil_futures_rise_us100","oil_futures_fall_us100","tariff_limited_or_unclear_scope"}:
+  return specific["direction"],nc.SUMMARIES[specific["name"]]
  if re.search(
    r"\b(?:fed|federal reserve|fomc)\b.{0,100}\b(?:as a risk|as risks|as a threat|as threats)\b|"
    r"\b(?:fed|federal reserve|fomc)\b.{0,45}\b(?:warns?|warned)\b.{0,60}\b(?:risks?|downturn|recession|slowdown)\b",
@@ -687,6 +749,11 @@ def correct(n):
  n["sentiment_pl"]=LABELS[d]
  generic=bool(re.match(
    r"(?:Istotna wiadomość rynkowa|Wiadomość rynkowa|Informacja makroekonomiczna|Ogólny opis ruchu rynku)",s))
+ if existing and existing.get("name") in {
+   "strike_deal_failed","strike_deal_positive","oil_annual_recap",
+   "oil_futures_rise_us100","oil_futures_fall_us100","tariff_limited_or_unclear_scope"}:
+  if s in ("Wiadomość jest korzystna dla US100.","Wiadomość jest niekorzystna dla US100."):
+   generic=True
  if old != d or not s or generic or summary_consistency.conflict(n):
   n["summary_pl"]=summary
  return n

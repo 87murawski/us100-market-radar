@@ -119,6 +119,13 @@ def conflict(n: dict) -> bool:
 
 def replacement(n: dict, original: str) -> str:
     d = n.get("direction")
+    import news_cleanup_midday
+    rule = news_cleanup_midday.matched(str(n.get("title_original") or ""))
+    if rule and rule.get("name") in {
+        "strike_deal_failed", "strike_deal_positive", "oil_annual_recap",
+        "oil_futures_rise_us100", "oil_futures_fall_us100", "tariff_limited_or_unclear_scope"
+    } and rule.get("direction") == d:
+        return news_cleanup_midday.SUMMARIES[rule["name"]]
     if d == DOWN:
         return "Wiadomość jest niekorzystna dla US100."
     if d == UP:

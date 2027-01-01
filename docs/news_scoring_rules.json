@@ -204,8 +204,84 @@
       "PMI USA"
     ]
   ],
-  "rules_version": 9,
+  "rules_version": 10,
   "direction_overrides": [
+    {
+      "name": "strike_deal_failed",
+      "direction": "SPADKOWY",
+      "require": [
+        "\\b(?:strike|strikes|struck|striking)\\s+(?:(?:a|an|the)\\s+)?(?:(?:new|major|comprehensive|interim|preliminary|final)\\s+)?(?:(?:trade|tariff|peace|bilateral|economic)\\s+)?(?:deals?|agreements?)\\b",
+        "\\b(?:trump|us|u\\.s\\.|usa|united states|white house|china|canada|iran|washington)\\b",
+        "(?:\\b(?:unlikely|fail(?:s|ed|ing)?|unable|refus\\w*|reject\\w*|not|never|no longer|unlikely to|doubt\\w*|skeptic\\w*|sceptic\\w*)\\b|n't\\b|n’\\b).{0,60}\\b(?:strike|strikes|struck|striking)\\b|\\b(?:deal|agreement)s?\\b.{0,45}\\b(?:collaps\\w*|fail\\w*|reject\\w*)\\b"
+      ],
+      "exclude": [
+        "\\b(?:stocks|stock futures|wall street|nasdaq|s&p(?: 500)?|dow|equities|markets)\\s+(?:(?:are|also|sharply)\\s+)?(?:fall\\w*|fell|drop\\w*|slid\\w*|plung\\w*|tumbl\\w*|declin\\w*|ris(?:e|es|ing)|rose|rall\\w*|jump\\w*|gain\\w*|surg\\w*)\\b",
+        "\\?"
+      ]
+    },
+    {
+      "name": "strike_deal_positive",
+      "direction": "WZROSTOWY",
+      "require": [
+        "\\b(?:strike|strikes|struck|striking)\\s+(?:(?:a|an|the)\\s+)?(?:(?:new|major|comprehensive|interim|preliminary|final)\\s+)?(?:(?:trade|tariff|peace|bilateral|economic)\\s+)?(?:deals?|agreements?)\\b",
+        "\\b(?:trump|us|u\\.s\\.|usa|united states|white house|china|canada|iran|washington)\\b"
+      ],
+      "exclude": [
+        "\\b(?:stocks|stock futures|wall street|nasdaq|s&p(?: 500)?|dow|equities|markets)\\s+(?:(?:are|also|sharply)\\s+)?(?:fall\\w*|fell|drop\\w*|slid\\w*|plung\\w*|tumbl\\w*|declin\\w*|ris(?:e|es|ing)|rose|rall\\w*|jump\\w*|gain\\w*|surg\\w*)\\b",
+        "(?:\\b(?:unlikely|fail(?:s|ed|ing)?|unable|refus\\w*|reject\\w*|not|never|no longer|unlikely to|doubt\\w*|skeptic\\w*|sceptic\\w*)\\b|n't\\b|n’\\b).{0,60}\\b(?:strike|strikes|struck|striking)\\b|\\b(?:deal|agreement)s?\\b.{0,45}\\b(?:collaps\\w*|fail\\w*|reject\\w*)\\b",
+        "\\b(?:military strikes?|air ?strikes?|missile\\w*|attack\\w*|tariffs? (?:rise|increase)|new tariffs|impos\\w*|inflation|rate hikes?|war)\\b",
+        "\\?"
+      ]
+    },
+    {
+      "name": "oil_annual_recap",
+      "direction": "NEUTRALNY",
+      "require": [
+        "(?:^\\s*(?:(?:financialjuice|breaking|update)\\s*:\\s*)*(?:(?:us|u\\.s\\.|american|global|international)\\s+)?(?:oil|crude(?:\\s+oil)?|brent(?:\\s+(?:crude|oil))?|wti(?:\\s+crude)?)\\s+(?:(?:prices?|futures(?:\\s+prices?)?)\\s+)(?:(?:sharply|slightly|further|again|have|has|are|were|about|nearly)\\s+)*(?:rise|rises|rising|rose|rall(?:y|ies|ied|ying)|jump\\w*|surg\\w*|soar\\w*|climb\\w*|gain\\w*|higher|up)\\b)|(?:^\\s*(?:(?:financialjuice|breaking|update)\\s*:\\s*)*(?:(?:us|u\\.s\\.|american|global|international)\\s+)?(?:oil|crude(?:\\s+oil)?|brent(?:\\s+(?:crude|oil))?|wti(?:\\s+crude)?)\\s+(?:(?:prices?|futures(?:\\s+prices?)?)\\s+)(?:(?:sharply|slightly|further|again|have|has|are|were)\\s+)*(?:fall\\w*|fell|drop\\w*|slid\\w*|slump\\w*|plung\\w*|tumbl\\w*|declin\\w*|lower|down|retreat\\w*)\\b)|(?:^\\s*(?:(?:financialjuice|breaking|update)\\s*:\\s*)*(?:amerykańskie\\s+)?(?:kontrakty terminowe na ropę(?:\\s+naftową)?(?:\\s+w\\s+usa)?)\\s+(?:(?:mocno|nieznacznie|dalej)\\s+)*(?:rosną|wzrosły|wzrosną|podrożały|drożeją|zyskują|zyskają)(?:$|[\\s.,:;!?0-9-]))|(?:^\\s*(?:(?:financialjuice|breaking|update)\\s*:\\s*)*(?:amerykańskie\\s+)?(?:kontrakty terminowe na ropę(?:\\s+naftową)?(?:\\s+w\\s+usa)?)\\s+(?:(?:mocno|nieznacznie|dalej)\\s+)*(?:spadają|spadły|tanieją|potaniały|tracą|straciły)\\b)",
+        "(?:\\bin\\s+20\\d\\d\\b.{0,35}\\b(?:most|biggest|largest|best|worst|first)\\b|\\b(?:annual|yearly|full[- ]year|last year)\\b|\\bin\\s+20(?:0\\d|1\\d|2[0-6])\\b|\\bsince\\s+20\\d\\d\\b|\\bw\\s+20(?:0\\d|1\\d|2[0-6])\\b|\\bod\\s+20\\d\\d\\b|\\broczn\\w*)"
+      ],
+      "exclude": [
+        "\\b(?:stocks|stock futures|wall street|nasdaq|s&p(?: 500)?|dow|equities|markets)\\s+(?:(?:are|also|sharply)\\s+)?(?:fall\\w*|fell|drop\\w*|slid\\w*|plung\\w*|tumbl\\w*|declin\\w*|ris(?:e|es|ing)|rose|rall\\w*|jump\\w*|gain\\w*|surg\\w*)\\b"
+      ]
+    },
+    {
+      "name": "oil_futures_rise_us100",
+      "direction": "SPADKOWY",
+      "require": [
+        "(?:^\\s*(?:(?:financialjuice|breaking|update)\\s*:\\s*)*(?:(?:us|u\\.s\\.|american|global|international)\\s+)?(?:oil|crude(?:\\s+oil)?|brent(?:\\s+(?:crude|oil))?|wti(?:\\s+crude)?)\\s+(?:(?:prices?|futures(?:\\s+prices?)?)\\s+)(?:(?:sharply|slightly|further|again|have|has|are|were|about|nearly)\\s+)*(?:rise|rises|rising|rose|rall(?:y|ies|ied|ying)|jump\\w*|surg\\w*|soar\\w*|climb\\w*|gain\\w*|higher|up)\\b)|(?:^\\s*(?:(?:financialjuice|breaking|update)\\s*:\\s*)*(?:amerykańskie\\s+)?(?:kontrakty terminowe na ropę(?:\\s+naftową)?(?:\\s+w\\s+usa)?)\\s+(?:(?:mocno|nieznacznie|dalej)\\s+)*(?:rosną|wzrosły|wzrosną|podrożały|drożeją|zyskują|zyskają)(?:$|[\\s.,:;!?0-9-]))",
+        "\\boil\\s+futures\\b|\\bcrude(?:\\s+oil)?\\s+futures\\b|\\bbrent(?:\\s+(?:crude|oil))?\\s+futures\\b|\\bwti(?:\\s+crude)?\\s+futures\\b|kontrakty terminowe na ropę"
+      ],
+      "exclude": [
+        "\\b(?:stocks|stock futures|wall street|nasdaq|s&p(?: 500)?|dow|equities|markets)\\s+(?:(?:are|also|sharply)\\s+)?(?:fall\\w*|fell|drop\\w*|slid\\w*|plung\\w*|tumbl\\w*|declin\\w*|ris(?:e|es|ing)|rose|rall\\w*|jump\\w*|gain\\w*|surg\\w*)\\b",
+        "\\?",
+        "\\b(?:could|may|might)\\b"
+      ]
+    },
+    {
+      "name": "oil_futures_fall_us100",
+      "direction": "WZROSTOWY",
+      "require": [
+        "(?:^\\s*(?:(?:financialjuice|breaking|update)\\s*:\\s*)*(?:(?:us|u\\.s\\.|american|global|international)\\s+)?(?:oil|crude(?:\\s+oil)?|brent(?:\\s+(?:crude|oil))?|wti(?:\\s+crude)?)\\s+(?:(?:prices?|futures(?:\\s+prices?)?)\\s+)(?:(?:sharply|slightly|further|again|have|has|are|were)\\s+)*(?:fall\\w*|fell|drop\\w*|slid\\w*|slump\\w*|plung\\w*|tumbl\\w*|declin\\w*|lower|down|retreat\\w*)\\b)|(?:^\\s*(?:(?:financialjuice|breaking|update)\\s*:\\s*)*(?:amerykańskie\\s+)?(?:kontrakty terminowe na ropę(?:\\s+naftową)?(?:\\s+w\\s+usa)?)\\s+(?:(?:mocno|nieznacznie|dalej)\\s+)*(?:spadają|spadły|tanieją|potaniały|tracą|straciły)\\b)",
+        "\\boil\\s+futures\\b|\\bcrude(?:\\s+oil)?\\s+futures\\b|\\bbrent(?:\\s+(?:crude|oil))?\\s+futures\\b|\\bwti(?:\\s+crude)?\\s+futures\\b|kontrakty terminowe na ropę"
+      ],
+      "exclude": [
+        "\\b(?:stocks|stock futures|wall street|nasdaq|s&p(?: 500)?|dow|equities|markets)\\s+(?:(?:are|also|sharply)\\s+)?(?:fall\\w*|fell|drop\\w*|slid\\w*|plung\\w*|tumbl\\w*|declin\\w*|ris(?:e|es|ing)|rose|rall\\w*|jump\\w*|gain\\w*|surg\\w*)\\b",
+        "\\?",
+        "\\b(?:could|may|might)\\b",
+        "\\b(?:recession|demand|slowdown|crisis|crash)\\b"
+      ]
+    },
+    {
+      "name": "tariff_limited_or_unclear_scope",
+      "direction": "NEUTRALNY",
+      "require": [
+        "\\btariffs?\\s+(?:(?:will|would|shall|does|do)\\s+)?(?:only\\s+(?:apply|applies)|(?:apply|applies)\\s+only)\\b|\\bremov\\w*\\s+(?:the\\s+)?references?\\s+to\\b.{0,60}\\btariffs?\\b"
+      ],
+      "exclude": [
+        "\\b(?:stocks|stock futures|wall street|nasdaq|s&p(?: 500)?|dow|equities|markets)\\s+(?:(?:are|also|sharply)\\s+)?(?:fall\\w*|fell|drop\\w*|slid\\w*|plung\\w*|tumbl\\w*|declin\\w*|ris(?:e|es|ing)|rose|rall\\w*|jump\\w*|gain\\w*|surg\\w*)\\b",
+        "\\b(?:but|while)\\b.{0,50}\\b(?:impos\\w*|increas\\w*|rais\\w*)\\b"
+      ]
+    },
     {
       "name": "advice_evergreen",
       "direction": "NEUTRALNY",

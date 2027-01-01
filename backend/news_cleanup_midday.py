@@ -75,6 +75,12 @@ def matched(t: str):
 
 
 SUMMARIES = {
+ "strike_deal_failed": "Trudności z zawarciem porozumienia zwiększają niepewność i są niekorzystne dla US100.",
+ "strike_deal_positive": "Porozumienie między państwami może poprawić nastroje dla US100.",
+ "oil_annual_recap": "Podsumowanie wcześniejszej zmiany cen ropy nie wskazuje obecnego kierunku US100.",
+ "oil_futures_rise_us100": "Wzrost cen ropy zwiększa ryzyko inflacji i jest niekorzystny dla US100.",
+ "oil_futures_fall_us100": "Tańsza ropa może ograniczyć presję inflacyjną, co jest korzystne dla US100.",
+ "tariff_limited_or_unclear_scope": "Zmiana zakresu lub treści informacji o cłach nie wskazuje jednoznacznego kierunku dla US100.",
  "global_or_secondary_equity_decline": "Spadek lub osłabienie szerokiego rynku akcji jest niekorzystne dla US100.",
  "foreign_year_end_recap": "Podsumowanie rocznego wyniku zagranicznej giełdy nie wskazuje kierunku dla US100.",
  "cyber_sector_after_incident": "Incydenty dotyczące bezpieczeństwa są niekorzystne dla US100, nawet jeśli rosną akcje wąskiego sektora cyberbezpieczeństwa.",
@@ -90,7 +96,7 @@ SUMMARIES = {
  "commodity_tariff_local_gains": "Nowe cła na surowce są niekorzystne dla US100, nawet jeśli rosną ceny surowca lub niektórych spółek.",
 }
 
-STABLE = {"global_or_secondary_equity_decline", "foreign_year_end_recap", "cyber_sector_after_incident", "requested_sanctions_relief", "product_opinion_neutral"}
+STABLE = {"strike_deal_failed", "strike_deal_positive", "oil_annual_recap", "oil_futures_rise_us100", "oil_futures_fall_us100", "tariff_limited_or_unclear_scope", "global_or_secondary_equity_decline", "foreign_year_end_recap", "cyber_sector_after_incident", "requested_sanctions_relief", "product_opinion_neutral"}
 
 
 def apply_direction(n: dict, *, quality: bool = False) -> bool:
