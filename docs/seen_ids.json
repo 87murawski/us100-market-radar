@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-01T12:35:49+00:00",
+  "updated_at": "2027-01-01T12:40:58+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -1337,14 +1337,6 @@
     }
   ],
   "seen_news": [
-    {
-      "id": "9c368ced8dc51468",
-      "title_original": "Trump Shares Misleading ‘Cuba Rally’ Markets Chart Following Havana Strikes",
-      "title_pl": "Trump udostępnił mylący wykres rynkowy po atakach w Hawanie",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYXBYMm1zX3FfVUFHLVRkLTFVeDdzbXlEbDA1UU9vM3lYU0Y1ckx6VjVCMnNFMFlackhXWGFfMG1JTXZzdjFzVnR5YlNfdHV0eHBfamdkdW1fSTlzdFBkOWVUTG8xamdYODNXOFhLNlZxSHBkVG85R182VmlhamhzZEl0NVJTUzctaXYzeVlfQko2TE1RclFJWjRjWmhuUQ?oc=5",
-      "published_at": "2026-12-30T13:36+01:00",
-      "impact": 2
-    },
     {
       "id": "92523ab9abe548bf",
       "title_original": "AI Stocks Rally at US Market Open; Cybersecurity Names Lead Gains as CrowdStrike Jumps 3.67%",
