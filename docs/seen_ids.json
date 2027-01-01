@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-01T18:45:59+00:00",
+  "updated_at": "2027-01-01T18:51:02+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -1390,14 +1390,6 @@
     }
   ],
   "seen_news": [
-    {
-      "id": "cal_rem_e2072f8c7582",
-      "title_original": "Macro reminder Protokół z posiedzenia Fed (FOMC) at 20:00",
-      "title_pl": "Za 14 min (20:00): Protokół z posiedzenia Fed (FOMC)",
-      "url": "",
-      "published_at": "2026-12-30T19:46+01:00",
-      "impact": 3
-    },
     {
       "id": "b92ae5c695795a98",
       "title_original": "Fed Minutes: A number of participants noted cybersecurity incidents could exacerbate downside risks",
