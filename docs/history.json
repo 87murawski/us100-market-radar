@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2027-01-01T09:45:49+01:00",
-  "updated_label": "Historia zaktualizowana: 01.01.2027 09:45 (czas PL)",
+  "updated_at": "2027-01-01T09:51:03+01:00",
+  "updated_label": "Historia zaktualizowana: 01.01.2027 09:51 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2027-01-01T08:01:30+00:00",
   "last_headline_attempt_at": "2027-01-01T08:01:30+00:00",
@@ -185,6 +185,26 @@
       "datetime_pl": "31.12.2026 22:24",
       "source": "Investing.com Stocks",
       "url": "https://www.investing.com/news/stock-market-news/factboxairlines-suspend-flights-to-cuba-following-us-military-strikes-5109185",
+      "ai": "gemini"
+    },
+    {
+      "id": "b5f66ec8a6cb4a61",
+      "title_pl": "Biały Dom: Podniesienie cła na kanadyjskie samochody osobowe do 35%",
+      "title_original": "White House on Canada: Necessary and appropriate to increase to 35% ad valorem tariffs imposed on passenger vehicles that are products of Canada",
+      "summary_pl": "Kolejne restrykcje handlowe USA zwiększają niepewność rynkową i szkodzą wycenom spółek. Wyjaśnienia: Biały Dom publikuje zmienioną proklamację, w której usuwa odniesienia do 35% ceł na kanadyjskie samochody osobowe i podstawowe części samochodowe. Biały Dom: W przypadku kanadyjskich pojazdów osobowych i podstawowych części samochodowych, które kwalifikują się do preferencyjnego traktowania w ramach USMCA, cło będzie miało zastosowanie wyłącznie do wartości komponentów spoza USA.",
+      "category": "RYNEK",
+      "impact": 3,
+      "direction": "SPADKOWY",
+      "wplyw": 3,
+      "wplyw_pl": "średni",
+      "wplyw_powod": "cła",
+      "wplyw_spozniona": false,
+      "pierwsza_publikacja": "2026-12-31T21:21+00:00",
+      "sentiment_pl": "NIEKORZYSTNA",
+      "published_at": "2026-12-31T22:19+01:00",
+      "datetime_pl": "31.12.2026 22:19",
+      "source": "FinancialJuice",
+      "url": "https://www.financialjuice.com/News/9913305/White-House-on-Canada-Necessary-and-appropriate-to-increase-to-35-ad-valorem-tariffs-imposed-on-passenger-vehicles-that-are-products-of-Canada.aspx?xy=rss",
       "ai": "gemini"
     },
     {
@@ -4528,7 +4548,7 @@
       "date_pl": "czwartek, 31.12.2026",
       "headline_pl": "Rentowność 10-letnich obligacji USA rośnie powyżej 5; Linie lotnicze zawieszają loty na Kubę po amerykańskich uderzeniach militarnych",
       "headline_source": "fallback",
-      "items_sig": "ee404f29b337",
+      "items_sig": "6adacd87b7a1",
       "items": [
         {
           "id": "32abdf71a4d555e4",
@@ -4568,6 +4588,26 @@
           "datetime_pl": "31.12.2026 22:24",
           "source": "Investing.com Stocks",
           "url": "https://www.investing.com/news/stock-market-news/factboxairlines-suspend-flights-to-cuba-following-us-military-strikes-5109185",
+          "ai": "gemini"
+        },
+        {
+          "id": "b5f66ec8a6cb4a61",
+          "title_pl": "Biały Dom: Podniesienie cła na kanadyjskie samochody osobowe do 35%",
+          "title_original": "White House on Canada: Necessary and appropriate to increase to 35% ad valorem tariffs imposed on passenger vehicles that are products of Canada",
+          "summary_pl": "Kolejne restrykcje handlowe USA zwiększają niepewność rynkową i szkodzą wycenom spółek. Wyjaśnienia: Biały Dom publikuje zmienioną proklamację, w której usuwa odniesienia do 35% ceł na kanadyjskie samochody osobowe i podstawowe części samochodowe. Biały Dom: W przypadku kanadyjskich pojazdów osobowych i podstawowych części samochodowych, które kwalifikują się do preferencyjnego traktowania w ramach USMCA, cło będzie miało zastosowanie wyłącznie do wartości komponentów spoza USA.",
+          "category": "RYNEK",
+          "impact": 3,
+          "direction": "SPADKOWY",
+          "wplyw": 3,
+          "wplyw_pl": "średni",
+          "wplyw_powod": "cła",
+          "wplyw_spozniona": false,
+          "pierwsza_publikacja": "2026-12-31T21:21+00:00",
+          "sentiment_pl": "NIEKORZYSTNA",
+          "published_at": "2026-12-31T22:19+01:00",
+          "datetime_pl": "31.12.2026 22:19",
+          "source": "FinancialJuice",
+          "url": "https://www.financialjuice.com/News/9913305/White-House-on-Canada-Necessary-and-appropriate-to-increase-to-35-ad-valorem-tariffs-imposed-on-passenger-vehicles-that-are-products-of-Canada.aspx?xy=rss",
           "ai": "gemini"
         },
         {
