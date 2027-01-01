@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-01T13:45:59+00:00",
+  "updated_at": "2027-01-01T13:50:00+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -1392,14 +1392,6 @@
       "impact": 2
     },
     {
-      "id": "ff287eedfa09b69e",
-      "title_original": "Stock Market Today: S&P 500, Nasdaq Futures Rise After Two Days of Losses as Traders Await Fed Meeting Minutes",
-      "title_pl": "Kontrakty terminowe rosną przed publikacją protokołu z posiedzenia Fed",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZFlNaWRzdGpxNG9SZXFjOWlkcmE5THdFZUhLX3FJN1cyZUY0ZmotOVhLNENOTVNLOVkzV3dKamgzLW45YXJjREEydE1kcnBaeXVsbVNKbHd4djJwLXJwLU93bnMtVHBUSEZ4XzdTdl9YbVcyS0pCaGRfdkk0SGpoZEZxdEtvbERXRVRhVDhyc21WdXc?oc=5",
-      "published_at": "2026-12-30T14:48+01:00",
-      "impact": 1
-    },
-    {
       "id": "bce49af3d4126a2e",
       "title_original": "Yardeni Warns Nvidia's Free AI Models Could Hobble Anthropic After 67% Monthly Surge",
       "title_pl": "Yardeni ostrzega, że darmowe modele sztucznej inteligencji Nvidii mogą osłabić pozycję Anthropic po 67-procentowym miesięcznym wzroście",
@@ -1422,14 +1414,6 @@
       "url": "https://www.investing.com/news/stock-market-news/canada-futures-flat-ahead-of-fed-minutes-tests-tsxs-12-annual-rally-5107307",
       "published_at": "2026-12-30T15:44+01:00",
       "impact": 2
-    },
-    {
-      "id": "4ccb6c26f24105d3",
-      "title_original": "Trump: I just spoke to Putin concerning the war between Russia and Ukraine. I get a strong feeling Putin would like to end the war - Truth Social",
-      "title_pl": "Trump rozmawiał z Putinem o wojnie w Ukrainie i uważa, że Putin chce jej zakończenia",
-      "url": "https://www.financialjuice.com/News/9911728/Trump-I-just-spoke-to-Putin-concerning-the-war-between-Russia-and-Ukraine-I-get-a-strong-feeling-Putin-would-like-to-end-the-war---Truth-Social.aspx",
-      "published_at": "2026-12-30T14:50+01:00",
-      "impact": 3
     },
     {
       "id": "c01c5378ae09e56a",
@@ -1486,14 +1470,6 @@
       "url": "https://www.marketwatch.com/bulletins/redirect/go?g=cfe16571-490d-4f7c-aa96-d46d557c1a35&mod=mw_rss_bulletins",
       "published_at": "2026-12-30T14:52+01:00",
       "impact": 2
-    },
-    {
-      "id": "d1468fda3082120d",
-      "title_original": "Trump's Cuba strikes raise stakes for Rubio in 2028",
-      "title_pl": "Ataki Trumpa na Kubie podnoszą stawkę Rubio w 2028 r",
-      "url": "https://www.cnbc.com/2026/12/30/trump-cuba-rubio-vance-2028-republican-megadonors.html",
-      "published_at": "2026-12-30T14:48+01:00",
-      "impact": 3
     },
     {
       "id": "27ab1ab84ce0a951",
