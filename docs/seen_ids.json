@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-01T02:16:07+00:00",
+  "updated_at": "2027-01-01T02:21:02+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -555,7 +555,8 @@
     "d51fbb8902985a05": "2026-12-31T23:16:03+00:00",
     "9c0f84b3daefa755": "2026-12-31T23:25:51+00:00",
     "96ff559bd62380b5": "2027-01-01T01:01:31+00:00",
-    "0e890bafab9b45d1": "2027-01-01T02:01:32+00:00"
+    "0e890bafab9b45d1": "2027-01-01T02:01:32+00:00",
+    "c23e539ff9c729ad": "2027-01-01T02:21:02+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -1683,14 +1684,6 @@
       "impact": 1
     },
     {
-      "id": "94bc1ee388169a06",
-      "title_original": "Judge says Trump likely violates Constitution with Truth Social posts fed first to Wall Street",
-      "title_pl": "Sędzia uznaje posty Trumpa na Truth Social za niezgodne z konstytucją",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNclUwX0JkOF9pSFNIS1ZORmdrQ2VOMnR0cEMzU2ZlTHlOS2FiLVNtSmpvMHRmNzVNdEZURWV1N29vMVVBNWc0Q05IMUNESE5CWkdTR3VWT1ZidVdZSGF0cHp6Njcwa3Y1d0FHdHZaUHk0OUZkdFhFZWRScXRaUFRwYklqdUpwbDIxNXl2MzUyUkJkNmJKY2xTSVRqM0FqRUFQTTFEUUw4V2tMZjh3Y2c5TnpzMDNxYVQtRUF4N1RR?oc=5",
-      "published_at": "2026-12-30T03:17+01:00",
-      "impact": 1
-    },
-    {
       "id": "27ab1ab84ce0a951",
       "title_original": "EIA: US distillate stocks hit 10-mth high, PADD3 nears pre-war levels",
       "title_pl": "EIA: Zapasy olejów opałowych w USA osiągnęły najwyższy poziom od 10 miesięcy, PADD3 zbliża się do poziomów sprzed wojny",
@@ -2761,7 +2754,7 @@
     {
       "id": "87f6964f1eeb77ee",
       "title_original": "Qatari Emir and Trump discuss in phone call diplomatic efforts to de-escalate and prevent widening of regional conflict - Amiri Diwan",
-      "title_pl": "Emir Kataru i Trump rozmawiają o wysiłkach dyplomatycznych",
+      "title_pl": "Emir Kataru i Trump rozmawiają o deeskalacji konfliktu",
       "url": "https://www.financialjuice.com/News/9913269/Qatari-Emir-and-Trump-discuss-in-phone-call-diplomatic-efforts-to-de-escalate-and-prevent-widening-of-regional-conflict---Amiri-Diwan.aspx?xy=rss",
       "published_at": "2026-12-31T21:24+01:00",
       "impact": 3
@@ -2849,7 +2842,7 @@
     {
       "id": "32abdf71a4d555e4",
       "title_original": "Stocks Slide as Oil Surges on Fresh War Worries",
-      "title_pl": "Spadek akcji z powodu wzrostu cen ropy i obaw wojennych",
+      "title_pl": "Spadek akcji z powodu wzrostu cen ropy naftowej i obaw wojennych",
       "url": "https://finance.yahoo.com/video/stocks-slide-oil-surges-fresh-214525292.html?.tsrc=rss",
       "published_at": "2026-12-31T22:45+01:00",
       "impact": 1
@@ -2901,6 +2894,14 @@
       "url": "https://www.financialjuice.com/News/9913472/Trump-likely-to-strike-a-deal-with-Canada.aspx?xy=rss",
       "published_at": "2027-01-01T02:55+01:00",
       "impact": 2
+    },
+    {
+      "id": "c23e539ff9c729ad",
+      "title_original": "Oil jumps 7% as Trump weighs new Iran strikes and Tehran says it is \"ready for war\"",
+      "title_pl": "Ropa w górę o 7% wobec rozważań USA o uderzeniach na Iran",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSmZlRkUxeUhCYnh3SUdHNXBfekZNYm5lbDN3ZmZWYjlrNnJBTEo2NWdqRk1kWHV4akltVGM5bGUxNGpxZEdlWlp1dDIyM1hYUWdSNVVxMDhiUzNNX0NyQTBPS3NKMDVNTkkxaTZYSmNGODhwckFRSjMwVi1weUVoNzJZYzU1Z3dwTUFqVVlTS1FMX0NaaEdtVGlFcURoZXJod19J?oc=5",
+      "published_at": "2027-01-01T01:58+01:00",
+      "impact": 1
     }
   ],
   "push_retry": {}
