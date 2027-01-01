@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-01T12:16:00+00:00",
+  "updated_at": "2027-01-01T12:20:58+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -577,7 +577,9 @@
     "adbe7dcb66f3783a": "2027-01-01T11:11:01+00:00",
     "3d7564394db00216": "2027-01-01T11:18:21+00:00",
     "c991900437a651f6": "2027-01-01T11:36:06+00:00",
-    "2cd9ad97e027a371": "2027-01-01T11:36:06+00:00"
+    "2cd9ad97e027a371": "2027-01-01T11:36:06+00:00",
+    "d338687b4c3e5611": "2027-01-01T12:20:58+00:00",
+    "b830251f041e829f": "2027-01-01T12:20:58+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -1146,7 +1148,9 @@
     "US Job Growth Expected to Rebound as Wage Cooling Reinforces Fed’s Inflation Fight": "Oczekuje się, że wzrost zatrudnienia w USA odbije, ponieważ ochłodzenie płac wzmacnia walkę inflacyjną Fed",
     "Thursday, December 31, 2026: Nvidia Stock Falls 27% in 2026 as Megaspeed Probe Lingers": "Czwartek, 31 grudnia 2026 r.: udziały Nvidii spadają o 27% w 2026 r., gdy Megaspeed Probe Lingers",
     "Michael Burry Thinks AI’s Biggest Boom Is Already Over — Nvidia Is at the Center of His Warning": "Michael Burry uważa, że ​​największy boom sztucznej inteligencji już się skończył – Nvidia jest w centrum jego ostrzeżenia",
-    "Microsoft (MSFT) Declines More Than Market: Some Information for Investors": "Microsoft (MSFT) traci więcej niż rynek: kilka informacji dla inwestorów"
+    "Microsoft (MSFT) Declines More Than Market: Some Information for Investors": "Microsoft (MSFT) traci więcej niż rynek: kilka informacji dla inwestorów",
+    "Copper Tariff Announced Unexpectedly Boosts Precious Metals Market, Hycroft Mining Rides the Rally": "Nieoczekiwane ogłoszenie cła na miedź napędza rynek metali szlachetnych, a Hycroft Mining korzysta na wzroście cen",
+    "Honda Stock And Global Carmakers Facing A 35% Tariff Shock": "Akcje Hondy i globalni producenci samochodów w obliczu szokującej podwyżki ceł o 35%"
   },
   "notified_events": [
     {
@@ -1523,14 +1527,6 @@
       "title_pl": "Protokół Fed i rentowności 10-latek blisko 5,1% przy rosnących szansach na podwyżkę",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNXZRRjR3LWZaVzRvT2xuS0VYampELXVkWTVGUnRGWFd1RzhzUHlZeFlHOEttaklVck1yV0V6UUhFM0NMMEdDbUtJT3RQYzlqSG9XR3RoT1NFemNZQW1DZnBMbEk5WlZwOEZyR1JxeXBoblRGV2Jyd1RzVVc4cjE0YkpuWFk1UzZjMUgxTGVNb1BINkc3clNZWllR?oc=5",
       "published_at": "2026-12-30T14:04+01:00",
-      "impact": 1
-    },
-    {
-      "id": "39e51988b7a76885",
-      "title_original": "Stock Futures Steady as Investors Look to Fed Minutes",
-      "title_pl": "Kontrakty terminowe na akcje stabilne, inwestorzy patrzą na protokoły Fed",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYldOWjhwemlvWDFUM0VpbEE3MEZIekFJLThZMTMzb2NtY1VwWk1MNHdEaE13NnV1NHpYdUQ3Qm95RE1EZ0VVMjJHN1VZQno1cnFzYjdkWU43YXJLbU9pZUxJajhrQ2RLYzlLcDBRQTNoc1VBOHI0bVl2T0Z2ZWhPSDExNUwzRnpPeWdyczdmcGJyelZ0NzB4QjhvQXo0UQ?oc=5",
-      "published_at": "2026-12-30T13:17+01:00",
       "impact": 1
     },
     {
@@ -2920,6 +2916,22 @@
       "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-msft-declines-more-market-214503765.html?.tsrc=rss",
       "published_at": "2026-12-31T22:45+01:00",
       "impact": 2
+    },
+    {
+      "id": "d338687b4c3e5611",
+      "title_original": "Copper Tariff Announced Unexpectedly Boosts Precious Metals Market, Hycroft Mining Rides the Rally",
+      "title_pl": "Nieoczekiwane ogłoszenie cła na miedź napędza rynek metali szlachetnych, a Hycroft Mining korzysta na wzroście cen",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMG04bF9obTcydHF0Y0paOVZGejRoNV9YLTFmOXFjUkRELWY1T1V3dEVkZnp5TnlNMVRnRHBoNERlbnc5QXh2OERUclByVFVPVkc2bEZWeDZ1Q0E1aS1iOUk0bjIwcVNlRmd0T1c1LW1GUElITHAwMmFFQ2drTTdZLWJWLVc0TlpyaXhEYWF4d2VkUXNBdXpXYWxJU3dvMmJCZFBCTzN4Q0pUZDlacGtrUWZhUVd2RHZRSFVjTGF4WkZiWll0c3N4Nm5B?oc=5",
+      "published_at": "2027-01-01T10:13+01:00",
+      "impact": 1
+    },
+    {
+      "id": "b830251f041e829f",
+      "title_original": "Honda Stock And Global Carmakers Facing A 35% Tariff Shock",
+      "title_pl": "Akcje Hondy i globalni producenci samochodów w obliczu szokującej podwyżki ceł o 35%",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNnVMYkdYWklLVXU0YndpeG5VNjIzYXpNZVlndGxyLU04UHZjTXc0T3NNN1BwQUkzclNiMnNFaTJ0ZE1NUENQN0prOHJLX2p2bmVod1VFbWpXVTFja091REhER1d4SktOQ1NoRjYwOU8weFBSbzl3c2JERFU4VTZLQUhjcS04ZkhKNDMwdXpJN2ZHY2NjdE9DMThlenF3Rlp4ekE?oc=5",
+      "published_at": "2027-01-01T02:27+01:00",
+      "impact": 1
     }
   ],
   "push_retry": {}
