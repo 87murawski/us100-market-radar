@@ -114,6 +114,23 @@ def yahoo_alt(u, host, interval, rng, now):
     }
 
 
+def _bar_in_session(u, t):
+    schedule = getattr(u, "schedule_open", None)
+    if schedule is None:
+        return True
+    return bool(schedule(datetime.fromtimestamp(int(t), tz=timezone.utc)))
+
+
+def futures_session_date(t):
+    """Data sesji CME: sesja zaczyna się o 18:00 ET poprzedniego dnia."""
+    from zoneinfo import ZoneInfo
+    dt = datetime.fromtimestamp(int(t), tz=timezone.utc) if not isinstance(t, datetime) else t
+    ny = dt.astimezone(ZoneInfo("America/New_York"))
+    if ny.hour >= 18:
+        ny += timedelta(days=1)
+    return ny.date()
+
+
 def cnbc_bars(u, period, now):
     url = f"https://ts-api.cnbc.com/harmony/app/charts/{period}.json?symbol=%40ND.1"
     data = json.loads(u.http_get(url, timeout=10))
@@ -125,6 +142,9 @@ def cnbc_bars(u, period, now):
         except (KeyError, TypeError, ValueError):
             continue
         if not c or t <= 0 or t > now.timestamp() + 300:
+            continue
+        # CNBC dopisuje po zamknięciu CME płaskie świece; to nie jest handel kontraktami.
+        if not _bar_in_session(u, t):
             continue
         out[t] = {"t": t, "o": num(b.get("open")) or c,
                   "h": max(num(b.get("high")) or c, c),
@@ -142,6 +162,8 @@ def cnbc_quote(u, now):
     t = health_check.parse(q.get("time"))
     if not t or t > now + timedelta(minutes=5):
         raise ValueError("niepoprawny czas CNBC")
+    if hasattr(u, "schedule_open") and not u.schedule_open(t):
+        raise ValueError("notowanie CNBC spoza sesji CME")
     return {"provider": "CNBC", "detail": "CNBC @ND.1", "price": float(q["price"]),
             "time": t, "bars": [], "prev_close": q.get("previous_close"),
             "day_high": None, "day_low": None}
@@ -241,8 +263,12 @@ def find_futures(u, market, now):
 def _cnbc_chart(u, period, now):
     bars = cnbc_bars(u, period, now)
     last = bars[-1]
-    day = datetime.fromtimestamp(last["t"], tz=u.WARSAW).date()
-    today = [b for b in bars if datetime.fromtimestamp(b["t"], tz=u.WARSAW).date() == day]
+    if hasattr(u, "schedule_open") and not u.schedule_open(now):
+        day = futures_session_date(last["t"])
+        today = [b for b in bars if futures_session_date(b["t"]) == day]
+    else:
+        day = datetime.fromtimestamp(last["t"], tz=u.WARSAW).date()
+        today = [b for b in bars if datetime.fromtimestamp(b["t"], tz=u.WARSAW).date() == day]
     return {
         "provider": "CNBC", "detail": f"CNBC @ND.1 {period}",
         "price": last["c"], "time": datetime.fromtimestamp(last["t"], tz=timezone.utc),
@@ -368,6 +394,48 @@ def use_candidate(u, market, now, out, chosen):
         market["change_pct"] = (price / float(market["prev_close"]) - 1.0) * 100.0
     if bars:
         out["futures_1m"] = bars if "1D" in chosen.get("detail", "") or " 1m" in chosen.get("detail", "") else []
+
+def sanitize_closed_market(u, market, now):
+    """Usuwa z wykresu i czasu ostatniego notowania ślady dodane po zamknięciu CME."""
+    if not market or market.get("index_close_fallback") or market.get("symbol") == "^NDX":
+        return market
+    last = market.get("last_trade_time")
+    frame = market.get("m15")
+    if frame is not None and len(frame):
+        try:
+            mask = []
+            for idx in frame.index:
+                dt = idx.to_pydatetime()
+                if dt.tzinfo is None:
+                    dt = dt.replace(tzinfo=timezone.utc)
+                mask.append(bool(u.schedule_open(dt)))
+            if not all(mask) and any(mask):
+                frame = frame.loc[mask].copy()
+                market["m15"] = frame
+                market["_closed_bars_removed"] = True
+                market["day_high"] = market["day_low"] = None
+                market.pop("day_range_provider", None)
+                market.pop("day_range_times", None)
+        except Exception as e:
+            u.log("Nie udało się oczyścić świec NQ=F:", repr(e))
+    if isinstance(last, datetime) and not u.schedule_open(last):
+        bars = []
+        try:
+            import analysis_concrete
+            bars = [b for b in analysis_concrete.frame_bars(market.get("m15"))
+                    if _bar_in_session(u, b["t"]) and b["t"] <= last.timestamp()]
+        except Exception:
+            bars = []
+        if bars:
+            b = bars[-1]
+            market["last_trade_time"] = datetime.fromtimestamp(b["t"], tz=timezone.utc)
+            market["price"] = float(b["c"])
+            market["day_high"] = market["day_low"] = None
+            market.pop("day_range_provider", None)
+            market.pop("day_range_times", None)
+            u.log("NQ=F: pominięto czas spoza sesji CME", last.isoformat())
+    return market
+
 
 def _apply_fallback(u, market, now, out, ndx, qqq):
     problem = feed_problem(u, market, now)
@@ -651,7 +719,7 @@ def same_day(u, a, b):
     return isinstance(a, datetime) and isinstance(b, datetime) and a.astimezone(u.WARSAW).date() == b.astimezone(u.WARSAW).date()
 
 
-def frame_day_range(u, frame, when):
+def frame_day_range(u, frame, when, cme=False):
     bars = []
     if frame is None or not isinstance(when, datetime):
         return None
@@ -659,7 +727,9 @@ def frame_day_range(u, frame, when):
         import analysis_concrete
         day = when.astimezone(u.WARSAW).date()
         for b in analysis_concrete.frame_bars(frame):
-            if datetime.fromtimestamp(b["t"], tz=u.WARSAW).date() == day:
+            same = (futures_session_date(b["t"]) == futures_session_date(when) and _bar_in_session(u, b["t"])
+                    if cme else datetime.fromtimestamp(b["t"], tz=u.WARSAW).date() == day)
+            if same:
                 bars.append(b)
     except Exception:
         return None
@@ -680,6 +750,31 @@ def fill_futures_range(u, market, now, alternatives=None):
         return market
     when = market.get("last_trade_time")
     provider = market.get("price_provider") or "Yahoo Finance"
+    if hasattr(u, "schedule_open") and not u.schedule_open(now):
+        derived = frame_day_range(u, market.get("m15"), when, cme=True)
+        if derived and valid_range(derived["day_high"], derived["day_low"], price):
+            bars = derived["bars"]
+            high = max(float(derived["day_high"]), price)
+            low = min(float(derived["day_low"]), price)
+            # Dostawca może podawać szerszy, oficjalny zakres tej samej sesji.
+            if (market.get("day_range_source_session") != "closed" and market.get("day_high")
+                    and market.get("day_low") and valid_range(market["day_high"], market["day_low"], price)):
+                hi, lo = float(market["day_high"]), float(market["day_low"])
+                if hi >= high and lo <= low and hi / max(high, 1) < 1.03 and lo / max(low, 1) > 0.97:
+                    high, low = hi, lo
+            times = {}
+            for key, value, source_key in (("day_high", high, "h"), ("day_low", low, "l")):
+                for b in bars:
+                    if abs(float(b[source_key]) - value) <= max(0.5, value * 0.00002):
+                        dt = datetime.fromtimestamp(b["t"], tz=u.WARSAW)
+                        local = now.astimezone(u.WARSAW)
+                        times[key] = dt.strftime("%H:%M" if dt.date() == local.date() else "%d.%m %H:%M")
+                        break
+            market.update(day_high=high, day_low=low,
+                          day_range_provider=market.get("day_range_provider") or provider,
+                          day_range_times=times,
+                          day_range_session=futures_session_date(when).isoformat())
+            return market
     candidates = []
     if valid_range(market.get("day_high"), market.get("day_low"), price):
         candidates.append((market.get("day_high"), market.get("day_low"),
@@ -708,6 +803,37 @@ def fill_futures_range(u, market, now, alternatives=None):
                 times[key] = datetime.fromtimestamp(b["t"], tz=u.WARSAW).strftime("%H:%M")
                 break
     market["day_range_times"] = times
+    return market
+
+
+def apply_closed_quote_range(u, market, now, quote_range):
+    """Use CNBC's complete range for the same completed CME session."""
+    import analysis_concrete
+    price = num(market.get("price"))
+    hi, lo = num(quote_range.get("high")), num(quote_range.get("low"))
+    if not valid_range(hi, lo, price):
+        return market
+    hi, lo = max(hi, price), min(lo, price)
+    times = {}
+    when = market.get("last_trade_time")
+    fine = []
+    try:
+        fine = cnbc_bars(u, "1D", now)
+    except Exception:
+        pass
+    for collection in (fine, analysis_concrete.frame_bars(market.get("m15"))):
+        for key, value, source_key in (("day_high", hi, "h"), ("day_low", lo, "l")):
+            if key in times or not isinstance(when, datetime):
+                continue
+            for b in collection:
+                if (_bar_in_session(u, b["t"]) and futures_session_date(b["t"]) == futures_session_date(when)
+                        and abs(float(b[source_key]) - value) <= max(0.5, value * 0.00002)):
+                    dt = datetime.fromtimestamp(b["t"], tz=u.WARSAW)
+                    times[key] = dt.strftime("%H:%M" if dt.date() == now.astimezone(u.WARSAW).date() else "%d.%m %H:%M")
+                    break
+    market.update(day_high=hi, day_low=lo, day_range_provider="CNBC", day_range_times=times)
+    if isinstance(when, datetime):
+        market["day_range_session"] = futures_session_date(when).isoformat()
     return market
 
 

@@ -261,7 +261,8 @@ def fix_known_polish(original, polish):
     if re.search(r"\bcoalition\b", orig, re.I):
         text = re.sub(r"\bKoalica\b", "Koalicja", text)
         text = re.sub(r"\bkoalica\b", "koalicja", text)
-    return text
+    import news_group_periods
+    return news_group_periods.polish(orig, text)
 
 
 def correct_wording(n):
@@ -271,6 +272,10 @@ def correct_wording(n):
         if isinstance(n.get(key), str):
             n[key] = fix_tariff_grammar(n[key])
             n[key] = fix_known_polish(title(n), n[key])
+    import news_group_periods
+    if isinstance(n.get("title_pl"), str):
+        n["title_pl"] = news_group_periods.polish(title(n), n["title_pl"], headline=True)
+    news_group_periods.restore_details(n)
     t = title(n)
     if t.startswith("Gold and silver extend losses as hawkish Fed minutes sink Wall Street, crude oil tumbles"):
         n["title_pl"] = "Złoto i srebro dalej tracą, a jastrzębi protokół Fed obniża notowania na Wall Street; ropa spada"
@@ -697,3 +702,17 @@ def cleanup(items, window_h=24.0):
         if isinstance(n, dict):
             news_quality_evening.correct(n)
     return news_quality_evening.dedupe_reactions(result)
+
+
+_cleanup_before_periods = cleanup
+
+def cleanup(items, window_h=24.0):
+    import news_group_periods
+    result = _cleanup_before_periods(items, window_h=window_h)
+    result = news_group_periods.dedupe(result)
+    for n in result:
+        if isinstance(n, dict) and not special(n):
+            for key in ("title_pl", "summary_pl"):
+                if isinstance(n.get(key), str):
+                    n[key] = news_group_periods.polish(title(n), n[key], headline=(key == "title_pl"))
+    return result

@@ -249,6 +249,20 @@ def _headline_bucket(n: dict) -> int | None:
     return 3 if imp >= 3 else None
 
 
+def _indirect_geopolitical(n: dict) -> bool:
+    low = str(n.get("title_original") or n.get("title_pl") or "").lower()
+    if re.search(r"\btariffs?\b|\bfed\b|\bfomc\b|\bcpi\b|ceł|cła", low):
+        return False
+    return bool(re.match(r"\s*(?:factbox|explainer|timeline)[-: ]", low)) or (
+        bool(_GEO_TOPIC.search(low)) and not bool(
+            re.search(r"\bstocks?\b|\bmarkets?\b|\bnasdaq\b|\bbitcoin\b|\boil\b|wall street|futures|white house", low)))
+
+
+def _reaction_comment(n: dict) -> bool:
+    low = str(n.get("title_original") or n.get("title_pl") or "").lower()
+    return bool(re.search(r"unjustified|condemns?|criticiz|criticis|slams|denounces", low))
+
+
 def _fmt_pts(x: float) -> str:
     sign = "+" if x > 0 else ("-" if x < 0 else "")
     return sign + pl_number(abs(x), 0)
@@ -274,6 +288,57 @@ def futures_age(market: dict, now: datetime) -> tuple[int | None, str]:
     if market.get("price_provider") == "CNBC" or age > 15 or age < 5:
         return age, f"notowanie z {last.astimezone(WARSAW):%H:%M}, sprzed {age} min"
     return age, "opóźnienie ok. 10 min"
+
+
+def _radar_module():
+    import sys
+    for name in ("update_radar", "__main__"):
+        module = sys.modules.get(name)
+        if module is not None and hasattr(module, "schedule_open") and hasattr(module, "US_CASH_HOLIDAYS"):
+            return module
+    return None
+
+
+def change_suffix(m: dict) -> str:
+    if m.get("change_from") == "QQQ":
+        return " wg QQQ"
+    session = m.get("closed_session_change")
+    if session:
+        try:
+            d = datetime.fromisoformat(str(session))
+            return f", sesja {d:%d.%m}"
+        except ValueError:
+            pass
+    ref = str(m.get("change_reference") or "")
+    if ref == "vs NQ=F na zamknięciu sesji USA":
+        return " od zamknięcia sesji USA"
+    if ref == "vs poprzednie rozliczenie NQ=F":
+        return " od poprzedniego rozliczenia"
+    if m.get("index_close_fallback"):
+        return " w ostatniej sesji"
+    return " dziś"
+
+
+def closed_news_since(market: dict, now: datetime):
+    """News after the US cash close remains relevant until the next cash session."""
+    import sys
+    from zoneinfo import ZoneInfo
+    u = _radar_module()
+    if u is None or not hasattr(u, "US_CASH_HOLIDAYS"):
+        # Keep a conservative fallback for isolated use.
+        last = market.get("last_trade_time")
+        if not market.get("market_open") and isinstance(last, datetime):
+            return min(last - timedelta(hours=1), now - timedelta(hours=3))
+        return None
+    import reference_close
+    ny = now.astimezone(ZoneInfo("America/New_York"))
+    d = ny.date()
+    if reference_close.cash_day(u, d):
+        opened = ny.replace(hour=9, minute=30, second=0, microsecond=0)
+        if opened <= now < reference_close.close_time(u, d):
+            return None
+    close = reference_close.close_time(u, reference_close.latest_completed_cash_day(u, now))
+    return max(close, now - timedelta(days=4))
 
 
 def build_facts(market: dict, trend: dict, news: list, now: datetime, *, price_bars_1m: list | None,
@@ -316,6 +381,8 @@ def build_facts(market: dict, trend: dict, news: list, now: datetime, *, price_b
         "market_open": bool(market.get("market_open")),
     }
     f["day_range_source"] = psym
+    if market.get("closed_session_change"):
+        f["closed_session_change"] = market["closed_session_change"]
     if market.get("price_provider"):
         f["price_provider"] = market["price_provider"]
     age, _ = futures_age(market, now)
@@ -330,7 +397,31 @@ def build_facts(market: dict, trend: dict, news: list, now: datetime, *, price_b
         f["qqq_live_time"] = lq.get("time_pl")
 
     base_bars = price_bars_1m or price_bars_15m or []
-    ext = day_extremes(base_bars, psym) if base_bars else None
+    if psym == "NQ=F" and market.get("market_open") is False:
+        import sys
+        _u = _radar_module()
+        if _u is not None and hasattr(_u, "schedule_open"):
+            import futures_fallback as _ff
+            def _session_bars(bs):
+                valid = [b for b in (bs or []) if _u.schedule_open(datetime.fromtimestamp(int(b["t"]), tz=timezone.utc))]
+                if not valid:
+                    return []
+                session = _ff.futures_session_date(valid[-1]["t"])
+                return [b for b in valid if _ff.futures_session_date(b["t"]) == session]
+            price_bars_1m = _session_bars(price_bars_1m)
+            price_bars_15m = _session_bars(price_bars_15m)
+            base_bars = price_bars_15m or price_bars_1m
+    if psym == "NQ=F" and market.get("market_open") is False and base_bars and (
+            market.get("day_range_session") or _radar_module() is not None):
+        _hi = max(base_bars, key=lambda b: b["h"])
+        _lo = min(base_bars, key=lambda b: b["l"])
+        def _when(ts):
+            dt = _w(ts)
+            return dt.strftime("%H:%M" if dt.date() == now.astimezone(WARSAW).date() else "%d.%m %H:%M")
+        ext = {"high": float(_hi["h"]), "high_time": _when(_hi["t"]),
+               "low": float(_lo["l"]), "low_time": _when(_lo["t"])}
+    else:
+        ext = day_extremes(base_bars, psym) if base_bars else None
     if ext:
         f["day_high"], f["day_high_time"] = round(ext["high"], 2), ext["high_time"]
         f["day_low"], f["day_low_time"] = round(ext["low"], 2), ext["low_time"]
@@ -465,6 +556,7 @@ def build_facts(market: dict, trend: dict, news: list, now: datetime, *, price_b
         except Exception:
             prev_at = None
     items = []
+    news_since = closed_news_since(market, now)
     for n in news or []:
         if n.get("_evergreen"):
             continue
@@ -473,7 +565,8 @@ def build_facts(market: dict, trend: dict, news: list, now: datetime, *, price_b
         if t is None:
             continue
         age = (now - t).total_seconds()
-        if age > 3 * 3600 or age < -5 * 60:
+        retained = news_since is not None and t >= news_since
+        if (age > 3 * 3600 and not retained) or age < -5 * 60:
             continue
         bucket = _headline_bucket(n)
         if bucket is None:
@@ -481,6 +574,14 @@ def build_facts(market: dict, trend: dict, news: list, now: datetime, *, price_b
         items.append((bucket, t, imp, n))
     # Najpierw megaspółki/AI, makro i Fed (oraz bardzo ważna geopolityka); w grupie najnowsza wiadomość.
     pool = sorted(items, key=lambda x: (x[0], -x[1].timestamp(), -x[2]))
+    if news_since is not None and items:
+        # Prefer fresh news, then the most important events since the cash close.
+        fresh_items = [x for x in items if (now - x[1]).total_seconds() <= 3 * 3600]
+        if not fresh_items:
+            pool = sorted(items, key=lambda x: (
+                1 if _indirect_geopolitical(x[3]) else 0,
+                1 if _reaction_comment(x[3]) else 0,
+                x[0], -x[2], -x[1].timestamp()))
     heads = []
     seen_titles = set()
     for bucket, t, imp, n in pool:
@@ -492,7 +593,9 @@ def build_facts(market: dict, trend: dict, news: list, now: datetime, *, price_b
         # Gemini dostaje tylko wiadomości o tej samej wadze, żeby nie wracał do mniej istotnych tematów.
         if heads and bucket != heads[0].get("_bucket"):
             break
-        heads.append({"time_pl": t.astimezone(WARSAW).strftime("%H:%M"), "title_pl": title,
+        local_t = t.astimezone(WARSAW)
+        headline_time = local_t.strftime("%H:%M" if local_t.date() == now.astimezone(WARSAW).date() else "%d.%m %H:%M")
+        heads.append({"time_pl": headline_time, "title_pl": title,
                       "impact": imp, "direction": n.get("direction"),
                       "sentiment": n.get("sentiment_pl"),
                       "new_since_prev": bool(prev_at is not None and t > prev_at),
@@ -911,7 +1014,7 @@ def _edge_sentence(f: dict) -> str:
 def fallback_concrete(f: dict) -> str:
     src = f["price_source"]
     name = src.split(" (")[0]
-    day_change = pl_pct(f["change_pct"]) + (" wg QQQ" if f.get("change_from") == "QQQ" else " dziś")
+    day_change = pl_pct(f["change_pct"]) + change_suffix(f)
     s1 = name + ": " + pl_number(f["price"], 1) + " (" + day_change + ")"
     if " (" in src:
         s1 += ", " + src.split(" (", 1)[1].rstrip(")")
@@ -925,7 +1028,9 @@ def fallback_concrete(f: dict) -> str:
     if f.get("index_close_fallback") and f.get("qqq_live_pct") is not None:
         s1 += "; QQQ na żywo " + pl_pct(float(f["qqq_live_pct"])) + " (" + str(f.get("qqq_live_time")) + ")"
     if f.get("day_high") and f.get("day_low"):
-        s1 += "; zakres dnia " + pl_number(f["day_low"], 1) + (" (" + f["day_low_time"] + ")" if f.get("day_low_time") else "") + \
+        range_name = ("zakres sesji " + datetime.fromisoformat(f["closed_session_change"]).strftime("%d.%m") + ":"
+                      if f.get("closed_session_change") else "zakres dnia")
+        s1 += "; " + range_name + " " + pl_number(f["day_low"], 1) + (" (" + f["day_low_time"] + ")" if f.get("day_low_time") else "") + \
               " do " + pl_number(f["day_high"], 1) + (" (" + f["day_high_time"] + ")" if f.get("day_high_time") else "")
         if f.get("price_symbol"):
             s1 += " według " + str(f.get("day_range_source") or f["price_symbol"])

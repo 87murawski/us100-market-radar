@@ -204,8 +204,138 @@
       "PMI USA"
     ]
   ],
-  "rules_version": 10,
+  "rules_version": 11,
   "direction_overrides": [
+    {
+      "name": "period_posted_weak",
+      "direction": "SPADKOWY",
+      "start": "^\\s*(?:(?:financialjuice|breaking|update|snapshot|live|video|us open|us close|market update|closing bell)\\s*:\\s*)*(?:stock market today\\s*[^:]{0,30}:\\s*)?(?:the\\s+)?(?:(?:(?:u\\.?s\\.?|american|tech|technology)\\s+)?(?:wall street(?: stocks)?|wall st\\.?|nasdaq(?:[- ]100)?|s&p(?: 500)?|dow(?: jones)?|stocks|stock market|equities|markets)|(?:nvidia|apple|microsoft|alphabet|google|amazon|meta|tesla|broadcom|tsmc|amd|micron)(?:'s)?(?:\\s+(?:stock|shares|stocks))?)\\s+(?:posts?|posted|records?|recorded|logs?|logged|ends?|ended|finishes|finished|closes?|closed|has|had|suffers?|suffered)\\s+(?:(?:its|their|the|a)\\s+)?(?:worst|weakest)\\s+(?:(?:annual|yearly|full|trading)\\s+)?(?:year|week|month|quarter|session|day|performance|gains?|returns?)\\b",
+      "require": [],
+      "exclude": [
+        "\\?",
+        "\\b(?:could|might)\\b"
+      ]
+    },
+    {
+      "name": "period_ended_on_losing_streak",
+      "direction": "SPADKOWY",
+      "start": "^\\s*(?:(?:financialjuice|breaking|update|snapshot|live|video|us open|us close|market update|closing bell)\\s*:\\s*)*(?:stock market today\\s*[^:]{0,30}:\\s*)?(?:the\\s+)?(?:(?:(?:u\\.?s\\.?|american|tech|technology)\\s+)?(?:wall street(?: stocks)?|wall st\\.?|nasdaq(?:[- ]100)?|s&p(?: 500)?|dow(?: jones)?|stocks|stock market|equities|markets)|(?:nvidia|apple|microsoft|alphabet|google|amazon|meta|tesla|broadcom|tsmc|amd|micron)(?:'s)?(?:\\s+(?:stock|shares|stocks))?)\\s+(?:ends?|ended|closes?|closed|finishes|finished)\\s+(?:(?:the|its|their)\\s+)?(?:year|week|month|quarter|day|session|20\\d\\d)\\s+(?:on|with|in)\\s+(?:a\\s+)?(?:losing streak|losses|decline|declines|selloff)\\b",
+      "require": [],
+      "exclude": [
+        "\\?",
+        "\\b(?:could|might)\\b"
+      ]
+    },
+    {
+      "name": "events_send_us_equities_lower",
+      "direction": "SPADKOWY",
+      "require": [
+        "\\b(?:sends?|sent|drags?|dragged|pushes|pushed|pulls?|pulled)\\s+(?:the\\s+)?(?:(?:u\\.?s\\.?\\s+)?(?:stocks|shares|equities|markets|stock markets|wall street|nasdaq|qqq|spy|spx|dia|s&p(?: 500)?|dow)(?:\\s*,\\s*(?:and\\s+)?(?:qqq|spy|spx|dia|nasdaq|s&p(?: 500)?|dow|gld|gold|bonds?))*\\s+(?:and\\s+(?:qqq|spy|spx|dia|nasdaq|gld)\\s+)?)(?:sharply\\s+)?(?:lower|down)\\b"
+      ],
+      "exclude": [
+        "\\?",
+        "\\b(?:could|might)\\b",
+        "\\b(?:rall(?:y|ies|ied)|rebound\\w*|recover\\w*|surg\\w*)\\b"
+      ]
+    },
+    {
+      "name": "news_jolts_us_markets",
+      "direction": "SPADKOWY",
+      "require": [
+        "\\b(?:jolts?|jolted|rattles?|rattled|shakes?|shook|rocks?|rocked)\\s+(?:the\\s+)?(?:(?:u\\.?s\\.?|global|stock|financial)\\s+)*(?:markets|stocks|wall street|nasdaq|investors)\\b"
+      ],
+      "exclude": [
+        "\\?",
+        "\\b(?:could|might)\\b",
+        "\\b(?:rall(?:y|ies|ied)|rebound\\w*|recover\\w*|surg\\w*)\\b"
+      ]
+    },
+    {
+      "name": "megacap_dominance_weakens",
+      "direction": "SPADKOWY",
+      "start": "^\\s*(?:(?:financialjuice|breaking|update|snapshot|live|video|us open|us close|market update|closing bell)\\s*:\\s*)*(?:stock market today\\s*[^:]{0,30}:\\s*)?(?:the\\s+)?(?:nvidia|apple|microsoft|alphabet|google|amazon|meta|tesla|broadcom|tsmc|amd|micron)(?:'s)?\\s+(?:[\\w-]+\\s+){0,4}(?:grip|dominance|market share|lead)\\s+(?:on\\s+[\\w-]+\\s+)?(?:loosens?|loosened|weakens?|weakened|slips?|slipped|fades?|faded|erodes?|eroded|narrows?|shrinks?)\\b",
+      "require": [],
+      "exclude": [
+        "\\?",
+        "\\b(?:could|might)\\b"
+      ]
+    },
+    {
+      "name": "mixed_crypto_equity_recap",
+      "direction": "NEUTRALNY",
+      "start": "^\\s*(?:(?:financialjuice|breaking|update|snapshot|live|video|us open|us close|market update|closing bell)\\s*:\\s*)*(?:stock market today\\s*[^:]{0,30}:\\s*)?(?:the\\s+)?(?:bitcoin|ether|ethereum|crypto\\w*|gold|oil)\\s+(?:falls?|fell|drops?|dropped|plunges?|plunged|loses|lost|slides?|slid)\\b[^;]{0,65}\\b(?:while|whereas|but)\\s+(?:the\\s+)?(?:s&p(?: 500)?|nasdaq(?:[- ]100)?|wall street|dow|stocks)\\s+(?:gains?|gained|rises?|rose|climbs?|climbed|adds?|added)\\b",
+      "require": [],
+      "exclude": [
+        "\\?",
+        "\\b(?:could|might)\\b"
+      ]
+    },
+    {
+      "name": "period_finish_weak_or_down",
+      "direction": "SPADKOWY",
+      "start": "^\\s*(?:(?:financialjuice|breaking|update|snapshot|live)\\s*:\\s*)*(?:stock market today\\s*[^:]{0,30}:\\s*)?(?:the\\s+)?(?:(?:(?:u\\.?s\\.?|american|world|global|worldwide|tech|technology|equity)\\s+)*(?:wall street|wall st\\.?|nasdaq(?:[- ]100)?|s&p(?: 500)?|dow(?: jones)?|stocks|stock market|stock futures|equities|markets)|(?:nvidia|apple|microsoft|alphabet|google|amazon|meta|tesla|broadcom|tsmc|amd|micron)(?:'s)?(?:\\s+(?:stock|shares|stocks))?)(?:(?:\\s*,\\s*(?:and\\s+)?|\\s+and\\s+)(?:(?:u\\.?s\\.?|american|world|global|worldwide|tech|technology|equity)\\s+)*(?:wall street|wall st\\.?|nasdaq(?:[- ]100)?|s&p(?: 500)?|dow(?: jones)?|stocks|stock market|stock futures|equities|markets))*\\s+(?:end(?:s|ed)?|clos(?:e|es|ed)|finish(?:es|ed)?|wrap(?:s|ped)?(?: up)?)\\s+(?:(?:a|an|the|its|their|tumultuous|volatile|turbulent|difficult|rough|strong|weak|record|historic|final|last|trading|shortened|first|second|third|fourth|half)\\s+)*(?:year|week|month|quarter|day|session|trading|20\\d\\d)\\s+(?:(?:on|with)\\s+(?:a\\s+)?(?:low|negative|sour|weak|down)\\s+(?:note|tone)|in (?:the )?red|lower|down|with losses|(?:(?:its|the)\\s+)?(?:weakest|smallest|worst|lowest) (?:(?:annual|yearly|weekly|monthly|quarterly) )?(?:gains?|growth|returns?|performance|results?)|(?:its\\s+)?(?:worst|weakest)\\b.*|on a low\\b)",
+      "require": [],
+      "exclude": [
+        "\\?",
+        "\\b(?:could|may|might|expected to|forecast\\w*)\\b",
+        "\\bmixed\\b"
+      ]
+    },
+    {
+      "name": "period_finish_high",
+      "direction": "WZROSTOWY",
+      "start": "^\\s*(?:(?:financialjuice|breaking|update|snapshot|live)\\s*:\\s*)*(?:stock market today\\s*[^:]{0,30}:\\s*)?(?:the\\s+)?(?:(?:(?:u\\.?s\\.?|american|world|global|worldwide|tech|technology|equity)\\s+)*(?:wall street|wall st\\.?|nasdaq(?:[- ]100)?|s&p(?: 500)?|dow(?: jones)?|stocks|stock market|stock futures|equities|markets)|(?:nvidia|apple|microsoft|alphabet|google|amazon|meta|tesla|broadcom|tsmc|amd|micron)(?:'s)?(?:\\s+(?:stock|shares|stocks))?)(?:(?:\\s*,\\s*(?:and\\s+)?|\\s+and\\s+)(?:(?:u\\.?s\\.?|american|world|global|worldwide|tech|technology|equity)\\s+)*(?:wall street|wall st\\.?|nasdaq(?:[- ]100)?|s&p(?: 500)?|dow(?: jones)?|stocks|stock market|stock futures|equities|markets))*\\s+(?:end(?:s|ed)?|clos(?:e|es|ed)|finish(?:es|ed)?|wrap(?:s|ped)?(?: up)?)\\s+(?:(?:a|an|the|its|their|tumultuous|volatile|turbulent|difficult|rough|strong|weak|record|historic|final|last|trading|shortened|first|second|third|fourth|half)\\s+)*(?:year|week|month|quarter|day|session|trading|20\\d\\d)\\s+(?:(?:on|with)\\s+(?:a\\s+)?(?:high|positive|strong|up)\\s+(?:note|tone)|in (?:the )?green)",
+      "require": [],
+      "exclude": [
+        "\\?",
+        "\\b(?:could|may|might|expected to|forecast\\w*)\\b",
+        "\\bmixed\\b"
+      ]
+    },
+    {
+      "name": "market_losing_streak",
+      "direction": "SPADKOWY",
+      "start": "^\\s*(?:(?:financialjuice|breaking|update|snapshot|live)\\s*:\\s*)*(?:stock market today\\s*[^:]{0,30}:\\s*)?(?:the\\s+)?(?:(?:(?:u\\.?s\\.?|american|world|global|worldwide|tech|technology|equity)\\s+)*(?:wall street|wall st\\.?|nasdaq(?:[- ]100)?|s&p(?: 500)?|dow(?: jones)?|stocks|stock market|stock futures|equities|markets)|(?:nvidia|apple|microsoft|alphabet|google|amazon|meta|tesla|broadcom|tsmc|amd|micron)(?:'s)?(?:\\s+(?:stock|shares|stocks))?)(?:(?:\\s*,\\s*(?:and\\s+)?|\\s+and\\s+)(?:(?:u\\.?s\\.?|american|world|global|worldwide|tech|technology|equity)\\s+)*(?:wall street|wall st\\.?|nasdaq(?:[- ]100)?|s&p(?: 500)?|dow(?: jones)?|stocks|stock market|stock futures|equities|markets))*\\s+(?:(?:ends?|closes?|finishes)\\s+(?:(?:a|an|the|its|their|tumultuous|volatile|turbulent|difficult|rough|strong|weak|record|historic|final|last|trading|shortened|first|second|third|fourth|half)\\s+)*(?:year|week|month|quarter|day|session|trading|20\\d\\d)[^;]{0,65}?\\s+(?:as|and)\\s+(?:(?:(?:u\\.?s\\.?|american|world|global|worldwide|tech|technology|equity)\\s+)*(?:wall street|wall st\\.?|nasdaq(?:[- ]100)?|s&p(?: 500)?|dow(?: jones)?|stocks|stock market|stock futures|equities|markets))\\s+)?(?:logs?|logged|extends?|extended|posts?|posted|records?|recorded|suffers?|suffered|faces?|enters?)\\s+(?:(?:a|an|its|their|rare|another|long|longest|second|third|fourth|fifth|\\d+(?:st|nd|rd|th)?|\\w+-(?:day|week|session))\\s+)*losing\\s+(?:streak|run|session|week|year)\\b",
+      "require": [],
+      "exclude": [
+        "\\?",
+        "\\b(?:could|may|might|expected to|forecast\\w*)\\b"
+      ]
+    },
+    {
+      "name": "equity_down_from_peak",
+      "direction": "SPADKOWY",
+      "start": "^\\s*(?:(?:financialjuice|breaking|update|snapshot|live)\\s*:\\s*)*(?:stock market today\\s*[^:]{0,30}:\\s*)?(?:the\\s+)?(?:(?:(?:u\\.?s\\.?|american|world|global|worldwide|tech|technology|equity)\\s+)*(?:wall street|wall st\\.?|nasdaq(?:[- ]100)?|s&p(?: 500)?|dow(?: jones)?|stocks|stock market|stock futures|equities|markets)|(?:nvidia|apple|microsoft|alphabet|google|amazon|meta|tesla|broadcom|tsmc|amd|micron)(?:'s)?(?:\\s+(?:stock|shares|stocks))?)(?:(?:\\s*,\\s*(?:and\\s+)?|\\s+and\\s+)(?:(?:u\\.?s\\.?|american|world|global|worldwide|tech|technology|equity)\\s+)*(?:wall street|wall st\\.?|nasdaq(?:[- ]100)?|s&p(?: 500)?|dow(?: jones)?|stocks|stock market|stock futures|equities|markets))*\\s+(?:is\\s+|are\\s+)?(?:drops?|dropped|falls?|fell|down|declines?|declined|slides?|slid|loses|lost)\\s+(?:(?:more than|nearly|almost|over|about)\\s+)?\\d+(?:\\.\\d+)?%?\\s*(?:from|off)\\s+(?:its\\s+|their\\s+)?(?:all[- ]time|record|historic)?\\s*(?:highs?|peaks?)",
+      "require": [],
+      "exclude": [
+        "\\?",
+        "\\b(?:could|may|might|expected to|forecast\\w*)\\b"
+      ]
+    },
+    {
+      "name": "inflation_not_cooling_fed_pressure",
+      "direction": "SPADKOWY",
+      "require": [
+        "\\binflation\\b",
+        "\\b(?:fed|fomc|federal reserve)\\b",
+        "\\b(?:not enough|isn't enough|aren't enough|is not enough|are not enough|fails? to|failed to|unable to)\\b.{0,45}\\b(?:cool\\w*|curb\\w*|lower\\w*|reduc\\w*|ease|tame|bring down)\\b.{0,25}\\binflation\\b",
+        "\\b(?:raising|increas\\w*|add\\w*|mount\\w*|hikes?|higher rates?)\\b"
+      ],
+      "exclude": [
+        "\\?"
+      ]
+    },
+    {
+      "name": "tariff_criticism_foreign_government",
+      "direction": "NEUTRALNY",
+      "require": [
+        "\\btariffs?\\b",
+        "\\b(?:unjustified|unjust|unfair|unacceptable|condemns?|condemned|criticiz\\w*|denounces?)\\b"
+      ],
+      "exclude": [
+        "\\b(?:imposes?|imposed|to impose|retaliat\\w*|stocks?|wall street|nasdaq|futures)\\b"
+      ]
+    },
     {
       "name": "strike_deal_failed",
       "direction": "SPADKOWY",

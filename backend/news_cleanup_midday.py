@@ -75,6 +75,18 @@ def matched(t: str):
 
 
 SUMMARIES = {
+ "period_posted_weak": "Słaby wynik rynku lub ważnej spółki w zakończonym okresie jest niekorzystny dla US100.",
+ "period_ended_on_losing_streak": "Seria spadków na rynku akcji jest niekorzystna dla US100.",
+ "events_send_us_equities_lower": "Spadek amerykańskich akcji i indeksów jest niekorzystny dla US100.",
+ "news_jolts_us_markets": "Wiadomość pogorszyła nastroje inwestorów, co jest niekorzystne dla US100.",
+ "megacap_dominance_weakens": "Słabnąca pozycja ważnej spółki technologicznej jest niekorzystna dla US100.",
+ "mixed_crypto_equity_recap": "Różnokierunkowe wyniki różnych rynków są podsumowaniem bez jednoznacznego wpływu na US100.",
+ "period_finish_weak_or_down": "Słabe zakończenie okresu na rynku akcji jest niekorzystne dla US100.",
+ "period_finish_high": "Dobre zakończenie okresu na rynku akcji jest korzystne dla US100.",
+ "market_losing_streak": "Seria spadków na rynku akcji jest niekorzystna dla US100.",
+ "equity_down_from_peak": "Duży spadek akcji ważnej spółki od historycznego maksimum jest niekorzystny dla US100.",
+ "inflation_not_cooling_fed_pressure": "Utrzymująca się inflacja zwiększa presję na Fed, co jest niekorzystne dla US100.",
+ "tariff_criticism_foreign_government": "Komentarz krytykujący cła nie zmienia dotychczasowej polityki celnej i sam nie wskazuje kierunku dla US100.",
  "strike_deal_failed": "Trudności z zawarciem porozumienia zwiększają niepewność i są niekorzystne dla US100.",
  "strike_deal_positive": "Porozumienie między państwami może poprawić nastroje dla US100.",
  "oil_annual_recap": "Podsumowanie wcześniejszej zmiany cen ropy nie wskazuje obecnego kierunku US100.",
@@ -96,7 +108,7 @@ SUMMARIES = {
  "commodity_tariff_local_gains": "Nowe cła na surowce są niekorzystne dla US100, nawet jeśli rosną ceny surowca lub niektórych spółek.",
 }
 
-STABLE = {"strike_deal_failed", "strike_deal_positive", "oil_annual_recap", "oil_futures_rise_us100", "oil_futures_fall_us100", "tariff_limited_or_unclear_scope", "global_or_secondary_equity_decline", "foreign_year_end_recap", "cyber_sector_after_incident", "requested_sanctions_relief", "product_opinion_neutral"}
+STABLE = {"period_posted_weak", "period_ended_on_losing_streak", "events_send_us_equities_lower", "news_jolts_us_markets", "megacap_dominance_weakens", "mixed_crypto_equity_recap", "period_finish_weak_or_down", "period_finish_high", "market_losing_streak", "equity_down_from_peak", "inflation_not_cooling_fed_pressure", "tariff_criticism_foreign_government", "strike_deal_failed", "strike_deal_positive", "oil_annual_recap", "oil_futures_rise_us100", "oil_futures_fall_us100", "tariff_limited_or_unclear_scope", "global_or_secondary_equity_decline", "foreign_year_end_recap", "cyber_sector_after_incident", "requested_sanctions_relief", "product_opinion_neutral"}
 
 
 def apply_direction(n: dict, *, quality: bool = False) -> bool:
@@ -127,7 +139,7 @@ def apply_direction(n: dict, *, quality: bool = False) -> bool:
     n["sentiment_pl"] = LABELS[d]
     summary = str(n.get("summary_pl") or "")
     effects = summary_consistency.assertions(summary)
-    generic = bool(re.match(r"(?:Ogólny opis ruchu rynku|Istotna wiadomość rynkowa|Wiadomość rynkowa|Opis z chwili publikacji)", summary))
+    generic = bool(re.match(r"(?:Ogólny opis ruchu rynku|Istotna wiadomość rynkowa|Wiadomość rynkowa|Opis z chwili publikacji|Informacja makroekonomiczna)", summary))
     consistent = effects == {d}
     if consistent and not summary_consistency.conflict(n):
         return name in STABLE

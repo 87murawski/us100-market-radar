@@ -252,6 +252,112 @@ def correct_chart(u, chart):
     return chart
 
 
+def previous_futures_day(u, d):
+    d -= timedelta(days=1)
+    while d.weekday() >= 5 or d.isoformat() in u.CME_FULL_HOLIDAYS:
+        d -= timedelta(days=1)
+    return d
+
+
+def latest_closed_futures_day(u, now):
+    ny = now.astimezone(u.NEW_YORK)
+    d = ny.date()
+    if ny.hour < 17:
+        d -= timedelta(days=1)
+    while d.weekday() >= 5 or d.isoformat() in u.CME_FULL_HOLIDAYS:
+        d -= timedelta(days=1)
+    return d
+
+
+def closed_futures_day(u, market, now):
+    import futures_fallback
+    last = market.get("last_trade_time")
+    if not isinstance(last, datetime) and positive(market.get("last_trade_ts")):
+        last = datetime.fromtimestamp(float(market["last_trade_ts"]), timezone.utc)
+    if isinstance(last, datetime):
+        session = futures_fallback.futures_session_date(last)
+        while session.weekday() >= 5 or session.isoformat() in u.CME_FULL_HOLIDAYS:
+            session -= timedelta(days=1)
+    else:
+        session = latest_closed_futures_day(u, now)
+    return previous_futures_day(u, session)
+
+
+def cnbc_quote_references(u):
+    """Daily references from CNBC's dated quote; its monthly futures chart is often empty."""
+    k = ("cnbc_quote_references", "NQ=F")
+    if k in STATE["cache"]:
+        return STATE["cache"][k]
+    result = {}
+    try:
+        url = ("https://quote.cnbc.com/quote-html-webservice/restQuote/symbolType/symbol?symbols="
+               + urllib.parse.quote(CNBC["NQ=F"], safe="")
+               + "&requestMethod=itv&noform=1&partnerId=2&fund=1&exthrs=1&output=json")
+        quotes = _get(u, url)["FormattedQuoteResult"]["FormattedQuote"]
+        if isinstance(quotes, dict):
+            quotes = [quotes]
+        for q in quotes:
+            if q.get("symbol") != CNBC["NQ=F"]:
+                continue
+            t = str(q.get("last_time") or "")
+            if len(t) == 10:
+                session = date.fromisoformat(t)
+                if session.weekday() == 6:
+                    session += timedelta(days=1)
+            else:
+                dt = datetime.fromisoformat(t.replace("Z", "+00:00"))
+                if dt.tzinfo is None:
+                    dt = dt.replace(tzinfo=u.NEW_YORK)
+                import futures_fallback
+                session = futures_fallback.futures_session_date(dt)
+            now = clock(u)
+            if session > now.astimezone(u.NEW_YORK).date() + timedelta(days=1):
+                continue
+            prev = positive(q.get("previous_day_closing"))
+            if prev:
+                result[previous_futures_day(u, session).isoformat()] = {
+                    "value": prev, "session": session.isoformat()}
+            settled = positive(q.get("settlePrice"))
+            sd = str(q.get("settleDate") or "")[:10]
+            if settled and sd:
+                try:
+                    settled_day = date.fromisoformat(sd)
+                    if now >= datetime(settled_day.year, settled_day.month, settled_day.day, 17, tzinfo=u.NEW_YORK):
+                        result.setdefault(settled_day.isoformat(), {"value": settled, "session": sd})
+                except ValueError:
+                    pass
+            hi, lo = positive(q.get("high")), positive(q.get("low"))
+            if hi and lo and hi >= lo:
+                STATE["cache"][("cnbc_quote_range", session.isoformat())] = {"high": hi, "low": lo}
+    except Exception as e:
+        u.log("CNBC NQ=F: brak notowania do kontroli zamknięcia:", str(e)[:180])
+    STATE["cache"][k] = result
+    return result
+
+
+def closed_futures_reference(u, d):
+    ref = resolve(u, "NQ=F", d)
+    quote = cnbc_quote_references(u).get(d.isoformat())
+    cv = quote["value"] if quote else None
+    if not cv:
+        return dict(ref) if ref else None
+    if not ref:
+        return {"value": cv, "sources": ["CNBC notowanie"], "cnbc": cv,
+                "symbol": "NQ=F", "date": d.isoformat()}
+    out = dict(ref)
+    out["sources"] = list(ref.get("sources") or [])
+    if "CNBC notowanie" not in out["sources"]:
+        out["sources"].append("CNBC notowanie")
+    out["cnbc"] = cv
+    y = source(u, YAHOO, "NQ=F")["bars"].get(d.isoformat()) or {}
+    if positive(y.get("close")):
+        out["yahoo"] = positive(y["close"])
+    if not close_enough(ref["value"], cv, "NQ=F"):
+        out["disagreement"] = True
+        out["independent_mismatch"] = True
+    return out
+
+
 def futures_value(u, now=None):
     ref = current(u, "NQ=F", now)
     return ref["value"] if ref else None
@@ -281,19 +387,56 @@ def correct_futures_market(u, market):
 
 def _closing_bar(u, bars, d):
     end = close_time(u, d)
-    best = None
+    clean = []
     for ts, c in bars:
         c = positive(c)
-        if not c:
-            continue
-        dt = datetime.fromtimestamp(float(ts), timezone.utc).astimezone(u.NEW_YORK)
+        if c:
+            clean.append((float(ts), c))
+    clean.sort()
+    best = None
+    # Estimate bar length near the close. A candle's close is the price at its END.
+    near = [t for t, _ in clean if abs(t - end.timestamp()) <= 3600]
+    diffs = sorted(b - a for a, b in zip(near, near[1:]) if b > a)
+    interval = diffs[len(diffs) // 2] if diffs else None
+    if interval not in (60, 120, 300, 900, 1800, 3600):
+        interval = None
+    for ts, c in clean:
+        dt = datetime.fromtimestamp(ts, timezone.utc).astimezone(u.NEW_YORK)
         if dt.date() != d:
             continue
-        # Same window as the existing futures reference: last bar around the cash close.
         if end - timedelta(minutes=20) <= dt <= end + timedelta(minutes=5):
-            if best is None or ts > best[0]:
-                best = (ts, c)
+            if interval:
+                # Do not use a candle that starts entirely after the cash close.
+                distance = abs((ts + interval) - end.timestamp())
+                if ts > end.timestamp():
+                    continue
+                rank = (distance, -ts)
+            else:
+                rank = (1 if ts > end.timestamp() else 0, -ts)
+            if best is None or rank < best[0]:
+                best = (rank, c)
     return best[1] if best else None
+
+
+def cnbc_precise_futures(u, d):
+    """One-minute candle ending at the cash close, when CNBC still retains that session."""
+    k = ("cnbc_intraday_1m", "NQ=F")
+    if k not in STATE["cache"]:
+        bars = []
+        try:
+            import futures_fallback
+            bars = [(b["t"], b["c"]) for b in futures_fallback.cnbc_bars(u, "1D", clock(u))]
+        except Exception as e:
+            u.log("CNBC NQ=F: brak świec 1m na zamknięciu sesji:", str(e)[:160])
+        STATE["cache"][k] = bars
+    end = close_time(u, d).timestamp()
+    for ts, c in STATE["cache"][k]:
+        if end - 120 <= ts <= end - 60 and ts <= clock(u).timestamp():
+            if ts == end - 60:
+                return positive(c)
+    values = [positive(c) for ts, c in STATE["cache"][k]
+              if end - 120 <= ts < end and ts <= clock(u).timestamp()]
+    return values[-1] if values else None
 
 
 def cnbc_futures_intraday(u):
@@ -323,8 +466,11 @@ def nq_cash(u, m15, now):
                     bars.append((dt.timestamp(), row["Close"]))
     except Exception as e:
         u.log("NQ=F: błąd świec zamknięcia:", str(e)[:160])
-    value = _closing_bar(u, bars, d)
-    origin = "świece NQ=F"
+    value = cnbc_precise_futures(u, d)
+    origin = "CNBC 1m"
+    if not value:
+        value = _closing_bar(u, bars, d)
+        origin = "świece NQ=F"
     if not value:
         value = _closing_bar(u, [(t, c) for t, c in cnbc_futures_intraday(u) if t <= now.timestamp()], d)
         origin = "CNBC 5D"
@@ -385,14 +531,19 @@ def validate(u, market, trend=None, now=None, *, stale_time=None):
     elif symbol == "NQ=F" and label == u.NQ_SESSION_CHANGE_REF:
         d = latest_completed_cash_day(u, now)
         entry = {"symbol": "NQ=F", "date": d.isoformat(), "published": reference, "kind": "zamknięcie sesji USA"}
-        cnbc = _closing_bar(u, cnbc_futures_intraday(u), d)
+        cnbc = cnbc_precise_futures(u, d)
+        cnbc_source = "CNBC 1m"
+        if not cnbc:
+            cnbc = _closing_bar(u, cnbc_futures_intraday(u), d)
+            cnbc_source = "CNBC 5D"
         sources = []
         ok = bool(reference)
         if cnbc:
-            sources = ["CNBC 5D"]
-            # Intraday sampling differs slightly between providers around 16:00 ET.
-            ok = ok and abs(reference / cnbc - 1.0) <= 0.0025
+            sources = [cnbc_source]
+            # Compare the same closing minute; allow only small differences between feeds.
+            ok = ok and close_enough(reference, cnbc, "NQ=F")
             entry["cnbc"] = cnbc
+            entry["difference"] = round(reference - cnbc, 4) if reference else None
         else:
             for p in ("CNBC 1d", YAHOO):
                 daily = source(u, p, "NQ=F")["bars"].get(d.isoformat()) or {}
@@ -423,7 +574,34 @@ def validate(u, market, trend=None, now=None, *, stale_time=None):
         if not ok:
             problems.append(f"NQ=F: niepotwierdzona cena na zamknięciu sesji USA z {d.isoformat()}")
         else:
-            main_ref = {"symbol": "NQ=F cash", "date": d.isoformat(), "value": reference, "sources": sources}
+            main_ref = {"symbol": "NQ=F cash", "date": d.isoformat(),
+                        "value": cnbc if cnbc else reference, "sources": sources}
+    elif symbol == "NQ=F" and market.get("closed_session_change"):
+        sd = date.fromisoformat(market["closed_session_change"])
+        d = previous_futures_day(u, sd)
+        ref = closed_futures_reference(u, d)
+        entry = {"symbol": "NQ=F", "date": d.isoformat(), "published": reference,
+                 "kind": "rozliczenie przed zakończoną sesją CME", "session": sd.isoformat()}
+        if not ref:
+            ok = False
+            problems.append(f"NQ=F: brak potwierdzonego zamknięcia z {d.isoformat()}")
+        else:
+            ok = close_enough(reference, ref["value"], "NQ=F") and not ref.get("independent_mismatch")
+            recorded = basis.get("reference_date")
+            if recorded and recorded != d.isoformat():
+                ok = False
+            entry.update(expected=round(ref["value"], 4), sources=ref["sources"])
+            for source_name in ("yahoo", "cnbc"):
+                if source_name in ref:
+                    entry[source_name] = ref[source_name]
+            if not ok:
+                problems.append(f"NQ=F: niezgodny punkt odniesienia zakończonej sesji {sd.isoformat()} "
+                                f"(publikacja {reference}, rozliczenie {d.isoformat()}: {ref['value']:.2f}"
+                                + (f", CNBC {ref['cnbc']:.2f}" if ref.get("cnbc") else "") + ")")
+        entry["ok"] = bool(ok)
+        checks.append(entry)
+        if ok:
+            main_ref = ref
     elif symbol == "NQ=F":
         main_ref = compare("NQ=F", expected_day(u, "NQ=F", now), reference)
     else:
@@ -493,6 +671,16 @@ def validate(u, market, trend=None, now=None, *, stale_time=None):
                     refs[k] = v
             except (KeyError, TypeError, ValueError):
                 pass
+
+    # Replace cash-close values retained by the older, less precise check.
+    latest = latest_completed_cash_day(u, now)
+    cash_key = key("NQ=F cash", latest)
+    cash_saved = refs.get(cash_key)
+    if isinstance(cash_saved, dict) and cash_saved.get("sources") != ["CNBC 1m"]:
+        precise = cnbc_precise_futures(u, latest)
+        if precise:
+            refs[cash_key] = {"symbol": "NQ=F cash", "date": latest.isoformat(),
+                              "value": precise, "sources": ["CNBC 1m"]}
 
     report = {
         "status": "error" if problems else "ok",

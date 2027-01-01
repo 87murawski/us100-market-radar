@@ -17,6 +17,21 @@ class Version118NewsTest {
 
     private fun radar(updated: Instant = now, suppressed: List<String> = emptyList()): RadarData {
         val root = JSONObject(FIXTURE)
+        // Zachowaj pierwotny wiek wiadomości z migawki, niezależnie od daty uruchomienia testu.
+        val originalUpdate = java.time.OffsetDateTime.parse(root.getString("updated_at")).toInstant()
+        val news = root.optJSONArray("news")
+        if (news != null) {
+            for (i in 0 until news.length()) {
+                val item = news.getJSONObject(i)
+                for (key in listOf("published_at", "pierwsza_publikacja")) {
+                    val value = item.optString(key, "")
+                    if (value.isNotBlank()) {
+                        val t = java.time.OffsetDateTime.parse(value).toInstant()
+                        item.put(key, now.minus(java.time.Duration.between(t, originalUpdate)).toString())
+                    }
+                }
+            }
+        }
         root.put("updated_at", updated.toString())
         root.put("suppressed_phone_news", org.json.JSONArray(suppressed))
         return RadarData.parse(root.toString())

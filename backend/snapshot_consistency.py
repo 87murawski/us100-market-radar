@@ -28,7 +28,7 @@ def canonical_quote(m: dict, f: dict, u) -> str:
     src = str(f["price_source"])
     name = src.split(" (")[0]
     change = float(m.get("change_pct") or 0.0)
-    day = pl_pct(change) + (" wg QQQ" if m.get("change_from") == "QQQ" else " dziś")
+    day = pl_pct(change) + ac.change_suffix(m)
     out = name + ": " + pl_number(float(m["price"]), 1) + " (" + day + ")"
     if " (" in src:
         out += ", " + src.split(" (", 1)[1].rstrip(")")
@@ -108,9 +108,9 @@ def check(radar: dict, u=None) -> list[str]:
         body = ac.strip_time_prefix(text)
         if change is not None:
             expected = symbol + ": " + displayed + " (" + u.pl_pct(change) + (
-                " wg QQQ)" if m.get("change_from") == "QQQ" else " dziś)")
+                ac.change_suffix(m) + ")")
             expected_alt = (symbol + " na żywo: " + displayed + " (" + u.pl_pct(change) + (
-                " wg QQQ)" if m.get("change_from") == "QQQ" else " dziś)"))
+                ac.change_suffix(m) + ")"))
             start = expected_alt if body.startswith(symbol + " na żywo:") else expected
             if not body.startswith(start):
                 problems.append("cena lub zmiana w analizie różni się od wyświetlanej")
@@ -263,6 +263,11 @@ def finalize(u, radar: dict, now: datetime, *, facts=None, inputs=None, calendar
         n["sentiment_pl"] = SENTIMENT[d]
         import summary_consistency
         summary_consistency.normalize(n)
+        import news_group_periods
+        if not news_events.special(n):
+            news_group_periods.restore_details(n)
+            if isinstance(n.get("title_pl"), str):
+                n["title_pl"] = news_group_periods.polish(news_events.title(n), n["title_pl"], headline=True)
         nid = n.get("id")
         title = hc.normalize_key(n.get("title_pl"))
         if (nid and nid in ids) or (title and title in titles):
@@ -409,7 +414,7 @@ def finalize(u, radar: dict, now: datetime, *, facts=None, inputs=None, calendar
         def deterministic():
             body = hc.normalize_text(ac.strip_arrow_mentions(ac.fallback_concrete(f)))
             # Replace the price part with the exact published strings, avoiding double rounding.
-            old_day = u.pl_pct(f["change_pct"]) + (" wg QQQ" if f.get("change_from") == "QQQ" else " dziś")
+            old_day = u.pl_pct(f["change_pct"]) + ac.change_suffix(f)
             src = str(f["price_source"])
             original = src.split(" (")[0] + ": " + u.pl_number(f["price"], 1) + " (" + old_day + ")"
             if " (" in src:

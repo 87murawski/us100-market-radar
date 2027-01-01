@@ -270,6 +270,15 @@ def noise_reason(title):
         r"^(?:(?:us|u\.s\.|world|global)\s+)?(?:wall street|wall st\.?|nasdaq|s&p|dow|stocks|stock futures|futures|markets)\b", t, re.I))
     broad_move = market_move(t) in (UP, DOWN)
 
+    # Lista akcji polecanych inwestorom, bez nowej wiadomości o spółce.
+    if re.search(
+        r"\b(?:stocks?|shares)\s+(?:and|&)\s+(?:\d+\s+)?(?:other|more)\s+"
+        r"(?:[\w-]+\s+){0,4}(?:stocks?|shares|names|companies|picks)\b|"
+        r"\b(?:top|best)\s+(?:\d+\s+)?(?:[\w-]+\s+){0,2}(?:stock picks|stocks for)\b|"
+        r"\b(?:stocks?|tech names)\s+to\s+(?:own|hold|watch|consider)\b", t, re.I):
+        if not re.search(r"\b(?:earnings|reports?|reported|acquires?|acquisition|plunges?|surges?)\b", t, re.I):
+            return "porada inwestycyjna, reklama lub komentarz techniczny"
+
     if ADVICE.search(t):
         # Rzeczywisty duży ruch indeksu pozostaje ważny, nawet gdy zawiera dopisek.
         if not (starts_market and broad_move and re.search(r"\b[1-9](?:\.\d+)?\s*%", t)
@@ -689,7 +698,7 @@ def direction_info(title):
  specific=nc.matched(str(title or ""))
  if specific and specific.get("name") in {
   "strike_deal_failed","strike_deal_positive","oil_annual_recap",
-  "oil_futures_rise_us100","oil_futures_fall_us100","tariff_limited_or_unclear_scope"}:
+  "period_posted_weak", "period_ended_on_losing_streak", "events_send_us_equities_lower", "news_jolts_us_markets", "megacap_dominance_weakens", "mixed_crypto_equity_recap", "period_finish_weak_or_down","period_finish_high","market_losing_streak","equity_down_from_peak","inflation_not_cooling_fed_pressure","tariff_criticism_foreign_government","oil_futures_rise_us100","oil_futures_fall_us100","tariff_limited_or_unclear_scope"}:
   return specific["direction"],nc.SUMMARIES[specific["name"]]
  if re.search(
    r"\b(?:fed|federal reserve|fomc)\b.{0,100}\b(?:as a risk|as risks|as a threat|as threats)\b|"
@@ -751,7 +760,7 @@ def correct(n):
    r"(?:Istotna wiadomość rynkowa|Wiadomość rynkowa|Informacja makroekonomiczna|Ogólny opis ruchu rynku)",s))
  if existing and existing.get("name") in {
    "strike_deal_failed","strike_deal_positive","oil_annual_recap",
-   "oil_futures_rise_us100","oil_futures_fall_us100","tariff_limited_or_unclear_scope"}:
+   "period_posted_weak", "period_ended_on_losing_streak", "events_send_us_equities_lower", "news_jolts_us_markets", "megacap_dominance_weakens", "mixed_crypto_equity_recap", "period_finish_weak_or_down","period_finish_high","market_losing_streak","equity_down_from_peak","inflation_not_cooling_fed_pressure","tariff_criticism_foreign_government","oil_futures_rise_us100","oil_futures_fall_us100","tariff_limited_or_unclear_scope"}:
   if s in ("Wiadomość jest korzystna dla US100.","Wiadomość jest niekorzystna dla US100."):
    generic=True
  if old != d or not s or generic or summary_consistency.conflict(n):
@@ -799,8 +808,9 @@ def phone_suppressions(candidates, current, now):
    continue
   hide=bool(noise_reason(t)) or ne.is_noise(c)
   if not hide:
+   import news_group_periods
    for shown in current or []:
-    if isinstance(shown,dict) and same_reaction(c,shown):
+    if isinstance(shown,dict) and (same_reaction(c,shown) or news_group_periods.same(c,shown)):
      hide=True
      break
 

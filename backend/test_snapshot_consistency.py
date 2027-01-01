@@ -40,9 +40,13 @@ class SnapshotConsistencyTest(unittest.TestCase):
     def test_0746_stale_fallback_is_blocked_and_rebuilt(self):
         with self.assertRaises(sc.InconsistentSnapshot):
             sc.require(self.radar, u)
-        self.assertFalse(ac.material_change(self.radar["analysis"], self.facts, self.now)[0])
+        # Before the US cash open, important news after the previous close remains relevant.
+        self.assertEqual(ac.material_change(self.radar["analysis"], self.facts, self.now),
+                         (True, "zmiana wybranej wiadomości"))
+        self.assertFalse(ac.material_change(dict(self.radar["analysis"], facts_sig=ac.facts_sig(self.facts)),
+                                           self.facts, self.now)[0])
         out = self.finish()
-        self.assertTrue(out["analysis"]["text_pl"].startswith("(07:46) NQ=F: 27 751,0 (-0,16% dziś)"))
+        self.assertTrue(out["analysis"]["text_pl"].startswith("(07:46) NQ=F: 27 751,0 (-0,16% od zamknięcia sesji USA)"))
         self.assertNotIn("27 733,2 (-0,22%", out["analysis"]["text_pl"])
         self.assertIn("nie XTB", out["analysis"]["text_pl"])
         self.assertEqual(sc.check(out, u), [])
@@ -51,7 +55,7 @@ class SnapshotConsistencyTest(unittest.TestCase):
         self.radar["analysis"]["source"] = "gemini"
         out = self.finish()
         self.assertEqual(out["analysis"]["source"], "fallback")
-        self.assertIn("NQ=F: 27 751,0 (-0,16% dziś)", out["analysis"]["text_pl"])
+        self.assertIn("NQ=F: 27 751,0 (-0,16% od zamknięcia sesji USA)", out["analysis"]["text_pl"])
 
     def test_current_gemini_is_retained_with_current_quote(self):
         a = self.radar["analysis"]
@@ -67,7 +71,7 @@ class SnapshotConsistencyTest(unittest.TestCase):
         expected = text.replace(" (NQ=F (CNBC, notowanie z 07:45), nie XTB)", "")
         self.assertIn(expected, out["analysis"]["text_pl"])
         self.assertEqual(out["analysis"]["text_pl"].count("nie XTB"), 1)
-        self.assertTrue(out["analysis"]["text_pl"].startswith("(07:46) NQ=F: 27 751,0 (-0,16% dziś)"))
+        self.assertTrue(out["analysis"]["text_pl"].startswith("(07:46) NQ=F: 27 751,0 (-0,16% od zamknięcia sesji USA)"))
         self.assertEqual(self.finish(out), out)
 
     def test_percentage_change_and_qqq_reference(self):
@@ -103,7 +107,7 @@ class SnapshotConsistencyTest(unittest.TestCase):
         ]}
         out = sc.finalize(u, self.radar, self.now, facts=self.facts, calendar=self.calendar)
         text = out["analysis"]["text_pl"]
-        self.assertIn("^NDX: 27 751,0 (-0,16% dziś)", text)
+        self.assertIn("^NDX: 27 751,0 (-0,16% w ostatniej sesji)", text)
         self.assertIn("w ciągu 60 min makro: Inflacja CPI o 08:06", text)
         self.assertNotIn("Inflacja PPI", text)
         self.assertNotIn("przewagę mają", text)
@@ -129,7 +133,7 @@ class SnapshotConsistencyTest(unittest.TestCase):
         good = self.finish()
         bad_price = copy.deepcopy(good)
         bad_price["analysis"]["text_pl"] = bad_price["analysis"]["text_pl"].replace(
-            "NQ=F: 27 751,0 (-0,16% dziś)", "NQ=F: 27 733,2 (-0,22% dziś)")
+            "NQ=F: 27 751,0 (-0,16% od zamknięcia sesji USA)", "NQ=F: 27 733,2 (-0,22% od zamknięcia sesji USA)")
         bad_order = copy.deepcopy(good)
         bad_order["news"].reverse()
         bad_label = copy.deepcopy(good)

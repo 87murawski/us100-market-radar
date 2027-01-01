@@ -1159,14 +1159,81 @@ def relevance(it: dict) -> int:
     return score
 
 
+# Wszystkie warianty nagłówków, także usunięte przy łączeniu kanałów.
+# Telefon dopasowuje blokady do dokładnego tekstu, dlatego trzeba znać jego wersję.
+PHONE_FEED_VARIANTS = []
+PHONE_UA = ("Mozilla/5.0 (Linux; Android 14; Mobile) AppleWebKit/537.36 "
+            "(KHTML, like Gecko) Chrome/131.0 Mobile Safari/537.36")
+
+
+def phone_feed_variants(source, data, items):
+    out = [dict(it) for it in items]
+    if not source.startswith("Google News"):
+        return out
+    try:
+        root = ET.fromstring(data)
+    except (ET.ParseError, TypeError, ValueError):
+        try:
+            txt = data.decode("utf-8", errors="ignore")
+            root = ET.fromstring(txt[txt.find("<"):])
+        except Exception:
+            return out
+    for el in root.iter():
+        if el.tag.split("}")[-1] not in ("item", "entry"):
+            continue
+        fields = {}
+        for ch in el:
+            name = ch.tag.split("}")[-1]
+            if name not in fields and ch.text:
+                fields[name] = ch.text
+        original = strip_html(fields.get("title") or "")
+        stamp = parse_date(fields.get("pubDate") or fields.get("published") or fields.get("date"))
+        if not original or stamp is None:
+            continue
+        titles = {original}
+        idx = original.rfind(" - ")
+        if idx > 10 and len(original) - idx < 45:
+            titles.add(original[:idx].strip())
+        for t in titles:
+            out.append({"source": source, "title": t, "url": fields.get("link") or "",
+                        "published": stamp})
+    unique = {}
+    for it in out:
+        unique.setdefault(it.get("title"), it)
+    return list(unique.values())
+
+
+def refresh_phone_feed_variants():
+    """Google News zwraca zmienne zestawy nagłówków; pobierz końcowy zestaw dla telefonu."""
+    feeds = [(source, url) for source, url in RSS_FEEDS if source.startswith("Google News")]
+
+    def one(pair):
+        source, url = pair
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": PHONE_UA, "Accept": "*/*"})
+            with urllib.request.urlopen(req, timeout=8) as resp:
+                data = resp.read()
+            return phone_feed_variants(source, data, parse_feed(source, data))
+        except Exception as e:
+            log("Kanał telefonu: końcowe pobranie nieudane:", source, type(e).__name__)
+            return []
+
+    from concurrent.futures import ThreadPoolExecutor
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        return [it for batch in pool.map(one, feeds) for it in batch]
+
+
 def fetch_news():
     all_items = []
     status = []
+    PHONE_FEED_VARIANTS.clear()
+    variants = []
     def _one(pair):
         source, url = pair
         try:
             data = http_get(url, timeout=12)
             items = parse_feed(source, data)
+            variants.extend(phone_feed_variants(source, data, items))
             return source, items, f"{source}: {len(items)}"
         except Exception as e:  # noqa
             return source, [], f"{source}: BLAD {type(e).__name__}"
@@ -1207,6 +1274,10 @@ def fetch_news():
         it["relevance"] = relevance(it)
         it["age_h"] = age_h
         uniq.append(it)
+    PHONE_FEED_VARIANTS.extend(
+        it for it in variants
+        if it.get("published") is not None
+        and -2 <= (now - it["published"]).total_seconds() / 3600 <= 36)
     return uniq, status
 
 
@@ -2825,6 +2896,9 @@ def apply_realtime_sources(market: dict, now: datetime) -> dict:
     """Wersja 1.13: ^NDX w sesji USA; poza nią cena NQ=F, a trend i strzałka z QQQ lub NQ=F."""
     out = {"trend_obj": None, "move_bars": None, "source": "NQ=F"}
     qqq = ndx = None
+    import futures_fallback as _ff_closed
+    if not schedule_open(now):
+        _ff_closed.sanitize_closed_market(sys.modules[__name__], market, now)
     try:
         qqq = fetch_chart("QQQ", "1m", "1d")
     except Exception as e:  # noqa
@@ -2932,6 +3006,10 @@ def apply_realtime_sources(market: dict, now: datetime) -> dict:
         if market.get("index_close_fallback"):
             futures_fallback.finish_index_close(sys.modules[__name__], market, now, out, choice, qqq)
             return out
+        market.pop("closed_session_change", None)
+        if not schedule_open(now):
+            futures_fallback.sanitize_closed_market(sys.modules[__name__], market, now)
+            futures_fallback.fill_futures_range(sys.modules[__name__], market, now)
         age_min = max(0.0, (now - market["last_trade_time"]).total_seconds() / 60.0)
         market["symbol"] = "NQ=F"
         market.pop("session_closed", None)
@@ -2940,7 +3018,28 @@ def apply_realtime_sources(market: dict, now: datetime) -> dict:
         market.pop("change_from", None)
         market.pop("change_basis", None)
         qqq_live = qqq_live_change(qqq, now)
-        if qqq_live is not None and qqq_live.get("change_pct") is not None:
+        closed_ref = None
+        if not market["market_open"] and reference_close.enabled() and market.get("price"):
+            _u = sys.modules[__name__]
+            _rd = reference_close.closed_futures_day(_u, market, now)
+            closed_ref = reference_close.closed_futures_reference(_u, _rd)
+        if closed_ref:
+            import futures_fallback as _ff
+            market["prev_close"] = float(closed_ref["value"])
+            market["change_pct"] = (float(market["price"]) / float(closed_ref["value"]) - 1.0) * 100.0
+            market["change_reference"] = NQ_CHANGE_REF
+            _last = market.get("last_trade_time")
+            _session = (_ff.futures_session_date(_last) if isinstance(_last, datetime)
+                        else reference_close.latest_closed_futures_day(sys.modules[__name__], now))
+            while _session.weekday() >= 5 or _session.isoformat() in CME_FULL_HOLIDAYS:
+                _session -= timedelta(days=1)
+            market["closed_session_change"] = _session.isoformat()
+            market["change_basis"] = {"symbol": "NQ=F", "price": round(float(market["price"]), 4),
+                                      "reference": round(float(closed_ref["value"]), 4)}
+            _range = reference_close.STATE["cache"].get(("cnbc_quote_range", _session.isoformat()))
+            if _range:
+                futures_fallback.apply_closed_quote_range(sys.modules[__name__], market, now, _range)
+        elif qqq_live is not None and qqq_live.get("change_pct") is not None:
             market["change_pct"] = float(qqq_live["change_pct"])
             market["change_reference"] = QQQ_CHANGE_REF
             # Zmiana pochodzi z QQQ: równoważny poziom odniesienia w skali NQ=F.
@@ -3474,7 +3573,7 @@ def _main() -> int:
         }
         if pm.get("change_reference"):
             market["change_reference"] = pm["change_reference"]
-        for key in ("change_from", "change_basis"):
+        for key in ("change_from", "change_basis", "closed_session_change", "day_range_session"):
             if pm.get(key):
                 market[key] = pm[key]
         old_symbol = pm.get("symbol") or "NQ=F"
@@ -4296,6 +4395,9 @@ def _main() -> int:
     radar["news"] = [{k: v for k, v in n.items() if not k.startswith("_")} for n in news_out]
     if market.get("change_from"):
         radar["market"]["change_from"] = market["change_from"]
+    for _k in ("closed_session_change", "day_range_session"):
+        if market.get(_k):
+            radar["market"][_k] = market[_k]
     if market.get("change_basis"):
         radar["market"]["change_basis"] = dict(market["change_basis"])
         if _ref_report.get("date"):
@@ -4371,8 +4473,15 @@ def _main() -> int:
     )
     _suppressed.update(_nc_stored.stored_phone_suppressions(_stored_items, radar["news"], _final_now))
     import news_quality_evening as _nc_evening
+    _phone_variants = list(PHONE_FEED_VARIANTS)
+    if _phone_variants:
+        _phone_variants.extend(refresh_phone_feed_variants())
+        _known_phone = {}
+        for _v in _phone_variants:
+            _known_phone.setdefault(_v.get("title"), _v)
+        _phone_variants = list(_known_phone.values())
     _ev_hidden = _nc_evening.phone_suppressions(
-        list(_stored_items) + list(raw_news), radar["news"], _final_now)
+        list(_stored_items) + list(raw_news) + _phone_variants, radar["news"], _final_now)
     for _t, _stamp in _ev_hidden.items():
         _suppressed.pop(_t, None)
         _suppressed[_t] = _stamp
