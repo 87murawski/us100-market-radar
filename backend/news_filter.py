@@ -1355,3 +1355,18 @@ def classify(title: str, desc: str = "") -> dict:
         return {"keep": False, "impact": 1, "direction": "NEUTRALNY", "topic": "",
                 "reason": reason}
     return _classify_before_evening(title, desc)
+
+
+# Ogólny wybór niezależny od dostępności Gemini.
+_classify_before_durable = classify
+
+def classify(title: str, desc: str = "") -> dict:
+    import news_durable
+    why = news_durable.reason(title or "")
+    res = _classify_before_durable(title, desc)
+    if why:
+        res = dict(res)
+        res["keep"] = False
+        res["impact"] = 1
+        res["reason"] = why
+    return res

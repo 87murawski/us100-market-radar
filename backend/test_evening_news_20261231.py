@@ -176,7 +176,8 @@ class EveningNewsTest(unittest.TestCase):
                 cleaned = news_events.cleanup([self.item(t)])
                 if not cleaned:
                     # Podsumowania zakończonego okresu są ukrywane, ale ich ocena pozostaje poprawna.
-                    self.assertEqual("podsumowanie wcześniejszych danych gospodarczych", q.noise_reason(t))
+                    import news_durable
+                    self.assertTrue(q.noise_reason(t) or news_durable.reason(t))
                     out = q.correct(self.item(t))
                 else:
                     out = cleaned[0]

@@ -204,8 +204,45 @@
       "PMI USA"
     ]
   ],
-  "rules_version": 13,
+  "rules_version": 14,
   "direction_overrides": [
+    {
+      "name": "equity_continues_losing_streak",
+      "direction": "SPADKOWY",
+      "require": [
+        "^(?:(?:snapshot|stock market today)\\s*[:,]?\\s*)?(?:(?:us|u\\.s\\.|american|stock|tech)\\s+)?(?:wall street|nasdaq(?:[- ]100)?|s&p(?: 500)?|dow(?: jones)?|stocks|stock futures|equities|markets)(?:\\s*,\\s*(?:the )?(?:wall street|nasdaq|s&p(?: 500)?|dow|stocks))*\\s+(?:runs?|ran|extends?|extended|continues?|continued|stretches|stretched|prolongs?|prolonged|remains? on|stays? on)\\s+(?:(?:its|their|the|a)\\s+)?(?:losing|downward|negative)\\s+(?:streak|slide|run)\\b"
+      ]
+    },
+    {
+      "name": "sanctions_actually_eased",
+      "direction": "WZROSTOWY",
+      "require": [
+        "\\b(?:us|u\\.s\\.|united states|washington|trump|treasury|white house|eu|european union)\\s+(?:(?:has|have|had|temporarily|officially|agrees? to|agreed to|will)\\s+)*(?:eases?|eased|lifts?|lifted|loosens?|loosened|relaxes?|relaxed|suspends?|suspended|removes?|removed|waives?|waived)\\b.{0,65}\\bsanctions\\b"
+      ],
+      "exclude": [
+        "\\b(?:not|never|no longer|refuses?|refused|denies|denied|could|may|might|should|urges?|asks?|consider(?:s|ing)?|weighs?|if|whether|proposals?|proposes?)\\b",
+        "\\?",
+        "\\b(?:but|while|however)\\b.{0,50}\\b(?:imposes?|imposed|attacks?|falls?|drops?|tumbles?)\\b",
+        "^(?:(?:snapshot|stock market today)\\s*[:,]?\\s*)?(?:wall street|nasdaq|s&p(?: 500)?|dow|stocks|equities|markets)\\b.{0,30}\\b(?:fall\\w*|fell|drop\\w*|slid\\w*|tumbl\\w*|lower|declin\\w*)"
+      ]
+    },
+    {
+      "name": "investment_list_without_event",
+      "direction": "NEUTRALNY",
+      "require": [
+        "\\b(?:stocks?|shares|names)\\b.{0,30}\\b(?:for|to hold during|to buy for)\\s+(?:higher|lower|rising|falling)\\s+(?:interest\\s+)?rates\\b"
+      ],
+      "exclude": [
+        "\\d+\\s*%"
+      ]
+    },
+    {
+      "name": "relief_not_enough_to_cool_inflation",
+      "direction": "SPADKOWY",
+      "require": [
+        "\\b(?:not|isn't|isn't|is not|aren't|are not|wasn't|weren't)\\b.{0,20}\\benough\\b.{0,35}\\b(?:cool|curb|reduce|lower|slow|tame)\\w*\\s+inflation\\b"
+      ]
+    },
     {
       "name": "ceasefire_broken",
       "direction": "SPADKOWY",
@@ -707,6 +744,19 @@
         "\\b(?:spad\\w*|zawieszeni\\w* broni|deeskalac\\w*|odwoła\\w*|zaprzecz\\w*)\\b",
         "\\b(?:nasdaq|s&p\\s*500|wall street|stocks|equities|akcje|giełd\\w*)\\b.*\\b(?:ris\\w*|rose|rally|rallies|gain\\w*|surg\\w*|jump\\w*|rosn\\w*|wzros\\w*)\\b",
         "\\?"
+      ]
+    },
+    {
+      "name": "energy_shipping_incident_without_full_location",
+      "direction": "SPADKOWY",
+      "require": [
+        "\\b(?:ukmto|uk maritime trade operations|hormuz|ormuz\\w*|sohar|khasab|gulf of oman|persian gulf|fujairah|kharg|red sea|gulf of aden|bab[ -]el[ -]mandeb)\\b|\\b(?:iran\\w*|tehran|irgc)\\b.*\\b(?:naval|sea)\\s+mines?\\b",
+        "\\b(?:(?:super)?tankers?|ships?|vessels?|carriers?|vlccs?)\\b.{0,100}\\b(?:collid\\w*\\s+with|hit\\w*|struck|strik\\w*|attack\\w*|seiz\\w*|hijack\\w*|sank|sunk|caught fire|catch(?:es)? fire|on fire|ablaze|burn\\w*|explod\\w*|explosion\\w*|blast|damaged|projectile)\\b|\\b(?:projectile|missile|drone|explosion|blast)\\b.{0,80}\\b(?:(?:super)?tankers?|ships?|vessels?)\\b|\\bukmto\\b.{0,45}\\b(?:report(?:s|ed)?|advisory|warning)\\b.{0,45}\\bincident\\b"
+      ],
+      "exclude": [
+        "\\b(?:denies|denied|deny|refutes?|false|no (?:ships?|tankers?|vessels?|attack)|not (?:hit|attacked|closed)|could|may|might|threat\\w*|plans? to|planning to|prepar\\w*|drills?|exercises?|anniversary|years ago|last year|last week|timeline|explained|explainer|opinion|analysis|insurance premiums?|reopen\\w*|resum\\w*|restor\\w*|extinguish\\w*)\\b",
+        "\\?|how \\d+ outlets|\\brecap\\b|suspected of|planting mines|laying mines|clear(?:s|ed|ing)? .*mines",
+        "^(?:(?:snapshot|breaking|update|live)\\s*[:\\-]?\\s*)?(?:(?:us|u\\.s\\.|american|stock|equity|nasdaq|s&p(?: 500)?|dow)\\s+)?(?:stock futures|futures|nasdaq(?:[- ]100)?|s&p(?: 500)?|dow(?: jones)?|wall street|stocks|equities|markets|tech stocks|semiconductor stocks|chip stocks)\\b.{0,45}\\b(?:fall\\w*|fell|drop\\w*|slid\\w*|slip\\w*|sink\\w*|sank|plung\\w*|tumbl\\w*|declin\\w*|lower|ris\\w*|rose|gain\\w*|jump\\w*|rall\\w*|rebound\\w*|higher|surg\\w*|soar\\w*)"
       ]
     },
     {

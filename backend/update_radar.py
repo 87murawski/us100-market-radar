@@ -83,6 +83,7 @@ RSS_FEEDS = [
     ("Google News Fed", "https://news.google.com/rss/search?q=%22Federal%20Reserve%22%20OR%20inflation%20OR%20%22Wall%20Street%22%20when%3A1d&hl=en-US&gl=US&ceid=US:en"),
     ("Google News Big Tech", "https://news.google.com/rss/search?q=(Nvidia%20OR%20Apple%20OR%20Microsoft)%20(shares%20OR%20stocks%20OR%20chips)%20when%3A1d&hl=en-US&gl=US&ceid=US:en"),
     ("Google News Geopolitics", "https://news.google.com/rss/search?q=(stocks%20OR%20markets%20OR%20futures)%20(tariffs%20OR%20sanctions%20OR%20attack%20OR%20war%20OR%20strike)%20when%3A1d&hl=en-US&gl=US&ceid=US:en"),
+    ("Google News Shipping", "https://news.google.com/rss/search?q=%28Hormuz%20OR%20UKMTO%20OR%20%22Red%20Sea%22%20OR%20tanker%20OR%20tankers%29%20%28attack%20OR%20attacked%20OR%20explosion%20OR%20projectile%20OR%20mines%20OR%20seized%20OR%20closes%29%20when%3A1d&hl=en-US&gl=US&ceid=US:en"),
     ("Federal Reserve", "https://www.federalreserve.gov/feeds/press_all.xml"),
 ]
 
@@ -3202,6 +3203,8 @@ def cached_news_translation(it: dict, prev_news: dict, history_by_title: dict) -
 
 def select_news_candidates(relevant: list, now: datetime) -> list:
     """Top 35 plus najnowsze ważne depesze, które nie mogą zginąć przez ranking słów kluczowych."""
+    import news_durable
+    relevant = [it for it in relevant if not news_durable.candidate_expired(it, now)]
     out = list(relevant[:35])
     ids = {it["id"] for it in out}
     extra = []
@@ -3217,6 +3220,29 @@ def select_news_candidates(relevant: list, now: datetime) -> list:
         if it["id"] not in ids:
             out.append(it)
             ids.add(it["id"])
+    # Rezerwuj kilka miejsc dla konkretnych wydarzeń z całego okresu zamknięcia rynku.
+    import news_shipping
+    reserved = []
+    seen_topics = set()
+    for it in sorted(relevant[35:], key=lambda x: x["published"], reverse=True):
+        if it["id"] in ids:
+            continue
+        age = (now - it["published"]).total_seconds() / 3600
+        if not (-0.1 <= age <= 36):
+            continue
+        t = it["title"]
+        c = it.get("_rel") or news_filter.classify(t)
+        loc = news_shipping.incident(t)
+        if not c.get("keep") or not (loc or (news_durable.hard_event(t) and int(c.get("impact") or 0) >= 3)):
+            continue
+        topic = loc or t.lower()
+        if topic in seen_topics:
+            continue
+        seen_topics.add(topic)
+        reserved.append(it)
+        if len(reserved) >= 6:
+            break
+    out.extend(reserved)
     return out
 
 
@@ -3430,9 +3456,32 @@ def restore_first_release_headlines(news: list, raw: list, previous: list, calen
 
 def limit_news(news: list, now: datetime, limit: int = MAX_NEWS) -> list:
     """Zachowuje limit, ale nie usuwa świeżych, uzupełnionych depesz."""
+    import news_durable
+    import news_events
+    news = news_durable.select(news, now, remember=news_events._remember)
     if len(news) <= limit:
         return news
     pinned_ids = {n.get("id") for n in news if n.get("_release_first")}
+    # Nowe, konkretne wydarzenia nie mogą przegrać z mniej ważnymi opisami rynku.
+    important = [
+        n for n in news
+        if not n.get("synthetic") and news_durable.item_time(n) is not None
+        and (now - news_durable.item_time(n)).total_seconds() <= 36 * 3600
+        and int(n.get("impact") or 0) >= 3
+        and news_durable.hard_event(news_durable.item_title(n))
+    ]
+    important.sort(key=lambda n: news_durable.priority(n, now), reverse=True)
+    important_topics = set()
+    import news_shipping
+    for n in important:
+        t = news_durable.item_title(n)
+        topic = news_shipping.incident(t) or n.get("id")
+        if topic in important_topics:
+            continue
+        important_topics.add(topic)
+        pinned_ids.add(n.get("id"))
+        if len(important_topics) >= min(3, max(0, limit - 1)):
+            break
     for b in nyt_backfill_items(now):
         age = (now - datetime.fromisoformat(b["published_at"])).total_seconds()
         if 0 <= age <= 6 * 3600:
@@ -3795,6 +3844,11 @@ def _main() -> int:
         q = dict(p)
         q["_published"] = pdt
         q["time_pl"] = pl_datetime_short(pdt, now)
+        news_out.append(q)
+
+    import news_durable as _restore_news
+    for q in _restore_news.restore_important(news_out, stored_history, now):
+        q["time_pl"] = pl_datetime_short(q["_published"], now)
         news_out.append(q)
 
     for n in news_out:
@@ -4427,6 +4481,8 @@ def _main() -> int:
                 n["title_pl"] = fresh[0]["title_pl"]
         _final_news.append(n)
     news_out = news_events.cleanup(sort_news_newest([n for n in _final_news if not title_needs_translation(n)]))
+    import news_durable
+    news_out = news_durable.select(news_out, _final_now, remember=news_events._remember, final=True)
     radar["meta"]["news_count"] = len(news_out)
     radar["news"] = [{k: v for k, v in n.items() if not k.startswith("_")} for n in news_out]
     if market.get("change_from"):
@@ -4474,7 +4530,8 @@ def _main() -> int:
             "periodic": ((prev.get("health") or {}).get("periodic") or {}),
         }
         radar["updated_label"] = str(radar.get("updated_label") or "") + " · kontrola danych niedostępna"
-    radar["news"] = news_events.cleanup(radar.get("news") or [])
+    radar["news"] = news_durable.select(news_events.cleanup(radar.get("news") or []), _final_now,
+                                      remember=news_events._remember, final=True)
     radar["meta"]["news_count"] = len(radar["news"])
     _suppressed = news_events.suppressed_for_phone(prev, radar["news"], _final_now, limit=10**6)
     # Uwzględnij też odrzucone bieżące nagłówki, które nie przeszły wcześniejszej selekcji.
@@ -4523,11 +4580,10 @@ def _main() -> int:
         _suppressed[_t] = _stamp
     _visible_titles = {news_events.title(n) for n in radar["news"] if isinstance(n, dict)}
     _suppressed = {t: stamp for t, stamp in _suppressed.items() if t not in _visible_titles}
-    # Zachowaj najnowsze wpisy. Telefon odczytuje prostą listę dokładnych nagłówków.
-    if len(_suppressed) > 1500:
-        _suppressed = dict(sorted(_suppressed.items(), key=lambda kv: str(kv[1] or ""))[-1500:])
-    radar["meta"]["suppressed_phone_news_state"] = _suppressed
-    radar["suppressed_phone_news"] = list(_suppressed)
+    # Ogranicz po połączeniu wszystkich źródeł; wygasłe wpisy nie wracają z historii.
+    import phone_suppression
+    _suppressed = phone_suppression.bound(_suppressed, _final_now, radar["news"])
+    phone_suppression.publish(radar, _suppressed)
     # Ostatni krok przed zapisem: wszystkie widoczne pola z tego samego zestawu danych.
     import snapshot_consistency
     radar = snapshot_consistency.finalize(
@@ -4538,17 +4594,17 @@ def _main() -> int:
     # Dla tej samej depeszy telefon ma wyświetlić sprawdzoną wersję z serwera.
     import news_events as _final_events
     _phone_block = list(radar.get("suppressed_phone_news") or [])
-    _phone_block_set = set(_phone_block)
+    _phone_block_set = {phone_suppression.normalize(_t) for _t in _phone_block}
     for _n in radar.get("news") or []:
         if isinstance(_n, dict) and not _final_events.special(_n):
-            _t = _final_events.title(_n)
+            _t = phone_suppression.normalize(_final_events.title(_n))
             if _t and _t not in _phone_block_set:
                 _phone_block.append(_t)
                 _phone_block_set.add(_t)
     radar["suppressed_phone_news"] = _phone_block
     analysis = radar["analysis"]
     radar["market"]["reference_check"] = reference_close.require(sys.modules[__name__], radar)
-    save_json(RADAR_PATH, radar)
+    phone_suppression.save_radar(RADAR_PATH, radar)
     try:
         # v1.19: telefon pobiera te same reguły oceny wiadomości, których używa serwer.
         _rules_src = Path(__file__).resolve().parent.parent / "android" / "app" / "src" / "main" / "resources" / "news_scoring_rules.json"
@@ -4566,7 +4622,7 @@ def _main() -> int:
         log("Historia: błąd, pomijam:", repr(e))
     if ai_state.get("limited_models") != dict(_GEMINI_LIMITS):
         ai_state["limited_models"] = dict(_GEMINI_LIMITS)
-        save_json(RADAR_PATH, radar)
+        phone_suppression.save_radar(RADAR_PATH, radar)
     if not dry:
         import news_cleanup_midday as _nc_cache
         tr = {k: _nc_cache.polish(k, v) if isinstance(v, str) else v

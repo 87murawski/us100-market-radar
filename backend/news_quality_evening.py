@@ -576,6 +576,8 @@ def prepare(text):
  if not isinstance(text,str) or not text:
   return text
  s=text
+ import news_durable
+ s=news_durable.prepare_translation(s)
  if CONTINUED.search(s) and not re.search(r"\binitial\b",s,re.I):
   s=CONTINUED.sub("people continuing to receive unemployment benefits",s)
  # Akcje konkretnej spółki nie są zapasami magazynowymi.
@@ -691,6 +693,8 @@ def polish(original,text):
   s=re.sub(r"\b(?:produkty rafinowane|rafinowane produkty|produkt rafinowany|rafinowany produkt)\b",
            "rafinowaną miedź",s,flags=re.I)
   s=re.sub(r"\b(?:produktów rafinowanych|rafinowanych produktów)\b","rafinowanej miedzi",s,flags=re.I)
+ import news_durable
+ s=news_durable.fix_translation(original,s)
  return s
 
 
@@ -812,6 +816,12 @@ def phone_suppressions(candidates, current, now):
   if tm is not None and (now-tm).total_seconds()>36*3600:
    continue
   hide=bool(noise_reason(t)) or ne.is_noise(c)
+  if not hide and not c.get("macro_actual") and tm is not None:
+   import news_filter
+   known=news_filter.classify(t)
+   macro=news_filter.parse_macro_actual(t)
+   if not known.get("keep") and not (macro and int(macro.get("impact") or 0)>=3):
+    hide=True
   if not hide:
    import news_group_periods
    for shown in current or []:

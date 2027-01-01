@@ -251,6 +251,9 @@ def _headline_bucket(n: dict) -> int | None:
 
 def _indirect_geopolitical(n: dict) -> bool:
     low = str(n.get("title_original") or n.get("title_pl") or "").lower()
+    import news_shipping
+    if news_shipping.incident(low):
+        return False
     if re.search(r"\btariffs?\b|\bfed\b|\bfomc\b|\bcpi\b|ceł|cła", low):
         return False
     return bool(re.match(r"\s*(?:factbox|explainer|timeline)[-: ]", low)) or (
@@ -594,6 +597,28 @@ def build_facts(market: dict, trend: dict, news: list, now: datetime, *, price_b
                 1 if _indirect_geopolitical(x[3]) else 0,
                 1 if _reaction_comment(x[3]) else 0,
                 x[0], -x[2], -x[1].timestamp()))
+    # "Ostatnia ważna wiadomość" powinna opisywać najnowsze konkretne ważne wydarzenie.
+    import news_durable
+    pool = [x for x in pool if x[3].get("macro_actual") or not news_durable.reason(news_durable.item_title(x[3]))]
+    primary_events = [
+        x for x in pool
+        if x[2] >= 3 and x[0] <= 3
+        and (now - x[1]).total_seconds() <= 36 * 3600
+        and not _reaction_comment(x[3])
+        and not _indirect_geopolitical(x[3])
+        and (news_durable.hard_event(news_durable.item_title(x[3])) or x[3].get("macro_actual"))
+    ]
+    if primary_events:
+        latest = max(primary_events, key=lambda x: (x[1].timestamp(), x[2]))
+        # Wyjątkowo ważne, nieco wcześniejsze wydarzenie może pozostać pierwsze tylko przez krótki czas.
+        current = pool[0]
+        if latest[1] > current[1]:
+            recently_critical = (
+                current[2] >= 5 and latest[2] <= 3
+                and (latest[1] - current[1]).total_seconds() < 3 * 3600
+            )
+            if not recently_critical:
+                pool = [latest] + [x for x in pool if x is not latest]
     heads = []
     seen_titles = set()
     for bucket, t, imp, n in pool:

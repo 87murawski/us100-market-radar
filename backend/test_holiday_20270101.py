@@ -234,7 +234,7 @@ class HolidayNewsTests(unittest.TestCase):
         original = self.items()
         out = ne.cleanup(copy.deepcopy(original))
         titles = [n["title_original"] for n in out]
-        self.assertEqual(len(out), 4, titles)
+        self.assertEqual(len(out), 3, titles)
         tariff = next(n for n in out if "tariff" in n["title_original"].lower())
         self.assertEqual(tariff["published_at"], "2026-12-31T22:19+01:00")
         self.assertIn("komponenty spoza USA", tariff["summary_pl"])

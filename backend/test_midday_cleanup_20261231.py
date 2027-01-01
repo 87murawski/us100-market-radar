@@ -26,6 +26,16 @@ def item(i, title, time="10:24", direction="NEUTRALNY", pl=None, source="Investi
 
 class MiddayCleanupTest(unittest.TestCase):
     def setUp(self):
+        # Test używa dat z 31.12.2026; sprawdzaj blokady względem tego samego czasu.
+        from datetime import datetime
+        from unittest import mock
+        original = ne.suppressed_for_phone
+        fixed = datetime.fromisoformat("2026-12-31T12:30:00+01:00")
+        def fixed_suppressed(prev=None, current=None, now=None, limit=200):
+            return original(prev, current, now or fixed, limit=limit)
+        patcher = mock.patch.object(ne, "suppressed_for_phone", side_effect=fixed_suppressed)
+        patcher.start()
+        self.addCleanup(patcher.stop)
         self.saved = dict(ne.SUPPRESSED)
         ne.SUPPRESSED.clear()
 

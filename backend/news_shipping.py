@@ -3,7 +3,7 @@ import re
 
 LOCATIONS = {
     "hormuz": r"\bhormuz\b|\bormuz\w*",
-    "persian-gulf": r"\bpersian gulf\b|\bgulf of oman\b|\bfujairah\b|\bkharg\b",
+    "persian-gulf": r"\bpersian gulf\b|\bgulf of oman\b|\bfujairah\b|\bkharg\b|\bsohar\b|\bkhasab\b|\b(?:off|near|in)\s+oman\b|\boman(?:\x27s)?\s+(?:coast|waters)\b",
     "red-sea": r"\bred sea\b|\bbab[ -]el[ -]mandeb\b|\bgulf of aden\b|\bsuez\b",
 }
 VESSEL = re.compile(r"\b(?:(?:super)?tankers?|ships?|vessels?|shipping|carriers?|tankow\w*)\b", re.I)
@@ -54,14 +54,67 @@ def incident(title):
     # Tanker w pobliżu kopalni nie jest atakiem na statek.
     return loc if direct else ""
 
+
+_incident_with_location = incident
+
+def incident(title):
+    t = str(title or "").lower().replace("’", "'")
+    import news_filter as nf
+    from news_consistency import is_promotional
+    if not t or is_promotional(t):
+        return ""
+    raw = nf._strip_source(nf.strip_wire_prefix(str(title or "")))
+    t = re.sub(r"\s+", " ", raw.lower().replace("’", "'")).strip()
+    if EXCLUDE.search(t) or nf.ADVICE.search(raw):
+        return ""
+    existing = _incident_with_location(title)
+    if existing:
+        return existing
+    if re.search(r"\?|how \d+ outlets|\b\d+ outlets\b|\brecap\b|what we know|"
+                 r"suspected of|planting mines|laying mines|clear(?:s|ed|ing) .*mines|"
+                 r"\b(?:exercise|safety|congestion|traffic remains)\b", t):
+        return ""
+
+    loc = next((k for k, p in LOCATIONS.items() if re.search(p, t)), "")
+    ukmto = bool(re.search(r"\bukmto\b|\buk maritime trade operations\b", t))
+    naval_mines = bool(re.search(r"\b(?:naval|sea)\s+mines?\b", t))
+    if not loc:
+        if ukmto:
+            loc = "maritime"
+        elif naval_mines and re.search(r"\biran\w*\b|\btehran\b|\birgc\b", t):
+            loc = "maritime"
+        else:
+            return ""
+
+    # Sama informacja brytyjskiej agencji o incydencie morskim jest konkretnym zdarzeniem.
+    if ukmto and re.search(r"\b(?:report(?:s|ed)?|advisory|warning)\b.{0,45}\b(?:incident|attack|explosion|projectile)\b|"
+                           r"\bincident\s+\d+\s*(?:nm|nautical miles)\b", t):
+        return loc
+
+    vessel = r"(?:(?:super)?tankers?|ships?|vessels?|carriers?|vlccs?)"
+    event = (r"(?:collid\w*\s+with|hit\w*|struck|strik\w*|attack\w*|seiz\w*|hijack\w*|"
+             r"sank|sunk|caught fire|catch(?:es)? fire|on fire|ablaze|burn\w*|"
+             r"explod\w*|explosion\w*|blast|damaged|projectile)")
+    if re.search(r"\b" + vessel + r"\b.{0,100}\b" + event + r"\b", t):
+        return loc
+    if re.search(r"\b(?:projectile|missile|drone|explosion|blast)\b.{0,80}\b" + vessel + r"\b", t):
+        return loc
+    return ""
+
+
 def summary(loc, title):
     place = {
         "hormuz": "w rejonie Cieśniny Ormuz",
         "persian-gulf": "w rejonie Zatoki Perskiej",
         "red-sea": "na szlaku żeglugowym przez Morze Czerwone",
+        "maritime": "na szlaku żeglugowym",
     }[loc]
     t = str(title or "")
-    attributed = bool(re.search(r"\b(?:iran\w*|claims?|reportedly|state media|reports?)\b", t, re.I))
+    if loc == "persian-gulf" and re.search(r"\b(?:sohar|oman|gulf of oman)\b", t, re.I):
+        place = "u wybrzeży Omanu"
+    attributed = bool(re.search(r"\b(?:iran\w*|claims?|reportedly|state media|reports?|ukmto)\b", t, re.I))
     prefix = "Według doniesień doszło do incydentu" if attributed else "Doszło do incydentu"
-    return (f"{prefix} zagrażającego żegludze {place}. "
-            "Ryzyko zakłóceń dostaw i droższej ropy jest niekorzystne dla US100.")
+    message = f"{prefix} zagrażającego żegludze {place}."
+    if loc == "maritime":
+        message = f"{prefix} zagrażającego bezpieczeństwu statków."
+    return message + " Ryzyko zakłóceń dostaw i droższej ropy jest niekorzystne dla US100."

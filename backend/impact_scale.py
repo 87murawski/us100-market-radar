@@ -536,6 +536,12 @@ def score_item(n: dict, late: bool = False) -> dict:
         s -= 1
         s = min(s, 3)
         notes.append("agregator")
+    if why == "zagrożenie dla szlaku dostaw energii" and not n.get("synthetic"):
+        pub = _dt(n.get("_published")) or _dt(n.get("published_at"))
+        if pub is not None and pub.tzinfo is not None:
+            age = (datetime.now(pub.tzinfo) - pub).total_seconds() / 3600
+            if -1 <= age <= 36:
+                s = max(s, 3)
     s = max(1, min(5, int(s)))
     reason = why + (" (" + ", ".join(notes) + ")" if notes else "")
     return {"wplyw": s, "wplyw_pl": LABELS[s], "wplyw_powod": reason}

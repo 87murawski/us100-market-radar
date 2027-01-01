@@ -107,7 +107,8 @@ def is_noise(n):
     if not isinstance(n, dict) or special(n):
         return False
     import news_quality_evening
-    if not n.get("macro_actual") and news_quality_evening.noise_reason(title(n)):
+    import news_durable
+    if not n.get("macro_actual") and (news_durable.reason(title(n)) or news_quality_evening.noise_reason(title(n))):
         return True
     import news_cleanup_midday
     if news_cleanup_midday.is_forum(n) or news_cleanup_midday.is_foreign_year_recap(n):
@@ -432,7 +433,8 @@ def suppressed_for_phone(prev=None, current=None, now=None, limit=200):
     """Przekaż telefonowi nagłówki odrzucone przez serwer, także z poprzedniego przebiegu."""
     records = {}
     now = now or datetime.now().astimezone()
-    previous = (prev or {}).get("meta", {}).get("suppressed_phone_news_state", {})
+    import phone_suppression
+    previous = phone_suppression.load_previous(prev)
     if isinstance(previous, dict):
         records.update(previous)
     records.update(SUPPRESSED)
@@ -592,12 +594,15 @@ def cleanup(items, window_h=24.0):
         if not loc:
             continue
         t = title(n)
+        original_loc = loc
+        if loc in ("hormuz", "persian-gulf", "maritime"):
+            loc = "gulf:" + ("mines" if re.search(r"\bmines?\b", t, re.I) else "other")
         n["direction"] = "SPADKOWY"
         n["sentiment_pl"] = "NIEKORZYSTNA"
-        n["summary_pl"] = news_shipping.summary(loc, t)
+        n["summary_pl"] = news_shipping.summary(original_loc, t)
         tm = _time(n)
         for g in groups:
-            if g[0] == loc and tm is not None and g[1] is not None and abs((tm-g[1]).total_seconds()) <= min(window_h, 12.0)*3600:
+            if g[0] == loc and tm is not None and g[1] is not None and abs((tm-g[1]).total_seconds()) <= min(window_h, 18.0 if loc.startswith("gulf:") else 12.0)*3600:
                 g[2].append(i)
                 break
         else:
@@ -609,9 +614,17 @@ def cleanup(items, window_h=24.0):
         def priority(i):
             n = result[i]
             tm = _time(n)
+            t = title(n)
+            vague = bool(re.search(r"report of incident|\bmissing\b", t, re.I))
+            recap = bool(re.search(r"\b(?:over (?:the )?(?:past|last)|so far|in recent days)\b", t, re.I))
+            gulf = _shipping(n) in ("hormuz", "persian-gulf", "maritime")
+            if not gulf:
+                return (int(not news_filter.is_aggregator(n)), tm.timestamp() if tm else 0)
             return (
+                int(not recap),
+                int(not vague),
                 int(not news_filter.is_aggregator(n)),
-                tm.timestamp() if tm else 0,
+                -tm.timestamp() if tm else 0,
             )
         best = max(idx, key=priority)
         for i in idx:
@@ -716,3 +729,24 @@ def cleanup(items, window_h=24.0):
                 if isinstance(n.get(key), str):
                     n[key] = news_group_periods.polish(title(n), n[key], headline=(key == "title_pl"))
     return result
+
+
+_cleanup_before_durable = cleanup
+
+def cleanup(items, window_h=24.0):
+    result = _cleanup_before_durable(items, window_h=window_h)
+    import news_durable
+    # Czas życia publikacji jest sprawdzany w przebiegu aktualizacji, który zna jego czas.
+    out = []
+    for n in result:
+        if isinstance(n, dict) and not special(n):
+            t = title(n)
+            for key in ("title_pl", "summary_pl"):
+                if isinstance(n.get(key), str):
+                    n[key] = news_durable.fix_translation(t, n[key], headline=(key == "title_pl"))
+            if (news_durable.unclear_translation(n) and int(n.get("impact") or 0) < 4
+                    and not news_durable.hard_event(t)):
+                _remember(n)
+                continue
+        out.append(n)
+    return out
