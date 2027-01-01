@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-01T13:50:00+00:00",
+  "updated_at": "2027-01-01T13:52:51+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -1462,14 +1462,6 @@
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOYUVxTnc5VlFFeWk3NzBUTEV4V0tyY2F0cEl3SnFReTV2bUhvNGZOVk5yUTN3cjFoWEtacE9mSDFvZ1FEb3p2R2VrN29DTGU5Ukctck00cldRQUJTcllaVnF0RUFlMklLamhWNlRUZ1NjUnpyWm1ITWdSYkhraVJOekliQ3E1T3FfQ0diVEhlY1h5bkF1T2FvYUxDSHJJTTBiaU9nQzJtVi1ibFM5SEJxZl9wNlJSOFctRjgzMGl1c21oR1Y5?oc=5",
       "published_at": "2026-12-30T14:58+01:00",
       "impact": 1
-    },
-    {
-      "id": "7f0271bba23201d7",
-      "title_original": "Economic calendar: We’ll learn at 2 what was said at this month’s Fed meeting",
-      "title_pl": "Kalendarz ekonomiczny: O godzinie 2 dowiemy się, co zostało powiedziane na posiedzeniu Fed w tym miesiącu",
-      "url": "https://www.marketwatch.com/bulletins/redirect/go?g=cfe16571-490d-4f7c-aa96-d46d557c1a35&mod=mw_rss_bulletins",
-      "published_at": "2026-12-30T14:52+01:00",
-      "impact": 2
     },
     {
       "id": "27ab1ab84ce0a951",
