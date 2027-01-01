@@ -1370,3 +1370,25 @@ def classify(title: str, desc: str = "") -> dict:
         res["impact"] = 1
         res["reason"] = why
     return res
+
+
+# Ewakuacja dyplomatów z głównych obszarów konfliktu jest konkretnym wydarzeniem,
+# nawet gdy nagłówek kończy się słowami "security concerns".
+_classify_before_diplomatic = classify
+
+def classify(title: str, desc: str = "") -> dict:
+    import news_durable
+    res = _classify_before_diplomatic(title, desc)
+    if news_durable.diplomatic_withdrawal(title or "") and not news_durable.reason(title or ""):
+        import news_cleanup_midday
+        if not news_cleanup_midday.is_forum({"title_original": title or ""}):
+            res = dict(res)
+            res.update({"keep": True, "impact": max(3, int(res.get("impact") or 0)),
+                        "direction": "SPADKOWY", "topic": "geopolityka",
+                        "reason": "wycofanie dyplomatów z powodu zagrożenia"})
+    elif news_durable.deescalation_statement(title or "") and not news_durable.reason(title or ""):
+        res = dict(res)
+        res.update({"keep": True, "impact": max(3, int(res.get("impact") or 0)),
+                    "direction": "WZROSTOWY", "topic": "deeskalacja",
+                    "reason": "ograniczenie ryzyka działań wojskowych"})
+    return res

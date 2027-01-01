@@ -221,7 +221,11 @@ def bound(records, now, current=None):
         if not isinstance(t, str) or not t.strip():
             continue
         k = normalize(t)
-        if k in visible or phone_rejects(k):
+        # Rzeczywisty telefon może przyjąć część nagłówków, które starsza
+        # symulacja uznawała za odrzucone. Zachowaj blokady ogólnego filtra.
+        import news_durable
+        must_hide = bool(news_durable.reason(t))
+        if k in visible or (phone_rejects(k) and not must_hide):
             continue
         d = _dt(stamp)
         # Telefon i jego pamięć odrzucają wiadomości po 20 godzinach.

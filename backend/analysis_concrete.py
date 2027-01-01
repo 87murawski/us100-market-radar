@@ -199,6 +199,11 @@ def _headline_bucket(n: dict) -> int | None:
     title = (n.get("title_original") or n.get("title_pl") or "").strip()
     low = title.lower()
     imp = int(n.get("impact") or 0)
+    import news_durable
+    if (imp >= 2 and not n.get("_evergreen") and not n.get("synthetic")
+            and not n.get("market_contradiction") and not n.get("stale_duplicate_push")
+            and (news_durable.diplomatic_withdrawal(title) or news_durable.deescalation_statement(title))):
+        return 1 if imp >= 4 else 2
     if imp < 3 or n.get("_evergreen") or n.get("synthetic"):
         return None
     if n.get("market_contradiction") or n.get("stale_duplicate_push"):
@@ -252,7 +257,8 @@ def _headline_bucket(n: dict) -> int | None:
 def _indirect_geopolitical(n: dict) -> bool:
     low = str(n.get("title_original") or n.get("title_pl") or "").lower()
     import news_shipping
-    if news_shipping.incident(low):
+    import news_durable
+    if news_shipping.incident(low) or news_durable.diplomatic_withdrawal(low) or news_durable.deescalation_statement(low):
         return False
     if re.search(r"\btariffs?\b|\bfed\b|\bfomc\b|\bcpi\b|ceł|cła", low):
         return False
@@ -602,11 +608,15 @@ def build_facts(market: dict, trend: dict, news: list, now: datetime, *, price_b
     pool = [x for x in pool if x[3].get("macro_actual") or not news_durable.reason(news_durable.item_title(x[3]))]
     primary_events = [
         x for x in pool
-        if x[2] >= 3 and x[0] <= 3
+        if (x[2] >= 3 or (x[2] >= 2 and (news_durable.deescalation_statement(news_durable.item_title(x[3])) or news_durable.diplomatic_withdrawal(news_durable.item_title(x[3]))))) and x[0] <= 3
         and (now - x[1]).total_seconds() <= 36 * 3600
         and not _reaction_comment(x[3])
-        and not _indirect_geopolitical(x[3])
-        and (news_durable.hard_event(news_durable.item_title(x[3])) or x[3].get("macro_actual"))
+        and (not _indirect_geopolitical(x[3])
+             or news_durable.diplomatic_withdrawal(news_durable.item_title(x[3]))
+             or news_durable.deescalation_statement(news_durable.item_title(x[3])))
+        and (news_durable.hard_event(news_durable.item_title(x[3]))
+             or news_durable.deescalation_statement(news_durable.item_title(x[3]))
+             or x[3].get("macro_actual"))
     ]
     if primary_events:
         latest = max(primary_events, key=lambda x: (x[1].timestamp(), x[2]))
@@ -1002,7 +1012,47 @@ def strip_arrow_mentions(text: str) -> str:
     return prefix + res
 
 
+# Daty zapisuje się z kropką; przecinek oznacza w języku polskim liczbę dziesiętną.
+DATE_WITH_CLOCK = re.compile(
+    r"(?<![\d.,])(?:0?[1-9]|[12]\d|3[01])[.,](?:0?[1-9]|1[0-2])"
+    r"(?:[.,]20\d{2})?(?=\s*(?:(?:o|godz\.)\s*)?(?:[01]?\d|2[0-3]):[0-5]\d\b)"
+)
+DATE_CONTEXT = re.compile(
+    r"(?P<prefix>\b(?:sesj(?:a|i|ę|ą)|dnia|dzień|zamknięcia z|zamknięciu z))\s+"
+    r"(?P<date>(?:0?[1-9]|[12]\d|3[01])[.,](?:0?[1-9]|1[0-2])(?:[.,]20\d{2})?)"
+    r"(?![\d%]|[.,]\d)", re.I
+)
+
+def preserve_analysis_dates(text: str) -> str:
+    parts = re.split(r"(„[^”]*”)", text)
+    def fix(s):
+        s = DATE_WITH_CLOCK.sub(lambda m: m.group(0).replace(",", "."), s)
+        return DATE_CONTEXT.sub(lambda m: m.group("prefix") + " " + m.group("date").replace(",", "."), s)
+    return "".join(p if p.startswith("„") and p.endswith("”") else fix(p) for p in parts)
+
+
 def normalize_pl_numbers(text: str) -> str:
+    protected = []
+    def protect(m):
+        protected.append(m.group(0))
+        return "\x00" + chr(0xE000 + len(protected) - 1) + "\x01"
+
+    # Pełne daty oraz daty z godziną nie są liczbami dziesiętnymi.
+    date_rx = re.compile(
+        DATE_WITH_CLOCK.pattern
+        + r"|(?<![\d.,])(?:0?[1-9]|[12]\d|3[01])\.(?:0?[1-9]|1[0-2])\.20\d{2}(?!\d)"
+    )
+    def protect_dotted(m):
+        return protect(m) if "." in m.group(0) else m.group(0)
+
+    text = date_rx.sub(protect_dotted, text)
+    def context(m):
+        if "." not in m.group("date"):
+            return m.group(0)
+        protected.append(m.group("date"))
+        return m.group("prefix") + " \x00" + chr(0xE000 + len(protected) - 1) + "\x01"
+    text = DATE_CONTEXT.sub(context, text)
+
     def rep(m):
         s = m.group(0)
         if "," in s and "." in s:
@@ -1019,7 +1069,8 @@ def normalize_pl_numbers(text: str) -> str:
         if len(whole) >= 5 and whole.isdigit():
             whole = "{:,}".format(int(whole)).replace(",", " ")
         return whole + ("," + frac if frac is not None else "")
-    return re.sub(r"\d{1,3}(?:,\d{3})+\.\d+|\d+\.\d+|\b\d{5,6}\b", rep, text)
+    result = re.sub(r"\d{1,3}(?:,\d{3})+\.\d+|\d+\.\d+|\b\d{5,6}\b", rep, text)
+    return re.sub("\x00(.)\x01", lambda m: protected[ord(m.group(1)) - 0xE000], result)
 
 
 def _edge_sentence(f: dict) -> str:

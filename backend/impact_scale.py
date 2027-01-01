@@ -487,6 +487,13 @@ def _headline_score(n: dict) -> tuple[int, str]:
 
 def base_score(n: dict) -> tuple[int, str]:
     result = _headline_score(n)
+    import news_durable
+    if not n.get("synthetic"):
+        headline = _text(n)
+        if news_durable.diplomatic_withdrawal(headline):
+            return 3, "wycofanie dyplomatów z powodu zagrożenia"
+        if news_durable.deescalation_statement(headline):
+            return 3, "ograniczenie ryzyka działań wojskowych"
     if not n.get("synthetic"):
         import news_relevance_20270101 as nr
         title = _text(n)

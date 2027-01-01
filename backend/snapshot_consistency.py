@@ -222,11 +222,44 @@ def polish_analysis_text(text):
             return " (" + inner.replace("(", "").replace(")", "") + ")"
         return ""
 
+    initial_symbol = re.match(r"(?:NQ=F|\^NDX|QQQ)", first.group(0))
+    inner_source = re.compile(
+        r"(?<=[%)\d]),\s*(?:" + re.escape(initial_symbol.group(0)) + r")\s*"
+        r"(?:\([^()]*\)|[^(),])*?(?:,\s*|\s+)?nie XTB(?=\))")
+
+    def clean_outside(s):
+        s = pattern.sub(clean, s)
+        return inner_source.sub("", s)
+
     def outside_quotes(s):
         parts = re.split(r"(„[^”]*”)", s)
-        return "".join(p if p.startswith("„") and p.endswith("”") else pattern.sub(clean, p) for p in parts)
+        return "".join(p if p.startswith("„") and p.endswith("”") else clean_outside(p) for p in parts)
 
-    return text[:start] + outside_quotes(text[start:])
+    result = ac.preserve_analysis_dates(text[:start] + outside_quotes(text[start:]))
+    # Początkowe notowanie podaje już cenę zamknięcia. Zachowaj tylko dodatkowe
+    # informacje z kolejnego zdania, jeśli powtarza tę samą cenę i procent.
+    price = re.search(r"(?:NQ=F|\^NDX|QQQ)(?: na żywo)?:\s*([\d\s]+(?:[,.]\d+)?)\s*\(([-+]?\d+(?:[,.]\d+)?%)", result)
+    if price:
+        value = re.escape(price.group(1).strip())
+        pct = re.escape(price.group(2))
+        duplicate = re.compile(
+            r"(?P<sep>\.\s+)(?:Kontrakty\s+)?(?:NQ=F|\^NDX|QQQ)\s+"
+            r"(?:zakończyły|zakończył|zakończyło)\s+sesję\s+na\s+poziomie\s+"
+            + value + r"\s*\(" + pct + r"\)\s*(?:,\s*(?P<rest>[^„”]*?))?\.(?=\s|$)"
+        )
+
+        def shorten(m):
+            rest = (m.group("rest") or "").strip()
+            if not rest:
+                return "."
+            r = re.fullmatch(
+                r"(?:ze|z)\s+szczytem\s+(?:na\s+)?(.+?)\s+i\s+(?:z\s+)?dołkiem\s+(?:na\s+)?(.+)",
+                rest, flags=re.I)
+            if r:
+                return ". W tej sesji maksimum wyniosło " + r.group(1) + ", a minimum " + r.group(2) + "."
+            return m.group(0)
+        result = duplicate.sub(shorten, result, count=1)
+    return result.replace("W warunkach nieczynnych kontraktów CME, przy braku", "Kontrakty CME są teraz nieczynne. Przy braku")
 
 
 def finalize(u, radar: dict, now: datetime, *, facts=None, inputs=None, calendar=None) -> dict:

@@ -397,7 +397,29 @@ def correct(n):
         n["summary_pl"] = "Podsumowanie wcześniejszych, przeciwnych ruchów jednej spółki; nie wskazuje obecnego kierunku US100."
     import news_cleanup_midday
     news_cleanup_midday.apply_direction(n)
+    import news_durable
+    if news_durable.diplomatic_withdrawal(t) and not BROAD.search(t):
+        n["direction"] = "SPADKOWY"
+        n["sentiment_pl"] = SENTIMENT["SPADKOWY"]
+        n["summary_pl"] = "Wycofanie personelu dyplomatycznego z obszaru konfliktu zwiększa obawy o bezpieczeństwo, co jest niekorzystne dla US100."
+        if headline_translation := diplomatic_headline(t):
+            n["title_pl"] = headline_translation
+    elif news_durable.deescalation_statement(t) and not BROAD.search(t):
+        n["direction"] = "WZROSTOWY"
+        n["sentiment_pl"] = SENTIMENT["WZROSTOWY"]
+        n["summary_pl"] = "Mniejsze ryzyko bliskich działań wojskowych może uspokoić inwestorów, co jest korzystne dla US100."
     return n
+
+
+def diplomatic_headline(t):
+    if re.fullmatch(
+        r"(?:(?:uk|u\.k\.)\s+foreign office:\s*)?(?:uk|u\.k\.|british)\s+"
+        r"(?:personnel|diplomats?|diplomatic staff)\s+(?:in|from)\s+iran\s+"
+        r"(?:temporarily\s+)?(?:pulled(?:\s+out)?|withdrawn|evacuated)\s+"
+        r"(?:amid|over|due to)\s+security concerns[.!]?", t, re.I):
+        temporary = "czasowo " if re.search(r"\btemporarily\b", t, re.I) else ""
+        return "Wielka Brytania " + temporary + "wycofała swój personel z Iranu z obaw o bezpieczeństwo"
+    return ""
 
 def _priority(n):
     import news_filter

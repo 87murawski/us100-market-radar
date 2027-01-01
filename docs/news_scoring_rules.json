@@ -204,8 +204,33 @@
       "PMI USA"
     ]
   ],
-  "rules_version": 14,
+  "rules_version": 15,
   "direction_overrides": [
+    {
+      "name": "diplomatic_withdrawal_major_conflict",
+      "direction": "SPADKOWY",
+      "require": [
+        "\\b(?:iran\\w*|tehran|israel\\w*|lebanon|taiwan|middle\\s+east|persian\\s+gulf|hormuz|saudi\\s+arabia|iraq|qatar|uae|united\\s+arab\\s+emirates|gulf)\\b",
+        "\\b(?:diplomats?|diplomatic\\s+(?:staff|personnel)|embassy(?:\\s+(?:staff|personnel))?|embassies|consulates?(?:\\s+(?:staff|personnel))?|(?:us|u\\.s\\.|uk|u\\.k\\.|american|british|french|german|european|government|military|foreign)\\s+(?:government\\s+|diplomatic\\s+)?(?:personnel|staff|citizens))\\b.{0,85}?\\b(?:pulled(?:\\s+out)?|pulls?(?:\\s+out)?|pulling(?:\\s+out)?|withdraw\\w*|evacuat\\w*|clos(?:e|es|ed|ing)|shut\\w*|ordered\\s+(?:out|to\\s+leave)|orders?\\b.{0,65}?\\b(?:to\\s+leave|out)|orders?\\s+(?:(?:its|all|some|the|us|uk)\\s+)*(?:diplomats?|diplomatic staff|embassy staff|personnel)\\b)\\b|\\b(?:pulled(?:\\s+out)?|pulls?(?:\\s+out)?|pulling(?:\\s+out)?|withdraw\\w*|evacuat\\w*|clos(?:e|es|ed|ing)|shut\\w*|ordered\\s+(?:out|to\\s+leave)|orders?\\b.{0,65}?\\b(?:to\\s+leave|out)|orders?\\s+(?:(?:its|all|some|the|us|uk)\\s+)*(?:diplomats?|diplomatic staff|embassy staff|personnel)\\b)\\b.{0,85}?\\b(?:diplomats?|diplomatic\\s+(?:staff|personnel)|embassy(?:\\s+(?:staff|personnel))?|embassies|consulates?(?:\\s+(?:staff|personnel))?|(?:us|u\\.s\\.|uk|u\\.k\\.|american|british|french|german|european|government|military|foreign)\\s+(?:government\\s+|diplomatic\\s+)?(?:personnel|staff|citizens))\\b|\\b(?:orders?|ordered|ordering)\\s+(?:diplomats?|diplomatic\\s+(?:staff|personnel)|embassy(?:\\s+(?:staff|personnel))?|embassies|consulates?(?:\\s+(?:staff|personnel))?|(?:us|u\\.s\\.|uk|u\\.k\\.|american|british|french|german|european|government|military|foreign)\\s+(?:government\\s+|diplomatic\\s+)?(?:personnel|staff|citizens))\\s+(?:to\\s+leave|out|to\\s+evacuate)\\b"
+      ],
+      "exclude": [
+        "\\b(?:denies|denied|deny|denying|not|never|no\\s+plans?|won't|could|may|might|should|consider\\w*|weigh\\w*|if|whether|returns?|returned|reopen\\w*|anniversary|years\\s+ago)\\b|\\?\\s*$|^(?:why|how|opinion|analysis|explainer)\\b",
+        "^(?:(?:financialjuice|reuters|bloomberg|ap|breaking|update|live)\\s*:\\s*)*(?:nasdaq|s&p|dow|wall street|stocks|stock futures|us stocks|futures)\\b"
+      ]
+    },
+    {
+      "name": "military_strike_delayed_or_ruled_out",
+      "direction": "WZROSTOWY",
+      "require": [
+        "\\b(?:trump|white\\s+house|pentagon|u\\.s\\.|us)\\b.{0,65}\\b(?:nothing\\s+imminent|(?:rules?|ruled)\\s+out|will\\s+not\\s+(?:attack|strike)|won't\\s+(?:attack|strike)|(?:calls?|called)\\s+off|(?:cancels?|cancelled|canceled)|(?:suspends?|suspended|delays?|delayed|postpones?|postponed|halts?|halted))\\b.{0,75}\\b(?:iran\\w*|cuba\\w*|israel\\w*|taiwan|china|chinese)\\b|\\b(?:trump|white\\s+house|pentagon)\\b.{0,65}\\b(?:iran\\w*|cuba\\w*|israel\\w*|taiwan)\\b.{0,40}\\b(?:nothing\\s+imminent|no\\s+(?:imminent\\s+)?(?:strikes?|attacks?))\\b",
+        "\\b(?:strikes?|attacks?|war|military|bombing|invasion)\\b"
+      ],
+      "exclude": [
+        "\\?\\s*$",
+        "\\b(?:denies|denied)\\b",
+        "^(?:(?:financialjuice|reuters|bloomberg|ap|breaking|update|live)\\s*:\\s*)*(?:nasdaq|s&p|dow|wall street|stocks|stock futures|us stocks|futures)\\b"
+      ]
+    },
     {
       "name": "equity_continues_losing_streak",
       "direction": "SPADKOWY",

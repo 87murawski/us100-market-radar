@@ -200,6 +200,8 @@ def clean(t):
 
 def hard_event(t):
     t = clean(t)
+    if diplomatic_withdrawal(t):
+        return True
     if ACTUAL_MACRO.search(t):
         return True
     import news_shipping
@@ -233,6 +235,20 @@ def reason(title):
 
     if hard:
         return ""
+
+    if INTEL_BACKGROUND.search(t) and INTEL_BACKGROUND_DETAIL.search(t) and not INTEL_IMMEDIATE.search(t):
+        return "ogólny raport wywiadu o zdolnościach wojskowych bez nowego wydarzenia"
+
+    if CUBA_FOLLOWUP.search(t) and not BROAD_EQUITY_REACTION.search(t):
+        return "komentarz władz do wcześniejszego wydarzenia"
+
+    if PORTFOLIO_ACTIVITY.search(t):
+        return "transakcje portfelowe inwestora bez nowego wydarzenia dla US100"
+
+    company = re.search(
+        r"\b(?:" + MEGA + r"|tsm|taiwan\s+semiconductor|stocks?|shares)\b", t, re.I)
+    if company and COMPANY_VALUATION.search(t) and not BROAD_EQUITY_REACTION.search(t):
+        return "komentarz o wycenie lub wcześniejszych notowaniach spółki"
 
     if MARKET_START.search(t) and ANNUAL_RECAP.search(t) and not NEW_MARKET_MOVE.search(t):
         return "podsumowanie wcześniejszych wyników rynku"
@@ -275,6 +291,102 @@ def reason(title):
         return "komentarz lub podsumowanie zamiast nowego wydarzenia"
     return ""
 
+
+INTEL_BACKGROUND = rx(
+    r"^(?:(?:declassified|new|latest|leaked|recent)\s+)*"
+    r"(?:(?:us|u\.s\.|american|israeli|western|uk|british)\s+)?"
+    r"(?:(?:intelligence\s+(?:assessment|report|evaluation|shows|says|assesses))|"
+    r"(?:assessment|report)\s*:\s*intelligence)\b"
+)
+INTEL_BACKGROUND_DETAIL = rx(
+    r"\b(?:drones?|uncrewed|unmanned|uavs?|missiles?|weapons?|military capabilities|"
+    r"capabilities|arsenal|training|components)\b"
+)
+INTEL_IMMEDIATE = rx(
+    r"\b(?:imminent|immediate\w*|plans?\s+to\s+(?:attack|invade|strike)|"
+    r"prepar\w*\s+(?:to\s+)?(?:attack|invade|strike)|attack(?:s|ed)?|struck|"
+    r"launch(?:es|ed)?|invad\w*|invasion|nuclear|clos(?:e|es|ed|ing|ure)|"
+    r"blockade|sanctions?|tariffs?|export\s+(?:controls?|curbs?)|"
+    r"nasdaq|s&p\s*500|stock\s+futures|oil\s+(?:prices?|supply|supplies))\b"
+)
+
+PORTFOLIO_ACTIVITY = rx(
+    r"^.{0,35}?\b(?:cathie\s+wood(?:'s)?(?:\s+ark(?:\s+invest)?)?|ark(?:\s+invest)?|"
+    r"berkshire(?:\s+hathaway)?|(?:warren\s+)?buffett|(?:michael\s+)?burry|"
+    r"bridgewater|tiger\s+global|hedge\s+funds?|institutional\s+investors|"
+    r"(?:investment\s+)?funds?)\b.{0,55}?"
+    r"\b(?:add(?:s|ed|ing)?|bought|buys?|buying|purchase[sd]?|purchasing|sold|sells?|"
+    r"selling|dump(?:s|ed|ing)?|trim(?:s|med|ming)?|accumulat\w+|increas\w+|"
+    r"reduc\w+|doubl\w+|exit\w*)\b.{0,70}?\b(?:shares|stocks?|stake|positions?|holdings?)\b"
+)
+
+COMPANY_VALUATION = rx(
+    r"\b\d+(?:\.\d+)?\s*(?:x|times)\s+(?:its\s+)?(?:(?:forward|trailing|future|annual|estimated)\s+)?"
+    r"(?:earnings|sales|revenue|ebitda|profits?)\b|"
+    r"\b(?:p/e|price[- ]to[- ](?:earnings|sales))\s+(?:ratio|multiple)\b|"
+    r"\b(?:wall\s+street|investors|traders|analysts)\s+(?:is\s+|are\s+)?"
+    r"(?:losing|lost|has\s+lost|have\s+lost)\s+(?:its\s+|their\s+)?(?:interest|faith|patience)\b|"
+    r"\b(?:stocks?|shares)\s+(?:jumped|rose|gained|fell|dropped|slid|rallied|surged|plunged|"
+    r"declined|climbed)\b.{0,40}\b(?:for|in|during|over)\s+(?:the\s+)?"
+    r"(?:(?:late|early|entire|whole)\s+)?(?:year|quarter|month|20\d\d)\b"
+)
+
+DIPLO_PLACE = rx(
+    r"\b(?:iran\w*|tehran|israel\w*|lebanon|taiwan|middle\s+east|persian\s+gulf|"
+    r"hormuz|saudi\s+arabia|iraq|qatar|uae|united\s+arab\s+emirates|gulf)\b"
+)
+DIPLO_PEOPLE = (
+    r"(?:diplomats?|diplomatic\s+(?:staff|personnel)|embassy(?:\s+(?:staff|personnel))?|"
+    r"embassies|consulates?(?:\s+(?:staff|personnel))?|"
+    r"(?:us|u\.s\.|uk|u\.k\.|american|british|french|german|european|government|military|foreign)"
+    r"\s+(?:government\s+|diplomatic\s+)?(?:personnel|staff|citizens))"
+)
+DIPLO_ACTION = (
+    r"(?:pulled(?:\s+out)?|pulls?(?:\s+out)?|pulling(?:\s+out)?|"
+    r"withdraw\w*|evacuat\w*|clos(?:e|es|ed|ing)|shut\w*|"
+    r"ordered\s+(?:out|to\s+leave)|orders?\b.{0,65}?\b(?:to\s+leave|out)|orders?\s+(?:(?:its|all|some|the|us|uk)\s+)*(?:diplomats?|diplomatic staff|embassy staff|personnel)\b)"
+)
+DIPLO_MOVE = rx(
+    r"\b" + DIPLO_PEOPLE + r"\b.{0,85}?\b" + DIPLO_ACTION + r"\b|"
+    r"\b" + DIPLO_ACTION + r"\b.{0,85}?\b" + DIPLO_PEOPLE + r"\b|"
+    r"\b(?:orders?|ordered|ordering)\s+" + DIPLO_PEOPLE + r"\s+(?:to\s+leave|out|to\s+evacuate)\b"
+)
+DIPLO_EXCLUDE = rx(
+    r"\b(?:denies|denied|deny|denying|not|never|no\s+plans?|won't|"
+    r"could|may|might|should|consider\w*|weigh\w*|if|whether|"
+    r"returns?|returned|reopen\w*|anniversary|years\s+ago)\b|\?\s*$|"
+    r"^(?:why|how|opinion|analysis|explainer)\b"
+)
+
+CUBA_FOLLOWUP = rx(
+    r"^(?:(?:a|the)\s+)?(?:cuban?|nicaragua\w*|venezuelan?)\s+"
+    r"(?:official|officials|government|ministry|spokesperson|foreign ministry)\b.{0,80}"
+    r"\b(?:confirms?|confirmed|says?|said|denies|denied|claims?|claimed)\b.{0,120}"
+    r"\b(?:building|buildings|drones?|photos?|photographs?|defensive)\b"
+)
+
+def diplomatic_withdrawal(title):
+    t = clean(title)
+    return bool(DIPLO_PLACE.search(t) and DIPLO_MOVE.search(t) and not DIPLO_EXCLUDE.search(t))
+
+DEESCALATION_STATEMENT = rx(
+    r"\b(?:trump|white\s+house|pentagon|u\.s\.|us)\b.{0,65}"
+    r"\b(?:nothing\s+imminent|(?:rules?|ruled)\s+out|will\s+not\s+(?:attack|strike)|"
+    r"won't\s+(?:attack|strike)|(?:calls?|called)\s+off|(?:cancels?|cancelled|canceled)|"
+    r"(?:suspends?|suspended|delays?|delayed|postpones?|postponed|halts?|halted))\b"
+    r".{0,75}\b(?:iran\w*|cuba\w*|israel\w*|taiwan|china|chinese)\b|"
+    r"\b(?:trump|white\s+house|pentagon)\b.{0,65}"
+    r"\b(?:iran\w*|cuba\w*|israel\w*|taiwan)\b.{0,40}"
+    r"\b(?:nothing\s+imminent|no\s+(?:imminent\s+)?(?:strikes?|attacks?))\b"
+)
+
+def deescalation_statement(title):
+    t = clean(title)
+    return bool(
+        DEESCALATION_STATEMENT.search(t)
+        and re.search(r"\b(?:strikes?|attacks?|war|military|bombing|invasion)\b", t, re.I)
+        and not re.search(r"\?\s*$|\b(?:denies|denied)\b", t, re.I)
+    )
 
 def item_title(n):
     return str(n.get("title_original") or n.get("title") or n.get("title_pl") or "")
@@ -479,6 +591,56 @@ def fix_translation(original, text, *, headline=False):
     if re.search(r"\b(?:naval|sea)\s+mines?\b|\b(?:hit|hits|hitting|struck|striking)\s+mines?\b", o, re.I):
         s = re.sub(r"\bkopaln\w+\s+morsk\w+\b", "miny morskie", s, flags=re.I)
         s = re.sub(r"\bmorskie miny wybuchowe\b|\bminy wybuchowe morskie\b", "miny morskie", s, flags=re.I)
+    return correct_country_names(o, s)
+
+
+def correct_country_names(original, text):
+    """Poprawia zniekształcone nazwy państw zgodnie z oryginalnym nagłówkiem."""
+    import difflib
+    s = text
+    countries = [
+        (r"nicaragua", ["Nikaragua", "Nikaragui", "Nikaraguę", "Nikaraguą"], r"N[iy]k\w+|Nic\w+"),
+        (r"venezuela", ["Wenezuela", "Wenezueli", "Wenezuelę", "Wenezuelą"], r"[WV]enez\w+"),
+        (r"australia", ["Australia", "Australii", "Australię", "Australią"], r"Australi\w*"),
+        (r"indonesia", ["Indonezja", "Indonezji", "Indonezję", "Indonezją"], r"Indone[sz]\w*"),
+    ]
+    for english, forms, candidates in countries:
+        if not re.search(r"\b(?:" + english + r")\b", original, re.I):
+            continue
+
+        def replace(m):
+            word = m.group(0)
+            if not word[:1].isupper() or word.lower() in {f.lower() for f in forms}:
+                return word
+            low = word.lower()
+            if re.search(r"k(?:i|ie|a|iego|iej|ich|im|imi)$", low):
+                return word
+            best = max(forms, key=lambda f: difflib.SequenceMatcher(None, low, f.lower()).ratio())
+            if difflib.SequenceMatcher(None, low, best.lower()).ratio() < 0.82:
+                return word
+            for ending in ("ę", "ą"):
+                if low.endswith(ending):
+                    return next(f for f in forms if f.endswith(ending))
+            if low.endswith("a"):
+                return forms[0]
+            return best
+
+        s = re.sub(r"\b(?:" + candidates + r")\b", replace, s)
+
+    if re.search(r"\bkorea\b", original, re.I):
+        def korea(m):
+            adjective = m.group(1).lower()
+            base = "Północn" if adjective.startswith("północn") else "Południow"
+            if adjective.endswith("ej"):
+                form, adj = "Korei", base + "ej"
+            elif adjective.endswith("ą"):
+                before = s[:m.start()].lower()
+                form = "Koreą" if re.search(r"\b(?:z|ze|nad|pod|przed|między)\s+$", before) else "Koreę"
+                adj = base + "ą"
+            else:
+                form, adj = "Korea", base + "a"
+            return form + " " + adj
+        s = re.sub(r"\bKor(?:e|o|r)\s+((?:Północn|Południow)(?:a|ej|ą))\b", korea, s, flags=re.I)
     return s
 
 
