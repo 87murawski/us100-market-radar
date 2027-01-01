@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-01T23:06:12+00:00",
+  "updated_at": "2027-01-01T23:10:58+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -1504,14 +1504,6 @@
       "url": "https://www.financialjuice.com/News/9912480/White-House-tariff-terms-applicable-percentage-thresholds-to-Haiti-under-section-213a-of-CBERA-effective-through-Dec-31-2028.aspx?xy=rss",
       "published_at": "2026-12-31T04:43+01:00",
       "impact": 3
-    },
-    {
-      "id": "11c9c4cc93bf0974",
-      "title_original": "Google's Quiet AI Chip Surge Puts Nvidia Stock on Alert",
-      "title_pl": "Cichy wzrost chipów AI od Google stawia akcje Nvidia w stan gotowości",
-      "url": "https://finance.yahoo.com/technology/ai/articles/googles-quiet-ai-chip-surge-231016023.html?.tsrc=rss",
-      "published_at": "2026-12-31T00:10+01:00",
-      "impact": 2
     },
     {
       "id": "dc29bcbc085c0d1c",
