@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2027-01-01T17:25:40+01:00",
-  "updated_label": "Historia zaktualizowana: 01.01.2027 17:25 (czas PL)",
+  "updated_at": "2027-01-01T17:35:43+01:00",
+  "updated_label": "Historia zaktualizowana: 01.01.2027 17:35 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2027-01-01T15:41:15+00:00",
   "last_headline_attempt_at": "2027-01-01T15:41:15+00:00",
@@ -108,26 +108,6 @@
       "ai": "gemini"
     },
     {
-      "id": "d338687b4c3e5611",
-      "title_pl": "Nieoczekiwane ogłoszenie cła na miedź napędza rynek metali szlachetnych, a Hycroft Mining korzysta na wzroście cen",
-      "title_original": "Copper Tariff Announced Unexpectedly Boosts Precious Metals Market, Hycroft Mining Rides the Rally",
-      "summary_pl": "Informacja makroekonomiczna (Google News Geopolitics / NAI500), która może wpłynąć na nastroje na Nasdaq 100.",
-      "category": "RYNEK",
-      "impact": 1,
-      "direction": "SPADKOWY",
-      "wplyw": 1,
-      "wplyw_pl": "minimalny",
-      "wplyw_powod": "cła (spóźniona, agregator)",
-      "wplyw_spozniona": true,
-      "pierwsza_publikacja": "2027-01-01T12:20+00:00",
-      "sentiment_pl": "NIEKORZYSTNA",
-      "published_at": "2027-01-01T10:13+01:00",
-      "datetime_pl": "01.01.2027 10:13",
-      "source": "Google News Geopolitics / NAI500",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMG04bF9obTcydHF0Y0paOVZGejRoNV9YLTFmOXFjUkRELWY1T1V3dEVkZnp5TnlNMVRnRHBoNERlbnc5QXh2OERUclByVFVPVkc2bEZWeDZ1Q0E1aS1iOUk0bjIwcVNlRmd0T1c1LW1GUElITHAwMmFFQ2drTTdZLWJWLVc0TlpyaXhEYWF4d2VkUXNBdXpXYWxJU3dvMmJCZFBCTzN4Q0pUZDlacGtrUWZhUVd2RHZRSFVjTGF4WkZiWll0c3N4Nm5B?oc=5",
-      "ai": "fallback"
-    },
-    {
       "id": "29aeceae1735115a",
       "title_pl": "Według armii irańskiej 2 tankowce uderzyły w miny morskie i stanęły w płomieniach",
       "title_original": "Iranian Army: Two Tankers Catch Fire After Hitting Naval Mines",
@@ -206,6 +186,26 @@
       "source": "FinancialJuice",
       "url": "https://www.financialjuice.com/News/9913437/Ukmto-tanker-reports-explosion-from-unidentified-projectile-on-port-side.aspx?xy=rss",
       "ai": "gemini"
+    },
+    {
+      "id": "64d9f4bc0677a465",
+      "title_pl": "Stany Zjednoczone nakładają cła na import miedzi; ceny miedzi rosną o 5–13%",
+      "title_original": "U.S. Imposes Tariffs on Copper Imports; Copper Prices Surge Over 5% to 13%",
+      "summary_pl": "Nowe cła na surowce podnoszą koszty produkcji, co jest niekorzystne dla US100. Wzrost cen surowca lub lokalnych spółek nie oznacza korzyści dla indeksu.",
+      "category": "RYNEK",
+      "impact": 1,
+      "direction": "SPADKOWY",
+      "wplyw": 1,
+      "wplyw_pl": "minimalny",
+      "wplyw_powod": "cła na wąski sektor (spóźniona, agregator)",
+      "wplyw_spozniona": true,
+      "pierwsza_publikacja": "2027-01-01T16:35+00:00",
+      "sentiment_pl": "NIEKORZYSTNA",
+      "published_at": "2027-01-01T00:24+01:00",
+      "datetime_pl": "01.01.2027 00:24",
+      "source": "Google News Geopolitics / Longbridge",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4yb0lTNzBDQzhTdk1GX2cyTDJIaDViS1Z6SHgyQjRUZ01KNktJaWJiYkhTWDNXNllScDl4Vy0xUVNGRGk0bzdlSTdwWm44V3g0UXc?oc=5",
+      "ai": "fallback"
     },
     {
       "id": "d51fbb8902985a05",
@@ -4238,7 +4238,7 @@
       "date_pl": "piątek, 01.01.2027",
       "headline_pl": "Prezydent Trump zapowiada 35-procentowe cło na kanadyjski import samochodowy; Wywiad USA: Kuba i Nikaragua rozwijają systemy bezzałogowe",
       "headline_source": "fallback",
-      "items_sig": "aba68a1e912f",
+      "items_sig": "39ffd9749fd8",
       "items": [
         {
           "id": "04c77f206bcc2e56",
@@ -4341,26 +4341,6 @@
           "ai": "gemini"
         },
         {
-          "id": "d338687b4c3e5611",
-          "title_pl": "Nieoczekiwane ogłoszenie cła na miedź napędza rynek metali szlachetnych, a Hycroft Mining korzysta na wzroście cen",
-          "title_original": "Copper Tariff Announced Unexpectedly Boosts Precious Metals Market, Hycroft Mining Rides the Rally",
-          "summary_pl": "Informacja makroekonomiczna (Google News Geopolitics / NAI500), która może wpłynąć na nastroje na Nasdaq 100.",
-          "category": "RYNEK",
-          "impact": 1,
-          "direction": "SPADKOWY",
-          "wplyw": 1,
-          "wplyw_pl": "minimalny",
-          "wplyw_powod": "cła (spóźniona, agregator)",
-          "wplyw_spozniona": true,
-          "pierwsza_publikacja": "2027-01-01T12:20+00:00",
-          "sentiment_pl": "NIEKORZYSTNA",
-          "published_at": "2027-01-01T10:13+01:00",
-          "datetime_pl": "01.01.2027 10:13",
-          "source": "Google News Geopolitics / NAI500",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMG04bF9obTcydHF0Y0paOVZGejRoNV9YLTFmOXFjUkRELWY1T1V3dEVkZnp5TnlNMVRnRHBoNERlbnc5QXh2OERUclByVFVPVkc2bEZWeDZ1Q0E1aS1iOUk0bjIwcVNlRmd0T1c1LW1GUElITHAwMmFFQ2drTTdZLWJWLVc0TlpyaXhEYWF4d2VkUXNBdXpXYWxJU3dvMmJCZFBCTzN4Q0pUZDlacGtrUWZhUVd2RHZRSFVjTGF4WkZiWll0c3N4Nm5B?oc=5",
-          "ai": "fallback"
-        },
-        {
           "id": "29aeceae1735115a",
           "title_pl": "Według armii irańskiej 2 tankowce uderzyły w miny morskie i stanęły w płomieniach",
           "title_original": "Iranian Army: Two Tankers Catch Fire After Hitting Naval Mines",
@@ -4439,6 +4419,26 @@
           "source": "FinancialJuice",
           "url": "https://www.financialjuice.com/News/9913437/Ukmto-tanker-reports-explosion-from-unidentified-projectile-on-port-side.aspx?xy=rss",
           "ai": "gemini"
+        },
+        {
+          "id": "64d9f4bc0677a465",
+          "title_pl": "Stany Zjednoczone nakładają cła na import miedzi; ceny miedzi rosną o 5–13%",
+          "title_original": "U.S. Imposes Tariffs on Copper Imports; Copper Prices Surge Over 5% to 13%",
+          "summary_pl": "Nowe cła na surowce podnoszą koszty produkcji, co jest niekorzystne dla US100. Wzrost cen surowca lub lokalnych spółek nie oznacza korzyści dla indeksu.",
+          "category": "RYNEK",
+          "impact": 1,
+          "direction": "SPADKOWY",
+          "wplyw": 1,
+          "wplyw_pl": "minimalny",
+          "wplyw_powod": "cła na wąski sektor (spóźniona, agregator)",
+          "wplyw_spozniona": true,
+          "pierwsza_publikacja": "2027-01-01T16:35+00:00",
+          "sentiment_pl": "NIEKORZYSTNA",
+          "published_at": "2027-01-01T00:24+01:00",
+          "datetime_pl": "01.01.2027 00:24",
+          "source": "Google News Geopolitics / Longbridge",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4yb0lTNzBDQzhTdk1GX2cyTDJIaDViS1Z6SHgyQjRUZ01KNktJaWJiYkhTWDNXNllScDl4Vy0xUVNGRGk0bzdlSTdwWm44V3g0UXc?oc=5",
+          "ai": "fallback"
         },
         {
           "id": "d51fbb8902985a05",

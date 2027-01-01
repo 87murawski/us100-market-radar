@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-01T16:31:16+00:00",
+  "updated_at": "2027-01-01T16:35:43+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -598,7 +598,8 @@
     "04c77f206bcc2e56": "2027-01-01T15:31:18+00:00",
     "fae8be59fdd81d0f": "2027-01-01T15:31:18+00:00",
     "84ea492bdd9a7dd0": "2027-01-01T15:55:51+00:00",
-    "90b3a82046ef63d4": "2027-01-01T16:21:01+00:00"
+    "90b3a82046ef63d4": "2027-01-01T16:21:01+00:00",
+    "64d9f4bc0677a465": "2027-01-01T16:35:43+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -1182,7 +1183,8 @@
     "Cathie Wood’s ARK Kept Adding Taiwan Semiconductor Shares in Late 2026. TSM Stock Jumped 13% for the Year, Then Slid 7% in December": "Pod koniec 2026 r. spółka ARK Cathie Wood w dalszym ciągu zwiększała liczbę akcji tajwańskich półprzewodników. Akcje TSM wzrosły o 13% w ciągu roku, a następnie w grudniu spadły o 7%",
     "Declassified US intelligence assessment on drones: Cuba and Nicaragua developing uncrewed systems, rely heavily on China and possibly Russia for components and training": "Odtajniona ocena wywiadu USA na temat dronów: Kuba i Nikaragua opracowują systemy bez załogi i w dużym stopniu polegają na Chinach i prawdopodobnie Rosji w zakresie komponentów i szkoleń",
     "US intelligence assessment: North Korea has commissioned the upgrade of its drones, likely reacting to the precision and lethality of drones in Ukraine and Middle East": "Ocena wywiadu USA: Korea Północna zleciła modernizację swoich dronów, prawdopodobnie w reakcji na precyzję i śmiercionośność dronów na Ukrainie i na Bliskim Wschodzie",
-    "Two Indian seafarers missing after oil tanker attack in Strait of Hormuz": "Dwóch indyjskich marynarzy zaginęło po ataku tankowca w Cieśninie Ormuz"
+    "Two Indian seafarers missing after oil tanker attack in Strait of Hormuz": "Dwóch indyjskich marynarzy zaginęło po ataku tankowca w Cieśninie Ormuz",
+    "U.S. Imposes Tariffs on Copper Imports; Copper Prices Surge Over 5% to 13%": "Stany Zjednoczone nakładają cła na import miedzi; ceny miedzi rosną o 5–13%"
   },
   "notified_events": [
     {
@@ -2876,6 +2878,14 @@
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRHlzWElvc0l5TGJVazRlM2tYdHpQWEtGdUppNUFTWWVFMU1ibzlJd3REMVRsczhsYXgxaFlpX2psdExZc2pWR1gySmw1NzZzRXJEai1pR1BURy13VUJiUVAtMUxJN3JuVEpxUHI5eVdkdGI2NHJnT0Joa0FYMUNUOG1VYWZiOHV6RWJYSFNucWFZQnNxNjctUkhid2tjcWs?oc=5",
       "published_at": "2026-12-31T21:02+01:00",
       "impact": 2
+    },
+    {
+      "id": "64d9f4bc0677a465",
+      "title_original": "U.S. Imposes Tariffs on Copper Imports; Copper Prices Surge Over 5% to 13%",
+      "title_pl": "Stany Zjednoczone nakładają cła na import miedzi; ceny miedzi rosną o 5–13%",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4yb0lTNzBDQzhTdk1GX2cyTDJIaDViS1Z6SHgyQjRUZ01KNktJaWJiYkhTWDNXNllScDl4Vy0xUVNGRGk0bzdlSTdwWm44V3g0UXc?oc=5",
+      "published_at": "2027-01-01T00:24+01:00",
+      "impact": 1
     }
   ],
   "push_retry": {}
