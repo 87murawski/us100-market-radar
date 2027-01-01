@@ -487,6 +487,24 @@ def _headline_score(n: dict) -> tuple[int, str]:
 
 def base_score(n: dict) -> tuple[int, str]:
     result = _headline_score(n)
+    if not n.get("synthetic"):
+        import news_relevance_20270101 as nr
+        title = _text(n)
+        reason = nr.noise(title)
+        if reason:
+            return 1, reason
+        if nr.violation(title):
+            # Naruszenie zawieszenia broni nie jest podpisaniem nowego porozumienia.
+            # Bezpośredni nowy atak zachowuje ocenę poważnego wydarzenia wojskowego.
+            direct = any(_direct_event(h) and DIRECT_WAR.search(h) for h, _ in
+                         [_head(seg) for seg in (_segments(_clean_news(title)) or [title])])
+            if direct or result[1] in ("poważny atak wojskowy", "zagrożenie dla szlaku dostaw energii") or re.search(r"\b(?:launches?|launched|invades?|invaded|declares? war)\b", title, re.I):
+                return result
+            if PEACE.search(title.lower()) or re.search(r"cease[ -]?fire|peace (?:deal|agreement)|\btruce\b", title, re.I):
+                if re.match(r"^(?:(?:financialjuice|reuters|bloomberg|breaking)\s*:\s*)*(?:nasdaq|s&p|dow|wall street|stocks|stock futures|us stocks)\b", title, re.I):
+                    return result
+                return 3, "zerwanie lub naruszenie zawieszenia broni"
+
     if not n.get("synthetic") and result[0] > 3 and _tariff_clarified(n):
         return 3, "cła ograniczone lub skorygowane późniejszym wyjaśnieniem"
     return result

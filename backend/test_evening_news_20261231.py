@@ -76,7 +76,8 @@ class EveningNewsTest(unittest.TestCase):
                     self.assertTrue(news_filter.classify(t)["keep"], t)
 
     def test_year_is_not_mistaken_for_stock_pick_list(self):
-        self.assertTrue(news_filter.classify("Wall Street ends 2026 higher as AI stocks rally")["keep"])
+        self.assertFalse(news_filter.classify("Wall Street ends 2026 higher as AI stocks rally")["keep"])
+        self.assertTrue(news_filter.classify("Wall Street rallies today as AI stocks surge")["keep"])
         self.assertFalse(news_filter.classify("5 tech stocks to buy before the new year")["keep"])
         self.assertEqual(shared_news_score.direction("3 AI stocks you should buy"), q.NEUTRAL)
 
@@ -172,7 +173,13 @@ class EveningNewsTest(unittest.TestCase):
         }
         for t, expected in cases.items():
             with self.subTest(t=t):
-                out = news_events.cleanup([self.item(t)])[0]
+                cleaned = news_events.cleanup([self.item(t)])
+                if not cleaned:
+                    # Podsumowania zakończonego okresu są ukrywane, ale ich ocena pozostaje poprawna.
+                    self.assertEqual("podsumowanie wcześniejszych danych gospodarczych", q.noise_reason(t))
+                    out = q.correct(self.item(t))
+                else:
+                    out = cleaned[0]
                 self.assertEqual(out["direction"], expected)
                 self.assertEqual(out["sentiment_pl"], q.LABELS[expected])
                 self.assertEqual(shared_news_score.direction(t), expected)

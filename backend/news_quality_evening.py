@@ -214,6 +214,11 @@ def noise_reason(title):
     t = norm(title)
     if not t:
         return ""
+    import news_relevance_20270101
+    recent_noise = news_relevance_20270101.noise(t)
+    if recent_noise:
+        return recent_noise
+
     # Nie zmieniaj konkretnych odczytów makro USA.
     if re.search(r"\bactual\s*[:=]?\s*[+\-]?\d", t, re.I):
         return ""

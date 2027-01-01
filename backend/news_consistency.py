@@ -137,6 +137,8 @@ def reconcile(n: dict) -> bool:
     for k in ("title_pl", "summary_pl"):
         if isinstance(n.get(k), str):
             n[k] = clean_artifacts(n[k], original)
+            if k == "title_pl" and n[k]:
+                n[k] = n[k].rstrip().rstrip(":").rstrip()
 
     d = str(n.get("direction") or "").upper()
     if d not in ("WZROSTOWY", "SPADKOWY", "NEUTRALNY"):
