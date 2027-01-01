@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-01T20:55:49+00:00",
+  "updated_at": "2027-01-01T21:01:33+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -623,7 +623,8 @@
     "23bf99546045dd77": "2027-01-01T19:31:15+00:00",
     "1d328e02a4758fb7": "2027-01-01T19:51:01+00:00",
     "e8ab8f63bea68264": "2027-01-01T20:01:31+00:00",
-    "66ca1ff2ecb52707": "2027-01-01T20:01:31+00:00"
+    "66ca1ff2ecb52707": "2027-01-01T20:01:31+00:00",
+    "4a8b1ed938e197e9": "2027-01-01T21:01:33+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -2771,7 +2772,7 @@
     {
       "id": "23bf99546045dd77",
       "title_original": "An Nvidia Inspector Was “Paid Off,” a Lawsuit Claims. Super Micro Has More to Lose From It",
-      "title_pl": "Pozew twierdzi, że inspektor Nvidii został przekupiony",
+      "title_pl": "Inspektor Nvidii został „przekupiony” według pozwu, a Super Micro ma w tym większy udział",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQclhRckNlaDhsVWhQRGp5QnkyYUEyN3I5b2FyV0k5OHMzeTZWMW52dGZTYjlhMVdHM29mbDctZGpiZllyNTlhNjJYV0tzakQ3R3E4bldIazdBd1l5bVRpWnZUMVo4X0ZuZ0RRVktoTXUwNGt0Qkx3WkoxbC1WX0Nwd0NMcGN1Z2pKRUw5YnpBTnlRRVRaWFBKdGhrVTB6UEE?oc=5",
       "published_at": "2027-01-01T10:00+01:00",
       "impact": 2
@@ -2779,7 +2780,7 @@
     {
       "id": "dd08e4b9a380f5f9",
       "title_original": "3 charged with allegedly diverting Nvidia chips to China for Megaspeed in elaborate scheme - ABC News",
-      "title_pl": "Trzy osoby oskarżone o przemyt chipów Nvidia do Chin",
+      "title_pl": "Trzy osoby oskarżone o przemyt chipów Nvidia do Chin w ramach skomplikowanego procederu",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQd3lQeXMtRDI4UldPd2dhVmUxZXhScmk2S0JLTFc2cHg3c1hQNm84Zmh2X1N6UlhwQ1VYVzhVOXZmaC1ZN1N0TThBVnh4VExSODNwd3FnOGhwM19rRjFibjJTeHNydktEbmVxRVVHenhJeUloa2U3YUw0RDljTWl0VmZPNzZkaHMzVTdSR2JLaFBzZ2ZYUi1QbkZRd29xUFVDS0ZSZGJn0gGrAUFVX3lxTE5pQV9Lel9XVHRuaUFUSG9oeHg2SlJxSlZVdzg1cGJWUmNYR0h6emg3UnMwQXBGRURhN2lldktYWUdQZ01rNjg3dWlWVkZGMzhybm8tbU5KMEExREhyNzUzTmM4VW9ua0lmeDliRkRfLW5iQnVHRTl6ZHE4U0MxSlI0V29idDhhbFZVdUlMeHZmNFY1cFFuSGtrejRjU1JfMWFGNUxIMGpITnAtTQ?oc=5",
       "published_at": "2027-01-01T12:36+01:00",
       "impact": 2
@@ -2799,6 +2800,14 @@
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTlRucG8yb2pMNHB4bHpSOFR4cGVaSF9yMGpoNGtvdDZEUXBpSktYYTl2blJrcWk5RFdhUndoay1vT0F4bjJGWXVkQTJpWTU5b05oZVgzNWNEd0NZMWxXZ3RsREZycVRhZHplaXhIS0lqRjB0ZDJQMlVKYW8tWEtZcTVZT0Z5bnc2UE9uWDlBZEJQYzN6LVQ4VXpobllLU01VMkZQcVlzVXV6anp1SE1YMnlEbVFLRVhu?oc=5",
       "published_at": "2027-01-01T15:00+01:00",
       "impact": 3
+    },
+    {
+      "id": "4a8b1ed938e197e9",
+      "title_original": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
+      "title_pl": "Wielka Brytania wycofuje personel ambasady z Iranu w obliczu możliwych uderzeń militarnych USA",
+      "url": "https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html",
+      "published_at": "2027-01-01T21:58+01:00",
+      "impact": 2
     }
   ],
   "push_retry": {}
