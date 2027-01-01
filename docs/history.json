@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2027-01-01T10:05:52+01:00",
-  "updated_label": "Historia zaktualizowana: 01.01.2027 10:05 (czas PL)",
+  "updated_at": "2027-01-01T10:11:01+01:00",
+  "updated_label": "Historia zaktualizowana: 01.01.2027 10:11 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2027-01-01T08:59:33+00:00",
   "last_headline_attempt_at": "2027-01-01T08:59:33+00:00",
@@ -209,9 +209,9 @@
     },
     {
       "id": "87f6964f1eeb77ee",
-      "title_pl": "Emir Kataru i Trump rozmawiali o działaniach dyplomatycznych",
+      "title_pl": "Emir Kataru i prezydent Trump rozmawiali telefonicznie o deeskalacji konfliktu",
       "title_original": "Qatari Emir and Trump discuss in phone call diplomatic efforts to de-escalate and prevent widening of regional conflict - Amiri Diwan",
-      "summary_pl": "Próby deeskalacji konfliktu regionalnego mogą ograniczyć presję na wzrost cen ropy i aktywów bezpiecznych.",
+      "summary_pl": "Dyplomatyczne próby ograniczenia napięć na Bliskim Wschodzie mogą złagodzić presję na ropę.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -4568,7 +4568,7 @@
       "date_pl": "czwartek, 31.12.2026",
       "headline_pl": "Biały Dom: Podniesienie cła na kanadyjskie samochody osobowe do 35%; Rentowność 10-letnich obligacji USA rośnie powyżej 5",
       "headline_source": "fallback",
-      "items_sig": "eeb6f232238c",
+      "items_sig": "f6ed5b0e42c4",
       "items": [
         {
           "id": "32abdf71a4d555e4",
@@ -4632,9 +4632,9 @@
         },
         {
           "id": "87f6964f1eeb77ee",
-          "title_pl": "Emir Kataru i Trump rozmawiali o działaniach dyplomatycznych",
+          "title_pl": "Emir Kataru i prezydent Trump rozmawiali telefonicznie o deeskalacji konfliktu",
           "title_original": "Qatari Emir and Trump discuss in phone call diplomatic efforts to de-escalate and prevent widening of regional conflict - Amiri Diwan",
-          "summary_pl": "Próby deeskalacji konfliktu regionalnego mogą ograniczyć presję na wzrost cen ropy i aktywów bezpiecznych.",
+          "summary_pl": "Dyplomatyczne próby ograniczenia napięć na Bliskim Wschodzie mogą złagodzić presję na ropę.",
           "category": "RYNEK",
           "impact": 3,
           "direction": "NEUTRALNY",
