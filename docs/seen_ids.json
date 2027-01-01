@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-01T05:31:17+00:00",
+  "updated_at": "2027-01-01T05:35:43+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -556,7 +556,8 @@
     "9c0f84b3daefa755": "2026-12-31T23:25:51+00:00",
     "96ff559bd62380b5": "2027-01-01T01:01:31+00:00",
     "0e890bafab9b45d1": "2027-01-01T02:01:32+00:00",
-    "c23e539ff9c729ad": "2027-01-01T02:21:02+00:00"
+    "c23e539ff9c729ad": "2027-01-01T02:21:02+00:00",
+    "fbcaf84f47d1c4ce": "2027-01-01T05:35:43+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -1100,14 +1101,10 @@
     "Trump imposes tariff on refined copper imports; prices surge on metal markets": "Trump nakłada cła na import rafinowanej miedzi; ceny na rynkach metali gwałtownie rosną",
     "S&P 500 Snapshot: Index Posts 6.1% Annual Gain": "Migawka S&P 500: wpisy w indeksie 6,1% roczny zysk",
     "Trump: likely to strike a deal with Canada": "Trump: prawdopodobnie podpisze porozumienie z Kanadą",
-    "3 U.S. Manufacturing Stocks With Pricing Power as Copper Tariffs Raise Costs": "3 Amerykańskie akcje produkcyjne mają siłę cenową, ponieważ cła na miedź podnoszą koszty"
+    "3 U.S. Manufacturing Stocks With Pricing Power as Copper Tariffs Raise Costs": "3 Amerykańskie akcje produkcyjne mają siłę cenową, ponieważ cła na miedź podnoszą koszty",
+    "Nasdaq, Dow Jones, S&P 500 Fall for Fourth Session as Wall Street Ends 2026 Lower; 3 Factors Behind the Sell-Off": "Nasdaq, Dow Jones, S&P 500 spadają na czwartą sesję wraz ze spadkiem na Wall Street w 2026 r.; 3 czynniki stojące za wyprzedażą"
   },
   "notified_events": [
-    {
-      "id": "e115b76ab63ef96b",
-      "title": "CXMT shares rise after U.S. removes it from Chinese military blacklist",
-      "at": "2026-12-29T05:31:26+00:00"
-    },
     {
       "id": "80baaf167fbc72a0",
       "title": "China's foreign minister: we continue advancing peace talks and political resolution of hotspot issues",
@@ -2721,7 +2718,7 @@
     {
       "id": "87f6964f1eeb77ee",
       "title_original": "Qatari Emir and Trump discuss in phone call diplomatic efforts to de-escalate and prevent widening of regional conflict - Amiri Diwan",
-      "title_pl": "Emir Kataru i Trump rozmawiają o deeskalacji konfliktu",
+      "title_pl": "Emir Kataru i Trump rozmawiali o działaniach dyplomatycznych",
       "url": "https://www.financialjuice.com/News/9913269/Qatari-Emir-and-Trump-discuss-in-phone-call-diplomatic-efforts-to-de-escalate-and-prevent-widening-of-regional-conflict---Amiri-Diwan.aspx?xy=rss",
       "published_at": "2026-12-31T21:24+01:00",
       "impact": 3
@@ -2809,7 +2806,7 @@
     {
       "id": "32abdf71a4d555e4",
       "title_original": "Stocks Slide as Oil Surges on Fresh War Worries",
-      "title_pl": "Akcje spadają, a ropę windowane przez obawy przed wojną",
+      "title_pl": "Spadek akcji z powodu wzrostu cen ropy naftowej na tle obaw o wojnę",
       "url": "https://finance.yahoo.com/video/stocks-slide-oil-surges-fresh-214525292.html?.tsrc=rss",
       "published_at": "2026-12-31T22:45+01:00",
       "impact": 1
@@ -2868,6 +2865,14 @@
       "title_pl": "Ropa w górę o 7% wobec rozważań USA o uderzeniach na Iran",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSmZlRkUxeUhCYnh3SUdHNXBfekZNYm5lbDN3ZmZWYjlrNnJBTEo2NWdqRk1kWHV4akltVGM5bGUxNGpxZEdlWlp1dDIyM1hYUWdSNVVxMDhiUzNNX0NyQTBPS3NKMDVNTkkxaTZYSmNGODhwckFRSjMwVi1weUVoNzJZYzU1Z3dwTUFqVVlTS1FMX0NaaEdtVGlFcURoZXJod19J?oc=5",
       "published_at": "2027-01-01T01:58+01:00",
+      "impact": 1
+    },
+    {
+      "id": "fbcaf84f47d1c4ce",
+      "title_original": "Nasdaq, Dow Jones, S&P 500 Fall for Fourth Session as Wall Street Ends 2026 Lower; 3 Factors Behind the Sell-Off",
+      "title_pl": "Nasdaq, Dow Jones, S&P 500 spadają na czwartą sesję wraz ze spadkiem na Wall Street w 2026 r.; 3 czynniki stojące za wyprzedażą",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOMFlGTjdjV0t2TDFQc3hfc3J3Z1pZbHV5NFhaWXo0eEVQb1dKYWk0eWMzTl8yNE5acjVfX0R4d213aHNaQ29TNXNTbDJwaGVmNU5OMTZrMGNvNlJZZVd3SDdqYlZheUpLRFpwTWNGS1h2d1kyVFItcDRPd19XbUx4ZVVuaFRad0RpZmg3MTA2MDUwTE1lYWJtTzFacS1lcFRGNGx6SzFBcFByZFBGN1JRYU9kemVUTDVEdldHMkRoNFRJcjRTeVY0aEFUMDIwZVUyYTlSdWJSNVIxd0d0VlhoQ1Yybmh1ZHZwSHc?oc=5",
+      "published_at": "2027-01-01T06:17+01:00",
       "impact": 1
     }
   ],
