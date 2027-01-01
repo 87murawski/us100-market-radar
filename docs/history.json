@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2027-01-01T07:23:01+01:00",
-  "updated_label": "Historia zaktualizowana: 01.01.2027 07:23 (czas PL)",
+  "updated_at": "2027-01-01T07:40:57+01:00",
+  "updated_label": "Historia zaktualizowana: 01.01.2027 07:40 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2027-01-01T05:46:01+00:00",
   "last_headline_attempt_at": "2027-01-01T05:46:01+00:00",
@@ -129,9 +129,9 @@
     },
     {
       "id": "32abdf71a4d555e4",
-      "title_pl": "Spadek akcji z powodu wzrostu cen ropy naftowej na tle obaw o wojnę",
+      "title_pl": "Spadek akcji w USA przez wzrost cen ropy i obawy wojenne",
       "title_original": "Stocks Slide as Oil Surges on Fresh War Worries",
-      "summary_pl": "Napięcia na Bliskim Wschodzie i obawy o stopy procentowe negatywnie wpływają na nastroje wokół spółek technologicznych.",
+      "summary_pl": "Napięcia na Bliskim Wschodzie i obawy o podwyżki stóp Fed obciążają sentyment wokół US100.",
       "category": "RYNEK",
       "impact": 1,
       "direction": "SPADKOWY",
@@ -289,9 +289,9 @@
     },
     {
       "id": "d7eb908cd320b4d0",
-      "title_pl": "Przedstawiciele Fed sygnalizują wsparcie dla przyszłych podwyżek stóp procentowych w celu ograniczenia inflacji",
+      "title_pl": "Urzędnicy Fed sygnalizują poparcie dla przyszłych podwyżek stóp procentowych celem stłumienia inflacji",
       "title_original": "Fed officials signal support for future interest rate hikes to curb inflation",
-      "summary_pl": "Informacja makroekonomiczna (Google News Fed / cbs19.tv), która może wpłynąć na nastroje na Nasdaq 100.",
+      "summary_pl": "Jastrzębie sygnały z banku centralnego obniżają apetyt na ryzyko na rynku akcji.",
       "category": "MAKRO",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -305,7 +305,7 @@
       "datetime_pl": "31.12.2026 19:55",
       "source": "Google News Fed / cbs19.tv",
       "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNWlJoM3pHcElEamJVUVh0RGtnQjNSTWRsdVJPT2dwMmxYTTlPdTZOUTVZNHlOUmtOa1NvSlV4LVVnWGdpcms3c3J2UExqR2pGUjl5cVdTOGsxUUFfSTF1ME1SRGE0d0tmUUg1ckZQT18zYWc0NTNfZF9zdGZoVWRBS2dwTU4tWWdUaEpoS1o4ei1pMFVXbDJzdDFSNi0yUzAwUGpTVGR0bnlDTGh1R1ZKYzFJU3pZVDJLeGpHRlMtcEUzRDM2WUIycXBNaEZNekR1c1l0WDNwSUVJMmFOdGNPUlRneUMtMlBzQUk0Ug?oc=5",
-      "ai": "fallback"
+      "ai": "gemini"
     },
     {
       "market_contradiction": true,
@@ -4589,13 +4589,13 @@
       "date_pl": "czwartek, 31.12.2026",
       "headline_pl": "Rentowność 10-letnich obligacji USA rośnie powyżej 5; Linie lotnicze zawieszają loty na Kubę po amerykańskich uderzeniach militarnych",
       "headline_source": "fallback",
-      "items_sig": "ab1f40fd1fff",
+      "items_sig": "e825b4249a55",
       "items": [
         {
           "id": "32abdf71a4d555e4",
-          "title_pl": "Spadek akcji z powodu wzrostu cen ropy naftowej na tle obaw o wojnę",
+          "title_pl": "Spadek akcji w USA przez wzrost cen ropy i obawy wojenne",
           "title_original": "Stocks Slide as Oil Surges on Fresh War Worries",
-          "summary_pl": "Napięcia na Bliskim Wschodzie i obawy o stopy procentowe negatywnie wpływają na nastroje wokół spółek technologicznych.",
+          "summary_pl": "Napięcia na Bliskim Wschodzie i obawy o podwyżki stóp Fed obciążają sentyment wokół US100.",
           "category": "RYNEK",
           "impact": 1,
           "direction": "SPADKOWY",
@@ -4753,9 +4753,9 @@
         },
         {
           "id": "d7eb908cd320b4d0",
-          "title_pl": "Przedstawiciele Fed sygnalizują wsparcie dla przyszłych podwyżek stóp procentowych w celu ograniczenia inflacji",
+          "title_pl": "Urzędnicy Fed sygnalizują poparcie dla przyszłych podwyżek stóp procentowych celem stłumienia inflacji",
           "title_original": "Fed officials signal support for future interest rate hikes to curb inflation",
-          "summary_pl": "Informacja makroekonomiczna (Google News Fed / cbs19.tv), która może wpłynąć na nastroje na Nasdaq 100.",
+          "summary_pl": "Jastrzębie sygnały z banku centralnego obniżają apetyt na ryzyko na rynku akcji.",
           "category": "MAKRO",
           "impact": 3,
           "direction": "SPADKOWY",
@@ -4769,7 +4769,7 @@
           "datetime_pl": "31.12.2026 19:55",
           "source": "Google News Fed / cbs19.tv",
           "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNWlJoM3pHcElEamJVUVh0RGtnQjNSTWRsdVJPT2dwMmxYTTlPdTZOUTVZNHlOUmtOa1NvSlV4LVVnWGdpcms3c3J2UExqR2pGUjl5cVdTOGsxUUFfSTF1ME1SRGE0d0tmUUg1ckZQT18zYWc0NTNfZF9zdGZoVWRBS2dwTU4tWWdUaEpoS1o4ei1pMFVXbDJzdDFSNi0yUzAwUGpTVGR0bnlDTGh1R1ZKYzFJU3pZVDJLeGpHRlMtcEUzRDM2WUIycXBNaEZNekR1c1l0WDNwSUVJMmFOdGNPUlRneUMtMlBzQUk0Ug?oc=5",
-          "ai": "fallback"
+          "ai": "gemini"
         },
         {
           "market_contradiction": true,
