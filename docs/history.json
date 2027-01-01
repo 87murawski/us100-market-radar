@@ -1,12 +1,32 @@
 {
   "schema": 1,
-  "updated_at": "2027-01-01T19:28:32+01:00",
-  "updated_label": "Historia zaktualizowana: 01.01.2027 19:28 (czas PL)",
+  "updated_at": "2027-01-01T19:41:04+01:00",
+  "updated_label": "Historia zaktualizowana: 01.01.2027 19:41 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2027-01-01T17:41:21+00:00",
-  "last_headline_attempt_at": "2027-01-01T17:41:21+00:00",
+  "last_headline_ai_at": "2027-01-01T18:41:04+00:00",
+  "last_headline_attempt_at": "2027-01-01T18:41:04+00:00",
   "last_history_translation_at": "2026-12-30T18:05:55+00:00",
   "items": [
+    {
+      "id": "50cd09780a0d29c5",
+      "title_pl": "UKMTO: niezidentyfikowany pocisk dotarł do morza w pobliżu tankowca",
+      "title_original": "UKMTO: unidentified projectile reaches sea near tanker",
+      "summary_pl": "Według doniesień doszło do incydentu zagrażającego bezpieczeństwu statków. Ryzyko zakłóceń dostaw i droższej ropy jest niekorzystne dla US100.",
+      "category": "WAŻNE",
+      "impact": 4,
+      "direction": "SPADKOWY",
+      "wplyw": 4,
+      "wplyw_pl": "wysoki",
+      "wplyw_powod": "zagrożenie dla szlaku dostaw energii",
+      "wplyw_spozniona": false,
+      "pierwsza_publikacja": "2027-01-01T18:41+00:00",
+      "sentiment_pl": "NIEKORZYSTNA",
+      "published_at": "2027-01-01T19:38+01:00",
+      "datetime_pl": "01.01.2027 19:38",
+      "source": "FinancialJuice",
+      "url": "https://www.financialjuice.com/News/9913778/UKMTO-unidentified-projectile-reaches-sea-near-tanker.aspx?xy=rss",
+      "ai": "fallback"
+    },
     {
       "id": "689d1d79aefe4232",
       "title_pl": "Wielka Brytania czasowo wycofała swój personel z Iranu z obaw o bezpieczeństwo",
@@ -25,7 +45,7 @@
       "datetime_pl": "01.01.2027 19:06",
       "source": "FinancialJuice",
       "url": "https://www.financialjuice.com/News/9913767/UK-foreign-office-UK-personnel-in-Iran-temporarily-pulled-amid-security-concerns.aspx?xy=rss",
-      "ai": "fallback"
+      "ai": "gemini"
     },
     {
       "id": "1cfe5afd80ecc29e",
@@ -71,7 +91,7 @@
       "id": "0e890bafab9b45d1",
       "title_pl": "Trump: prawdopodobne zawarcie umowy z Kanadą",
       "title_original": "Trump: likely to strike a deal with Canada",
-      "summary_pl": "Możliwość porozumienia handlowego może złagodzić napięcia w relacjach gospodarczych.",
+      "summary_pl": "Możliwość porozumienia handlowego ogranicza obawy inwestorów.",
       "category": "RYNEK",
       "impact": 2,
       "direction": "WZROSTOWY",
@@ -209,9 +229,9 @@
     },
     {
       "id": "87f6964f1eeb77ee",
-      "title_pl": "Emir Kataru i Trump rozmawiali o dyplomatycznych wysiłkach deeskalacji",
+      "title_pl": "Emir Kataru i Trump rozmawiają o deeskalacji konfliktu",
       "title_original": "Qatari Emir and Trump discuss in phone call diplomatic efforts to de-escalate and prevent widening of regional conflict - Amiri Diwan",
-      "summary_pl": "Rozmowy o deeskalacji w regionie mogą ograniczyć presję na rynki surowcowe i akcje.",
+      "summary_pl": "Wiadomość nie wskazuje obecnie jednoznacznego kierunku dla US100.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "NEUTRALNY",
@@ -4156,10 +4176,30 @@
     {
       "date": "2027-01-01",
       "date_pl": "piątek, 01.01.2027",
-      "headline_pl": "Prezydent Trump zapowiada 35-procentowe cło na kanadyjski import samochodowy",
-      "headline_source": "fallback",
-      "items_sig": "9e52af788ad2",
+      "headline_pl": "Trump zapowiada cła na kanadyjskie samochody, a na Bliskim Wschodzie rosną napięcia wokół tankowców",
+      "headline_source": "gemini",
+      "items_sig": "7f7f67bf92a2",
       "items": [
+        {
+          "id": "50cd09780a0d29c5",
+          "title_pl": "UKMTO: niezidentyfikowany pocisk dotarł do morza w pobliżu tankowca",
+          "title_original": "UKMTO: unidentified projectile reaches sea near tanker",
+          "summary_pl": "Według doniesień doszło do incydentu zagrażającego bezpieczeństwu statków. Ryzyko zakłóceń dostaw i droższej ropy jest niekorzystne dla US100.",
+          "category": "WAŻNE",
+          "impact": 4,
+          "direction": "SPADKOWY",
+          "wplyw": 4,
+          "wplyw_pl": "wysoki",
+          "wplyw_powod": "zagrożenie dla szlaku dostaw energii",
+          "wplyw_spozniona": false,
+          "pierwsza_publikacja": "2027-01-01T18:41+00:00",
+          "sentiment_pl": "NIEKORZYSTNA",
+          "published_at": "2027-01-01T19:38+01:00",
+          "datetime_pl": "01.01.2027 19:38",
+          "source": "FinancialJuice",
+          "url": "https://www.financialjuice.com/News/9913778/UKMTO-unidentified-projectile-reaches-sea-near-tanker.aspx?xy=rss",
+          "ai": "fallback"
+        },
         {
           "id": "689d1d79aefe4232",
           "title_pl": "Wielka Brytania czasowo wycofała swój personel z Iranu z obaw o bezpieczeństwo",
@@ -4178,7 +4218,7 @@
           "datetime_pl": "01.01.2027 19:06",
           "source": "FinancialJuice",
           "url": "https://www.financialjuice.com/News/9913767/UK-foreign-office-UK-personnel-in-Iran-temporarily-pulled-amid-security-concerns.aspx?xy=rss",
-          "ai": "fallback"
+          "ai": "gemini"
         },
         {
           "id": "1cfe5afd80ecc29e",
@@ -4224,7 +4264,7 @@
           "id": "0e890bafab9b45d1",
           "title_pl": "Trump: prawdopodobne zawarcie umowy z Kanadą",
           "title_original": "Trump: likely to strike a deal with Canada",
-          "summary_pl": "Możliwość porozumienia handlowego może złagodzić napięcia w relacjach gospodarczych.",
+          "summary_pl": "Możliwość porozumienia handlowego ogranicza obawy inwestorów.",
           "category": "RYNEK",
           "impact": 2,
           "direction": "WZROSTOWY",
@@ -4325,9 +4365,9 @@
     {
       "date": "2026-12-31",
       "date_pl": "czwartek, 31.12.2026",
-      "headline_pl": "Wzrost rentowności obligacji USA, obawy o stopy procentowe Fed oraz sytuacja wokół sektora technologicznego",
+      "headline_pl": "Spadki na rynkach przez wyższe rentowności obligacji, obawy o stopy Fed oraz cła na kanadyjskie auta",
       "headline_source": "gemini",
-      "items_sig": "5a1d2a02cd3a",
+      "items_sig": "a2d0b56159a8",
       "items": [
         {
           "id": "32abdf71a4d555e4",
@@ -4371,9 +4411,9 @@
         },
         {
           "id": "87f6964f1eeb77ee",
-          "title_pl": "Emir Kataru i Trump rozmawiali o dyplomatycznych wysiłkach deeskalacji",
+          "title_pl": "Emir Kataru i Trump rozmawiają o deeskalacji konfliktu",
           "title_original": "Qatari Emir and Trump discuss in phone call diplomatic efforts to de-escalate and prevent widening of regional conflict - Amiri Diwan",
-          "summary_pl": "Rozmowy o deeskalacji w regionie mogą ograniczyć presję na rynki surowcowe i akcje.",
+          "summary_pl": "Wiadomość nie wskazuje obecnie jednoznacznego kierunku dla US100.",
           "category": "RYNEK",
           "impact": 3,
           "direction": "NEUTRALNY",

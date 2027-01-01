@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-01T18:35:46+00:00",
+  "updated_at": "2027-01-01T18:41:04+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -609,7 +609,9 @@
     "67de4cf87cec2453": "2027-01-01T17:55:51+00:00",
     "966d97c1befcbe8d": "2027-01-01T18:01:33+00:00",
     "0be2b462f01563d6": "2027-01-01T18:11:03+00:00",
-    "689d1d79aefe4232": "2027-01-01T18:28:32+00:00"
+    "689d1d79aefe4232": "2027-01-01T18:28:32+00:00",
+    "50cd09780a0d29c5": "2027-01-01T18:41:04+00:00",
+    "3cd9fbc54727a7a9": "2027-01-01T18:41:04+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -787,7 +789,8 @@
     "b5f66ec8a6cb4a61": "2027-01-01T09:21:01+00:00",
     "054b5ae0ce029a3c": "2027-01-01T09:21:01+00:00",
     "b10bba682445ab28": "2027-01-01T09:21:01+00:00",
-    "e0331058f101fb10": "2027-01-01T15:01:28+00:00"
+    "e0331058f101fb10": "2027-01-01T15:01:28+00:00",
+    "50cd09780a0d29c5": "2027-01-01T18:41:04+00:00"
   },
   "translations": {
     "Stock Market Today, Dec. 28: Markets Weigh Cuba Strike and Trump’s Chip Bill Reversal as Final Trading Week Begins": "Giełda dzisiaj, 28 grudnia: Rynki grożą strajkiem Kuby i cofnięciem ustawy o chipach Trumpa wraz z rozpoczęciem ostatniego tygodnia handlowego",
@@ -1202,7 +1205,9 @@
     "Dollar Rallies on Crude Oil Strength and Soaring T-Note Yields": "Dolar zyskuje na sile ropy naftowej i rosnących rentownościach obligacji T",
     "NVIDIA Corporation (NVDA) stock price, news, quote and history": "Ceny akcji NVIDIA Corporation (NVDA), aktualności, notowania i historia",
     "China cuts import tariffs on 936 goods below MFN rates from Jan. 1": "Od 1 stycznia Chiny obniżają cła importowe na 936 towarów poniżej stawek KNU",
-    "UK foreign office: UK personnel in Iran temporarily pulled amid security concerns": "Ministerstwo Spraw Zagranicznych Wielkiej Brytanii: Personel Wielkiej Brytanii w Iranie tymczasowo wycofany ze względów bezpieczeństwa"
+    "UK foreign office: UK personnel in Iran temporarily pulled amid security concerns": "Ministerstwo Spraw Zagranicznych Wielkiej Brytanii: Personel Wielkiej Brytanii w Iranie tymczasowo wycofany ze względów bezpieczeństwa",
+    "UKMTO: unidentified projectile reaches sea near tanker": "UKMTO: niezidentyfikowany pocisk dotarł do morza w pobliżu tankowca",
+    "UKMTO: report of incident 10 nm north of Sohar, Oman received": "UKMTO: otrzymano raport o incydencie 10 mil morskich na północ od Sohar w Omanie"
   },
   "notified_events": [
     {
@@ -1359,6 +1364,16 @@
       "impact": 4,
       "title": "Russian army strictly observing ceasefire in Ukraine: Interfax cites Russian defence ministry",
       "at": "2027-01-01T09:21:01+00:00"
+    },
+    {
+      "id": "50cd09780a0d29c5",
+      "title_original": "UKMTO: unidentified projectile reaches sea near tanker",
+      "title_pl": "UKMTO: niezidentyfikowany pocisk dotarł do morza w pobliżu tankowca",
+      "url": "https://www.financialjuice.com/News/9913778/UKMTO-unidentified-projectile-reaches-sea-near-tanker.aspx?xy=rss",
+      "published_at": "2027-01-01T19:38+01:00",
+      "impact": 4,
+      "title": "UKMTO: unidentified projectile reaches sea near tanker",
+      "at": "2027-01-01T18:41:04+00:00"
     }
   ],
   "sudden_move_alerts": [
@@ -2389,7 +2404,7 @@
     {
       "id": "87f6964f1eeb77ee",
       "title_original": "Qatari Emir and Trump discuss in phone call diplomatic efforts to de-escalate and prevent widening of regional conflict - Amiri Diwan",
-      "title_pl": "Emir Kataru i Trump rozmawiali o dyplomatycznych wysiłkach deeskalacji",
+      "title_pl": "Emir Kataru i Trump rozmawiają o deeskalacji konfliktu",
       "url": "https://www.financialjuice.com/News/9913269/Qatari-Emir-and-Trump-discuss-in-phone-call-diplomatic-efforts-to-de-escalate-and-prevent-widening-of-regional-conflict---Amiri-Diwan.aspx?xy=rss",
       "published_at": "2026-12-31T21:24+01:00",
       "impact": 3
@@ -2865,6 +2880,14 @@
       "url": "https://www.financialjuice.com/News/9913767/UK-foreign-office-UK-personnel-in-Iran-temporarily-pulled-amid-security-concerns.aspx?xy=rss",
       "published_at": "2027-01-01T19:06+01:00",
       "impact": 2
+    },
+    {
+      "id": "50cd09780a0d29c5",
+      "title_original": "UKMTO: unidentified projectile reaches sea near tanker",
+      "title_pl": "UKMTO: niezidentyfikowany pocisk dotarł do morza w pobliżu tankowca",
+      "url": "https://www.financialjuice.com/News/9913778/UKMTO-unidentified-projectile-reaches-sea-near-tanker.aspx?xy=rss",
+      "published_at": "2027-01-01T19:38+01:00",
+      "impact": 4
     }
   ],
   "push_retry": {}
