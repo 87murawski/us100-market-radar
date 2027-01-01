@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "updated_at": "2027-01-01T08:40:59+01:00",
-  "updated_label": "Historia zaktualizowana: 01.01.2027 08:40 (czas PL)",
+  "updated_at": "2027-01-01T09:01:30+01:00",
+  "updated_label": "Historia zaktualizowana: 01.01.2027 09:01 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2027-01-01T07:01:35+00:00",
-  "last_headline_attempt_at": "2027-01-01T07:01:35+00:00",
+  "last_headline_ai_at": "2027-01-01T08:01:30+00:00",
+  "last_headline_attempt_at": "2027-01-01T08:01:30+00:00",
   "last_history_translation_at": "2026-12-30T18:05:55+00:00",
   "items": [
     {
@@ -4518,8 +4518,8 @@
     {
       "date": "2027-01-01",
       "date_pl": "piątek, 01.01.2027",
-      "headline_pl": "Prezydent Trump zapowiada 35-procentowe cło na kanadyjski import samochodowy",
-      "headline_source": "fallback",
+      "headline_pl": "Zapowiedź ceł na import z Kanady oraz wyprzedaż akcji Nvidii i spółek technologicznych na Wall Street",
+      "headline_source": "gemini",
       "items_sig": "73695d9d8b16",
       "items": [
         {
@@ -4707,8 +4707,8 @@
     {
       "date": "2026-12-31",
       "date_pl": "czwartek, 31.12.2026",
-      "headline_pl": "Rentowność 10-letnich obligacji USA rośnie powyżej 5; Linie lotnicze zawieszają loty na Kubę po amerykańskich uderzeniach militarnych",
-      "headline_source": "fallback",
+      "headline_pl": "Obawy przed podwyżkami stóp przez Fed, napięcia geopolityczne na Bliskim Wschodzie i spadki w sektorze technologznym",
+      "headline_source": "gemini",
       "items_sig": "a1d8fb7d2b45",
       "items": [
         {
