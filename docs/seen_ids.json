@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-01T22:15:59+00:00",
+  "updated_at": "2027-01-01T22:20:58+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -629,7 +629,8 @@
     "688339017a64d204": "2027-01-01T21:25:49+00:00",
     "3225586af13d629f": "2027-01-01T21:31:17+00:00",
     "645f686367654bd9": "2027-01-01T21:59:38+00:00",
-    "cbccdf1e9a0c1355": "2027-01-01T21:59:38+00:00"
+    "cbccdf1e9a0c1355": "2027-01-01T21:59:38+00:00",
+    "40af9f1ae3c82afc": "2027-01-01T22:20:58+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -1245,7 +1246,8 @@
     "Exclusive | U.S. Prepares for Possible Second Round of Cuba Strikes, Renews Sweeping Demands": "Ekskluzywne | Stany Zjednoczone przygotowują się na możliwą drugą rundę ataków na Kubę i ponawiają szeroko zakrojone żądania",
     "US yields surge in 2026 as the Fed/Markets gets it wrong": "Rentowności w USA wzrosną w 2026 r., ponieważ Fed/Rynki się mylą",
     "Microsoft’s Hotmail and Flash Shares Would Be $10B or More": "Udziały Microsoft w usługach Hotmail i Flash będą warte co najmniej 10 miliardów dolarów",
-    "Apple Stock Is Treading Water - But This AAPL Play Has Made Serious Money": "akcje Apple stąpają po wodzie – ale ta gra AAPL zarobiła poważne pieniądze"
+    "Apple Stock Is Treading Water - But This AAPL Play Has Made Serious Money": "akcje Apple stąpają po wodzie – ale ta gra AAPL zarobiła poważne pieniądze",
+    "SXXP: STOXX 600 Gains 12% in 2026 as European Stocks Beat Wall Street for Second Year in a Row": "SXXP: Indeks STOXX 600 wzrośnie o 12% w 2026 r., ponieważ europejskie akcje pokonają Wall Street drugi rok z rzędu"
   },
   "notified_events": [
     {
@@ -1407,14 +1409,6 @@
     }
   ],
   "seen_news": [
-    {
-      "id": "fd03d91648810734",
-      "title_original": "Trump Signs Law Banning War and Death Bets on Regulated Markets",
-      "title_pl": "Trump podpisuje ustawę zakazującą zakładów wojennych i śmierci na rynkach regulowanych",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBoR05udGhHaURIaWd3SGlmN1NmbkRoQW13T25sTHZtTXNXdER2MTc0SDdLa3AxaUhWWHhpZ2FHeDVwdHc3Q0dEZjJnS0RwWGhPQnZsSVpKQUFEMHM?oc=5",
-      "published_at": "2026-12-30T23:19+01:00",
-      "impact": 1
-    },
     {
       "id": "57d9c1163f6f51c1",
       "title_original": "Yemen's Houthis demand evacuation of commercial tower in Riyadh: military spokesperson says it is a military target",
