@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-01T21:05:53+00:00",
+  "updated_at": "2027-01-01T21:11:06+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -1399,14 +1399,6 @@
     }
   ],
   "seen_news": [
-    {
-      "id": "c37eae3ce513e80f",
-      "title_original": "Wall Street ends lower on SpaceX and hawkish Fed minutes, Santa rally under threat",
-      "title_pl": "Wall Street kończy sesję niżej przez SpaceX i jastrzębie protokoły Fed",
-      "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-muted-after-wall-st-ends-lower-fed-mins-awaited-5106941",
-      "published_at": "2026-12-30T22:09+01:00",
-      "impact": 1
-    },
     {
       "id": "3fab9b17c9e4af90",
       "title_original": "Gold and silver extend losses as hawkish Fed minutes sink Wall Street, crude oil tumbles – Kitco PM Report",
