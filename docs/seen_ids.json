@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-01T09:01:36+00:00",
+  "updated_at": "2027-01-01T09:05:52+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -564,7 +564,8 @@
     "fd1b895d6f710845": "2027-01-01T06:31:21+00:00",
     "1ce07e7502ba65b8": "2027-01-01T06:55:50+00:00",
     "c3790c5d9c04d117": "2027-01-01T07:31:19+00:00",
-    "0f6bc7443f35c183": "2027-01-01T07:40:59+00:00"
+    "0f6bc7443f35c183": "2027-01-01T07:40:59+00:00",
+    "7bfb862ca4fd5939": "2027-01-01T09:05:52+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -1117,7 +1118,8 @@
     "Lower energy prices aren’t enough to cool inflation, raising pressure on Fed": "Niższe ceny energii nie wystarczą, aby schłodzić inflację, zwiększając presję na Fed",
     "Wall Street posts its weakest year since 2022 as Nvidia falls 28% and Apple gains 24%": "Wall Street odnotowuje najsłabszy rok od 2022 r., gdy Nvidia spada o 28%, a Apple zyskuje 24%",
     "Nvidia stock drops 42% from all-time high, leads US selloff": "akcje Nvidii spadają o 42% z najwyższego poziomu w historii, co prowadzi do wyprzedaży w USA",
-    "Trump hikes Canada auto tariffs to 35%": "Trump podwyższa kanadyjskie cła samochodowe do 35%"
+    "Trump hikes Canada auto tariffs to 35%": "Trump podwyższa kanadyjskie cła samochodowe do 35%",
+    "Trump: I haven't made a decision on Iran strikes - Axios, citing brief phone call with Trump on Thursday": "Trump: Nie podjąłem decyzji w sprawie ataków na Iran – Axios, powołując się na krótką rozmowę telefoniczną z Trumpem w czwartek"
   },
   "notified_events": [
     {
@@ -2884,6 +2886,14 @@
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdmppRDJQYTB0ZkZiMVVRaUtiUFU1bEtjbEdkSmFVRHJ1NWRBYkxjZm5iU2VralJ1QkxQcnRCVHRsaUxMV0JZMXlmWnJhTmU4VmRwMi1CMnp0NXh4UlNpSjFPM2VheUpTV1JjbXltZ2FZclkxcTJVTjR4Um5oclFRbkxPWF92c1dvSmVhSmZR?oc=5",
       "published_at": "2027-01-01T06:59+01:00",
       "impact": 1
+    },
+    {
+      "id": "7bfb862ca4fd5939",
+      "title_original": "Trump: I haven't made a decision on Iran strikes - Axios, citing brief phone call with Trump on Thursday",
+      "title_pl": "Trump: Nie podjąłem decyzji w sprawie ataków na Iran – Axios, powołując się na krótką rozmowę telefoniczną z Trumpem w czwartek",
+      "url": "https://www.financialjuice.com/News/9913186/Trump-I-havent-made-a-decision-on-Iran-strikes---Axios-citing-brief-phone-call-with-Trump-on-Thursday.aspx?xy=rss",
+      "published_at": "2026-12-31T18:57+01:00",
+      "impact": 2
     }
   ],
   "push_retry": {}

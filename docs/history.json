@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2027-01-01T10:01:36+01:00",
-  "updated_label": "Historia zaktualizowana: 01.01.2027 10:01 (czas PL)",
+  "updated_at": "2027-01-01T10:05:52+01:00",
+  "updated_label": "Historia zaktualizowana: 01.01.2027 10:05 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2027-01-01T08:59:33+00:00",
   "last_headline_attempt_at": "2027-01-01T08:59:33+00:00",
@@ -346,6 +346,26 @@
       "source": "Investing.com Economy",
       "url": "https://www.investing.com/news/economy-news/fed-injects-205b-in-repo-facility-ahead-of-yearend-5108922",
       "ai": "gemini"
+    },
+    {
+      "id": "7bfb862ca4fd5939",
+      "title_pl": "Trump: Nie podjąłem decyzji w sprawie ataków na Iran – Axios, powołując się na krótką rozmowę telefoniczną z Trumpem w czwartek",
+      "title_original": "Trump: I haven't made a decision on Iran strikes - Axios, citing brief phone call with Trump on Thursday",
+      "summary_pl": "Wiadomość rynkowa (FinancialJuice) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "category": "RYNEK",
+      "impact": 2,
+      "direction": "SPADKOWY",
+      "wplyw": 2,
+      "wplyw_pl": "niski",
+      "wplyw_powod": "geopolityka bez eskalacji (spóźniona)",
+      "wplyw_spozniona": true,
+      "pierwsza_publikacja": "2027-01-01T09:05+00:00",
+      "sentiment_pl": "NIEKORZYSTNA",
+      "published_at": "2026-12-31T18:57+01:00",
+      "datetime_pl": "31.12.2026 18:57",
+      "source": "FinancialJuice",
+      "url": "https://www.financialjuice.com/News/9913186/Trump-I-havent-made-a-decision-on-Iran-strikes---Axios-citing-brief-phone-call-with-Trump-on-Thursday.aspx?xy=rss",
+      "ai": "fallback"
     },
     {
       "id": "2b9675c2b1ecef22",
@@ -4546,9 +4566,9 @@
     {
       "date": "2026-12-31",
       "date_pl": "czwartek, 31.12.2026",
-      "headline_pl": "Nowe cła, ograniczenia eksportu chipów oraz rosnące ceny ropy naftowej napędzają obawy rynkowe na koniec roku.",
-      "headline_source": "gemini",
-      "items_sig": "6adacd87b7a1",
+      "headline_pl": "Biały Dom: Podniesienie cła na kanadyjskie samochody osobowe do 35%; Rentowność 10-letnich obligacji USA rośnie powyżej 5",
+      "headline_source": "fallback",
+      "items_sig": "eeb6f232238c",
       "items": [
         {
           "id": "32abdf71a4d555e4",
@@ -4749,6 +4769,26 @@
           "source": "Investing.com Economy",
           "url": "https://www.investing.com/news/economy-news/fed-injects-205b-in-repo-facility-ahead-of-yearend-5108922",
           "ai": "gemini"
+        },
+        {
+          "id": "7bfb862ca4fd5939",
+          "title_pl": "Trump: Nie podjąłem decyzji w sprawie ataków na Iran – Axios, powołując się na krótką rozmowę telefoniczną z Trumpem w czwartek",
+          "title_original": "Trump: I haven't made a decision on Iran strikes - Axios, citing brief phone call with Trump on Thursday",
+          "summary_pl": "Wiadomość rynkowa (FinancialJuice) dotycząca spółek lub nastrojów na giełdzie USA.",
+          "category": "RYNEK",
+          "impact": 2,
+          "direction": "SPADKOWY",
+          "wplyw": 2,
+          "wplyw_pl": "niski",
+          "wplyw_powod": "geopolityka bez eskalacji (spóźniona)",
+          "wplyw_spozniona": true,
+          "pierwsza_publikacja": "2027-01-01T09:05+00:00",
+          "sentiment_pl": "NIEKORZYSTNA",
+          "published_at": "2026-12-31T18:57+01:00",
+          "datetime_pl": "31.12.2026 18:57",
+          "source": "FinancialJuice",
+          "url": "https://www.financialjuice.com/News/9913186/Trump-I-havent-made-a-decision-on-Iran-strikes---Axios-citing-brief-phone-call-with-Trump-on-Thursday.aspx?xy=rss",
+          "ai": "fallback"
         },
         {
           "id": "2b9675c2b1ecef22",
