@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-01T11:45:59+00:00",
+  "updated_at": "2027-01-01T11:51:03+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -1460,14 +1460,6 @@
       "url": "https://www.marketwatch.com/bulletins/redirect/go?g=af5e23d5-2dad-43c1-aa9a-d812ae0393fc&mod=mw_rss_bulletins",
       "published_at": "2026-12-30T15:32+01:00",
       "impact": 2
-    },
-    {
-      "id": "db1fb2512cfe1568",
-      "title_original": "Nasdaq futures edge up as investors brace for Fed minutes after two-day slide By Investing.com",
-      "title_pl": "Kontrakty na Nasdaq rosną przed publikacją protokołu Fed",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVmZObGh3R0p4SE1hczFrMkxSV01LUlp2NDl1STVxakFHVGppQ25VNk1Ec19EVjNkTU15Z1puMnlSVzlmM3I1ZzV4WGx1VDNfUlBwS1FiU3R3UTh4OG5DNDc1cjF4VldrN1Bqd1ZsYzFQTXh2U255dnlWWTZBd29GY0hERThhRUJDcXJ0SUJUSjRlRk9RU0l3WWFMTWZQa2M0X01aWjZxNUVjajNSZXFNenlDdWpMZEREc3NhME93?oc=5",
-      "published_at": "2026-12-30T12:46+01:00",
-      "impact": 1
     },
     {
       "id": "ad3daf0b5d55ff72",

@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "updated_at": "2027-01-01T12:41:01+01:00",
-  "updated_label": "Historia zaktualizowana: 01.01.2027 12:41 (czas PL)",
+  "updated_at": "2027-01-01T12:51:03+01:00",
+  "updated_label": "Historia zaktualizowana: 01.01.2027 12:51 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2027-01-01T10:51:22+00:00",
-  "last_headline_attempt_at": "2027-01-01T10:51:22+00:00",
+  "last_headline_ai_at": "2027-01-01T11:51:03+00:00",
+  "last_headline_attempt_at": "2027-01-01T11:51:03+00:00",
   "last_history_translation_at": "2026-12-30T18:05:55+00:00",
   "items": [
     {
@@ -4437,8 +4437,8 @@
     {
       "date": "2027-01-01",
       "date_pl": "piątek, 01.01.2027",
-      "headline_pl": "Prezydent Trump zapowiada 35-procentowe cło na kanadyjski import samochodowy; Oczekuje się, że wzrost zatrudnienia w USA odbije",
-      "headline_source": "fallback",
+      "headline_pl": "Trump zapowiada cła na kanadyjskie auta, a ceny ropy rosną w cieniu obaw o Bliski Wschód",
+      "headline_source": "gemini",
       "items_sig": "6249534f3f99",
       "items": [
         {
@@ -4606,8 +4606,8 @@
     {
       "date": "2026-12-31",
       "date_pl": "czwartek, 31.12.2026",
-      "headline_pl": "Biały Dom: Podniesienie cła na kanadyjskie samochody osobowe do 35%; Rentowność 10-letnich obligacji USA rośnie powyżej 5",
-      "headline_source": "fallback",
+      "headline_pl": "Spadki na giełdach przez drożejącą ropę, wyższe rentowności obligacji i obawy o politykę Fedu",
+      "headline_source": "gemini",
       "items_sig": "185292cdb0bc",
       "items": [
         {
