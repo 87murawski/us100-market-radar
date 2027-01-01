@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-01T23:31:21+00:00",
+  "updated_at": "2027-01-01T23:35:46+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -1264,11 +1264,6 @@
     "UK temporarily withdraws diplomats from Iran as war escalation concerns mount": "Wielka Brytania tymczasowo wycofuje dyplomatów z Iranu w miarę narastania obaw o eskalację wojny"
   },
   "notified_events": [
-    {
-      "id": "10d01aee912c579a",
-      "title": "Bank Of Montreal (BMO): Notes offer up to 62% return if S&P 500 rises through 2032",
-      "at": "2026-12-29T23:31:27+00:00"
-    },
     {
       "id": "ed0d3c51a6c2047f",
       "title": "Trump Weighs Military Force in Cuba as Top Advisers Warn of Risks",
