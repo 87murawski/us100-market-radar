@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2027-01-01T12:11:01+01:00",
-  "updated_label": "Historia zaktualizowana: 01.01.2027 12:11 (czas PL)",
+  "updated_at": "2027-01-01T12:21:00+01:00",
+  "updated_label": "Historia zaktualizowana: 01.01.2027 12:21 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2027-01-01T10:51:22+00:00",
   "last_headline_attempt_at": "2027-01-01T10:51:22+00:00",
@@ -45,6 +45,26 @@
       "datetime_pl": "01.01.2027 10:24",
       "source": "Google News Nasdaq / WSJ",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNDdweXhzbVlnelpxbE5OSkIyMmhfNVZManFkSThaRkpveEdadEdSS05qajJnOHFWeUR3VmRwd3VfT0lRM0RjZFNHMFc1ZEVDWGNNSGxId2x3ZXplazZ1c3F4U2IxODctaTBDdDRDMWl3Tk1JUkhzdGZPeFZtMnVoUnFWMW1EdEF1Qm44V2JjV0dtTGdnWldQM3dnVGZuNjZXTXE4eDFSd2hOQQ?oc=5",
+      "ai": "fallback"
+    },
+    {
+      "id": "0f6bc7443f35c183",
+      "title_pl": "Akcje Nvidii są o 42% poniżej historycznego maksimum, co prowadzi do wyprzedaży w USA",
+      "title_original": "Nvidia stock drops 42% from all-time high, leads US selloff",
+      "summary_pl": "Duży spadek akcji ważnej spółki od historycznego maksimum jest niekorzystny dla US100.",
+      "category": "RYNEK",
+      "impact": 1,
+      "direction": "SPADKOWY",
+      "wplyw": 1,
+      "wplyw_pl": "minimalny",
+      "wplyw_powod": "megaspółka / AI (spóźniona, agregator)",
+      "wplyw_spozniona": true,
+      "pierwsza_publikacja": "2027-01-01T11:21+00:00",
+      "sentiment_pl": "NIEKORZYSTNA",
+      "published_at": "2027-01-01T06:59+01:00",
+      "datetime_pl": "01.01.2027 06:59",
+      "source": "Google News Big Tech / Crypto Briefing",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdmppRDJQYTB0ZkZiMVVRaUtiUFU1bEtjbEdkSmFVRHJ1NWRBYkxjZm5iU2VralJ1QkxQcnRCVHRsaUxMV0JZMXlmWnJhTmU4VmRwMi1CMnp0NXh4UlNpSjFPM2VheUpTV1JjbXltZ2FZclkxcTJVTjR4Um5oclFRbkxPWF92c1dvSmVhSmZR?oc=5",
       "ai": "fallback"
     },
     {
@@ -4379,7 +4399,7 @@
       "date_pl": "piątek, 01.01.2027",
       "headline_pl": "Prezydent Trump zapowiada 35-procentowe cło na kanadyjski import samochodowy; Oczekuje się, że wzrost zatrudnienia w USA odbije",
       "headline_source": "fallback",
-      "items_sig": "a80a0df9edb2",
+      "items_sig": "a149b8f80738",
       "items": [
         {
           "id": "cb8a476f558faec3",
@@ -4419,6 +4439,26 @@
           "datetime_pl": "01.01.2027 10:24",
           "source": "Google News Nasdaq / WSJ",
           "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNDdweXhzbVlnelpxbE5OSkIyMmhfNVZManFkSThaRkpveEdadEdSS05qajJnOHFWeUR3VmRwd3VfT0lRM0RjZFNHMFc1ZEVDWGNNSGxId2x3ZXplazZ1c3F4U2IxODctaTBDdDRDMWl3Tk1JUkhzdGZPeFZtMnVoUnFWMW1EdEF1Qm44V2JjV0dtTGdnWldQM3dnVGZuNjZXTXE4eDFSd2hOQQ?oc=5",
+          "ai": "fallback"
+        },
+        {
+          "id": "0f6bc7443f35c183",
+          "title_pl": "Akcje Nvidii są o 42% poniżej historycznego maksimum, co prowadzi do wyprzedaży w USA",
+          "title_original": "Nvidia stock drops 42% from all-time high, leads US selloff",
+          "summary_pl": "Duży spadek akcji ważnej spółki od historycznego maksimum jest niekorzystny dla US100.",
+          "category": "RYNEK",
+          "impact": 1,
+          "direction": "SPADKOWY",
+          "wplyw": 1,
+          "wplyw_pl": "minimalny",
+          "wplyw_powod": "megaspółka / AI (spóźniona, agregator)",
+          "wplyw_spozniona": true,
+          "pierwsza_publikacja": "2027-01-01T11:21+00:00",
+          "sentiment_pl": "NIEKORZYSTNA",
+          "published_at": "2027-01-01T06:59+01:00",
+          "datetime_pl": "01.01.2027 06:59",
+          "source": "Google News Big Tech / Crypto Briefing",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdmppRDJQYTB0ZkZiMVVRaUtiUFU1bEtjbEdkSmFVRHJ1NWRBYkxjZm5iU2VralJ1QkxQcnRCVHRsaUxMV0JZMXlmWnJhTmU4VmRwMi1CMnp0NXh4UlNpSjFPM2VheUpTV1JjbXltZ2FZclkxcTJVTjR4Um5oclFRbkxPWF92c1dvSmVhSmZR?oc=5",
           "ai": "fallback"
         },
         {
