@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-01T17:11:02+00:00",
+  "updated_at": "2027-01-01T17:13:32+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -602,7 +602,9 @@
     "64d9f4bc0677a465": "2027-01-01T16:35:43+00:00",
     "11b0f1b84f96083d": "2027-01-01T16:56:10+00:00",
     "938d0def57c0b785": "2027-01-01T17:01:36+00:00",
-    "0a76fae7a956ef0b": "2027-01-01T17:05:52+00:00"
+    "0a76fae7a956ef0b": "2027-01-01T17:05:52+00:00",
+    "5d5b6f7dbf591a33": "2027-01-01T17:13:32+00:00",
+    "642a2fe784e2a0c4": "2027-01-01T17:13:32+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -1189,7 +1191,9 @@
     "Two Indian seafarers missing after oil tanker attack in Strait of Hormuz": "Dwóch indyjskich marynarzy zaginęło po ataku tankowca w Cieśninie Ormuz",
     "U.S. Imposes Tariffs on Copper Imports; Copper Prices Surge Over 5% to 13%": "Stany Zjednoczone nakładają cła na import miedzi; ceny miedzi rosną o 5–13%",
     "Elon Musk Just Delivered Fantastic News for Nvidia Stock Investors": "Elon Musk właśnie przekazał fantastyczne wiadomości dla inwestorów w akcje Nvidii",
-    "World Absorbs Historic Iran War Oil Supply Loss, But Depleted Stocks Bring Risks": "Świat radzi sobie z historyczną utratą dostaw ropy naftowej z Iranu w związku z wojną, ale wyczerpane zapasy niosą ze sobą ryzyko"
+    "World Absorbs Historic Iran War Oil Supply Loss, But Depleted Stocks Bring Risks": "Świat radzi sobie z historyczną utratą dostaw ropy naftowej z Iranu w związku z wojną, ale wyczerpane zapasy niosą ze sobą ryzyko",
+    "Interest Rates, the Dollar, and Fear Drive Gold Prices – Even Pros Can’t Forecast Them": "Stopy procentowe, dolar i strach napędzają ceny złota – nawet profesjonaliści nie są w stanie ich przewidzieć",
+    "Stock Market Today, Dec. 31: JetBlue Falls 13% as Oil Spike Squeezes Airline Margins": "Giełda dzisiaj, 31 grudnia: JetBlue spada o 13% w związku z gwałtownym wzrostem cen ropy naftowej obniżającym marże linii lotniczych"
   },
   "notified_events": [
     {
@@ -1378,14 +1382,6 @@
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUkNjckpMM3FqN0JTSFpqMnh1Sjc4LU02WDJWWjVjanJTeVJidVVmVk43VlVSa2MybkhxaE1rQmZXYTdQdzZPLTVZNlFUd2NKZ2dvUlZuOVd3NWttYzJoY25fM3ZOb2Q5RTRMWnlFOG04d19PM2xCUU5ISW82ZVRMZDJFZnphenNweG91d1VOMEh5Sl81NjNBVlFhbFd2NzNyRDMwd21ReU4xRUdzRmM4?oc=5",
       "published_at": "2026-12-30T18:35+01:00",
       "impact": 1
-    },
-    {
-      "id": "848b791706fccaa9",
-      "title_original": "Dow's 368-Point Fall Led By Losses For Shares Of NVIDIA Corp., Nike",
-      "title_pl": "Spadek Dow Jones o 368 punktów napędzany stratami akcji NVIDIA Corp. i Nike",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZmRjTnYwa1g4WUsxTi11OE1UMW43RTdOM1R3cUVNc2UtbUY2VjM0YWwyR1VkLWRhbHVYdFAxcVJKUWQxU2g2LVY3X3hGb0h6eUpmalpqSUNhb3Y1bFZSblJaRlV3RHk1c2V3WHk5blIxVC1sdEdKRklQVElsa2lvUUo0MnhpSUx4YkJIV0xRWGxhTWM?oc=5",
-      "published_at": "2026-12-30T18:13+01:00",
-      "impact": 2
     },
     {
       "id": "35c51af2bbea7460",
