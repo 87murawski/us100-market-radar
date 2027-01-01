@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-01T06:05:48+00:00",
+  "updated_at": "2027-01-01T06:11:01+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -1626,14 +1626,6 @@
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOd2FXbjlseFZETkZBQ1VPZ0RJalhCY3BhQUtIeVhfVHRvTXpnd1ZNcWtieVFsX3lfMUczZmMxQXVZYVFnRC1zcEtaeDVDUFozSERKNDVJRHpTbGljY1Z1cnh6NEN6d2lvVktjWWxCRkd1TUR6eDFPR3NrbkFvUXczcUduRVJNVEJRcHBKVVdNbDZJWERENWpKYmVn?oc=5",
       "published_at": "2026-12-30T07:16+01:00",
       "impact": 1
-    },
-    {
-      "id": "7febd355e9db07aa",
-      "title_original": "BlackBerry Eyes Canada’s Stock Market Crown After 2026 Wall Street Rally — Retail Bets On Nvidia-Powered AI At CES",
-      "title_pl": "BlackBerry ma na oku koronę kanadyjskiej giełdy po rajdzie Wall Street w 2026 r. – inwestorzy detaliczni stawiają na sztuczną inteligencję opartą na technologii Nvidii na targach CES",
-      "url": "https://stocktwits.com/news-articles/markets/equity/black-berry-eyes-canada--stock-market-crown-wall-street-rally-nvidia-ai-ces/cNdypEORafD?.tsrc=rss",
-      "published_at": "2026-12-30T07:06+01:00",
-      "impact": 2
     },
     {
       "id": "27ab1ab84ce0a951",
