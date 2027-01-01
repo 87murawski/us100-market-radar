@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-01T19:55:49+00:00",
+  "updated_at": "2027-01-01T20:01:31+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -621,7 +621,9 @@
     "87686a47a4df2f03": "2027-01-01T19:31:15+00:00",
     "e29e90cec5a8e127": "2027-01-01T19:31:15+00:00",
     "23bf99546045dd77": "2027-01-01T19:31:15+00:00",
-    "1d328e02a4758fb7": "2027-01-01T19:51:01+00:00"
+    "1d328e02a4758fb7": "2027-01-01T19:51:01+00:00",
+    "e8ab8f63bea68264": "2027-01-01T20:01:31+00:00",
+    "66ca1ff2ecb52707": "2027-01-01T20:01:31+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -1226,14 +1228,12 @@
     "Hudbay Minerals (HBM) Stock Jumps 13.05% as Copper Tariffs Add Context": "Akcje Hudbay Minerals (HBM) drożeją o 13,05% w związku z cłami na miedź",
     "Price Shock Is Boon for Oil Stocks, Curse for Renewables": "Szok cenowy to błogosławieństwo dla akcji spółek naftowych i przekleństwo dla odnawialnych źródeł energii",
     "Stocks rise after AI rally fires up Wall Street": "Wzrost cen akcji po rajdzie sztucznej inteligencji na Wall Street",
-    "UKMTO Reports Unknown Projectile Incident Near Tanker off Oman": "UKMTO informuje o incydencie z udziałem pocisku nieznanego pochodzenia w pobliżu tankowca u wybrzeży Omanu"
+    "UKMTO Reports Unknown Projectile Incident Near Tanker off Oman": "UKMTO informuje o incydencie z udziałem pocisku nieznanego pochodzenia w pobliżu tankowca u wybrzeży Omanu",
+    "Iran's Army says seven ‘violating’ tankers caught fire after hitting mines in Hormuz Strait": "Armia irańska twierdzi, że siedem „niestosownych” tankowców zapaliło się po uderzeniu w miny w Cieśninie Ormuz",
+    "Chinese-Owned Oil Tanker Hit Near Hormuz as US Pauses Ship-Protection Plan, Report Says": "Z raportu wynika, że ​​chiński tankowiec uderzył w pobliżu Ormuz, gdy Stany Zjednoczone wstrzymują plan ochrony statków",
+    "Oil Holds Near $90 as Gulf Tanker Attacks Offset Fading Cuba Strike Spike": "Ropa naftowa kosztuje prawie 90 dolarów, ponieważ ataki tankowców z Zatoki Perskiej zrównoważyły ​​słabnący szczyt ataku na Kubę"
   },
   "notified_events": [
-    {
-      "id": "209e5f2463448c5e",
-      "title": "SK Hynix Slides 4% Alongside Micron as China's CXMT Comes Off a Pentagon Blacklist, Despite Starting HBM4E Production Ahead of Schedule",
-      "at": "2026-12-29T19:55:55+00:00"
-    },
     {
       "id": "f8ea91e1410b7fd7",
       "title": "Critical Metals Jumps 17% as Trump Lets a China Chip Ban Become Law and Rare-Earth Fears Rise. The Stock Is Still Down 41% This Year",
@@ -2805,6 +2805,14 @@
       "title_pl": "UKMTO informuje o incydencie z udziałem pocisku nieznanego pochodzenia w pobliżu tankowca u wybrzeży Omanu",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVU55MVlxZjM0VTQyS2d0X3BlOW9lNWlmeExTY0NFOVVYbS00SkRDYzVKZkVmNGE4SWVCazdIUUxXVENkNlg3bXBRcE44WXR4ek9HN1dOVlp4OG4yZGI5LXgycFhWdjJ2VGJsUmFpWHZsOFZmN0N0eFc3aHk4SlNLeHlXU01ieGdONGc?oc=5",
       "published_at": "2027-01-01T20:43+01:00",
+      "impact": 3
+    },
+    {
+      "id": "66ca1ff2ecb52707",
+      "title_original": "Chinese-Owned Oil Tanker Hit Near Hormuz as US Pauses Ship-Protection Plan, Report Says",
+      "title_pl": "Z raportu wynika, że chiński tankowiec uderzył w pobliżu Ormuz, gdy Stany Zjednoczone wstrzymują plan ochrony statków",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTlRucG8yb2pMNHB4bHpSOFR4cGVaSF9yMGpoNGtvdDZEUXBpSktYYTl2blJrcWk5RFdhUndoay1vT0F4bjJGWXVkQTJpWTU5b05oZVgzNWNEd0NZMWxXZ3RsREZycVRhZHplaXhIS0lqRjB0ZDJQMlVKYW8tWEtZcTVZT0Z5bnc2UE9uWDlBZEJQYzN6LVQ4VXpobllLU01VMkZQcVlzVXV6anp1SE1YMnlEbVFLRVhu?oc=5",
+      "published_at": "2027-01-01T15:00+01:00",
       "impact": 3
     }
   ],
