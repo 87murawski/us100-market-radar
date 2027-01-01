@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-01T10:46:00+00:00",
+  "updated_at": "2027-01-01T10:51:22+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -571,7 +571,8 @@
     "b10bba682445ab28": "2027-01-01T09:21:01+00:00",
     "fcdc26aa3610a0b9": "2027-01-01T09:50:59+00:00",
     "2750c0b324c13d77": "2027-01-01T10:01:37+00:00",
-    "cb8a476f558faec3": "2027-01-01T10:46:00+00:00"
+    "cb8a476f558faec3": "2027-01-01T10:46:00+00:00",
+    "aa64da162c5356e1": "2027-01-01T10:51:22+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -1137,7 +1138,8 @@
     "U.S. Attack Threatens the Fragile Lifeline From America to Cuba": "Atak USA zagraża kruchej linii życia od Ameryki po Kubę",
     "SPX: S&P 500 Ends 2026 With 6% Gain as US Equities Deliver Weakest Year Since 2022": "SPX: S&P 500 kończy rok 2026 z 6% wzrostem, ponieważ amerykańskie akcje notują najsłabszy rok od 2022 r.",
     "US Stocks End 2026 With Four Straight Losses as S&P 500 and Nasdaq Fall": "Akcje amerykańskie kończą rok 2026 czterema prostymi stratami w wyniku spadku S&P 500 i Nasdaq",
-    "US Job Growth Expected to Rebound as Wage Cooling Reinforces Fed’s Inflation Fight": "Oczekuje się, że wzrost zatrudnienia w USA odbije, ponieważ ochłodzenie płac wzmacnia walkę inflacyjną Fed"
+    "US Job Growth Expected to Rebound as Wage Cooling Reinforces Fed’s Inflation Fight": "Oczekuje się, że wzrost zatrudnienia w USA odbije, ponieważ ochłodzenie płac wzmacnia walkę inflacyjną Fed",
+    "Thursday, December 31, 2026: Nvidia Stock Falls 27% in 2026 as Megaspeed Probe Lingers": "Czwartek, 31 grudnia 2026 r.: udziały Nvidii spadają o 27% w 2026 r., gdy Megaspeed Probe Lingers"
   },
   "notified_events": [
     {
@@ -2923,6 +2925,14 @@
       "title_pl": "Oczekuje się, że wzrost zatrudnienia w USA odbije, ponieważ ochłodzenie płac wzmacnia walkę inflacyjną Fed",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQLVBaQzlqVnpGMk1YNlduU1RtOVFJNTlXcXJjQl8yYll5aUJQRHUyd3pnQUIzc1ZUbHRkMDNVN0xWQndTNGNnUDFCUzJHWU9uNFlUWkVvUzhOaEp6RzAtVVVkUlpSZVo1cWFES0VLODJ5SVowS01IT1NScEtqSjVjSF91YlNSZ3hzZUEtOTdoTkM1U2RUdGdhU0gtTkJ1QUM2TTJtTjE2MzljVWFvdmc?oc=5",
       "published_at": "2027-01-01T11:09+01:00",
+      "impact": 1
+    },
+    {
+      "id": "aa64da162c5356e1",
+      "title_original": "Thursday, December 31, 2026: Nvidia Stock Falls 27% in 2026 as Megaspeed Probe Lingers",
+      "title_pl": "Czwartek, 31 grudnia 2026 r.: udziały Nvidii spadają o 27% w 2026 r., gdy Megaspeed Probe Lingers",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8xWGJvVmxydGVQX1lWQXlnZUZ3Mks5TlZkRzJuZUZ4RDZZb3BSUG1xbjdWdjhDRDRTd1ZyVUlnc2RIRlZ4WEZQWTQ0eHFrczVNZHFSd2ltbG1MWXhqdnlxNW12MXlIeE00NVRHLVN4UmJjOWs?oc=5",
+      "published_at": "2027-01-01T10:06+01:00",
       "impact": 1
     }
   ],
