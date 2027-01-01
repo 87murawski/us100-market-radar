@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-01T21:55:48+00:00",
+  "updated_at": "2027-01-01T21:59:38+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -627,7 +627,9 @@
     "4a8b1ed938e197e9": "2027-01-01T21:01:33+00:00",
     "3ac69f3af49b6a44": "2027-01-01T21:05:53+00:00",
     "688339017a64d204": "2027-01-01T21:25:49+00:00",
-    "3225586af13d629f": "2027-01-01T21:31:17+00:00"
+    "3225586af13d629f": "2027-01-01T21:31:17+00:00",
+    "645f686367654bd9": "2027-01-01T21:59:38+00:00",
+    "cbccdf1e9a0c1355": "2027-01-01T21:59:38+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -1241,7 +1243,9 @@
     "Shafaq News..Unidentified projectile falls near tanker off Oman coast": "Shafaq News. Niezidentyfikowany pocisk spada w pobliżu tankowca u wybrzeży Omanu",
     "SpaceX Stock $154: Musk Says No Special Nvidia Chip Price": "Akcje SpaceX za 154 USD: Musk nie podaje specjalnej ceny chipów Nvidia",
     "Exclusive | U.S. Prepares for Possible Second Round of Cuba Strikes, Renews Sweeping Demands": "Ekskluzywne | Stany Zjednoczone przygotowują się na możliwą drugą rundę ataków na Kubę i ponawiają szeroko zakrojone żądania",
-    "US yields surge in 2026 as the Fed/Markets gets it wrong": "Rentowności w USA wzrosną w 2026 r., ponieważ Fed/Rynki się mylą"
+    "US yields surge in 2026 as the Fed/Markets gets it wrong": "Rentowności w USA wzrosną w 2026 r., ponieważ Fed/Rynki się mylą",
+    "Microsoft’s Hotmail and Flash Shares Would Be $10B or More": "Udziały Microsoft w usługach Hotmail i Flash będą warte co najmniej 10 miliardów dolarów",
+    "Apple Stock Is Treading Water - But This AAPL Play Has Made Serious Money": "akcje Apple stąpają po wodzie – ale ta gra AAPL zarobiła poważne pieniądze"
   },
   "notified_events": [
     {
@@ -2773,6 +2777,14 @@
       "title_pl": "Wielka Brytania wycofuje personel z Iranu, gdy USA rozważają uderzenia",
       "url": "https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html",
       "published_at": "2027-01-01T21:58+01:00",
+      "impact": 2
+    },
+    {
+      "id": "645f686367654bd9",
+      "title_original": "Microsoft’s Hotmail and Flash Shares Would Be $10B or More",
+      "title_pl": "Udziały Microsoft w usługach Hotmail i Flash będą warte co najmniej 10 miliardów dolarów",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOakFpWjNfZ2o5OV81Ukxoc1FkcTd4LTlZLUQ0WVpSazdXeHJueU45S2oyQ0U5eXBRRmVkZnhKUXJTOS1UQzJja1JBRXprSFpiV3pUU0NxM1EzVEFoVTNKcmF1dHdTYWFUOVAxSDV0cWlRSVQwTFNfM01sRFlEUU9NQUZGUXBTcXY3ZUlSelpzQmtZMkE?oc=5",
+      "published_at": "2027-01-01T22:56+01:00",
       "impact": 2
     }
   ],
