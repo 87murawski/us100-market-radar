@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-01T11:11:01+00:00",
+  "updated_at": "2027-01-01T11:16:03+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -1563,14 +1563,6 @@
       "title_pl": "Kontrakty na Wall Street osłabione przez obawy o AI",
       "url": "https://www.investing.com/news/economy-news/wall-st-futures-subdued-as-ai-jitters-persist-fed-minutes-on-tap-5107219",
       "published_at": "2026-12-30T12:18+01:00",
-      "impact": 2
-    },
-    {
-      "id": "7293530e3ddb5861",
-      "title_original": "Musk’s Tesla set to end delivery slump as Europe gains offset China, US declines",
-      "title_pl": "Tesla bliska zakończenia spadku dostaw",
-      "url": "https://www.investing.com/news/stock-market-news/musks-tesla-set-to-end-delivery-slump-as-europe-gains-offset-china-us-declines-5107188",
-      "published_at": "2026-12-30T12:13+01:00",
       "impact": 2
     },
     {
