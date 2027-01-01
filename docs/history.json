@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2027-01-01T22:01:33+01:00",
-  "updated_label": "Historia zaktualizowana: 01.01.2027 22:01 (czas PL)",
+  "updated_at": "2027-01-01T22:31:17+01:00",
+  "updated_label": "Historia zaktualizowana: 01.01.2027 22:31 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2027-01-01T19:41:00+00:00",
   "last_headline_attempt_at": "2027-01-01T20:41:04+00:00",
@@ -9,9 +9,9 @@
   "items": [
     {
       "id": "4a8b1ed938e197e9",
-      "title_pl": "Wielka Brytania wycofuje personel ambasady z Iranu w obliczu możliwych uderzeń militarnych USA",
+      "title_pl": "Wielka Brytania wycofuje personel z Iranu, gdy USA rozważają uderzenia",
       "title_original": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
-      "summary_pl": "Eskalacja napięć geopolitycznych na Bliskim Wschodzie wywołuje awersję do ryzyka i ciąży notowaniom kontraktów na US100.",
+      "summary_pl": "Eskalacja na Bliskim Wschodzie wywołuje niepokój na rynkach i sprzyja awersji do ryzyka.",
       "category": "RYNEK",
       "impact": 2,
       "direction": "SPADKOWY",
@@ -4218,13 +4218,13 @@
       "date_pl": "piątek, 01.01.2027",
       "headline_pl": "Prezydent Trump zapowiada 35-procentowe cło na kanadyjski import samochodowy; UKMTO: niezidentyfikowany pocisk dotarł do morza w pobliżu tankowca",
       "headline_source": "fallback",
-      "items_sig": "9f1ad0654378",
+      "items_sig": "b80a41fa6624",
       "items": [
         {
           "id": "4a8b1ed938e197e9",
-          "title_pl": "Wielka Brytania wycofuje personel ambasady z Iranu w obliczu możliwych uderzeń militarnych USA",
+          "title_pl": "Wielka Brytania wycofuje personel z Iranu, gdy USA rozważają uderzenia",
           "title_original": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
-          "summary_pl": "Eskalacja napięć geopolitycznych na Bliskim Wschodzie wywołuje awersję do ryzyka i ciąży notowaniom kontraktów na US100.",
+          "summary_pl": "Eskalacja na Bliskim Wschodzie wywołuje niepokój na rynkach i sprzyja awersji do ryzyka.",
           "category": "RYNEK",
           "impact": 2,
           "direction": "SPADKOWY",
