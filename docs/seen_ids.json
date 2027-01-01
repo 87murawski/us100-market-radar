@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-01T05:35:43+00:00",
+  "updated_at": "2027-01-01T05:40:59+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -1638,14 +1638,6 @@
       "url": "https://www.financialjuice.com/News/9911348/Finnish-November-GDP-rises-04-year-on-year-Statistics-Finland.aspx?xy=rss",
       "published_at": "2026-12-30T07:00+01:00",
       "impact": 3
-    },
-    {
-      "id": "ba521e0d35febdb9",
-      "title_original": "U.S. stock futures tick higher ahead of Fed minutes",
-      "title_pl": "Kontrakty terminowe na akcje w USA rosną przed publikacją protokołu Fed",
-      "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-muted-after-wall-st-ends-lower-fed-mins-awaited-5106941",
-      "published_at": "2026-12-30T06:40+01:00",
-      "impact": 2
     },
     {
       "id": "27ab1ab84ce0a951",
