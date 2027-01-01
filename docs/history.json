@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "updated_at": "2027-01-01T04:35:53+01:00",
-  "updated_label": "Historia zaktualizowana: 01.01.2027 04:35 (czas PL)",
+  "updated_at": "2027-01-01T04:46:02+01:00",
+  "updated_label": "Historia zaktualizowana: 01.01.2027 04:46 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2027-01-01T01:45:54+00:00",
-  "last_headline_attempt_at": "2027-01-01T01:45:54+00:00",
+  "last_headline_ai_at": "2027-01-01T03:46:02+00:00",
+  "last_headline_attempt_at": "2027-01-01T03:46:02+00:00",
   "last_history_translation_at": "2026-12-30T18:05:55+00:00",
   "items": [
     {
@@ -4521,8 +4521,8 @@
     {
       "date": "2027-01-01",
       "date_pl": "piątek, 01.01.2027",
-      "headline_pl": "Prezydent Trump zapowiada 35-procentowe cło na kanadyjski import samochodowy; Migawka S&P 500: wpisy w indeksie 6,1% roczny zysk",
-      "headline_source": "fallback",
+      "headline_pl": "Trump zapowiada cła na kanadyjskie samochody, a obawy o konflikt z Iranem windują ceny ropy",
+      "headline_source": "gemini",
       "items_sig": "d629ebc258dc",
       "items": [
         {
@@ -4631,8 +4631,8 @@
     {
       "date": "2026-12-31",
       "date_pl": "czwartek, 31.12.2026",
-      "headline_pl": "Rentowność 10-letnich obligacji USA rośnie powyżej 5; Linie lotnicze zawieszają loty na Kubę po amerykańskich uderzeniach militarne",
-      "headline_source": "fallback",
+      "headline_pl": "Wall Street zamyka najsłabszy rok od 2022 pod presją podwyżek stóp Fed, obaw o sztuczną inteligencję i ceł",
+      "headline_source": "gemini",
       "items_sig": "06aa9fe2d132",
       "items": [
         {
