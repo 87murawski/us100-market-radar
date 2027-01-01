@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-01T09:35:47+00:00",
+  "updated_at": "2027-01-01T09:40:59+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -1611,14 +1611,6 @@
       "impact": 1
     },
     {
-      "id": "86cf7b0ad07b0985",
-      "title_original": "Russia's January oil exports from western ports expected to decline by 10% from December - two Traders.",
-      "title_pl": "Eksport rosyjskiej ropy z portów zachodnich ma spadki",
-      "url": "https://www.financialjuice.com/News/9911525/Russias-January-oil-exports-from-western-ports-expected-to-decline-by-10-from-December---two-Traders.aspx?xy=rss",
-      "published_at": "2026-12-30T10:40+01:00",
-      "impact": 2
-    },
-    {
       "id": "27ab1ab84ce0a951",
       "title_original": "EIA: US distillate stocks hit 10-mth high, PADD3 nears pre-war levels",
       "title_pl": "EIA: Zapasy olejów opałowych w USA osiągnęły najwyższy poziom od 10 miesięcy, PADD3 zbliża się do poziomów sprzed wojny",
@@ -2612,7 +2604,7 @@
       "title_pl": "Trump: Kubańskie drony nie są niebezpieczne, jeśli są nam znane – NBC",
       "url": "https://www.financialjuice.com/News/9913213/Trump-Cuban-drones-arent-dangerous-if-known-to-us---NBC.aspx?xy=rss",
       "published_at": "2026-12-31T19:45+01:00",
-      "impact": 3
+      "impact": 2
     },
     {
       "id": "6be4dd4064776389",
