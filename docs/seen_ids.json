@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-01T07:05:50+00:00",
+  "updated_at": "2027-01-01T07:11:05+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -1613,14 +1613,6 @@
       "impact": 2
     },
     {
-      "id": "3bfd6e1c580eb409",
-      "title_original": "Apple Wants CXMT Chips, and The Pentagon Just Took It Off the China Military List",
-      "title_pl": "Apple chce chipów CXMT, a Pentagon usunął tę firmę z amerykańskiej listy chińskich firm powiązanych z wojskiem",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQNURUazFSc1U5eG5EcEhHbGZDbERkLU1XT3ZLUEU5ZndHT204cEhOQlozZnNVVkJUQ2hmNlBCb3hNYW9na0N4Y2hUYTlvdldaM0xkbW9Va2xHWHlOazFhbmhlSmxacGVBNm9PaWZWQXc4alFjUmI2cTBmLWRYT1dIb1VyOW5FRTFoM1N2SDJmcG5kN0dZclM5NlVZeWUzb0hwYzc4MFpHT1p3SnFnRmpjMG5sWWdDVU9BUWNveTJkeXYzZUM0Rm1yY05ERnpqcnBSSGNZOVQyRkNrQVFYeHdBOUlJdTFUMlBMWUdYdWJmM19pMDBpUzBZ?oc=5",
-      "published_at": "2026-12-30T08:11+01:00",
-      "impact": 2
-    },
-    {
       "id": "27ab1ab84ce0a951",
       "title_original": "EIA: US distillate stocks hit 10-mth high, PADD3 nears pre-war levels",
       "title_pl": "EIA: Zapasy olejów opałowych w USA osiągnęły najwyższy poziom od 10 miesięcy, PADD3 zbliża się do poziomów sprzed wojny",
@@ -2603,7 +2595,7 @@
     {
       "id": "e834c76604666588",
       "title_original": "Traders expect three Fed rate hikes by June as inflation risks rise",
-      "title_pl": "Trzy podwyżki stóp Fed wyceniane do czerwca",
+      "title_pl": "Tracerzy oczekują trzech podwyżek stóp przez Fed do czerwca",
       "url": "https://www.investing.com/news/economy-news/traders-expect-three-fed-rate-hikes-by-june-as-inflation-risks-rise-5109006",
       "published_at": "2026-12-31T19:23+01:00",
       "impact": 4
@@ -2779,7 +2771,7 @@
     {
       "id": "32abdf71a4d555e4",
       "title_original": "Stocks Slide as Oil Surges on Fresh War Worries",
-      "title_pl": "Spadek akcji w USA przez wzrost cen ropy i obawy wojenne",
+      "title_pl": "Spadek akcji z powodu rosnących cen ropy naftowej i obaw przed wojną",
       "url": "https://finance.yahoo.com/video/stocks-slide-oil-surges-fresh-214525292.html?.tsrc=rss",
       "published_at": "2026-12-31T22:45+01:00",
       "impact": 1
@@ -2827,7 +2819,7 @@
     {
       "id": "0e890bafab9b45d1",
       "title_original": "Trump: likely to strike a deal with Canada",
-      "title_pl": "Trump: prawdopodobnie podpisze porozumienie z Kanadą",
+      "title_pl": "Trump: prawdopodobne zawarcie umowy z Kanadą",
       "url": "https://www.financialjuice.com/News/9913472/Trump-likely-to-strike-a-deal-with-Canada.aspx?xy=rss",
       "published_at": "2027-01-01T02:55+01:00",
       "impact": 2

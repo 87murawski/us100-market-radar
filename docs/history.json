@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2027-01-01T08:01:35+01:00",
-  "updated_label": "Historia zaktualizowana: 01.01.2027 08:01 (czas PL)",
+  "updated_at": "2027-01-01T08:11:05+01:00",
+  "updated_label": "Historia zaktualizowana: 01.01.2027 08:11 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2027-01-01T07:01:35+00:00",
   "last_headline_attempt_at": "2027-01-01T07:01:35+00:00",
@@ -69,9 +69,9 @@
     },
     {
       "id": "0e890bafab9b45d1",
-      "title_pl": "Trump: prawdopodobnie podpisze porozumienie z Kanadą",
+      "title_pl": "Trump: prawdopodobne zawarcie umowy z Kanadą",
       "title_original": "Trump: likely to strike a deal with Canada",
-      "summary_pl": "Porozumienie między państwami może poprawić nastroje dla US100.",
+      "summary_pl": "Perspektywa porozumienia handlowego może ograniczyć napięcia wokół ceł i uspokoić rynek.",
       "category": "RYNEK",
       "impact": 2,
       "direction": "WZROSTOWY",
@@ -85,7 +85,7 @@
       "datetime_pl": "01.01.2027 02:55",
       "source": "FinancialJuice",
       "url": "https://www.financialjuice.com/News/9913472/Trump-likely-to-strike-a-deal-with-Canada.aspx?xy=rss",
-      "ai": "fallback"
+      "ai": "gemini"
     },
     {
       "id": "c23e539ff9c729ad",
@@ -149,9 +149,9 @@
     },
     {
       "id": "32abdf71a4d555e4",
-      "title_pl": "Spadek akcji w USA przez wzrost cen ropy i obawy wojenne",
+      "title_pl": "Spadek akcji z powodu rosnących cen ropy naftowej i obaw przed wojną",
       "title_original": "Stocks Slide as Oil Surges on Fresh War Worries",
-      "summary_pl": "Napięcia na Bliskim Wschodzie i obawy o podwyżki stóp Fed obciążają sentyment wokół US100.",
+      "summary_pl": "Drożejąca ropa i napięcia geopolityczne negatywnie wpływają na wyceny spółek technologicznych w US100.",
       "category": "RYNEK",
       "impact": 1,
       "direction": "SPADKOWY",
@@ -350,9 +350,9 @@
     },
     {
       "id": "e834c76604666588",
-      "title_pl": "Trzy podwyżki stóp Fed wyceniane do czerwca",
+      "title_pl": "Tracerzy oczekują trzech podwyżek stóp przez Fed do czerwca",
       "title_original": "Traders expect three Fed rate hikes by June as inflation risks rise",
-      "summary_pl": "Rosnące oczekiwania na podwyżki stóp procentowych przez Fed mocno ciążą wycenom spółek technologicznych.",
+      "summary_pl": "Rosnące oczekiwania na podwyżki stóp procentowych obniżają atrakcyjność akcji wzrostowych w US100.",
       "category": "WAŻNE",
       "impact": 4,
       "direction": "SPADKOWY",
@@ -4478,9 +4478,9 @@
     {
       "date": "2027-01-01",
       "date_pl": "piątek, 01.01.2027",
-      "headline_pl": "Zapowiedź celów na kanadyjski import i presja na Fed wpływają na nastroje na Wall Street",
-      "headline_source": "gemini",
-      "items_sig": "58ada524792d",
+      "headline_pl": "Prezydent Trump zapowiada 35-procentowe cło na kanadyjski import samochodowy",
+      "headline_source": "fallback",
+      "items_sig": "8eda7fded07e",
       "items": [
         {
           "id": "d303e19a84f98214",
@@ -4544,9 +4544,9 @@
         },
         {
           "id": "0e890bafab9b45d1",
-          "title_pl": "Trump: prawdopodobnie podpisze porozumienie z Kanadą",
+          "title_pl": "Trump: prawdopodobne zawarcie umowy z Kanadą",
           "title_original": "Trump: likely to strike a deal with Canada",
-          "summary_pl": "Porozumienie między państwami może poprawić nastroje dla US100.",
+          "summary_pl": "Perspektywa porozumienia handlowego może ograniczyć napięcia wokół ceł i uspokoić rynek.",
           "category": "RYNEK",
           "impact": 2,
           "direction": "WZROSTOWY",
@@ -4560,7 +4560,7 @@
           "datetime_pl": "01.01.2027 02:55",
           "source": "FinancialJuice",
           "url": "https://www.financialjuice.com/News/9913472/Trump-likely-to-strike-a-deal-with-Canada.aspx?xy=rss",
-          "ai": "fallback"
+          "ai": "gemini"
         },
         {
           "id": "c23e539ff9c729ad",
@@ -4627,15 +4627,15 @@
     {
       "date": "2026-12-31",
       "date_pl": "czwartek, 31.12.2026",
-      "headline_pl": "Obawy o inflację, podwyżki stóp Fed i napięcia geopolityczne ciążą rynkom pod koniec roku",
-      "headline_source": "gemini",
-      "items_sig": "e825b4249a55",
+      "headline_pl": "Rentowność 10-letnich obligacji USA rośnie powyżej 5; Linie lotnicze zawieszają loty na Kubę po amerykańskich uderzeniach militarnych",
+      "headline_source": "fallback",
+      "items_sig": "fb27a9581aea",
       "items": [
         {
           "id": "32abdf71a4d555e4",
-          "title_pl": "Spadek akcji w USA przez wzrost cen ropy i obawy wojenne",
+          "title_pl": "Spadek akcji z powodu rosnących cen ropy naftowej i obaw przed wojną",
           "title_original": "Stocks Slide as Oil Surges on Fresh War Worries",
-          "summary_pl": "Napięcia na Bliskim Wschodzie i obawy o podwyżki stóp Fed obciążają sentyment wokół US100.",
+          "summary_pl": "Drożejąca ropa i napięcia geopolityczne negatywnie wpływają na wyceny spółek technologicznych w US100.",
           "category": "RYNEK",
           "impact": 1,
           "direction": "SPADKOWY",
@@ -4834,9 +4834,9 @@
         },
         {
           "id": "e834c76604666588",
-          "title_pl": "Trzy podwyżki stóp Fed wyceniane do czerwca",
+          "title_pl": "Tracerzy oczekują trzech podwyżek stóp przez Fed do czerwca",
           "title_original": "Traders expect three Fed rate hikes by June as inflation risks rise",
-          "summary_pl": "Rosnące oczekiwania na podwyżki stóp procentowych przez Fed mocno ciążą wycenom spółek technologicznych.",
+          "summary_pl": "Rosnące oczekiwania na podwyżki stóp procentowych obniżają atrakcyjność akcji wzrostowych w US100.",
           "category": "WAŻNE",
           "impact": 4,
           "direction": "SPADKOWY",
