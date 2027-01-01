@@ -45,9 +45,9 @@
   "source": "Google News Fed / Forbes Middle East",
   "published_at": "2026-12-30T20:04+01:00",
   "direction": "SPADKOWY",
-  "impact": 4,
-  "impact_google": 3,
-  "impact_google_late": 2
+  "impact": 2,
+  "impact_google": 1,
+  "impact_google_late": 1
  },
  {
   "title": "Fed Minutes: Most participants assessed progress toward the 2% inflation goal had stalled",
@@ -85,9 +85,9 @@
   "source": "MarketWatch",
   "published_at": "2026-12-30T20:10+01:00",
   "direction": "SPADKOWY",
-  "impact": 4,
-  "impact_google": 3,
-  "impact_google_late": 2
+  "impact": 3,
+  "impact_google": 2,
+  "impact_google_late": 1
  },
  {
   "title": "EIA: US distillate stocks hit 10-mth high, PADD3 nears pre-war levels",

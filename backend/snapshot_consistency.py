@@ -344,8 +344,16 @@ def finalize(u, radar: dict, now: datetime, *, facts=None, inputs=None, calendar
         # Without original bars, retain only levels calculated for this same instrument.
         if not inputs and facts and not restored and facts.get("price_symbol") == symbol:
             for key in ("move_30m_pts", "move_60m_pts", "move_30m_pct", "move_60m_pct"):
+                if m.get("market_open") is False:
+                    omitted = bool(facts.get("omit_recent_moves", True))
+                    f["omit_recent_moves"] = omitted
+                    if omitted:
+                        f.pop(key, None)
+                        continue
                 if key in facts:
                     f[key] = facts[key]
+            if m.get("market_open") is False:
+                f["omit_recent_moves"] = bool(facts.get("omit_recent_moves", True))
             f["support"] = [dict(x) for x in facts.get("support") or [] if x.get("level") and float(x["level"]) < price]
             f["resistance"] = [dict(x) for x in facts.get("resistance") or [] if x.get("level") and float(x["level"]) > price]
 
@@ -410,6 +418,12 @@ def finalize(u, radar: dict, now: datetime, *, facts=None, inputs=None, calendar
             check_f["_known_news_times"] = sorted(known)
             issues = hc.analysis_issues(candidate, check_f, m, final_trend, calendar, now)
             keep = not issues
+            if keep and (f.get("omit_recent_moves") or m.get("market_open") is False):
+                own = hc.unquoted(str(candidate.get("text_pl") or ""))
+                if f.get("omit_recent_moves") and re.search(
+                        r"\bostatnio\b|\bw ostatnich\s+\d+\s+min|\b(?:30|60)\s*min(?:ut\w*)?\b.{0,20}\bpkt|"
+                        r"\bpkt\s+w\s+(?:30|60)\s*min", own, re.I):
+                    keep = False
 
         def deterministic():
             body = hc.normalize_text(ac.strip_arrow_mentions(ac.fallback_concrete(f)))

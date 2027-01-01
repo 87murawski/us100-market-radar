@@ -93,7 +93,7 @@ def _macro(n: dict, title: str):
         return None
 
 
-def base_score(n: dict) -> tuple[int, str]:
+def _base_score(n: dict) -> tuple[int, str]:
     """Ocena typu wiadomości przed modyfikatorami. Zwraca (ocena, powód)."""
     title = _text(n)
     t = title.lower().replace("’", "'")
@@ -216,6 +216,280 @@ def base_score(n: dict) -> tuple[int, str]:
     old = int(n.get("impact") or 3)
     return max(1, min(old, 3)), "pozostałe"
 
+
+# Nagłówki opisujące skutki lub kontekst nie dziedziczą znaczenia głównego wydarzenia.
+PREFIX_NEWS = re.compile(r"^(?:(?:financialjuice|reuters|bloomberg|ap|breaking|update|live)\s*:\s*)+", re.I)
+CONTEXT = re.compile(
+    r"\b(?:after|following|amid|amongst|in (?:the )?(?:wake|aftermath) of|as a result of|"
+    r"in response to|because of|due to|on the back of|as|since|before|ahead of|"
+    r"on (?:reports?|news)|over)\b", re.I)
+EXPLAINER = re.compile(
+    r"^(?:factbox|explainer|timeline|analysis|opinion|recap|what we know|how to)\b|"
+    r"\b(?:what we know|what to know|what you need to know|takeaways|year in review)\b|\?\s*$", re.I)
+DISRUPTION = re.compile(
+    r"\b(?:airlines?|airports?|carriers?|cruise lines?|railways?|rail operators?|ferry operators?)\b"
+    r".{0,55}\b(?:suspend\w*|cancel\w*|divert\w*|halt\w*|ground\w*|rerout\w*|resum\w*|cut\w*)\b|"
+    r"\b(?:flights?|airspace|airports?)\b.{0,45}\b(?:suspend\w*|cancel\w*|divert\w*|closed|closes|grounded|rerout\w*)\b|"
+    r"\b(?:schools?|universities|museums?|restaurants?|tourist\w*|travel\w*|evacuat\w*|shelters?)\b"
+    r".{0,55}\b(?:clos\w*|evacuat\w*|cancel\w*|suspend\w*|flee\w*|strand\w*|return\w*)\b|"
+    r"\b(?:embass\w*|consulates?)\b.{0,45}\b(?:warn\w*|urg\w*|clos\w*|evacuat\w*|advis\w*)\b|"
+    r"\b(?:urges?|urging|asks?|appeals?|petitions?|calls? on|condemns?|criticiz\w*|denounces?)\b|"
+    r"\b(?:raises?|raise|hikes?|cuts?)\s+stakes\b|\braise stakes\b", re.I)
+FORECAST = re.compile(
+    r"\b(?:traders?|investors?|markets?|economists?|analysts?|wall street|futures|betting markets|"
+    r"goldman\w*|morgan stanley|jpmorgan\w*|bank of america|citigroup|ubs|barclays)\b"
+    r".{0,45}\b(?:expect\w*|forecast\w*|predict\w*|sees?|see|price\w*|pricing|bets?|betting|"
+    r"anticipat\w*|count\w* on|look\w* for)\b|"
+    r"\bodds\b|\bprobability\b|\bchances? of\b|"
+    r"\b(?:fed|fomc|federal reserve)\b.{0,25}\bofficials?\b.{0,50}\b(?:see|sees|signal\w*|support\w*|"
+    r"expect\w*|say|says|warn\w*|favor\w*|favour\w*|open to|call\w*)\b|"
+    r"\b(?:fed|fomc|federal reserve|powell|warsh)\s+(?:signals?|sees|expects|hints?|may|might|could|likely)\b", re.I)
+SPECULATION = re.compile(
+    r"\b(?:consider\w*|weigh\w*|mull\w*|threaten\w*|potential\w*|possible|could|might)\b", re.I)
+ACTOR = (
+    r"(?:the\s+)?(?:u\.?s\.?(?:\s+(?:military|forces|government|president|administration))?|america|"
+    r"american(?:\s+forces)?|trump|president\s+trump|white house|pentagon|washington|"
+    r"iran(?:ian\s+forces)?|israel|russia|china|ukraine|north korea|biden)"
+)
+DIRECT_WAR = re.compile(
+    r"^" + ACTOR + r"(?:'s)?\s+(?:(?:has|have|had|just|newly|now|again|military|forces)\s+)*"
+    r"(?:launch\w*|conduct\w*|carr(?:y|ies|ied) out|begin\w*|began|start\w*|hit\w*|strike\w*|struck|"
+    r"attack\w*|invad\w*|bomb\w*|declar\w*|bomb(?:s|ed)?|fires?|fired)\b.{0,100}"
+    r"\b(?:strikes?|attacks?|airstrikes?|missiles?|iran|cuba|israel|ukraine|taiwan|war|china|russia|"
+    r"venezuela|military)\b|"
+    r"^" + ACTOR + r"\s+(?:(?:new|fresh|renewed|surprise|military|massive|major)\s+)*"
+    r"(?:strikes?|attacks?|airstrikes?|invasion)\b|"
+    r"^" + ACTOR + r"\s+(?:announces?|confirms?|says)\s+(?:(?:it|they|that|has|have|the|us|u\.s\.|new|fresh)\s+)*"
+    r"(?:(?:launched|conducted|carried out)\s+)?(?:strikes?|attacks?|airstrikes?|invasion)\b|"
+    r"^(?:u\.?s\.? )?general\s+\w+:.*\b(?:us|u\.s\.)\s+(?:conducted|launched)\s+strikes\b|"
+    r"\b(?:nuclear (?:strike|attack)|outbreak of war)\b", re.I)
+FED_ACTUAL = re.compile(
+    r"^(?:the\s+)?(?:u\.?s\.?\s+)?(?:fed|fomc|federal reserve)(?:'s)?\s+"
+    r"(?:(?:unexpectedly|surprisingly|unanimously|emergency|aggressively|again|has|announces?|decides? to)\s+)*"
+    r"(?:surprises? (?:markets?|investors?|wall street)?\s*(?:with)?|delivers?|makes?|issues?|"
+    r"cuts?|cut|raises?|raised|hikes?|hiked|holds?|held|keeps?|kept|leaves?|left|lowers?|lowered|"
+    r"pauses?|announces? (?:an? )?(?:emergency )?(?:rate|interest))\b|"
+    r"^(?:the\s+)?(?:fed|fomc|federal reserve)\s*:\s*(?:cuts?|raises?|hikes?|holds?|leaves?|keeps?)\b", re.I)
+TARIFF_DECISION = re.compile(
+    r"\b(?:trump|white house|u\.?s\.?|united states|washington|china|eu|european union)\b"
+    r"[^;,:]{0,35}\b(?:imposes?|imposed|slaps?|slapped|hits?|announces?|announced|raises?|raised|"
+    r"hikes?|hiked|increases?|increased|doubles?|doubled|suspends?|suspended|lifts?|lifted|"
+    r"pauses?|paused|removes?|removed|to impose|to raise|to increase|to hike|will impose|will raise|"
+    r"will increase|will suspend)\b[^;]{0,65}\b(?:tariffs?|duties)\b|"
+    r"\b(?:trump|white house)\b[^;]{0,100}\b(?:increase|raise|impose|suspend|lift|double)\b"
+    r"[^;]{0,70}\btariffs?\b|"
+    r"\b(?:trump|white house)\s*:\s*(?:new\s+)?tariffs?\b[^;]{0,70}\b(?:will\s+)?"
+    r"(?:increase|rise|be imposed|suspended|lifted)\b|"
+    r"\b(?:trump|white house|u\.?s\.?)\s+(?:tariff\s+(?:pause|truce)|"
+    r"(?:imposes?|announces?)\s+tariff)\b", re.I)
+TARIFF_NOT_NEW = re.compile(
+    r"\b(?:not|no|won't|will not|doesn't|does not|clarif\w*|revised|only appl\w*|applies only|"
+    r"consider\w*|threat\w*|could|might|may|reportedly|likely|plans? to|urges?|unjustified|"
+    r"criticiz\w*|condemns?)\b", re.I)
+NARROW_TARIFF = re.compile(r"\b(?:copper|aluminium|aluminum|steel|lumber|solar|furniture|sugar|lobsters?|seafood)\b", re.I)
+RECAP = re.compile(
+    r"\b(?:ends?|ended|closes?|closed|finishes|finished|posts?|posted|logs?|logged)\b.{0,40}"
+    r"\b(?:20\d\d|year|week|month|quarter)\b|"
+    r"\b(?:in|throughout|during)\s+20\d\d\b|\b(?:annual|yearly|year-end|full-year)\b|"
+    r"\bthe economic year\b|\bweek in review\b", re.I)
+BROAD_MARKET = re.compile(
+    r"^(?:the\s+)?(?:u\.?s\.?\s+)?(?:nasdaq(?:[- ]100)?|s&p(?: 500)?|dow(?: jones)?|"
+    r"wall street|stocks|stock market|stock futures|us stocks)\b", re.I)
+
+
+def _clean_news(title: str) -> str:
+    return PREFIX_NEWS.sub("", title.lower().replace("’", "'").replace("‘", "'").strip())
+
+
+def _direct_event(segment: str) -> bool:
+    segment = segment.strip(" ,:-—–")
+    segment = re.sub(r"^(?:president|president donald)\s+(?=trump)", "", segment)
+    if SPECULATION.search(segment):
+        return False
+    if re.search(r"\b(?:urges?|urging|asks?|appeals?|petitions?|calls? on|condemns?|criticiz\w*|denounces?)\b", segment):
+        return False
+    if FED_ACTUAL.search(segment) and not FORECAST.search(segment):
+        return True
+    if DIRECT_WAR.search(segment):
+        return True
+    if TARIFF_DECISION.search(segment):
+        # Tylko gdy decyzja celna jest podmiotem tej części nagłówka.
+        m = TARIFF_DECISION.search(segment)
+        if m and m.start() <= 12 and not TARIFF_NOT_NEW.search(segment):
+            return True
+    if re.search(r"^(?:" + MEGA + r")\b.{0,50}\b(?:beats?|miss(?:es)?|reports?|reported|posts?|"
+                 r"raises? (?:guidance|forecast)|cuts? (?:guidance|forecast))\b", segment):
+        return True
+    if re.search(r"^(?:the\s+)?(?:u\.?s\.?|united states|trump|white house|biden|china|israel|iran|russia)"
+                 r"\b.{0,35}\b(?:announces?|agrees?|signs?|imposes?|bans?|restrictions?|restricts?|"
+                 r"tightens?|expands?)\b", segment):
+        return True
+    if re.match(r"^(?:u\.?s\.?\s+)?(?:cpi|pce|consumer prices|inflation|nonfarm payrolls|"
+                r"payrolls)\b", segment):
+        return True
+    return False
+
+
+def _segments(t: str):
+    # "After X, Y ..." -> najpierw właściwa informacja Y.
+    m = re.match(r"^(?:after|following|amid|in (?:the )?wake of)\s+[^,]+,\s*(.+)$", t)
+    if m:
+        t = m.group(1) + "; " + t[:m.start(1)].rstrip(", ")
+    return [x.strip() for x in re.split(r";|\s+[—–]\s+|(?<=[a-z])\.\s+", t) if x.strip()]
+
+
+def _head(segment: str) -> tuple[str, str]:
+    for m in CONTEXT.finditer(segment):
+        if m.start() == 0:
+            continue
+        head = segment[:m.start()].strip(" ,:-")
+        if head:
+            return head, segment[m.start():]
+    return segment, ""
+
+
+def _tariff_clarified(n: dict) -> bool:
+    """Późniejsze wyjaśnienie dołączone do wiadomości wycofuje lub wyraźnie ogranicza cło."""
+    title = _text(n)
+    if not re.search(r"\b(?:tariffs?|duties)\b", title, re.I):
+        return False
+    for detail in n.get("related_details") or []:
+        if not isinstance(detail, dict):
+            continue
+        text = str(detail.get("title_original") or "")
+        if re.search(r"\b(?:tariffs?|duties)\b", text, re.I) and re.search(
+            r"\b(?:remov\w*|delet\w*|drop\w*|omit\w*)\b.{0,40}\breferences?\b|"
+            r"\b(?:revised|corrected|amended)\b.{0,100}\b(?:remov\w*|delet\w*|drop\w*|omit\w*)\b|"
+            r"\b(?:only\s+apply|applies\s+only|apply\s+only|will\s+be\s+limited\s+to)\b|"
+            r"\b(?:retract\w*|denies|denied|walks?\s+back|walked\s+back|no\s+(?:new\s+)?tariffs?)\b",
+            text, re.I):
+            return True
+    return False
+
+
+def _headline_score(n: dict) -> tuple[int, str]:
+    original = _base_score(n)
+    if n.get("synthetic"):
+        return original
+    title = _text(n)
+    if _macro(n, title):
+        return original
+    t = _clean_news(title)
+    score, why = original
+    if why in ("reklama produktu inwestycyjnego", "drobny odczyt"):
+        return original
+
+    segments = _segments(t)
+    heads = [_head(seg) for seg in segments] or [(t, "")]
+    direct = [h for h, _ in heads if _direct_event(h)]
+
+    if EXPLAINER.search(t):
+        return min(score, 2), "wyjaśnienie lub podsumowanie wcześniejszego wydarzenia"
+
+    # Prognozy i komentarze do polityki Fed nie są decyzją Fed.
+    if why.startswith("decyzja Fed") or FED_DECISION.search(t):
+        if FED_MINUTES.search(t) or re.search(r"\bminutes show\b", t):
+            return min(score, 3), "protokół Fed"
+        if not any(FED_ACTUAL.search(h) for h in direct):
+            if FORECAST.search(t) or RECAP.search(t) or score >= 4:
+                # Niezależny, znaczący ruch rentowności zachowuje własną ocenę.
+                return min(score, 2), "oczekiwania lub komentarz dotyczący stóp"
+
+    if direct:
+        h = direct[0]
+        if DIRECT_WAR.search(h) and not SPECULATION.search(h) and score < 5:
+            own = _base_score(dict(n, title_original=h, title=h))
+            if own[1] == "poważny atak wojskowy":
+                return own
+        if TARIFF_DECISION.search(h) and not TARIFF_NOT_NEW.search(h) and not FED_ACTUAL.search(h):
+            if NARROW_TARIFF.search(h):
+                return min(max(score, 3), 3), "cła na wąski sektor"
+            return 5, "szok celny lub zawieszenie ceł"
+        if why == "poważny atak wojskowy" or score < 4:
+            own = _base_score(dict(n, title_original=h, title=h))
+            if own[0] >= 4:
+                return own
+        return original
+
+    if DISRUPTION.search(t) and score >= 3:
+        if any(p.search(t) for p in (WAR_WORDS, TARIFF_ANY, FED_DECISION, CPI_PCE)):
+            return 2, "skutek wydarzenia lub komentarz"
+
+    if RECAP.search(t) and score >= 4:
+        return 2, "podsumowanie wcześniejszych wydarzeń"
+
+    contextual = [(h, tail) for h, tail in heads if tail and tail.split()[0] != "over"]
+    # Łącznik "over" opisuje temat komentarza, ale nie zawsze skutek zdarzenia.
+    over = [(h, tail) for h, tail in heads if tail.startswith("over")]
+
+    if contextual and any(
+        p.search(tail) for _, tail in contextual
+        for p in (WAR_WORDS, TARIFF_ANY, FED_DECISION, CPI_PCE, NFP, EXPORT_CURBS, ELECTION_SHOCK)
+    ):
+        head = heads[0][0]
+        big_move = False
+        percentages = [float(v) for v in re.findall(r"(\d+(?:\.\d+)?)\s*%", head)]
+        tail = " ".join(x[1] for x in contextual)
+        new_action = bool(re.search(
+            r"\b(?:launches|declares|invades|imposes|announces|suspends|cuts|raises|hikes|"
+            r"orders|starts|begins)\b", tail))
+        if BROAD_MARKET.search(head) and percentages:
+            if max(percentages) >= 1 and score == 5 and new_action and not SPECULATION.search(tail):
+                return 5, "nowe wydarzenie z dużym wpływem na szeroki rynek"
+            if max(percentages) >= 1:
+                big_move = True
+        if (re.match(r"^(?:" + MEGA + r")(?:'s)?\s+(?:shares|stock)\b", head)
+                and percentages and max(percentages) >= 3 and score >= 3 and not RECAP.search(t)):
+            return min(score, 4), "duży ruch akcji megaspółki"
+        # Szeroki rynek reaguje na właśnie ogłoszony atak: ważna informacja, ale nie poziom 5.
+        if BROAD_MARKET.search(head) and score >= 4 and not RECAP.search(t):
+            for _, context in contextual:
+                announced = re.sub(r"^(?:after|following|as|amid)\s+", "", context)
+                direct_new = re.match("^" + ACTOR + r"\s+(?:announces|launches|declares|invades|strikes|attacks|begins|starts)\b.{0,100}\b(?:strikes?|attacks?|airstrikes?|war|invasion|military|ukraine|taiwan)\b", announced, re.I)
+                if direct_new and not SPECULATION.search(announced):
+                    return 4, "reakcja szerokiego rynku na nowe wydarzenie wojskowe"
+        # Duży, samodzielny ruch głównego indeksu lub megaspółki jest istotną informacją rynkową.
+        if score >= 3:
+            # Zamknięcie ważnego szlaku energetycznego jest samodzielnym zagrożeniem.
+            if why == "zagrożenie dla szlaku dostaw energii" and re.search(
+                    r"\b(?:strait|hormuz|pipeline|red sea|suez)\b.{0,45}\b(?:clos\w*|block\w*|shut\w*|halts?|halted)\b", head):
+                return original
+            if big_move:
+                return 4 if score >= 4 else 3, "duży ruch szerokiego rynku"
+            own = _base_score(dict(n, title_original=head, title=head, impact=2))
+            # Osobny, samodzielny skok rentowności lub inne ważne zdarzenie w pierwszej części.
+            if own[0] >= 4 and own[1] in ("skok rentowności", "wyniki megaspółki"):
+                return min(own[0], 4), own[1]
+            return min(score, 2), "skutek wydarzenia lub reakcja na nie"
+
+    if score >= 5:
+        if SPECULATION.search(t):
+            return 3, "zapowiedź lub możliwość wydarzenia"
+        if why == "poważny atak wojskowy":
+            # Ważna eskalacja opisana innym szykiem; reakcje na nią mają niższy wpływ.
+            if re.search(r"^(?:the\s+)?(?:war|invasion)\s+(?:begins?|breaks? out|erupts?)\b", t):
+                return original
+            return (2 if over or MARKET_COLOUR.search(t) else 3), "informacja o wydarzeniu wojskowym bez nowej eskalacji"
+        if why.startswith("szok celny"):
+            if NARROW_TARIFF.search(t):
+                return 3, "cła na wąski sektor"
+            if TARIFF_DECISION.search(t) and not TARIFF_NOT_NEW.search(t):
+                first = heads[0][0]
+                if TARIFF_DECISION.search(first):
+                    return original
+            return 3 if TARIFF_ANY.search(heads[0][0]) and not MARKET_COLOUR.search(t) else 2, "informacja o cłach bez nowej decyzji"
+        if why == "decyzja Fed" and not FED_ACTUAL.search(t):
+            return 2, "oczekiwania lub komentarz dotyczący stóp"
+
+    return original
+
+
+
+def base_score(n: dict) -> tuple[int, str]:
+    result = _headline_score(n)
+    if not n.get("synthetic") and result[0] > 3 and _tariff_clarified(n):
+        return 3, "cła ograniczone lub skorygowane późniejszym wyjaśnieniem"
+    return result
 
 def _dt(v):
     if isinstance(v, datetime):

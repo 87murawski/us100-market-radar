@@ -474,7 +474,19 @@ def build_facts(market: dict, trend: dict, news: list, now: datetime, *, price_b
     if (psym != "^NDX" or f.get("index_close_fallback")) and qqq_bars_1m and tsrc == "QQQ":
         mv_bars = qqq_bars_1m
         mv_src = "QQQ"
-    for mins in (30, 60):
+    # Przy zamkniętym rynku nie przedstawiaj ruchu z końca sesji jako bieżącego.
+    closed_for_moves = market.get("market_open") is False
+    if closed_for_moves and mv_src in ("QQQ", "^NDX") and mv_bars:
+        try:
+            u_moves = _radar_module()
+            phase = u_moves.us_session_phase(now) if u_moves is not None else "closed_day"
+            age = now.timestamp() - int(mv_bars[-1]["t"])
+            if phase in ("pre", "regular", "post") and -300 <= age <= 15 * 60:
+                closed_for_moves = False
+        except (KeyError, TypeError, ValueError):
+            pass
+    f["omit_recent_moves"] = closed_for_moves
+    for mins in (() if closed_for_moves else (30, 60)):
         ref = price_at_minutes_ago(mv_bars, mins, 12 if (mv_bars and len(mv_bars) > 200) else 20)
         if ref and ref[0] and mv_bars:
             pct = (float(mv_bars[-1]["c"]) - ref[0]) / ref[0] * 100.0
@@ -750,7 +762,7 @@ def facts_for_prompt(f: dict) -> dict:
             + (" [nowa od poprzedniej analizy]" if h.get("new_since_prev") else "")
             for h in f.get("headlines") or []],
     }
-    for m in (30, 60):
+    for m in (() if f.get("omit_recent_moves") else (30, 60)):
         if f.get("move_%dm_pts" % m) is not None:
             out["ruch_ostatnie_%d_min" % m] = _fmt_pts(f["move_%dm_pts" % m]) + " pkt (" + pl_pct(f["move_%dm_pct" % m]) + "), od " + f["move_%dm_from" % m]
     if f.get("move_source") == "QQQ":
@@ -1020,7 +1032,7 @@ def fallback_concrete(f: dict) -> str:
         s1 += ", " + src.split(" (", 1)[1].rstrip(")")
     s1 += ", nie XTB"
     mv = []
-    for m in (30, 60):
+    for m in (() if f.get("omit_recent_moves") else (30, 60)):
         if f.get("move_%dm_pts" % m) is not None:
             mv.append(_fmt_pts(f["move_%dm_pts" % m]) + " pkt w " + str(m) + " min")
     if mv:

@@ -3523,8 +3523,29 @@ def _main() -> int:
         try:
             mv = None
             mv_symbol = live_info.get("source") or "NQ=F"
+
+            def session_move(bars, symbol):
+                bars = bars or []
+                if symbol == "NQ=F":
+                    import futures_fallback as ff
+                    valid = [
+                        b for b in bars
+                        if schedule_open(datetime.fromtimestamp(int(b["t"]), tz=timezone.utc))
+                        and int(b["t"]) <= now.timestamp()
+                    ]
+                    if valid:
+                        last = max(int(b["t"]) for b in valid)
+                        session = ff.futures_session_date(last)
+                        valid = [b for b in valid if ff.futures_session_date(int(b["t"])) == session]
+                    bars = valid
+                return compute_move_now(bars)
+
             if live_info.get("move_bars"):
-                mv = compute_move_now(live_info["move_bars"])
+                initial_symbol = mv_symbol
+                if initial_symbol == "^NDX":
+                    q = live_info.get("qqq") or {}
+                    initial_symbol = "QQQ" if q and live_info["move_bars"] is q.get("bars") else "^NDX"
+                mv = session_move(live_info["move_bars"], initial_symbol)
                 if mv_symbol == "^NDX":
                     q = live_info.get("qqq") or {}
                     mv_symbol = "QQQ" if q and live_info["move_bars"] is q.get("bars") else "^NDX"
@@ -3534,17 +3555,21 @@ def _main() -> int:
                     mv = compute_move_now((live_info.get("ndx") or {}).get("bars") or [])
                 elif live_info.get("futures_1m"):
                     mv_symbol = "NQ=F"
-                    mv = compute_move_now(live_info["futures_1m"])
+                    mv = session_move(live_info["futures_1m"], "NQ=F")
                 elif market.get("price_provider") == "CNBC" or market.get("data_stale"):
                     mv = None
                     mv_symbol = "NQ=F"
                 else:
-                    mv = compute_move_now(fetch_chart("NQ=F", "1m", "1d")["bars"])
+                    mv = session_move(fetch_chart("NQ=F", "1m", "1d")["bars"], "NQ=F")
                     mv_symbol = "NQ=F"
             if mv:
                 mv = dict(mv)
                 mv["source"] = mv_symbol
                 mv["basis"] = f"1m · ostatnie 25 min · {mv_symbol}"
+                if not schedule_open(now) and mv_symbol == "NQ=F":
+                    ended = datetime.fromtimestamp(int(mv["bar_ts"]), tz=timezone.utc).astimezone(WARSAW)
+                    mv["label"] = "koniec sesji"
+                    mv["basis"] = f"1m · ostatnie 25 min sesji do {ended:%d.%m %H:%M} · {mv_symbol}"
                 trend["move_now"] = mv
         except Exception as e:  # noqa
             log("Strzałka 1m niedostępna:", e)
@@ -3554,7 +3579,18 @@ def _main() -> int:
                 mv_age = now.timestamp() - float(old_mv.get("bar_ts") or 0)
             except (TypeError, ValueError):
                 mv_age = 1e9
-            if not schedule_open(now) or mv_age <= 30 * 60:
+            old_valid = True
+            if not schedule_open(now) and old_mv.get("source", "NQ=F") == "NQ=F":
+                try:
+                    old_valid = schedule_open(datetime.fromtimestamp(float(old_mv.get("bar_ts") or 0), tz=timezone.utc))
+                except (TypeError, ValueError, OverflowError):
+                    old_valid = False
+            if old_valid and (not schedule_open(now) or mv_age <= 30 * 60):
+                if not schedule_open(now) and old_mv.get("source", "NQ=F") == "NQ=F":
+                    old_mv = dict(old_mv)
+                    ended = datetime.fromtimestamp(float(old_mv["bar_ts"]), tz=timezone.utc).astimezone(WARSAW)
+                    old_mv["label"] = "koniec sesji"
+                    old_mv["basis"] = f"1m · ostatnie 25 min sesji do {ended:%d.%m %H:%M} · NQ=F"
                 trend["move_now"] = old_mv
     except Exception as e:  # noqa
         log("Dane rynkowe niedostępne:", e)
