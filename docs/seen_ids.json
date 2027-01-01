@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-01T14:46:00+00:00",
+  "updated_at": "2027-01-01T14:51:01+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -591,7 +591,8 @@
     "bbad88f44d69bee0": "2027-01-01T14:35:46+00:00",
     "e0331058f101fb10": "2027-01-01T14:46:00+00:00",
     "fe9ed46c19085f2e": "2027-01-01T14:46:00+00:00",
-    "2e4ff0887eab8e82": "2027-01-01T14:46:00+00:00"
+    "2e4ff0887eab8e82": "2027-01-01T14:46:00+00:00",
+    "3230e7efbd29f3bf": "2027-01-01T14:51:01+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -1167,7 +1168,9 @@
     "Wall St Set for Weakest Year Since 2022 as AI Jitters, Rate Hikes Weigh": "Wall Street szykuje się na najsłabszy rok od 2022 r. z powodu obaw związanych ze sztuczną inteligencją i podwyżek stóp procentowych",
     "Amazon Was the Only Hyperscaler Stock to Beat the Nasdaq-100 in 2026": "Amazon był jedyną spółką hiperskalową, która w 2026 roku pokonała indeks Nasdaq-100",
     "British Authority: Tanker Reports Explosion off Sohar, Oman": "Brytyjskie władze: Z tankowca nadeszły doniesienia o wybuchu u wybrzeży Sohar w Omanie",
-    "Ukmto: Report of incident 9 nm north of Sohar, Oman": "Ukmto: Zgłoszenie incydentu 9 mil morskich na północ od Soharu w Omanie"
+    "Ukmto: Report of incident 9 nm north of Sohar, Oman": "Ukmto: Zgłoszenie incydentu 9 mil morskich na północ od Soharu w Omanie",
+    "Stocks slump, dollar jumps as inflation boosts US rate hike bets": "Spadek cen akcji, skok kursu dolara w związku ze wzrostem inflacji i zwiększeniem zakładów na podwyżkę stóp procentowych w USA",
+    "Microsoft Stock: The AI Payoff Is Starting To Show (Rating Upgrade) (NASDAQ:MSFT)": "akcje Microsoftu: zaczynają być widoczne korzyści płynące ze sztucznej inteligencji (podwyższenie ratingu) (NASDAQ:MSFT)"
   },
   "notified_events": [
     {
@@ -1408,14 +1411,6 @@
       "title_pl": "Yardeni ostrzega, że darmowe modele sztucznej inteligencji Nvidii mogą osłabić pozycję Anthropic po 67-procentowym miesięcznym wzroście",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5oN1pWdGx2STdqem9kNy14amVoNUthTUNJdUxuUVRJbG81MWZOdWtmeV90X3BxTGJPbHVVU213Q3lxT0xhbHZrTDY2NXNqUmI0bTd6Ti1jdWRQNDMwSnhDUXFXVTFDd1FjVGQ4SE0yb3hsWXpjckE?oc=5",
       "published_at": "2026-12-30T15:55+01:00",
-      "impact": 1
-    },
-    {
-      "id": "3fba13e6c764ff27",
-      "title_original": "S&P 500 and Nasdaq-100: Futures Rise on Opening as Traders Await Fed Minutes",
-      "title_pl": "S&P 500 i Nasdaq-100: Kontrakty rosną na otwarciu w oczekiwaniu na protokół Fed",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMWlaeVlHb3JDMlNGMktOWlhCUG1lSnVHZW8wZkNUMTNkNEs0c29hQTg5a3lvdlU1aDhxYTdiZ25ibWw3VHlwT0V6dVdCNFFzR0FqSnlNU2dTQlZhMDJIMXp5SnczYVBxYzNWTnk3SzNlOXNXRTJqZ2FJdW5IVDl4R2NtT19Jc2o4Z2FZTVFiUUMzeEhGd2tobnBtLVc4RUt3SFpIVkJGSmpERmRIdXpxSHRSUzZMSzdBc2ZPX0JIX29DMlU?oc=5",
-      "published_at": "2026-12-30T15:47+01:00",
       "impact": 1
     },
     {
