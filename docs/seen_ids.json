@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-01T03:16:00+00:00",
+  "updated_at": "2027-01-01T03:20:14+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -1102,11 +1102,6 @@
     "Trump: likely to strike a deal with Canada": "Trump: prawdopodobnie podpisze porozumienie z Kanadą"
   },
   "notified_events": [
-    {
-      "id": "37f238256503655c",
-      "title": "U.S. Central Command: destroyed iranian sea drone suspected of planting mines in Strait of Hormuz",
-      "at": "2026-12-29T03:16:07+00:00"
-    },
     {
       "id": "e115b76ab63ef96b",
       "title": "CXMT shares rise after U.S. removes it from Chinese military blacklist",
