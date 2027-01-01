@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-01T19:25:47+00:00",
+  "updated_at": "2027-01-01T19:31:15+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -614,7 +614,13 @@
     "3cd9fbc54727a7a9": "2027-01-01T18:41:04+00:00",
     "ae7a7db20314fdd0": "2027-01-01T19:16:02+00:00",
     "694434225fd70ac5": "2027-01-01T19:20:57+00:00",
-    "354ac08e14542cb8": "2027-01-01T19:20:57+00:00"
+    "354ac08e14542cb8": "2027-01-01T19:20:57+00:00",
+    "e40e2c8b2156dcbb": "2027-01-01T19:31:15+00:00",
+    "7dee646d69250673": "2027-01-01T19:31:15+00:00",
+    "c5a1985e710b7691": "2027-01-01T19:31:15+00:00",
+    "87686a47a4df2f03": "2027-01-01T19:31:15+00:00",
+    "e29e90cec5a8e127": "2027-01-01T19:31:15+00:00",
+    "23bf99546045dd77": "2027-01-01T19:31:15+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -1215,7 +1221,10 @@
     "Unidentified projectile lands near tanker off coast of Oman: UKMTO": "Niezidentyfikowany pocisk spada w pobliżu tankowca u wybrzeży Omanu: UKMTO",
     "Manufacturing PMI and Fed’s Barr among economic events due Monday": "Wskaźnik PMI dla przemysłu wytwórczego i przemówienie Barr z Fedu wśród wydarzeń gospodarczych zaplanowanych na poniedziałek",
     "This 1 Power Stock Has Beaten Nvidia Since 2021 and Just Had Its 8th Straight Up Year": "Ta 1 akcja z sektora energetycznego od 2021 roku przewyższa wynikami akcje Nvidii i właśnie odnotowała 8. rok z kolei wzrostu wartości.",
-    "Nvidia CEO Jensen Huang Confronts a Very Unhappy New Year": "Dyrektor generalny Nvidii, Jensen Huang, stoi w obliczu bardzo niefortunnego Nowego Roku"
+    "Nvidia CEO Jensen Huang Confronts a Very Unhappy New Year": "Dyrektor generalny Nvidii, Jensen Huang, stoi w obliczu bardzo niefortunnego Nowego Roku",
+    "Hudbay Minerals (HBM) Stock Jumps 13.05% as Copper Tariffs Add Context": "Akcje Hudbay Minerals (HBM) drożeją o 13,05% w związku z cłami na miedź",
+    "Price Shock Is Boon for Oil Stocks, Curse for Renewables": "Szok cenowy to błogosławieństwo dla akcji spółek naftowych i przekleństwo dla odnawialnych źródeł energii",
+    "Stocks rise after AI rally fires up Wall Street": "Wzrost cen akcji po rajdzie sztucznej inteligencji na Wall Street"
   },
   "notified_events": [
     {
@@ -2783,6 +2792,14 @@
       "title_pl": "Ta 1 akcja z sektora energetycznego od 2021 roku przewyższa wynikami akcje Nvidii i właśnie odnotowała 8. rok z kolei wzrostu wartości.",
       "url": "https://247wallst.com/investing/2027/01/01/this-1-power-stock-has-beaten-nvidia-since-2021-and-just-had-its-8th-straight-up-year/?.tsrc=rss",
       "published_at": "2027-01-01T16:57+01:00",
+      "impact": 2
+    },
+    {
+      "id": "23bf99546045dd77",
+      "title_original": "An Nvidia Inspector Was “Paid Off,” a Lawsuit Claims. Super Micro Has More to Lose From It",
+      "title_pl": "Pozew twierdzi, że inspektor Nvidii został przekupiony",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQclhRckNlaDhsVWhQRGp5QnkyYUEyN3I5b2FyV0k5OHMzeTZWMW52dGZTYjlhMVdHM29mbDctZGpiZllyNTlhNjJYV0tzakQ3R3E4bldIazdBd1l5bVRpWnZUMVo4X0ZuZ0RRVktoTXUwNGt0Qkx3WkoxbC1WX0Nwd0NMcGN1Z2pKRUw5YnpBTnlRRVRaWFBKdGhrVTB6UEE?oc=5",
+      "published_at": "2027-01-01T10:00+01:00",
       "impact": 2
     }
   ],
