@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-01T11:01:36+00:00",
+  "updated_at": "2027-01-01T11:11:01+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -572,7 +572,9 @@
     "fcdc26aa3610a0b9": "2027-01-01T09:50:59+00:00",
     "2750c0b324c13d77": "2027-01-01T10:01:37+00:00",
     "cb8a476f558faec3": "2027-01-01T10:46:00+00:00",
-    "aa64da162c5356e1": "2027-01-01T10:51:22+00:00"
+    "aa64da162c5356e1": "2027-01-01T10:51:22+00:00",
+    "137fb0cc382321b3": "2027-01-01T11:11:01+00:00",
+    "adbe7dcb66f3783a": "2027-01-01T11:11:01+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -2522,10 +2524,10 @@
     {
       "id": "c11aa84bb22bcae6",
       "title_original": "The Fed Now Lists an AI Spending Pullback as a Risk to the Economy, and Nvidia Stock Is Down 27%",
-      "title_pl": "Fed wymienia spadek wydatków na AI jako ryzyko dla gospodarki, akcje Nvidii w dół",
-      "url": "https://247wallst.com/investing/2026/12/31/the-fed-now-lists-an-ai-spending-pullback-as-a-risk-to-the-economy-and-nvidia-stock-is-down-27/?.tsrc=rss",
+      "title_pl": "Fed wymienia spadek wydatków na AI jako ryzyko, akcje Nvidii w dół",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZmc2LU5zYkg5b3pWTkRCQ1FlQWxFUWE3SVFhVEdtU1FwSlBNczNtdUw0a2N0NU1uNk9Lb0JiX2ZGRDZ1RTdCM0Zzd2VndjdBVVVzNDR1QzkydDQzUFpCT2tORWtFd0tvZENnRXJOOTV6aDBaeWVYVHpCUjRtempQOV9wQWRlWkQwOWJEcW84YmRKWGhS?oc=5",
       "published_at": "2026-12-31T18:32+01:00",
-      "impact": 2
+      "impact": 1
     },
     {
       "id": "d92cdc50ceaa1945",
@@ -2661,7 +2663,7 @@
       "title_pl": "Biały Dom: Podniesienie cła na kanadyjskie samochody osobowe do 35%",
       "url": "https://www.financialjuice.com/News/9913305/White-House-on-Canada-Necessary-and-appropriate-to-increase-to-35-ad-valorem-tariffs-imposed-on-passenger-vehicles-that-are-products-of-Canada.aspx?xy=rss",
       "published_at": "2026-12-31T22:19+01:00",
-      "impact": 5
+      "impact": 3
     },
     {
       "id": "09482c86fd02d7bf",
@@ -2674,10 +2676,10 @@
     {
       "id": "40bae2edf12bf9a2",
       "title_original": "Morgan Stanley sees three Fed rate hikes by April as inflation fears grow",
-      "title_pl": "Morgan Stanley przewiduje trzy podwyżki stóp procentowych Fed do kwietnia w miarę wzrostu obaw inflacyjnych",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZ1QzYW1vcVhIelViMXZwSnBqR3otdVNaVmhUWW5TRmpSSmhyaG12SmU3S0VNV3dGSVdyU2FYa3NPZWVZaTRVbmpPdGcwUW0yWjFmd0dvN0tKOTc5dEYtbk1GdzZsbmlFZmJLVnB0aXViMEE4OENPblpDcWstazVFLUtjNWx1ZFBfRmNvNjk4XzA1ZmlpUlM0Tl9hNFJ5a0JCZWM3cnNtMTg1MnhaUm9ySFNR?oc=5",
-      "published_at": "2026-12-31T22:28+01:00",
-      "impact": 3
+      "title_pl": "Morgan Stanley prognozuje trzy podwyżki stóp przez Fed do kwietnia",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbFl1YTNCMlUxdHpDNm5VQXQ2aXV0T2tyOTVXcnc0c0dMS0lnMndLc1M5d09uT1dMMDJSRXVDcUV6b0lLRE9rQjFhX1gwekY5U1liZ2xhMm94eF9PZ0pZZDJRMjJkcmlqZXh0djVndFpmTFExOEkyVjV2YW56N2hfckpjQnlNWEdRSDR6bUhMN09GYWVvVWlMSVg1eFdTMm5oWTdBTm5OT2JDaXl1X0E?oc=5",
+      "published_at": "2026-12-31T22:11+01:00",
+      "impact": 1
     },
     {
       "id": "8721c780db9e6304",
@@ -2690,10 +2692,10 @@
     {
       "id": "11a3d27e62dcd92d",
       "title_original": "Copper prices jump the most since July 2025 after Trump’s 15% tariff",
-      "title_pl": "Ceny miedzi rosną najmocniej od lipca 2025 po 15% cłach from Trumpa",
+      "title_pl": "Ceny miedzi skaczą najbardziej od lipca 2025 r. po nałożeniu przez Trumpa 15% cła",
       "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
       "published_at": "2026-12-31T20:21+01:00",
-      "impact": 2
+      "impact": 1
     },
     {
       "id": "4109bf5cecef1618",
@@ -2730,7 +2732,7 @@
     {
       "id": "32abdf71a4d555e4",
       "title_original": "Stocks Slide as Oil Surges on Fresh War Worries",
-      "title_pl": "Spadek akcji z powodu rosnących cen ropy naftowej i obaw o wojnę",
+      "title_pl": "Spadek akcji i wzrost cen ropy z powodu obaw o wojnę",
       "url": "https://finance.yahoo.com/video/stocks-slide-oil-surges-fresh-214525292.html?.tsrc=rss",
       "published_at": "2026-12-31T22:45+01:00",
       "impact": 1
@@ -2786,7 +2788,7 @@
     {
       "id": "c23e539ff9c729ad",
       "title_original": "Oil jumps 7% as Trump weighs new Iran strikes and Tehran says it is \"ready for war\"",
-      "title_pl": "Ropa w górę o 7% wobec rozważań USA o uderzeniach na Iran",
+      "title_pl": "Ropa drożeje o 7% w obliczu możliwych uderzeń USA na Iran",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSmZlRkUxeUhCYnh3SUdHNXBfekZNYm5lbDN3ZmZWYjlrNnJBTEo2NWdqRk1kWHV4akltVGM5bGUxNGpxZEdlWlp1dDIyM1hYUWdSNVVxMDhiUzNNX0NyQTBPS3NKMDVNTkkxaTZYSmNGODhwckFRSjMwVi1weUVoNzJZYzU1Z3dwTUFqVVlTS1FMX0NaaEdtVGlFcURoZXJod19J?oc=5",
       "published_at": "2027-01-01T01:58+01:00",
       "impact": 1
@@ -2917,6 +2919,22 @@
       "title_pl": "Czwartek, 31 grudnia 2026 r.: udziały Nvidii spadają o 27% w 2026 r., gdy Megaspeed Probe Lingers",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8xWGJvVmxydGVQX1lWQXlnZUZ3Mks5TlZkRzJuZUZ4RDZZb3BSUG1xbjdWdjhDRDRTd1ZyVUlnc2RIRlZ4WEZQWTQ0eHFrczVNZHFSd2ltbG1MWXhqdnlxNW12MXlIeE00NVRHLVN4UmJjOWs?oc=5",
       "published_at": "2027-01-01T10:06+01:00",
+      "impact": 1
+    },
+    {
+      "id": "137fb0cc382321b3",
+      "title_original": "Brent crude futures settle at $90.33/bbl, up $6.01, 7.13%",
+      "title_pl": "Kontrakty na ropę Brent zamknęły się na poziomie 90,33 USD za baryłkę",
+      "url": "https://www.financialjuice.com/News/9913245/Brent-crude-futures-settle-at-9033bbl-up-601-713.aspx?xy=rss",
+      "published_at": "2026-12-31T20:39+01:00",
+      "impact": 1
+    },
+    {
+      "id": "adbe7dcb66f3783a",
+      "title_original": "NYMEX WTI crude futures settle at $80.87 a barrel, up $4.51, 5.91%",
+      "title_pl": "Kontrakty terminowe na ropę NYMEX WTI ustalają się na poziomie 80,87 dolarów za baryłkę, co oznacza wzrost o 4,51 dolarów, 5,91%",
+      "url": "https://www.financialjuice.com/News/9913224/NYMEX-WTI-crude-futures-settle-at-8087-a-barrel-up-451-591.aspx?xy=rss",
+      "published_at": "2026-12-31T20:30+01:00",
       "impact": 1
     }
   ],

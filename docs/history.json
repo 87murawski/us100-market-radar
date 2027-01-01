@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2027-01-01T12:05:47+01:00",
-  "updated_label": "Historia zaktualizowana: 01.01.2027 12:05 (czas PL)",
+  "updated_at": "2027-01-01T12:11:01+01:00",
+  "updated_label": "Historia zaktualizowana: 01.01.2027 12:11 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2027-01-01T10:51:22+00:00",
   "last_headline_attempt_at": "2027-01-01T10:51:22+00:00",
@@ -89,9 +89,9 @@
     },
     {
       "id": "c23e539ff9c729ad",
-      "title_pl": "Ropa w górę o 7% wobec rozważań USA o uderzeniach na Iran",
+      "title_pl": "Ropa drożeje o 7% w obliczu możliwych uderzeń USA na Iran",
       "title_original": "Oil jumps 7% as Trump weighs new Iran strikes and Tehran says it is \"ready for war\"",
-      "summary_pl": "Drożejąca ropa napędza obawy inflacyjne i uderza w wyceny spółek technologicznych.",
+      "summary_pl": "Niestabilność na Bliskim Wschodzie wywołuje presję spadkową na rynkach akcji.",
       "category": "RYNEK",
       "impact": 1,
       "direction": "SPADKOWY",
@@ -129,9 +129,9 @@
     },
     {
       "id": "32abdf71a4d555e4",
-      "title_pl": "Spadek akcji z powodu rosnących cen ropy naftowej i obaw o wojnę",
+      "title_pl": "Spadek akcji i wzrost cen ropy z powodu obaw o wojnę",
       "title_original": "Stocks Slide as Oil Surges on Fresh War Worries",
-      "summary_pl": "Napięcia na Bliskim Wschodzie i wyższe ceny ropy negatywnie wpływają na wyceny spółek technologicznych.",
+      "summary_pl": "Drożejąca ropa i napięcia geopolityczne negatywnie wpływają na wyceny technologiczne w indeksie.",
       "category": "RYNEK",
       "impact": 1,
       "direction": "SPADKOWY",
@@ -209,9 +209,9 @@
     },
     {
       "id": "137fb0cc382321b3",
-      "title_pl": "Kontrakty terminowe na ropę Brent ustalają się na poziomie 90,33 USD/bbl, co oznacza wzrost o 6,01 USD, 7,13%",
+      "title_pl": "Kontrakty na ropę Brent zamknęły się na poziomie 90,33 USD za baryłkę",
       "title_original": "Brent crude futures settle at $90.33/bbl, up $6.01, 7.13%",
-      "summary_pl": "Wiadomość rynkowa (FinancialJuice) dotycząca spółek lub nastrojów na giełdzie USA.",
+      "summary_pl": "Wiadomość nie wskazuje obecnie jednoznacznego kierunku dla US100.",
       "category": "RYNEK",
       "impact": 1,
       "direction": "NEUTRALNY",
@@ -225,7 +225,7 @@
       "datetime_pl": "31.12.2026 20:39",
       "source": "FinancialJuice",
       "url": "https://www.financialjuice.com/News/9913245/Brent-crude-futures-settle-at-9033bbl-up-601-713.aspx?xy=rss",
-      "ai": "fallback"
+      "ai": "gemini"
     },
     {
       "id": "adbe7dcb66f3783a",
@@ -369,7 +369,7 @@
     },
     {
       "id": "c11aa84bb22bcae6",
-      "title_pl": "Fed wymienia spadek wydatków na AI jako ryzyko dla gospodarki, akcje Nvidii w dół",
+      "title_pl": "Fed wymienia spadek wydatków na AI jako ryzyko, akcje Nvidii w dół",
       "title_original": "The Fed Now Lists an AI Spending Pullback as a Risk to the Economy, and Nvidia Stock Is Down 27%",
       "summary_pl": "Fed wskazuje ryzyko dla gospodarki, co jest niekorzystne dla US100.",
       "category": "MAKRO",
@@ -4377,9 +4377,9 @@
     {
       "date": "2027-01-01",
       "date_pl": "piątek, 01.01.2027",
-      "headline_pl": "Trump zapowiada cła na autoimport, a Wall Street kończy rok spadkami przy presji na Fed",
-      "headline_source": "gemini",
-      "items_sig": "22d952dff5d9",
+      "headline_pl": "Prezydent Trump zapowiada 35-procentowe cło na kanadyjski import samochodowy; Oczekuje się, że wzrost zatrudnienia w USA odbije",
+      "headline_source": "fallback",
+      "items_sig": "a80a0df9edb2",
       "items": [
         {
           "id": "cb8a476f558faec3",
@@ -4463,9 +4463,9 @@
         },
         {
           "id": "c23e539ff9c729ad",
-          "title_pl": "Ropa w górę o 7% wobec rozważań USA o uderzeniach na Iran",
+          "title_pl": "Ropa drożeje o 7% w obliczu możliwych uderzeń USA na Iran",
           "title_original": "Oil jumps 7% as Trump weighs new Iran strikes and Tehran says it is \"ready for war\"",
-          "summary_pl": "Drożejąca ropa napędza obawy inflacyjne i uderza w wyceny spółek technologicznych.",
+          "summary_pl": "Niestabilność na Bliskim Wschodzie wywołuje presję spadkową na rynkach akcji.",
           "category": "RYNEK",
           "impact": 1,
           "direction": "SPADKOWY",
@@ -4508,13 +4508,13 @@
       "date_pl": "czwartek, 31.12.2026",
       "headline_pl": "Biały Dom: Podniesienie cła na kanadyjskie samochody osobowe do 35%; Rentowność 10-letnich obligacji USA rośnie powyżej 5",
       "headline_source": "fallback",
-      "items_sig": "e0791a4561b9",
+      "items_sig": "c2d06cefdc00",
       "items": [
         {
           "id": "32abdf71a4d555e4",
-          "title_pl": "Spadek akcji z powodu rosnących cen ropy naftowej i obaw o wojnę",
+          "title_pl": "Spadek akcji i wzrost cen ropy z powodu obaw o wojnę",
           "title_original": "Stocks Slide as Oil Surges on Fresh War Worries",
-          "summary_pl": "Napięcia na Bliskim Wschodzie i wyższe ceny ropy negatywnie wpływają na wyceny spółek technologicznych.",
+          "summary_pl": "Drożejąca ropa i napięcia geopolityczne negatywnie wpływają na wyceny technologiczne w indeksie.",
           "category": "RYNEK",
           "impact": 1,
           "direction": "SPADKOWY",
@@ -4592,9 +4592,9 @@
         },
         {
           "id": "137fb0cc382321b3",
-          "title_pl": "Kontrakty terminowe na ropę Brent ustalają się na poziomie 90,33 USD/bbl, co oznacza wzrost o 6,01 USD, 7,13%",
+          "title_pl": "Kontrakty na ropę Brent zamknęły się na poziomie 90,33 USD za baryłkę",
           "title_original": "Brent crude futures settle at $90.33/bbl, up $6.01, 7.13%",
-          "summary_pl": "Wiadomość rynkowa (FinancialJuice) dotycząca spółek lub nastrojów na giełdzie USA.",
+          "summary_pl": "Wiadomość nie wskazuje obecnie jednoznacznego kierunku dla US100.",
           "category": "RYNEK",
           "impact": 1,
           "direction": "NEUTRALNY",
@@ -4608,7 +4608,7 @@
           "datetime_pl": "31.12.2026 20:39",
           "source": "FinancialJuice",
           "url": "https://www.financialjuice.com/News/9913245/Brent-crude-futures-settle-at-9033bbl-up-601-713.aspx?xy=rss",
-          "ai": "fallback"
+          "ai": "gemini"
         },
         {
           "id": "adbe7dcb66f3783a",
@@ -4752,7 +4752,7 @@
         },
         {
           "id": "c11aa84bb22bcae6",
-          "title_pl": "Fed wymienia spadek wydatków na AI jako ryzyko dla gospodarki, akcje Nvidii w dół",
+          "title_pl": "Fed wymienia spadek wydatków na AI jako ryzyko, akcje Nvidii w dół",
           "title_original": "The Fed Now Lists an AI Spending Pullback as a Risk to the Economy, and Nvidia Stock Is Down 27%",
           "summary_pl": "Fed wskazuje ryzyko dla gospodarki, co jest niekorzystne dla US100.",
           "category": "MAKRO",
