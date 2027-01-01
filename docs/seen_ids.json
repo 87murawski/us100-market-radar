@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-01T15:31:18+00:00",
+  "updated_at": "2027-01-01T15:35:50+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -1367,30 +1367,6 @@
     }
   ],
   "seen_news": [
-    {
-      "id": "92523ab9abe548bf",
-      "title_original": "AI Stocks Rally at US Market Open; Cybersecurity Names Lead Gains as CrowdStrike Jumps 3.67%",
-      "title_pl": "Akcje AI rosły na otwarciu sesji w USA; na czele wzrostów sektor cyberbezpieczeństwa, CrowdStrike +3,67%",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5GZU9ESmZMbjd4MUt4MGVmOV9zLXlDQ2lIdjJ2U2U1NzBmVXZNUjltRDl4NV90dkpPVmI4T2xHZlNtOGdrMVlHWjY0M2oxVU15aGZ6NVVyLTBmZnBOWFAyLUlCWnlQSk5uRmhfMUdUTVpRWU1Db3c?oc=5",
-      "published_at": "2026-12-30T16:35+01:00",
-      "impact": 3
-    },
-    {
-      "id": "e99b5305fc401364",
-      "title_original": "Anthropic cut SpaceX, Tesla off from models last month - NYT $SPCX $ANT $TSLA",
-      "title_pl": "NYT: Anthropic w zeszłym miesiącu odciął SpaceX i Teslę od swoich modeli",
-      "url": "https://www.financialjuice.com/News/9911837/Anthropic-cut-SpaceX-Tesla-off-from-models-last-month---NYT-SPCX-ANT-TSLA.aspx?xy=rss",
-      "published_at": "2026-12-30T16:34+01:00",
-      "impact": 4
-    },
-    {
-      "id": "be838b7366795153",
-      "title_original": "SpaceX covertly used Claude to train Grok. SpaceX and Tesla relied on Claude to help with work and coding - NYT. $SPCX $ANT $TSLA",
-      "title_pl": "NYT: SpaceX potajemnie używał modelu Claude do trenowania Groka; SpaceX i Tesla korzystały z Claude przy pracy i programowaniu",
-      "url": "https://www.financialjuice.com/News/9911836/SpaceX-covertly-used-Claude-to-train-Grok-SpaceX-and-Tesla-relied-on-Claude-to-help-with-work-and-coding---NYT-SPCX-ANT-TSLA.aspx?xy=rss",
-      "published_at": "2026-12-30T16:32+01:00",
-      "impact": 4
-    },
     {
       "id": "30be73650dd18f3b",
       "title_original": "Wall Street turns lower amid small moves as investors look ahead to Fed minutes",
