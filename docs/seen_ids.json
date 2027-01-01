@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-01T14:31:16+00:00",
+  "updated_at": "2027-01-01T14:35:46+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -585,7 +585,10 @@
     "2b147e9e6484ecc9": "2027-01-01T13:35:44+00:00",
     "d01c44bbcae342ac": "2027-01-01T13:45:59+00:00",
     "8a04a33d0aaac9bc": "2027-01-01T14:16:10+00:00",
-    "3b5c9e30a2596208": "2027-01-01T14:21:03+00:00"
+    "3b5c9e30a2596208": "2027-01-01T14:21:03+00:00",
+    "1cfe5afd80ecc29e": "2027-01-01T14:35:46+00:00",
+    "29aeceae1735115a": "2027-01-01T14:35:46+00:00",
+    "bbad88f44d69bee0": "2027-01-01T14:35:46+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -1090,7 +1093,7 @@
     "Stock Market Today: S&P 500 SPX Eyes 7,520, Nasdaq IXIC, Dow DJI Slip on 5.14% Yields; FCX Jumps 11%": "Dzisiejsza giełda: S&P 500 SPX Eyes 7,520, Nasdaq IXIC, Dow DJI Spadek rentowności 5,14%; FCX skacze 11%",
     "2026's economic takeaways: sticky inflation, Fed hikes, declining egg prices": "Wnioski gospodarcze na rok 2026: utrzymująca się inflacja, podwyżki Fed, spadające ceny jaj",
     "Traders expect three Fed rate hikes by June as inflation risks rise": "Traderzy spodziewają się trzech podwyżek stóp procentowych Fed do czerwca w związku ze wzrostem ryzyka inflacji",
-    "Trump imposes 15% tariff on refined copper imports, jolting metals and stock markets": "Trump nakłada 15% cło na import rafinowanej miedzi, wstrząsające metale i giełdy",
+    "Trump imposes 15% tariff on refined copper imports, jolting metals and stock markets": "Trump nakłada 15% cło na import rafinowanej miedzi, co wstrząsnęło rynkami metali i giełdami",
     "Markets dip, oil prices soar and Treasury yields rise to close out a turbulent 2026": "Rynki spadają, ceny ropy gwałtownie rosną, a rentowności obligacji skarbowych rosną, kończąc burzliwy rok 2026",
     "Trump: Cuban drones aren't dangerous if known to us - NBC": "Trump: Kubańskie drony nie są niebezpieczne, jeśli są nam znane – NBC",
     "S&P 500 posts weakest year since 2022 with just 5.8% gain as Nvidia drops to $3.2 trillion and Fed hikes rates twice": "S&P 500 notuje najsłabszy rok od 2022 r., osiągając zaledwie 5,8% wzrostu, gdy Nvidia spada do 3,2 biliona dolarów, a Fed dwukrotnie podnosi stopy procentowe",
@@ -1148,10 +1151,10 @@
     "Ukraine breached ceasefire 4,007 times, Interfax cites Russian defense ministry:": "Ukraina naruszyła zawieszenie broni 4007 razy – informuje agencja Interfax, powołując się na rosyjskie Ministerstwo Obrony:",
     "Russian army strictly observing ceasefire in Ukraine: Interfax cites Russian defence ministry": "Armia rosyjska ściśle przestrzega zawieszenia broni na Ukrainie: Interfax cytuje rosyjskie Ministerstwo Obrony",
     "S&P 500 runs losing streak to four as oil jumps 4.5%...": "Indeks S&P 500 odnotowuje czwartą z kolei sesję strat, a cena ropa rośnie o 4,5%...",
-    "U.S. Attack Threatens the Fragile Lifeline From America to Cuba": "Atak USA zagraża kruchej linii życia od Ameryki po Kubę",
+    "U.S. Attack Threatens the Fragile Lifeline From America to Cuba": "Atak USA zagraża dostawom z USA na Kubę",
     "SPX: S&P 500 Ends 2026 With 6% Gain as US Equities Deliver Weakest Year Since 2022": "SPX: S&P 500 kończy rok 2026 z 6% wzrostem, ponieważ amerykańskie akcje notują najsłabszy rok od 2022 r.",
     "US Stocks End 2026 With Four Straight Losses as S&P 500 and Nasdaq Fall": "Akcje amerykańskie kończą rok 2026 czterema prostymi stratami w wyniku spadku S&P 500 i Nasdaq",
-    "US Job Growth Expected to Rebound as Wage Cooling Reinforces Fed’s Inflation Fight": "Oczekuje się, że wzrost zatrudnienia w USA odbije, ponieważ ochłodzenie płac wzmacnia walkę inflacyjną Fed",
+    "US Job Growth Expected to Rebound as Wage Cooling Reinforces Fed’s Inflation Fight": "Oczekuje się, że wzrost zatrudnienia w USA odbije, ponieważ spowolnienie wzrostu płac wzmacnia walkę Fed z inflacją",
     "Thursday, December 31, 2026: Nvidia Stock Falls 27% in 2026 as Megaspeed Probe Lingers": "Czwartek, 31 grudnia 2026 r.: udziały Nvidii spadają o 27% w 2026 r., gdy Megaspeed Probe Lingers",
     "Michael Burry Thinks AI’s Biggest Boom Is Already Over — Nvidia Is at the Center of His Warning": "Michael Burry uważa, że ​​największy boom sztucznej inteligencji już się skończył – Nvidia jest w centrum jego ostrzeżenia",
     "Microsoft (MSFT) Declines More Than Market: Some Information for Investors": "Microsoft (MSFT) traci więcej niż rynek: kilka informacji dla inwestorów",
@@ -1159,7 +1162,9 @@
     "Honda Stock And Global Carmakers Facing A 35% Tariff Shock": "Akcje Hondy i globalni producenci samochodów w obliczu szokującej podwyżki ceł o 35%",
     "NVIDIA Has Lost Nearly 26% This Year. Anyone Investing in the Stock Should Circle Jan. 15": "W tym roku NVIDIA straciła prawie 26%. Każdy, kto inwestuje w akcje, powinien zaznaczyć w kalendarzu 15 stycznia",
     "Wall St Set for Weakest Year Since 2022 as AI Jitters, Rate Hikes Weigh": "Wall Street szykuje się na najsłabszy rok od 2022 r. z powodu obaw związanych ze sztuczną inteligencją i podwyżek stóp procentowych",
-    "Amazon Was the Only Hyperscaler Stock to Beat the Nasdaq-100 in 2026": "Amazon był jedyną spółką hiperskalową, która w 2026 roku pokonała indeks Nasdaq-100"
+    "Amazon Was the Only Hyperscaler Stock to Beat the Nasdaq-100 in 2026": "Amazon był jedyną spółką hiperskalową, która w 2026 roku pokonała indeks Nasdaq-100",
+    "British Authority: Tanker Reports Explosion off Sohar, Oman": "Brytyjskie władze: Z tankowca nadeszły doniesienia o wybuchu u wybrzeży Sohar w Omanie",
+    "Ukmto: Report of incident 9 nm north of Sohar, Oman": "Ukmto: Zgłoszenie incydentu 9 mil morskich na północ od Soharu w Omanie"
   },
   "notified_events": [
     {
@@ -1419,22 +1424,6 @@
       "impact": 2
     },
     {
-      "id": "c01c5378ae09e56a",
-      "title_original": "Wall Street opens little changed after two-day slide, with focus on Fed minutes",
-      "title_pl": "Otwarcie Wall Street niewiele się zmieniło po dwudniowym spadku, ze szczególnym uwzględnieniem minut Fed",
-      "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-muted-after-wall-st-ends-lower-fed-mins-awaited-5106941",
-      "published_at": "2026-12-30T15:35+01:00",
-      "impact": 2
-    },
-    {
-      "id": "dc4a418432be0924",
-      "title_original": "S&P and Nasdaq open higher as chip and cybersecurity stocks rally — follow live",
-      "title_pl": "S&P i Nasdaq otwierają się wyżej w związku ze wzrostem cen akcji spółek z branży chipów i cyberbezpieczeństwa — śledź na żywo",
-      "url": "https://www.marketwatch.com/bulletins/redirect/go?g=af5e23d5-2dad-43c1-aa9a-d812ae0393fc&mod=mw_rss_bulletins",
-      "published_at": "2026-12-30T15:32+01:00",
-      "impact": 2
-    },
-    {
       "id": "ad3daf0b5d55ff72",
       "title_original": "Investors brace for Fed minutes that could give insight on inflation battle",
       "title_pl": "Inwestorzy przygotowują się na protokół Fed, który rzuci światło na walkę z inflacją",
@@ -1448,14 +1437,6 @@
       "title_pl": "Wskaźnik PMI dla przemysłu w Chicago wyniósł 53,9 pkt",
       "url": "https://www.financialjuice.com/News/9911775/US-Chicago-PMI-Actual-539-Forecast-56-Previous-574.aspx?xy=rss",
       "published_at": "2026-12-30T15:45+01:00",
-      "impact": 2
-    },
-    {
-      "id": "3cd983910982c45d",
-      "title_original": "SNAPSHOT S&P 500, Nasdaq open higher as AI stocks recover before Fed minutes",
-      "title_pl": "S&P 500 i Nasdaq rosną na otwarciu dzięki odbiciu spółek AI przed publikacją protokołu Fed",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTWZ0LUpLNE11bGl0Qm1kLUktMUhORGNkUERseUJkdTJHc0ZmZERaOHQzMThScE9ZeFZRbXdEWnQtU0l0a2N1NnlkU0w4aENmX0ZVN0FsZjNIaDJNNFlYTzAwUDlZUTYtY1puSHdZWWVUOE9Ic19Qb0VGZnByVTl1WEhmNHEzUTNWRF9QWklkU3VwRVVLenVuaVJ2M0hlS09fVjI5SGZGQXIzLVNrYTlURQ?oc=5",
-      "published_at": "2026-12-30T15:35+01:00",
       "impact": 2
     },
     {
@@ -1933,7 +1914,7 @@
     {
       "id": "82071ae5ad9dd285",
       "title_original": "Iran Army: 7 tankers caught fire after hitting naval mines in the Strait of Hormuz since 23:30 on Wednesday - State media",
-      "title_pl": "Armia Iranu: 7 tankowców zapaliło się po uderzeniu w miny morskie w Cieśninie Ormuz",
+      "title_pl": "Według armii irańskiej 7 tankowców uderzyło w miny morskie i stanęło w płomieniach w Cieśninie Ormuz",
       "url": "https://www.financialjuice.com/News/9912599/Iran-Army-7-tankers-caught-fire-after-hitting-naval-mines-in-the-Strait-of-Hormuz-since-2330-on-Wednesday---State-media.aspx?xy=rss",
       "published_at": "2026-12-31T07:20+01:00",
       "impact": 3
@@ -2825,10 +2806,10 @@
     {
       "id": "3d7564394db00216",
       "title_original": "Trump imposes 15% tariff on refined copper imports, jolting metals and stock markets",
-      "title_pl": "Trump nakłada 15% cło na import rafinowanej miedzi, wstrząsające metale i giełdy",
+      "title_pl": "Trump nakłada 15% cło na import rafinowanej miedzi, co wstrząsnęło rynkami metali i giełdami",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWnd0Vm9Mc3FiQ2VyRTBzTGpXTkJsLUhRTFdXMUdfQXo1bTdRemQxRzMzZndEVFp5aEs3b3QybmZHbUNGY1lVakxvTktKTmxZcmJOV1k1YXczNUpVQmdybXVydFdyQi1INGdMbUhIQjhOa2R6Z2xJQmpEQVRSbXRzNXVGMlhhN0N5cENnZXVMSDBjSko4M1VDR1hiUkVOclhJb3BR?oc=5",
       "published_at": "2026-12-31T17:25+01:00",
-      "impact": 2
+      "impact": 1
     },
     {
       "id": "c991900437a651f6",
@@ -2909,6 +2890,30 @@
       "url": "https://247wallst.com/investing/2027/01/01/amazon-was-the-only-hyperscaler-stock-to-beat-the-nasdaq-100-in-2026/?.tsrc=rss",
       "published_at": "2027-01-01T15:12+01:00",
       "impact": 3
+    },
+    {
+      "id": "29aeceae1735115a",
+      "title_original": "Iranian Army: Two Tankers Catch Fire After Hitting Naval Mines",
+      "title_pl": "Według armii irańskiej 2 tankowce uderzyły w miny morskie i stanęły w płomieniach",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdW5DXzlaVFBVcEF3TFVyc01RLUgxNlhLV056bWJtZ2lpV0dhM3BRRzJ2RzVIQThmY0pMU213ZWtTY3NqdU5HU2M1MngyQmNKdjdtc0cxS0E0TkNNY1dtd2x2M2RqelNaTE5UR2Y1Ym55UDNRbEU4YURnUmFiTEhXSUpVeEZjb0dT?oc=5",
+      "published_at": "2027-01-01T09:47+01:00",
+      "impact": 3
+    },
+    {
+      "id": "bbad88f44d69bee0",
+      "title_original": "Ukmto: tanker reports explosion from unidentified projectile on port side",
+      "title_pl": "UKMTO: załoga tankowca zgłasza eksplozję nieznanego pocisku przy lewej burcie",
+      "url": "https://www.financialjuice.com/News/9913437/Ukmto-tanker-reports-explosion-from-unidentified-projectile-on-port-side.aspx?xy=rss",
+      "published_at": "2027-01-01T01:11+01:00",
+      "impact": 3
+    },
+    {
+      "id": "1cfe5afd80ecc29e",
+      "title_original": "Trump says 'nothing imminent' on Iran strikes as Tehran seeks regional talks",
+      "title_pl": "Trump: atak USA na Iran nie nastąpi w najbliższym czasie; Teheran zabiega o rozmowy regionalne",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5",
+      "published_at": "2027-01-01T13:22+01:00",
+      "impact": 2
     }
   ],
   "push_retry": {}
