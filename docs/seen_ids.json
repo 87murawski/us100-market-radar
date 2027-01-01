@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-01T23:20:56+00:00",
+  "updated_at": "2027-01-01T23:25:41+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -635,7 +635,8 @@
     "db5df9288d96cf7c": "2027-01-01T22:41:00+00:00",
     "bbd39743cb7270a7": "2027-01-01T22:46:02+00:00",
     "0c36085b666e178b": "2027-01-01T22:51:00+00:00",
-    "cdf7f52f7866410f": "2027-01-01T23:14:17+00:00"
+    "cdf7f52f7866410f": "2027-01-01T23:14:17+00:00",
+    "43b04ce542effbfd": "2027-01-01T23:25:41+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -1257,7 +1258,8 @@
     "Wall Street’s losses mount in final stretch of 2026 as U.S. stocks fall for third straight day": "Straty na Wall Street rosną w końcówce 2026 roku, gdy amerykańskie akcje tanieją trzeci dzień z rzędu",
     "TEMPORARY DEAL - US Eases Russia Oil Sanctions to Tame Price Surge, Riling European Allies": "TYMCZASOWA UMOWA – USA łagodzą sankcje naftowe wobec Rosji, aby powstrzymać wzrost cen, co irytuje europejskich sojuszników",
     "Trump Auto-Tariff Increase Tees Up More Talks With Canada": "Zwiększenie przez Trumpa ceł na samochody zapowiada dalsze rozmowy z Kanadą",
-    "Venezuela's president promises to double GDP in five years—but the growth math is far more demanding": "Prezydent Wenezueli obiecuje podwoić PKB w ciągu pięciu lat, ale matematyka dotycząca wzrostu jest znacznie bardziej wymagająca"
+    "Venezuela's president promises to double GDP in five years—but the growth math is far more demanding": "Prezydent Wenezueli obiecuje podwoić PKB w ciągu pięciu lat, ale matematyka dotycząca wzrostu jest znacznie bardziej wymagająca",
+    "U.S. strike on Cuba puts its cobalt and nickel reserves under scrutiny": "Atak USA na Kubę wystawia pod lupę jej rezerwy kobaltu i niklu"
   },
   "notified_events": [
     {
