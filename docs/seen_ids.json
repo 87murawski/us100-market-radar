@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-01T15:46:03+00:00",
+  "updated_at": "2027-01-01T15:51:13+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -1367,14 +1367,6 @@
     }
   ],
   "seen_news": [
-    {
-      "id": "30be73650dd18f3b",
-      "title_original": "Wall Street turns lower amid small moves as investors look ahead to Fed minutes",
-      "title_pl": "Wall Street traci w wyniku niewielkich ruchów, gdy inwestorzy wyczekują protokołów Fed",
-      "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-muted-after-wall-st-ends-lower-fed-mins-awaited-5106941",
-      "published_at": "2026-12-30T16:49+01:00",
-      "impact": 2
-    },
     {
       "id": "27ab1ab84ce0a951",
       "title_original": "EIA: US distillate stocks hit 10-mth high, PADD3 nears pre-war levels",
