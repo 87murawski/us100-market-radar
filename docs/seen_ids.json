@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-01T19:46:18+00:00",
+  "updated_at": "2027-01-01T19:51:01+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -620,7 +620,8 @@
     "c5a1985e710b7691": "2027-01-01T19:31:15+00:00",
     "87686a47a4df2f03": "2027-01-01T19:31:15+00:00",
     "e29e90cec5a8e127": "2027-01-01T19:31:15+00:00",
-    "23bf99546045dd77": "2027-01-01T19:31:15+00:00"
+    "23bf99546045dd77": "2027-01-01T19:31:15+00:00",
+    "1d328e02a4758fb7": "2027-01-01T19:51:01+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -1224,7 +1225,8 @@
     "Nvidia CEO Jensen Huang Confronts a Very Unhappy New Year": "Dyrektor generalny Nvidii, Jensen Huang, stoi w obliczu bardzo niefortunnego Nowego Roku",
     "Hudbay Minerals (HBM) Stock Jumps 13.05% as Copper Tariffs Add Context": "Akcje Hudbay Minerals (HBM) drożeją o 13,05% w związku z cłami na miedź",
     "Price Shock Is Boon for Oil Stocks, Curse for Renewables": "Szok cenowy to błogosławieństwo dla akcji spółek naftowych i przekleństwo dla odnawialnych źródeł energii",
-    "Stocks rise after AI rally fires up Wall Street": "Wzrost cen akcji po rajdzie sztucznej inteligencji na Wall Street"
+    "Stocks rise after AI rally fires up Wall Street": "Wzrost cen akcji po rajdzie sztucznej inteligencji na Wall Street",
+    "UKMTO Reports Unknown Projectile Incident Near Tanker off Oman": "UKMTO informuje o incydencie z udziałem pocisku nieznanego pochodzenia w pobliżu tankowca u wybrzeży Omanu"
   },
   "notified_events": [
     {
@@ -2796,6 +2798,14 @@
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQd3lQeXMtRDI4UldPd2dhVmUxZXhScmk2S0JLTFc2cHg3c1hQNm84Zmh2X1N6UlhwQ1VYVzhVOXZmaC1ZN1N0TThBVnh4VExSODNwd3FnOGhwM19rRjFibjJTeHNydktEbmVxRVVHenhJeUloa2U3YUw0RDljTWl0VmZPNzZkaHMzVTdSR2JLaFBzZ2ZYUi1QbkZRd29xUFVDS0ZSZGJn0gGrAUFVX3lxTE5pQV9Lel9XVHRuaUFUSG9oeHg2SlJxSlZVdzg1cGJWUmNYR0h6emg3UnMwQXBGRURhN2lldktYWUdQZ01rNjg3dWlWVkZGMzhybm8tbU5KMEExREhyNzUzTmM4VW9ua0lmeDliRkRfLW5iQnVHRTl6ZHE4U0MxSlI0V29idDhhbFZVdUlMeHZmNFY1cFFuSGtrejRjU1JfMWFGNUxIMGpITnAtTQ?oc=5",
       "published_at": "2027-01-01T12:36+01:00",
       "impact": 2
+    },
+    {
+      "id": "1d328e02a4758fb7",
+      "title_original": "UKMTO Reports Unknown Projectile Incident Near Tanker off Oman",
+      "title_pl": "UKMTO informuje o incydencie z udziałem pocisku nieznanego pochodzenia w pobliżu tankowca u wybrzeży Omanu",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVU55MVlxZjM0VTQyS2d0X3BlOW9lNWlmeExTY0NFOVVYbS00SkRDYzVKZkVmNGE4SWVCazdIUUxXVENkNlg3bXBRcE44WXR4ek9HN1dOVlp4OG4yZGI5LXgycFhWdjJ2VGJsUmFpWHZsOFZmN0N0eFc3aHk4SlNLeHlXU01ieGdONGc?oc=5",
+      "published_at": "2027-01-01T20:43+01:00",
+      "impact": 3
     }
   ],
   "push_retry": {}
