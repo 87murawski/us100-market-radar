@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-02T11:21:00+00:00",
+  "updated_at": "2027-01-02T11:25:50+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -1517,14 +1517,6 @@
       "impact": 2
     },
     {
-      "id": "793bdd2ae756bd68",
-      "title_original": "Oil and copper jump as Trump imposes new tariffs and speculation grows over Iran",
-      "title_pl": "Ropa i miedź drożeją po wprowadzeniu nowych ceł przez Trumpa oraz narastających spekulacjach wokół Iranu",
-      "url": "https://www.investing.com/news/economy-news/stocks-dip-dollar-stands-tall-as-ai-worries-loom-over-2027-5108446",
-      "published_at": "2026-12-31T12:24+01:00",
-      "impact": 3
-    },
-    {
       "id": "59386dcc50b13e47",
       "title_original": "Oil Prices Surge 6% As Fresh Iran Strike Fears Rattle Global Markets",
       "title_pl": "Ceny ropy rosną o 6% z powodu obaw rynków przed nowymi uderzeniami na Iran",
@@ -1538,14 +1530,6 @@
       "title_pl": "Kontrakty terminowe na akcje spadają, gdy inwestorzy zbliżają się do ostatniego dnia notowań w 2026 r",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZlplaEFsT1cxc0I1MDJCYlBJQVlVejBSY1F2TUlueGY1LVBFNklaOWswbzdSQ29NbWRwamUwSEZZQVNaRDc1cHJjZmZBQ0IwQU9RaFU4UVNnckJBTncwM1pzaTBTUjVWUFFiaEctS0dvSThTZWMyMUtja0NpbUx5VV90bmw5ak94YnpGYjFZdGVpc0FHdFhJZ1h3X1hwdW9kbHkzQ19aSDJDMjEw?oc=5",
       "published_at": "2026-12-31T13:01+01:00",
-      "impact": 1
-    },
-    {
-      "id": "df75ceec05492df2",
-      "title_original": "Wall Street Futures Slip As Oil Prices Rise",
-      "title_pl": "Kontrakty terminowe na Wall Street spadają wraz ze wzrostem cen ropy",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBSdFNvU1BrcUlhNXJMM3FsLWlQMDlOSWpGZThGNDZWcU0wN3hvZUJ0S3F3UHkxWEJuM1lLci1RbjNzd3l0ZVc4RVVxUExuN3lSZVJheTNhclN0cFZfeUo3cjlnYjZsamdVZk56SVZ6bERaNmt3ZEZiY2FhOGY?oc=5",
-      "published_at": "2026-12-31T12:22+01:00",
       "impact": 1
     },
     {
