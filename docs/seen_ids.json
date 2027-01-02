@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-02T01:55:48+00:00",
+  "updated_at": "2027-01-02T02:01:43+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -648,7 +648,9 @@
     "df78e2d8d4ec632b": "2027-01-02T00:40:57+00:00",
     "cfa5af08c6e44444": "2027-01-02T00:40:57+00:00",
     "15474c32821d42a5": "2027-01-02T00:40:57+00:00",
-    "6fb8b441cc751c35": "2027-01-02T01:05:57+00:00"
+    "6fb8b441cc751c35": "2027-01-02T01:05:57+00:00",
+    "e957663aaf52cf24": "2027-01-02T02:01:43+00:00",
+    "9c2810fd7d2d0776": "2027-01-02T02:01:43+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -828,7 +830,8 @@
     "b10bba682445ab28": "2027-01-01T09:21:01+00:00",
     "e0331058f101fb10": "2027-01-01T15:01:28+00:00",
     "50cd09780a0d29c5": "2027-01-01T18:41:04+00:00",
-    "d51fbb8902985a05": "2027-01-02T00:06:05+00:00"
+    "d51fbb8902985a05": "2027-01-02T00:06:05+00:00",
+    "9c2810fd7d2d0776": "2027-01-02T02:01:43+00:00"
   },
   "translations": {
     "Stock Market Today, Dec. 28: Markets Weigh Cuba Strike and Trump’s Chip Bill Reversal as Final Trading Week Begins": "Giełda dzisiaj, 28 grudnia: Rynki grożą strajkiem Kuby i cofnięciem ustawy o chipach Trumpa wraz z rozpoczęciem ostatniego tygodnia handlowego",
@@ -1489,14 +1492,6 @@
       "title_pl": "Chińskie Ministerstwo Handlu: zgodnie z zasadami przeciwdziałania dyskryminacji nadal będziemy znosić dodatkowe cła na wybrane towary importowane z Kanady",
       "url": "https://www.financialjuice.com/News/9912458/China-commerce-ministry-will-continue-waiving-extra-tariffs-on-select-Canadian-imports-under-anti-discrimination-rules.aspx?xy=rss",
       "published_at": "2026-12-31T03:56+01:00",
-      "impact": 3
-    },
-    {
-      "id": "5d4b687d6fb9a513",
-      "title_original": "Vance and Rubio Are Navigating a 2028 Tightrope After U.S. Strike on Cuba",
-      "title_pl": "Vance i Rubio balansują na linie wyborów w 2028 roku po ataku USA na Kubę",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOEZFVFpWZEhFSmdWVHBXMjN2NUloc09GMmhQcmU4NFhYS0U0RjhpRnNpMGVTdjJtZHh5ZnBjS1VYNm5MS1JqSEZHSmxfR1dPaXg4WWlfRDU4dWlHUTN5N0tPWWFMODZUMWxaX2xGVHJqS2x2QkNSN2RRQmRteldVVERSTGJGUVhOX29SR3pWY2RSVjRGc0pzWEtaWVR2ZGRibHhWX3pDMEZzemc?oc=5",
-      "published_at": "2026-12-31T03:00+01:00",
       "impact": 3
     },
     {
@@ -2830,6 +2825,22 @@
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOamJLVm5XOWtabTJVVmRTZHgwMkxqdGtFdHhYYU5HYzBGdlhlQ19hcjZyTjRPWTJ6X1ZKYmtPdjIyMVc4ZWw5eWIya284SThKQ2ZVWm14MlljRjlfRHVFd1ZsRlBZWG5qdzh5OERHOVI1azM3REMya08xcW1oWHlXdG5YTUdINi1EcDR2WUQxczg0QVE?oc=5",
       "published_at": "2027-01-01T15:05+01:00",
       "impact": 3
+    },
+    {
+      "id": "e957663aaf52cf24",
+      "title_original": "Iran says two more oil tankers exploded after hitting mines in Hormuz",
+      "title_pl": "Według Iranu 2 tankowce uderzyły w miny morskie w Cieśninie Ormuz",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZzViT0hVTnJVQU16Ymw1YllQRWVuVWh1amRJZ3pKQ0pfMFZvRG1IdVRzMGJKMjZyQlQ5OHFSNldJdFBMNzdFOXlxcU1HdlRWQVpHVS0tZ183bUo5cmJJdmFKRmpvVXpoR3BLOXh2T0prUzJZVk1FVjEyZ1REVlN1RE5GRTRvYkpudkZMZXB2WW4?oc=5",
+      "published_at": "2027-01-02T02:56+01:00",
+      "impact": 3
+    },
+    {
+      "id": "9c2810fd7d2d0776",
+      "title_original": "US raises tariff on Canadian autos, intensifying trade war",
+      "title_pl": "Stany Zjednoczone podnoszą cła na kanadyjskie samochody, zaostrzając wojnę handlową",
+      "url": "https://www.investing.com/news/economy-news/us-raises-tariff-on-canadian-passenger-vehicles-to-35-from-25-5109303",
+      "published_at": "2027-01-01T10:48+01:00",
+      "impact": 4
     }
   ],
   "push_retry": {}
