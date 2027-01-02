@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-02T11:10:59+00:00",
+  "updated_at": "2027-01-02T11:16:21+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -1638,14 +1638,6 @@
       "title_pl": "Kontrakty terminowe na akcje tracą, ponieważ ropa naftowa zwiększa niepokój inwestorów",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOT010a25CT0pRbGJoU015VllXZDNOV1BwY0xoZ0szN0did25DZWhUOExZYzVROWpjZ1Y4SVYzVUpkQ3hkbEpBSjlZeDdDU2FuMjRhWVc4NE43aFlacW9MYlNKWWMzT1oxdm1PdGttcnpoT2NIdm9kV3pqbDVuWktuaEFvdkRkd3VoTmR1TnFYOUVkbGdtNjF4TnpuaVFvQk4xRlVaR3FMT0RuQVRQLTBiWl9mQQ?oc=5",
       "published_at": "2026-12-31T15:14+01:00",
-      "impact": 1
-    },
-    {
-      "id": "bd1e3eeaa701250e",
-      "title_original": "Oil prices surge on Iran worries, stocks struggle at year-end",
-      "title_pl": "Ceny ropy rosną w odpowiedzi na obawy w sprawie Iranu, a akcje mają trudności pod koniec roku",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOX2NsTGtPekgxaEVmMkNQWHZ2MFRNU3AxV19WUFlZVHpDNmNoMGNLWHBxWHNqM2FGQlc4UG0tYUU4OVdtZldLcVhYcVpGS1Zib1dMWjkyTHd6WnVIUGdwbjRfbDhkME42elFWU2c0UDU1YnlFRUQxYTZhaHl5TWd3UA?oc=5",
-      "published_at": "2026-12-31T12:13+01:00",
       "impact": 1
     },
     {
