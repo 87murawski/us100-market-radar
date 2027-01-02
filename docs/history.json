@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "updated_at": "2027-01-02T13:21:00+01:00",
-  "updated_label": "Historia zaktualizowana: 02.01.2027 13:21 (czas PL)",
+  "updated_at": "2027-01-02T13:41:27+01:00",
+  "updated_label": "Historia zaktualizowana: 02.01.2027 13:41 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2027-01-02T11:40:56+00:00",
-  "last_headline_attempt_at": "2027-01-02T11:40:56+00:00",
+  "last_headline_ai_at": "2027-01-02T12:41:27+00:00",
+  "last_headline_attempt_at": "2027-01-02T12:41:27+00:00",
   "last_history_translation_at": "2026-12-30T18:05:55+00:00",
   "items": [
     {
@@ -4396,8 +4396,8 @@
     {
       "date": "2027-01-02",
       "date_pl": "sobota, 02.01.2027",
-      "headline_pl": "Trump ogłasza nowe naloty USA na Iran w odpowiedzi na odwet Teheranu; Wzrasta ryzyko żeglugowe w Cieśninie Ormuz po zawieszeniu wsparcia USA",
-      "headline_source": "fallback",
+      "headline_pl": "Spadek akcji na Wall Street w obliczu ataków USA na Iran, wzrostu cen ropy i decyzji Fed o stopy procentowe",
+      "headline_source": "gemini",
       "items_sig": "afd88403eb0c",
       "items": [
         {
