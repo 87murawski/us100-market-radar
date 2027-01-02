@@ -1,12 +1,32 @@
 {
   "schema": 1,
-  "updated_at": "2027-01-02T01:01:34+01:00",
-  "updated_label": "Historia zaktualizowana: 02.01.2027 01:01 (czas PL)",
+  "updated_at": "2027-01-02T01:25:45+01:00",
+  "updated_label": "Historia zaktualizowana: 02.01.2027 01:25 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2027-01-01T23:41:04+00:00",
   "last_headline_attempt_at": "2027-01-01T23:41:04+00:00",
   "last_history_translation_at": "2026-12-30T18:05:55+00:00",
   "items": [
+    {
+      "id": "15a4637ec93c8449",
+      "title_pl": "Spadek akcji na Wall Street w związku ze wzrostem cen ropy naftowej i rentowności obligacji skarbowych",
+      "title_original": "Wall Street Stocks Fall as Oil and Treasury Yields Surge",
+      "summary_pl": "Spadek szerokiego rynku akcji jest niekorzystny dla US100.",
+      "category": "RYNEK",
+      "impact": 3,
+      "direction": "SPADKOWY",
+      "wplyw": 3,
+      "wplyw_pl": "średni",
+      "wplyw_powod": "skok rentowności (agregator)",
+      "wplyw_spozniona": false,
+      "pierwsza_publikacja": "2027-01-02T00:25+00:00",
+      "sentiment_pl": "NIEKORZYSTNA",
+      "published_at": "2027-01-02T01:13+01:00",
+      "datetime_pl": "02.01.2027 01:13",
+      "source": "Google News Fed / cwibc.co.id",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9XTkg4WkdZV2VMbWhjcS02SEVHdmpsTEV3cjFBMkJOb0RDalR4RjV0bTczZEN2MGNlY2FPN1VzRXAwZERUZkYyeWZ5bzlJbHo1NjJiZ0dzQkVFcVEwOUI3TDVn?oc=5",
+      "ai": "fallback"
+    },
     {
       "id": "d16f9ef7ef5ab68c",
       "title_pl": "Foxconn współpracuje z sondą po zgłoszeniu kradzieży chipa Nvidia",
@@ -4273,6 +4293,35 @@
     }
   ],
   "days": [
+    {
+      "date": "2027-01-02",
+      "date_pl": "sobota, 02.01.2027",
+      "headline_pl": "Spadek akcji na Wall Street w związku ze wzrostem cen ropy naftowej i rentowności obligacji",
+      "headline_source": "fallback",
+      "items_sig": "cfbadf284b5a",
+      "items": [
+        {
+          "id": "15a4637ec93c8449",
+          "title_pl": "Spadek akcji na Wall Street w związku ze wzrostem cen ropy naftowej i rentowności obligacji skarbowych",
+          "title_original": "Wall Street Stocks Fall as Oil and Treasury Yields Surge",
+          "summary_pl": "Spadek szerokiego rynku akcji jest niekorzystny dla US100.",
+          "category": "RYNEK",
+          "impact": 3,
+          "direction": "SPADKOWY",
+          "wplyw": 3,
+          "wplyw_pl": "średni",
+          "wplyw_powod": "skok rentowności (agregator)",
+          "wplyw_spozniona": false,
+          "pierwsza_publikacja": "2027-01-02T00:25+00:00",
+          "sentiment_pl": "NIEKORZYSTNA",
+          "published_at": "2027-01-02T01:13+01:00",
+          "datetime_pl": "02.01.2027 01:13",
+          "source": "Google News Fed / cwibc.co.id",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9XTkg4WkdZV2VMbWhjcS02SEVHdmpsTEV3cjFBMkJOb0RDalR4RjV0bTczZEN2MGNlY2FPN1VzRXAwZERUZkYyeWZ5bzlJbHo1NjJiZ0dzQkVFcVEwOUI3TDVn?oc=5",
+          "ai": "fallback"
+        }
+      ]
+    },
     {
       "date": "2027-01-01",
       "date_pl": "piątek, 01.01.2027",
