@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-02T09:41:01+00:00",
+  "updated_at": "2027-01-02T09:46:00+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -2587,10 +2587,10 @@
     {
       "id": "da0d197c771dd210",
       "title_original": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
-      "title_pl": "USA przeprowadziły nowe naloty na Iran, a Teheran odpowiada",
+      "title_pl": "Trump twierdzi, że USA przeprowadziły nowe naloty na Iran, podczas gdy Teheran odpowiada",
       "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
       "published_at": "2027-01-02T08:11+01:00",
-      "impact": 4
+      "impact": 5
     },
     {
       "id": "087af4d66fa6c6d0",
