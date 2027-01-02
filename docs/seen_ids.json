@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-02T09:50:57+00:00",
+  "updated_at": "2027-01-02T09:55:52+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -1492,14 +1492,6 @@
     }
   ],
   "seen_news": [
-    {
-      "id": "85586466e308011e",
-      "title_original": "Stock Market Today: Dow Jones, S&P 500 Futures Fall After Fed Minutes Hint at Further Rate Hikes — FCX, N",
-      "title_pl": "Kontrakty terminowe spadają po jastrzębich zapowiedziach Fed",
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPZTFjYTMtckx2cUNiWTFMQTBoZTdmTDdSUm5jWm0yT3hseE1VSUV4VlM0YlRkcnRwU0dqTUpMRWhPeXZocUpoOXNsaHluNmFsMlp1TWJnd3dxY205RFdpWDF1ZGlPa0V3YmdsUXRsN2VDajB4NHRTWVF2MEZYNzUtNjdNbXJ4UVo4OEV4anNLYTg4VzhILTk2N2R3NU90YUZtQlpzbkN3TUE5bHcyeFo2aGZ2cDJkRjgxb0lGcFg0bjQ1UHRJTUlMTUhLM2RUenhTX0N0Mlpvekl4eUtoSDNlVGlNVTNUVjNtYUJWME1yT2ZEMmktaGhpVDRWcHpScHM5?oc=5",
-      "published_at": "2026-12-31T10:53+01:00",
-      "impact": 1
-    },
     {
       "id": "773b83909171d748",
       "title_original": "Stocks: R.I.P. Santa Rally, killed by drama from Washington via copper tariffs, war, and the Fed",
