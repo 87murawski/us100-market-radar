@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-02T10:41:06+00:00",
+  "updated_at": "2027-01-02T10:46:00+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -1507,14 +1507,6 @@
       "url": "https://www.investing.com/news/stock-market-news/turkey-says-us-must-lift-sanctions-restrictions-after-removal-of-s400-systems-5108538",
       "published_at": "2026-12-31T11:48+01:00",
       "impact": 1
-    },
-    {
-      "id": "3b9016c2f8ad8c39",
-      "title_original": "Wall Street futures slide as oil jumps over 5% on report of possible US strikes on Iran",
-      "title_pl": "Kontrakty na Wall Street spadają, a ropa drożeje o ponad 5% po doniesieniach o możliwych amerykańskich atakat na Iran",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPRGpfdE1DckJIMDEtYk9sb3hoMF9ZM0NTUDQ1NzVWQ2Q0TG5XSjNUcW5zLS1reWgwZUlobzlVaVg4clpfWVEzS2QwamE2Wm5Yc0pKN1NWRDBGRmN3QXBTcldKektKQTc0ZGNwZTZsdTZkM0ZjY2J6eUNmSW14d01qQkR0eU9WSWk1MG5hMVhPTUNMalYwNm1DSHlHZDVkS2UtOXhFN1BCaDQ3eUViWGhjaWx6UVhhMmlfTW5GNXNHU1pFUDZmMlZ0dGZYOGFiOC1IaXB1Z1NCdjVzeE00SXAzdVBfVQ?oc=5",
-      "published_at": "2026-12-31T11:43+01:00",
-      "impact": 3
     },
     {
       "id": "b6da8077e415e27d",
