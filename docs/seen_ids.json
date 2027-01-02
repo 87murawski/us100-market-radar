@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-02T12:01:43+00:00",
+  "updated_at": "2027-01-02T12:05:49+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -1500,14 +1500,6 @@
     }
   ],
   "seen_news": [
-    {
-      "id": "9f68b0ad719ab74f",
-      "title_original": "BOK faces rate hike dilemma as inflation stays near 3%, slowdown fears grow",
-      "title_pl": "Bank Korei (BOK) stoi przed dylematem podwyżki stóp procentowych, inflacja utrzymuje się w pobliżu 3%, rosną obawy przed spowolnieniem",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPaVVQUjFaa21GaFlzWDI4QmpTZXliaUNDeVZQbVVjVjA5QUhkM1lZdEJ5ZzRiaHBPMWx2VnVhNWtfTWw4VFFqelRfNEFRVFc4eC1ISWVOWkhfT2hoT3pWTnhSQzItbWxMSG9oTHctSFd0a3FUWXNNNEQ5WEdKSENMYUg0RkY0QjRuZVhVVkliU3BfdlU0TGlLa3QyNXNISEpsTE5XMkRkd0drWDkySF9KMkR4b3FjdzVOTl9ucE9FY2VXdG1X?oc=5",
-      "published_at": "2026-12-31T13:02+01:00",
-      "impact": 3
-    },
     {
       "id": "59386dcc50b13e47",
       "title_original": "Oil Prices Surge 6% As Fresh Iran Strike Fears Rattle Global Markets",
