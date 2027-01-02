@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-02T02:40:57+00:00",
+  "updated_at": "2027-01-02T02:45:58+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -653,7 +653,9 @@
     "9c2810fd7d2d0776": "2027-01-02T02:01:43+00:00",
     "d691c18380b93965": "2027-01-02T02:05:50+00:00",
     "3d059364f9badf9d": "2027-01-02T02:31:20+00:00",
-    "f9bf74918f24cb3c": "2027-01-02T02:31:20+00:00"
+    "f9bf74918f24cb3c": "2027-01-02T02:31:20+00:00",
+    "1b37fde28553fe34": "2027-01-02T02:45:58+00:00",
+    "79fa738a13c76c28": "2027-01-02T02:45:58+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -1293,7 +1295,9 @@
     "Tariffs Are Reshaping Steel Stocks and Nucor Stock Is Right At The Center": "Cła zmieniają sytuację akcji spółek stalowych, a akcje Nucor są w samym centrum tych zmian",
     "Iran’s Guards Say Two Tankers Hit Mines in Strait of Hormuz": "Irańscy strażnicy twierdzą, że dwa tankowce trafiły na miny w Cieśninie Ormuz",
     "Two Indian sailors missing after Hormuz tanker attack": "Dwóch indyjskich marynarzy zaginęło po ataku na tankowiec w Cieśninie Ormuz",
-    "Zazie Beetz Shares Season Two Production Update For Apple TV’s ‘Nocturne’": "Zazie Beetz dzieli się aktualnymi informacjami na temat produkcji drugiego sezonu serialu „Nocturne” na Apple TV"
+    "Zazie Beetz Shares Season Two Production Update For Apple TV’s ‘Nocturne’": "Zazie Beetz dzieli się aktualnymi informacjami na temat produkcji drugiego sezonu serialu „Nocturne” na Apple TV",
+    "Iran War 2.0: “This Cancer Must Be Eradicated” — Trump Reignites the Middle East Powder Keg": "Wojna w Iranie 2.0: „Ten rak musi zostać wykorzeniony” – Trump ponownie rozpala beczkę prochu na Bliskim Wschodzie",
+    "President Of The US Federal Reserve Bank Of New York Delivers Speech On Regulation And Liquidity Provision": "Prezes Amerykańskiego Banku Rezerw Federalnych w Nowym Jorku wygłasza przemówienie na temat regulacji i zapewniania płynności"
   },
   "notified_events": [
     {
@@ -1507,14 +1511,6 @@
       "title_pl": "Cena akcji Hindustan Copper wzrosła o niemal 10% po nałożeniu przez Trumpa ceł na import miedzi; kontrakty terminowe na miedź na giełdzie MCX podrożały o 9%",
       "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNWWRMY2tpcTduSl9FOFZkRnNteUVEdTFDOFRtN294YXk3TjIycjdOMGtBeGxMQllDX2VqX0tuaWtJamNuT0JnRXdiMTBfdUNidXBmNEdKdndCc0lVVjhKNnlaZmpNLWk2dkNtcXZSLVFhMkUxcGZhVWMxRWN0RFJJWlpRYUk3ZE5BbEV3OWdPQ3ZUcGxEVnNrdmk5dkxrNDZVd0lTNG13b2NkdkxqSlN2a3EybFRkLVAxZE1FRDRhbTdROFMtWUdSS3lrRWNWUV9vYzNvTExxVkYzVWFSaWQzeXBJLUR6bi1pdzZfMGczdk1kRFg3MVdPUDItSXp2Um0wSFBYa3ZWRHFKLTFucnVMOTNEY2dsUdIBmwJBVV95cUxPbzNPcFI0dTZqTFoxcjhmUDVCenNpN0pKZklkVzBpS2V5TW9OWGQzNFdPN2N4and0YjExM2pvd0xvOTNuYTRnUXB3Z0UyQXp5c28zd1ZCamJKLWRCdXlmZHh4TjQ5ekt2dmo3SzFnT3BvUTk0X3JsNWU0YnNDNlJGdGFGZlJQaWVudl9SdzluVlpVODRmSHMzWFFiWE1DU3VENFZrM2ZiZXRyMVE0b1NqTEo5VmNzbzJ3a1YwZnhJNkp4WXlwV29ZZ3g5ZWJEQmhvQlBnQWdjWkl1cE9mTkIwcVFBVzdNdUZ3MDRxVllkcmtSeEVKSUxWRDQ2VTljcm41NUdKUUhCVGRqbEFNbUNMNUstR3Q0bFJlQ3Zv?oc=5",
       "published_at": "2026-12-31T05:22+01:00",
-      "impact": 3
-    },
-    {
-      "id": "a698ef394ac85972",
-      "title_original": "Trump Is Considering New Strikes on Iran",
-      "title_pl": "Trump rozważa nowe uderzenia na Iran",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPelozd1BBOXhHZElqMEhzU09ld0JRTjFOZnNZeUVCS0lDYWRtTmFKN1pxMmMxR054Y3RRSTBLM1R6eUxYVmllakE1STQ1aUhoa3k1UVRUWVF2NE83SnZEQklWV1hoUkJtR1FGeFpEelpoQ19VelNYMVU2OEltbmFoYkxOZ090LUk?oc=5",
-      "published_at": "2026-12-31T03:41+01:00",
       "impact": 3
     },
     {
