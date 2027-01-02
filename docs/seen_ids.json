@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-02T08:21:02+00:00",
+  "updated_at": "2027-01-02T08:25:49+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -673,7 +673,8 @@
     "9eedfce20e9371e9": "2027-01-02T06:15:55+00:00",
     "da0d197c771dd210": "2027-01-02T07:35:48+00:00",
     "087af4d66fa6c6d0": "2027-01-02T07:45:56+00:00",
-    "5c78a15492a2aa92": "2027-01-02T07:45:56+00:00"
+    "5c78a15492a2aa92": "2027-01-02T07:45:56+00:00",
+    "6c2a8a3f687ad123": "2027-01-02T08:25:49+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -1488,14 +1489,6 @@
     }
   ],
   "seen_news": [
-    {
-      "id": "c56b5700269f406b",
-      "title_original": "Global copper stocks soar as U.S. tariff decision lifts metal prices",
-      "title_pl": "Globalne zapasy miedzi rosną po decyzji celnej USA podnoszącej ceny metali",
-      "url": "https://www.investing.com/news/stock-market-news/chinese-copper-stocks-surge-as-us-tariff-decision-lifts-metal-prices-5108460",
-      "published_at": "2026-12-31T09:25+01:00",
-      "impact": 3
-    },
     {
       "id": "dd84228601cd4179",
       "title_original": "The Fed changes its inflation diagnosis",
@@ -2714,6 +2707,14 @@
       "title_pl": "Iran twierdzi, że miny spowodowały pożar czterech tankowców w pobliżu Cieśniny Ormuz",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVWp4VzA4YWRqbEVkT3ZmS2pXUzdUQUJQbGpBazhWTDNSU3NUejdOSktDX2RKLS12RXdLaTY0SGhiUkxsellfRHZ4UHZQZzhGMkxEZFBmVlRwV0p6RmFqVzdLTjJPTmh4QjNMZ2ZwNm5JUlpIdXFWYnN3NngwUUt0bE9uYTJnaUREaS00QWJnVlo4X3JjZ1RUNGkzc2JfOS1tQmsxVQ?oc=5",
       "published_at": "2027-01-01T14:09+01:00",
+      "impact": 3
+    },
+    {
+      "id": "6c2a8a3f687ad123",
+      "title_original": "China Confirms Attack on Oil Tanker in Strait of Hormuz Earlier This Week",
+      "title_pl": "Chiny potwierdzają atak na tankowiec w cieśninie Ormuz na początku tego tygodnia",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPMGFKWWFJSVk2OGdhZnVhRWo3OHA1azdxMjhtY1BZdEhxT190M3hvNm1FSUhBblVjTlFNemRmUVcxeUMxNDktUThYTHdBQzVTdlhDaDVLNTY4RWQ3ejdJTjJCWmdzbXJIeUEzeThaRWJhSzAtNUE4MmllbTgwRGVJYm5JZXBMUGlidmdybEhaZEw1Nm5qV0xFV0xDMnEwME9PMWVELUFn?oc=5",
+      "published_at": "2027-01-01T14:05+01:00",
       "impact": 3
     }
   ],
