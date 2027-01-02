@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-02T02:55:49+00:00",
+  "updated_at": "2027-01-02T03:01:39+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -1451,38 +1451,6 @@
     }
   ],
   "seen_news": [
-    {
-      "id": "7c036ba3027dc4f7",
-      "title_original": "China finance ministry: will not apply 25% tariffs on Canadian sea cucumber, geoduck and other shellfish, some shrimp, prawns, pork and fish",
-      "title_pl": "Chińskie Ministerstwo Finansów: nie nałoży 25% ceł na kanadyjskie ogórki morskie, małże geoduck i inne skorupiaki, niektóre krewetki, garnusy, wieprzowinę i ryby",
-      "url": "https://www.financialjuice.com/News/9912463/China-finance-ministry-will-not-apply-25-tariffs-on-Canadian-sea-cucumber-geoduck-and-other-shellfish-some-shrimp-prawns-pork-and-fish.aspx?xy=rss",
-      "published_at": "2026-12-31T03:58+01:00",
-      "impact": 3
-    },
-    {
-      "id": "84d8a00f26ceb4b4",
-      "title_original": "China finance ministry: china to keep suspending 25% tariffs on Canadian lobster and crab",
-      "title_pl": "Ministerstwo finansów Chin: Chiny w dalszym ciągu zawieszają 25% cła na kanadyjskie homary i kraby",
-      "url": "https://www.financialjuice.com/News/9912462/China-finance-ministry-china-to-keep-suspending-25-tariffs-on-Canadian-lobster-and-crab.aspx?xy=rss",
-      "published_at": "2026-12-31T03:57+01:00",
-      "impact": 3
-    },
-    {
-      "id": "fd1a926d54864257",
-      "title_original": "China finance ministry adjusts tariff measures on certain imported goods from Canada",
-      "title_pl": "Ministerstwo finansów Chin dostosowuje środki celne na niektóre towary importowane z Kanady",
-      "url": "https://www.financialjuice.com/News/9912460/China-finance-ministry-adjusts-tariff-measures-on-certain-imported-goods-from-Canada.aspx?xy=rss",
-      "published_at": "2026-12-31T03:56+01:00",
-      "impact": 3
-    },
-    {
-      "id": "d57cfa08d92e7de8",
-      "title_original": "China commerce ministry: will continue waiving extra tariffs on select Canadian imports under anti-discrimination rules",
-      "title_pl": "Chińskie Ministerstwo Handlu: zgodnie z zasadami przeciwdziałania dyskryminacji nadal będziemy znosić dodatkowe cła na wybrane towary importowane z Kanady",
-      "url": "https://www.financialjuice.com/News/9912458/China-commerce-ministry-will-continue-waiving-extra-tariffs-on-select-Canadian-imports-under-anti-discrimination-rules.aspx?xy=rss",
-      "published_at": "2026-12-31T03:56+01:00",
-      "impact": 3
-    },
     {
       "id": "cd35844b9ac2da80",
       "title_original": "White House: tariff terms, applicable percentage thresholds to Haiti under section 213a of CBERA effective through Dec. 31, 2028",
