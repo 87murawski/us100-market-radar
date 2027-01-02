@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2027-01-02T03:31:20+01:00",
-  "updated_label": "Historia zaktualizowana: 02.01.2027 03:31 (czas PL)",
+  "updated_at": "2027-01-02T04:31:31+01:00",
+  "updated_label": "Historia zaktualizowana: 02.01.2027 04:31 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2027-01-02T01:41:07+00:00",
   "last_headline_attempt_at": "2027-01-02T01:41:07+00:00",
@@ -25,13 +25,13 @@
       "datetime_pl": "02.01.2027 02:56",
       "source": "Google News Shipping / Buttondown",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZzViT0hVTnJVQU16Ymw1YllQRWVuVWh1amRJZ3pKQ0pfMFZvRG1IdVRzMGJKMjZyQlQ5OHFSNldJdFBMNzdFOXlxcU1HdlRWQVpHVS0tZ183bUo5cmJJdmFKRmpvVXpoR3BLOXh2T0prUzJZVk1FVjEyZ1REVlN1RE5GRTRvYkpudkZMZXB2WW4?oc=5",
-      "ai": "fallback"
+      "ai": "gemini"
     },
     {
       "id": "022b1ea11f1c5988",
-      "title_pl": "Trump twierdzi, że USA przeprowadziły ataki lotnicze na Iran",
+      "title_pl": "Trump ogłasza, że USA przeprowadziły naloty na Iran",
       "title_original": "Trump says the U.S. has launched airstrikes against Iran",
-      "summary_pl": "Eskalacja konfliktu zbrojnego na Bliskim Wschodzie wywołuje awersję do ryzyka i silnie negatywnie wpływa na nastroje wokół indeksu.",
+      "summary_pl": "Eskalacja konfliktu zbrojnego na Bliskim Wschodzie wywołuje silną awersję do ryzyka i uderza w kontrakty.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -69,7 +69,7 @@
     },
     {
       "id": "3d059364f9badf9d",
-      "title_pl": "Akcje Nvidii i kalifornijskich spółek technologicznych po walce podatkowej",
+      "title_pl": "Akcje technologiczne w Kalifornii po sporze podatkowym",
       "title_original": "NVIDIA Stock And California Tech Shares After The Tax Fight ముగ",
       "summary_pl": "Wiadomość nie wskazuje obecnie jednoznacznego kierunku dla US100.",
       "category": "RYNEK",
@@ -89,9 +89,9 @@
     },
     {
       "id": "d16f9ef7ef5ab68c",
-      "title_pl": "Foxconn współpracuje w dochodzeniu ws. kradzieży chipów Nvidia",
+      "title_pl": "Foxconn współpracuje przy śledztwie ws. kradzieży chipów Nvidia",
       "title_original": "Foxconn cooperating with probe after report of Nvidia chip theft",
-      "summary_pl": "Incydent z kradzieżą zaawansowanych układów scalonych to ryzyko operacyjne w łańcuchu dostaw kluczowych komponentów AI.",
+      "summary_pl": "Wiadomość nie wskazuje obecnie jednoznacznego kierunku dla US100.",
       "category": "RYNEK",
       "impact": 2,
       "direction": "NEUTRALNY",
@@ -149,7 +149,7 @@
     },
     {
       "id": "ddce7dbb7c41bc84",
-      "title_pl": "Wielka Brytania tymczasowo wycofuje dyplomatów z Iranu w miarę narastania obaw o eskalację wojny",
+      "title_pl": "Wielka Brytania tymczasowo wycofuje dyplomatów z Iranu",
       "title_original": "UK temporarily withdraws diplomats from Iran as war escalation concerns mount",
       "summary_pl": "Wycofanie personelu dyplomatycznego z obszaru konfliktu zwiększa obawy o bezpieczeństwo, co jest niekorzystne dla US100.",
       "category": "RYNEK",
@@ -165,7 +165,7 @@
       "datetime_pl": "01.01.2027 20:01",
       "source": "Google News Geopolitics / PrimeXBT",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPOEJXazBzYjdrSTBjN1NObk55ZGdFOWtLeEFNZnQ3MzFPMFYtWG1icWJldnY0dDU5NFhLak5RN2dSZXg0TDdPeDdrcmF0eVlZRU1udmY1bGRQZlRKaHE2eTYtYS1DNGNaeU1GYnduOU9ERnZxSXJ3RlQ5aVZEc1J3NVc1NW9WLUJLcFNETDhyV202R0RwRzl0UVo2Zll0bGVGcm5UNDRB?oc=5",
-      "ai": "fallback"
+      "ai": "gemini"
     },
     {
       "id": "50cd09780a0d29c5",
@@ -4356,9 +4356,9 @@
     {
       "date": "2027-01-02",
       "date_pl": "sobota, 02.01.2027",
-      "headline_pl": "Według Iranu 2 tankowce uderzyły w miny morskie w Cieśninie Ormuz; Trump twierdzi, że USA przeprowadziły ataki lotnicze na Iran",
+      "headline_pl": "Według Iranu 2 tankowce uderzyły w miny morskie w Cieśninie Ormuz; Trump ogłasza, że USA przeprowadziły naloty na Iran",
       "headline_source": "fallback",
-      "items_sig": "1936aefb821e",
+      "items_sig": "31cdcef57da5",
       "items": [
         {
           "id": "e957663aaf52cf24",
@@ -4378,13 +4378,13 @@
           "datetime_pl": "02.01.2027 02:56",
           "source": "Google News Shipping / Buttondown",
           "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZzViT0hVTnJVQU16Ymw1YllQRWVuVWh1amRJZ3pKQ0pfMFZvRG1IdVRzMGJKMjZyQlQ5OHFSNldJdFBMNzdFOXlxcU1HdlRWQVpHVS0tZ183bUo5cmJJdmFKRmpvVXpoR3BLOXh2T0prUzJZVk1FVjEyZ1REVlN1RE5GRTRvYkpudkZMZXB2WW4?oc=5",
-          "ai": "fallback"
+          "ai": "gemini"
         },
         {
           "id": "022b1ea11f1c5988",
-          "title_pl": "Trump twierdzi, że USA przeprowadziły ataki lotnicze na Iran",
+          "title_pl": "Trump ogłasza, że USA przeprowadziły naloty na Iran",
           "title_original": "Trump says the U.S. has launched airstrikes against Iran",
-          "summary_pl": "Eskalacja konfliktu zbrojnego na Bliskim Wschodzie wywołuje awersję do ryzyka i silnie negatywnie wpływa na nastroje wokół indeksu.",
+          "summary_pl": "Eskalacja konfliktu zbrojnego na Bliskim Wschodzie wywołuje silną awersję do ryzyka i uderza w kontrakty.",
           "category": "RYNEK",
           "impact": 3,
           "direction": "SPADKOWY",
@@ -4422,7 +4422,7 @@
         },
         {
           "id": "3d059364f9badf9d",
-          "title_pl": "Akcje Nvidii i kalifornijskich spółek technologicznych po walce podatkowej",
+          "title_pl": "Akcje technologiczne w Kalifornii po sporze podatkowym",
           "title_original": "NVIDIA Stock And California Tech Shares After The Tax Fight ముగ",
           "summary_pl": "Wiadomość nie wskazuje obecnie jednoznacznego kierunku dla US100.",
           "category": "RYNEK",
@@ -4445,15 +4445,15 @@
     {
       "date": "2027-01-01",
       "date_pl": "piątek, 01.01.2027",
-      "headline_pl": "Ataki na tankowce w rejonie Bliskiego Wschodu i wycofywanie personelu z Iranu wpływają na nastroje rynkowe",
-      "headline_source": "gemini",
-      "items_sig": "d38ac45fb40b",
+      "headline_pl": "UKMTO: niezidentyfikowany pocisk dotarł do morza w pobliżu tankowca",
+      "headline_source": "fallback",
+      "items_sig": "3aa791a9cd39",
       "items": [
         {
           "id": "d16f9ef7ef5ab68c",
-          "title_pl": "Foxconn współpracuje w dochodzeniu ws. kradzieży chipów Nvidia",
+          "title_pl": "Foxconn współpracuje przy śledztwie ws. kradzieży chipów Nvidia",
           "title_original": "Foxconn cooperating with probe after report of Nvidia chip theft",
-          "summary_pl": "Incydent z kradzieżą zaawansowanych układów scalonych to ryzyko operacyjne w łańcuchu dostaw kluczowych komponentów AI.",
+          "summary_pl": "Wiadomość nie wskazuje obecnie jednoznacznego kierunku dla US100.",
           "category": "RYNEK",
           "impact": 2,
           "direction": "NEUTRALNY",
@@ -4511,7 +4511,7 @@
         },
         {
           "id": "ddce7dbb7c41bc84",
-          "title_pl": "Wielka Brytania tymczasowo wycofuje dyplomatów z Iranu w miarę narastania obaw o eskalację wojny",
+          "title_pl": "Wielka Brytania tymczasowo wycofuje dyplomatów z Iranu",
           "title_original": "UK temporarily withdraws diplomats from Iran as war escalation concerns mount",
           "summary_pl": "Wycofanie personelu dyplomatycznego z obszaru konfliktu zwiększa obawy o bezpieczeństwo, co jest niekorzystne dla US100.",
           "category": "RYNEK",
@@ -4527,7 +4527,7 @@
           "datetime_pl": "01.01.2027 20:01",
           "source": "Google News Geopolitics / PrimeXBT",
           "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPOEJXazBzYjdrSTBjN1NObk55ZGdFOWtLeEFNZnQ3MzFPMFYtWG1icWJldnY0dDU5NFhLak5RN2dSZXg0TDdPeDdrcmF0eVlZRU1udmY1bGRQZlRKaHE2eTYtYS1DNGNaeU1GYnduOU9ERnZxSXJ3RlQ5aVZEc1J3NVc1NW9WLUJLcFNETDhyV202R0RwRzl0UVo2Zll0bGVGcm5UNDRB?oc=5",
-          "ai": "fallback"
+          "ai": "gemini"
         },
         {
           "id": "50cd09780a0d29c5",

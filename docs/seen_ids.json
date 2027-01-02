@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-02T03:25:45+00:00",
+  "updated_at": "2027-01-02T03:31:31+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -657,7 +657,8 @@
     "1b37fde28553fe34": "2027-01-02T02:45:58+00:00",
     "79fa738a13c76c28": "2027-01-02T02:45:58+00:00",
     "12ca42efb7d1b85a": "2027-01-02T02:55:49+00:00",
-    "1112926cf60ad521": "2027-01-02T03:16:03+00:00"
+    "1112926cf60ad521": "2027-01-02T03:16:03+00:00",
+    "f101ddbfb6db4f62": "2027-01-02T03:31:31+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -838,7 +839,8 @@
     "e0331058f101fb10": "2027-01-01T15:01:28+00:00",
     "50cd09780a0d29c5": "2027-01-01T18:41:04+00:00",
     "d51fbb8902985a05": "2027-01-02T00:06:05+00:00",
-    "9c2810fd7d2d0776": "2027-01-02T02:01:43+00:00"
+    "9c2810fd7d2d0776": "2027-01-02T02:01:43+00:00",
+    "f101ddbfb6db4f62": "2027-01-02T03:31:31+00:00"
   },
   "translations": {
     "Stock Market Today, Dec. 28: Markets Weigh Cuba Strike and Trump’s Chip Bill Reversal as Final Trading Week Begins": "Giełda dzisiaj, 28 grudnia: Rynki grożą strajkiem Kuby i cofnięciem ustawy o chipach Trumpa wraz z rozpoczęciem ostatniego tygodnia handlowego",
@@ -2701,7 +2703,7 @@
     {
       "id": "ddce7dbb7c41bc84",
       "title_original": "UK temporarily withdraws diplomats from Iran as war escalation concerns mount",
-      "title_pl": "Wielka Brytania tymczasowo wycofuje dyplomatów z Iranu w miarę narastania obaw o eskalację wojny",
+      "title_pl": "Wielka Brytania tymczasowo wycofuje dyplomatów z Iranu",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPOEJXazBzYjdrSTBjN1NObk55ZGdFOWtLeEFNZnQ3MzFPMFYtWG1icWJldnY0dDU5NFhLak5RN2dSZXg0TDdPeDdrcmF0eVlZRU1udmY1bGRQZlRKaHE2eTYtYS1DNGNaeU1GYnduOU9ERnZxSXJ3RlQ5aVZEc1J3NVc1NW9WLUJLcFNETDhyV202R0RwRzl0UVo2Zll0bGVGcm5UNDRB?oc=5",
       "published_at": "2027-01-01T20:01+01:00",
       "impact": 1
@@ -2709,7 +2711,7 @@
     {
       "id": "d16f9ef7ef5ab68c",
       "title_original": "Foxconn cooperating with probe after report of Nvidia chip theft",
-      "title_pl": "Foxconn współpracuje w dochodzeniu ws. kradzieży chipów Nvidia",
+      "title_pl": "Foxconn współpracuje przy śledztwie ws. kradzieży chipów Nvidia",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBzNzZTOWhuTDlEeFNyeUg0ZU5XcEE1R1gtdERjUHB2VWRxZ0VQS2l6enU0YjBOUk9ZSVhablQtY1U3MjhOdS1YbDRKdw?oc=5",
       "published_at": "2027-01-01T23:40+01:00",
       "impact": 2
@@ -2749,7 +2751,7 @@
     {
       "id": "022b1ea11f1c5988",
       "title_original": "Trump says the U.S. has launched airstrikes against Iran",
-      "title_pl": "Trump twierdzi, że USA przeprowadziły ataki lotnicze na Iran",
+      "title_pl": "Trump ogłasza, że USA przeprowadziły naloty na Iran",
       "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
       "published_at": "2027-01-02T01:25+01:00",
       "impact": 3
@@ -2781,10 +2783,18 @@
     {
       "id": "3d059364f9badf9d",
       "title_original": "NVIDIA Stock And California Tech Shares After The Tax Fight ముగ",
-      "title_pl": "Akcje Nvidii i kalifornijskich spółek technologicznych po walce podatkowej",
+      "title_pl": "Akcje technologiczne w Kalifornii po sporze podatkowym",
       "url": "https://finance.yahoo.com/technology/articles/nvidia-stock-california-tech-shares-001231102.html?.tsrc=rss",
       "published_at": "2027-01-02T01:12+01:00",
       "impact": 2
+    },
+    {
+      "id": "f101ddbfb6db4f62",
+      "title_original": "Trump hikes Canada auto tariffs to 35%",
+      "title_pl": "Trump podnosi cła na kanadyjskie auta do 35%",
+      "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
+      "published_at": "2027-01-01T00:22+01:00",
+      "impact": 4
     }
   ],
   "push_retry": {}
