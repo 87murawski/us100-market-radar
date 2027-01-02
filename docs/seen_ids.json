@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-02T08:31:15+00:00",
+  "updated_at": "2027-01-02T08:35:46+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -1489,14 +1489,6 @@
     }
   ],
   "seen_news": [
-    {
-      "id": "dd84228601cd4179",
-      "title_original": "The Fed changes its inflation diagnosis",
-      "title_pl": "Fed zmienia swoją diagnozę dotyczącą inflacji",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZmVEeXUzUTgyUDBHNHdTZXc1d2VYOVJScmZrV3RhaGUyZ2xMZHdZMmJ0SHc2eVRJb0tmdk5KNl9Ma29BUmxOcmVSb09zZnJoRjBsb3pkdS1vZ1N2TUJGeVJIZ3ZTQmIxWFNHQk5ERHlQU25ZaC1IalFnOVJ3Mm83T3JfUmpjWHhzUlBFbjhZNndudGh2bjBB?oc=5",
-      "published_at": "2026-12-31T09:32+01:00",
-      "impact": 1
-    },
     {
       "id": "a5e50b2c1e8b5f13",
       "title_original": "10-year Treasury yield jumps above 5.1% as oil rallies on Iran report",
