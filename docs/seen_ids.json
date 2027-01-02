@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-02T05:51:00+00:00",
+  "updated_at": "2027-01-02T05:55:48+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -666,7 +666,8 @@
     "81af11667a3f30a6": "2027-01-02T05:15:58+00:00",
     "ce992e7360492094": "2027-01-02T05:40:58+00:00",
     "560f32078ef2a39b": "2027-01-02T05:46:02+00:00",
-    "a593c6a0f4c2e506": "2027-01-02T05:51:00+00:00"
+    "a593c6a0f4c2e506": "2027-01-02T05:51:00+00:00",
+    "e931705e4e587c83": "2027-01-02T05:55:48+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -1320,7 +1321,8 @@
     "GDP bounces back, inflation unchanged": "PKB rośnie, inflacja bez zmian",
     "Auto Tariffs Just Changed Which U.S. Auto Supplier Stocks Deserve A Closer Look": "Taryfy samochodowe właśnie zmieniły, którym akcjom dostawców samochodów w USA warto przyjrzeć się bliżej",
     "Tom Lee: \"Fed to Cut Rates Within 6 Months... S&P 500 Headed to 8,500\"": "Tom Lee: „Fed obniży stopy procentowe w ciągu 6 miesięcy… S&P 500 zmierza do 8500”",
-    "Gaza ceasefire comes under strain as at least 18 Palestinians die and Iran reports burning tankers near Hormuz": "W strefie Gazy zagrożone jest zawieszenie broni – zginęło co najmniej 18 Palestyńczyków, a Iran informuje o płonących tankowcach w pobliżu Cieśniny Ormuz"
+    "Gaza ceasefire comes under strain as at least 18 Palestinians die and Iran reports burning tankers near Hormuz": "W strefie Gazy zagrożone jest zawieszenie broni – zginęło co najmniej 18 Palestyńczyków, a Iran informuje o płonących tankowcach w pobliżu Cieśniny Ormuz",
+    "US restricts China's access to AI chips following Nvidia scandal": "Stany Zjednoczone ograniczają dostęp Chin do chipów AI po skandalu z firmą Nvidia"
   },
   "notified_events": [
     {
@@ -2755,6 +2757,14 @@
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNVFBnNjk0andCaEFHRXpUcHJzZ3RNcTVVbWNscG04XzR2YncwV3ZZUTNrcjVjRHRfMkVOT3p6WGV1eGJoYnRwN2RrTFB1Qm1OY1dJYVduLXFSX0V3a2xRZ1hqcDFrS29tN19PRHY0bm5ENDgxYTlPY0FaWGFEd3RTZXZB?oc=5",
       "published_at": "2027-01-02T06:08+01:00",
       "impact": 2
+    },
+    {
+      "id": "e931705e4e587c83",
+      "title_original": "US restricts China's access to AI chips following Nvidia scandal",
+      "title_pl": "Stany Zjednoczone ograniczają dostęp Chin do chipów AI po skandalu z firmą Nvidia",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBDRWhiZFdOMTJ0Z0VxOXNWTjhTTkNGazZMMDMyVk4wSnRwT05FVjRYRmVsVkh0SENkM3JEaG1xQmw5MVpwVDhtRlFkZFNyVUxu?oc=5",
+      "published_at": "2027-01-02T06:47+01:00",
+      "impact": 3
     }
   ],
   "push_retry": {}
