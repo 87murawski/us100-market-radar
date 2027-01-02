@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-02T01:01:29+00:00",
+  "updated_at": "2027-01-02T01:05:57+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -647,7 +647,8 @@
     "022b1ea11f1c5988": "2027-01-02T00:35:49+00:00",
     "df78e2d8d4ec632b": "2027-01-02T00:40:57+00:00",
     "cfa5af08c6e44444": "2027-01-02T00:40:57+00:00",
-    "15474c32821d42a5": "2027-01-02T00:40:57+00:00"
+    "15474c32821d42a5": "2027-01-02T00:40:57+00:00",
+    "6fb8b441cc751c35": "2027-01-02T01:05:57+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -1283,7 +1284,8 @@
     "US tariff move deepens global supply concerns for copper futures market": "Decyzja USA dotycząca ceł pogłębia obawy o globalne dostawy na rynku kontraktów terminowych na miedź",
     "US Stocks Log Worst Final Trading Day in Over a Decade as $81 Oil and 15% Copper Tariff Hit Wall Street": "Najgorszy od ponad dekady ostatni dzień sesji na giełdzie amerykańskiej, gdy cena ropy na poziomie 81 USD i 15-procentowe cło na miedź uderzyły w Wall Street",
     "Trump’s Higher Auto Tariffs Create New Trade Dilemma for Carney": "Wyższe cła na samochody nałożone przez Trumpa stawiają Carney’a przed nowym dylematem handlowym",
-    "Tariffs Are Reshaping Steel Stocks and Nucor Stock Is Right At The Center": "Cła zmieniają sytuację akcji spółek stalowych, a akcje Nucor są w samym centrum tych zmian"
+    "Tariffs Are Reshaping Steel Stocks and Nucor Stock Is Right At The Center": "Cła zmieniają sytuację akcji spółek stalowych, a akcje Nucor są w samym centrum tych zmian",
+    "Iran’s Guards Say Two Tankers Hit Mines in Strait of Hormuz": "Irańscy strażnicy twierdzą, że dwa tankowce trafiły na miny w Cieśninie Ormuz"
   },
   "notified_events": [
     {
@@ -2818,6 +2820,14 @@
       "title_pl": "Trump mówi, że USA rozpoczęły ataki lotnicze na Iran",
       "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
       "published_at": "2027-01-02T01:25+01:00",
+      "impact": 3
+    },
+    {
+      "id": "6fb8b441cc751c35",
+      "title_original": "Iran’s Guards Say Two Tankers Hit Mines in Strait of Hormuz",
+      "title_pl": "Irańscy strażnicy twierdzą, że dwa tankowce trafiły na miny w Cieśninie Ormuz",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOamJLVm5XOWtabTJVVmRTZHgwMkxqdGtFdHhYYU5HYzBGdlhlQ19hcjZyTjRPWTJ6X1ZKYmtPdjIyMVc4ZWw5eWIya284SThKQ2ZVWm14MlljRjlfRHVFd1ZsRlBZWG5qdzh5OERHOVI1azM3REMya08xcW1oWHlXdG5YTUdINi1EcDR2WUQxczg0QVE?oc=5",
+      "published_at": "2027-01-01T15:05+01:00",
       "impact": 3
     }
   ],
