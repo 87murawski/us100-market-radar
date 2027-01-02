@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-02T03:55:48+00:00",
+  "updated_at": "2027-01-02T04:01:33+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -658,7 +658,8 @@
     "79fa738a13c76c28": "2027-01-02T02:45:58+00:00",
     "12ca42efb7d1b85a": "2027-01-02T02:55:49+00:00",
     "1112926cf60ad521": "2027-01-02T03:16:03+00:00",
-    "f101ddbfb6db4f62": "2027-01-02T03:31:31+00:00"
+    "f101ddbfb6db4f62": "2027-01-02T03:31:31+00:00",
+    "5e2b7c01ab3e351c": "2027-01-02T04:01:33+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -1304,7 +1305,8 @@
     "President Of The US Federal Reserve Bank Of New York Delivers Speech On Regulation And Liquidity Provision": "Prezes Amerykańskiego Banku Rezerw Federalnych w Nowym Jorku wygłasza przemówienie na temat regulacji i zapewniania płynności",
     "This Quantum Computing Stock Could Jump 56%, According to 1 Wall Street Firm": "Według 1 Wall Street Firm wartość zasobów komputerów kwantowych może wzrosnąć o 56%.",
     "China Confirms Attack on Oil Tanker in Strait of Hormuz Earlier This Week": "Chiny potwierdzają atak na tankowiec w cieśninie Ormuz na początku tego tygodnia",
-    "Iran War: Latest News, Live Coverage and Video": "Wojna w Iranie: najnowsze wiadomości, relacje na żywo i wideo"
+    "Iran War: Latest News, Live Coverage and Video": "Wojna w Iranie: najnowsze wiadomości, relacje na żywo i wideo",
+    "Cuba’s Drone Program Reflects Its Rulers’ Evolving Guerrilla Mindset": "Kubański program dronów odzwierciedla ewoluujący sposób myślenia partyzanckiego jego władców"
   },
   "notified_events": [
     {
@@ -1456,14 +1458,6 @@
     }
   ],
   "seen_news": [
-    {
-      "id": "a683c9ab2bb056e2",
-      "title_original": "U.S. to impose 15% tariff on refined copper imports; prices spike",
-      "title_pl": "USA nałożą 15% cło na import rafinowanej miedzi",
-      "url": "https://www.investing.com/news/economy-news/us-to-impose-15-tariff-on-refined-copper-imports-prices-spike-5108453",
-      "published_at": "2026-12-31T04:59+01:00",
-      "impact": 2
-    },
     {
       "id": "8ddade8197ad410f",
       "title_original": "Hindustan Copper share price jumps nearly 10% after Trump imposes tariffs on copper imports; MCX copper futures surge 9%",
