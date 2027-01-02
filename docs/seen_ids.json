@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-02T05:40:58+00:00",
+  "updated_at": "2027-01-02T05:46:02+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -664,7 +664,8 @@
     "f922601dc7d32283": "2027-01-02T05:11:03+00:00",
     "45fc877655ec7105": "2027-01-02T05:15:58+00:00",
     "81af11667a3f30a6": "2027-01-02T05:15:58+00:00",
-    "ce992e7360492094": "2027-01-02T05:40:58+00:00"
+    "ce992e7360492094": "2027-01-02T05:40:58+00:00",
+    "560f32078ef2a39b": "2027-01-02T05:46:02+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -2735,6 +2736,14 @@
       "title_pl": "Shafaq News. Niezidentyfikowany pocisk spada w pobliżu tankowca u wybrzeży Omanu",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNWlYTTdFeWRyRmxwbWNPX0FmWnJTQ2VKSDNxQ0FwNHN3VW16SDRjaEJCaUhyR2JaZXEwRGVZQUFFWFR1Mlh5dWRYS0kxbzRaLWdIQXhwTDFtbGkwSFJZZjRONVlCZjN3TGduMUNtUmNJb0FSQVd4bFZzb2dtNU5aWWRjLUQ0QVo4TmRBbw?oc=5",
       "published_at": "2027-01-01T20:59+01:00",
+      "impact": 3
+    },
+    {
+      "id": "560f32078ef2a39b",
+      "title_original": "Iran says 7 oil tankers hit mines, caught fire in Strait of Hormuz",
+      "title_pl": "Według Iranu 7 tankowców uderzyło w miny morskie i stanęło w płomieniach w Cieśninie Ormuz",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBzVmVaeW1QTFh6ektWYXJSUE0xMUZhR0JYYWJvVWdBZXlmYTFYQ3hzZ3R5SlEzbWQ0RTY0cUxRTjFPWWxmRXhjNUxOMTB4Z25fT0dXcVQxZER1bmtmMFRsNDZuZ0F0RVFackN5M215N1BQVTFYTWc?oc=5",
+      "published_at": "2027-01-02T02:19+01:00",
       "impact": 3
     }
   ],
