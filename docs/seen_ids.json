@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-02T04:21:02+00:00",
+  "updated_at": "2027-01-02T04:25:52+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -659,7 +659,8 @@
     "12ca42efb7d1b85a": "2027-01-02T02:55:49+00:00",
     "1112926cf60ad521": "2027-01-02T03:16:03+00:00",
     "f101ddbfb6db4f62": "2027-01-02T03:31:31+00:00",
-    "5e2b7c01ab3e351c": "2027-01-02T04:01:33+00:00"
+    "5e2b7c01ab3e351c": "2027-01-02T04:01:33+00:00",
+    "84da3691d654174f": "2027-01-02T04:25:52+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -1307,7 +1308,8 @@
     "China Confirms Attack on Oil Tanker in Strait of Hormuz Earlier This Week": "Chiny potwierdzają atak na tankowiec w cieśninie Ormuz na początku tego tygodnia",
     "Iran War: Latest News, Live Coverage and Video": "Wojna w Iranie: najnowsze wiadomości, relacje na żywo i wideo",
     "Cuba’s Drone Program Reflects Its Rulers’ Evolving Guerrilla Mindset": "Kubański program dronów odzwierciedla ewoluujący sposób myślenia partyzanckiego jego władców",
-    "10-Year Treasury Yield Nears 5.1% as Stocks Slip After Cuba Strike": "Rentowność 10-letnich obligacji skarbowych zbliża się do 5,1% w związku ze spadkiem akcji po ataku Kuby"
+    "10-Year Treasury Yield Nears 5.1% as Stocks Slip After Cuba Strike": "Rentowność 10-letnich obligacji skarbowych zbliża się do 5,1% w związku ze spadkiem akcji po ataku Kuby",
+    "More Cargo Flows Past Cuba Than Through Hormuz, And Washington's Strikes Just Put That On Wall Street's Radar": "Więcej ładunku przepływa przez Kubę niż przez Ormuz, a ataki Waszyngtonu właśnie umieściły to na radarze Wall Street"
   },
   "notified_events": [
     {
@@ -1459,22 +1461,6 @@
     }
   ],
   "seen_news": [
-    {
-      "id": "8ddade8197ad410f",
-      "title_original": "Hindustan Copper share price jumps nearly 10% after Trump imposes tariffs on copper imports; MCX copper futures surge 9%",
-      "title_pl": "Cena akcji Hindustan Copper wzrosła o niemal 10% po nałożeniu przez Trumpa ceł na import miedzi; kontrakty terminowe na miedź na giełdzie MCX podrożały o 9%",
-      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNWWRMY2tpcTduSl9FOFZkRnNteUVEdTFDOFRtN294YXk3TjIycjdOMGtBeGxMQllDX2VqX0tuaWtJamNuT0JnRXdiMTBfdUNidXBmNEdKdndCc0lVVjhKNnlaZmpNLWk2dkNtcXZSLVFhMkUxcGZhVWMxRWN0RFJJWlpRYUk3ZE5BbEV3OWdPQ3ZUcGxEVnNrdmk5dkxrNDZVd0lTNG13b2NkdkxqSlN2a3EybFRkLVAxZE1FRDRhbTdROFMtWUdSS3lrRWNWUV9vYzNvTExxVkYzVWFSaWQzeXBJLUR6bi1pdzZfMGczdk1kRFg3MVdPUDItSXp2Um0wSFBYa3ZWRHFKLTFucnVMOTNEY2dsUdIBmwJBVV95cUxPbzNPcFI0dTZqTFoxcjhmUDVCenNpN0pKZklkVzBpS2V5TW9OWGQzNFdPN2N4and0YjExM2pvd0xvOTNuYTRnUXB3Z0UyQXp5c28zd1ZCamJKLWRCdXlmZHh4TjQ5ekt2dmo3SzFnT3BvUTk0X3JsNWU0YnNDNlJGdGFGZlJQaWVudl9SdzluVlpVODRmSHMzWFFiWE1DU3VENFZrM2ZiZXRyMVE0b1NqTEo5VmNzbzJ3a1YwZnhJNkp4WXlwV29ZZ3g5ZWJEQmhvQlBnQWdjWkl1cE9mTkIwcVFBVzdNdUZ3MDRxVllkcmtSeEVKSUxWRDQ2VTljcm41NUdKUUhCVGRqbEFNbUNMNUstR3Q0bFJlQ3Zv?oc=5",
-      "published_at": "2026-12-31T05:22+01:00",
-      "impact": 3
-    },
-    {
-      "id": "17c1f46eed9984d0",
-      "title_original": "Trump Tariffs Impact: Voltas, Blue Star Lead Losses As AC Stocks Fall After US Copper Tariff Order",
-      "title_pl": "Wpływ ceł nałożonych przez Trumpa: Voltas i Blue Star ponoszą największe straty w związku ze spadkiem wartości akcji producentów klimatyzatorów po decyzji USA o nałożeniu ceł na miedź",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOdENYRHAxOW1rVloydTVaWEdzS3ZISzdrSVhhWlhYdWZJTE15WnFRTTIwZzg2dnpwRG1MTFFPQkh3NHhDcWkxVEkxaGhtOENNQ2hjaXowNE56RVhZTjJOTW52TXY5a00zclhtblNHRzFJaTJERmJLWmMydjRuVmlWbE1HOEd5WWpPR3R1WUlnMzFjaThuSkRmeXhCZkFQeVpPeHp4MVdQVVFLbjd6QndmY054TjNndG5fWlpPT0dmTGxJLU92dUxVeERkNXF5TC1TMmhTWVQxVdIB3wFBVV95cUxPZTdla2FXNjgzWFJweVl5YVFWeG9vbzhDeTR6X0o3MXVkbFBibnRVNHZrM3JHTmEtbVU4U2pmMDdmdUt4Z2lucVZ5YldVOF82UTlZVzJ3bDBVeGpwcktxUEN6U1Jockx4RWptTmpUb1c1M1VYSmI2RldDakhWYXBXVUVTandzbTY1NU9STU94NC05ZFpIQk1YS3AtX2twajJTUXNMRDRONkE1TGtqREEtWU9EdVV5aUc5Ym5ldUMxRG5vUGlUd01PNEoyVmxtZ0dESkwtYkdRV1pCb2dNeTM4?oc=5",
-      "published_at": "2026-12-31T05:24+01:00",
-      "impact": 1
-    },
     {
       "id": "308b050aec0201ff",
       "title_original": "Hindustan Copper shares surge 10%, Hindalco jumps 5% as Trump’s tariffs send copper prices soaring",
