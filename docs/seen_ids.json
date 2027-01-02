@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-02T06:10:57+00:00",
+  "updated_at": "2027-01-02T06:15:55+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -669,7 +669,8 @@
     "a593c6a0f4c2e506": "2027-01-02T05:51:00+00:00",
     "e931705e4e587c83": "2027-01-02T05:55:48+00:00",
     "b16bafe56287d6f5": "2027-01-02T06:05:50+00:00",
-    "d79e56e983d6f265": "2027-01-02T06:05:50+00:00"
+    "d79e56e983d6f265": "2027-01-02T06:05:50+00:00",
+    "9eedfce20e9371e9": "2027-01-02T06:15:55+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -1326,7 +1327,8 @@
     "Gaza ceasefire comes under strain as at least 18 Palestinians die and Iran reports burning tankers near Hormuz": "W strefie Gazy zagrożone jest zawieszenie broni – zginęło co najmniej 18 Palestyńczyków, a Iran informuje o płonących tankowcach w pobliżu Cieśniny Ormuz",
     "US restricts China's access to AI chips following Nvidia scandal": "Stany Zjednoczone ograniczają dostęp Chin do chipów AI po skandalu z firmą Nvidia",
     "Trump allows legislation restricting China's access to AI chips without his signature amid Nvidia scandal": "Trump dopuszcza ustawę ograniczającą dostęp Chin do chipów AI bez swojego podpisu w związku ze skandalem dotyczącym firmy Nvidia",
-    "In the Fed’s mind: What monetary policy surprises reveal": "W myślach Rezerwy Federalnej: co ujawniają niespodzianki związane z polityką pieniężną"
+    "In the Fed’s mind: What monetary policy surprises reveal": "W myślach Rezerwy Federalnej: co ujawniają niespodzianki związane z polityką pieniężną",
+    "US restricts China's access to AI chips after Nvidia row, puts trade truce at risk": "Stany Zjednoczone ograniczają Chinom dostęp do chipów AI po sporze z firmą Nvidia, co zagraża zawieszeniu broni w handlu"
   },
   "notified_events": [
     {
@@ -1493,14 +1495,6 @@
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVW90dzJYMDY0Y0VWMDRCNVVLYVEydktPRkpMcWhKV0N3UzlvR2gzNGl0SmIyX3NScUI1bGExSFg0OHJRNDEwVVRJSVI0NUU3SWpqVFlXeDd1UVpBS29CTGh3bmJ5VnJEMTE3QUtXWnJacjJUNVlJTEFpNzFZcXBqQjRCQXNadS1jZ3lUWm5ZaHE1dVM3N0k3d245Yw?oc=5",
       "published_at": "2026-12-31T08:03+01:00",
       "impact": 1
-    },
-    {
-      "id": "a65fd6475b338eb5",
-      "title_original": "Cash, Bribes And Restricted Nvidia Chips: Super Micro Lawsuit Lifts Lid On Alleged $2.5 Billion China Smuggling Scheme",
-      "title_pl": "Pozew przeciw Super Micro zarzuca przemyt chipów Nvidii do Chin za 2,5 mld USD",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/cash-bribes-restricted-nvidia-chips-061321451.html?.tsrc=rss",
-      "published_at": "2026-12-31T07:13+01:00",
-      "impact": 3
     },
     {
       "id": "82071ae5ad9dd285",
@@ -2769,6 +2763,14 @@
       "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPOWV6TkVlVm5NMTZkU3FVRHhOWFdMUk5SbzdvNVNZdE1VcU9kTGNablluNjI3cmotY284dU9xbjU5R3FyUFBET2hPWEpISUxZYVBUMXEta2Q1bWdHYzQyNzQzc2dna3AtUlVGc1dWYmxwLWF2bVI2UjJwVjRhS0V5a0d5ektKLVZSZXdMd2ZCOEttMkZKZjA2emV2bzdPaXBSRG9SUG5uTWhMZzBtY2Rabl8xd2tDRmFJeWNFc3BKc2JxZGx2dm1iTjhwN2ZBOHZmRmxJc05OZUJpY0IyX25nZXUtWTdzdHdFZEIySmE5aEh5Z9IB8gFBVV95cUxPOWV6TkVlVm5NMTZkU3FVRHhOWFdMUk5SbzdvNVNZdE1VcU9kTGNablluNjI3cmotY284dU9xbjU5R3FyUFBET2hPWEpISUxZYVBUMXEta2Q1bWdHYzQyNzQzc2dna3AtUlVGc1dWYmxwLWF2bVI2UjJwVjRhS0V5a0d5ektKLVZSZXdMd2ZCOEttMkZKZjA2emV2bzdPaXBSRG9SUG5uTWhMZzBtY2Rabl8xd2tDRmFJeWNFc3BKc2JxZGx2dm1iTjhwN2ZBOHZmRmxJc05OZUJpY0IyX25nZXUtWTdzdHdFZEIySmE5aEh5Zw?oc=5",
       "published_at": "2027-01-02T07:00+01:00",
       "impact": 3
+    },
+    {
+      "id": "9eedfce20e9371e9",
+      "title_original": "US restricts China's access to AI chips after Nvidia row, puts trade truce at risk",
+      "title_pl": "Stany Zjednoczone ograniczają Chinom dostęp do chipów AI po sporze z firmą Nvidia, co zagraża zawieszeniu broni w handlu",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQeldZdTdOM0dpejVtenBOeUR3V2tSalc0T0E1cmFGRk1xdDNKWU9CZTdwYm92SnJjeEhqSVpwNVNQVFNReVpCeS1kcEVmRzc4bXNjb29iMDJyUTRFYmZSNWdDV1dsZ2xCejJ1dTgyclpCMVVsYVdwVUIyeGhWMTNlZmtMcWR6U0wyVXEwR1VkUmJPZ0dMa3hOckMtdG1WZ2pUNjlYMl9uYWd3aUZSUkZKZ2FzTjE3eHVES3FGQUhyejRtWTBodUlvcFc0eE52eS1lU2xrOUMtLUVkT2QwTVpjanN4OFJzTGlLQ1hmb9IB8gFBVV95cUxPOWV6TkVlVm5NMTZkU3FVRHhOWFdMUk5SbzdvNVNZdE1VcU9kTGNablluNjI3cmotY284dU9xbjU5R3FyUFBET2hPWEpISUxZYVBUMXEta2Q1bWdHYzQyNzQzc2dna3AtUlVGc1dWYmxwLWF2bVI2UjJwVjRhS0V5a0d5ektKLVZSZXdMd2ZCOEttMkZKZjA2emV2bzdPaXBSRG9SUG5uTWhMZzBtY2Rabl8xd2tDRmFJeWNFc3BKc2JxZGx2dm1iTjhwN2ZBOHZmRmxJc05OZUJpY0IyX25nZXUtWTdzdHdFZEIySmE5aEh5Zw?oc=5",
+      "published_at": "2027-01-02T07:00+01:00",
+      "impact": 2
     }
   ],
   "push_retry": {}
