@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-02T13:40:54+00:00",
+  "updated_at": "2027-01-02T13:45:57+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -1515,14 +1515,6 @@
     }
   ],
   "seen_news": [
-    {
-      "id": "38e539d2bfdded95",
-      "title_original": "Fed Minutes Signal More Rate Hikes as Inflation Fight Stalls",
-      "title_pl": "Protokół Fed sygnalizuje kolejne podwyżki stóp, gdyż walka z inflacją utknęła w martwym punkcie",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSjlRYkViQW9ZdXEwS2g2N1c2WEFhTUFNRGY1MHhpZEZJQ054ZTIwUFVKOTZaWHlPQmdsdVBtN2RiV2Mxc2tZZ3JRZk5TN0hLWHlvMDh4Z1hwWXppb0h2ZnlUMGU5OVZSUnVRX2JlaHFhdno1TUlQbGoxV19nbmJUUHl1a3N5V0hLX2xQcA?oc=5",
-      "published_at": "2026-12-31T14:41+01:00",
-      "impact": 2
-    },
     {
       "id": "09d448b7484b54f9",
       "title_original": "Stock Futures Stumble as Oil Adds to Investor Unease",
