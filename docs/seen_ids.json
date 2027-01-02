@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-02T12:41:27+00:00",
+  "updated_at": "2027-01-02T12:46:01+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -1371,11 +1371,6 @@
   },
   "notified_events": [
     {
-      "id": "1993e16281b0cacb",
-      "title": "Wall Street Sees 81% Upside for Micron Despite 17% Slide",
-      "at": "2026-12-30T12:46:01+00:00"
-    },
-    {
       "id": "7f6e4a8973c34f84",
       "title": "Micron falls 4.5% as memory and storage stocks decline",
       "at": "2026-12-30T12:51:07+00:00"
@@ -1593,14 +1588,6 @@
       "title_pl": "Zmiany przed sesją S&P 500 na 31 grudnia: zyski energii, spadek linii lotniczych",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQb0NDSFB2cHpLTk5rczN3OEVlRC12a2hHNFd3T3FtUFgySS1JRjh1VzVCOTdGRGlDdDZQNXZnLVZlOGFoUUFlNUpQeWh3Qkc0ZVBBX2w4QXF6bjQwa3JibGVlM3g1ZloxYTdzQlNydGJXOGdPX2Z1OWtOTk55d1lYNDdUS2o0UDFzZ01aMGV4R1h4NVBfU19jYlVMbHUwa282MUZlREgxamF3VXg4eW52dnBZQ1FuYVRHbXNUTA?oc=5",
       "published_at": "2026-12-31T14:35+01:00",
-      "impact": 1
-    },
-    {
-      "id": "257c50e8e82318a2",
-      "title_original": "World Stocks Fall as New US tariffs Loom, AI Rebound Fizzles",
-      "title_pl": "Światowe giełdy spadają wraz z pojawieniem się nowych amerykańskich ceł, odbicie AI zanika",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVDh5QUpfOHJZSXI1b0dSUUJHbWFKYk54UnRtNkhPNlR1Q3pGVENXVE10QU9wM01PRjh5cjJtUHNmWmk3emNMTjBrZXg3OXRMLTFSaHl6QTNZU1g2Tkl3d2dtZlBxZVNmdGN4LW5PTkJRLW0ta2xrZGVrelFIQy16MlBpd0pxbi1jRFNJS3FLSjNub0s5?oc=5",
-      "published_at": "2026-12-31T13:46+01:00",
       "impact": 1
     },
     {
