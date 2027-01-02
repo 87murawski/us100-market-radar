@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-02T10:06:01+00:00",
+  "updated_at": "2027-01-02T10:10:57+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -677,7 +677,8 @@
     "6c2a8a3f687ad123": "2027-01-02T08:25:49+00:00",
     "80543fb2dd2bc333": "2027-01-02T09:16:18+00:00",
     "ffdb962dc0ba0286": "2027-01-02T09:25:51+00:00",
-    "d00b981c7f555b82": "2027-01-02T09:31:19+00:00"
+    "d00b981c7f555b82": "2027-01-02T09:31:19+00:00",
+    "68905e7d9613294d": "2027-01-02T10:10:57+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -1345,7 +1346,8 @@
     "Microsoft AI CEO Mustafa Suleyman says Microsoft's chip matches Nvidia's GB300 at about 70% of the cost": "Dyrektor generalny Microsoft AI, Mustafa Suleyman, twierdzi, że chip Microsoftu dorównuje GB300 Nvidii za około 70% ceny",
     "New Attacks Reported on Ships Near Hormuz as Trump Discusses Iran with Xi": "Zgłoszono nowe ataki na statki w pobliżu Ormuz, gdy Trump rozmawia o Iranie z Xi",
     "2 Indian Seafarers Among 3 Missing After Supertanker Struck Near Strait Of Hormuz": "Dwóch indyjskich marynarzy wśród trzech zaginionych po uderzeniu supertankowca w pobliżu cieśniny Ormuz",
-    "Another ugly day on Wall Street as rally fizzles out": "Kolejny nieprzyjemny dzień na Wall Street po zakończeniu rajdu"
+    "Another ugly day on Wall Street as rally fizzles out": "Kolejny nieprzyjemny dzień na Wall Street po zakończeniu rajdu",
+    "The Wall Street Journal reports: US military preparing for possible second attack on Cuba": "The Wall Street Journal donosi: Wojsko amerykańskie przygotowuje się do możliwego drugiego ataku na Kubę"
   },
   "notified_events": [
     {
@@ -2614,6 +2616,14 @@
       "title_pl": "Zakłócenia lotów na Bliskim Wschodzie po wznowieniu uderzeń przez USA i Izrael",
       "url": "https://www.cnbc.com/2027/01/02/middle-east-flights-disrupted-as-us-and-israel-resume-iran-strikes-.html",
       "published_at": "2027-01-02T09:56+01:00",
+      "impact": 2
+    },
+    {
+      "id": "68905e7d9613294d",
+      "title_original": "The Wall Street Journal reports: US military preparing for possible second attack on Cuba",
+      "title_pl": "The Wall Street Journal donosi: Wojsko amerykańskie przygotowuje się do możliwego drugiego ataku na Kubę",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdFhoVTJTRHJDWl9hb0ZyR25nM2lhSFdLM2dhQ1Z5T1l1bDltaVhFM1NfdGpCNDJRY0Q5dmVsQ0kwdFFOMEE4bFpyb0dhVjczc0VLUGhEaGtDUV9ENzZpZGUzTmZscGt3SHBEVDRfcGRGMjFPU25kNmFHUnpOU1dFT1UySDJiWWlCOTNrNEtzRzVNV0xtZkx1NGJuTDUxWnI0a3hZcUlIQWw3b3JZT3c?oc=5",
+      "published_at": "2027-01-02T11:00+01:00",
       "impact": 2
     }
   ],
