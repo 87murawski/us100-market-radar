@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-02T13:05:49+00:00",
+  "updated_at": "2027-01-02T13:15:59+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -1518,14 +1518,6 @@
       "url": "",
       "published_at": "2026-12-31T14:16+01:00",
       "impact": 3
-    },
-    {
-      "id": "6c434f393fc3fdb6",
-      "title_original": "US Equity Futures Decline Pre-Bell Amid Trade, War Worries",
-      "title_pl": "Kontrakty terminowe na amerykańskie akcje spadają przed sesją z powodu obaw handlowych i wojennych",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMzkwS1FHQ0MteVlaNEo5Mk9Qd1NrdEdIeTZ2LW9uTDV6UEVyV3FPQVpsM0laczZyZmNKdFd5dEFBZFNja0VCRVVIZ2o0RnVBeGFXOTlhNWVfUGU3MVNZM2RaUmNISWVoMzhlWGZxQTN1X2lRZWhoRkIyXy1TeTdHdTFRNUhpY2N4U3I1UE5rZTRpZHdnMlRLeE9tNlJ3Qkp0dGVHamlSOWVmZlBQUU8w?oc=5",
-      "published_at": "2026-12-31T14:09+01:00",
-      "impact": 1
     },
     {
       "id": "8a0d1e37dded2f77",
