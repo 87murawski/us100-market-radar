@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-02T07:25:50+00:00",
+  "updated_at": "2027-01-02T07:30:01+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -852,7 +852,8 @@
     "50cd09780a0d29c5": "2027-01-01T18:41:04+00:00",
     "d51fbb8902985a05": "2027-01-02T00:06:05+00:00",
     "9c2810fd7d2d0776": "2027-01-02T02:01:43+00:00",
-    "f101ddbfb6db4f62": "2027-01-02T03:31:31+00:00"
+    "f101ddbfb6db4f62": "2027-01-02T03:31:31+00:00",
+    "022b1ea11f1c5988": "2027-01-02T07:30:01+00:00"
   },
   "translations": {
     "Stock Market Today, Dec. 28: Markets Weigh Cuba Strike and Trump’s Chip Bill Reversal as Final Trading Week Begins": "Giełda dzisiaj, 28 grudnia: Rynki grożą strajkiem Kuby i cofnięciem ustawy o chipach Trumpa wraz z rozpoczęciem ostatniego tygodnia handlowego",
@@ -1502,14 +1503,6 @@
       "title_pl": "Trump podpisuje ustawę DEATH BETS Act: zakazane wojny, zamachy i umowy o śmierć",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE53TlJwRFlNVmpiMFh2VmZJSGY0QUZlS19MS2ZMQ1ZHVVUxcEJiemt4bkl1b1dJbVktaG4zUzNSRjFOSXVINEhWUUVLR0NJblNmZDdFS0UxOFJpd3hvVENiSDdzVUlfOE42MVpHemVrS1EzS3BqTkNkMDJPMGdROGc?oc=5",
       "published_at": "2026-12-31T09:07+01:00",
-      "impact": 1
-    },
-    {
-      "id": "4808c0a797b5921d",
-      "title_original": "Wall Street Rallies to Close Shortened Week as AI Stocks Rebound Despite Nvidia Drag",
-      "title_pl": "Wall Street kończy skrócony tydzień wzrostami, a akcje spółek z branży sztucznej inteligencji odrabiają straty pomimo negatywnego wpływu Nvidii",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORWw1UzJ5SURsRGNMTlVIQmFQMjA1RVh5YTVXOURSZElIWmo3YWpHRGozVTNtbm9RazJYUTRfeXhtakNoMHY3aE0ySVFWLWlVT21oUlU3V3UyNDZmVG8wVlRWQThZWmxITWNoX0wwYVJkMXBiWk54ajQ2emhwTDY4S1JYUHU0Yjc1SkxLSGd2eVhQNm5lX3lRR0xvOE1yVmdoS2ZRUmxRYlpsWWpULWV2OVJB?oc=5",
-      "published_at": "2026-12-31T08:26+01:00",
       "impact": 1
     },
     {
@@ -2642,7 +2635,7 @@
       "title_pl": "Trump twierdzi, że USA przeprowadziły naloty na Iran",
       "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
       "published_at": "2027-01-02T01:25+01:00",
-      "impact": 3
+      "impact": 5
     },
     {
       "id": "6fb8b441cc751c35",
@@ -2687,7 +2680,7 @@
     {
       "id": "81af11667a3f30a6",
       "title_original": "Shafaq News..Unidentified projectile falls near tanker off Oman coast",
-      "title_pl": "Shafaq News. Niezidentyfikowany pocisk spada w pobliżu tankowca u wybrzeży Omanu",
+      "title_pl": "Niezidentyfikowany pocisk spada w pobliżu tankowca u wybrzeży Omanu",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNWlYTTdFeWRyRmxwbWNPX0FmWnJTQ2VKSDNxQ0FwNHN3VW16SDRjaEJCaUhyR2JaZXEwRGVZQUFFWFR1Mlh5dWRYS0kxbzRaLWdIQXhwTDFtbGkwSFJZZjRONVlCZjN3TGduMUNtUmNJb0FSQVd4bFZzb2dtNU5aWWRjLUQ0QVo4TmRBbw?oc=5",
       "published_at": "2027-01-01T20:59+01:00",
       "impact": 3
@@ -2727,7 +2720,7 @@
     {
       "id": "9eedfce20e9371e9",
       "title_original": "US restricts China's access to AI chips after Nvidia row, puts trade truce at risk",
-      "title_pl": "USA ograniczają Chinom dostęp do chipów AI po aferzie z Nvidia",
+      "title_pl": "USA ograniczają Chinom dostęp do chipów AI po aferzie z Nvidia; rozejm handlowy jest zagrożony",
       "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQeldZdTdOM0dpejVtenBOeUR3V2tSalc0T0E1cmFGRk1xdDNKWU9CZTdwYm92SnJjeEhqSVpwNVNQVFNReVpCeS1kcEVmRzc4bXNjb29iMDJyUTRFYmZSNWdDV1dsZ2xCejJ1dTgyclpCMVVsYVdwVUIyeGhWMTNlZmtMcWR6U0wyVXEwR1VkUmJPZ0dMa3hOckMtdG1WZ2pUNjlYMl9uYWd3aUZSUkZKZ2FzTjE3eHVES3FGQUhyejRtWTBodUlvcFc0eE52eS1lU2xrOUMtLUVkT2QwTVpjanN4OFJzTGlLQ1hmb9IB8gFBVV95cUxPOWV6TkVlVm5NMTZkU3FVRHhOWFdMUk5SbzdvNVNZdE1VcU9kTGNablluNjI3cmotY284dU9xbjU5R3FyUFBET2hPWEpISUxZYVBUMXEta2Q1bWdHYzQyNzQzc2dna3AtUlVGc1dWYmxwLWF2bVI2UjJwVjRhS0V5a0d5ektKLVZSZXdMd2ZCOEttMkZKZjA2emV2bzdPaXBSRG9SUG5uTWhMZzBtY2Rabl8xd2tDRmFJeWNFc3BKc2JxZGx2dm1iTjhwN2ZBOHZmRmxJc05OZUJpY0IyX25nZXUtWTdzdHdFZEIySmE5aEh5Zw?oc=5",
       "published_at": "2027-01-02T07:00+01:00",
       "impact": 2
