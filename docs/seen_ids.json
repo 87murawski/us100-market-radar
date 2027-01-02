@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-02T02:25:47+00:00",
+  "updated_at": "2027-01-02T02:31:20+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -651,7 +651,9 @@
     "6fb8b441cc751c35": "2027-01-02T01:05:57+00:00",
     "e957663aaf52cf24": "2027-01-02T02:01:43+00:00",
     "9c2810fd7d2d0776": "2027-01-02T02:01:43+00:00",
-    "d691c18380b93965": "2027-01-02T02:05:50+00:00"
+    "d691c18380b93965": "2027-01-02T02:05:50+00:00",
+    "3d059364f9badf9d": "2027-01-02T02:31:20+00:00",
+    "f9bf74918f24cb3c": "2027-01-02T02:31:20+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -1294,11 +1296,6 @@
     "Zazie Beetz Shares Season Two Production Update For Apple TV’s ‘Nocturne’": "Zazie Beetz dzieli się aktualnymi informacjami na temat produkcji drugiego sezonu serialu „Nocturne” na Apple TV"
   },
   "notified_events": [
-    {
-      "id": "ed0d3c51a6c2047f",
-      "title": "Trump Weighs Military Force in Cuba as Top Advisers Warn of Risks",
-      "at": "2026-12-30T02:25:54+00:00"
-    },
     {
       "id": "86cf7b0ad07b0985",
       "title": "Russia's January oil exports from western ports expected to decline by 10% from December - two Traders.",
@@ -2807,7 +2804,7 @@
     {
       "id": "022b1ea11f1c5988",
       "title_original": "Trump says the U.S. has launched airstrikes against Iran",
-      "title_pl": "USA przeprowadziły naloty na Iran",
+      "title_pl": "Trump twierdzi, że USA przeprowadziły ataki lotnicze na Iran",
       "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
       "published_at": "2027-01-02T01:25+01:00",
       "impact": 3
@@ -2835,6 +2832,14 @@
       "url": "https://www.investing.com/news/economy-news/us-raises-tariff-on-canadian-passenger-vehicles-to-35-from-25-5109303",
       "published_at": "2027-01-01T10:48+01:00",
       "impact": 4
+    },
+    {
+      "id": "3d059364f9badf9d",
+      "title_original": "NVIDIA Stock And California Tech Shares After The Tax Fight ముగ",
+      "title_pl": "Akcje Nvidii i kalifornijskich spółek technologicznych po walce podatkowej",
+      "url": "https://finance.yahoo.com/technology/articles/nvidia-stock-california-tech-shares-001231102.html?.tsrc=rss",
+      "published_at": "2027-01-02T01:12+01:00",
+      "impact": 2
     }
   ],
   "push_retry": {}

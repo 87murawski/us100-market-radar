@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2027-01-02T03:01:43+01:00",
-  "updated_label": "Historia zaktualizowana: 02.01.2027 03:01 (czas PL)",
+  "updated_at": "2027-01-02T03:31:20+01:00",
+  "updated_label": "Historia zaktualizowana: 02.01.2027 03:31 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2027-01-02T01:41:07+00:00",
   "last_headline_attempt_at": "2027-01-02T01:41:07+00:00",
@@ -29,9 +29,9 @@
     },
     {
       "id": "022b1ea11f1c5988",
-      "title_pl": "USA przeprowadziły naloty na Iran",
+      "title_pl": "Trump twierdzi, że USA przeprowadziły ataki lotnicze na Iran",
       "title_original": "Trump says the U.S. has launched airstrikes against Iran",
-      "summary_pl": "Eskalacja konfliktów geopolitycznych na Bliskim Wschodzie wywołuje awersję do ryzyka i silnie obciąża notowania US100.",
+      "summary_pl": "Eskalacja konfliktu zbrojnego na Bliskim Wschodzie wywołuje awersję do ryzyka i silnie negatywnie wpływa na nastroje wokół indeksu.",
       "category": "RYNEK",
       "impact": 3,
       "direction": "SPADKOWY",
@@ -66,6 +66,26 @@
       "source": "Google News Fed / cwibc.co.id",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9XTkg4WkdZV2VMbWhjcS02SEVHdmpsTEV3cjFBMkJOb0RDalR4RjV0bTczZEN2MGNlY2FPN1VzRXAwZERUZkYyeWZ5bzlJbHo1NjJiZ0dzQkVFcVEwOUI3TDVn?oc=5",
       "ai": "fallback"
+    },
+    {
+      "id": "3d059364f9badf9d",
+      "title_pl": "Akcje Nvidii i kalifornijskich spółek technologicznych po walce podatkowej",
+      "title_original": "NVIDIA Stock And California Tech Shares After The Tax Fight ముగ",
+      "summary_pl": "Wiadomość nie wskazuje obecnie jednoznacznego kierunku dla US100.",
+      "category": "RYNEK",
+      "impact": 2,
+      "direction": "NEUTRALNY",
+      "wplyw": 2,
+      "wplyw_pl": "niski",
+      "wplyw_powod": "megaspółka / AI (spóźniona)",
+      "wplyw_spozniona": true,
+      "pierwsza_publikacja": "2027-01-02T02:31+00:00",
+      "sentiment_pl": "NEUTRALNA",
+      "published_at": "2027-01-02T01:12+01:00",
+      "datetime_pl": "02.01.2027 01:12",
+      "source": "Yahoo Finance NVDA",
+      "url": "https://finance.yahoo.com/technology/articles/nvidia-stock-california-tech-shares-001231102.html?.tsrc=rss",
+      "ai": "gemini"
     },
     {
       "id": "d16f9ef7ef5ab68c",
@@ -4336,9 +4356,9 @@
     {
       "date": "2027-01-02",
       "date_pl": "sobota, 02.01.2027",
-      "headline_pl": "Według Iranu 2 tankowce uderzyły w miny morskie w Cieśninie Ormuz; USA przeprowadziły naloty na Iran",
+      "headline_pl": "Według Iranu 2 tankowce uderzyły w miny morskie w Cieśninie Ormuz; Trump twierdzi, że USA przeprowadziły ataki lotnicze na Iran",
       "headline_source": "fallback",
-      "items_sig": "e8728a4f5cc3",
+      "items_sig": "1936aefb821e",
       "items": [
         {
           "id": "e957663aaf52cf24",
@@ -4362,9 +4382,9 @@
         },
         {
           "id": "022b1ea11f1c5988",
-          "title_pl": "USA przeprowadziły naloty na Iran",
+          "title_pl": "Trump twierdzi, że USA przeprowadziły ataki lotnicze na Iran",
           "title_original": "Trump says the U.S. has launched airstrikes against Iran",
-          "summary_pl": "Eskalacja konfliktów geopolitycznych na Bliskim Wschodzie wywołuje awersję do ryzyka i silnie obciąża notowania US100.",
+          "summary_pl": "Eskalacja konfliktu zbrojnego na Bliskim Wschodzie wywołuje awersję do ryzyka i silnie negatywnie wpływa na nastroje wokół indeksu.",
           "category": "RYNEK",
           "impact": 3,
           "direction": "SPADKOWY",
@@ -4399,6 +4419,26 @@
           "source": "Google News Fed / cwibc.co.id",
           "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9XTkg4WkdZV2VMbWhjcS02SEVHdmpsTEV3cjFBMkJOb0RDalR4RjV0bTczZEN2MGNlY2FPN1VzRXAwZERUZkYyeWZ5bzlJbHo1NjJiZ0dzQkVFcVEwOUI3TDVn?oc=5",
           "ai": "fallback"
+        },
+        {
+          "id": "3d059364f9badf9d",
+          "title_pl": "Akcje Nvidii i kalifornijskich spółek technologicznych po walce podatkowej",
+          "title_original": "NVIDIA Stock And California Tech Shares After The Tax Fight ముగ",
+          "summary_pl": "Wiadomość nie wskazuje obecnie jednoznacznego kierunku dla US100.",
+          "category": "RYNEK",
+          "impact": 2,
+          "direction": "NEUTRALNY",
+          "wplyw": 2,
+          "wplyw_pl": "niski",
+          "wplyw_powod": "megaspółka / AI (spóźniona)",
+          "wplyw_spozniona": true,
+          "pierwsza_publikacja": "2027-01-02T02:31+00:00",
+          "sentiment_pl": "NEUTRALNA",
+          "published_at": "2027-01-02T01:12+01:00",
+          "datetime_pl": "02.01.2027 01:12",
+          "source": "Yahoo Finance NVDA",
+          "url": "https://finance.yahoo.com/technology/articles/nvidia-stock-california-tech-shares-001231102.html?.tsrc=rss",
+          "ai": "gemini"
         }
       ]
     },
