@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-02T11:25:50+00:00",
+  "updated_at": "2027-01-02T11:31:16+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -680,7 +680,8 @@
     "d00b981c7f555b82": "2027-01-02T09:31:19+00:00",
     "68905e7d9613294d": "2027-01-02T10:10:57+00:00",
     "c53a01c3d92004e9": "2027-01-02T10:25:47+00:00",
-    "bc9cb4493d912096": "2027-01-02T10:35:46+00:00"
+    "bc9cb4493d912096": "2027-01-02T10:35:46+00:00",
+    "c2015dc0471013e7": "2027-01-02T11:31:16+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -2555,7 +2556,7 @@
     {
       "id": "80543fb2dd2bc333",
       "title_original": "Flights across the Middle East disrupted after U.S. and Israel resume Iran strikes",
-      "title_pl": "Loty na Bliskim Wschodzie zakłócone po wznowieniu ataków przez USA i Izrael",
+      "title_pl": "Zakłócenia lotów na Bliskim Wschodzie po wznowieniu uderzeń USA i Izraela na Iran",
       "url": "https://www.cnbc.com/2027/01/02/middle-east-flights-disrupted-as-us-and-israel-resume-iran-strikes-.html",
       "published_at": "2027-01-02T09:56+01:00",
       "impact": 3
