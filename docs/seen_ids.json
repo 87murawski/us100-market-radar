@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-02T07:01:39+00:00",
+  "updated_at": "2027-01-02T07:05:49+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -1481,14 +1481,6 @@
   ],
   "seen_news": [
     {
-      "id": "f9da540d5399863a",
-      "title_original": "Anthropic Fell 4.2% on Its First Day in the Nasdaq-100 After a 13% Jump",
-      "title_pl": "Anthropic spadł o 4,2% pierwszego dnia notowania w indeksie Nasdaq-100 po wzroście o 13%",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVW90dzJYMDY0Y0VWMDRCNVVLYVEydktPRkpMcWhKV0N3UzlvR2gzNGl0SmIyX3NScUI1bGExSFg0OHJRNDEwVVRJSVI0NUU3SWpqVFlXeDd1UVpBS29CTGh3bmJ5VnJEMTE3QUtXWnJacjJUNVlJTEFpNzFZcXBqQjRCQXNadS1jZ3lUWm5ZaHE1dVM3N0k3d245Yw?oc=5",
-      "published_at": "2026-12-31T08:03+01:00",
-      "impact": 1
-    },
-    {
       "id": "6f76d6388ba8580c",
       "title_original": "Iran's Foreign Minister: Iran is ready for war more than anytime before",
       "title_pl": "Minister spraw zagranicznych Iranu: Iran jest gotowy do wojny bardziej niż kiedykolwiek",
@@ -2671,7 +2663,7 @@
     {
       "id": "9c2810fd7d2d0776",
       "title_original": "US raises tariff on Canadian autos, intensifying trade war",
-      "title_pl": "USA podnoszą cła na kanadyjskie auta, nasilając wojnę handlową",
+      "title_pl": "Stany Zjednoczone podnoszą cła na kanadyjskie samochody, zaostrzając wojnę handlową",
       "url": "https://www.investing.com/news/economy-news/us-raises-tariff-on-canadian-passenger-vehicles-to-35-from-25-5109303",
       "published_at": "2027-01-01T10:48+01:00",
       "impact": 4
