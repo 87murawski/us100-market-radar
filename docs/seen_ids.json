@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-02T05:11:03+00:00",
+  "updated_at": "2027-01-02T05:15:58+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -661,7 +661,9 @@
     "f101ddbfb6db4f62": "2027-01-02T03:31:31+00:00",
     "5e2b7c01ab3e351c": "2027-01-02T04:01:33+00:00",
     "84da3691d654174f": "2027-01-02T04:25:52+00:00",
-    "f922601dc7d32283": "2027-01-02T05:11:03+00:00"
+    "f922601dc7d32283": "2027-01-02T05:11:03+00:00",
+    "45fc877655ec7105": "2027-01-02T05:15:58+00:00",
+    "81af11667a3f30a6": "2027-01-02T05:15:58+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -1311,7 +1313,8 @@
     "Cuba’s Drone Program Reflects Its Rulers’ Evolving Guerrilla Mindset": "Kubański program dronów odzwierciedla ewoluujący sposób myślenia partyzanckiego jego władców",
     "10-Year Treasury Yield Nears 5.1% as Stocks Slip After Cuba Strike": "Rentowność 10-letnich obligacji skarbowych zbliża się do 5,1% w związku ze spadkiem akcji po ataku Kuby",
     "More Cargo Flows Past Cuba Than Through Hormuz, And Washington's Strikes Just Put That On Wall Street's Radar": "Więcej ładunku przepływa przez Kubę niż przez Ormuz, a ataki Waszyngtonu właśnie umieściły to na radarze Wall Street",
-    "Morici: Fed’s misplaced optimism on inflation": "Morici: Niewłaściwie ulokowany optymizm Fed co do inflacji"
+    "Morici: Fed’s misplaced optimism on inflation": "Morici: Niewłaściwie ulokowany optymizm Fed co do inflacji",
+    "GDP bounces back, inflation unchanged": "PKB rośnie, inflacja bez zmian"
   },
   "notified_events": [
     {
@@ -2730,6 +2733,14 @@
       "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
       "published_at": "2027-01-01T00:22+01:00",
       "impact": 4
+    },
+    {
+      "id": "81af11667a3f30a6",
+      "title_original": "Shafaq News..Unidentified projectile falls near tanker off Oman coast",
+      "title_pl": "Shafaq News. Niezidentyfikowany pocisk spada w pobliżu tankowca u wybrzeży Omanu",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNWlYTTdFeWRyRmxwbWNPX0FmWnJTQ2VKSDNxQ0FwNHN3VW16SDRjaEJCaUhyR2JaZXEwRGVZQUFFWFR1Mlh5dWRYS0kxbzRaLWdIQXhwTDFtbGkwSFJZZjRONVlCZjN3TGduMUNtUmNJb0FSQVd4bFZzb2dtNU5aWWRjLUQ0QVo4TmRBbw?oc=5",
+      "published_at": "2027-01-01T20:59+01:00",
+      "impact": 3
     }
   ],
   "push_retry": {}
