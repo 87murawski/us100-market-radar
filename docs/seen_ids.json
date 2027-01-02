@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-02T00:01:34+00:00",
+  "updated_at": "2027-01-02T00:06:05+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -818,7 +818,8 @@
     "054b5ae0ce029a3c": "2027-01-01T09:21:01+00:00",
     "b10bba682445ab28": "2027-01-01T09:21:01+00:00",
     "e0331058f101fb10": "2027-01-01T15:01:28+00:00",
-    "50cd09780a0d29c5": "2027-01-01T18:41:04+00:00"
+    "50cd09780a0d29c5": "2027-01-01T18:41:04+00:00",
+    "d51fbb8902985a05": "2027-01-02T00:06:05+00:00"
   },
   "translations": {
     "Stock Market Today, Dec. 28: Markets Weigh Cuba Strike and Trump’s Chip Bill Reversal as Final Trading Week Begins": "Giełda dzisiaj, 28 grudnia: Rynki grożą strajkiem Kuby i cofnięciem ustawy o chipach Trumpa wraz z rozpoczęciem ostatniego tygodnia handlowego",
@@ -2333,10 +2334,10 @@
     {
       "id": "d51fbb8902985a05",
       "title_original": "Trump to impose 35% tariff on Canadian auto imports",
-      "title_pl": "Prezydent Trump zapowiada 35-procentowe cło na kanadyjski import samochodowy",
+      "title_pl": "Trump nałoży 35% cło na import samochodów z Kanady",
       "url": "https://www.investing.com/news/economy-news/trump-to-impose-35-tariff-on-canadian-auto-imports-5109511",
       "published_at": "2027-01-01T00:08+01:00",
-      "impact": 5
+      "impact": 4
     },
     {
       "id": "9c0f84b3daefa755",
