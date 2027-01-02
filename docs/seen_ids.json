@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-02T13:35:48+00:00",
+  "updated_at": "2027-01-02T13:40:54+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -1377,7 +1377,8 @@
     "Snow and Stunning Lyricism | The Wall Street Journal - newspaper": "Śnieg i oszałamiający liryzm | The Wall Street Journal – gazeta",
     "A best-case model says Nvidia shares could reac...": "Najlepszy model mówi, że akcje Nvidii mogą zareagować…",
     "US military drops 'mother of all bombs' on IRGC-held Iranian island": "Wojsko amerykańskie zrzuca „matkę wszystkich bomb” na irańską wyspę kontrolowaną przez IRGC",
-    "Almost a month after returning to Nvidia as CEO, the living trust that Jensen Huang shares with his wife": "Prawie miesiąc po powrocie do Nvidii na stanowisko dyrektora generalnego, żywe zaufanie, które Jensen Huang dzieli z żoną"
+    "Almost a month after returning to Nvidia as CEO, the living trust that Jensen Huang shares with his wife": "Prawie miesiąc po powrocie do Nvidii na stanowisko dyrektora generalnego, żywe zaufanie, które Jensen Huang dzieli z żoną",
+    "Unidentified Explosion Hits Tanker Off Oman's Sohar — New Turk Post": "Niezidentyfikowana eksplozja uderza w tankowiec u wybrzeży Sohar w Omanie – New Turk Post"
   },
   "notified_events": [
     {
@@ -1569,14 +1570,6 @@
       "url": "https://www.trefis.com/stock/nrg/articles/640747/your-safe-nrg-stock-now-falls-with-nvidia/2026-12-31?.tsrc=rss",
       "published_at": "2026-12-31T16:45+01:00",
       "impact": 2
-    },
-    {
-      "id": "274a29c4b9821a25",
-      "title_original": "Stock Market Today: Dow Jones, S&P 500, Nasdaq 100 Futures Fall After Fed Minutes Hint at Further Rate Hi",
-      "title_pl": "Dzisiejsza giełda: Dow Jones, S&P 500, Nasdaq 100 spadają po minutach Fed wskazujących na dalsze stopy procentowe",
-      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPZTFjYTMtckx2cUNiWTFMQTBoZTdmTDdSUm5jWm0yT3hseE1VSUV4VlM0YlRkcnRwU0dqTUpMRWhPeXZocUpoOXNsaHluNmFsMlp1TWJnd3dxY205RFdpWDF1ZGlPa0V3YmdsUXRsN2VDajB4NHRTWVF2MEZYNzUtNjdNbXJ4UVo4OEV4anNLYTg4VzhILTk2N2R3NU90YUZtQlpzbkN3TUE5bHcyeFo2aGZ2cDJkRjgxb0lGcFg0bjQ1UHRJTUlMTUhLM2RUenhTX0N0Mlpvekl4eUtoSDNlVGlNVTNUVjNtYUJWME1yT2ZEMmktaGhpVDRWcHpScHM5?oc=5",
-      "published_at": "2026-12-31T14:39+01:00",
-      "impact": 1
     },
     {
       "id": "67e045a184b13a88",
