@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2027-01-02T14:05:49+01:00",
-  "updated_label": "Historia zaktualizowana: 02.01.2027 14:05 (czas PL)",
+  "updated_at": "2027-01-02T14:31:21+01:00",
+  "updated_label": "Historia zaktualizowana: 02.01.2027 14:31 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2027-01-02T12:41:27+00:00",
   "last_headline_attempt_at": "2027-01-02T12:41:27+00:00",
@@ -25,6 +25,26 @@
       "datetime_pl": "02.01.2027 13:03",
       "source": "Investing.com Economy",
       "url": "https://www.investing.com/news/economy-news/hormuz-shipping-risks-mount-as-us-suspends-vessel-security-support-5109748",
+      "ai": "gemini"
+    },
+    {
+      "id": "76e4d32c593c5c92",
+      "title_pl": "USA zrzucają największą bombę konwencjonalną w eskalującym konflikcie z Iranem",
+      "title_original": "US Drops Its Biggest Non-Nuclear Bomb in Escalating Iran War",
+      "summary_pl": "Dalsza eskalacja działań wojennych zwiększa niepewność geopolityczną i presję spadkową na kontrakty terminowe.",
+      "category": "WAŻNE",
+      "impact": 4,
+      "direction": "SPADKOWY",
+      "wplyw": 4,
+      "wplyw_pl": "wysoki",
+      "wplyw_powod": "poważny atak wojskowy (spóźniona)",
+      "wplyw_spozniona": true,
+      "pierwsza_publikacja": "2027-01-02T13:31+00:00",
+      "sentiment_pl": "NIEKORZYSTNA",
+      "published_at": "2027-01-02T11:48+01:00",
+      "datetime_pl": "02.01.2027 11:48",
+      "source": "Google News Wires / Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdmExb2JaSDZueC1iOE5idGRfTHF3SGJlUTBFa0lSOGFiUGRDQVV1N2dyTXlrSnlkd052Qm5EeXJVQmJUUWh4QVlEbEtYcE8xVGtwdlBuci1VeUlnTXM2VW5STUFmWE1GQ0hudHhPSktlQU15TW9nMUZmbVVWTEVyRFVHMHVxSTJtWDc1aXpzSmNGbDRiVnZGQ3c2d0wwX3hvNzg0TFlMUENiU18yTWpBQg?oc=5",
       "ai": "gemini"
     },
     {
@@ -4398,7 +4418,7 @@
       "date_pl": "sobota, 02.01.2027",
       "headline_pl": "Trump ogłasza nowe naloty USA na Iran w odpowiedzi na odwet Teheranu",
       "headline_source": "fallback",
-      "items_sig": "105c88ed209b",
+      "items_sig": "d00c3460fd8a",
       "items": [
         {
           "id": "9e03c9fe3bffd53e",
@@ -4418,6 +4438,26 @@
           "datetime_pl": "02.01.2027 13:03",
           "source": "Investing.com Economy",
           "url": "https://www.investing.com/news/economy-news/hormuz-shipping-risks-mount-as-us-suspends-vessel-security-support-5109748",
+          "ai": "gemini"
+        },
+        {
+          "id": "76e4d32c593c5c92",
+          "title_pl": "USA zrzucają największą bombę konwencjonalną w eskalującym konflikcie z Iranem",
+          "title_original": "US Drops Its Biggest Non-Nuclear Bomb in Escalating Iran War",
+          "summary_pl": "Dalsza eskalacja działań wojennych zwiększa niepewność geopolityczną i presję spadkową na kontrakty terminowe.",
+          "category": "WAŻNE",
+          "impact": 4,
+          "direction": "SPADKOWY",
+          "wplyw": 4,
+          "wplyw_pl": "wysoki",
+          "wplyw_powod": "poważny atak wojskowy (spóźniona)",
+          "wplyw_spozniona": true,
+          "pierwsza_publikacja": "2027-01-02T13:31+00:00",
+          "sentiment_pl": "NIEKORZYSTNA",
+          "published_at": "2027-01-02T11:48+01:00",
+          "datetime_pl": "02.01.2027 11:48",
+          "source": "Google News Wires / Bloomberg",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdmExb2JaSDZueC1iOE5idGRfTHF3SGJlUTBFa0lSOGFiUGRDQVV1N2dyTXlrSnlkd052Qm5EeXJVQmJUUWh4QVlEbEtYcE8xVGtwdlBuci1VeUlnTXM2VW5STUFmWE1GQ0hudHhPSktlQU15TW9nMUZmbVVWTEVyRFVHMHVxSTJtWDc1aXpzSmNGbDRiVnZGQ3c2d0wwX3hvNzg0TFlMUENiU18yTWpBQg?oc=5",
           "ai": "gemini"
         },
         {

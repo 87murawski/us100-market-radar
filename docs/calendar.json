@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2027-01-02T14:25:53+01:00",
-  "updated_label": "Kalendarz zaktualizowany: 02.01.2027 14:25 (czas PL)",
+  "updated_at": "2027-01-02T14:31:21+01:00",
+  "updated_label": "Kalendarz zaktualizowany: 02.01.2027 14:31 (czas PL)",
   "timezone": "Europe/Warsaw",
   "note": "Godziny w czasie polskim. Przypomnienie ok. 15 minut przed wydarzeniami o wysokiej ważności.",
   "sources": [
@@ -12,20 +12,6 @@
     "Fed: ok"
   ],
   "events": [
-    {
-      "id": "ccaf9187ee04",
-      "title_pl": "Wnioski o zasiłek dla bezrobotnych",
-      "time_utc": "2026-12-31T13:30+00:00",
-      "time_pl": "2026-12-31T14:30+01:00",
-      "date": "2026-12-31",
-      "hour_pl": "14:30",
-      "date_pl": "czwartek, 31.12.2026",
-      "importance": "średnia",
-      "reminder": false,
-      "forecast": "188K",
-      "previous": "181K",
-      "source": "Forex Factory"
-    },
     {
       "id": "73021ebd59b2",
       "title_pl": "Zapasy gazu w USA (EIA)",

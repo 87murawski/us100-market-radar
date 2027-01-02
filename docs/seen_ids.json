@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-02T13:25:53+00:00",
+  "updated_at": "2027-01-02T13:31:21+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -692,7 +692,9 @@
     "3b8b369da3624e15": "2027-01-02T12:35:51+00:00",
     "2952f69a5fad35a8": "2027-01-02T12:50:58+00:00",
     "75856a8800a4b3ca": "2027-01-02T13:05:49+00:00",
-    "b61779b242c5da4d": "2027-01-02T13:05:49+00:00"
+    "b61779b242c5da4d": "2027-01-02T13:05:49+00:00",
+    "76e4d32c593c5c92": "2027-01-02T13:31:21+00:00",
+    "46248342085b68cd": "2027-01-02T13:31:21+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -878,7 +880,8 @@
     "022b1ea11f1c5988": "2027-01-02T07:30:01+00:00",
     "da0d197c771dd210": "2027-01-02T07:35:48+00:00",
     "9e03c9fe3bffd53e": "2027-01-02T12:15:57+00:00",
-    "b61779b242c5da4d": "2027-01-02T13:05:49+00:00"
+    "b61779b242c5da4d": "2027-01-02T13:05:49+00:00",
+    "76e4d32c593c5c92": "2027-01-02T13:31:21+00:00"
   },
   "translations": {
     "Stock Market Today, Dec. 28: Markets Weigh Cuba Strike and Trump’s Chip Bill Reversal as Final Trading Week Begins": "Giełda dzisiaj, 28 grudnia: Rynki grożą strajkiem Kuby i cofnięciem ustawy o chipach Trumpa wraz z rozpoczęciem ostatniego tygodnia handlowego",
@@ -1511,34 +1514,6 @@
     }
   ],
   "seen_news": [
-    {
-      "id": "8a0d1e37dded2f77",
-      "title_original": "US Initial Jobless Claims Actual 188k (Forecast 190k, Previous 181k, Revised 182k)",
-      "title_pl": "Wnioski o zasiłek dla bezrobotnych (USA): 188k (prognoza 190k, poprzednio 181k), poniżej prognozy",
-      "url": "https://www.financialjuice.com/News/9912945/US-Initial-Jobless-Claims-Actual-188k-Forecast-190k-Previous-181k-Revised-182k.aspx?xy=rss",
-      "published_at": "2026-12-31T14:30+01:00",
-      "impact": 2
-    },
-    {
-      "id": "15e37a1063ba1cf7",
-      "title_original": "US Continued Jobless Claims Actual 1.637M (Forecast 1.6545M, Previous 1.652M, Revised 1.638M)",
-      "title_pl": "Osoby nadal pobierające zasiłek dla bezrobotnych (USA): 1,637 mln (prognoza 1,6545 mln, poprzednio 1,652 mln), poniżej prognozy",
-      "url": "https://www.financialjuice.com/News/9912946/US-Continued-Jobless-Claims-Actual-1637M-Forecast-16545M-Previous-1652M-Revised-1638M.aspx?xy=rss",
-      "published_at": "2026-12-31T14:30+01:00",
-      "impact": 1,
-      "macro_actual": {
-        "label_pl": "Osoby nadal pobierające zasiłek dla bezrobotnych (USA)",
-        "actual": "1.637M",
-        "forecast": "1.6545M",
-        "previous": "1.652M",
-        "diff": -0.01750000000000007,
-        "big_surprise": false,
-        "surprise_pl": "poniżej prognozy",
-        "impact": 3,
-        "direction": "NEUTRALNY",
-        "title_pl": "Osoby nadal pobierające zasiłek dla bezrobotnych (USA): 1,637M (prognoza 1,6545M, poprzednio 1,652M) – poniżej prognozy"
-      }
-    },
     {
       "id": "38e539d2bfdded95",
       "title_original": "Fed Minutes Signal More Rate Hikes as Inflation Fight Stalls",
@@ -2537,6 +2512,14 @@
       "title_pl": "Wojsko amerykańskie zrzuca „matkę wszystkich bomb” na irańską wyspę kontrolowaną przez IRGC",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBqTzRPM0hnN3hCb0doaHN2OVJhMXhES1M3bmZoUDAwM0ZsaEVyMWxtbC1MN1ZjUWVPYmhoVXBsSFRHTThuRHE2bnE2SUFhazFEbFNVeE9FN1RrUUNVNDMtcUI4OTdxTnc?oc=5",
       "published_at": "2027-01-02T08:13+01:00",
+      "impact": 4
+    },
+    {
+      "id": "76e4d32c593c5c92",
+      "title_original": "US Drops Its Biggest Non-Nuclear Bomb in Escalating Iran War",
+      "title_pl": "USA zrzucają największą bombę konwencjonalną w eskalującym konflikcie z Iranem",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdmExb2JaSDZueC1iOE5idGRfTHF3SGJlUTBFa0lSOGFiUGRDQVV1N2dyTXlrSnlkd052Qm5EeXJVQmJUUWh4QVlEbEtYcE8xVGtwdlBuci1VeUlnTXM2VW5STUFmWE1GQ0hudHhPSktlQU15TW9nMUZmbVVWTEVyRFVHMHVxSTJtWDc1aXpzSmNGbDRiVnZGQ3c2d0wwX3hvNzg0TFlMUENiU18yTWpBQg?oc=5",
+      "published_at": "2027-01-02T11:48+01:00",
       "impact": 4
     }
   ],
