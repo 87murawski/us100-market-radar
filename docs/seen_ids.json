@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-02T12:50:58+00:00",
+  "updated_at": "2027-01-02T12:55:45+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -1373,16 +1373,6 @@
   },
   "notified_events": [
     {
-      "id": "7f6e4a8973c34f84",
-      "title": "Micron falls 4.5% as memory and storage stocks decline",
-      "at": "2026-12-30T12:51:07+00:00"
-    },
-    {
-      "id": "723aef637781aea1",
-      "title": "Lam Stock Is Down $16 Since The China Chip Vote. New Tariffs Could Hurt It More",
-      "at": "2026-12-30T12:51:07+00:00"
-    },
-    {
       "id": "06c6d3cdbf3b5ea2",
       "title": "Trump: I just spoke to President Vladimir Putin concerning the war between Russia and Ukraine. I get a strong feeling Putin would like to end the war - Truth Social",
       "at": "2026-12-30T13:51:06+00:00"
@@ -1516,14 +1506,6 @@
     }
   ],
   "seen_news": [
-    {
-      "id": "325b3e731ba6f6b0",
-      "title_original": "Copper prices surge as Trump puts 15% tariff on refined product",
-      "title_pl": "Ceny miedzi rosną, gdyż Trump wprowadza 15% cło na rafinowaną miedź",
-      "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
-      "published_at": "2026-12-31T13:52+01:00",
-      "impact": 2
-    },
     {
       "id": "7acc3a8bd3f157e0",
       "title_original": "Canada futures flat on New Year’s Eve, caps 11.4% annual gain",
