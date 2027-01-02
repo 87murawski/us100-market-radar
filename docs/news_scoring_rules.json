@@ -204,8 +204,52 @@
       "PMI USA"
     ]
   ],
-  "rules_version": 15,
+  "rules_version": 16,
   "direction_overrides": [
+    {
+      "name": "announced_major_military_attack_20270102",
+      "direction": "SPADKOWY",
+      "require": [
+        "^(?:(?:financialjuice|reuters|bloomberg|ap|breaking|update|live)\\s*:\\s*)*(?:(?:(?:president\\s+)?(?:donald\\s+)?trump|the\\s+pentagon|pentagon|the\\s+white house|white house|u\\.s\\.|us|united states|centcom|u\\.s\\. central command|us central command|israel|israeli military|idf|iran|tehran|russia|kremlin|ukraine|china|biden|president\\s+\\w+|netanyahu|putin|xi)(?:\\s+(?:says|said|confirms|confirmed|announces|announced)(?:\\s+that)?|\\s*:)\\s+(?:the\\s+)?)?(?:u\\.s\\.|us|united states|america|american forces|u\\.s\\. military|us military|trump|pentagon|white house|israel|israeli military|idf|iran|iranian forces|russia|china|ukraine|north korea)(?:\\s+(?:and|&)\\s+(?:the\\s+)?(?:u\\.s\\.|us|united states|america|american forces|u\\.s\\. military|us military|trump|pentagon|white house|israel|israeli military|idf|iran|iranian forces|russia|china|ukraine|north korea))*\\s+(?:(?:has|have|had|just|now|officially|again|also)\\s+)*(?:(?:launch(?:es|ed)?|conduct(?:s|ed)?|carr(?:y|ies|ied)\\s+out|begin(?:s)?|began|begun|start(?:s|ed)?|resume(?:s|d)?)\\s+(?:(?:a|an|the|new|fresh|major|massive|joint|further|another|wave|series|of|renewed|large-scale|military|combat|aerial|missile)\\s+){0,5}(?:air\\s?strikes?|strikes?|attacks?|operations?|campaign|bombing)|struck|bombed|attacked|invaded)\\s+(?:[^;,.]|\\.(?=\\w)){0,90}?\\b(?:iran\\w*|tehran|israel\\w*|taiwan|china|chinese|russia\\w*|ukraine|u\\.s\\.|us forces|american forces|houthi\\w*|yemen)\\b"
+      ],
+      "exclude": [
+        "\\?",
+        "\\b(?:not|never|denies|denied|deny|denying|false|could|might|may|will|would|plans?|planning|consider\\w*|weigh\\w*|if|unless|whether|last year|years ago|anniversary)\\b",
+        "\\b(?:ceasefire talks|peace talks|negotiations)\\b"
+      ]
+    },
+    {
+      "name": "agreement_under_strain_20270102",
+      "direction": "SPADKOWY",
+      "require": [
+        "\\b(?:cease[ -]?fires?|truces?|peace (?:deals?|agreements?|accords?)|trade (?:deals?|agreements?))\\s+(?:(?:comes?|came|coming|is|are|was|were|remains?|still|now|appears?|seems?|increasingly|already|reportedly|begins? to|starts? to|could|may|might)\\s+){0,4}(?:under (?:renewed |growing |increasing |severe |heavy )?(?:strain|pressure|threat|stress)|at risk|in jeopardy|in danger|in peril|in doubt|threatened|jeopardized|endangered|fray\\w*|unravel\\w*|crumbl\\w*|falter\\w*|on the brink|hang(?:s|ing)? by a thread)|\\b(?:put(?:s|ting)?|plac(?:e|es|ed|ing))\\s+(?:[\\w'-]+\\s+){0,3}(?:cease[ -]?fires?|truces?|peace (?:deals?|agreements?|accords?)|trade (?:deals?|agreements?))\\s+(?:at risk|in jeopardy|in danger|in doubt|under threat|under strain|under pressure)|\\b(?:threaten(?:s|ed)?|jeopardi[sz](?:e|es|ed|ing)|endanger(?:s|ed)?|undermin(?:e|es|ed)|undermining)\\s+(?:(?:the|a|an|existing|fragile|current|delicate|us|u\\.s\\.|china|chinese|gaza|iran|israel|ukraine|us-china|u\\.s\\.-china)\\s+){0,5}(?:cease[ -]?fires?|truces?|peace (?:deals?|agreements?|accords?)|trade (?:deals?|agreements?))\\b|\\b(?:zagrożon\\w*|zagrożenie dla)\\s+(?:jest\\s+|są\\s+)?(?:(?:obecne|kruche|dotychczasowe)\\s+)?(?:zawieszeni\\w* broni|rozejm\\w*|porozumieni\\w* handlow\\w*)|\\b(?:zawieszeni\\w* broni|rozejm\\w*|porozumieni\\w* handlow\\w*)\\s+(?:jest\\s+|są\\s+|pozostaje\\s+)?(?:zagrożon\\w*|załamuj\\w*|chwieje się)"
+      ],
+      "exclude": [
+        "^(?:(?:financialjuice|reuters|bloomberg|ap|breaking|update|live|snapshot|stock market today)\\s*:\\s*)*(?:(?:the|early|premarket|us|u\\.s\\.|american|stock|tech|european|asian|global)\\s+)*(?:wall street|nasdaq(?:[- ]100)?|s&p(?: 500)?|dow(?: jones)?|stocks|stock futures|futures|equities|markets|akcje|kontrakty)\\b.{0,45}\\b(?:ris(?:e|es|ing)|rose|gain\\w*|jump\\w*|rall\\w*|surg\\w*|soar\\w*|rebound\\w*|higher|climb\\w*|fall\\w*|fell|drop\\w*|slid\\w*|spad\\w*|rosn\\w*|zysk\\w*)",
+        "\\?\\s*$",
+        "^(?:why|how|opinion|analysis|explainer)\\b",
+        "\\b(?:no longer|not|never|isn't|weren't|wasn't)\\b.{0,35}\\b(?:under (?:strain|pressure|threat)|at risk|in jeopardy|in danger|threaten\\w*|jeopard\\w*)\\b",
+        "\\b(?:denies|denied|deny)\\b"
+      ]
+    },
+    {
+      "name": "technology_export_restricted_20270102",
+      "direction": "SPADKOWY",
+      "require": [
+        "\\b(?:the\\s+)?(?:u\\.s\\.|us|united states|washington|trump|white house|commerce department|biden|china|beijing|chinese government)\\s+(?:(?:has|have|had|will|just|officially|immediately|further|again|now|to)\\s+)*(?:restrict(?:s|ed)?|limit(?:s|ed)?|curb(?:s|bed)?|ban(?:s|ned)?|block(?:s|ed)?|tighten(?:s|ed)?|halt(?:s|ed)?|cut(?:s)? off)\\s+[^;,:]{0,65}?\\b(?:chips?|semiconductors?|gpus?|chipmaking(?: equipment| tools)?|chip equipment|advanced ai hardware|rare earths?|rare-earth minerals?|chip technology|semiconductor equipment)\\b|\\b(?:the\\s+)?(?:u\\.s\\.|us|united states|washington|trump|white house|commerce department|biden|china|beijing|chinese government)\\s+(?:(?:has|have|will|just|officially)\\s+)*(?:impose(?:s|d)?|announce(?:s|d)?|introduce(?:s|d)?|tighten(?:s|ed)?|expand(?:s|ed)?)\\s+(?:[\\w-]+\\s+){0,3}(?:export (?:controls?|curbs?|restrictions?)|chip (?:controls?|curbs?|restrictions?|bans?))\\b",
+        "\\b(?:chips?|semiconductors?|gpus?|chipmaking(?: equipment| tools)?|chip equipment|advanced ai hardware|rare earths?|rare-earth minerals?|chip technology|semiconductor equipment)\\b"
+      ],
+      "exclude": [
+        "^(?:(?:financialjuice|reuters|bloomberg|ap|breaking|update|live|snapshot|stock market today)\\s*:\\s*)*(?:(?:the|early|premarket|us|u\\.s\\.|american|stock|tech|european|asian|global)\\s+)*(?:wall street|nasdaq(?:[- ]100)?|s&p(?: 500)?|dow(?: jones)?|stocks|stock futures|futures|equities|markets|akcje|kontrakty)\\b.{0,45}\\b(?:ris(?:e|es|ing)|rose|gain\\w*|jump\\w*|rall\\w*|surg\\w*|soar\\w*|rebound\\w*|higher|climb\\w*|fall\\w*|fell|drop\\w*|slid\\w*|spad\\w*|rosn\\w*|zysk\\w*)",
+        "\\?\\s*$",
+        "^(?:why|how|opinion|analysis|explainer)\\b",
+        "\\b(?:the\\s+)?(?:u\\.s\\.|us|united states|washington|trump|white house|commerce department|biden|china|beijing|chinese government)\\s+(?:(?:will|does|did|has|have)\\s+)?(?:not|never)\\b",
+        "\\b(?:consider\\w*|weigh\\w*|mull\\w*|could|might|may)\\b",
+        "\\b(?:eases?|eased|lifts?|lifted|loosens?|loosened|relaxes?|relaxed|removes?|removed|reverses?|reversed)\\s+(?:[\\w-]+\\s+){0,3}(?:restrictions?|controls?|curbs?|limits?|bans?)\\b",
+        "\\b(?:arrest|criminal|theft|stolen)\\b",
+        "\\b(?:restrict\\w*|limit\\w*|curb(?:s|bed)?|block\\w*|halt\\w*|cuts?\\s+off)\\s+(?:(?:the|its|all|some|existing|current|previous|earlier|new|us|u\\.s\\.|chinese|china's)\\s+){0,4}(?:restrictions?|controls?|curbs?|limits?|bans?|export\\s+(?:controls?|curbs?|restrictions?|bans?)|sanctions?)\\b"
+      ]
+    },
     {
       "name": "diplomatic_withdrawal_major_conflict",
       "direction": "SPADKOWY",

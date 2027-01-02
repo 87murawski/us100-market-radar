@@ -408,7 +408,8 @@ def correct(n):
         n["direction"] = "WZROSTOWY"
         n["sentiment_pl"] = SENTIMENT["WZROSTOWY"]
         n["summary_pl"] = "Mniejsze ryzyko bliskich działań wojskowych może uspokoić inwestorów, co jest korzystne dla US100."
-    return n
+    import news_20270102
+    return news_20270102.correct(n)
 
 
 def diplomatic_headline(t):
@@ -736,6 +737,9 @@ def cleanup(items, window_h=24.0):
     for n in result:
         if isinstance(n, dict):
             news_quality_evening.correct(n)
+            if not special(n):
+                import news_20270102
+                news_20270102.correct(n)
     return news_quality_evening.dedupe_reactions(result)
 
 

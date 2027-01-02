@@ -488,6 +488,18 @@ def _headline_score(n: dict) -> tuple[int, str]:
 def base_score(n: dict) -> tuple[int, str]:
     result = _headline_score(n)
     import news_durable
+    if not n.get("synthetic") and not n.get("macro_actual"):
+        import news_20270102
+        headline = _text(n)
+        if news_20270102.announced_attack(headline):
+            if result[1] == "poważny atak wojskowy":
+                return result
+            return 5, "poważny atak wojskowy"
+        issue = news_20270102.directional_issue(headline)
+        if issue == "agreement_under_strain_20270102" and result[1] in (
+            "zawieszenie broni / porozumienie pokojowe", "geopolityka bez eskalacji"
+        ):
+            return 3, "zagrożenie dla zawieszenia broni lub porozumienia"
     if not n.get("synthetic"):
         headline = _text(n)
         if news_durable.diplomatic_withdrawal(headline):

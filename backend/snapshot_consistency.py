@@ -301,6 +301,12 @@ def finalize(u, radar: dict, now: datetime, *, facts=None, inputs=None, calendar
             news_group_periods.restore_details(n)
             if isinstance(n.get("title_pl"), str):
                 n["title_pl"] = news_group_periods.polish(news_events.title(n), n["title_pl"], headline=True)
+        if not hc.countdown(n) and not news_events.special(n):
+            import news_20270102
+            news_20270102.correct(n)
+            d = n.get("direction")
+            if d in SENTIMENT:
+                n["sentiment_pl"] = SENTIMENT[d]
         nid = n.get("id")
         title = hc.normalize_key(n.get("title_pl"))
         if (nid and nid in ids) or (title and title in titles):

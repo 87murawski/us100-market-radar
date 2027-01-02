@@ -258,6 +258,9 @@ def _indirect_geopolitical(n: dict) -> bool:
     low = str(n.get("title_original") or n.get("title_pl") or "").lower()
     import news_shipping
     import news_durable
+    import news_20270102
+    if news_20270102.announced_attack(low):
+        return False
     if news_shipping.incident(low) or news_durable.diplomatic_withdrawal(low) or news_durable.deescalation_statement(low):
         return False
     if re.search(r"\btariffs?\b|\bfed\b|\bfomc\b|\bcpi\b|ceł|cła", low):
@@ -629,6 +632,24 @@ def build_facts(market: dict, trend: dict, news: list, now: datetime, *, price_b
             )
             if not recently_critical:
                 pool = [latest] + [x for x in pool if x is not latest]
+    # Poważny atak pozostaje ważniejszy od późniejszych wiadomości o mniejszej wadze przez 12 godzin.
+    import news_20270102
+    critical_attacks = [
+        x for x in pool
+        if x[2] >= 5 and not x[3].get("market_contradiction")
+        and 0 <= (now - x[1]).total_seconds() <= 12 * 3600
+        and news_20270102.announced_attack(news_durable.item_title(x[3]))
+    ]
+    if critical_attacks and pool:
+        critical = max(critical_attacks, key=lambda x: x[1].timestamp())
+        newer_major = any(
+            x[1] > critical[1] and x[2] >= 4 and not _indirect_geopolitical(x[3])
+            and not _reaction_comment(x[3])
+            for x in pool
+        )
+        if not newer_major:
+            pool = [critical] + [x for x in pool if x is not critical]
+
     heads = []
     seen_titles = set()
     for bucket, t, imp, n in pool:

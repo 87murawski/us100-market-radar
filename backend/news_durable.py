@@ -214,6 +214,10 @@ def reason(title):
     if not t or ACTUAL_MACRO.search(t):
         return ""
     hard = hard_event(t)
+    import news_20270102
+    secondary = news_20270102.noise(t)
+    if secondary:
+        return secondary
 
     if RETROSPECTIVE.search(t):
         return "podsumowanie wcześniejszych wydarzeń"
