@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-02T10:35:46+00:00",
+  "updated_at": "2027-01-02T10:41:06+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -1353,11 +1353,6 @@
     "Federal Reserve raises interest rates for the 1st time since 2023 - ABC News": "Rezerwa Federalna podnosi stopy procentowe po raz pierwszy od 2023 r. - ABC News"
   },
   "notified_events": [
-    {
-      "id": "8ce0e994e56fa8b8",
-      "title": "Iranian drones that attacked U.S. troops were running on Nvidia processors",
-      "at": "2026-12-30T10:41:05+00:00"
-    },
     {
       "id": "1993e16281b0cacb",
       "title": "Wall Street Sees 81% Upside for Micron Despite 17% Slide",

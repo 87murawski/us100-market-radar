@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "updated_at": "2027-01-02T11:35:46+01:00",
-  "updated_label": "Historia zaktualizowana: 02.01.2027 11:35 (czas PL)",
+  "updated_at": "2027-01-02T11:41:06+01:00",
+  "updated_label": "Historia zaktualizowana: 02.01.2027 11:41 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2027-01-02T09:46:00+00:00",
-  "last_headline_attempt_at": "2027-01-02T09:46:00+00:00",
+  "last_headline_ai_at": "2027-01-02T10:41:06+00:00",
+  "last_headline_attempt_at": "2027-01-02T10:41:06+00:00",
   "last_history_translation_at": "2026-12-30T18:05:55+00:00",
   "items": [
     {
@@ -4376,8 +4376,8 @@
     {
       "date": "2027-01-02",
       "date_pl": "sobota, 02.01.2027",
-      "headline_pl": "Trump ogłasza nowe naloty USA na Iran w odpowiedzi na odwet Teheranu; Rezerwa Federalna podnosi stopy procentowe po raz pierwszy od 2023 r.",
-      "headline_source": "fallback",
+      "headline_pl": "Spadki na Wall Street po atakatah USA na Iran, wzroście cen ropy i decyzji Fed o podwyżce stóp",
+      "headline_source": "gemini",
       "items_sig": "35e3da0fd3ed",
       "items": [
         {
