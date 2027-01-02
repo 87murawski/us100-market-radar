@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-02T01:26:01+00:00",
+  "updated_at": "2027-01-02T01:31:21+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -1285,7 +1285,8 @@
     "US Stocks Log Worst Final Trading Day in Over a Decade as $81 Oil and 15% Copper Tariff Hit Wall Street": "Najgorszy od ponad dekady ostatni dzień sesji na giełdzie amerykańskiej, gdy cena ropy na poziomie 81 USD i 15-procentowe cło na miedź uderzyły w Wall Street",
     "Trump’s Higher Auto Tariffs Create New Trade Dilemma for Carney": "Wyższe cła na samochody nałożone przez Trumpa stawiają Carney’a przed nowym dylematem handlowym",
     "Tariffs Are Reshaping Steel Stocks and Nucor Stock Is Right At The Center": "Cła zmieniają sytuację akcji spółek stalowych, a akcje Nucor są w samym centrum tych zmian",
-    "Iran’s Guards Say Two Tankers Hit Mines in Strait of Hormuz": "Irańscy strażnicy twierdzą, że dwa tankowce trafiły na miny w Cieśninie Ormuz"
+    "Iran’s Guards Say Two Tankers Hit Mines in Strait of Hormuz": "Irańscy strażnicy twierdzą, że dwa tankowce trafiły na miny w Cieśninie Ormuz",
+    "Two Indian sailors missing after Hormuz tanker attack": "Dwóch indyjskich marynarzy zaginęło po ataku na tankowiec w Cieśninie Ormuz"
   },
   "notified_events": [
     {
@@ -2777,7 +2778,7 @@
     {
       "id": "d16f9ef7ef5ab68c",
       "title_original": "Foxconn cooperating with probe after report of Nvidia chip theft",
-      "title_pl": "Foxconn współpracuje z sondą po zgłoszeniu kradzieży chipa Nvidia",
+      "title_pl": "Foxconn współpracuje w dochodzeniu ws. kradzieży chipów Nvidia",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBzNzZTOWhuTDlEeFNyeUg0ZU5XcEE1R1gtdERjUHB2VWRxZ0VQS2l6enU0YjBOUk9ZSVhablQtY1U3MjhOdS1YbDRKdw?oc=5",
       "published_at": "2027-01-01T23:40+01:00",
       "impact": 2
@@ -2817,7 +2818,7 @@
     {
       "id": "022b1ea11f1c5988",
       "title_original": "Trump says the U.S. has launched airstrikes against Iran",
-      "title_pl": "Trump mówi, że USA rozpoczęły ataki lotnicze na Iran",
+      "title_pl": "USA przeprowadziły naloty na Iran",
       "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
       "published_at": "2027-01-02T01:25+01:00",
       "impact": 3
