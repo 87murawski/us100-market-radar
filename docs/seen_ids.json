@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-02T11:05:49+00:00",
+  "updated_at": "2027-01-02T11:10:59+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -1492,14 +1492,6 @@
     }
   ],
   "seen_news": [
-    {
-      "id": "b6da8077e415e27d",
-      "title_original": "U.S. stock futures slip as hawkish Fed minutes, AI worries cloud 26’ final session",
-      "title_pl": "Kontrakty w USA spadają pod wpływem Fed i obaw o AI",
-      "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-steady-after-wall-streets-third-straight-decline-5108392",
-      "published_at": "2026-12-31T12:07+01:00",
-      "impact": 2
-    },
     {
       "id": "16f9090b7566cb78",
       "title_original": "US Stock Futures Fall as Copper Tariffs Drive Pre-Market Surge in Copper Stocks",
