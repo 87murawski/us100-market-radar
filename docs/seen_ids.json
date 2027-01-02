@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-02T11:40:56+00:00",
+  "updated_at": "2027-01-02T11:46:03+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -683,7 +683,9 @@
     "bc9cb4493d912096": "2027-01-02T10:35:46+00:00",
     "c2015dc0471013e7": "2027-01-02T11:31:16+00:00",
     "da1844acd7c8c75c": "2027-01-02T11:40:56+00:00",
-    "a8b527af5b92f5af": "2027-01-02T11:40:56+00:00"
+    "a8b527af5b92f5af": "2027-01-02T11:40:56+00:00",
+    "4818394b03ea9ed5": "2027-01-02T11:46:03+00:00",
+    "f19a234b8ff52906": "2027-01-02T11:46:03+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -1355,7 +1357,8 @@
     "The Wall Street Journal reports: US military preparing for possible second attack on Cuba": "The Wall Street Journal donosi: Wojsko amerykańskie przygotowuje się do możliwego drugiego ataku na Kubę",
     "Federal Reserve raises interest rates for the 1st time since 2023 - ABC News": "Rezerwa Federalna podnosi stopy procentowe po raz pierwszy od 2023 r. - ABC News",
     "Tehran stocks plunge as renewed war rattles Iranian markets": "Spadek cen akcji w Teheranie w związku z odnowieniem się groźby wojny, która wstrząsa irańskimi rynkami",
-    "US unleashes 'mother of all bombs' on Iran as military operations escalate": "Stany Zjednoczone zrzucają „matkę wszystkich bomb” na Iran w związku z eskalacją działań wojskowych"
+    "US unleashes 'mother of all bombs' on Iran as military operations escalate": "Stany Zjednoczone zrzucają „matkę wszystkich bomb” na Iran w związku z eskalacją działań wojskowych",
+    "Invesco S&P 500 Equal Weight Index ETF Acc (SP2Q.F) Seasonal Returns Chart - Yahoo Finance": "Invesco S&P 500 Equal Weight Index ETF Acc (SP2Q.F) – wykres zwrotów sezonowych – Yahoo Finance"
   },
   "notified_events": [
     {
@@ -2580,6 +2583,14 @@
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYktxZlJxRVNrdUZFRWViQjVMLUh3OGJwNGhrVFpJY2E5QTAyajNfcnFSb09rZUVkSnVMUHd4WkpsYktvZGczX05nRzVhSTdKNWtfU2hWb09IYnNQQ01tTlMwMV95YzJkbWVDMklwZ19XMC1RNmVsckpGS3FpNUpiRlUxZkVtNXk5NE5YRnpBSTI4eEhVOWxaUlBzZDlxb3p1ZVBFeHFR0gGrAUFVX3lxTFBrZzU3UXhjRlBBblFYNzJZZ3dINVFwMnpIOFQwRlJ1NmRTa3JNUGlkamJyS08wRjM5UlFuMkRJcHAtUEQxYjF3b2Yyc2E2V1hOOEhQRHRPckpidllEOHpLRG9VUTFxSUwyaE95SzNNZ0pkemQwQkNBYkZPbTBpN0ZMYTBWU25nT3FrUVNNal9Eb0lCNnJwZTVFUVVhM0dDRlMzQ1pQTF8xRTV6bw?oc=5",
       "published_at": "2027-01-02T10:42+01:00",
       "impact": 2
+    },
+    {
+      "id": "f19a234b8ff52906",
+      "title_original": "New Attacks Reported on Ships Near Hormuz as Trump Discusses Iran with Xi",
+      "title_pl": "Zgłoszono nowe ataki na statki w pobliżu Ormuz, gdy Trump rozmawia o Iranie z Xi",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNOTlGWjlEeGYtdkpEckRTT3pFMDk3OER0NVZaNVhVS1dOazRXMU14VVR1QlhkV0daYlUxLWtNR1dRdHphU0Rxd2hETExKNmtlNl80ekNXN2Fpa1hCY3ZreEQ5c0VYYVgycFEtX1c4UkdweGRqVWZfWkdMbkJUTl9CNTZKQzBhMGdGWjBjS0VKajZlWU9yWkE2WWxPWW8wZjlUMTVNT0tmdw?oc=5",
+      "published_at": "2027-01-01T15:10+01:00",
+      "impact": 3
     }
   ],
   "push_retry": {}
