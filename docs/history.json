@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2027-01-02T14:01:42+01:00",
-  "updated_label": "Historia zaktualizowana: 02.01.2027 14:01 (czas PL)",
+  "updated_at": "2027-01-02T14:05:49+01:00",
+  "updated_label": "Historia zaktualizowana: 02.01.2027 14:05 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2027-01-02T12:41:27+00:00",
   "last_headline_attempt_at": "2027-01-02T12:41:27+00:00",
@@ -48,26 +48,6 @@
       "ai": "gemini"
     },
     {
-      "id": "bc9cb4493d912096",
-      "title_pl": "Federal Reserve podnosi stopy procentowe po raz pierwszy od 2023 roku",
-      "title_original": "Federal Reserve raises interest rates for the 1st time since 2023 - ABC News",
-      "summary_pl": "Zacieśnianie polityki monetarnej przez Fed negatywnie wpływa na wyceny spółek wzrostowych wchodzących w skład indeksu.",
-      "category": "MAKRO",
-      "impact": 2,
-      "direction": "SPADKOWY",
-      "wplyw": 2,
-      "wplyw_pl": "niski",
-      "wplyw_powod": "decyzja Fed (spóźniona, agregator)",
-      "wplyw_spozniona": true,
-      "pierwsza_publikacja": "2027-01-02T10:35+00:00",
-      "sentiment_pl": "NIEKORZYSTNA",
-      "published_at": "2027-01-02T10:42+01:00",
-      "datetime_pl": "02.01.2027 10:42",
-      "source": "Google News Fed / Breaking News, Latest News and Videos",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYktxZlJxRVNrdUZFRWViQjVMLUh3OGJwNGhrVFpJY2E5QTAyajNfcnFSb09rZUVkSnVMUHd4WkpsYktvZGczX05nRzVhSTdKNWtfU2hWb09IYnNQQ01tTlMwMV95YzJkbWVDMklwZ19XMC1RNmVsckpGS3FpNUpiRlUxZkVtNXk5NE5YRnpBSTI4eEhVOWxaUlBzZDlxb3p1ZVBFeHFR0gGrAUFVX3lxTFBrZzU3UXhjRlBBblFYNzJZZ3dINVFwMnpIOFQwRlJ1NmRTa3JNUGlkamJyS08wRjM5UlFuMkRJcHAtUEQxYjF3b2Yyc2E2V1hOOEhQRHRPckpidllEOHpLRG9VUTFxSUwyaE95SzNNZ0pkemQwQkNBYkZPbTBpN0ZMYTBWU25nT3FrUVNNal9Eb0lCNnJwZTVFUVVhM0dDRlMzQ1pQTF8xRTV6bw?oc=5",
-      "ai": "gemini"
-    },
-    {
       "id": "da0d197c771dd210",
       "title_pl": "Trump ogłasza nowe naloty USA na Iran w odpowiedzi na odwet Teheranu",
       "title_original": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
@@ -86,6 +66,26 @@
       "source": "CNBC Top News",
       "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
       "ai": "gemini"
+    },
+    {
+      "id": "b61779b242c5da4d",
+      "title_pl": "Wojsko amerykańskie zrzuca „matkę wszystkich bomb” na irańską wyspę kontrolowaną przez IRGC",
+      "title_original": "US military drops 'mother of all bombs' on IRGC-held Iranian island",
+      "summary_pl": "Eskalacja konfliktu zbrojnego zwiększa obawy inwestorów, co jest niekorzystne dla US100.",
+      "category": "WAŻNE",
+      "impact": 4,
+      "direction": "SPADKOWY",
+      "wplyw": 4,
+      "wplyw_pl": "wysoki",
+      "wplyw_powod": "poważny atak wojskowy (spóźniona)",
+      "wplyw_spozniona": true,
+      "pierwsza_publikacja": "2027-01-02T13:05+00:00",
+      "sentiment_pl": "NIEKORZYSTNA",
+      "published_at": "2027-01-02T08:13+01:00",
+      "datetime_pl": "02.01.2027 08:13",
+      "source": "Google News Wires / Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBqTzRPM0hnN3hCb0doaHN2OVJhMXhES1M3bmZoUDAwM0ZsaEVyMWxtbC1MN1ZjUWVPYmhoVXBsSFRHTThuRHE2bnE2SUFhazFEbFNVeE9FN1RrUUNVNDMtcUI4OTdxTnc?oc=5",
+      "ai": "fallback"
     },
     {
       "id": "b16bafe56287d6f5",
@@ -4398,7 +4398,7 @@
       "date_pl": "sobota, 02.01.2027",
       "headline_pl": "Trump ogłasza nowe naloty USA na Iran w odpowiedzi na odwet Teheranu",
       "headline_source": "fallback",
-      "items_sig": "7e87259fe0f8",
+      "items_sig": "105c88ed209b",
       "items": [
         {
           "id": "9e03c9fe3bffd53e",
@@ -4441,26 +4441,6 @@
           "ai": "gemini"
         },
         {
-          "id": "bc9cb4493d912096",
-          "title_pl": "Federal Reserve podnosi stopy procentowe po raz pierwszy od 2023 roku",
-          "title_original": "Federal Reserve raises interest rates for the 1st time since 2023 - ABC News",
-          "summary_pl": "Zacieśnianie polityki monetarnej przez Fed negatywnie wpływa na wyceny spółek wzrostowych wchodzących w skład indeksu.",
-          "category": "MAKRO",
-          "impact": 2,
-          "direction": "SPADKOWY",
-          "wplyw": 2,
-          "wplyw_pl": "niski",
-          "wplyw_powod": "decyzja Fed (spóźniona, agregator)",
-          "wplyw_spozniona": true,
-          "pierwsza_publikacja": "2027-01-02T10:35+00:00",
-          "sentiment_pl": "NIEKORZYSTNA",
-          "published_at": "2027-01-02T10:42+01:00",
-          "datetime_pl": "02.01.2027 10:42",
-          "source": "Google News Fed / Breaking News, Latest News and Videos",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYktxZlJxRVNrdUZFRWViQjVMLUh3OGJwNGhrVFpJY2E5QTAyajNfcnFSb09rZUVkSnVMUHd4WkpsYktvZGczX05nRzVhSTdKNWtfU2hWb09IYnNQQ01tTlMwMV95YzJkbWVDMklwZ19XMC1RNmVsckpGS3FpNUpiRlUxZkVtNXk5NE5YRnpBSTI4eEhVOWxaUlBzZDlxb3p1ZVBFeHFR0gGrAUFVX3lxTFBrZzU3UXhjRlBBblFYNzJZZ3dINVFwMnpIOFQwRlJ1NmRTa3JNUGlkamJyS08wRjM5UlFuMkRJcHAtUEQxYjF3b2Yyc2E2V1hOOEhQRHRPckpidllEOHpLRG9VUTFxSUwyaE95SzNNZ0pkemQwQkNBYkZPbTBpN0ZMYTBWU25nT3FrUVNNal9Eb0lCNnJwZTVFUVVhM0dDRlMzQ1pQTF8xRTV6bw?oc=5",
-          "ai": "gemini"
-        },
-        {
           "id": "da0d197c771dd210",
           "title_pl": "Trump ogłasza nowe naloty USA na Iran w odpowiedzi na odwet Teheranu",
           "title_original": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
@@ -4479,6 +4459,26 @@
           "source": "CNBC Top News",
           "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
           "ai": "gemini"
+        },
+        {
+          "id": "b61779b242c5da4d",
+          "title_pl": "Wojsko amerykańskie zrzuca „matkę wszystkich bomb” na irańską wyspę kontrolowaną przez IRGC",
+          "title_original": "US military drops 'mother of all bombs' on IRGC-held Iranian island",
+          "summary_pl": "Eskalacja konfliktu zbrojnego zwiększa obawy inwestorów, co jest niekorzystne dla US100.",
+          "category": "WAŻNE",
+          "impact": 4,
+          "direction": "SPADKOWY",
+          "wplyw": 4,
+          "wplyw_pl": "wysoki",
+          "wplyw_powod": "poważny atak wojskowy (spóźniona)",
+          "wplyw_spozniona": true,
+          "pierwsza_publikacja": "2027-01-02T13:05+00:00",
+          "sentiment_pl": "NIEKORZYSTNA",
+          "published_at": "2027-01-02T08:13+01:00",
+          "datetime_pl": "02.01.2027 08:13",
+          "source": "Google News Wires / Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBqTzRPM0hnN3hCb0doaHN2OVJhMXhES1M3bmZoUDAwM0ZsaEVyMWxtbC1MN1ZjUWVPYmhoVXBsSFRHTThuRHE2bnE2SUFhazFEbFNVeE9FN1RrUUNVNDMtcUI4OTdxTnc?oc=5",
+          "ai": "fallback"
         },
         {
           "id": "b16bafe56287d6f5",
