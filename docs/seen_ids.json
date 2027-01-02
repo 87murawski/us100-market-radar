@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-02T00:31:17+00:00",
+  "updated_at": "2027-01-02T00:35:49+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -643,7 +643,8 @@
     "15a4637ec93c8449": "2027-01-02T00:25:45+00:00",
     "f1dc38d66ac006f4": "2027-01-02T00:25:45+00:00",
     "2c0a6712654ceda0": "2027-01-02T00:31:17+00:00",
-    "2921d7b28beae74a": "2027-01-02T00:31:17+00:00"
+    "2921d7b28beae74a": "2027-01-02T00:31:17+00:00",
+    "022b1ea11f1c5988": "2027-01-02T00:35:49+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -1273,7 +1274,8 @@
     "Shafaq News..Iran reports supertanker explosions near Hormuz": "Shafaq News.Iran donosi o eksplozjach supertankowców w pobliżu Ormuz",
     "Wall Street Stocks Fall as Oil and Treasury Yields Surge": "Spadek akcji na Wall Street w związku ze wzrostem cen ropy naftowej i rentowności obligacji skarbowych",
     "Iraq Secures U.S. Agreement to Resume Oil Exports Through Strait of Hormuz as War Losses Reach $60 Billion": "Irak uzyskał zgodę USA na wznowienie eksportu ropy naftowej przez Cieśninę Ormuzką, gdy straty wojenne sięgnęły 60 mld USD",
-    "Two oil tankers hit naval mines and catch fire in eastern Strait of Hormuz, Iranian Navy says": "Według irańskiej marynarki wojennej dwa tankowce uderzyły w miny morskie i zajęły się ogniem we wschodniej części Cieśniny Ormuz."
+    "Two oil tankers hit naval mines and catch fire in eastern Strait of Hormuz, Iranian Navy says": "Według irańskiej marynarki wojennej dwa tankowce uderzyły w miny morskie i zajęły się ogniem we wschodniej części Cieśniny Ormuz.",
+    "Trump says the U.S. has launched airstrikes against Iran": "Trump mówi, że USA rozpoczęły ataki lotnicze na Iran"
   },
   "notified_events": [
     {
@@ -2800,6 +2802,14 @@
       "title_pl": "Według irańskiej marynarki wojennej dwa tankowce uderzyły w miny morskie i zajęły się ogniem we wschodniej części Cieśniny Ormuz.",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQX0NaQndhVldlT3NtLWdqWlctNlE2blhuQW1PRXhwel9BNklZelhYQ2J6M0tvWjVVd2NxSGc4Q1JGRzVkZWJfV29YU0l1anpkQ0JoY1hySEpTZGFubzlnWGlBUTFoUlloblI0M2xMd2tEbXFwdkg2cEhVVnNBUXVuTzZMRVhfOGttMFBmbU1DQUV0VjNnM3FmdFhsbjFxTmlQRzlWb2duYVprTGVyWXN6YjFuaXV4dUpaLW9Td0lMUkZ4NEhWVmtR?oc=5",
       "published_at": "2027-01-01T13:41+01:00",
+      "impact": 3
+    },
+    {
+      "id": "022b1ea11f1c5988",
+      "title_original": "Trump says the U.S. has launched airstrikes against Iran",
+      "title_pl": "Trump mówi, że USA rozpoczęły ataki lotnicze na Iran",
+      "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
+      "published_at": "2027-01-02T01:25+01:00",
       "impact": 3
     }
   ],
