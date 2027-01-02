@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-02T03:11:00+00:00",
+  "updated_at": "2027-01-02T03:16:03+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -656,7 +656,8 @@
     "f9bf74918f24cb3c": "2027-01-02T02:31:20+00:00",
     "1b37fde28553fe34": "2027-01-02T02:45:58+00:00",
     "79fa738a13c76c28": "2027-01-02T02:45:58+00:00",
-    "12ca42efb7d1b85a": "2027-01-02T02:55:49+00:00"
+    "12ca42efb7d1b85a": "2027-01-02T02:55:49+00:00",
+    "1112926cf60ad521": "2027-01-02T03:16:03+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -1300,7 +1301,8 @@
     "Iran War 2.0: “This Cancer Must Be Eradicated” — Trump Reignites the Middle East Powder Keg": "Wojna w Iranie 2.0: „Ten rak musi zostać wykorzeniony” – Trump ponownie rozpala beczkę prochu na Bliskim Wschodzie",
     "President Of The US Federal Reserve Bank Of New York Delivers Speech On Regulation And Liquidity Provision": "Prezes Amerykańskiego Banku Rezerw Federalnych w Nowym Jorku wygłasza przemówienie na temat regulacji i zapewniania płynności",
     "This Quantum Computing Stock Could Jump 56%, According to 1 Wall Street Firm": "Według 1 Wall Street Firm wartość zasobów komputerów kwantowych może wzrosnąć o 56%.",
-    "China Confirms Attack on Oil Tanker in Strait of Hormuz Earlier This Week": "Chiny potwierdzają atak na tankowiec w cieśninie Ormuz na początku tego tygodnia"
+    "China Confirms Attack on Oil Tanker in Strait of Hormuz Earlier This Week": "Chiny potwierdzają atak na tankowiec w cieśninie Ormuz na początku tego tygodnia",
+    "Iran War: Latest News, Live Coverage and Video": "Wojna w Iranie: najnowsze wiadomości, relacje na żywo i wideo"
   },
   "notified_events": [
     {
@@ -1459,14 +1461,6 @@
       "url": "https://www.financialjuice.com/News/9912480/White-House-tariff-terms-applicable-percentage-thresholds-to-Haiti-under-section-213a-of-CBERA-effective-through-Dec-31-2028.aspx?xy=rss",
       "published_at": "2026-12-31T04:43+01:00",
       "impact": 3
-    },
-    {
-      "id": "dc29bcbc085c0d1c",
-      "title_original": "ETF Movement Alert | CSOP 2x Long NVIDIA (07788) Drops Over 4% as Fed Minutes Turn Hawkish, Potentially Heightening Risk of Market Share Erosion for NVIDIA's Custom AI Chips",
-      "title_pl": "Spadek ETF na Nvidie po jastrzębich zapowiedziach Fed",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNb19qdWJta0JJdWgwRmFXckthaWRoUi1sV3dVRGhfVmJqUEYweWx1R3N3eWR5SXl5RDVNNVRUOXJTZUFiTEJRNzBuQ0pHT2ZFb2pkUUZJV3BqMXNUVVdsWGY0NGt0M19GdHM5SU94WG1jZEotX1oteUdaeVVrMEVHNHpSLU91a0lKSjBZNDlramx1X1RxREVDSW05STNDdkUy?oc=5",
-      "published_at": "2026-12-31T04:16+01:00",
-      "impact": 1
     },
     {
       "id": "a683c9ab2bb056e2",
