@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2027-01-02T12:40:56+01:00",
-  "updated_label": "Historia zaktualizowana: 02.01.2027 12:40 (czas PL)",
+  "updated_at": "2027-01-02T12:50:59+01:00",
+  "updated_label": "Historia zaktualizowana: 02.01.2027 12:50 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2027-01-02T11:40:56+00:00",
   "last_headline_attempt_at": "2027-01-02T11:40:56+00:00",
@@ -29,9 +29,9 @@
     },
     {
       "id": "bc9cb4493d912096",
-      "title_pl": "Federalna Rezerwa podnosi stopy procentowe po raz pierwszy od 2023 roku",
+      "title_pl": "Rezerwa Federalna podnosi stopy procentowe po raz pierwszy od 2023 roku",
       "title_original": "Federal Reserve raises interest rates for the 1st time since 2023 - ABC News",
-      "summary_pl": "Wyższe stopy procentowe zwiększają koszt kapitału, co negatywnie wpływa na wyceny technologicznych spółek wzrostowych w indeksie.",
+      "summary_pl": "Zacieśnianie polityki pieniężnej przez Fed negatywnie wpływa na wyceny spółek wzrostowych i technologicznych.",
       "category": "MAKRO",
       "impact": 2,
       "direction": "SPADKOWY",
@@ -4376,9 +4376,9 @@
     {
       "date": "2027-01-02",
       "date_pl": "sobota, 02.01.2027",
-      "headline_pl": "Spadki na Wall Street po decyzji Fed, eskalacji konfliktu z Iranem oraz wzroście cen ropy i rentowności obligacji",
-      "headline_source": "gemini",
-      "items_sig": "38805e84f5b5",
+      "headline_pl": "Trump ogłasza nowe naloty USA na Iran w odpowiedzi na odwet Teheranu; Rezerwa Federalna podnosi stopy procentowe po raz pierwszy od 2023 roku",
+      "headline_source": "fallback",
+      "items_sig": "ab7ae286bf8b",
       "items": [
         {
           "id": "68905e7d9613294d",
@@ -4402,9 +4402,9 @@
         },
         {
           "id": "bc9cb4493d912096",
-          "title_pl": "Federalna Rezerwa podnosi stopy procentowe po raz pierwszy od 2023 roku",
+          "title_pl": "Rezerwa Federalna podnosi stopy procentowe po raz pierwszy od 2023 roku",
           "title_original": "Federal Reserve raises interest rates for the 1st time since 2023 - ABC News",
-          "summary_pl": "Wyższe stopy procentowe zwiększają koszt kapitału, co negatywnie wpływa na wyceny technologicznych spółek wzrostowych w indeksie.",
+          "summary_pl": "Zacieśnianie polityki pieniężnej przez Fed negatywnie wpływa na wyceny spółek wzrostowych i technologicznych.",
           "category": "MAKRO",
           "impact": 2,
           "direction": "SPADKOWY",
