@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-02T11:50:59+00:00",
+  "updated_at": "2027-01-02T11:55:44+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -1500,14 +1500,6 @@
     }
   ],
   "seen_news": [
-    {
-      "id": "16f9090b7566cb78",
-      "title_original": "US Stock Futures Fall as Copper Tariffs Drive Pre-Market Surge in Copper Stocks",
-      "title_pl": "Kontrakty terminowe na akcje w USA spadają pod wpływem ceł na miedź",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNLUhwTUpfSFF0eEJLRkVkRXV2SjBXdkM2bHM0Tjg1QTVWMHFOelRWSk1qbXhnb1ExQVNNdDl4cThvaXBrSmZ5UnFKaG93cnpDREw3M1FiMVVDekhCZUtLY0tXLUdzbUVGdm9zT2J3c0dKNWtibXY2RHNwOFJXZktKN2RKZVhfZmxpRjBfUGlTT1F6Vlg4X0VMbHA4aC1ZeEtheFZEM2QzUUVrNWl3Y01CV2ZvLWE4Z3ZndEJ6MDBQR2JfNHk5ZFpaaV95YlVuLU9rbHAzNG9XeHE?oc=5",
-      "published_at": "2026-12-31T12:52+01:00",
-      "impact": 2
-    },
     {
       "id": "9f68b0ad719ab74f",
       "title_original": "BOK faces rate hike dilemma as inflation stays near 3%, slowdown fears grow",
