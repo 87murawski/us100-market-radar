@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-02T13:15:59+00:00",
+  "updated_at": "2027-01-02T13:20:59+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -1511,14 +1511,6 @@
     }
   ],
   "seen_news": [
-    {
-      "id": "cal_rem_ccaf9187ee04",
-      "title_original": "Macro reminder Wnioski o zasiłek dla bezrobotnych at 14:30",
-      "title_pl": "Za 4 min (14:30): Wnioski o zasiłek dla bezrobotnych (prognoza 188K)",
-      "url": "",
-      "published_at": "2026-12-31T14:16+01:00",
-      "impact": 3
-    },
     {
       "id": "8a0d1e37dded2f77",
       "title_original": "US Initial Jobless Claims Actual 188k (Forecast 190k, Previous 181k, Revised 182k)",
