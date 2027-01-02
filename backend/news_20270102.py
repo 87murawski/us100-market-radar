@@ -60,10 +60,38 @@ WAR_EXCLUDE = re.compile(
     r"plans?|planned|planning|consider\w*|weigh\w*|threaten\w*|if|unless|whether|"
     r"last year|years ago|anniversary|timeline|exercise|drill)\b", re.I)
 
+DIRECT_ESCALATION = re.compile(
+    r"^(?:the\s+)?" + ACTOR +
+    r"(?:\s*(?:,|and|&)\s*" + ACTOR + r"){0,3}\s+"
+    r"(?:(?:has|have|had|just|now|officially|again|also)\s+)*"
+    r"(?:"
+    r"(?:launch(?:es|ed)?|conduct(?:s|ed)?|carr(?:y|ies|ied)\s+out|begin|begins|began|begun|"
+    r"start(?:s|ed)?|resume(?:s|d)?|fire(?:s|d)?)\s+"
+    r"(?:(?:a|an|the|new|fresh|major|massive|joint|further|another|wave|series|waves|of|renewed|"
+    r"large-scale|military|combat|aerial|missile|missiles|and|drone|drones|air)\s+){0,8}"
+    r"(?:air\s?strikes?|strikes?|attacks?|operations?|campaign|bombing)|"
+    r"(?:drop(?:s|ped)?|use(?:s|d)?|fire(?:s|d)?)\s+"
+    r"(?:(?:its|their|the|a|an|biggest|largest|most|powerful|non-nuclear|conventional|massive|"
+    r"first|bunker-busting|nuclear)\s+){0,5}"
+    r"(?:'mother\s+of\s+all\s+bombs'|\"mother\s+of\s+all\s+bombs\"|mother\s+of\s+all\s+bombs|"
+    r"bombs?|missiles?)"
+    r")"
+    r"\s+(?:(?:in|on|at|against|across|into)\s+)?"
+    r"(?:(?:the|escalating|ongoing|widening|irgc-held|southern|northern|western|eastern|central)\s+){0,3}"
+    + TARGET + r"\b", re.I)
+
 def announced_attack(title):
     t = clean(title).lower()
     if not t or WAR_EXCLUDE.search(re.split(r"\s+(?:after|amid)\s+", t, maxsplit=1)[0]):
         return False
+    direct = DIRECT_ESCALATION.search(t)
+    if direct:
+        matched = direct.group(0)
+        # Spadek cen lub inne użycia "drops" nie opisują ataku wojskowego.
+        if re.search(r"\b(?:drops?|dropped)\b", matched) and not re.search(
+                r"\b(?:biggest|largest|powerful|non-nuclear|massive|mother of all bombs|bunker|nuclear)\b", matched):
+            return False
+        return True
     for p in (REPORTED, DIRECT_JOINT):
         m = p.search(t)
         if not m:

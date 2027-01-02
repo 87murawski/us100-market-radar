@@ -1224,6 +1224,22 @@ def refresh_phone_feed_variants():
         return [it for batch in pool.map(one, feeds) for it in batch]
 
 
+FALLBACK_NEWS_FEEDS = [
+    ("CNBC World", "https://www.cnbc.com/id/100727362/device/rss/rss.html"),
+    ("Google News Wires", "https://news.google.com/rss/search?" + urllib.parse.urlencode({
+        "q": "(site:reuters.com OR site:apnews.com OR site:bloomberg.com) "
+             "(Iran OR tariffs OR Fed OR \"Federal Reserve\" OR stocks OR oil OR ceasefire OR Nvidia OR sanctions) when:1d",
+        "hl": "en-US", "gl": "US", "ceid": "US:en"})),
+]
+
+
+def feed_closed_notice(it: dict) -> bool:
+    t = str(it.get("title") or "")
+    return bool(re.search(
+        r"\b(?:this\s+)?(?:rss\s+)?feed\s+(?:has\s+(?:been\s+)?closed|is\s+(?:closed|discontinued)|"
+        r"has\s+been\s+(?:discontinued|retired)|is\s+no\s+longer\s+available)\b", t, re.I))
+
+
 def fetch_news():
     all_items = []
     status = []
@@ -1234,7 +1250,12 @@ def fetch_news():
         try:
             data = http_get(url, timeout=12)
             items = parse_feed(source, data)
+            closed = any(feed_closed_notice(it) for it in items)
+            if closed:
+                items = [it for it in items if not feed_closed_notice(it)]
             variants.extend(phone_feed_variants(source, data, items))
+            if closed:
+                return source, items, f"{source}: BLAD RSS zamknięty"
             return source, items, f"{source}: {len(items)}"
         except Exception as e:  # noqa
             return source, [], f"{source}: BLAD {type(e).__name__}"
@@ -1244,6 +1265,29 @@ def fetch_news():
         for source, items, st in pool.map(_one, RSS_FEEDS):
             status.append(st)
             all_items.extend(items)
+        fj = next((i for i, st in enumerate(status) if st.startswith("FinancialJuice: BLAD")), None)
+        if fj is not None:
+            working = 0
+            for source, items, st in pool.map(_one, FALLBACK_NEWS_FEEDS):
+                if "BLAD" not in st and items:
+                    working += 1
+                # Źródła zastępcze mają dostarczać przede wszystkim ważne wydarzenia,
+                # bez dodatkowych wiadomości o niskiej wadze.
+                filtered = []
+                for it in items:
+                    if source.startswith("Google News") and not news_filter.is_major_wire(it):
+                        continue
+                    scored = impact_scale.base_score({
+                        "title_original": it["title"], "source": it["source"],
+                        "impact": news_filter.classify(it["title"]).get("impact", 0)})
+                    if int(scored[0] or 0) >= 4:
+                        filtered.append(it)
+                items = filtered
+                status.append(st)
+                all_items.extend(items)
+            if working:
+                reason = "RSS zamknięty" if "zamknięty" in status[fj] else "brak odpowiedzi"
+                status[fj] = f"FinancialJuice: 0 ({reason}; źródła zastępcze aktywne)"
     now = now_utc()
     seen_urls, seen_titles = set(), set()
     uniq = []
@@ -3727,6 +3771,9 @@ def _main() -> int:
             relevant_raw.append(it)
     relevant_raw.sort(key=rank, reverse=True)
     log(f"Filtr istotności: zostaje {len(relevant_raw)} z {len(raw_news)} nagłówków")
+    import news_republished
+    news_republished.reset(prev, now)
+    relevant_raw = news_republished.filter_items(sys.modules[__name__], relevant_raw, now, network=False)
     candidates = select_news_candidates(relevant_raw, now)
     by_id = {it["id"]: it for it in raw_news}
 
@@ -3956,6 +4003,7 @@ def _main() -> int:
     except Exception as e:  # noqa
         log("Pierwsze depesze makro: błąd, pomijam:", repr(e))
     news_out = limit_news(news_out, now)
+    news_out = news_republished.filter_items(sys.modules[__name__], news_out, now)
 
     # jeśli wszystkie kanały padły i nie ma nic - zostaw poprzednią listę (też po filtrze)
     if not news_out and not feeds_ok and prev.get("news"):
@@ -4305,6 +4353,7 @@ def _main() -> int:
 
     import news_events
     news_out = news_events.cleanup(news_out)
+    news_out = news_republished.filter_items(sys.modules[__name__], news_out, now)
 
     eligible = []
     skipped_same_event = 0
@@ -4532,6 +4581,7 @@ def _main() -> int:
         radar["updated_label"] = str(radar.get("updated_label") or "") + " · kontrola danych niedostępna"
     radar["news"] = news_durable.select(news_events.cleanup(radar.get("news") or []), _final_now,
                                       remember=news_events._remember, final=True)
+    radar["news"] = news_republished.filter_items(sys.modules[__name__], radar["news"], _final_now)
     radar["meta"]["news_count"] = len(radar["news"])
     _suppressed = news_events.suppressed_for_phone(prev, radar["news"], _final_now, limit=10**6)
     # Uwzględnij też odrzucone bieżące nagłówki, które nie przeszły wcześniejszej selekcji.
@@ -4578,6 +4628,11 @@ def _main() -> int:
     for _t, _stamp in _ev_hidden.items():
         _suppressed.pop(_t, None)
         _suppressed[_t] = _stamp
+    _suppressed = news_republished.add_phone_suppressions(
+        _suppressed, list(raw_news) + list(_phone_variants) +
+        [n for n in (prev.get("news") or []) if isinstance(n, dict)],
+        radar["news"], _final_now)
+    radar["meta"]["republication_checks"] = news_republished.export()
     _visible_titles = {news_events.title(n) for n in radar["news"] if isinstance(n, dict)}
     _suppressed = {t: stamp for t, stamp in _suppressed.items() if t not in _visible_titles}
     # Ogranicz po połączeniu wszystkich źródeł; wygasłe wpisy nie wracają z historii.
@@ -5102,7 +5157,10 @@ def update_history(radar: dict, prev_radar: dict, now: datetime) -> dict:
     items.sort(key=lambda n: n.get("published_at", ""), reverse=True)
     # wersja 1.11: usuń z historii szum i powtórzenia tej samej sprawy w danym dniu
     cleaned = []
+    import news_republished
     for rec in items:
+        if news_republished.is_stale(rec):
+            continue
         title = rec.get("title_original") or rec.get("title_pl") or ""
         if news_filter.is_relevant(title) or news_filter.is_geo_keep(title):
             cleaned.append(rec)

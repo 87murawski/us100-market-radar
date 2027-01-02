@@ -162,6 +162,9 @@ def polish(original: str, text: str) -> str:
         return text
     o = str(original or "")
     s = text
+    s = re.sub(r"\bniepeurmość\b", "niepewność", s)
+    if re.search(r"\bIRGC\b", o):
+        s = re.sub(r"\bKGhIR\b", "IRGC", s)
     if re.search(r"\banthropic\b", o, re.I):
         # Nazwa firmy bywała tłumaczona jako przymiotnik „antropiczny”.
         s = re.sub(r"\bGoogle\s+(?:i|,|oraz)\s+(?:incydenty\s+)?antropiczn\w*",

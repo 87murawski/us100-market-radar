@@ -204,8 +204,20 @@
       "PMI USA"
     ]
   ],
-  "rules_version": 16,
+  "rules_version": 17,
   "direction_overrides": [
+    {
+      "name": "announced_major_military_attack_20270102",
+      "direction": "SPADKOWY",
+      "require": [
+        "^(?:the\\s+)?(?:u\\.s\\.|us|united states|america|american forces|u\\.s\\. military|us military|trump|pentagon|white house|israel|israeli military|idf|iran|iranian forces|russia|china|ukraine|north korea)(?:\\s*(?:,|and|&)\\s*(?:u\\.s\\.|us|united states|america|american forces|u\\.s\\. military|us military|trump|pentagon|white house|israel|israeli military|idf|iran|iranian forces|russia|china|ukraine|north korea)){0,3}\\s+(?:(?:has|have|had|just|now|officially|again|also)\\s+)*(?:(?:launch(?:es|ed)?|conduct(?:s|ed)?|carr(?:y|ies|ied)\\s+out|begin|begins|began|begun|start(?:s|ed)?|resume(?:s|d)?|fire(?:s|d)?)\\s+(?:(?:a|an|the|new|fresh|major|massive|joint|further|another|wave|series|waves|of|renewed|large-scale|military|combat|aerial|missile|missiles|and|drone|drones|air)\\s+){0,8}(?:air\\s?strikes?|strikes?|attacks?|operations?|campaign|bombing)|(?:drop(?:s|ped)?|use(?:s|d)?|fire(?:s|d)?)\\s+(?:(?:its|their|the|a|an|biggest|largest|most|powerful|non-nuclear|conventional|massive|first|bunker-busting|nuclear)\\s+){0,5}(?:'mother\\s+of\\s+all\\s+bombs'|\"mother\\s+of\\s+all\\s+bombs\"|mother\\s+of\\s+all\\s+bombs|bombs?|missiles?))\\s+(?:(?:in|on|at|against|across|into)\\s+)?(?:(?:the|escalating|ongoing|widening|irgc-held|southern|northern|western|eastern|central)\\s+){0,3}(?:iran\\w*|tehran|israel\\w*|taiwan|china|chinese|russia\\w*|ukraine|u\\.s\\.|us forces|american forces|houthi\\w*|yemen)\\b"
+      ],
+      "exclude": [
+        "\\?|\\b(?:not|never|no|denies|denied|deny|denying|false|could|might|may|will|would|plans?|planned|planning|consider\\w*|weigh\\w*|threaten\\w*|if|unless|whether|last year|years ago|anniversary|timeline|exercise|drill)\\b",
+        "\\bcyber\\w*\\b",
+        "\\b(?:ceasefire talks|peace talks|negotiations)\\b"
+      ]
+    },
     {
       "name": "announced_major_military_attack_20270102",
       "direction": "SPADKOWY",

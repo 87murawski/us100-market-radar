@@ -225,6 +225,9 @@ def bound(records, now, current=None):
         # symulacja uznawała za odrzucone. Zachowaj blokady ogólnego filtra.
         import news_durable
         must_hide = bool(news_durable.reason(t))
+        import news_republished
+        if news_republished.ENABLED and k in news_republished.phone_titles():
+            must_hide = True
         if k in visible or (phone_rejects(k) and not must_hide):
             continue
         d = _dt(stamp)
