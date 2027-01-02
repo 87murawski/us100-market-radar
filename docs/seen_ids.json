@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-02T03:40:58+00:00",
+  "updated_at": "2027-01-02T03:46:02+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -1457,14 +1457,6 @@
   ],
   "seen_news": [
     {
-      "id": "cd35844b9ac2da80",
-      "title_original": "White House: tariff terms, applicable percentage thresholds to Haiti under section 213a of CBERA effective through Dec. 31, 2028",
-      "title_pl": "Biały Dom: warunki taryfowe, obowiązujące progi procentowe wobec Haiti na podstawie sekcji 213a CBERA obowiązujące do 31 grudnia 2028 r.",
-      "url": "https://www.financialjuice.com/News/9912480/White-House-tariff-terms-applicable-percentage-thresholds-to-Haiti-under-section-213a-of-CBERA-effective-through-Dec-31-2028.aspx?xy=rss",
-      "published_at": "2026-12-31T04:43+01:00",
-      "impact": 3
-    },
-    {
       "id": "a683c9ab2bb056e2",
       "title_original": "U.S. to impose 15% tariff on refined copper imports; prices spike",
       "title_pl": "USA nałożą 15% cło na import rafinowanej miedzi",
@@ -1518,14 +1510,6 @@
       "title_pl": "Miedź rośnie o 8,1% po ogłoszeniu przez USA 15% ceł importowych",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcl8xRzNwUF9tM1lWVUNuN29PVHVUb2tfMjZ4R3VyWFFERm9rdzFDX0g3NXRGMm5lN25OTzNQak53OXVJcm9NcTA4RmVwWVBzdUhjN3M5UjdadXNTOThtNjlUdmdONmdDa0R5Y240NzRTUm5za05yVGVuUllXTlNWMzV6eWZQbXM0YUFmRGVZXzFCRDZva3hlWVVITzNnSTg?oc=5",
       "published_at": "2026-12-31T04:51+01:00",
-      "impact": 1
-    },
-    {
-      "id": "51bcc870daeeea9b",
-      "title_original": "Trump's Tariff Jolt: MCX Copper Price Futures Jump 6% As Trump Sets 15% Tariff On Refined Imports",
-      "title_pl": "Wstrząs celny Trumpa: Ceny kontraktów futures na miedź MCX skaczą o 6%, gdy Trump ustala 15% stawkę celną na import rafinowany",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdTRiM3RVMHNmYWotVEdrQVpLdDNpckJtRTc2VThOQkRFZnF2cEo2TVJ3UnRpcVVaR29LWG9iMERIc21MYmtCQXBKaThXM3QzUHRLU2lEMVB2TEtTSVdOMFFrQzJvOFA1T2YySU1NcnAyQXduWWZqSkVEdWxaczZRc3RqTktzcTVNX2dzeVR4OW8wRF9YaEdIUmdDakk3WTAwLXN3YjJyNTVrc3NCNFJpUHNUdFR6Z3F2dll0QnF2a1pvQdIBygFBVV95cUxNS1ZYMDhITzVhbXNBbUpKNGxPd1p4VS1JUlVidmZUNXR2emlHVUtVU1MzNTlRSHNtbU5FSnhfSVZUdFdYSWZBQnl6X3l0Y2taS1BHalJsa1luVWw0VVg5T05MZUpfN1FlckZLQVFtcW1QMVJqQ1JmaGNVOUdMQ3RWMHJ0T3RZMTVGU3NmZzJ1U0wzb1A1VEtGTExEWUFBeXF4X0Zucl9IWi16QllDdjdVeE44NzZxb0oyMXI2dlVucUUwN2MtZVJXNjdB?oc=5",
-      "published_at": "2026-12-31T04:43+01:00",
       "impact": 1
     },
     {
