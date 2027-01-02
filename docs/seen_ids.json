@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-02T08:06:00+00:00",
+  "updated_at": "2027-01-02T08:10:58+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -1489,14 +1489,6 @@
   ],
   "seen_news": [
     {
-      "id": "d2ae41821d2a0fa8",
-      "title_original": "Trump Signs DEATH BETS Act: War, Assassination and Death Contracts Banned",
-      "title_pl": "Trump podpisuje ustawę DEATH BETS Act: zakazane wojny, zamachy i umowy o śmierć",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE53TlJwRFlNVmpiMFh2VmZJSGY0QUZlS19MS2ZMQ1ZHVVUxcEJiemt4bkl1b1dJbVktaG4zUzNSRjFOSXVINEhWUUVLR0NJblNmZDdFS0UxOFJpd3hvVENiSDdzVUlfOE42MVpHemVrS1EzS3BqTkNkMDJPMGdROGc?oc=5",
-      "published_at": "2026-12-31T09:07+01:00",
-      "impact": 1
-    },
-    {
       "id": "c56b5700269f406b",
       "title_original": "Global copper stocks soar as U.S. tariff decision lifts metal prices",
       "title_pl": "Globalne zapasy miedzi rosną po decyzji celnej USA podnoszącej ceny metali",
@@ -2719,7 +2711,7 @@
     {
       "id": "da0d197c771dd210",
       "title_original": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
-      "title_pl": "Trump ogłasza nowe naloty USA na Iran, a Teheran odpowiada",
+      "title_pl": "USA przeprowadziły nowe naloty na Iran, a Teheran odpowiada",
       "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
       "published_at": "2027-01-02T08:11+01:00",
       "impact": 4
