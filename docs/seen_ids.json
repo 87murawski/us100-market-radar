@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-02T10:46:00+00:00",
+  "updated_at": "2027-01-02T10:51:00+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -1499,14 +1499,6 @@
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQYWtsM3g2OTJSYklYZmdjRV9pZm1NQWJrbHNGLVExYXRiSWtJR25jdGlTdTRSY24xSUx5dzBURVNTTllSb1RQZTRnZHFRWHpZNTF1cmE5N2dHSmo3MjBEb08yY0JSNXE5ZS1vLThvQzdBY2Q1V045dmV4Q3B2eG5hcHdSekNSY3o2U2ZJeVBpZFhnVEw3a1RmSGpRNEloXzB2ZEJvNA?oc=5",
       "published_at": "2026-12-31T11:57+01:00",
       "impact": 2
-    },
-    {
-      "id": "5ce4edeb26129a6a",
-      "title_original": "Turkey expects US to start lifting sanctions, restrictions as Russian-made S-400s removed",
-      "title_pl": "Turcja oczekuje zniesienia sankcji USA po usunięciu systemów S-400",
-      "url": "https://www.investing.com/news/stock-market-news/turkey-says-us-must-lift-sanctions-restrictions-after-removal-of-s400-systems-5108538",
-      "published_at": "2026-12-31T11:48+01:00",
-      "impact": 1
     },
     {
       "id": "b6da8077e415e27d",
