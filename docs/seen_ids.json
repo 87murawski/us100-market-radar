@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-02T08:10:58+00:00",
+  "updated_at": "2027-01-02T08:16:00+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -1505,14 +1505,6 @@
       "impact": 1
     },
     {
-      "id": "0eb8d33a8115606b",
-      "title_original": "Nvidia stock faces an uncomfortable reality buried in the Fed minutes",
-      "title_pl": "Akcje Nvidii stają w obliczu niewygodnej rzeczywistości ukrytej w protokołach Fed",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOY21lYklmUS1idG1kYThrdDE5UE54RDVyRFFuSmtKQVIwRHVlY2l3SzZpNWlTYWdWS2cycWVoOFQ1QzRZVGVZY3dPOWxsTWkyc2hoRjJPZGJCb0FMcVFJb0RVUVUxVFRwWEhYWEVubDhJZlkyLW4tY3BleTNlUmlJMjZWSkhFREMwMlpmU3AyZVBaOXFMNTRHd0dyYW9ldzcwbE1CVjdtMGk?oc=5",
-      "published_at": "2026-12-31T09:15+01:00",
-      "impact": 1
-    },
-    {
       "id": "a5e50b2c1e8b5f13",
       "title_original": "10-year Treasury yield jumps above 5.1% as oil rallies on Iran report",
       "title_pl": "Rentowność 10-letnich obligacji USA rośnie powyżej 5,1% w reakcji na rajd cen ropy po doniesieniach z Iranu",
@@ -1551,14 +1543,6 @@
       "url": "https://www.marketwatch.com/bulletins/redirect/go?g=1e9fd77d-b989-46db-a716-46287e336438&mod=mw_rss_bulletins",
       "published_at": "2026-12-31T10:37+01:00",
       "impact": 5
-    },
-    {
-      "id": "104e45f76a765223",
-      "title_original": "US to Impose 15% Tariff on Refined Copper Imports Jan. 1",
-      "title_pl": "USA nałoży 15% cło na import rafinowanej miedzi od 1 stycznia",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNM0ZpTWY3V2FZTWFQbVh5LXZJbGloUWcwNjMzV1NQU2gzZWdYS1BwMVVHNXhJTElPelJlQVplN1laT3g4QVZjektMckRMY3Z2QlYxT3BwMkVKRlZ3Q0xjdUZiVHVoakItckZTZE9CYVY2TDdWYzB5dFBjV0dkQVRiYTB3LTRDSFIxblVoaEZ2S1pObjMzNl96bFpiUzU1alBScFJDX1pFLVo1SmtEZ3FB?oc=5",
-      "published_at": "2026-12-31T09:16+01:00",
-      "impact": 2
     },
     {
       "id": "d031d9e985b7e588",
