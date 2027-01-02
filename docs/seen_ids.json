@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-01T23:55:51+00:00",
+  "updated_at": "2027-01-02T00:01:34+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -638,7 +638,8 @@
     "cdf7f52f7866410f": "2027-01-01T23:14:17+00:00",
     "43b04ce542effbfd": "2027-01-01T23:25:41+00:00",
     "ddce7dbb7c41bc84": "2027-01-01T23:31:21+00:00",
-    "d16f9ef7ef5ab68c": "2027-01-01T23:55:51+00:00"
+    "d16f9ef7ef5ab68c": "2027-01-01T23:55:51+00:00",
+    "449d16e99a7303c5": "2027-01-02T00:01:34+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -1263,7 +1264,8 @@
     "Venezuela's president promises to double GDP in five years—but the growth math is far more demanding": "Prezydent Wenezueli obiecuje podwoić PKB w ciągu pięciu lat, ale matematyka dotycząca wzrostu jest znacznie bardziej wymagająca",
     "U.S. strike on Cuba puts its cobalt and nickel reserves under scrutiny": "Atak USA na Kubę wystawia pod lupę jej rezerwy kobaltu i niklu",
     "UK temporarily withdraws diplomats from Iran as war escalation concerns mount": "Wielka Brytania tymczasowo wycofuje dyplomatów z Iranu w miarę narastania obaw o eskalację wojny",
-    "Foxconn cooperating with probe after report of Nvidia chip theft": "Foxconn współpracuje z sondą po zgłoszeniu kradzieży chipa Nvidia"
+    "Foxconn cooperating with probe after report of Nvidia chip theft": "Foxconn współpracuje z sondą po zgłoszeniu kradzieży chipa Nvidia",
+    "Shafaq News..Iran reports supertanker explosions near Hormuz": "Shafaq News.Iran donosi o eksplozjach supertankowców w pobliżu Ormuz"
   },
   "notified_events": [
     {
@@ -2775,6 +2777,22 @@
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBzNzZTOWhuTDlEeFNyeUg0ZU5XcEE1R1gtdERjUHB2VWRxZ0VQS2l6enU0YjBOUk9ZSVhablQtY1U3MjhOdS1YbDRKdw?oc=5",
       "published_at": "2027-01-01T23:40+01:00",
       "impact": 2
+    },
+    {
+      "id": "cbccdf1e9a0c1355",
+      "title_original": "Apple Stock Is Treading Water - But This AAPL Play Has Made Serious Money",
+      "title_pl": "Akcje Apple stąpają po wodzie – ale ta gra AAPL zarobiła poważne pieniądze",
+      "url": "https://www.barchart.com/story/news/9506594/apple-stock-is-treading-water-but-this-aapl-play-has-made-serious-money?.tsrc=rss",
+      "published_at": "2027-01-01T18:29+01:00",
+      "impact": 2
+    },
+    {
+      "id": "449d16e99a7303c5",
+      "title_original": "Shafaq News..Iran reports supertanker explosions near Hormuz",
+      "title_pl": "Shafaq News.Iran donosi o eksplozjach supertankowców w pobliżu Ormuz",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVDhqMi0tbXJndkp3RHpyY08yYzhEUlU1R0x0TGNJUDZCcGNRRDREZEJBOGNNRVZVbDJNM2thQWVzeWZySndnVXRPdURaN2dfVUxmU1V2QjNEVUFWeDd4eFlXRDlIUWhNVVEtZjNoMlJuelNkYVpza2J6cHNrZ3A5YQ?oc=5",
+      "published_at": "2027-01-01T13:46+01:00",
+      "impact": 3
     }
   ],
   "push_retry": {}
