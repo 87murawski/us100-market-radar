@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-02T10:31:14+00:00",
+  "updated_at": "2027-01-02T10:35:46+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -679,7 +679,8 @@
     "ffdb962dc0ba0286": "2027-01-02T09:25:51+00:00",
     "d00b981c7f555b82": "2027-01-02T09:31:19+00:00",
     "68905e7d9613294d": "2027-01-02T10:10:57+00:00",
-    "c53a01c3d92004e9": "2027-01-02T10:25:47+00:00"
+    "c53a01c3d92004e9": "2027-01-02T10:25:47+00:00",
+    "bc9cb4493d912096": "2027-01-02T10:35:46+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -1348,7 +1349,8 @@
     "New Attacks Reported on Ships Near Hormuz as Trump Discusses Iran with Xi": "Zgłoszono nowe ataki na statki w pobliżu Ormuz, gdy Trump rozmawia o Iranie z Xi",
     "2 Indian Seafarers Among 3 Missing After Supertanker Struck Near Strait Of Hormuz": "Dwóch indyjskich marynarzy wśród trzech zaginionych po uderzeniu supertankowca w pobliżu cieśniny Ormuz",
     "Another ugly day on Wall Street as rally fizzles out": "Kolejny nieprzyjemny dzień na Wall Street po zakończeniu rajdu",
-    "The Wall Street Journal reports: US military preparing for possible second attack on Cuba": "The Wall Street Journal donosi: Wojsko amerykańskie przygotowuje się do możliwego drugiego ataku na Kubę"
+    "The Wall Street Journal reports: US military preparing for possible second attack on Cuba": "The Wall Street Journal donosi: Wojsko amerykańskie przygotowuje się do możliwego drugiego ataku na Kubę",
+    "Federal Reserve raises interest rates for the 1st time since 2023 - ABC News": "Rezerwa Federalna podnosi stopy procentowe po raz pierwszy od 2023 r. - ABC News"
   },
   "notified_events": [
     {
@@ -2625,6 +2627,14 @@
       "title_pl": "WSJ: Siły zbrojne USA szykują możliwy drugi atak na Kubę",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdFhoVTJTRHJDWl9hb0ZyR25nM2lhSFdLM2dhQ1Z5T1l1bDltaVhFM1NfdGpCNDJRY0Q5dmVsQ0kwdFFOMEE4bFpyb0dhVjczc0VLUGhEaGtDUV9ENzZpZGUzTmZscGt3SHBEVDRfcGRGMjFPU25kNmFHUnpOU1dFT1UySDJiWWlCOTNrNEtzRzVNV0xtZkx1NGJuTDUxWnI0a3hZcUlIQWw3b3JZT3c?oc=5",
       "published_at": "2027-01-02T11:00+01:00",
+      "impact": 2
+    },
+    {
+      "id": "bc9cb4493d912096",
+      "title_original": "Federal Reserve raises interest rates for the 1st time since 2023 - ABC News",
+      "title_pl": "Rezerwa Federalna podnosi stopy procentowe po raz pierwszy od 2023 r. - ABC News",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYktxZlJxRVNrdUZFRWViQjVMLUh3OGJwNGhrVFpJY2E5QTAyajNfcnFSb09rZUVkSnVMUHd4WkpsYktvZGczX05nRzVhSTdKNWtfU2hWb09IYnNQQ01tTlMwMV95YzJkbWVDMklwZ19XMC1RNmVsckpGS3FpNUpiRlUxZkVtNXk5NE5YRnpBSTI4eEhVOWxaUlBzZDlxb3p1ZVBFeHFR0gGrAUFVX3lxTFBrZzU3UXhjRlBBblFYNzJZZ3dINVFwMnpIOFQwRlJ1NmRTa3JNUGlkamJyS08wRjM5UlFuMkRJcHAtUEQxYjF3b2Yyc2E2V1hOOEhQRHRPckpidllEOHpLRG9VUTFxSUwyaE95SzNNZ0pkemQwQkNBYkZPbTBpN0ZMYTBWU25nT3FrUVNNal9Eb0lCNnJwZTVFUVVhM0dDRlMzQ1pQTF8xRTV6bw?oc=5",
+      "published_at": "2027-01-02T10:42+01:00",
       "impact": 2
     }
   ],

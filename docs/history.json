@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2027-01-02T11:25:47+01:00",
-  "updated_label": "Historia zaktualizowana: 02.01.2027 11:25 (czas PL)",
+  "updated_at": "2027-01-02T11:35:46+01:00",
+  "updated_label": "Historia zaktualizowana: 02.01.2027 11:35 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2027-01-02T09:46:00+00:00",
   "last_headline_attempt_at": "2027-01-02T09:46:00+00:00",
@@ -26,6 +26,26 @@
       "source": "Google News Nasdaq / commonspace.eu",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdFhoVTJTRHJDWl9hb0ZyR25nM2lhSFdLM2dhQ1Z5T1l1bDltaVhFM1NfdGpCNDJRY0Q5dmVsQ0kwdFFOMEE4bFpyb0dhVjczc0VLUGhEaGtDUV9ENzZpZGUzTmZscGt3SHBEVDRfcGRGMjFPU25kNmFHUnpOU1dFT1UySDJiWWlCOTNrNEtzRzVNV0xtZkx1NGJuTDUxWnI0a3hZcUlIQWw3b3JZT3c?oc=5",
       "ai": "gemini"
+    },
+    {
+      "id": "bc9cb4493d912096",
+      "title_pl": "Rezerwa Federalna podnosi stopy procentowe po raz pierwszy od 2023 r. - ABC News",
+      "title_original": "Federal Reserve raises interest rates for the 1st time since 2023 - ABC News",
+      "summary_pl": "Istotna wiadomość rynkowa (Google News Fed / Breaking News, Latest News and Videos) – warto obserwować reakcję US100.",
+      "category": "MAKRO",
+      "impact": 2,
+      "direction": "SPADKOWY",
+      "wplyw": 2,
+      "wplyw_pl": "niski",
+      "wplyw_powod": "decyzja Fed (spóźniona, agregator)",
+      "wplyw_spozniona": true,
+      "pierwsza_publikacja": "2027-01-02T10:35+00:00",
+      "sentiment_pl": "NIEKORZYSTNA",
+      "published_at": "2027-01-02T10:42+01:00",
+      "datetime_pl": "02.01.2027 10:42",
+      "source": "Google News Fed / Breaking News, Latest News and Videos",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYktxZlJxRVNrdUZFRWViQjVMLUh3OGJwNGhrVFpJY2E5QTAyajNfcnFSb09rZUVkSnVMUHd4WkpsYktvZGczX05nRzVhSTdKNWtfU2hWb09IYnNQQ01tTlMwMV95YzJkbWVDMklwZ19XMC1RNmVsckpGS3FpNUpiRlUxZkVtNXk5NE5YRnpBSTI4eEhVOWxaUlBzZDlxb3p1ZVBFeHFR0gGrAUFVX3lxTFBrZzU3UXhjRlBBblFYNzJZZ3dINVFwMnpIOFQwRlJ1NmRTa3JNUGlkamJyS08wRjM5UlFuMkRJcHAtUEQxYjF3b2Yyc2E2V1hOOEhQRHRPckpidllEOHpLRG9VUTFxSUwyaE95SzNNZ0pkemQwQkNBYkZPbTBpN0ZMYTBWU25nT3FrUVNNal9Eb0lCNnJwZTVFUVVhM0dDRlMzQ1pQTF8xRTV6bw?oc=5",
+      "ai": "fallback"
     },
     {
       "id": "da0d197c771dd210",
@@ -4356,9 +4376,9 @@
     {
       "date": "2027-01-02",
       "date_pl": "sobota, 02.01.2027",
-      "headline_pl": "Trump ogłasza nowe naloty USA na Iran w odpowiedzi na odwet Teheranu",
+      "headline_pl": "Trump ogłasza nowe naloty USA na Iran w odpowiedzi na odwet Teheranu; Rezerwa Federalna podnosi stopy procentowe po raz pierwszy od 2023 r.",
       "headline_source": "fallback",
-      "items_sig": "f08ec697390c",
+      "items_sig": "35e3da0fd3ed",
       "items": [
         {
           "id": "68905e7d9613294d",
@@ -4379,6 +4399,26 @@
           "source": "Google News Nasdaq / commonspace.eu",
           "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdFhoVTJTRHJDWl9hb0ZyR25nM2lhSFdLM2dhQ1Z5T1l1bDltaVhFM1NfdGpCNDJRY0Q5dmVsQ0kwdFFOMEE4bFpyb0dhVjczc0VLUGhEaGtDUV9ENzZpZGUzTmZscGt3SHBEVDRfcGRGMjFPU25kNmFHUnpOU1dFT1UySDJiWWlCOTNrNEtzRzVNV0xtZkx1NGJuTDUxWnI0a3hZcUlIQWw3b3JZT3c?oc=5",
           "ai": "gemini"
+        },
+        {
+          "id": "bc9cb4493d912096",
+          "title_pl": "Rezerwa Federalna podnosi stopy procentowe po raz pierwszy od 2023 r. - ABC News",
+          "title_original": "Federal Reserve raises interest rates for the 1st time since 2023 - ABC News",
+          "summary_pl": "Istotna wiadomość rynkowa (Google News Fed / Breaking News, Latest News and Videos) – warto obserwować reakcję US100.",
+          "category": "MAKRO",
+          "impact": 2,
+          "direction": "SPADKOWY",
+          "wplyw": 2,
+          "wplyw_pl": "niski",
+          "wplyw_powod": "decyzja Fed (spóźniona, agregator)",
+          "wplyw_spozniona": true,
+          "pierwsza_publikacja": "2027-01-02T10:35+00:00",
+          "sentiment_pl": "NIEKORZYSTNA",
+          "published_at": "2027-01-02T10:42+01:00",
+          "datetime_pl": "02.01.2027 10:42",
+          "source": "Google News Fed / Breaking News, Latest News and Videos",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYktxZlJxRVNrdUZFRWViQjVMLUh3OGJwNGhrVFpJY2E5QTAyajNfcnFSb09rZUVkSnVMUHd4WkpsYktvZGczX05nRzVhSTdKNWtfU2hWb09IYnNQQ01tTlMwMV95YzJkbWVDMklwZ19XMC1RNmVsckpGS3FpNUpiRlUxZkVtNXk5NE5YRnpBSTI4eEhVOWxaUlBzZDlxb3p1ZVBFeHFR0gGrAUFVX3lxTFBrZzU3UXhjRlBBblFYNzJZZ3dINVFwMnpIOFQwRlJ1NmRTa3JNUGlkamJyS08wRjM5UlFuMkRJcHAtUEQxYjF3b2Yyc2E2V1hOOEhQRHRPckpidllEOHpLRG9VUTFxSUwyaE95SzNNZ0pkemQwQkNBYkZPbTBpN0ZMYTBWU25nT3FrUVNNal9Eb0lCNnJwZTVFUVVhM0dDRlMzQ1pQTF8xRTV6bw?oc=5",
+          "ai": "fallback"
         },
         {
           "id": "da0d197c771dd210",
