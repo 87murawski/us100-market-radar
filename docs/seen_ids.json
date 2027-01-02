@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-02T09:25:51+00:00",
+  "updated_at": "2027-01-02T09:31:19+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -676,7 +676,8 @@
     "5c78a15492a2aa92": "2027-01-02T07:45:56+00:00",
     "6c2a8a3f687ad123": "2027-01-02T08:25:49+00:00",
     "80543fb2dd2bc333": "2027-01-02T09:16:18+00:00",
-    "ffdb962dc0ba0286": "2027-01-02T09:25:51+00:00"
+    "ffdb962dc0ba0286": "2027-01-02T09:25:51+00:00",
+    "d00b981c7f555b82": "2027-01-02T09:31:19+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -1342,7 +1343,9 @@
     "Iran Claims Mines Set Four Oil Tankers Ablaze Near Strait of Hormuz": "Iran twierdzi, że miny spowodowały pożar czterech tankowców w pobliżu Cieśniny Ormuz",
     "Two tankers hit sea mines in Strait of Hormuz": "Dwa tankowce trafiły na miny morskie w Cieśninie Ormuz",
     "Microsoft AI CEO Mustafa Suleyman says Microsoft's chip matches Nvidia's GB300 at about 70% of the cost": "Dyrektor generalny Microsoft AI, Mustafa Suleyman, twierdzi, że chip Microsoftu dorównuje GB300 Nvidii za około 70% ceny",
-    "New Attacks Reported on Ships Near Hormuz as Trump Discusses Iran with Xi": "Zgłoszono nowe ataki na statki w pobliżu Ormuz, gdy Trump rozmawia o Iranie z Xi"
+    "New Attacks Reported on Ships Near Hormuz as Trump Discusses Iran with Xi": "Zgłoszono nowe ataki na statki w pobliżu Ormuz, gdy Trump rozmawia o Iranie z Xi",
+    "2 Indian Seafarers Among 3 Missing After Supertanker Struck Near Strait Of Hormuz": "Dwóch indyjskich marynarzy wśród trzech zaginionych po uderzeniu supertankowca w pobliżu cieśniny Ormuz",
+    "Another ugly day on Wall Street as rally fizzles out": "Kolejny nieprzyjemny dzień na Wall Street po zakończeniu rajdu"
   },
   "notified_events": [
     {
@@ -1517,14 +1520,6 @@
       "url": "https://www.investing.com/news/stock-market-news/cybersecurity-stocks-extend-rally-as-google-anthropic-incidents-spark-alarm-5108540",
       "published_at": "2026-12-31T10:37+01:00",
       "impact": 3
-    },
-    {
-      "id": "65ded1cf657f8ae6",
-      "title_original": "Broadcom Climbs 15% as Nvidia and Chip ETF Slide",
-      "title_pl": "Broadcom rośnie o 15%, podczas gdy Nvidia i ETF-y na chipy spadają",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQ0o4WWpvdGhmaHBRQUpISXBEWEVWXzRrdGg2d3UtWTJNZ1pYZllrN3I1cllhcHdhd0FNNDFuaUNPam1aZWtVbjhZR3B5UzJxUU5PNDViMTVGX1VDZXl3NEhyMjZsM2Y2V2VRdUNleFdmbkhYQTJZbjdPMUxZU0pyRllBQjBFY21qVkd0SEF5NA?oc=5",
-      "published_at": "2026-12-31T10:29+01:00",
-      "impact": 1
     },
     {
       "id": "85586466e308011e",
