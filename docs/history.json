@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "updated_at": "2027-01-02T13:15:57+01:00",
-  "updated_label": "Historia zaktualizowana: 02.01.2027 13:15 (czas PL)",
+  "updated_at": "2027-01-02T13:21:00+01:00",
+  "updated_label": "Historia zaktualizowana: 02.01.2027 13:21 (czas PL)",
   "retention_days": 30,
   "last_headline_ai_at": "2027-01-02T11:40:56+00:00",
   "last_headline_attempt_at": "2027-01-02T11:40:56+00:00",
@@ -9,7 +9,7 @@
   "items": [
     {
       "id": "9e03c9fe3bffd53e",
-      "title_pl": "Ryzyko żeglugi Hormuz rośnie, gdy Stany Zjednoczone zawieszają wsparcie w zakresie bezpieczeństwa statków",
+      "title_pl": "Wzrasta ryzyko żeglugowe w Cieśninie Ormuz po zawieszeniu wsparcia USA",
       "title_original": "Hormuz shipping risks mount as U.S. suspends vessel security support",
       "summary_pl": "Doszło do incydentu zagrażającego żegludze w rejonie Cieśniny Ormuz. Ryzyko zakłóceń dostaw i droższej ropy jest niekorzystne dla US100.",
       "category": "WAŻNE",
@@ -25,7 +25,7 @@
       "datetime_pl": "02.01.2027 13:03",
       "source": "Investing.com Economy",
       "url": "https://www.investing.com/news/economy-news/hormuz-shipping-risks-mount-as-us-suspends-vessel-security-support-5109748",
-      "ai": "fallback"
+      "ai": "gemini"
     },
     {
       "id": "68905e7d9613294d",
@@ -49,9 +49,9 @@
     },
     {
       "id": "bc9cb4493d912096",
-      "title_pl": "Rezerwa Federalna podnosi stopy procentowe po raz pierwszy od 2023 roku",
+      "title_pl": "Federal Reserve podnosi stopy procentowe po raz pierwszy od 2023 roku",
       "title_original": "Federal Reserve raises interest rates for the 1st time since 2023 - ABC News",
-      "summary_pl": "Zacieśnianie polityki pieniężnej przez Fed negatywnie wpływa na wyceny spółek wzrostowych i technologicznych.",
+      "summary_pl": "Wyższe stopy procentowe podnoszą koszt kapitału, co negatywnie wpływa na wyceny spółek wzrostowych wchodzących w skład US100.",
       "category": "MAKRO",
       "impact": 2,
       "direction": "SPADKOWY",
@@ -4396,13 +4396,13 @@
     {
       "date": "2027-01-02",
       "date_pl": "sobota, 02.01.2027",
-      "headline_pl": "Trump ogłasza nowe naloty USA na Iran w odpowiedzi na odwet Teheranu; Rezerwa Federalna podnosi stopy procentowe po raz pierwszy od 2023 roku",
+      "headline_pl": "Trump ogłasza nowe naloty USA na Iran w odpowiedzi na odwet Teheranu; Wzrasta ryzyko żeglugowe w Cieśninie Ormuz po zawieszeniu wsparcia USA",
       "headline_source": "fallback",
-      "items_sig": "b95aff67dbc8",
+      "items_sig": "afd88403eb0c",
       "items": [
         {
           "id": "9e03c9fe3bffd53e",
-          "title_pl": "Ryzyko żeglugi Hormuz rośnie, gdy Stany Zjednoczone zawieszają wsparcie w zakresie bezpieczeństwa statków",
+          "title_pl": "Wzrasta ryzyko żeglugowe w Cieśninie Ormuz po zawieszeniu wsparcia USA",
           "title_original": "Hormuz shipping risks mount as U.S. suspends vessel security support",
           "summary_pl": "Doszło do incydentu zagrażającego żegludze w rejonie Cieśniny Ormuz. Ryzyko zakłóceń dostaw i droższej ropy jest niekorzystne dla US100.",
           "category": "WAŻNE",
@@ -4418,7 +4418,7 @@
           "datetime_pl": "02.01.2027 13:03",
           "source": "Investing.com Economy",
           "url": "https://www.investing.com/news/economy-news/hormuz-shipping-risks-mount-as-us-suspends-vessel-security-support-5109748",
-          "ai": "fallback"
+          "ai": "gemini"
         },
         {
           "id": "68905e7d9613294d",
@@ -4442,9 +4442,9 @@
         },
         {
           "id": "bc9cb4493d912096",
-          "title_pl": "Rezerwa Federalna podnosi stopy procentowe po raz pierwszy od 2023 roku",
+          "title_pl": "Federal Reserve podnosi stopy procentowe po raz pierwszy od 2023 roku",
           "title_original": "Federal Reserve raises interest rates for the 1st time since 2023 - ABC News",
-          "summary_pl": "Zacieśnianie polityki pieniężnej przez Fed negatywnie wpływa na wyceny spółek wzrostowych i technologicznych.",
+          "summary_pl": "Wyższe stopy procentowe podnoszą koszt kapitału, co negatywnie wpływa na wyceny spółek wzrostowych wchodzących w skład US100.",
           "category": "MAKRO",
           "impact": 2,
           "direction": "SPADKOWY",
