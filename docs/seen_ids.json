@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-02T05:25:48+00:00",
+  "updated_at": "2027-01-02T05:31:15+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -2641,7 +2641,7 @@
     {
       "id": "ddce7dbb7c41bc84",
       "title_original": "UK temporarily withdraws diplomats from Iran as war escalation concerns mount",
-      "title_pl": "Wielka Brytania tymczasowo wycofuje dyplomatów z Iranu w obawie przed eskalacją",
+      "title_pl": "Wielka Brytania tymczasowo wycofuje dyplomatów z Iranu",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPOEJXazBzYjdrSTBjN1NObk55ZGdFOWtLeEFNZnQ3MzFPMFYtWG1icWJldnY0dDU5NFhLak5RN2dSZXg0TDdPeDdrcmF0eVlZRU1udmY1bGRQZlRKaHE2eTYtYS1DNGNaeU1GYnduOU9ERnZxSXJ3RlQ5aVZEc1J3NVc1NW9WLUJLcFNETDhyV202R0RwRzl0UVo2Zll0bGVGcm5UNDRB?oc=5",
       "published_at": "2027-01-01T20:01+01:00",
       "impact": 1
@@ -2649,7 +2649,7 @@
     {
       "id": "d16f9ef7ef5ab68c",
       "title_original": "Foxconn cooperating with probe after report of Nvidia chip theft",
-      "title_pl": "Foxconn współpracuje w śledztwie po doniesieniach o kradzieży chipów Nvidia",
+      "title_pl": "Foxconn współpracuje w śledztwie ws. kradzieży chipów Nvidia",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBzNzZTOWhuTDlEeFNyeUg0ZU5XcEE1R1gtdERjUHB2VWRxZ0VQS2l6enU0YjBOUk9ZSVhablQtY1U3MjhOdS1YbDRKdw?oc=5",
       "published_at": "2027-01-01T23:40+01:00",
       "impact": 2
@@ -2689,7 +2689,7 @@
     {
       "id": "022b1ea11f1c5988",
       "title_original": "Trump says the U.S. has launched airstrikes against Iran",
-      "title_pl": "Trump twierdzi, że USA przeprowadziły naloty na Iran",
+      "title_pl": "Trump ogłasza, że USA przeprowadziły naloty na Iran",
       "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
       "published_at": "2027-01-02T01:25+01:00",
       "impact": 3
@@ -2713,7 +2713,7 @@
     {
       "id": "9c2810fd7d2d0776",
       "title_original": "US raises tariff on Canadian autos, intensifying trade war",
-      "title_pl": "Stany Zjednoczone podnoszą cła na kanadyjskie samochody, zaostrzając wojnę handlową",
+      "title_pl": "USA podnoszą cła na kanadyjskie auta, nasilając wojnę handlową",
       "url": "https://www.investing.com/news/economy-news/us-raises-tariff-on-canadian-passenger-vehicles-to-35-from-25-5109303",
       "published_at": "2027-01-01T10:48+01:00",
       "impact": 4
@@ -2721,7 +2721,7 @@
     {
       "id": "3d059364f9badf9d",
       "title_original": "NVIDIA Stock And California Tech Shares After The Tax Fight ముగ",
-      "title_pl": "Akcje Nvidii i kalifornijskich spółek technologicznych po walce o podatki",
+      "title_pl": "Akcje kalifornijskich spółek technologicznych po walce podatkowej",
       "url": "https://finance.yahoo.com/technology/articles/nvidia-stock-california-tech-shares-001231102.html?.tsrc=rss",
       "published_at": "2027-01-02T01:12+01:00",
       "impact": 2
