@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-02T00:35:49+00:00",
+  "updated_at": "2027-01-02T00:40:57+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -644,7 +644,10 @@
     "f1dc38d66ac006f4": "2027-01-02T00:25:45+00:00",
     "2c0a6712654ceda0": "2027-01-02T00:31:17+00:00",
     "2921d7b28beae74a": "2027-01-02T00:31:17+00:00",
-    "022b1ea11f1c5988": "2027-01-02T00:35:49+00:00"
+    "022b1ea11f1c5988": "2027-01-02T00:35:49+00:00",
+    "df78e2d8d4ec632b": "2027-01-02T00:40:57+00:00",
+    "cfa5af08c6e44444": "2027-01-02T00:40:57+00:00",
+    "15474c32821d42a5": "2027-01-02T00:40:57+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -1275,7 +1278,12 @@
     "Wall Street Stocks Fall as Oil and Treasury Yields Surge": "Spadek akcji na Wall Street w związku ze wzrostem cen ropy naftowej i rentowności obligacji skarbowych",
     "Iraq Secures U.S. Agreement to Resume Oil Exports Through Strait of Hormuz as War Losses Reach $60 Billion": "Irak uzyskał zgodę USA na wznowienie eksportu ropy naftowej przez Cieśninę Ormuzką, gdy straty wojenne sięgnęły 60 mld USD",
     "Two oil tankers hit naval mines and catch fire in eastern Strait of Hormuz, Iranian Navy says": "Według irańskiej marynarki wojennej dwa tankowce uderzyły w miny morskie i zajęły się ogniem we wschodniej części Cieśniny Ormuz.",
-    "Trump says the U.S. has launched airstrikes against Iran": "Trump mówi, że USA rozpoczęły ataki lotnicze na Iran"
+    "Trump says the U.S. has launched airstrikes against Iran": "Trump mówi, że USA rozpoczęły ataki lotnicze na Iran",
+    "Asian markets gain despite US strikes on Cuba": "Rynki azjatyckie rosną pomimo ataków USA na Kubę",
+    "US tariff move deepens global supply concerns for copper futures market": "Decyzja USA dotycząca ceł pogłębia obawy o globalne dostawy na rynku kontraktów terminowych na miedź",
+    "US Stocks Log Worst Final Trading Day in Over a Decade as $81 Oil and 15% Copper Tariff Hit Wall Street": "Najgorszy od ponad dekady ostatni dzień sesji na giełdzie amerykańskiej, gdy cena ropy na poziomie 81 USD i 15-procentowe cło na miedź uderzyły w Wall Street",
+    "Trump’s Higher Auto Tariffs Create New Trade Dilemma for Carney": "Wyższe cła na samochody nałożone przez Trumpa stawiają Carney’a przed nowym dylematem handlowym",
+    "Tariffs Are Reshaping Steel Stocks and Nucor Stock Is Right At The Center": "Cła zmieniają sytuację akcji spółek stalowych, a akcje Nucor są w samym centrum tych zmian"
   },
   "notified_events": [
     {
