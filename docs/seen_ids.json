@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-02T05:31:15+00:00",
+  "updated_at": "2027-01-02T05:35:46+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -1466,14 +1466,6 @@
     }
   ],
   "seen_news": [
-    {
-      "id": "a818cfb706088778",
-      "title_original": "Chinese copper stocks surge as U.S. tariff decision lifts metal prices",
-      "title_pl": "Chińskie spółki miedziowe rosną po decyzji USA o cłach",
-      "url": "https://www.investing.com/news/stock-market-news/chinese-copper-stocks-surge-as-us-tariff-decision-lifts-metal-prices-5108460",
-      "published_at": "2026-12-31T06:32+01:00",
-      "impact": 2
-    },
     {
       "id": "988a30a5a103371a",
       "title_original": "Anthropic Jumped 13% Before Joining the Nasdaq-100, Then Fell 4.2% on Day One",
