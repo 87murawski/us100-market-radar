@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-02T10:55:48+00:00",
+  "updated_at": "2027-01-02T11:01:32+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -1492,14 +1492,6 @@
     }
   ],
   "seen_news": [
-    {
-      "id": "773b83909171d748",
-      "title_original": "Stocks: R.I.P. Santa Rally, killed by drama from Washington via copper tariffs, war, and the Fed",
-      "title_pl": "Rajd Świętego Mikołaja przerwany przez Waszyngton",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQYWtsM3g2OTJSYklYZmdjRV9pZm1NQWJrbHNGLVExYXRiSWtJR25jdGlTdTRSY24xSUx5dzBURVNTTllSb1RQZTRnZHFRWHpZNTF1cmE5N2dHSmo3MjBEb08yY0JSNXE5ZS1vLThvQzdBY2Q1V045dmV4Q3B2eG5hcHdSekNSY3o2U2ZJeVBpZFhnVEw3a1RmSGpRNEloXzB2ZEJvNA?oc=5",
-      "published_at": "2026-12-31T11:57+01:00",
-      "impact": 2
-    },
     {
       "id": "b6da8077e415e27d",
       "title_original": "U.S. stock futures slip as hawkish Fed minutes, AI worries cloud 26’ final session",
