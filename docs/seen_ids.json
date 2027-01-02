@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-02T08:40:58+00:00",
+  "updated_at": "2027-01-02T08:46:00+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -1337,7 +1337,8 @@
     "US restricts China's access to AI chips after Nvidia row, puts trade truce at risk": "Stany Zjednoczone ograniczają Chinom dostęp do chipów AI po sporze z firmą Nvidia, co zagraża zawieszeniu broni w handlu",
     "Two Indian sailors missing after projectile hits oil tanker in Strait of Hormuz": "Dwóch indyjskich marynarzy zaginęło po trafieniu pociskiem tankowca w Cieśninie Ormuz",
     "Indian sailor killed in attack on commercial vessel in Strait of Hormuz": "Indyjski marynarz zginął w ataku na statek handlowy w Cieśninie Ormuz",
-    "Iran Claims Mines Set Four Oil Tankers Ablaze Near Strait of Hormuz": "Iran twierdzi, że miny spowodowały pożar czterech tankowców w pobliżu Cieśniny Ormuz"
+    "Iran Claims Mines Set Four Oil Tankers Ablaze Near Strait of Hormuz": "Iran twierdzi, że miny spowodowały pożar czterech tankowców w pobliżu Cieśniny Ormuz",
+    "Two tankers hit sea mines in Strait of Hormuz": "Dwa tankowce trafiły na miny morskie w Cieśninie Ormuz"
   },
   "notified_events": [
     {
