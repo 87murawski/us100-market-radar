@@ -2,6 +2,10 @@
 from __future__ import annotations
 
 import hashlib
+import html
+import ipaddress
+import json
+from html.parser import HTMLParser
 import re
 import threading
 import urllib.parse
@@ -120,8 +124,232 @@ def find_original(n, data):
             originals.append(published)
     return min(originals) if originals else None
 
+FED_FEED = "https://www.federalreserve.gov/feeds/press_monetary.xml"
+FED_DECISION = re.compile(
+    r"^(?:(?:breaking|update)\s*:\s*)?(?:the\s+)?"
+    r"(?:(?:u\.?s\.?|american)\s+)?(?:federal reserve|fed|fomc|federal open market committee)\s+"
+    r"(?:(?:has|had|just|again|unanimously)\s+)*"
+    r"(?:"
+    r"(?:raises?|raised|hikes?|hiked|cuts?|lowers?|lowered|reduces?|reduced|increases?|increased|"
+    r"holds?|held|keeps?|kept|leaves?|left|maintains?|maintained)\s+"
+    r"(?:(?:its|the|benchmark|key|main|short-term|overnight|federal funds|us|u\.s\.)\s+)*"
+    r"(?:interest rates?|rates?|borrowing costs)"
+    r"|"
+    r"(?:announces?|announced|approves?|approved|delivers?|delivered)\s+"
+    r"(?:(?:a|an|another|new|first|second|third|quarter-point|half-point)\s+)*"
+    r"(?:interest[- ]rate|rate)\s+(?:hike|cut|increase|reduction|hold)"
+    r")\b", re.I)
+
+FED_LOADED = False
+FED_DATA = None
+FED_ERROR = None
+FED_LOCK = threading.Lock()
+HOST_FAILURES = {}
+VERSION = 2
+PHONE_CHECKED = set()
+FED_CHECKED = set()
+
+def fed_decision(n):
+    t = headline(n)
+    if not FED_DECISION.search(t):
+        return False
+    return not re.search(
+        r"\?|\b(?:emergency|unscheduled|intermeeting|inter-meeting|forecasts?|expectations?|"
+        r"projections?|not|denies|denied)\b", t, re.I)
+
+def scheduled_fed(u, current):
+    docs = getattr(u, "DOCS", None)
+    if not docs:
+        return False
+    try:
+        import json
+        from pathlib import Path
+        data = json.loads((Path(docs) / "calendar.json").read_text(encoding="utf-8"))
+        for e in data.get("events") or []:
+            title = str(e.get("title_pl") or "")
+            if "decyzja fed" in title.lower() or "fomc" in title.lower():
+                when = dt(e.get("time_utc"))
+                if when and timedelta(hours=-2) <= current - when <= timedelta(days=7):
+                    return True
+    except Exception:
+        pass
+    return False
+
+def fed_original(u, n, now):
+    global FED_LOADED, FED_DATA, FED_ERROR
+    current = dt(n.get("_published") or n.get("published") or n.get("published_at"))
+    if current is None:
+        return None
+    with FED_LOCK:
+        if not FED_LOADED:
+            FED_LOADED = True
+            try:
+                FED_DATA = u.http_get(FED_FEED, timeout=8)
+            except Exception as exc:
+                FED_ERROR = exc
+        if FED_ERROR is not None:
+            raise FED_ERROR
+        data = FED_DATA
+    root = ET.fromstring(data)
+    decisions = []
+    recent_monetary = []
+    for el in root.iter("item"):
+        title = str(el.findtext("title") or "").strip()
+        published = dt(el.findtext("pubDate"))
+        if not published:
+            continue
+        low = title.lower()
+        if "fomc statement" in low or ("federal open market committee" in low and "statement" in low):
+            decisions.append(published)
+        if low.startswith("minutes of") or "tentative schedule" in low:
+            continue
+        # Każdy inny świeży komunikat monetarny może opisywać nadzwyczajną decyzję.
+        if now - published < timedelta(days=7) or current - published < timedelta(days=7):
+            recent_monetary.append(published)
+    if not decisions:
+        raise ValueError("Brak decyzji FOMC w oficjalnym kanale Fed")
+    latest = max(decisions)
+    if recent_monetary or scheduled_fed(u, current):
+        return None
+    if current - latest >= timedelta(days=7):
+        return latest
+    return None
+
+def direct_url(n):
+    url = str(n.get("url") or n.get("link") or "").strip()
+    try:
+        p = urllib.parse.urlsplit(url)
+        host = (p.hostname or "").lower()
+        if p.scheme not in ("http", "https") or not host or p.username or p.password:
+            return ""
+        if host == "google.com" or host.endswith(".google.com"):
+            return ""
+        if "." not in host or host.endswith((".local", ".localhost", ".internal")):
+            return ""
+        try:
+            ipaddress.ip_address(host)
+            return ""
+        except ValueError:
+            pass
+        return url
+    except ValueError:
+        return ""
+
+class ArticlePage(HTMLParser):
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.meta = {}
+        self.scripts = []
+        self.capture = False
+        self.buffer = []
+
+    def handle_starttag(self, tag, attrs):
+        a = {str(k).lower(): v for k, v in attrs if k and v is not None}
+        if tag.lower() == "meta":
+            name = (a.get("property") or a.get("name") or a.get("itemprop") or "").lower()
+            if name in ("og:title", "twitter:title", "article:published_time", "datepublished"):
+                self.meta.setdefault(name, a.get("content") or "")
+        elif tag.lower() == "script" and a.get("type", "").lower().split(";")[0].strip() == "application/ld+json":
+            self.capture = True
+            self.buffer = []
+
+    def handle_data(self, data):
+        if self.capture:
+            self.buffer.append(data)
+
+    def handle_endtag(self, tag):
+        if tag.lower() == "script" and self.capture:
+            self.scripts.append("".join(self.buffer))
+            self.capture = False
+            self.buffer = []
+
+def title_matches(candidate, wanted):
+    candidate = html.unescape(str(candidate or "")).strip()
+    a, b = norm(candidate), norm(wanted)
+    if not a or not b:
+        return False
+    if a == b:
+        return True
+    for sep in (" | ", " - ", " – ", " — "):
+        if sep in candidate:
+            left, right = candidate.rsplit(sep, 1)
+            if norm(left) == b and 0 < len(right) <= 45:
+                return True
+    return False
+
+def page_original(n, data):
+    current = dt(n.get("_published") or n.get("published") or n.get("published_at"))
+    if current is None:
+        return None
+    if isinstance(data, bytes):
+        data = data.decode("utf-8", errors="ignore")
+    page = ArticlePage()
+    page.feed(data)
+    t = headline(n)
+    dates = []
+    live = []
+
+    def walk(obj):
+        if isinstance(obj, list):
+            for x in obj:
+                walk(x)
+        elif isinstance(obj, dict):
+            types = obj.get("@type") or []
+            if isinstance(types, str):
+                types = [types]
+            types = [str(x) for x in types] if isinstance(types, list) else []
+            if any(x.endswith("Article") or x in ("BlogPosting", "LiveBlogPosting") for x in types):
+                if any(title_matches(obj.get(k), t) for k in ("headline", "name") if isinstance(obj.get(k), str)):
+                    published = parse_page_date(obj.get("datePublished"))
+                    if published:
+                        dates.append(published)
+                    if "LiveBlogPosting" in types:
+                        modified = parse_page_date(obj.get("dateModified"))
+                        if modified:
+                            dates.append(modified)
+            for v in obj.values():
+                if isinstance(v, (dict, list)):
+                    walk(v)
+
+    for script in page.scripts:
+        try:
+            walk(json.loads(script))
+        except (ValueError, TypeError, RecursionError):
+            continue
+    if any(title_matches(page.meta.get(k), t) for k in ("og:title", "twitter:title")):
+        published = parse_page_date(page.meta.get("article:published_time") or page.meta.get("datepublished"))
+        if published:
+            dates.append(published)
+    if not dates or any(current - d < timedelta(days=7) for d in dates):
+        return None
+    return max(dates)
+
+def parse_page_date(v):
+    if not isinstance(v, str):
+        return None
+    v = re.sub(r"([+-]\d{2})(\d{2})$", r"\1:\2", v.strip())
+    # Datę dzienną lub całkowicie niejednoznaczną pozostaw bez rozstrzygnięcia.
+    if not re.match(r"^\d{4}-\d{2}-\d{2}[T ]\d{2}:\d{2}", v):
+        return None
+    try:
+        d = datetime.fromisoformat(v.replace("Z", "+00:00"))
+        return d if d.tzinfo else d.replace(tzinfo=timezone.utc)
+    except ValueError:
+        return None
+
+def method(n):
+    if fed_decision(n):
+        return "fed"
+    if direct_url(n):
+        return "page"
+    return ""
+
 def reset(prev, now, enabled=True):
-    global CACHE, NOW, ENABLED, FAILURES
+    global CACHE, NOW, ENABLED, FAILURES, FED_LOADED, FED_DATA, FED_ERROR, HOST_FAILURES
+    FED_LOADED, FED_DATA, FED_ERROR = False, None, None
+    HOST_FAILURES = {}
+    PHONE_CHECKED.clear()
+    FED_CHECKED.clear()
     CACHE = {}
     NOW = now
     ENABLED = enabled
@@ -129,7 +357,7 @@ def reset(prev, now, enabled=True):
     old = ((prev or {}).get("meta") or {}).get("republication_checks") or {}
     if isinstance(old, dict):
         for k, v in old.items():
-            if not isinstance(v, dict):
+            if not isinstance(v, dict) or v.get("v") != VERSION:
                 continue
             seen = dt(v.get("s"))
             if seen and now - seen <= timedelta(days=3):
@@ -154,6 +382,9 @@ def filter_items(u, items, now, network=True):
     for n in items:
         if not eligible(n):
             continue
+        m = method(n)
+        if not m:
+            continue
         k = key_for(n)
         c = CACHE.get(k)
         checked = dt((c or {}).get("c"))
@@ -162,43 +393,63 @@ def filter_items(u, items, now, network=True):
         if c and checked:
             ttl = timedelta(days=3) if c.get("o") else (
                 timedelta(hours=1) if c.get("f") else timedelta(hours=48))
+            if m == "fed":
+                # Każdy przebieg ponownie sprawdza oficjalne komunikaty Fed.
+                if k in FED_CHECKED and now - checked < timedelta(minutes=10):
+                    continue
+                if network:
+                    pending.setdefault(k, n)
+                continue
             if now - checked < ttl:
                 continue
-        if network and len(pending) < 40:
+        if network and (len(pending) < 20 or m == "fed"):
             pending.setdefault(k, n)
 
     def check(pair):
         global FAILURES
         k, n = pair
+        m = method(n)
+        url = FED_FEED if m == "fed" else direct_url(n)
+        host = (urllib.parse.urlsplit(url).hostname or "").lower()
         with LOCK:
-            if FAILURES >= 4:
+            if HOST_FAILURES.get(host, 0) >= 2:
                 return
-        t = headline(n).replace('"', " ").strip()
-        url = "https://news.google.com/rss/search?" + urllib.parse.urlencode(
-            {"q": '"' + t + '"', "hl": "en-US", "gl": "US", "ceid": "US:en"})
+        t = headline(n).strip()
         stamp = now.isoformat(timespec="seconds")
         try:
-            data = u.http_get(url, timeout=6)
-            original = find_original(n, data)
-            rec = {"c": stamp, "s": stamp}
+            if m == "fed":
+                original = fed_original(u, n, now)
+            else:
+                original = page_original(n, u.http_get(url, timeout=6))
+            rec = {"c": stamp, "s": stamp, "v": VERSION, "m": m}
             if original:
                 rec["o"] = original.isoformat(timespec="seconds")
                 rec["t"] = t
+                with LOCK:
+                    previous = CACHE.get(k) or {}
+                    if previous.get("o") and previous.get("p"):
+                        rec["p"] = list(previous["p"])
         except Exception as exc:
             with LOCK:
                 FAILURES += 1
-                if getattr(exc, "code", None) == 429:
-                    FAILURES = 4
+                HOST_FAILURES[host] = HOST_FAILURES.get(host, 0) + 1
+                u.log("Nie udało się sprawdzić daty artykułu:", host, type(exc).__name__)
             previous = CACHE.get(k) or {}
             if previous.get("o"):
                 return
-            rec = {"c": stamp, "s": stamp, "f": 1}
+            rec = {"c": stamp, "s": stamp, "f": 1, "v": VERSION, "m": m}
         with LOCK:
             CACHE[k] = rec
 
-    if pending:
-        with ThreadPoolExecutor(max_workers=3) as pool:
-            list(pool.map(check, pending.items()))
+    # Najpierw oficjalne decyzje Fed, niezależnie od dostępności stron wydawców.
+    fed = [(k, n) for k, n in pending.items() if method(n) == "fed"]
+    pages = [(k, n) for k, n in pending.items() if method(n) != "fed"]
+    for pair in fed:
+        FED_CHECKED.add(pair[0])
+        check(pair)
+    if pages:
+        with ThreadPoolExecutor(max_workers=4) as pool:
+            list(pool.map(check, pages))
 
     blocked_titles = stale_titles()
     out = []
@@ -245,6 +496,39 @@ def blocking_applies(n, original):
     current = dt(n.get("_published") or n.get("published") or n.get("published_at"))
     return bool(original and current and current - original >= timedelta(days=7)
                 and len(norm(headline(n)).split()) >= 8)
+
+def check_phone_fed(u, variants, now):
+    """Sprawdź też nagłówki o decyzjach Fed dostępne tylko w kanałach telefonu."""
+    if not ENABLED:
+        return
+    for n in variants or []:
+        if not eligible(n) or not fed_decision(n):
+            continue
+        k = key_for(n)
+        c = CACHE.get(k) or {}
+        checked = dt(c.get("c"))
+        if checked and now - checked < timedelta(minutes=1):
+            continue
+        if k in PHONE_CHECKED:
+            continue
+        PHONE_CHECKED.add(k)
+        stamp = now.isoformat(timespec="seconds")
+        try:
+            original = fed_original(u, n, now)
+        except Exception as exc:
+            u.log("Nie udało się sprawdzić decyzji Fed:", type(exc).__name__)
+            return
+        # Zachowaj istniejące warianty, jeśli wiadomość nadal jest stara.
+        if original and c.get("o"):
+            c["c"] = stamp
+            c["s"] = stamp
+            c["o"] = original.isoformat(timespec="seconds")
+            continue
+        rec = {"c": stamp, "s": stamp, "v": VERSION, "m": "fed"}
+        if original:
+            rec["o"] = original.isoformat(timespec="seconds")
+            rec["t"] = headline(n)
+        CACHE[k] = rec
 
 def add_phone_suppressions(records, variants, current, now):
     if not ENABLED:

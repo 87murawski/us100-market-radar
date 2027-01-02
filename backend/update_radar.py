@@ -1682,11 +1682,39 @@ def _valid_translation(source: str, out: str | None) -> bool:
         "title_pl": out.strip(), "title_original": source, "translated_by": "mt"})
 
 
+# Dokładne tłumaczenia najważniejszych nagłówków na wypadek niedostępności translatora.
+KNOWN_TRANSLATIONS = {
+    "us drops its biggest non-nuclear bomb in escalating iran war":
+        "USA zrzucają największą bombę niejądrową w eskalującej wojnie z Iranem",
+    "us military drops 'mother of all bombs' on irgc-held iranian island":
+        "Armia USA zrzuca „matkę wszystkich bomb” na irańską wyspę kontrolowaną przez IRGC",
+    "us launches missile and drone strikes in iran, trump says":
+        "Trump: USA rozpoczęły ataki rakietowe i dronowe w Iranie",
+    "trump says the u.s. has launched new airstrikes against iran, as tehran retaliates":
+        "Trump mówi, że USA rozpoczęły nowe naloty na Iran, a Teheran odpowiada atakami",
+    "us and israel launch joint campaign against iran as unpopular war intensifies again":
+        "USA i Izrael rozpoczynają wspólną kampanię przeciwko Iranowi, a niepopularna wojna znów się nasila",
+}
+
+
+def known_translation(text: str) -> str | None:
+    t = (text or "").strip().replace("’", "'").replace("‘", "'").lower()
+    if t in KNOWN_TRANSLATIONS:
+        return KNOWN_TRANSLATIONS[t]
+    base, sep, suffix = t.rpartition(" - ")
+    if sep and suffix in ("reuters", "bloomberg", "bloomberg.com", "ap", "ap news", "cnbc"):
+        return KNOWN_TRANSLATIONS.get(base)
+    return None
+
+
 def translate_to_polish(text: str) -> str:
     """Google Translate, następnie MyMemory. Przy błędzie zwraca oryginał; taki tytuł nie jest publikowany."""
     text = (text or "").strip()
     if not text:
         return text
+    prepared_translation = known_translation(text)
+    if prepared_translation:
+        return prepared_translation
     if is_polish_text(text) and not title_needs_translation({"title_pl": text}):
         return text
     cached = _TRANSLATE_CACHE.get(text)
@@ -4628,6 +4656,8 @@ def _main() -> int:
     for _t, _stamp in _ev_hidden.items():
         _suppressed.pop(_t, None)
         _suppressed[_t] = _stamp
+    news_republished.check_phone_fed(
+        sys.modules[__name__], list(raw_news) + list(_phone_variants), _final_now)
     _suppressed = news_republished.add_phone_suppressions(
         _suppressed, list(raw_news) + list(_phone_variants) +
         [n for n in (prev.get("news") or []) if isinstance(n, dict)],
