@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "updated_at": "2027-01-02T02:31:21+01:00",
-  "updated_label": "Historia zaktualizowana: 02.01.2027 02:31 (czas PL)",
+  "updated_at": "2027-01-02T02:41:07+01:00",
+  "updated_label": "Historia zaktualizowana: 02.01.2027 02:41 (czas PL)",
   "retention_days": 30,
-  "last_headline_ai_at": "2027-01-01T23:41:04+00:00",
-  "last_headline_attempt_at": "2027-01-01T23:41:04+00:00",
+  "last_headline_ai_at": "2027-01-02T01:41:07+00:00",
+  "last_headline_attempt_at": "2027-01-02T01:41:07+00:00",
   "last_history_translation_at": "2026-12-30T18:05:55+00:00",
   "items": [
     {
@@ -4316,8 +4316,8 @@
     {
       "date": "2027-01-02",
       "date_pl": "sobota, 02.01.2027",
-      "headline_pl": "USA przeprowadziły naloty na Iran",
-      "headline_source": "fallback",
+      "headline_pl": "Spadek akcji na Wall Street po nalotach USA na Iran oraz w obliczu wzrostu cen ropy i rentowności obligacji",
+      "headline_source": "gemini",
       "items_sig": "cf82acd3f1e8",
       "items": [
         {
@@ -4365,8 +4365,8 @@
     {
       "date": "2027-01-01",
       "date_pl": "piątek, 01.01.2027",
-      "headline_pl": "UKMTO: niezidentyfikowany pocisk dotarł do morza w pobliżu tankowca",
-      "headline_source": "fallback",
+      "headline_pl": "Ataki na tankowce w rejonie Bliskiego Wschodu i wycofywanie personelu z Iranu wpływają na nastroje rynkowe",
+      "headline_source": "gemini",
       "items_sig": "d38ac45fb40b",
       "items": [
         {
