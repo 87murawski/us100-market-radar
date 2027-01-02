@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-02T10:21:00+00:00",
+  "updated_at": "2027-01-02T10:25:47+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -678,7 +678,8 @@
     "80543fb2dd2bc333": "2027-01-02T09:16:18+00:00",
     "ffdb962dc0ba0286": "2027-01-02T09:25:51+00:00",
     "d00b981c7f555b82": "2027-01-02T09:31:19+00:00",
-    "68905e7d9613294d": "2027-01-02T10:10:57+00:00"
+    "68905e7d9613294d": "2027-01-02T10:10:57+00:00",
+    "c53a01c3d92004e9": "2027-01-02T10:25:47+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -2005,7 +2006,7 @@
     {
       "id": "d51fbb8902985a05",
       "title_original": "Trump to impose 35% tariff on Canadian auto imports",
-      "title_pl": "Trump nałoży 35% cło na import samochodów z Kanady",
+      "title_pl": "Trump nałoży 35% cła na import aut z Kanady",
       "url": "https://www.investing.com/news/economy-news/trump-to-impose-35-tariff-on-canadian-auto-imports-5109511",
       "published_at": "2027-01-01T00:08+01:00",
       "impact": 4
@@ -2581,7 +2582,7 @@
     {
       "id": "da0d197c771dd210",
       "title_original": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
-      "title_pl": "Trump twierdzi, że USA przeprowadziły nowe naloty na Iran, podczas gdy Teheran odpowiada",
+      "title_pl": "Trump ogłasza nowe naloty USA na Iran w odpowiedzi na odwet Teheranu",
       "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
       "published_at": "2027-01-02T08:11+01:00",
       "impact": 5
@@ -2621,7 +2622,7 @@
     {
       "id": "68905e7d9613294d",
       "title_original": "The Wall Street Journal reports: US military preparing for possible second attack on Cuba",
-      "title_pl": "The Wall Street Journal donosi: Wojsko amerykańskie przygotowuje się do możliwego drugiego ataku na Kubę",
+      "title_pl": "WSJ: Siły zbrojne USA szykują możliwy drugi atak na Kubę",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdFhoVTJTRHJDWl9hb0ZyR25nM2lhSFdLM2dhQ1Z5T1l1bDltaVhFM1NfdGpCNDJRY0Q5dmVsQ0kwdFFOMEE4bFpyb0dhVjczc0VLUGhEaGtDUV9ENzZpZGUzTmZscGt3SHBEVDRfcGRGMjFPU25kNmFHUnpOU1dFT1UySDJiWWlCOTNrNEtzRzVNV0xtZkx1NGJuTDUxWnI0a3hZcUlIQWw3b3JZT3c?oc=5",
       "published_at": "2027-01-02T11:00+01:00",
       "impact": 2
