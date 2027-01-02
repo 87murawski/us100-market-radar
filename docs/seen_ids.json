@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-02T00:25:45+00:00",
+  "updated_at": "2027-01-02T00:31:17+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -641,7 +641,9 @@
     "d16f9ef7ef5ab68c": "2027-01-01T23:55:51+00:00",
     "449d16e99a7303c5": "2027-01-02T00:01:34+00:00",
     "15a4637ec93c8449": "2027-01-02T00:25:45+00:00",
-    "f1dc38d66ac006f4": "2027-01-02T00:25:45+00:00"
+    "f1dc38d66ac006f4": "2027-01-02T00:25:45+00:00",
+    "2c0a6712654ceda0": "2027-01-02T00:31:17+00:00",
+    "2921d7b28beae74a": "2027-01-02T00:31:17+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -1270,7 +1272,8 @@
     "Foxconn cooperating with probe after report of Nvidia chip theft": "Foxconn współpracuje z sondą po zgłoszeniu kradzieży chipa Nvidia",
     "Shafaq News..Iran reports supertanker explosions near Hormuz": "Shafaq News.Iran donosi o eksplozjach supertankowców w pobliżu Ormuz",
     "Wall Street Stocks Fall as Oil and Treasury Yields Surge": "Spadek akcji na Wall Street w związku ze wzrostem cen ropy naftowej i rentowności obligacji skarbowych",
-    "Iraq Secures U.S. Agreement to Resume Oil Exports Through Strait of Hormuz as War Losses Reach $60 Billion": "Irak uzyskał zgodę USA na wznowienie eksportu ropy naftowej przez Cieśninę Ormuzką, gdy straty wojenne sięgnęły 60 mld USD"
+    "Iraq Secures U.S. Agreement to Resume Oil Exports Through Strait of Hormuz as War Losses Reach $60 Billion": "Irak uzyskał zgodę USA na wznowienie eksportu ropy naftowej przez Cieśninę Ormuzką, gdy straty wojenne sięgnęły 60 mld USD",
+    "Two oil tankers hit naval mines and catch fire in eastern Strait of Hormuz, Iranian Navy says": "Według irańskiej marynarki wojennej dwa tankowce uderzyły w miny morskie i zajęły się ogniem we wschodniej części Cieśniny Ormuz."
   },
   "notified_events": [
     {
@@ -1427,22 +1430,6 @@
     }
   ],
   "seen_news": [
-    {
-      "id": "1fd9ece26a499feb",
-      "title_original": "Saudi-led coalition: intercepted ballistic missile launched by Yemen's Houthis toward Riyadh",
-      "title_pl": "Koalicja saudyjska przechwyciła rakietę balistyczną Huti wystrzeloną w stronę Rijadu",
-      "url": "https://www.financialjuice.com/News/9912307/Saudi-led-coalition-intercepted-ballistic-missile-launched-by-Yemens-Houthis-toward-Riyadh.aspx?xy=rss",
-      "published_at": "2026-12-31T01:29+01:00",
-      "impact": 3
-    },
-    {
-      "id": "7ced932ddeb54976",
-      "title_original": "US airlines urge Trump not to impose 10% tariffs on imports of Brazilian airplanes",
-      "title_pl": "Amerykańskie linie lotnicze apelują do Trumpa, by nie nakładał 10% ceł na import brazylijskich samolotów",
-      "url": "https://www.investing.com/news/stock-market-news/us-airlines-urge-trump-not-to-impose-10-tariffs-on-imports-of-brazilian-airplanes-5108389",
-      "published_at": "2026-12-31T01:30+01:00",
-      "impact": 2
-    },
     {
       "id": "4d17a537aa7eaf54",
       "title_original": "Trump weighs fresh Iran strikes as Hormuz tensions threaten escalation - report",
@@ -2805,6 +2792,14 @@
       "title_pl": "Spadek akcji na Wall Street w związku ze wzrostem cen ropy naftowej i rentowności obligacji skarbowych",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9XTkg4WkdZV2VMbWhjcS02SEVHdmpsTEV3cjFBMkJOb0RDalR4RjV0bTczZEN2MGNlY2FPN1VzRXAwZERUZkYyeWZ5bzlJbHo1NjJiZ0dzQkVFcVEwOUI3TDVn?oc=5",
       "published_at": "2027-01-02T01:13+01:00",
+      "impact": 3
+    },
+    {
+      "id": "2921d7b28beae74a",
+      "title_original": "Two oil tankers hit naval mines and catch fire in eastern Strait of Hormuz, Iranian Navy says",
+      "title_pl": "Według irańskiej marynarki wojennej dwa tankowce uderzyły w miny morskie i zajęły się ogniem we wschodniej części Cieśniny Ormuz.",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQX0NaQndhVldlT3NtLWdqWlctNlE2blhuQW1PRXhwel9BNklZelhYQ2J6M0tvWjVVd2NxSGc4Q1JGRzVkZWJfV29YU0l1anpkQ0JoY1hySEpTZGFubzlnWGlBUTFoUlloblI0M2xMd2tEbXFwdkg2cEhVVnNBUXVuTzZMRVhfOGttMFBmbU1DQUV0VjNnM3FmdFhsbjFxTmlQRzlWb2duYVprTGVyWXN6YjFuaXV4dUpaLW9Td0lMUkZ4NEhWVmtR?oc=5",
+      "published_at": "2027-01-01T13:41+01:00",
       "impact": 3
     }
   ],
