@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-02T09:20:57+00:00",
+  "updated_at": "2027-01-02T09:25:51+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -675,7 +675,8 @@
     "087af4d66fa6c6d0": "2027-01-02T07:45:56+00:00",
     "5c78a15492a2aa92": "2027-01-02T07:45:56+00:00",
     "6c2a8a3f687ad123": "2027-01-02T08:25:49+00:00",
-    "80543fb2dd2bc333": "2027-01-02T09:16:18+00:00"
+    "80543fb2dd2bc333": "2027-01-02T09:16:18+00:00",
+    "ffdb962dc0ba0286": "2027-01-02T09:25:51+00:00"
   },
   "notified": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
@@ -1339,7 +1340,9 @@
     "Two Indian sailors missing after projectile hits oil tanker in Strait of Hormuz": "Dwóch indyjskich marynarzy zaginęło po trafieniu pociskiem tankowca w Cieśninie Ormuz",
     "Indian sailor killed in attack on commercial vessel in Strait of Hormuz": "Indyjski marynarz zginął w ataku na statek handlowy w Cieśninie Ormuz",
     "Iran Claims Mines Set Four Oil Tankers Ablaze Near Strait of Hormuz": "Iran twierdzi, że miny spowodowały pożar czterech tankowców w pobliżu Cieśniny Ormuz",
-    "Two tankers hit sea mines in Strait of Hormuz": "Dwa tankowce trafiły na miny morskie w Cieśninie Ormuz"
+    "Two tankers hit sea mines in Strait of Hormuz": "Dwa tankowce trafiły na miny morskie w Cieśninie Ormuz",
+    "Microsoft AI CEO Mustafa Suleyman says Microsoft's chip matches Nvidia's GB300 at about 70% of the cost": "Dyrektor generalny Microsoft AI, Mustafa Suleyman, twierdzi, że chip Microsoftu dorównuje GB300 Nvidii za około 70% ceny",
+    "New Attacks Reported on Ships Near Hormuz as Trump Discusses Iran with Xi": "Zgłoszono nowe ataki na statki w pobliżu Ormuz, gdy Trump rozmawia o Iranie z Xi"
   },
   "notified_events": [
     {
@@ -1491,14 +1494,6 @@
     }
   ],
   "seen_news": [
-    {
-      "id": "820850baf3303615",
-      "title_original": "Turkey says US must lift sanctions, restrictions after removal of S-400 systems",
-      "title_pl": "Turcja twierdzi, że USA muszą znieść sankcje i ograniczenia po usunięciu systemów S-400",
-      "url": "https://www.investing.com/news/stock-market-news/turkey-says-us-must-lift-sanctions-restrictions-after-removal-of-s400-systems-5108538",
-      "published_at": "2026-12-31T10:24+01:00",
-      "impact": 2
-    },
     {
       "id": "d11075f7900d4dea",
       "title_original": "Iran’s Foreign Minister Araghchi: Path to ending war is there if the US is willing and serious",
