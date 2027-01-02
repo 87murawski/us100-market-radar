@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-02T08:55:47+00:00",
+  "updated_at": "2027-01-02T09:01:29+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -1491,14 +1491,6 @@
   ],
   "seen_news": [
     {
-      "id": "a5e50b2c1e8b5f13",
-      "title_original": "10-year Treasury yield jumps above 5.1% as oil rallies on Iran report",
-      "title_pl": "Rentowność 10-letnich obligacji USA rośnie powyżej 5,1% w reakcji na rajd cen ropy po doniesieniach z Iranu",
-      "url": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html",
-      "published_at": "2026-12-31T09:59+01:00",
-      "impact": 4
-    },
-    {
       "id": "820850baf3303615",
       "title_original": "Turkey says US must lift sanctions, restrictions after removal of S-400 systems",
       "title_pl": "Turcja twierdzi, że USA muszą znieść sankcje i ograniczenia po usunięciu systemów S-400",
@@ -1633,14 +1625,6 @@
       "url": "https://www.investing.com/news/economy-news/stocks-dip-dollar-stands-tall-as-ai-worries-loom-over-2027-5108446",
       "published_at": "2026-12-31T12:24+01:00",
       "impact": 3
-    },
-    {
-      "id": "16b2fe7fab30545a",
-      "title_original": "Oil Jumps on Iran Report, Copper Surges on Tariffs: Markets Wrap",
-      "title_pl": "Ropa drożeje po doniesieniach z Iranu, a miedź rośnie pod wpływem ceł",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTVpucy1uMWxGRkFKOWg5QlRoN1hteWhaakMwTFZlYjN0b2J4YUcwQVppSlp0Z2pSVFBKejdXX1lYc1VfNERyUWZ4cW12YWMxU1dIeDduRnNaTVdOQndsRVlGNk01NzF4a1F6NFk0LWdUT3dLOFpPMUlxY1QzVUMybFNMMUpPU09JSVk2dk11UHV6aWVE?oc=5",
-      "published_at": "2026-12-31T09:57+01:00",
-      "impact": 2
     },
     {
       "id": "59386dcc50b13e47",
