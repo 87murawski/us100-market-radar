@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-02T11:55:44+00:00",
+  "updated_at": "2027-01-02T12:01:43+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -1509,28 +1509,12 @@
       "impact": 3
     },
     {
-      "id": "fcaef84bf607f6a2",
-      "title_original": "Wall St set for weakest year since 2022 as AI jitters, rate hikes dent appetite",
-      "title_pl": "Wall Street zmierza ku najsłabszemu roku od 2022 z powodu obaw o sztuczną inteligencję i podwyżki stóp",
-      "url": "https://www.investing.com/news/economy-news/wall-st-set-for-weakest-year-since-2022-as-ai-jitters-rate-hikes-dent-appetite-5108661",
-      "published_at": "2026-12-31T13:00+01:00",
-      "impact": 2
-    },
-    {
       "id": "59386dcc50b13e47",
       "title_original": "Oil Prices Surge 6% As Fresh Iran Strike Fears Rattle Global Markets",
       "title_pl": "Ceny ropy rosną o 6% z powodu obaw rynków przed nowymi uderzeniami na Iran",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPam5rWE1OYXVCM242T0xDVVJOQVktRnlGTy1IWTZ6OXNSNjBxQlp4cUJQOTdBdmdOTVJiZUdkUHJCeEQ2VzZweDExQTdlcU9YeXBZeTVxT0JyNnJVcndBeHlPaWhyM2UwUjhhWlpJMllWdGc3aU42QnNZN2FsWm5NUlJvWmRsVTNFZktVUE5SSnY5bVZhS1E?oc=5",
       "published_at": "2026-12-31T13:14+01:00",
       "impact": 2
-    },
-    {
-      "id": "894fc9c68d3ff425",
-      "title_original": "Stock futures fall as traders limp into final trading day of 2026",
-      "title_pl": "Kontrakty terminowe na akcje spadają, gdy inwestorzy zbliżają się do ostatniego dnia notowań w 2026 r",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZlplaEFsT1cxc0I1MDJCYlBJQVlVejBSY1F2TUlueGY1LVBFNklaOWswbzdSQ29NbWRwamUwSEZZQVNaRDc1cHJjZmZBQ0IwQU9RaFU4UVNnckJBTncwM1pzaTBTUjVWUFFiaEctS0dvSThTZWMyMUtja0NpbUx5VV90bmw5ak94YnpGYjFZdGVpc0FHdFhJZ1h3X1hwdW9kbHkzQ19aSDJDMjEw?oc=5",
-      "published_at": "2026-12-31T13:01+01:00",
-      "impact": 1
     },
     {
       "id": "325b3e731ba6f6b0",
