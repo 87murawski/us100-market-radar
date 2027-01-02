@@ -1,6 +1,6 @@
 {
   "initialized": true,
-  "updated_at": "2027-01-02T09:35:47+00:00",
+  "updated_at": "2027-01-02T09:41:01+00:00",
   "seen": {
     "8e357fa5b96b6a2a": "2026-12-25T21:36:14+00:00",
     "dd08e4b9a380f5f9": "2026-12-25T21:36:14+00:00",
@@ -1349,11 +1349,6 @@
   },
   "notified_events": [
     {
-      "id": "86cf7b0ad07b0985",
-      "title": "Russia's January oil exports from western ports expected to decline by 10% from December - two Traders.",
-      "at": "2026-12-30T09:40:58+00:00"
-    },
-    {
       "id": "8ce0e994e56fa8b8",
       "title": "Iranian drones that attacked U.S. troops were running on Nvidia processors",
       "at": "2026-12-30T10:41:05+00:00"
@@ -1498,30 +1493,6 @@
   ],
   "seen_news": [
     {
-      "id": "d11075f7900d4dea",
-      "title_original": "Iran’s Foreign Minister Araghchi: Path to ending war is there if the US is willing and serious",
-      "title_pl": "Minister spraw zagranicznych Iranu Araghchi: Droga do końca wojny istnieje, jeśli USA są gotowe i poważnie podchodzą do rozmów",
-      "url": "https://www.financialjuice.com/News/9912757/Irans-Foreign-Minister-Araghchi-Path-to-ending-war-is-there-if-the-US-is-willing-and-serious.aspx?xy=rss",
-      "published_at": "2026-12-31T10:38+01:00",
-      "impact": 3
-    },
-    {
-      "id": "30db70211214e661",
-      "title_original": "Oil prices jump over 5% on reports Trump is considering new strikes on Iran",
-      "title_pl": "Ceny ropy skaczą o ponad 5% w odpowiedzi na doniesienia o rozważaniu przez Trumpa nowych uderzeń na Iran",
-      "url": "https://www.marketwatch.com/bulletins/redirect/go?g=1e9fd77d-b989-46db-a716-46287e336438&mod=mw_rss_bulletins",
-      "published_at": "2026-12-31T10:37+01:00",
-      "impact": 5
-    },
-    {
-      "id": "d031d9e985b7e588",
-      "title_original": "Cybersecurity stocks extend rally as Google, Anthropic incidents spark alarm",
-      "title_pl": "Spółki z sektora cyberbezpieczeństwa kontynuują wzrosty po incydentach w Google i Anthropic",
-      "url": "https://www.investing.com/news/stock-market-news/cybersecurity-stocks-extend-rally-as-google-anthropic-incidents-spark-alarm-5108540",
-      "published_at": "2026-12-31T10:37+01:00",
-      "impact": 3
-    },
-    {
       "id": "85586466e308011e",
       "title_original": "Stock Market Today: Dow Jones, S&P 500 Futures Fall After Fed Minutes Hint at Further Rate Hikes — FCX, N",
       "title_pl": "Kontrakty terminowe spadają po jastrzębich zapowiedziach Fed",
@@ -1551,14 +1522,6 @@
       "title_pl": "Kontrakty na Wall Street spadają, a ropa drożeje o ponad 5% po doniesieniach o możliwych amerykańskich atakat na Iran",
       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPRGpfdE1DckJIMDEtYk9sb3hoMF9ZM0NTUDQ1NzVWQ2Q0TG5XSjNUcW5zLS1reWgwZUlobzlVaVg4clpfWVEzS2QwamE2Wm5Yc0pKN1NWRDBGRmN3QXBTcldKektKQTc0ZGNwZTZsdTZkM0ZjY2J6eUNmSW14d01qQkR0eU9WSWk1MG5hMVhPTUNMalYwNm1DSHlHZDVkS2UtOXhFN1BCaDQ3eUViWGhjaWx6UVhhMmlfTW5GNXNHU1pFUDZmMlZ0dGZYOGFiOC1IaXB1Z1NCdjVzeE00SXAzdVBfVQ?oc=5",
       "published_at": "2026-12-31T11:43+01:00",
-      "impact": 3
-    },
-    {
-      "id": "17b1a626ae5f54ac",
-      "title_original": "US stocks fall following US strikes on Cuba, pullback in big tech stocks - ABC News",
-      "title_pl": "Amerykańskie akcje w dół po uderzeniach USA na Kubę i wyprzedaży technologicznych gigantów",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNYkV0MWRMQ0pWWnlqdUJaYkZVMmt1MFIxNFpMVkFHYllTTElRMnV4NUtfbkQ0MEpyS045NE82dV95WDc5WFNJXzlYQmtWeDRtRmFURHk1bXQ1YzktNmlHb3c5RWU2QzZmY013RWZUX0pIcWxuNGxjTTlPd2FrOExGUFdaVFdzV3JhajZXLXRlY19xYWlJUUxIaNIBngFBVV95cUxPOEJOSFpJSmZCNnFQME44aXB2VmpwdGZXcll0RGVJbzVwY3ljbkQtY3pUNEwtSXlPc3NiRmlzaHpIeGJwTjZFZEdqdnFzVURlYWJMSF9rV1BkQS0yU1Y0aERzMU5jc0V2b0t2NWpBUmgyMjR4X1pDS29vNnh4eWU4YWxGMHZnT3hVRHllSjVPTFY3WDREN3NlYTMwWW5QUQ?oc=5",
-      "published_at": "2026-12-31T10:39+01:00",
       "impact": 3
     },
     {
